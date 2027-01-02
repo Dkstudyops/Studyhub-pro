@@ -1,9 +1,477 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
+    "id": "tre3_chem_h23",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-23. In the sentence 'दुकान पर कोई नहीं था।', which case (karak) marker is used?",
+      "hi": "H-23. 'दुकान पर कोई नहीं था।' वाक्य में किस कारक का चिह्न प्रयुक्त हुआ है?"
+    },
+    "options": {
+      "en": [
+        "Ablative (Apadan karak)",
+        "Genitive (Sambandh karak)",
+        "Locative (Adhikaran karak)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अपादानकारक",
+        "सम्बन्धकारक",
+        "अधिकरण कारक",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "'Par' (on/at) shows location, which is the Adhikaran (locative) karak.",
+      "hi": "'पर' स्थान/आधार का बोध कराता है, जो अधिकरण कारक का चिह्न है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "tre3_chem_h24",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-24. Among these, the Tatsam word is –",
+      "hi": "H-24. इनमें तत्सम शब्द है –"
+    },
+    "options": {
+      "en": [
+        "Bachcha",
+        "Pushp",
+        "Chaudah",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बच्चा",
+        "पुष्प",
+        "चौदह",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "'Pushp' is a pure Sanskrit-origin (Tatsam) word; 'bachcha' and 'chaudah' are Tadbhav/desi forms.",
+      "hi": "'पुष्प' संस्कृत से ज्यों का त्यों आया तत्सम शब्द है; 'बच्चा' और 'चौदह' तद्भव/देशज रूप हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "tre3_chem_h25",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-25. Among these, the correctly spelt word is –",
+      "hi": "H-25. इनमें शुद्ध शब्द है –"
+    },
+    "options": {
+      "en": [
+        "निरपराधी",
+        "प्रमाणिक",
+        "महत्व",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "निरपराधी",
+        "प्रमाणिक",
+        "महत्व",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "'Nirapradhi' should be 'Niraparadh' and 'Pramanik' should be 'Pramanik (प्रामाणिक)'; 'Mahatva' is the accepted form among the options. (Strict form is 'महत्त्व'; verify with the official key.)",
+      "hi": "'निरपराधी' का शुद्ध रूप 'निरपराध' और 'प्रमाणिक' का शुद्ध रूप 'प्रामाणिक' है; दिए गए विकल्पों में 'महत्व' स्वीकृत रूप है। (मानक रूप 'महत्त्व' है; आधिकारिक उत्तर-कुंजी से मिलान कर लें।)"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "tre3_chem_h26",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-26. Among these, the antonym of 'Utkrisht' (excellent) is –",
+      "hi": "H-26. इनमें 'उत्कृष्ट' शब्द का विपरीतार्थक शब्द है –"
+    },
+    "options": {
+      "en": [
+        "Nikrisht (inferior)",
+        "Adham (lowly)",
+        "Neech (base)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "निकृष्ट",
+        "अधम",
+        "नीच",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "All three (nikrisht, adham, neech) convey the opposite sense of 'utkrisht', so 'More than one of the above'.",
+      "hi": "निकृष्ट, अधम और नीच तीनों 'उत्कृष्ट' के विपरीत भाव देते हैं, इसलिए 'उपर्युक्त में से एक से अधिक'।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "tre3_chem_h27",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-27. Among these, the correct sentence is –",
+      "hi": "H-27. इनमें शुद्ध वाक्य है –"
+    },
+    "options": {
+      "en": [
+        "किसी भी आदमी को भेज दो (Send any man)",
+        "हम तो अवश्य जायेंगे (We will certainly go)",
+        "यह कविता अनेक भाव प्रकट करती है (This poem expresses many emotions)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "किसी भी आदमी को भेज दो",
+        "हम तो अवश्य जायेंगे",
+        "यह कविता अनेक भाव प्रकट करती है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "All three sentences are grammatically acceptable, so 'More than one of the above'. (Verify with the official answer key.)",
+      "hi": "तीनों वाक्य व्याकरण की दृष्टि से स्वीकार्य हैं, इसलिए 'उपर्युक्त में से एक से अधिक'। (आधिकारिक उत्तर-कुंजी से मिलान कर लें।)"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "tre3_chem_h28",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-28. Among these, the synonym of 'Jal' (water) is –",
+      "hi": "H-28. इनमें 'जल' शब्द का पर्यायवाची शब्द है –"
+    },
+    "options": {
+      "en": [
+        "Jeevan (life)",
+        "Amrit (nectar)",
+        "Paani (water)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जीवन",
+        "अमृत",
+        "पानी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Jeevan, amrit and paani are all recognised synonyms of 'jal', so 'More than one of the above'.",
+      "hi": "जीवन, अमृत और पानी तीनों 'जल' के पर्यायवाची हैं, इसलिए 'उपर्युक्त में से एक से अधिक'।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "tre3_chem_h29",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-29. One word for the phrase 'where people meet' is –",
+      "hi": "H-29. 'जहाँ लोगों का मिलन हो' वाक्यखण्ड के लिए एक शब्द है –"
+    },
+    "options": {
+      "en": [
+        "Mela (fair)",
+        "Sammelan (conference)",
+        "Mel (union/harmony)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मेला",
+        "सम्मेलन",
+        "मेल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "A place where many people gather and meet is a 'Mela'.",
+      "hi": "जहाँ बहुत-से लोगों का मिलन होता है, उसे 'मेला' कहते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "tre3_chem_h30",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-30. The meaning of the idiom 'खटाई में पड़ना' is –",
+      "hi": "H-30. 'खटाई में पड़ना' मुहावरे का अर्थ है –"
+    },
+    "options": {
+      "en": [
+        "Falling into a mess",
+        "Getting peace/rest",
+        "Facing an obstacle",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "झमेले में पड़ना",
+        "चैन मिलना",
+        "विघ्न आना",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "'Khatai mein padna' means a task getting stuck/delayed because of an obstacle (vighn aana).",
+      "hi": "'खटाई में पड़ना' का अर्थ है किसी काम में बाधा आने से उसका अटक जाना/टल जाना, यानी विघ्न आना।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_8_10",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the sweetest sugar?",
+      "hi": "निम्न में सबसे मीठी चीनी है-"
+    },
+    "options": {
+      "en": [
+        "Fructose",
+        "Glucose",
+        "Maltose",
+        "Sucrose",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "फ्रक्टोज",
+        "ग्लूकोज",
+        "माल्टोज",
+        "सुक्रोज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fructose (fruit sugar) is a simple monosaccharide and holds the title of the naturally occurring carbohydrate with the highest perceived sweetness.<br>• <b>Mechanism / Key Facts:</b> On the relative sweetness scale (where sucrose is set at 100), fructose scores around 170 to 180, making it significantly sweeter than sucrose, glucose (approx. 74), and maltose (approx. 33).<br>• <b>Exam Application:</b> Commonly found abundantly in honey, tree fruits, and root vegetables, it is frequently tested in BPSC and SSC examinations as the sweetest natural sugar.",
+      "hi": "• <b>अवधारणा:</b> फ्रक्टोज (जिसे फल शर्करा या फ्रूट शुगर भी कहते हैं) एक सरल मोनोसैकराइड है और यह प्राकृतिक रूप से पाई जाने वाली सबसे मीठी कार्बोहाइड्रेट शर्करा है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सापेक्ष मिठास के पैमाने पर (जहाँ सुक्रोज को 100 माना जाता है), फ्रक्टोज का स्कोर लगभग 170 से 180 होता है, जो इसे सुक्रोज, ग्लूकोज (लगभग 74) और माल्टोज (लगभग 33) की तुलना में बहुत अधिक मीठा बनाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्राकृतिक रूप से फलों, शहद और जड़ वाली सब्जियों में प्रचुर मात्रा में पाया जाता है और BPSC तथा SSC परीक्षाओं में सबसे मीठी प्राकृतिक चीनी के रूप में बार-बार पूछा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Glucose):</b> Also known as blood sugar or dextrose, it is a monosaccharide that provides instant cellular energy but is much less sweet than fructose.<br>• <b>Option C (Maltose):</b> A disaccharide composed of two glucose molecules (malt sugar), found in germinating grains like barley, with a relatively low sweetness profile.<br>• <b>Option D (Sucrose):</b> Common table sugar composed of glucose and fructose; while it serves as the baseline standard for measuring sweetness (score of 100), it is less sweet than pure fructose.<br>• <b>Option E (None of the above/More than one of the above):</b> Incorrect because Fructose is a single, clearly correct distinct option among the choices provided.",
+      "hi": "• <b>विकल्प B (ग्लूकोज):</b> इसे ब्लड शुगर या डेक्सट्रोज भी कहते हैं। यह एक मोनोसैकराइड है जो कोशिकाओं को त्वरित ऊर्जा प्रदान करता है, लेकिन इसकी मिठास फ्रक्टोज से काफी कम होती है।<br>• <b>विकल्प C (माल्टोज):</b> यह दो ग्लूकोज अणुओं से मिलकर बना एक डिसैकराइड (माल्ट शुगर) है, जो अंकुरित अनाजों जैसे जौ में पाया जाता है और इसकी मिठास बहुत कम होती है।<br>• <b>विकल्प D (सुक्रोज):</b> यह ग्लूकोज और फ्रक्टोज से मिलकर बनी सामान्य टेबल शुगर है; हालांकि मिठास मापने का मानक (100 स्कोर) यही है, लेकिन यह शुद्ध फ्रक्टोज से कम मीठी होती है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि फ्रक्टोज अपने आप में एकमात्र और सही स्पष्ट विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Monosaccharide Classification:</b> Fructose, glucose, and galactose are simple single-unit sugars (monosaccharides) that cannot be further hydrolyzed into simpler carbohydrates.<br>• <b>High-Fructose Corn Syrup (HFCS):</b> Industrially processed corn syrup where enzymatic conversion turns glucose into fructose, widely used in commercial beverages for enhanced sweetness.<br>• <b>Metabolic Destination:</b> Unlike glucose, which is directly utilized by all body cells under insulin regulation, fructose is primarily metabolized by the liver.<br><b>Confusion Killer:</b><br>• <b>Fructose</b> (Sweetest natural sugar, score ~170, found in honey/fruits) vs <b>Sucrose</b> (Table sugar, disaccharide of glucose + fructose, score 100) vs <b>Glucose</b> (Blood sugar, primary cellular fuel, score ~74).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Artificial Sweeteners vs Natural Sugars</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students often confuse fructose (natural sugar) with artificial sweeteners like aspartame or saccharin, assuming artificial compounds are the absolute sweetest.<br><b>Reality:</b> While artificial sweeteners like saccharin or sucralose are hundreds of times sweeter than sucrose, <i>fructose</i> remains the undisputed champion among <b>natural nutritive sugars</b>.<br><b>Trap 2: Table Sugar Components</b> [RRB NTPC / CDS]<br><b>Myth:</b> Aspirants mistakenly think sucrose is a monosaccharide or that it is sweeter than fructose.<br><b>Reality:</b> Sucrose is a <i>disaccharide</i> made of glucose and fructose linked together, and it is intermediate in sweetness compared to pure fructose.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मोनोसैकराइड वर्गीकरण:</b> फ्रक्टोज, ग्लूकोज और गैलक्टोज सरल एकल-इकाई शर्करा (मोनोसैकराइड) हैं जिन्हें सरल कार्बोहाइड्रेट में और अधिक जल-अपघटित (hydrolyzed) नहीं किया जा सकता है।<br>• <b>हाई-फ्रक्टोज कॉर्न सिरप (HFCS):</b> यह औद्योगिक रूप से संसाधित मकई का सिरप है जहाँ एंजाइमी परिवर्तन द्वारा ग्लूकोज को फ्रक्टोज में बदला जाता है, जिसका उपयोग व्यावसायिक पेय पदार्थों में अधिक मिठास के लिए किया जाता है।<br>• <b>चयपचयी गंतव्य:</b> ग्लूकोज के विपरीत, जिसका उपयोग इंसुलिन के नियमन के तहत शरीर की सभी कोशिकाएं सीधे करती हैं, फ्रक्टोज का चयापचय मुख्य रूप से यकृत (Liver) द्वारा किया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>फ्रक्टोज</b> (सबसे मीठी प्राकृतिक शर्करा, स्कोर ~170, शहद/फलों में) बनाम <b>सुक्रोज</b> (टेबल शुगर, ग्लूकोज + फ्रक्टोज का डिसैकराइड, स्कोर 100) बनाम <b>ग्लूकोज</b> (ब्लड शुगर, प्राथमिक ईंधन, स्कोर ~74)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कृत्रिम मिठास बनाम प्राकृतिक शर्करा</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र अक्सर फ्रक्टोज (प्राकृतिक शर्करा) को एस्पार्टेम या सैकरिन जैसे कृत्रिम स्वीट न्टर्स से मिला देते हैं, यह मानकर कि कृत्रिम यौगिक ही सबसे मीठे होते हैं।<br><b>सत्य:</b> हालांकि सैकरिन या सुक्रालोज़ जैसे कृत्रिम स्वीटनर सुक्रोज से सैकड़ों गुना अधिक मीठे होते हैं, फिर भी <i>फ्रक्टोज</i> <b>प्राकृतिक पोषक शर्कराओं</b> में सबसे मीठी होती है।<br><b>ट्रैप 2: टेबल शुगर के घटक</b> [RRB NTPC / CDS]<br><b>भ्रम:</b> अभ्यर्थी गलती से सोचते हैं कि सुक्रोज एक मोनोसैकराइड है या यह फ्रक्टोज से अधिक मीठी है।<br><b>सत्य:</b> सुक्रोज ग्लूकोज और फ्रक्टोज से मिलकर बना एक <i>डिसैकराइड</i> है, और इसकी मिठास शुद्ध फ्रक्टोज से कम होती है।"
+    },
+    "didYouKnow": {
+      "en": "Fructose is the only sugar that can be absorbed directly into the bloodstream through the intestinal walls without needing prior breakdown by digestive enzymes, utilizing specialized transport proteins (GLUT5).",
+      "hi": "फ्रक्टोज एकमात्र ऐसी शर्करा है जो पाचन एंजाइमों द्वारा पूर्व-अपघटन की आवश्यकता के बिना विशेष परिवहन प्रोटीन (GLUT5) का उपयोग करके आंत की दीवारों के माध्यम से सीधे रक्त aliran में अवशोषित हो सकती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p47_5_4",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which compound is used in contraceptive pills?",
+      "hi": "गर्भनिरोधक गोलियों में किस यौगिक का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Cholecalciferol",
+        "Levonorgestrel",
+        "Venlafaxine",
+        "Cetirizine"
+      ],
+      "hi": [
+        "कोलेकैल्सीफेरोल",
+        "लेवोनोर्गेस्ट्रेल",
+        "वैनलाफ्लेक्सिन",
+        "सेट्रीजीन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Levonorgestrel is a synthetic progestogen (a type of progestin) that mimics the natural hormone progesterone, which is essential for regulating the menstrual cycle and maintaining pregnancy.<br>• <b>Mechanism:</b> It works primarily by preventing ovulation (the release of an egg from the ovary), thickening cervical mucus to block sperm, and altering the uterine lining to prevent implantation of a fertilized egg.<br>• <b>Exam Application:</b> It is the active ingredient in many oral contraceptive pills and is the standard 'emergency contraceptive' (morning-after pill) used to prevent pregnancy after unprotected intercourse.",
+      "hi": "• <b>अवधारणा:</b> लेवोनोर्गेस्ट्रेल एक सिंथेटिक प्रोजेस्टोजन (प्रोजेस्टिन का एक प्रकार) है जो प्राकृतिक हार्मोन प्रोजेस्टेरोन की नकल करता है, जो मासिक धर्म चक्र को नियंत्रित करने और गर्भावस्था बनाए रखने के लिए आवश्यक है।<br>• <b>प्रक्रिया:</b> यह मुख्य रूप से ओव्यूलेशन (अंडाशय से अंडे का निकलना) को रोककर, शुक्राणु को रोकने के लिए गर्भाशय ग्रीवा के बलगम को गाढ़ा करके और निषेचित अंडे के आरोपण को रोकने के लिए गर्भाशय की परत को बदलकर काम करता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह कई मौखिक गर्भनिरोधक गोलियों में सक्रिय घटक है और असुरक्षित संभोग के बाद गर्भावस्था को रोकने के लिए उपयोग की जाने वाली मानक 'आपातकालीन गर्भनिरोधक' (मॉर्निंग-आफ्टर पिल) है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Cholecalciferol):</b> This is Vitamin D3, essential for calcium absorption and bone health. It has no role in hormonal contraception.<br>• <b>Option C (Venlafaxine):</b> This is an SNRI (Serotonin-Norepinephrine Reuptake Inhibitor) antidepressant used to treat major depressive disorder and anxiety, not for birth control.<br>• <b>Option D (Cetirizine):</b> This is a second-generation antihistamine used to treat allergic rhinitis and hives; it does not affect reproductive hormones.",
+      "hi": "• <b>विकल्प A (कोलेकैल्सीफेरोल):</b> यह विटामिन D3 है, जो कैल्शियम अवशोषण और हड्डियों के स्वास्थ्य के लिए आवश्यक है। इसका हार्मोनल गर्भनिरोधक में कोई भूमिका नहीं है।<br>• <b>विकल्प C (वैनलाफ्लेक्सिन):</b> यह एक SNRI (सेरोटोनिन-नॉरपेनेफ्रिन रीअपटेक इनहिबिटर) एंटीडिप्रेसेंट है जिसका उपयोग प्रमुख अवसादग्रस्तता विकार और चिंता के इलाज के लिए किया जाता है, न कि गर्भनिरोधक के लिए।<br>• <b>विकल्प D (सेट्रीजीन):</b> यह दूसरी पीढ़ी की एंटीहिस्टामाइन है जिसका उपयोग एलर्जिक राइनाइटिस और पित्ती के इलाज के लिए किया जाता है; यह प्रजनन हार्मोन को प्रभावित नहीं करती है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Hormonal Contraception:</b> Most birth control pills use a combination of estrogen and progestin (like Levonorgestrel) or progestin-only to suppress the HPO (Hypothalamic-Pituitary-Ovarian) axis.<br>• <b>Emergency Contraception:</b> Levonorgestrel is effective only if taken within 72 hours of unprotected intercourse; it is not an abortifacient (it does not terminate an existing pregnancy).<br><b>Confusion Killer:</b><br>• <b>Levonorgestrel</b> (Hormonal contraceptive) vs <b>Mifepristone</b> (Abortion pill/RU-486). Mifepristone blocks progesterone receptors to terminate an established pregnancy, whereas Levonorgestrel prevents the pregnancy from occurring in the first place.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Contraceptive vs Abortifacient</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse emergency pills with abortion pills.<br><b>Reality:</b> Emergency pills (Levonorgestrel) prevent ovulation/fertilization (pre-conception), while abortion pills (Mifepristone/Misoprostol) terminate a pregnancy (post-conception).<br><b>Trap 2: Vitamin vs Hormone</b> [RRB / SSC]<br><b>Myth:</b> Confusing chemical names of vitamins (like Cholecalciferol) with synthetic hormones.<br><b>Reality:</b> Always check the suffix; '-sterol' or '-gestrel' usually indicates a steroid/hormone derivative, while '-calciferol' indicates a Vitamin D derivative.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>हार्मोनल गर्भनिरोधक:</b> अधिकांश गर्भनिरोधक गोलियां HPO (हाइपोथैलेमिक-पिट्यूटरी-ओवेरियन) अक्ष को दबाने के लिए एस्ट्रोजन और प्रोजेस्टिन (जैसे लेवोनोर्गेस्ट्रेल) के संयोजन या केवल प्रोजेस्टिन का उपयोग करती हैं।<br>• <b>आपातकालीन गर्भनिरोधक:</b> लेवोनोर्गेस्ट्रेल केवल असुरक्षित संभोग के 72 घंटों के भीतर लेने पर प्रभावी है; यह गर्भपात कराने वाली दवा (Abortifacient) नहीं है (यह मौजूदा गर्भावस्था को समाप्त नहीं करती है)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लेवोनोर्गेस्ट्रेल</b> (हार्मोनल गर्भनिरोधक) बनाम <b>मिफेप्रिस्टोन</b> (गर्भपात की गोली/RU-486)। मिफेप्रिस्टोन स्थापित गर्भावस्था को समाप्त करने के लिए प्रोजेस्टेरोन रिसेप्टर्स को ब्लॉक करता है, जबकि लेवोनोर्गेस्ट्रेल गर्भावस्था को होने से ही रोकता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: गर्भनिरोधक बनाम गर्भपात दवा</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर आपातकालीन गोलियों को गर्भपात की गोलियों के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> आपातकालीन गोलियां (लेवोनोर्गेस्ट्रेल) ओव्यूलेशन/निषेचन को रोकती हैं (गर्भाधान से पहले), जबकि गर्भपात की गोलियां (मिफेप्रिस्टोन/मिसोप्रोस्टोल) गर्भावस्था को समाप्त करती हैं (गर्भाधान के बाद)।<br><b>ट्रैप 2: विटामिन बनाम हार्मोन</b> [RRB / SSC]<br><b>भ्रम:</b> विटामिन के रासायनिक नामों (जैसे कोलेकैल्सीफेरोल) को सिंथेटिक हार्मोन के साथ भ्रमित करना।<br><b>सत्य:</b> हमेशा प्रत्यय (suffix) देखें; '-स्टेरॉल' या '-गेस्ट्रेल' आमतौर पर स्टेरॉयड/हार्मोन व्युत्पन्न को इंगित करता है, जबकि '-कैल्सीफेरोल' विटामिन D व्युत्पन्न को इंगित करता है।"
+    },
+    "didYouKnow": {
+      "en": "The development of the oral contraceptive pill in the 1950s, led by Gregory Pincus, is considered one of the most significant medical breakthroughs of the 20th century. It fundamentally changed social structures and women's participation in the workforce globally.",
+      "hi": "1950 के दशक में ग्रेगरी पिंकस के नेतृत्व में मौखिक गर्भनिरोधक गोली का विकास 20वीं सदी की सबसे महत्वपूर्ण चिकित्सा सफलताओं में से एक माना जाता है। इसने वैश्विक स्तर पर सामाजिक संरचनाओं और कार्यबल में महिलाओं की भागीदारी को मौलिक रूप से बदल दिया।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p85_6_19",
+    "subject": "Science",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match List-I with List-II and select the correct answer using the codes given below: List-I (Fabric) List-II (Origin) A. Linen 1. Coconut plant B. Coir 2. Flax plant C. Mohair 3. Duck and Goose feathers D. Down 4. Angora goat",
+      "hi": "सूची-I को सूची-II से सुमेलित कीजिए - सूची-I (कपड़ा) सूची-II (उत्पत्ति) A. लिनेन 1. नारियल का पौधा B. जटा (कॉयर) 2. सन का पौधा C. मोहायर 3. बत्तख और गीज के पंख D. डाउन 4. अंगोरा बकरी"
+    },
+    "options": {
+      "en": [
+        "A-4, B-1, C-3, D-2",
+        "A-1, B-3, C-2, D-4",
+        "A-4, B-3, C-1, D-2",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "hi": [
+        "A-4, B-1, C-3, D-2",
+        "A-1, B-3, C-2, D-4",
+        "A-4, B-3, C-1, D-2",
+        "A-2, B-1, C-4, D-3"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Commercial natural textile fibers are derived either from plant cellular structures (stem/bast, seed hair, fruit husk) or animal proteins (hair/fleece, silk cocoons, bird feathers). Matching each correctly gives <b>A-2, B-1, C-4, D-3</b>.<br>• <b>Mechanism / Key Facts:</b> <b>A. Linen (2)</b> is a plant bast (phloem stem) fiber extracted from the <b>Flax plant</b> (<i>Linum usitatissimum</i>); <b>B. Coir (1)</b> is a coarse plant fiber from the fibrous mesocarp (husk) of the <b>Coconut plant</b> (<i>Cocos nucifera</i>); <b>C. Mohair (4)</b> is a high-lustre animal protein wool produced from the hair of the <b>Angora goat</b>; <b>D. Down (3)</b> refers to the soft layer of thermal insulating feathers found beneath the tough outer feathers of <b>Ducks and Geese</b>.<br>• <b>Exam Application:</b> Correct pairing A-2, B-1, C-4, D-3 aligns precisely with<br>• <b>Option D</b>.",
+      "hi": "• <b>अवधारणा:</b> वाणिज्यिक प्राकृतिक रेशे या तो पादप संरचनाओं (तना, बीज, फल) से या जंतु प्रोटीन (ऊन, बाल, पंख) से प्राप्त होते हैं। सही सुमेल करने पर <b>A-2, B-1, C-4, D-3</b> प्राप्त होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> <b>A. लिनेन (2)</b> <b>सन (Flax) के पौधे</b> के तने (Phloem/Bast) से प्राप्त पादप रेशा है; <b>B. कॉयर (1)</b> <b>नारियल के पौधे</b> के बाहरी छिलके (Mesocarp) से प्राप्त रेशा है; <b>C. मोहायर (4)</b> <b>अंगोरा बकरी</b> के बालों से प्राप्त चमकदार जंतु ऊन है; <b>D. डाउन (3)</b> <b>बत्तख और गीज</b> के बाहरी पंखों के नीचे पाए जाने वाले अत्यधिक मुलायम व गर्म पंख हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> सही सुमेलन A-2, B-1, C-4, D-3 केवल<br>• <b>विकल्प D</b> में दिया गया है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (A-4, B-1, C-3, D-2):</b> Incorrect. Mismatches Linen to Angora goat and Down to Flax plant.<br>• <b>Option B (A-1, B-3, C-2, D-4):</b> Incorrect. Erroneously maps Linen to Coconut plant and Coir to Duck/Goose feathers.<br>• <b>Option C (A-4, B-3, C-1, D-2):</b> Incorrect. Incorrectly matches Linen with Angora goat and Coir with bird feathers.",
+      "hi": "• <b>विकल्प A (A-4, B-1, C-3, D-2):</b> गलत। इसमें लिनेन को अंगोरा बकरी से और डाउन को सन के पौधे से गलत मिलाया गया है।<br>• <b>विकल्प B (A-1, B-3, C-2, D-4):</b> गलत। इसमें लिनेन को नारियल और कॉयर को बत्तख के पंखों से गलत सुमेलित किया गया है।<br>• <b>विकल्प C (A-4, B-3, C-1, D-2):</b> गलत। इसमें लिनेन को अंगोरा बकरी तथा कॉयर को पंखों से मिलाया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Plant Fibers (Cellulose):</b> Bast/Stem Fibers (Linen/Flax, Jute, Hemp); Seed Fibers (Cotton); Fruit Fibers (Coir from Coconut).<br>• <b>Animal Fibers (Protein):</b> Fleece/Hair (Mohair from Angora Goat; Cashmere from Changthangi Goat; Angora Wool from Angora Rabbit; Merino Wool from Sheep); Plumage (Down feathers from Geese/Ducks); Secretion (Silk from <i>Bombyx mori</i> caterpillar).<br><b>Confusion Killer:</b><br>• <b>Mohair vs Angora Wool vs Cashmere:</b> Mohair comes from the <b>Angora Goat</b>; Angora Wool comes from the <b>Angora Rabbit</b>; Cashmere comes from the <b>Changthangi/Pashmina Goat</b> of Ladakh.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Angora Goat vs Angora Rabbit</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students assume Angora Wool and Mohair are from the same animal.<br><b>Reality:</b> Mohair comes strictly from the <b>Angora Goat</b>, while Angora Wool comes from the <b>Angora Rabbit</b>.<br><b>Trap 2: Plant Part Origin of Fibers</b> [BPSC / CDS]<br><b>Myth:</b> Believing all plant fibers originate from seeds.<br><b>Reality:</b> Cotton is a seed hair fiber, Jute and Linen are bast (stem phloem) fibers, and Coir is a fruit wall (mesocarp) fiber.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पादप रेशे (सेलुलोज़):</b> तना/बास्ट रेशा (लिनेन/सन, जूट, सनपट); बीज रेशा (कपास); फल रेशा (नारियल का कॉयर)।<br>• <b>जंतु रेशे (प्रोटीन):</b> बाल/ऊन (अंगोरा बकरी से मोहायर; लद्दाखी बकरी से पश्मीना/कैशमीयर; अंगोरा खरगोश से अंगोरा ऊन; भेड़ से मेरिनो ऊन); पंख (बत्तख/गीज से डाउन पंख); स्राव (रेशम कीट से रेशम)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मोहायर बनाम अंगोरा ऊन बनाम पश्मीना:</b> मोहायर <b>अंगोरा बकरी</b> से मिलता है; अंगोरा ऊन <b>अंगोरा खरगोश</b> से मिलता है; पश्मीना/कैशमीयर <b>चांगथांगी/पश्मीना बकरी</b> से मिलता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अंगोरा बकरी बनाम अंगोरा खरगोश</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र मान लेते हैं कि मोहायर और अंगोरा ऊन एक ही जीव से मिलते हैं।<br><b>सत्य:</b> मोहायर <b>अंगोरा बकरी</b> के बालों से बनता है, जबकि अंगोरा ऊन <b>अंगोरा खरगोश</b> के रोएँ से बनता है।<br><b>ट्रैप 2: पादप रेशा उत्पत्ति का भाग</b> [BPSC / CDS]<br><b>भ्रम:</b> सभी पादप रेशों को बीज से उत्पन्न मानना।<br><b>सत्य:</b> कपास बीज का रेशा (Seed hair) है, जूट और लिनेन तने के फ्लोएम (Bast fiber) हैं, तथा कॉयर फल की मध्यभित्ति (Mesocarp) का रेशा है।"
+    },
+    "didYouKnow": {
+      "en": "Linen is one of the oldest manufactured textiles in human history, dating back over 30,000 years; ancient Egyptians used linen wrappers for mummies because of its extraordinary breathability, tensile strength, and natural resistance to decay.",
+      "hi": "लिनेन मानव इतिहास के सबसे पुराने कपड़ों में से एक है (30,000 से अधिक वर्ष पुराना); प्राचीन मिस्रवासी ममी को लपेटने के लिए लिनेन का उपयोग करते थे क्योंकि यह रेशा अत्यधिक मजबूत, सांस लेने योग्य और सड़ांध-रोधी होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
     "id": "bpsc_aso_48",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -61,129 +529,9 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "subSubject": "Chemistry"
   },
   {
-    "id": "bpsc_aso_51",
-    "subject": "Science",
-    "topic": "Plant Anatomy",
-    "exams": [
-      "BPSC",
-      "BPSC ASO",
-      "RRB NTPC"
-    ],
-    "stage": "Prelims",
-    "difficulty": "Moderate",
-    "year": "2025",
-    "shift": "Set-A",
-    "q": {
-      "en": "In Angiosperms, Xylem is composed of:",
-      "hi": "एंजियोस्पर्म में, जाइलम का निर्माण किनके द्वारा होता है?"
-    },
-    "options": {
-      "en": [
-        "Sieve elements and tracheids",
-        "Vessels and fibers",
-        "Tracheids, vessels, and fibers",
-        "Fibers and tracheids"
-      ],
-      "hi": [
-        "छलनी तत्व और वाहिनिकाएँ",
-        "वाहिकाएँ और रेशे",
-        "वाहिनिकाएँ, वाहिकाएँ और रेशे",
-        "रेशे और वाहिनिकाएँ"
-      ]
-    },
-    "correct": 2,
-    "explanation": {
-      "en": "Angiosperm xylem consists of tracheids, vessels, xylem fibers, and xylem parenchyma.",
-      "hi": "एंजियोस्पर्म जाइलम वाहिनिकाओं, वाहिकाओं और रेशों से बना होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Xylem is a complex permanent vascular tissue responsible for the unidirectional conduction of water and dissolved mineral nutrients from the roots upward to the aerial parts of plants.<br>• <b>Mechanism / Key Facts:</b> In Angiosperms (flowering plants), the xylem is fully developed and comprises four distinct elements: <b>Tracheids</b>, <b>Vessels (Tracheae)</b>, <b>Xylem Fibers</b> (sclerenchyma providing mechanical rigidity), and <b>Xylem Parenchyma</b> (living cells storing food).<br>• Option C correctly captures the primary conducting and mechanical components listed.<br>• <b>Exam Application:</b> BPSC and other state PCS exams frequently test the exact cellular makeup of vascular bundles. Remember that Gymnosperms and Pteridophytes typically lack true vessels in their xylem, making vessels a defining hallmark feature of Angiosperms.",
-      "hi": "• <b>अवधारणा:</b> जाइलम एक जटिल स्थायी संवहन ऊतक है जो पौधों में जड़ों से ऊपरी भागों (वायवीय अंगों) तक पानी और घुले हुए खनिज पोषक तत्वों के एकदिशीय (unidirectional) परिवहन के लिए उत्तरदायी होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> एंजियोस्पर्म (फूल वाले पौधे) में जाइलम पूर्ण विकसित होता है और इसमें चार मुख्य घटक होते हैं: <b>वाहिनिकाएँ (Tracheids)</b>, <b>वाहिकाएँ (Vessels)</b>, <b>जाइलम रेशे (Xylem Fibers)</b> (जो यांत्रिक मजबूती देते हैं), और <b>जाइलम पैरेन्काइमा</b> (जो भोजन संचित करते हैं)।<br>• विकल्प C में दिए गए घटक इसके मुख्य भाग हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और अन्य राज्य लोक सेवा आयोग अक्सर संवहन बंडलों की cellular बनावट पर प्रश्न पूछते हैं। याद रखें कि जिम्नोस्पर्म (अनावृतबीजी) में आमतौर पर सच्ची वाहिकाएँ (vessels) नहीं पाई जाती हैं, इसलिए वाहिकाओं की उपस्थिति एंजियोस्पर्म की एक प्रमुख विशेषता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Sieve elements and tracheids):</b> Incorrect because sieve elements (sieve tubes and companion cells) belong to the <b>phloem</b> tissue, which is responsible for food transport, whereas tracheids belong to xylem.<br>• <b>Option B (Vessels and fibers):</b> Incorrect because it lists only two components and omits tracheids, presenting an incomplete picture of angiosperm xylem anatomy.<br>• <b>Option D (Fibers and tracheids):</b> Incorrect because it completely leaves out vessels, which are a major water-conducting channel characteristic of angiosperm xylem.",
-      "hi": "• <b>विकल्प A (छलनी तत्व और वाहिनिकाएँ):</b> गलत है क्योंकि छलनी तत्व (Sieve elements) वास्तव में <b>फ्लोएम (Phloem)</b> ऊतक का हिस्सा होते हैं जो भोजन के परिवहन का काम करता है, जबकि जाइलम का संबंध जल संवहन से है।<br>• <b>विकल्प B (वाहिकाएँ और रेशे):</b> गलत है क्योंकि यह केवल दो घटकों को सूचीबद्ध करता है और वाहिनिकाओं (tracheids) को छोड़ देता है, जिससे जाइलम की संरचना अधूरी रह जाती है।<br>• <b>विकल्प D (रेशे और वाहिनिकाएँ):</b> गलत है क्योंकि यह वाहिकाओं (vessels) को पूरी तरह से छोड़ देता है, जो कि एंजियोस्पर्म जाइलम का एक मुख्य जल-संचालन मार्ग है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Four Components of Xylem:</b> Angiosperm xylem consists of tracheids (dead, tapered cells), vessels (tube-like dead cells stacked end-to-end), xylem fibers (dead, thick-walled for support), and xylem parenchyma (the only living cells storing starch/fat).<br>• <b>Unidirectional vs Bidirectional Flow:</b> Xylem transport is strictly unidirectional (roots to leaves), driven chiefly by transpiration pull and root pressure, whereas phloem transport is bidirectional (source to sink).<br>• <b>Gymnosperm Exception:</b> Unlike angiosperms, gymnosperm xylem lacks true vessels and companion cells; their water conduction is carried out solely by tracheids.<br><b>Confusion Killer:</b><br>• <b>Xylem</b> (conduction of water and minerals upwards, dead components dominate like vessels and tracheids) vs <b>Phloem</b> (conduction of organic food prepared by leaves, living components dominate like sieve tubes and companion cells).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Living vs Dead Cells in Xylem</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants assume all cells making up the xylem tissue are dead because they transport water.<br><b>Reality:</b> While tracheids, vessels, and fibers are dead at maturity, <b>Xylem Parenchyma</b> consists of living cells whose primary function is carbohydrate and fat storage.<br><b>Trap 2: Gymnosperm Vessel Presence</b> [BPSC / SSC]<br><b>Myth:</b> Students often believe all vascular plants possess identical water-conducting channels.<br><b>Reality:</b> Gymnosperms (like <i>Pinus</i> or <i>Cycas</i>) do not possess true vessels or wood fibers in their xylem; they rely entirely on tracheids for water transport.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जाइलम के चार घटक:</b> एंजियोस्पर्म जाइलम में वाहिनिकाएँ (मृत, नुकीली कोशिकाएं), वाहिकाएँ (नलिकाकार मृत कोशिकाएं), जाइलम रेशे (मजबूती देने वाली मृत कोशिकाएं) और जाइलम पैरेन्काइमा (केवल एकमात्र जीवित कोशिका जो भोजन संचित करती है) होते हैं।<br>• <b>एकदिशीय बनाम उभयमुखी प्रवाह:</b> जाइलम में परिवहन हमेशा जड़ से पत्तियों की ओर एकदिशीय होता है (वाष्पोत्सर्जन खिंचाव द्वारा), जबकि फ्लोएम में परिवहन द्वि-दिशीय (स्रोत से गंतव्य) होता है।<br>• <b>जिम्नोस्पर्म अपवाद:</b> एंजियोस्पर्म के विपरीत, जिम्नोस्पर्म के जाइलम में सच्ची वाहिकाएँ नहीं होती हैं; उनमें जल संवहन केवल वाहिनिकाओं (tracheids) द्वारा होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>जाइलम</b> (जल और खनिजों का ऊपर की ओर परिवहन, मृत घटक जैसे वाहिकाएँ और वाहिनिकाएँ प्रमुख) बनाम <b>फ्लोएम</b> (पत्तियों द्वारा बनाए गए भोजन का परिवहन, जीवित घटक जैसे छलनी नलिकाएं प्रमुख)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: जाइलम में जीवित और मृत कोशिकाओं का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि जाइलम ऊतक की सभी कोशिकाएं मृत होती हैं क्योंकि वे पानी का परिवहन करती हैं।<br><b>सत्य:</b> हालांकि वाहिनिकाएँ, वाहिकाएँ और रेशे परिपक्वता पर मृत होते हैं, लेकिन <b>जाइलम पैरेन्काइमा</b> जीवित कोशिकाएँ होती हैं जो भोजन और वसा का संचयन करती हैं।<br><b>ट्रैप 2: जिम्नोस्पर्म में वाहिकाओं की उपस्थिति</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्रों को लगता है कि सभी संवहन पौधों में पानी ले जाने वाली नलिकाएँ एक जैसी होती हैं।<br><b>सत्य:</b> जिम्नोस्पर्म (जैसे चीड़ या साइकस) के जाइलम में सच्ची वाहिकाएँ (Vessels) या जाइलम फाइबर्स नहीं होते; वे जल परिवहन के लिए पूरी तरह वाहिनिकाओं पर निर्भर रहते हैं।"
-    },
-    "didYouKnow": {
-      "en": "The oldest living trees on Earth, such as the bristlecone pines that have lived for over 4,800 years, transport hundreds of gallons of water through their ancient xylem networks without a single traditional leaf-bearing branch remaining alive on large portions of their trunk!",
-      "hi": "पृथ्वी पर सबसे लंबे समय तक जीवित रहने वाले पेड़, जैसे कि 4,800 वर्षों से अधिक पुराने ब्रिसलकोन पाइन, अपने पुराने जाइलम नेटवर्क के माध्यम से सैकड़ों गैलन पानी का परिवहन करते हैं, जबकि उनके तने के बड़े हिस्सों पर एक भी पारंपरिक पत्ती वाली शाखा जीवित नहीं रहती है!"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
-    "id": "bpsc_aso_80",
-    "subject": "Science",
-    "topic": "Zoology",
-    "exams": [
-      "BPSC",
-      "BPSC ASO",
-      "RRB NTPC"
-    ],
-    "stage": "Prelims",
-    "difficulty": "Easy",
-    "year": "2025",
-    "shift": "Set-A",
-    "q": {
-      "en": "Nymph is the young stage of which insect?",
-      "hi": "निम्फ किस कीट की युवा अवस्था है?"
-    },
-    "options": {
-      "en": [
-        "Butterfly",
-        "Cockroach",
-        "Beetle",
-        "Housefly"
-      ],
-      "hi": [
-        "तितली",
-        "तिलचट्टा",
-        "भृंग",
-        "घरेलू मक्खी"
-      ]
-    },
-    "correct": 1,
-    "explanation": {
-      "en": "Nymph is the immature form of a cockroach.",
-      "hi": "निम्फ तिलचट्टे की युवा अवस्था है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "• <b>Concept (Incomplete / Paurometabolous Metamorphosis):</b> A nymph is the juvenile, sexually immature stage in insects that undergo incomplete (gradual) metamorphosis—consisting of three stages: Egg → Nymph → Adult, with no pupal stage.<br>• <b>Mechanism / Key Facts:</b> In the cockroach (<i>Periplaneta americana</i>), the newly hatched nymph resembles a miniature wingless adult with compound eyes and chewing mouthparts, and grows through approximately 13 moults (ecdysis) regulated by ecdysone hormone before developing functional wings.<br>• <b>Exam Application:</b> Whenever an insect undergoes 3-stage development without a caterpillar/maggot or pupa—such as cockroaches, grasshoppers, locusts, or bedbugs—its young stage is specifically termed a nymph.",
-      "hi": "• <b>अवधारणा (अपूर्ण / पॉरोमेटाबोलस कायांतरण):</b> निम्फ उन कीटों की अपरिपक्व युवा अवस्था है जिनमें अपूर्ण (क्रमिक) कायांतरण होता है—इसमें केवल तीन चरण (अंडा → निम्फ → वयस्क) होते हैं और प्यूपा (कोया) अवस्था अनुपस्थित होती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> तिलचट्टे (<i>Periplaneta americana</i>) में अंडे से निकला निम्फ देखने में छोटे पंखहीन वयस्क जैसा होता है; यह एकडाइसोन हार्मोन से नियंत्रित लगभग 13 निर्मोक (Moulting) से गुजरकर पूर्ण पंख वाला वयस्क बनता है।<br>• <b>परीक्षा अनुप्रयोग:</b> तिलचट्टा, टिड्डा, खटमल और दीमक जैसे 3-चरणीय विकास वाले कीटों की युवा अवस्था को ही निम्फ कहा जाता है, न कि तितली या मक्खी जैसे 4-चरणीय कीटों को।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Butterfly):</b> Undergoes complete (holometabolous) metamorphosis (Egg → Larva → Pupa → Adult); its feeding larval stage is called a <b>Caterpillar</b> and its resting pupal stage is a <b>Chrysalis</b>.<br>• <b>Option C (Beetle):</b> Undergoes complete 4-stage metamorphosis; its soft, C-shaped soil-dwelling larval stage is specifically known as a <b>Grub</b> (PYQ example: White grub pest).<br>• <b>Option D (Housefly):</b> Undergoes complete metamorphosis (<i>Musca domestica</i>); its legless, worm-like larval stage found in decaying organic matter is called a <b>Maggot</b>.",
-      "hi": "• <b>विकल्प A (तितली):</b> इसमें पूर्ण (होलोमेटाबोलस) कायांतरण (अंडा → लार्वा → प्यूपा → वयस्क) होता है; इसके लार्वा को <b>कैटरपिलर (इल्ली)</b> और प्यूपा को <b>क्राइसैलिस</b> कहते हैं।<br>• <b>विकल्प C (भृंग / बीटल):</b> इसमें भी पूर्ण 4-चरणीय कायांतरण होता है; इसके C-आकार के लार्वा को <b>ग्रब (Grub)</b> कहा जाता है (PYQ उदाहरण: फसल हानिकारक व्हाइट ग्रब)।<br>• <b>विकल्प D (घरेलू मक्खी):</b> इसमें पूर्ण कायांतरण होता है; सड़े-गले कार्बनिक पदार्थों में पाए जाने वाले इसके पैर-रहित लार्वा को <b>मैगट (Maggot)</b> कहा जाता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Three Types of Insect Development:</b> (1) <b>Ametabolous</b> (No metamorphosis: Egg → Young → Adult; e.g., Silverfish <i>Lepisma</i>), (2) <b>Hemimetabolous / Paurometabolous</b> (Incomplete: Egg → Nymph → Adult; e.g., Cockroach, Grasshopper, Locust, Termite), and (3) <b>Holometabolous</b> (Complete: Egg → Larva → Pupa → Adult; e.g., Butterfly, Moth, Housefly, Mosquito, Beetle, Honeybee).<br>• <b>Hormonal Control of Moulting:</b> In insects, <b>Ecdysone</b> (from prothoracic glands) triggers moulting, while <b>Juvenile Hormone</b> (from corpora allata) keeps the insect in the nymphal/larval state; its drop permits final adult transformation.<br>• <b>Aquatic Nymphs (Naiads):</b> Insects with terrestrial adults but aquatic juveniles—such as Dragonflies, Damselflies, and Mayflies—have an aquatic nymph with tracheal gills called a <b>Naiad</b>.<br><b>Confusion Killer:</b><br>• <b>Nymph</b> (resembles adult, no pupa stage, develops wing pads gradually; e.g., Cockroach, Grasshopper) vs <b>Larva</b> (completely different body form from adult, always followed by a dormant Pupa stage; e.g., Caterpillar of Butterfly, Maggot of Housefly, Wriggler of Mosquito).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Wing Pads in Penultimate Cockroach Nymph</b> [BPSC / NEET / NDA]<br><b>Myth:</b> Students believe cockroach nymphs either have full wings early on or have zero wing structures until the final adult stage.<br><b>Reality:</b> Per NCERT biology, the <b>next-to-last (penultimate) nymphal stage</b> of a cockroach develops <b>wing pads</b>, whereas full functional wings appear <b>only in the adult cockroach</b> after the ~13th moult.<br><b>Trap 2: Insect Larva Name Matching Trap</b> [SSC / RRB / BPSC]<br><b>Myth:</b> Aspirants assume all winged insects start as larvae or confuse maggot, grub, and wriggler.<br><b>Reality:</b> Only holometabolous insects have larvae—<b>Caterpillar</b> (Butterfly/Silkworm), <b>Maggot</b> (Housefly), <b>Grub</b> (Beetle/Honeybee), and <b>Wriggler</b> (Mosquito larva; pupa is <b>Tumbler</b>)—while Cockroach and Grasshopper skip larva and pupa altogether.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कीटों में विकास के तीन प्रकार:</b> (1) <b>अकायांतरण (Ametabolous):</b> अंडा → शिशु → वयस्क (जैसे सिल्वरफिश <i>Lepisma</i>), (2) <b>अपूर्ण कायांतरण:</b> अंडा → निम्फ → वयस्क (जैसे तिलचट्टा, टिड्डा, दीमक), तथा (3) <b>पूर्ण कायांतरण:</b> अंडा → लार्वा → प्यूपा → वयस्क (जैसे तितली, मक्खी, मच्छर, भृंग, मधुमक्खी)।<br>• <b>हार्मोनल नियंत्रण:</b> कीटों में प्रोथोरेसिक ग्रंथि से स्रावित <b>एकडाइसोन</b> हार्मोन निर्मोक (Moulting) कराता है, जबकि कॉर्पोरा एलाटा का <b>जुवेनाइल हार्मोन</b> लार्वा/निम्फ अवस्था को बनाए रखता है।<br>• <b>जलीय निम्फ (Naiad):</b> ड्रैगनफ्लाई और मेफ्लाई जैसे कीटों के जलीय निम्फ में श्वसन के लिए गिल्स होते हैं और इन्हें <b>नायड (Naiad)</b> कहते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>निम्फ</b> (वयस्क जैसा दिखता है, प्यूपा अवस्था नहीं होती, धीरे-धीरे पंख विकसित होते हैं; जैसे तिलचट्टा, टिड्डा) बनाम <b>लार्वा</b> (वयस्क से बिल्कुल भिन्न शरीर, जिसके बाद प्यूपा अवस्था अनिवार्य है; जैसे तितली का कैटरपिलर, मक्खी का मैगट, मच्छर का रिग्लर)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: तिलचट्टे के निम्फ में पंख-कलिका (Wing Pads)</b> [BPSC / NDA]<br><b>भ्रम:</b> छात्र मानते हैं कि तिलचट्टे के निम्फ में या तो शुरू से पंख होते हैं या वयस्क बनने तक पंख का कोई अंश नहीं होता।<br><b>सत्य:</b> NCERT के अनुसार तिलचट्टे की <b>अंतिम से ठीक पहले वाली निम्फ अवस्था</b> में <b>पंख-कलिका (Wing pads)</b> आ जाती हैं, जबकि पूर्ण क्रियाशील पंख केवल ~13वें निर्मोक के बाद <b>वयस्क में</b> ही बनते हैं।<br><b>ट्रैप 2: कीट लार्वा के विशेष नामों का मिलान</b> [SSC / RRB / BPSC]<br><b>भ्रम:</b> छात्र सभी पंख वाले कीटों में लार्वा मान लेते हैं या मैगट, ग्रब और रिग्लर में उलझ जाते हैं।<br><b>सत्य:</b> <b>कैटरपिलर</b> (तितली/रेशम कीट), <b>मैगट</b> (मक्खी), <b>ग्रब</b> (भृंग/मधुमक्खी) और <b>रिग्लर</b> (मच्छर लार्वा; प्यूपा = <b>टम्बलर</b>) पूर्ण कायांतरण वाले लार्वा हैं, जबकि तिलचट्टा व टिड्डा में लार्वा व प्यूपा दोनों नहीं होते।"
-    },
-    "didYouKnow": {
-      "en": "Unlike humans whose skeleton grows internally, a cockroach's tough chitinous exoskeleton cannot stretch—so a nymph must literally split open and crawl out of its old skin about 13 times just to grow bigger. Even more astonishing, the central nervous system of a cockroach is spread across segmental ganglia along its ventral nerve cord, which is why a decapitated cockroach can survive for days before starving!",
-      "hi": "मनुष्यों के आंतरिक कंकाल के विपरीत, तिलचट्टे का कठोर काइटिनयुक्त बाह्य कंकाल बढ़ नहीं सकता—इसलिए एक निम्फ को आकार बढ़ाने के लिए अपनी पुरानी त्वचा को फाड़कर लगभग 13 बार बाहर निकलना (निर्मोक) पड़ता है। इसके अलावा तिलचट्टे का तंत्रिका तंत्र पूरे शरीर की अधर तंत्रिका रज्जु (Ventral nerve cord) में फैला होता है, जिस कारण सिर कटने के बाद भी यह कई दिनों तक जीवित रह सकता है।"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
     "id": "bpsc_aso_92",
     "subject": "Science",
-    "topic": "Atomic Theory",
+    "topic": "Matter, States & Atomic Structure",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -243,7 +591,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_aso_107",
     "subject": "Science",
-    "topic": "Polymers",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -303,7 +651,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_aso_128",
     "subject": "Science",
-    "topic": "Organic Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -363,7 +711,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_aso_144",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -421,117 +769,9 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "subSubject": "Chemistry"
   },
   {
-    "id": "bpsc_aedo_p2_2026_6",
-    "subject": "Science",
-    "topic": "Plant Anatomy (Phloem)",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-II",
-      "date": "17 Apr 2026",
-      "shift": "Series P"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-II",
-    "difficulty": "Moderate",
-    "year": "2026",
-    "shift": "Series P",
-    "q": {
-      "en": "Assertion (A): Sieve tube elements in phloem are living cells but lack nuclei at maturity.\nReason (R): Companion cells control the metabolic activities of sieve tube elements through occluding junctions, ensuring the continuous pressure gradient necessary for phloem loading and unloading of sugars.",
-      "hi": "अभिकथन (A): फ्लोएम में चालनी नलिका तत्व जीवित कोशिकाएँ होती हैं, लेकिन परिपक्व होने पर इनमें केन्द्रक नहीं होते।\nकारण (R): सहचर कोशिकाएँ, अवरोधी संधियों (occluding junctions) के माध्यम से चालनी नलिका तत्वों की उपापचयी गतिविधियों को नियंत्रित करती हैं, जिससे फ्लोएम में शर्करा के लदान और उतराई के लिए निरंतर दाब प्रवणता सुनिश्चित होती है।"
-    },
-    "options": {
-      "en": [
-        "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
-        "(A) is correct but (R) is not correct",
-        "Both (A) and (R) are not correct",
-        "None of the above"
-      ],
-      "hi": [
-        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
-        "(A) सही है लेकिन (R) सही नहीं है",
-        "(A) और (R) दोनों सही नहीं हैं",
-        "उपरोक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Assertion (A) is factually correct because mature sieve tube elements retain a plasma membrane and cytoplasm (making them living) but lose their nucleus, Golgi apparatus, and ribosomes during maturation to reduce resistance to sap flow. Reason (R) is incorrect because companion cells regulate sieve tube elements through cytoplasmic channels called <b>plasmodesmata</b>, not occluding (tight) junctions.<br>• <b>Mechanism / Key Facts:</b> Occluding junctions (tight junctions) are specialized cell junction complexes found exclusively in animal epithelial tissues to seal intercellular spaces and prevent solute leakage across membranes. Plant cell walls do not feature occluding junctions; instead, plants rely on plasmodesmata (microscopic channels traversing cell walls) for symplastic transport and metabolic coordination between companion cells and sieve tube members.<br>• <b>Exam Application:</b> In BPSC and State PCS biology questions, examiners frequently swap plant intercellular transport structures (plasmodesmata) with animal intercellular junctions (occluding junctions, desmosomes, or gap junctions) to create deceptive assertion-reason traps.",
-      "hi": "• <b>अवधारणा:</b> अभिकथन (A) पूर्णतः सही है क्योंकि परिपक्व चालनी नलिका तत्व (sieve tube elements) में जीवद्रव्य और प्लाज्मा झिल्ली बनी रहती है (जिससे ये जीवित कोशिकाएँ हैं), लेकिन परिपक्वता पर केन्द्रक नष्ट हो जाता है ताकि शर्करा प्रवाह में बाधा न आए। कारण (R) असत्य है क्योंकि सहचर कोशिकाएँ (companion cells) चालनी तत्वों की उपापचयी क्रियाओं को <b>प्लास्मोडेस्माता</b> (जीवद्रव्य तंतु) के माध्यम से नियंत्रित करती हैं, न कि अवरोधी संधियों (occluding junctions) द्वारा।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अवरोधी संधियाँ (Tight/Occluding junctions) केवल प्राणी उपकला ऊतकों (animal epithelial tissues) में पाई जाती हैं जो कोशिकाओं के बीच रिसाव को रोकती हैं। पादप कोशिकाओं में कोशिका भित्ति होने के कारण अवरोधी संधियाँ नहीं होतीं; इसके बजाय पौधे <b>प्लास्मोडेस्माता</b> का उपयोग करके सहचर कोशिकाओं से चालनी नलिका में पोषक तत्वों का आदान-प्रदान और दाब प्रवणता नियंत्रित करते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS में पादप ऊतक विज्ञान के प्रश्नों में, आयोग अक्सर पादप संरचनाओं (प्लास्मोडेस्माता) को जंतु संधियों (अवरोधी संधियाँ/गैप जंक्शन) से बदलकर भ्रम पैदा करता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Both (A) and (R) are correct and (R) is correct explanation):</b> Incorrect because Reason (R) wrongly asserts that plant cells use occluding (tight) junctions, which are animal tissue structures, whereas plant transport relies on plasmodesmata.<br>• <b>Option C (Both (A) and (R) are not correct):</b> Incorrect because Assertion (A) is completely true—sieve tube elements are indeed living enucleated cells at maturity supported by nucleated companion cells.<br>• <b>Option D (None of the above):</b> Incorrect because Option B correctly identifies that Assertion (A) is true while Reason (R) is false.",
-      "hi": "• <b>विकल्प A ((A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है):</b> गलत है क्योंकि कारण (R) यह गलत दावा करता है कि पादप कोशिकाएँ अवरोधी संधियों (occluding junctions) का उपयोग करती हैं, जबकि यह प्राणी ऊतक की संरचना है और पौधे प्लास्मोडेस्माता का उपयोग करते हैं।<br>• <b>विकल्प C ((A) और (R) दोनों सही नहीं हैं):</b> गलत है क्योंकि अभिकथन (A) पूरी तरह से सत्य है—चालनी नलिका तत्व वास्तव में परिपक्व होने पर केन्द्रकरहित लेकिन जीवित कोशिकाएँ होती हैं।<br>• <b>विकल्प D (उपरोक्त में से कोई नहीं):</b> गलत है क्योंकि विकल्प B सही ढंग से पहचान करता है कि अभिकथन (A) सत्य है और कारण (R) असत्य है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Enucleated Living Cells in Biology:</b> Sieve tube elements in plants and mature Red Blood Cells (RBCs/Erythrocytes) in mammals are classic examples of living cells that lack a nucleus at maturity.<br>• <b>Gymnosperm vs Angiosperm Phloem:</b> Angiosperms have sieve tubes and companion cells (derived from the same mother cell); Gymnosperms lack sieve tubes and companion cells, possessing <b>sieve cells</b> and <b>albuminous cells</b> instead.<br>• <b>Pressure Flow Hypothesis (Münch):</b> Sugar is actively loaded into sieve tubes at the source (leaves), lowering water potential and drawing water in by osmosis to build high turgor pressure that drives mass flow toward sinks (roots/fruits).<br><b>Confusion Killer:</b><br>• <b>Plasmodesmata (Plants) vs Gap Junctions (Animals) vs Tight/Occluding Junctions (Animals):</b> Plasmodesmata cross cell walls for plant symplastic communication; Gap junctions allow direct ionic/metabolic transfer between animal cells; Tight/Occluding junctions seal animal epithelial layers against fluid leakage.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sieve Tube Elements are Dead vs Living</b> [BPSC / CDS]<br><b>Myth:</b> Students assume that because sieve tubes lack nuclei, they are dead cells like xylem vessels and tracheids.<br><b>Reality:</b> Sieve tube elements are <b>LIVING</b> cells (retaining cytoplasm and plasma membrane); only xylem tracheids, vessels, xylem fibres, and phloem fibres (sclerenchyma) are dead at maturity.<br><b>Trap 2: Gymnosperm Phloem Composition Trap</b> [BPSC / State PCS]<br><b>Myth:</b> Gymnosperms have the exact same phloem components as angiosperms.<br><b>Reality:</b> Gymnosperms <b>lack</b> sieve tubes and companion cells; they contain sieve cells and albuminous cells (Strasburger cells) instead.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>केन्द्रकरहित जीवित कोशिकाएँ:</b> पादपों में चालनी नलिका तत्व (sieve tube elements) और स्तनधारियों में परिपक्व लाल रक्त कोशिकाएँ (RBCs) ऐसी जीवित कोशिकाएँ हैं जिनमें परिपक्वता पर केन्द्रक नहीं होता।<br>• <b>जिम्नोस्पर्म बनाम एंजियोस्पर्म फ्लोएम:</b> आवृतबीजी (Angiosperms) में चालनी नलिकाएँ और सहचर कोशिकाएँ होती हैं; अनावृतबीजी (Gymnosperms) में इनका अभाव होता है, और उनकी जगह <b>चालनी कोशिकाएँ (sieve cells)</b> और <b>एल्ब्यूमिनस कोशिकाएँ</b> होती हैं।<br>• <b>दाब प्रवाह परिकल्पना (Münch Hypothesis):</b> शर्करा को पत्तियों (स्रोत) पर फ्लोएम में सक्रिय रूप से लोड किया जाता है, जिससे परासरण द्वारा जल अंदर आता है और उच्च स्फीति दाब बनता है जो भोजन को जड़ों/फलों (सिंक) की ओर धकेलता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्लास्मोडेस्माता (पादप) बनाम गैप जंक्शन (प्राणी) बनाम अवरोधी संधियाँ (प्राणी):</b> प्लास्मोडेस्माता पादप कोशिका भित्ति के पार संवाद बनाते हैं; गैप जंक्शन प्राणी कोशिकाओं में आयनिक हस्तांतरण की अनुमति देते हैं; अवरोधी संधियाँ (Tight junctions) प्राणी उपकला में रिसाव रोकती हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: चालनी नलिका जीवित है या मृत?</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि केन्द्रक न होने के कारण चालनी नलिकाएँ ज़ाइलम वाहिकाओं की तरह मृत कोशिकाएँ हैं।<br><b>सत्य:</b> चालनी नलिकाएँ <b>जीवित</b> कोशिकाएँ हैं (इनमें जीवद्रव्य और झिल्ली होती है); केवल ज़ाइलम वाहिकाएँ, वाहिनीकी, ज़ाइलम रेशे और फ्लोएम रेशे परिपक्वता पर मृत होते हैं।<br><b>ट्रैप 2: जिम्नोस्पर्म फ्लोएम संरचना का भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> जिम्नोस्पर्म में एंजियोस्पर्म की तरह ही चालनी नलिकाएँ और सहचर कोशिकाएँ होती हैं।<br><b>सत्य:</b> जिम्नोस्पर्म में चालनी नलिकाओं और सहचर कोशिकाओं का <b>अभाव</b> होता है; उनके स्थान पर चालनी कोशिकाएँ और एल्ब्यूमिनस कोशिकाएँ पाई जाती हैं।"
-    },
-    "didYouKnow": {
-      "en": "Sieve tube elements possess specialized callose carbohydrate polymers that rapidly plug damaged sieve plates during injury, acting like a cellular biological band-aid to prevent precious phloem sap leakage.",
-      "hi": "चालनी नलिका तत्वों में 'कैलोस' (Callose) नामक विशेष कार्बोहाइड्रेट बहुलक पाया जाता है, जो पौधे के घायल होने पर चालनी पट्टिकाओं के छिद्रों को तुरंत सील कर देता है ताकि फ्लोएम रस का रिसाव रोका जा सके।"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
-    "id": "bpsc_aedo_p2_2026_58",
-    "subject": "Science",
-    "topic": "Agriculture & Fertilizers (Urea Gold)",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-II",
-      "date": "17 Apr 2026",
-      "shift": "Series P"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-II",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Series P",
-    "q": {
-      "en": "Assertion (A): Recently introduced 'Urea Gold' combines urea with sulphur, minimizing wastage and enhancing plant nutrient uptake.\nReason (R): Many soils in India are deficient in organic carbon, macronutrients and essential micronutrients.",
-      "hi": "अभिकथन (A): हाल ही में प्रस्तुत 'यूरिया गोल्ड' यूरिया को सल्फर के साथ मिश्रित करता है, जिससे बर्बादी कम होती है और पौधों द्वारा पोषक तत्वों का अवशोषण बढ़ता है।\nकारण (R): भारत में कई प्रकार की मिट्टी में जैविक कार्बन, प्रमुख पोषक तत्व और आवश्यक सूक्ष्म पोषक तत्व (जैसे बोरॉन, आयरन और सल्फर) की कमी है।"
-    },
-    "options": {
-      "en": [
-        "(R) is correct but (A) is not correct",
-        "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
-        "(A) is correct but (R) is not correct",
-        "Both (A) and (R) are correct and (R) is the correct explanation of (A)"
-      ],
-      "hi": [
-        "(R) सही है लेकिन (A) सही नहीं है",
-        "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
-        "(A) सही है लेकिन (R) सही नहीं है",
-        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Concept (Urea Gold):</b> 'Urea Gold' is a specialized, sulphur-coated urea fertilizer introduced to address multiple nutrient deficiencies in Indian soils while drastically improving nitrogen-use efficiency and plant uptake.<br>• <b>Mechanism / Key Facts:</b> When standard urea is applied, nitrogen is released rapidly, leading to heavy losses via leaching and volatilization. Coating urea with sulphur (Sulphur-Coated Urea) ensures a slow, controlled release of nitrogen, while simultaneously supplying essential sulphur directly to the crop.<br>• <b>Exam Application:</b> Both assertion (A) and reason (R) are factually accurate, and (R) provides the exact structural justification (soil nutrient depletion) that necessitated the introduction of Urea Gold by the government.",
-      "hi": "• <b>अवधारणा (यूरिया गोल्ड):</b> 'यूरिया गोल्ड' एक विशेष सल्फर-लेपित यूरिया उर्वरक है जिसे भारतीय मिट्टी की कई पोषक तत्वों की कमी को दूर करने के साथ-साथ नाइट्रोजन उपयोग दक्षता और पौधों द्वारा अवशोषण को बढ़ाने के लिए लॉन्च किया गया है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सामान्य यूरिया डालने पर नाइट्रोजन बहुत तेजी से निकलती है, जिससे लीचिंग और वाष्पीकरण द्वारा भारी बर्बादी होती है। यूरिया को सल्फर से लेपित (Sulphur-Coated Urea) करने से नाइट्रोजन का धीमा और नियंत्रित विमोचन होता है, और साथ ही पौधों को आवश्यक सल्फर भी मिलता है।<br>• <b>परीक्षा अनुप्रयोग:</b> अभिकथन (A) और कारण (R) दोनों तथ्यात्मक रूप से सही हैं, और कारण (R) उस वास्तविक मिट्टी की पोषक तत्वों की कमी (आधार) को स्पष्ट करता है जिसके कारण सरकार को यूरिया गोल्ड पेश करना पड़ा।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A ((R) is correct but (A) is not correct):</b> Incorrect because Assertion (A) is entirely true; Urea Gold indeed combines urea with sulphur to reduce wastage and improve nutrient uptake.<br>• <b>Option B (Both correct but (R) is not the correct explanation):</b> Incorrect because soil deficiency in nutrients (R) is the direct root cause and scientific justification for why Sulphur-Coated Urea (A) was formulated and deployed.<br>• <b>Option C ((A) is correct but (R) is not correct):</b> Incorrect because Indian soils are indeed widely deficient in organic carbon, macronutrients, and secondary/micronutrients like sulphur, zinc, and boron, making (R) fully correct.",
-      "hi": "• <b>विकल्प A ((R) सही है लेकिन (A) सही नहीं है):</b> यह गलत है क्योंकि अभिकथन (A) पूरी तरह सत्य है; यूरिया गोल्ड वास्तव में बर्बादी रोकने और अवशोषण बढ़ाने के लिए यूरिया को सल्फर के साथ मिलाता है।<br>• <b>विकल्प B (दोनों सही हैं लेकिन (R) सही व्याख्या नहीं है):</b> यह गलत है क्योंकि मिट्टी में पोषक तत्वों की कमी (R) ही वह मुख्य कारण है जिसके चलते सल्फर-लेपित यूरिया (A) को विकसित और उपयोग किया गया।<br>• <b>विकल्प C ((A) सही है लेकिन (R) सही नहीं है):</b> यह गलत है क्योंकि भारतीय मिट्टी में जैविक कार्बन, प्रमुख पोषक तत्व और सल्फर जैसे सूक्ष्म/द्वितीयक पोषक तत्वों की व्यापक कमी पाई जाती है, इसलिए (R) भी पूरी तरह सत्य है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Sulphur Coated Urea (SCU):</b> It acts as a slow-release fertilizer. The sulphur coating dissolves gradually over weeks, preventing the sudden flushing of nitrogen into groundwater and reducing ammonia gas volatilization.<br>• <b>Indian Soil Profile:</b> Over 40-50% of Indian agricultural soils tested under the Soil Health Card scheme exhibit deficiencies in available Sulphur (S), in addition to widespread Zinc (Zn) and organic carbon deficits.<br>• <b>Crop Specific Benefits:</b> Sulphur-coated urea is particularly beneficial for oilseeds (mustard, groundnut, soybean) and pulses which have a high physiological demand for sulphur to synthesize essential amino acids.<br><b>Confusion Killer:</b><br>• <b>Neem-Coated Urea</b> (coated with neem oil to slow down nitrification via urease inhibition and curb black-market diversion for industrial chemical use) vs <b>Urea Gold / Sulphur-Coated Urea</b> (coated with sulphur to deliver both slow-release nitrogen and correct widespread sulphur deficiency in Indian soils).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sulphur as a Pesticide vs Plant Nutrient</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants assume sulphur is merely a soil conditioner or minor pesticide without recognizing it as a primary macronutrient / secondary nutrient critical for protein and oil synthesis in crops.<br><b>Reality:</b> Sulphur is classified alongside nitrogen, phosphorus, and potassium as an essential yield-limiting nutrient for oilseed and pulse cultivation in sulphur-deficient regions.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सल्फर-लेपित यूरिया (SCU):</b> यह एक धीमी गति से पोषक तत्व छोड़ने वाला उर्वरक है। सल्फर की परत हफ़्तों में धीरे-धीरे घुलती है, जिससे भूजल में नाइट्रोजन के बहने (Leaching) और अमोनिया गैस बनने (Volatilization) से बर्बादी रुकती है।<br>• <b>भारतीय मृदा प्रोफाइल:</b> सॉइल हेल्थ कार्ड योजना के तहत परीक्षण की गई 40-50% से अधिक भारतीय कृषि मिट्टियों में उपलब्ध सल्फर (S) के साथ-साथ जस्ता (Zn) और जैविक कार्बन की भारी कमी पाई गई है।<br>• <b>फसलों के लिए लाभ:</b> सल्फर-लेपित यूरिया विशेष रूप से तिलहनी फसलों (सरसों, मूंगफली, सोयाबीन) और दालों के लिए अत्यधिक उपयोगी है जिन्हें आवश्यक अमीनो एसिड बनाने के लिए सल्फर की अधिक आवश्यकता होती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नीम-लेपित यूरिया</b> (नाइट्रीकरण की गति धीमी करने और औद्योगिक उपयोग के लिए यूरिया की कालाबाजारी रोकने हेतु नीम के तेल की परत) बनाम <b>यूरिया गोल्ड / सल्फर-लेपित यूरिया</b> (धीमी गति से नाइट्रोजन देने और भारतीय मिट्टी में सल्फर की कमी दूर करने हेतु सल्फर की परत)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सल्फर को केवल कीटनाशक मानना बनाम आवश्यक पोषक तत्व</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि सल्फर केवल एक मृदा कंडीशनर या कीटनाशक है, जबकि वे इसे प्रोटीन और तेल संश्लेषण के लिए जरूरी एक प्रमुख द्वितीयक पोषक तत्व के रूप में नहीं पहचानते।<br><b>सत्य:</b> सल्फर को नाइट्रोजन, फॉस्फोरस और पोटेशियम के साथ-साथ तिलहन और दलहन उत्पादन के लिए एक अनिवार्य सीमाकारी (Yield-limiting) पोषक तत्व माना गया है।"
-    },
-    "didYouKnow": {
-      "en": "Urea Gold was officially launched by the Prime Minister of India in Rajasthan in July 2023. It represents a revolutionary shift in Indian agricultural input policy—moving away from merely subsidizing high-volume bulk fertilizers toward smart, multi-nutrient coated fertilizers designed to fix regional micronutrient starvation.",
-      "hi": "यूरिया गोल्ड को जुलाई 2023 में राजस्थान में भारत के प्रधानमंत्री द्वारा आधिकारिक तौर पर लॉन्च किया गया था। यह भारतीय कृषि नीति में एक क्रांतिकारी बदलाव का प्रतीक है—जिसमें केवल अधिक मात्रा वाले उर्वरकों पर सब्सिडी देने के बजाय क्षेत्रीय सूक्ष्म पोषक तत्वों की कमी को दूर करने के लिए स्मार्ट, बहु-पोषक तत्व लेपित उर्वरकों पर ध्यान केंद्रित किया जा रहा है।"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
     "id": "bpsc_aedo_p2_2026_93",
     "subject": "Science",
-    "topic": "Coordination Compounds in Medicine",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -585,7 +825,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_97",
     "subject": "Science",
-    "topic": "Chemical Bonding (Fajan's Rules)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -639,7 +879,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_98",
     "subject": "Science",
-    "topic": "Organic Chemistry (Carboxylic Acids)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -693,7 +933,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "q_1796741744223_24",
     "subject": "Science",
-    "topic": "Chemistry (Acids, Bases & Salts)",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -747,7 +987,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "q_1796741744223_64",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -799,63 +1039,9 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "subSubject": "Chemistry"
   },
   {
-    "id": "q_1796741744223_74",
-    "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-I",
-      "date": "14 Apr 2026",
-      "shift": "Shift-I"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-I",
-    "difficulty": "Moderate",
-    "year": "2026",
-    "shift": "Shift-I",
-    "q": {
-      "en": "The pyrimidine ring structure having two carbonyl (C=O) groups at positions 2 and 4 without a methyl group at position 5 represents which nitrogenous base?",
-      "hi": "2 और 4 स्थान पर दो कार्बोनिल (C=O) समूहों वाली पाइरीमिडीन वलय संरचना (जिसमें 5वें स्थान पर मिथाइल समूह नहीं है) किस नाइट्रोजनी क्षारक की है?"
-    },
-    "options": {
-      "en": [
-        "Adenine",
-        "Uracil",
-        "Thymine",
-        "Cytosine"
-      ],
-      "hi": [
-        "एडेनीन (Adenine)",
-        "यूरेसिल (Uracil)",
-        "थाइमीन (Thymine)",
-        "साइटोसीन (Cytosine)"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Uracil is a pyrimidine nitrogenous base found exclusively in RNA, characterized by a six-membered heterocyclic ring containing two nitrogen atoms at positions 1 and 3.<br>• <b>Mechanism / Key Facts:</b> Chemically, Uracil is 2,4-dioxypyrimidine. It possesses carbonyl (C=O) groups at both the 2nd and 4th positions of the pyrimidine ring and lacks any substituent at the 5th position.<br>• <b>Exam Application:</b> In molecular biology questions, Uracil is distinguished from Thymine by the absence of a methyl (-CH₃) group at the C-5 position. Thymine is essentially 5-methyluracil.",
-      "hi": "• <b>अवधारणा:</b> यूरेसिल एक पाइरीमिडीन नाइट्रोजनी क्षारक है जो विशेष रूप से RNA में पाया जाता है, जिसकी संरचना में 1 और 3 स्थान पर दो नाइट्रोजन परमाणुओं वाली छह-सदस्यीय हेट्रोसायक्लिक वलय होती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> रासायनिक रूप से, यूरेसिल 2,4-डाइऑक्सीपाइरीमिडीन है। इसमें पाइरीमिडीन वलय के दूसरे और चौथे स्थान पर कार्बोनिल (C=O) समूह होते हैं और 5वें स्थान पर कोई प्रतिस्थापी (substituent) नहीं होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> आणविक जीव विज्ञान के प्रश्नों में, यूरेसिल को थाइमीन से C-5 स्थिति पर मिथाइल (-CH₃) समूह की अनुपस्थिति द्वारा पहचाना जाता है। थाइमीन वास्तव में 5-मिथाइल यूरेसिल है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Adenine):</b> This is a purine base (double-ring structure), not a pyrimidine. It contains an amino group (-NH₂) at the 6th position and no carbonyl groups.<br>• <b>Option C (Thymine):</b> This is 5-methyluracil. It has the same 2,4-dioxypyrimidine structure as Uracil but contains a methyl (-CH₃) group at the 5th position.<br>• <b>Option D (Cytosine):</b> This is a pyrimidine base that has an amino group (-NH₂) at the 4th position and a carbonyl group at the 2nd position, not two carbonyl groups.",
-      "hi": "• <b>विकल्प A (एडेनीन):</b> यह एक प्यूरीन क्षारक (दोहरी वलय संरचना) है, पाइरीमिडीन नहीं। इसमें 6वें स्थान पर एक अमीनो समूह (-NH₂) होता है और कोई कार्बोनिल समूह नहीं होता है।<br>• <b>विकल्प C (थाइमीन):</b> यह 5-मिथाइल यूरेसिल है। इसकी संरचना यूरेसिल जैसी ही (2,4-डाइऑक्सीपाइरीमिडीन) होती है, लेकिन इसमें 5वें स्थान पर एक मिथाइल (-CH₃) समूह जुड़ा होता है।<br>• <b>विकल्प D (साइटोसीन):</b> यह एक पाइरीमिडीन क्षारक है जिसमें 4थे स्थान पर एक अमीनो समूह (-NH₂) और दूसरे स्थान पर एक कार्बोनिल समूह होता है, न कि दो कार्बोनिल समूह।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Pyrimidine vs Purine:</b> Pyrimidines (Cytosine, Thymine, Uracil) are single-ring structures, while Purines (Adenine, Guanine) are double-ring structures.<br>• <b>RNA vs DNA Bases:</b> RNA contains Uracil instead of Thymine. DNA contains Thymine instead of Uracil.<br>• <b>Structural Logic:</b> Cytosine has an amino group at C-4; Uracil has a carbonyl at C-4; Thymine has a carbonyl at C-4 and a methyl at C-5.<br><b>Confusion Killer:</b><br>• <b>Uracil vs Thymine:</b> Both are 2,4-dioxypyrimidines. The only difference is the 5-methyl group present in Thymine. This methyl group makes DNA more stable than RNA, as it protects the genetic code from mutations.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Uracil in DNA' Myth</b> [BPSC / CDS]<br><b>Myth:</b> Students often think Uracil is completely absent in DNA.<br><b>Reality:</b> While not a standard base, Uracil can appear in DNA as a result of the spontaneous deamination of Cytosine, which the cell's repair machinery must constantly fix.<br><b>Trap 2: Carbonyl Position Confusion</b> [SSC / RRB]<br><b>Myth:</b> Confusing the positions of functional groups in pyrimidines.<br><b>Reality:</b> Always remember the numbering starts from the nitrogen at the bottom and proceeds clockwise; positions 2 and 4 are the standard sites for carbonyls in Uracil.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पाइरीमिडीन बनाम प्यूरीन:</b> पाइरीमिडीन (साइटोसीन, थाइमीन, यूरेसिल) एकल-वलय संरचनाएं हैं, जबकि प्यूरीन (एडेनीन, ग्वानिन) दोहरी-वलय संरचनाएं हैं।<br>• <b>RNA बनाम DNA क्षारक:</b> RNA में थाइमीन के स्थान पर यूरेसिल होता है। DNA में यूरेसिल के स्थान पर थाइमीन होता है।<br>• <b>संरचनात्मक तर्क:</b> साइटोसीन में C-4 पर अमीनो समूह होता है; यूरेसिल में C-4 पर कार्बोनिल होता है; थाइमीन में C-4 पर कार्बोनिल और C-5 पर मिथाइल होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>यूरेसिल बनाम थाइमीन:</b> दोनों 2,4-डाइऑक्सीपाइरीमिडीन हैं। एकमात्र अंतर थाइमीन में मौजूद 5-मिथाइल समूह है। यह मिथाइल समूह DNA को RNA की तुलना में अधिक स्थिर बनाता है, क्योंकि यह आनुवंशिक कोड को उत्परिवर्तन (mutations) से बचाता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'DNA में यूरेसिल' का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि DNA में यूरेसिल पूरी तरह अनुपस्थित होता है।<br><b>सत्य:</b> हालांकि यह मानक क्षारक नहीं है, लेकिन साइटोसीन के सहज डीमिनेशन (deamination) के परिणामस्वरूप DNA में यूरेसिल दिखाई दे सकता है, जिसे कोशिका की मरम्मत प्रणाली को लगातार ठीक करना पड़ता है।<br><b>ट्रैप 2: कार्बोनिल स्थिति का भ्रम</b> [SSC / RRB]<br><b>भ्रम:</b> पाइरीमिडीन में कार्यात्मक समूहों की स्थिति को लेकर भ्रमित होना।<br><b>सत्य:</b> हमेशा याद रखें कि अंकन नीचे स्थित नाइट्रोजन से शुरू होता है और घड़ी की दिशा में चलता है; स्थान 2 और 4 यूरेसिल में कार्बोनिल के लिए मानक स्थान हैं।"
-    },
-    "didYouKnow": {
-      "en": "The presence of a methyl group in Thymine (5-methyluracil) is a key evolutionary adaptation that distinguishes DNA from RNA. By using Thymine instead of Uracil, DNA can easily detect and repair the accidental conversion of Cytosine to Uracil, which occurs due to natural chemical degradation.",
-      "hi": "थाइमीन (5-मिथाइल यूरेसिल) में मिथाइल समूह की उपस्थिति एक महत्वपूर्ण विकासवादी अनुकूलन है जो DNA को RNA से अलग करता है। यूरेसिल के बजाय थाइमीन का उपयोग करके, DNA साइटोसीन के यूरेसिल में आकस्मिक रूपांतरण का पता लगा सकता है और उसे ठीक कर सकता है, जो प्राकृतिक रासायनिक क्षरण के कारण होता है।"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
     "id": "q_1796741744223_77",
     "subject": "Science",
-    "topic": "Chemistry (pH Scale)",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -909,7 +1095,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_46",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -967,7 +1153,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_71",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "States of Matter (Gases)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1024,7 +1210,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_72",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Kinetic Theory of Gases",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1081,7 +1267,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_73",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solid State",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1138,7 +1324,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_74",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solid State",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1195,7 +1381,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_75",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solid State (Crystal Systems)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1252,7 +1438,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_76",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solid State (Magnetic Properties)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1309,7 +1495,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_77",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Chemical Kinetics",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1366,7 +1552,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_78",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Chemical Kinetics & Catalysis",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1423,7 +1609,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_79",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Chemical Kinetics",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1480,7 +1666,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_80",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Chemical Kinetics",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1537,7 +1723,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_81",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solutions",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1594,7 +1780,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_82",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solutions (Concentration)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1651,7 +1837,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_83",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solutions (Colligative Properties)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1708,7 +1894,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_84",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Classification of Elements & Oxides",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1765,7 +1951,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_85",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Periodic Properties",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1822,7 +2008,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_86",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Chemical Bonding & Thermodynamics",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1879,7 +2065,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_87",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "s-Block & Hydration Energy",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1936,7 +2122,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_88",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solid State",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -1993,7 +2179,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_89",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Chemical Bonding (Lattice Energy)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2050,7 +2236,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_90",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solutions (Colligative Properties)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2107,7 +2293,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_91",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Solutions (van't Hoff Factor)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2164,7 +2350,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_92",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Organic Chemistry (Isomerism)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2221,7 +2407,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_93",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block Elements (Noble Gases)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2278,7 +2464,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_94",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Coordination Compounds",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2335,7 +2521,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_95",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Coordination Compounds (Double Salts)",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2392,7 +2578,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_96",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Coordination Compounds (Metal Carbonyls)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2449,7 +2635,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_97",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Coordination Compounds (IUPAC Naming)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2506,7 +2692,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_98",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Coordination Compounds (CFT & Colour)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2563,7 +2749,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_99",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Coordination Compounds (Optical Isomerism)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2620,7 +2806,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_100",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Coordination Compounds (Isomerism)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2677,7 +2863,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_101",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Metallurgy (Thermite Process)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2734,7 +2920,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_102",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Metallurgy (Ores)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2791,7 +2977,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_103",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Metallurgy (Self-Reduction)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2848,7 +3034,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_104",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Metallurgy (Blast Furnace)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2905,7 +3091,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_105",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Qualitative Inorganic Analysis",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -2962,7 +3148,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_106",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "s-Block Elements (Alkali Metals)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3019,7 +3205,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_107",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "s-Block Elements (Alkali Metals)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3076,7 +3262,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_108",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "s-Block Elements (Redox Properties)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3133,7 +3319,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_109",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "s-Block Elements (Alkaline Earth Metals)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3190,7 +3376,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_110",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "s-Block Elements (Magnesium)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3247,7 +3433,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_111",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Geochemistry & Rocks",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3304,7 +3490,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_112",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "s-Block Elements (Thermal Decomposition)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3361,7 +3547,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_113",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Metallurgy (Refining of Metals)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3418,7 +3604,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_114",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block Elements (Halogens)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3475,7 +3661,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_115",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block Elements (Acids of Halogens)",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3532,7 +3718,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_116",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Hydrogen & Hydrogen Peroxide",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3589,7 +3775,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_117",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Chemical Bonding (VSEPR Theory)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3646,7 +3832,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_118",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block Elements (Boron & Borax)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3703,7 +3889,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_119",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block Elements (Oxoacids of Phosphorus)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3760,7 +3946,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_120",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Chemical Bonding & Oxoacids",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3817,7 +4003,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_121",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block Elements (Halogens)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3874,7 +4060,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_122",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block Elements (Noble Gases)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3931,7 +4117,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_123",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block Elements (Group 15 Hydrides)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -3988,7 +4174,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_124",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Redox Reactions",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4045,7 +4231,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_125",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Redox & Halogen Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4102,7 +4288,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_126",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "d-Block Elements (Passivity of Iron)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4159,7 +4345,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_127",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Coordination Compounds (Photography)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4216,7 +4402,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_128",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "d-Block Elements (Mercury)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4273,7 +4459,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_129",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Qualitative Inorganic Analysis",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4330,7 +4516,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_130",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "p-Block & d-Block Oxides",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4387,7 +4573,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_131",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Qualitative Inorganic Analysis",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4444,7 +4630,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_132",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Qualitative Inorganic Analysis (Brown Ring Test)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4501,7 +4687,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_133",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Organic Chemistry (Named Reactions)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4558,7 +4744,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_134",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "General Organic Chemistry (Inductive Effect)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4615,7 +4801,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_135",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "General Organic Chemistry (Hyperconjugation)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4672,7 +4858,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_136",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Organic Chemistry (Bond Counting)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4729,7 +4915,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_137",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Organic Chemistry (Geometrical Isomerism)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4786,7 +4972,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_138",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Aromatic Compounds (Directing Effects)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4843,7 +5029,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_139",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Haloalkanes & Nucleophiles",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4900,7 +5086,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_140",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Haloalkanes (SN1 Mechanism)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -4957,7 +5143,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_141",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Haloarenes (Directing Effect)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -5014,7 +5200,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_142",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Alcohols (Physical Properties)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -5071,7 +5257,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_143",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Aromaticity (Hückel's Rule)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -5128,7 +5314,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_144",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Alcohols & Phenols (Acidity)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -5185,7 +5371,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_145",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Aldehydes & Ketones",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -5241,7 +5427,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p30_2_7",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5298,7 +5484,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_147",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Amines (Basicity)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -5355,7 +5541,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_tre3_11_12_chem_2024_148",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Biomolecules (Amino Acids)",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -5409,67 +5595,10 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     }
   },
   {
-    "id": "bpsc_tre3_11_12_chem_2024_149",
-    "subject": "Science",
-    "subSubject": "Chemistry",
-    "topic": "Biomolecules (Vitamins)",
-    "source": {
-      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
-      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
-      "date": "2024",
-      "shift": "Series E"
-    },
-    "exams": [
-      "BPSC TRE 3.0",
-      "BPSC TRE 3.0 (11-12 Chemistry)"
-    ],
-    "stage": "Class 11-12 (PGT)",
-    "difficulty": "Easy",
-    "year": "2024",
-    "shift": "Series E",
-    "q": {
-      "en": "Which of the following vitamins are fat soluble?",
-      "hi": "निम्नलिखित में से कौन-से विटामिन वसा में घुलनशील (Fat soluble) हैं?"
-    },
-    "options": {
-      "en": [
-        "Vitamin A",
-        "Vitamin D",
-        "Vitamin C",
-        "More than one of the above",
-        "None of the above"
-      ],
-      "hi": [
-        "विटामिन A",
-        "विटामिन D",
-        "विटामिन C",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Vitamins are organic micro-nutrients essential for normal physiological functions. They are categorized based on solubility into <b>fat-soluble vitamins</b> (soluble in lipids, stored in the liver and adipose tissues) and <b>water-soluble vitamins</b> (excreted rapidly in urine, requiring daily dietary intake).<br>• <b>Mechanism / Key Facts:</b> Fat-soluble vitamins include <b>Vitamins A, D, E, and K</b> (remembered by the mnemonic <b>KEDA</b>). Chemical names: Vitamin A (Retinol), Vitamin D (Calciferol), Vitamin E (Tocopherol), Vitamin K (Phylloquinone). Both Vitamin A (Option A) and Vitamin D (Option B) are fat-soluble. Vitamin C (Ascorbic acid) and B-complex vitamins are water-soluble.<br>• <b>Exam Application:</b> Since both Vitamin A and Vitamin D are fat-soluble vitamins, Option D ('More than one of the above') is the correct choice.",
-      "hi": "• <b>अवधारणा:</b> विटामिन सूक्ष्म मात्रा में आवश्यक कार्बनिक यौगिक हैं। घुलनशीलता के आधार पर इन्हें दो वर्गों में बांटा गया है: <b>वसा में घुलनशील (Fat-soluble)</b> (जो यकृत और वसा ऊतकों में संचित रहते हैं) और <b>जल में घुलनशील (Water-soluble)</b> (जो मूत्र के साथ उत्सर्जित हो जाते हैं)।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> वसा में घुलनशील विटामिन <b>A, D, E और K</b> (सूत्र: <b>KEDA</b>) हैं। रासायनिक नाम: विटामिन A (रेटिनॉल), विटामिन D (कैल्सीफेरॉल), विटामिन E (टोकोफेरॉल), विटामिन K (फाइलोक्विनोन)। यहाँ <b>विटामिन A (विकल्प A)</b> और <b>विटामिन D (विकल्प B)</b> दोनों वसा में घुलनशील हैं। विटामिन C (एस्कॉर्बिक एसिड) जल में घुलनशील होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> चूंकि विटामिन A और विटामिन D दोनों ही वसा में घुलनशील विटामिन हैं, इसलिए सही उत्तर विकल्प D ('उपर्युक्त में से एक से अधिक') है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Vitamin A):</b> Vitamin A (Retinol) is indeed a fat-soluble vitamin (deficiency causes Night Blindness and Xerophthalmia), but selecting A alone misses Vitamin D.<br>• <b>Option B (Vitamin D):</b> Vitamin D (Calciferol) is indeed a fat-soluble vitamin synthesized in skin via sunlight exposure (deficiency causes Rickets and Osteomalacia), but selecting B alone misses Vitamin A.<br>• <b>Option C (Vitamin C):</b> Vitamin C (Ascorbic acid) is a <b>water-soluble</b> vitamin (deficiency causes Scurvy). Being water-soluble, excess Vitamin C is excreted in urine and cannot be stored in body fat.<br>• <b>Option E (None of the above):</b> Incorrect because options A and B are fat-soluble vitamins, making Option D the correct answer.",
-      "hi": "• <b>विकल्प A (विटामिन A):</b> विटामिन A (रेटिनॉल) वसा में घुलनशील है (इसकी कमी से रतौंधी व ज़ेरोफ्थैल्मिया होता है), परंतु केवल A चुनने से विटामिन D छूट जाता है।<br>• <b>विकल्प B (विटामिन D):</b> विटामिन D (कैल्सीफेरॉल) वसा में घुलनशील है (धूप से त्वचा में बनता है, कमी से रिकेट्स व ऑस्टियोमलेशिया होता है), परंतु केवल B चुनने से विटामिन A छूट जाता है।<br>• <b>विकल्प C (विटामिन C):</b> विटामिन C (एस्कॉर्बिक एसिड) <b>जल में घुलनशील</b> विटामिन है (कमी से स्कर्वी होता है)। जल में घुलनशील होने के कारण यह मूत्र द्वारा बाहर निकल जाता है और शरीर में संचित नहीं रहता।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है, क्योंकि विकल्प A और B दोनों वसा में घुलनशील हैं, जिससे सही उत्तर D बनता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Fat-Soluble Vitamins (KEDA):</b> A (Retinol - Night blindness), D (Calciferol - Rickets/Osteomalacia), E (Tocopherol - Infertility/Hemolytic anemia), K (Phylloquinone - Delayed blood clotting). Stored in liver & adipose tissues.<br>• <b>Water-Soluble Vitamins (B & C):</b> B1 (Thiamine - Beriberi), B2 (Riboflavin - Ariboflavinosis), B3 (Niacin - Pellagra), B6 (Pyridoxine), B9 (Folic acid - Anemia), B12 (Cobalamin - Pernicious anemia), C (Ascorbic acid - Scurvy). Excreted via kidneys.<br>• <b>Metal Element in Vitamin B12:</b> Vitamin B12 (Cyanocobalamin) contains <b>Cobalt (Co)</b> at its center.<br><b>Confusion Killer:</b><br>• <b>Fat-Soluble (KEDA)</b> vs <b>Water-Soluble (B-Complex & C)</b>. Note that Vitamin B12, despite being water-soluble, is stored in the liver for several years, unlike other water-soluble vitamins.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Vitamin B12 Storage Exception</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Candidates assume ALL water-soluble vitamins are immediately excreted daily and zero water-soluble vitamins can be stored in the liver.<br><b>Reality:</b> <b>Vitamin B12 (Cobalamin)</b> is water-soluble, yet the liver stores enough B12 to supply the body for 3 to 5 years!<br><b>Trap 2: Vitamin Synthesis in Human Body</b> [BPSC / CDS]<br><b>Myth:</b> Human body cannot synthesize ANY vitamin internally.<br><b>Reality:</b> <b>Vitamin D</b> is synthesized in skin cells exposed to UV-B sunlight, <b>Vitamin K</b> & <b>B12</b> are synthesized by gut bacteria (<i>E. coli</i>), and <b>Niacin (B3)</b> can be synthesized from Tryptophan.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वसा में घुलनशील (KEDA):</b> A (रेटिनॉल - रतौंधी), D (कैल्सीफेरॉल - रिकेट्स), E (टोकोफेरॉल - जनन क्षमता में कमी), K (फाइलोक्विनोन - रक्त थक्का जमने में देरी)। यकृत और वसा ऊतकों में संचित रहते हैं।<br>• <b>जल में घुलनशील (B और C):</b> B1 (थायमिन - बेरीबेरी), B2 (राइबोफ्लेविन), B3 (नायसिन - पेलाग्रा), B6 (पाइरिडॉक्सिन), B9 (फॉलिक एसिड - एनीमिया), B12 (कोबालामिन - घातक एनीमिया), C (एस्कॉर्बिक एसिड - स्कर्वी)।<br>• <b>विटामिन B12 में धातु:</b> विटामिन B12 (साइनोकोबालामिन) के केंद्र में <b>कोबाल्ट (Co)</b> धातु मौजूद होती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>वसा में घुलनशील (KEDA)</b> बनाम <b>जल में घुलनशील (B-कॉम्प्लेक्स व C)</b>। ध्यान दें कि विटामिन B12 जल में घुलनशील होने के बावजूद यकृत (Liver) में 3 से 5 वर्षों तक संचित रह सकता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विटामिन B12 का संचय अपवाद</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> छात्र मानते हैं कि कोई भी जल में घुलनशील विटामिन यकृत में संचित नहीं हो सकता और सब प्रतिदिन उत्सर्जित हो जाते हैं।<br><b>सत्य:</b> <b>विटामिन B12 (कोबालामिन)</b> जल में घुलनशील होने के बावजूद यकृत में कई वर्षों के लिए संचित रहता है।<br><b>ट्रैप 2: मानव शरीर में विटामिन का संश्लेषण</b> [BPSC / CDS]<br><b>भ्रम:</b> मानव शरीर किसी भी विटामिन का निर्माण स्वयं नहीं कर सकता।<br><b>सत्य:</b> <b>विटामिन D</b> धूप से त्वचा में बनता है, <b>विटामिन K व B12</b> आंत के जीवाणु (<i>E. coli</i>) बनाते हैं, तथा <b>नायसिन (B3)</b> ट्रिप्टोफैन अमीनो अम्ल से बन सकता है।"
-    },
-    "didYouKnow": {
-      "en": "Polar bear liver contains insanely concentrated levels of Vitamin A (a fat-soluble vitamin). Arctic explorers who ate polar bear liver suffered from hypervitaminosis A—a toxic overdose causing peeling skin, liver damage, and even death!",
-      "hi": "ध्रुवीय भालू (Polar bear) के यकृत में विटामिन A का अत्यधिक उच्च सांद्रण होता है। आर्क्टिक खोजकर्ताओं ने जब भालू का यकृत खाया, तो वे 'हाइपरविटामिनोसिस A' के शिकार हो गए—विटामिन A के अत्यधिक ज़हर से त्वचा छिलने लगी और मौत तक हो गई!"
-    }
-  },
-  {
     "id": "bpsc_tre3_11_12_chem_2024_150",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Polymers (Biodegradable Polymers)",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
       "stage": "Class 11-12 (PGT) • Part-III Chemistry",
@@ -5526,7 +5655,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_aedo_p3_2026_81",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "States of Matter & Liquefaction of Gases",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -5580,7 +5709,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "id": "bpsc_aedo_p3_2026_87",
     "subject": "Science",
     "subSubject": "Chemistry",
-    "topic": "Metallurgy of Iron (Blast Furnace)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -5633,7 +5762,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p5_3_2",
     "subject": "Science",
-    "topic": "Chemistry in Everyday Life",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Prelims",
@@ -5689,7 +5818,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p17_1_7",
     "subject": "Science",
-    "topic": "Chemistry (Acids, Bases & Salts)",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5741,65 +5870,9 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "subSubject": "Chemistry"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p22_2_11",
-    "subject": "Science",
-    "topic": "Acids, Bases & Salts",
-    "source": {
-      "exam": "69th BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
-    },
-    "exams": [
-      "69th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "Which of the following liquids is an insulator of electricity?",
-      "hi": "निम्नलिखित में से कौन-सा तरल बिजली का कुचालक है?"
-    },
-    "options": {
-      "en": [
-        "Lemon juice",
-        "Salt water",
-        "Orange juice",
-        "None of the above",
-        "More than one of the above"
-      ],
-      "hi": [
-        "नींबू का रस",
-        "नमकीन पानी",
-        "संतरे का रस",
-        "उपर्युक्त में से कोई नहीं",
-        "उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Concept (Electrical Conductivity in Liquids):</b> A liquid acts as a conductor only if it contains free ions (electrolytes) that can move and carry charge. Since lemon juice, salt water, and orange juice all contain dissolved ions, they are all conductors.<br>• <b>Mechanism:</b> Lemon juice and orange juice contain citric acid, which dissociates into ions (H⁺ and citrate ions) in water. Salt water (brine) contains Na⁺ and Cl⁻ ions. Because all provided options are conductors, none of them are insulators.<br>• <b>Exam Application:</b> In BPSC/State PCS exams, questions on conductivity often test the presence of electrolytes. Distilled water (pure H₂O) is a classic example of an insulator, whereas tap water or mineral water conducts electricity due to dissolved salts.",
-      "hi": "• <b>अवधारणा (तरल पदार्थों में विद्युत चालकता):</b> कोई भी तरल तभी विद्युत का सुचालक होता है जब उसमें मुक्त आयन (इलेक्ट्रोलाइट्स) मौजूद हों जो आवेश का प्रवाह कर सकें। चूंकि नींबू का रस, नमकीन पानी और संतरे का रस, तीनों में घुले हुए आयन होते हैं, इसलिए ये सभी सुचालक हैं।<br>• <b>प्रक्रिया:</b> नींबू और संतरे के रस में साइट्रिक एसिड होता है, जो पानी में घुलकर आयनों (H⁺ और साइट्रेट आयन) में टूट जाता है। नमकीन पानी में Na⁺ और Cl⁻ आयन होते हैं। चूंकि दिए गए सभी विकल्प सुचालक हैं, इसलिए इनमें से कोई भी कुचालक नहीं है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC/राज्य PCS परीक्षाओं में चालकता पर आधारित प्रश्न अक्सर इलेक्ट्रोलाइट्स की उपस्थिति की जाँच करते हैं। आसुत जल (शुद्ध H₂O) कुचालक का एक उत्कृष्ट उदाहरण है, जबकि नल का पानी या खनिज पानी घुले हुए लवणों के कारण बिजली का संचालन करता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Lemon juice):</b> Contains citric acid which dissociates into ions, making it a good conductor of electricity.<br>• <b>Option B (Salt water):</b> Contains dissolved sodium chloride (NaCl) which splits into Na⁺ and Cl⁻ ions, making it an excellent electrolyte.<br>• <b>Option C (Orange juice):</b> Like lemon juice, it is acidic and contains dissolved ions, thus acting as a conductor.<br>• <b>Option E (More than one of the above):</b> This is incorrect because the question asks for an insulator, and none of the listed liquids qualify as insulators.",
-      "hi": "• <b>विकल्प A (नींबू का रस):</b> इसमें साइट्रिक एसिड होता है जो आयनों में टूट जाता है, जिससे यह बिजली का एक अच्छा सुचालक बन जाता है।<br>• <b>विकल्प B (नमकीन पानी):</b> इसमें घुला हुआ सोडियम क्लोराइड (NaCl) होता है जो Na⁺ और Cl⁻ आयनों में विभाजित हो जाता है, जिससे यह एक उत्कृष्ट इलेक्ट्रोलाइट बन जाता है।<br>• <b>विकल्प C (संतरे का रस):</b> नींबू के रस की तरह, यह भी अम्लीय है और इसमें घुले हुए आयन होते हैं, इसलिए यह एक सुचालक के रूप में कार्य करता है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि प्रश्न कुचालक के बारे में पूछ रहा है, और सूचीबद्ध तरल पदार्थों में से कोई भी कुचालक नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Conductivity Rule:</b> Pure water (distilled water) is a poor conductor (insulator) because it lacks free ions. However, adding even a small amount of salt, acid, or base makes it a strong conductor.<br>• <b>Electrolytes:</b> Substances that produce ions in solution are called electrolytes. Strong acids (HCl), strong bases (NaOH), and salts (NaCl) are strong electrolytes.<br>• <b>Non-Electrolytes:</b> Liquids like sugar solution, alcohol, or distilled water do not conduct electricity because they do not dissociate into ions.<br><b>Confusion Killer:</b><br>• <b>Distilled Water vs Tap Water:</b> Distilled water is an insulator (no ions). Tap water is a conductor (contains dissolved minerals/salts).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Pure Water' Myth</b> [BPSC / SSC]<br><b>Myth:</b> Students often think 'water' in general is a conductor.<br><b>Reality:</b> Pure water (distilled) is an insulator. It only conducts when impurities (ions) are added.<br><b>Trap 2: Acidic Juice vs Pure Acid</b> [CDS / NDA]<br><b>Myth:</b> Assuming organic acids like citric acid are weak and therefore don't conduct.<br><b>Reality:</b> Even weak acids provide enough ions to make the solution a conductor compared to pure water.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चालकता नियम:</b> शुद्ध पानी (आसुत जल) एक कुचालक है क्योंकि इसमें मुक्त आयन नहीं होते। हालाँकि, इसमें थोड़ी मात्रा में नमक, अम्ल या क्षार मिलाने से यह एक मजबूत सुचालक बन जाता है।<br>• <b>इलेक्ट्रोलाइट्स:</b> वे पदार्थ जो घोल में आयन उत्पन्न करते हैं, इलेक्ट्रोलाइट्स कहलाते हैं। मजबूत अम्ल (HCl), मजबूत क्षार (NaOH) और लवण (NaCl) मजबूत इलेक्ट्रोलाइट्स हैं।<br>• <b>गैर-इलेक्ट्रोलाइट्स:</b> चीनी का घोल, अल्कोहल या आसुत जल जैसे तरल बिजली का संचालन नहीं करते क्योंकि वे आयनों में नहीं टूटते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>आसुत जल बनाम नल का पानी:</b> आसुत जल एक कुचालक है (कोई आयन नहीं)। नल का पानी एक सुचालक है (इसमें घुले हुए खनिज/लवण होते हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'शुद्ध पानी' का भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि 'पानी' सामान्य रूप से सुचालक होता है।<br><b>सत्य:</b> शुद्ध पानी (आसुत) एक कुचालक है। यह केवल तभी संचालित होता है जब अशुद्धियाँ (आयन) मिलाई जाती हैं।<br><b>ट्रैप 2: अम्लीय रस बनाम शुद्ध अम्ल</b> [CDS / NDA]<br><b>भ्रम:</b> यह मान लेना कि साइट्रिक एसिड जैसे कार्बनिक अम्ल कमजोर होते हैं और इसलिए बिजली का संचालन नहीं करते।<br><b>सत्य:</b> कमजोर अम्ल भी शुद्ध पानी की तुलना में घोल को सुचालक बनाने के लिए पर्याप्त आयन प्रदान करते हैं।"
-    },
-    "didYouKnow": {
-      "en": "Did you know that the human body is a good conductor of electricity? This is because our body is composed of about 60-70% water containing various dissolved salts (electrolytes like sodium and potassium ions), which allow electrical impulses to travel through our nerves.",
-      "hi": "क्या आप जानते हैं कि मानव शरीर बिजली का एक अच्छा सुचालक है? ऐसा इसलिए है क्योंकि हमारा शरीर लगभग 60-70% पानी से बना है जिसमें विभिन्न घुले हुए लवण (सोडियम और पोटेशियम आयनों जैसे इलेक्ट्रोलाइट्स) होते हैं, जो विद्युत आवेगों को हमारी नसों के माध्यम से यात्रा करने की अनुमति देते हैं।"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
     "id": "bpsc_ghatnachakra_science_p06_98_p22_3_12",
     "subject": "Science",
-    "topic": "Chemistry (Acids, Bases & Salts)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -5851,65 +5924,9 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "subSubject": "Chemistry"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p22_7_4",
-    "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
-    "source": {
-      "exam": "BPSC TRE 2.0",
-      "stage": "Pre",
-      "date": "09.12.2023",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC TRE 2.0"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "D2O is used in nuclear reactors as-",
-      "hi": "नाभिकीय रिएक्टरों में D2O का उपयोग होता है-"
-    },
-    "options": {
-      "en": [
-        "As an engine",
-        "As a source of deuterons",
-        "As a moderator",
-        "More than one of the above",
-        "None of the above"
-      ],
-      "hi": [
-        "इंजन के रूप में",
-        "ड्यूटेरॉनों के स्रोत के रूप में",
-        "मंदक के रूप में",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept (Heavy Water Moderator):</b> D₂O stands for Deuterium Oxide, commonly known as heavy water, where hydrogen is replaced by its heavier isotope deuterium (²H). In nuclear fission reactors, fast-moving neutrons are produced; to sustain a chain reaction using natural uranium, these neutrons must be slowed down without being absorbed.<br>• <b>Mechanism / Key Facts:</b> Heavy water acts as an exceptional <b>neutron moderator (मंदक)</b> because the mass of deuterium is very close to the mass of a neutron, facilitating maximum kinetic energy transfer during elastic collisions. Furthermore, deuterium has a very low neutron capture cross-section compared to ordinary water (H₂O), meaning it slows neutrons effectively without wasting them.<br>• <b>Exam Application:</b> BPSC and other state PCS exams frequently test the dual role of moderators in nuclear reactors—primarily heavy water and pure graphite (carbon blocks)—along with control rods (cadmium or boron) which perform the opposite function of absorbing excess neutrons to regulate power.",
-      "hi": "• <b>अवधारणा (भारी जल मंदक):</b> D₂O का मतलब ड्यूटेरियम ऑक्साइड है, जिसे सामान्यतः भारी जल कहा जाता है, जिसमें हाइड्रोजन के स्थान पर इसके भारी समस्थानिक ड्यूटेरियम (²H) का उपयोग होता है। नाभिकीय विखंडन रिएक्टरों में तेज़ गति वाले न्यूट्रॉन उत्पन्न होते हैं; प्राकृतिक यूरेनियम का उपयोग करके श्रृंखला अभिक्रिया को जारी रखने के लिए, इन न्यूट्रॉनों को बिना अवशोषित किए धीमा करना आवश्यक होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारी जल एक उत्कृष्ट <b>न्यूट्रॉन मंदक (Moderator)</b> के रूप में कार्य करता है क्योंकि ड्यूटेरियम का द्रव्यमान न्यूट्रॉन के द्रव्यमान के बहुत करीब होता है, जिससे प्रत्यास्थ संघट्टन के दौरान अधिकतम गति ऊर्जा का स्थानांतरण होता है। इसके अलावा, साधारण जल (H₂O) की तुलना में ड्यूटेरियम का न्यूट्रॉन ग्रहण परिच्छेद (Neutron Capture Cross-section) बहुत कम होता है, यानी यह न्यूट्रॉनों को बिना नष्ट किए प्रभावी ढंग से धीما करता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और अन्य राज्य लोक सेवा आयोग की परीक्षाओं में नाभिकीय रिएक्टरों में मंदकों की दोहरी भूमिका—मुख्य रूप से भारी जल और शुद्ध ग्रेफाइट ब्लॉक—तथा नियंत्रण छड़ों (कैडमियम या बोरॉन) के साथ बार-बार प्रश्न पूछे जाते हैं, जो अतिरिक्त न्यूट्रॉनों को अवशोषित कर शक्ति को नियंत्रित करने का विपरीत कार्य करती हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (As an engine / इंजन के रूप में):</b> An engine is a mechanical or thermodynamic machine that converts energy into mechanical work (e.g., steam or diesel engines). Nuclear reactors generate thermal energy via fission, but heavy water itself is a liquid chemical moderator, not a mechanical engine.<br>• <b>Option B (As a source of deuterons / ड्यूटेरॉनों के स्रोत के रूप में):</b> While D₂O contains deuterium atoms, its primary and crucial macroscopic function in standard nuclear reactors (like CANDU reactors) is physical neutron moderation, not acting as an active source or particle accelerator beam target for free deuteron extraction.<br>• <b>Option D (More than one of the above / उपर्युक्त में से एक से अधिक):</b> Only one single primary option correctly classifies the core function of D₂O in a standard nuclear reactor, making this BPSC-style omnibus option incorrect.<br>• <b>Option E (None of the above / उपर्युक्त में से कोई नहीं):</b> Option C accurately and fully identifies D₂O as a moderator, rendering this choice invalid.",
-      "hi": "• <b>विकल्प A (इंजन के रूप में):</b> इंजन एक यांत्रिक या ऊष्मागतिक मशीन है जो ऊर्जा को यांत्रिक कार्य में बदलती है (जैसे भाप या डीजल इंजन)। नाभिकीय रिएक्टर विखंडन के माध्यम से तापीय ऊर्जा उत्पन्न करते हैं, लेकिन भारी जल स्वयं एक तरल रासायनिक मंदक है, कोई यांत्रिक इंजन नहीं।<br>• <b>विकल्प B (ड्यूटेरॉनों के स्रोत के रूप में):</b> हालांकि D₂O में ड्यूटेरियम परमाणु होते हैं, मानक नाभिकीय रिएक्टरों (जैसे CANDU रिएक्टर) में इसकी मुख्य और महत्वपूर्ण स्थूल भूमिका भौतिक न्यूट्रॉन मंदन है, न कि मुक्त ड्यूटेरॉन निष्कर्षण के लिए एक सक्रिय स्रोत या कण त्वरक बीम लक्ष्य के रूप में कार्य करना।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> केवल एक ही प्राथमिक विकल्प मानक नाभिकीय रिएक्टर में D₂O के मुख्य कार्य को सही ढंग से वर्गीकृत करता है, जिससे यह BPSC-शैली का विकल्प गलत हो जाता है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> विकल्प C सही और पूर्ण रूप से D₂O को एक मंदक के रूप में पहचानता है, जिससे यह विकल्प अमान्य हो जाता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Heavy Water Production:</b> D₂O is naturally present in ordinary water in a very low ratio (about 1 part in 41,000 parts of water) and is commercially produced via industrial processes such as the Girdler sulfide process or fractional distillation of water.<br>• <b>Graphite Alternative:</b> Besides heavy water (used notably in CANDU reactors), ultra-pure <b>graphite</b> is widely used as a neutron moderator in graphite-moderated reactors (such as RBMK reactors).<br>• <b>Control Rods vs Moderators:</b> Do not confuse moderators (which slow down neutrons using light nuclei like deuterium or carbon) with control rods made of <b>Cadmium or Boron</b> (which absorb neutrons to halt or control the reaction rate).<br><b>Confusion Killer:</b><br>• <b>Moderator (D₂O / Graphite)</b> (Slows down fast fission neutrons to thermal speeds to maintain chain reaction, low atomic mass elements) vs <b>Control Rods (Cadmium / Boron)</b> (Completely absorb neutrons to stop or regulate the nuclear reaction, high neutron capture cross-section) vs <b>Coolant (Ordinary Water / Liquid Sodium)</b> (Transfers heat generated in the core to steam generators to produce electricity).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Heavy Water vs Ordinary Water as Moderator</b> [BPSC / CDS / RRB]<br><b>Myth:</b> Students assume ordinary water (H₂O) can be used interchangeably as a moderator in all types of nuclear reactors.<br><b>Reality:</b> Ordinary water absorbs neutrons too readily due to the presence of regular hydrogen (protium), which captures neutrons to form deuterium; hence, reactors using natural (unenriched) uranium strictly require <b>heavy water (D₂O)</b> or graphite, whereas pressurized water reactors (PWRs) using enriched uranium can use ordinary light water.<br><b>Trap 2: Isotope Terminology Trap</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants confuse heavy water with 'hard water' containing calcium and magnesium salts.<br><b>Reality:</b> Hard water causes scaling in boilers and contains dissolved minerals (Ca²⁺, Mg²⁺), whereas heavy water (D₂O) is chemically pure water where hydrogen is substituted by the heavy isotope deuterium, possessing a higher boiling point (101.4 °C) than normal water.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारी जल का उत्पादन:</b> D₂O सामान्य पानी में बहुत कम अनुपात में (लगभग 41,000 भागों में 1 भाग) प्राकृतिक रूप से मौजूद होता है और इसे गिरडलर सल्फाइड प्रक्रिया या पानी के आंशिक आसवन जैसी औद्योगिक प्रक्रियाओं द्वारा व्यावसायिक रूप से उत्पादित किया जाता है।<br>• <b>ग्रेफाइट विकल्प:</b> भारी जल (विशेषकर CANDU रिएक्टरों में प्रयुक्त) के अलावा, अति-शुद्ध <b>ग्रेफाइट</b> का उपयोग भी ग्रेफाइट-मंदित रिएक्टरों (जैसे RBMK रिएक्टर) में न्यूट्रॉन मंदक के रूप में व्यापक रूप से किया जाता है।<br>• <b>नियंत्रण छड़ें बनाम मंदक:</b> मंदकों (जो ड्यूटेरियम या कार्बन जैसे हल्के नाभिकों का उपयोग करके न्यूट्रॉनों को धीमा करते हैं) को <b>कैडमियम या बोरॉन</b> से बनी नियंत्रण छड़ों से न confund करें (जो प्रतिक्रिया दर को रोकने या नियंत्रित करने के लिए न्यूट्रॉनों को अवशोषित करती हैं)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मंदक (D₂O / ग्रेफाइट)</b> (शृंखला अभिक्रिया को बनाए रखने के लिए तेज़ विखंडन न्यूट्रॉनों को तापीय गति तक धीमा करता है, कम परमाणु द्रव्यमान वाले तत्व) बनाम <b>नियंत्रण छड़ें (कैडमियम / बोरॉन)</b> (नाभिकीय प्रतिक्रिया को रोकने या विनियमित करने के लिए न्यूट्रॉनों को पूरी तरह अवशोषित करती हैं, उच्च न्यूट्रॉन कैप्चर क्रॉस-सेक्शन) बनाम <b>शीतलक (साधारण जल / तरल सोडियम)</b> (बिजली पैदा करने के लिए कोर में उत्पन्न गर्मी को भाप जनरेटर में स्थानांतरित करता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मंदक के रूप में भारी जल बनाम साधारण जल</b> [BPSC / CDS / RRB]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि साधारण जल (H₂O) का उपयोग सभी प्रकार के नाभिकीय रिएक्टरों में मंदक के रूप में interchangeably किया जा सकता है।<br><b>सत्य:</b> साधारण जल नियमित हाइड्रोजन (प्रोटियम) की उपस्थिति के कारण न्यूट्रॉनों को बहुत आसानी से अवशोषित कर लेता है, जो ड्यूटेरियम बनाने के लिए न्यूट्रॉन को पकड़ लेता है; इसलिए, प्राकृतिक (असमृद्ध) यूरेनियम का उपयोग करने वाले रिएक्टरों को सख्ती से <b>भारी जल (D₂O)</b> या ग्रेफाइट की आवश्यकता होती है, जबकि संवर्धित यूरेनियम का उपयोग करने वाले दबावयुक्त जल रिएक्टर (PWRs) साधारण हल्के पानी का उपयोग कर सकते हैं।<br><b>ट्रैप 2: समस्थानिक शब्दावली का भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> अभ्यर्थी भारी जल को कैल्शियम और मैग्नीशियम लवणों वाले 'कठोर जल' (Hard Water) से भ्रमित कर देते हैं।<br><b>सत्य:</b> कठोर जल बॉयलरों में पपड़ी जमा करता है और इसमें घुले हुए खनिज (Ca²⁺, Mg²⁺) होते हैं, जबकि भारी जल (D₂O) रासायनिक रूप से शुद्ध जल है जिसमें हाइड्रोजन को भारी समस्थानिक ड्यूटेरियम द्वारा प्रतिस्थापित किया जाता है, जिसका क्वथनांक सामान्य जल (101.4 °C) से अधिक होता है।"
-    },
-    "didYouKnow": {
-      "en": "Heavy water (D₂O) was first isolated in 1933 by American chemist Harold Urey, who won the Nobel Prize in Chemistry largely for discovering deuterium. During World War II, the legendary 'Norwegian Heavy Water Sabotage' mission successfully destroyed the Vemork hydroelectric plant in Telemark to deny Nazi Germany the heavy water needed for their clandestine nuclear weapons program.",
-      "hi": "भारी जल (D₂O) को सबसे पहले 1933 में अमेरिकी रसायनज्ञ हेरोल्ड यूरे द्वारा अलग किया गया था, जिन्होंने ड्यूटेरियम की खोज के लिए मुख्य रूप से रसायन विज्ञान में नोबेल पुरस्कार जीता था। द्वितीय विश्व युद्ध के दौरान, प्रसिद्ध 'नॉर्वेजियन भारी जल तोड़फोड़' (Norwegian Heavy Water Sabotage) मिशन ने नाज़ी जर्मनी को उनके गुप्त परमाणु हथियार कार्यक्रम के लिए आवश्यक भारी जल से वंचित करने के लिए टेलीमार्क में वेमोरक हाइड्रोइलेक्ट्रिक प्लांट को सफलतापूर्वक नष्ट कर दिया था।"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
     "id": "bpsc_ghatnachakra_science_p06_98_p26_4_5",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -5965,7 +5982,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p27_3_10",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "42nd BPSC (Pre)",
@@ -6019,7 +6036,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p29_1_1",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6075,7 +6092,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p29_2_2",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6129,7 +6146,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p29_3_3",
     "subject": "Science",
-    "topic": "Atomic Theory",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6183,7 +6200,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p29_4_4",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher (11th-12th)",
@@ -6239,7 +6256,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p29_5_5",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6295,7 +6312,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p30_1_6",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -6351,7 +6368,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p30_3_8",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6407,7 +6424,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p30_4_9",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6463,7 +6480,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p30_5_10",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6519,7 +6536,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p30_6_11",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6575,7 +6592,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p30_7_12",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6631,7 +6648,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p30_8_13",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6687,7 +6704,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p31_1_14",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Nuclear Chemistry & Isotopes",
     "source": {
       "exam": "BPSC",
       "stage": "66th BPSC (Pre)",
@@ -6743,7 +6760,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p31_2_15",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Nuclear Chemistry & Isotopes",
     "source": {
       "exam": "BPSC",
       "stage": "67th BPSC (Pre)",
@@ -6799,7 +6816,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p31_3_16",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Nuclear Chemistry & Isotopes",
     "source": {
       "exam": "BPSC",
       "stage": "41st BPSC (Pre)",
@@ -6855,7 +6872,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p31_4_17",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "53rd to 55th BPSC (Pre)",
@@ -6911,7 +6928,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p31_5_18",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC",
       "stage": "45th BPSC (Pre)",
@@ -6967,7 +6984,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p31_6_19",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 3.0",
@@ -7023,7 +7040,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p31_7_20",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "45th BPSC (Pre)",
@@ -7079,7 +7096,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p31_8_21",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC CDPO (Pre)",
@@ -7135,7 +7152,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p32_1_22",
     "subject": "Science",
-    "topic": "Atomic Theory",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7191,7 +7208,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p32_2_23",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (11th-12th)",
@@ -7247,7 +7264,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p32_4_1",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -7303,7 +7320,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p32_5_2",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher (9th-10th)",
@@ -7359,7 +7376,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p32_6_3",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -7415,7 +7432,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p32_7_4",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -7471,7 +7488,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p33_1_5",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7527,7 +7544,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p33_2_6",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -7581,7 +7598,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p33_3_7",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -7635,7 +7652,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p33_4_8",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -7691,7 +7708,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p33_5_9",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -7745,7 +7762,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p33_6_10",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7801,7 +7818,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p33_7_11",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -7855,7 +7872,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p34_1_12",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -7911,7 +7928,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p34_2_13",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7965,7 +7982,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p34_3_14",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8021,7 +8038,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p34_4_15",
     "subject": "Science",
-    "topic": "Chemical Kinetics & Catalysis",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8075,7 +8092,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p34_5_16",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8131,7 +8148,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p34_6_17",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -8185,7 +8202,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p34_7_18",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8239,7 +8256,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p35_1_19",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -8295,7 +8312,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p35_2_20",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "39th Pre",
@@ -8351,7 +8368,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p35_3_21",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "41st Pre",
@@ -8407,7 +8424,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p35_4_22",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "65th Re-Exam (Pre)",
@@ -8463,7 +8480,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p35_5_23",
     "subject": "Science",
-    "topic": "Chemistry (Noble Gases)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "46th Pre",
@@ -8519,7 +8536,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p35_6_24",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -8575,7 +8592,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p35_8_26",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "68th Pre",
@@ -8631,7 +8648,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p36_1_27",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8687,7 +8704,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p36_2_28",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher (11th-12th)",
@@ -8743,7 +8760,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p36_3_29",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -8799,7 +8816,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p36_4_30",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -8855,7 +8872,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p36_5_31",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -8911,7 +8928,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p36_6_32",
     "subject": "Science",
-    "topic": "Alcohols (Physical Properties)",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -8967,7 +8984,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p37_1_33",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher Recruitment Exam",
@@ -9023,7 +9040,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p37_2_34",
     "subject": "Science",
-    "topic": "Chemical Bonding & Thermodynamics",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "70th BPSC",
       "stage": "Prelims",
@@ -9077,7 +9094,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p37_3_35",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "70th BPSC",
       "stage": "Prelims",
@@ -9131,7 +9148,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p37_4_36",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "70th BPSC",
       "stage": "Prelims",
@@ -9185,7 +9202,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p37_5_1",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "71st BPSC",
       "stage": "Prelims",
@@ -9239,7 +9256,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p37_6_2",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "65th BPSC",
       "stage": "Prelims",
@@ -9295,7 +9312,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p37_7_3",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Prelims",
@@ -9351,7 +9368,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p37_8_4",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam Prelims",
@@ -9407,7 +9424,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_1_5",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -9463,7 +9480,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_2_6",
     "subject": "Science",
-    "topic": "Atomic Theory",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -9517,7 +9534,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_3_7",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -9573,7 +9590,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_4_8",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -9627,7 +9644,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_5_9",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -9683,7 +9700,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_6_10",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -9737,7 +9754,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_7_11",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -9793,7 +9810,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_8_12",
     "subject": "Science",
-    "topic": "Chemical Bonding & Oxoacids",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -9849,7 +9866,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p38_9_13",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -9903,7 +9920,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p39_1_14",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher",
@@ -9959,7 +9976,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p39_2_15",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "School Teacher (11th-12th)",
@@ -10015,7 +10032,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p39_3_16",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Prelims",
@@ -10071,7 +10088,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p39_4_17",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -10127,7 +10144,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p39_5_18",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "70th BPSC",
       "stage": "Prelims",
@@ -10183,7 +10200,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p39_6_1",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Prelims",
@@ -10239,7 +10256,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p39_7_2",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -10295,7 +10312,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p40_1_3",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Pre",
@@ -10351,7 +10368,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p40_2_4",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Pre",
@@ -10407,7 +10424,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p40_3_5",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -10463,7 +10480,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p40_4_6",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -10519,7 +10536,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p40_5_7",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -10575,7 +10592,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p40_6_8",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -10631,7 +10648,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p40_8_10",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Pre",
@@ -10687,7 +10704,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p41_1_11",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -10743,7 +10760,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p41_2_12",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -10799,7 +10816,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p44_3_35",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -10855,7 +10872,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p41_4_14",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -10911,7 +10928,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p41_5_15",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -10967,7 +10984,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p41_6_16",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -11023,7 +11040,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p41_7_17",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -11079,7 +11096,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p42_1_18",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "11th-12th",
@@ -11135,7 +11152,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p42_2_19",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -11191,7 +11208,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p42_3_20",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -11247,7 +11264,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p42_4_21",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -11303,7 +11320,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p42_5_22",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -11359,7 +11376,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p42_6_23",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -11415,7 +11432,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p42_7_24",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11471,7 +11488,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p43_1_25",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11525,7 +11542,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p43_2_26",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11579,7 +11596,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p43_3_27",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11633,7 +11650,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p43_4_28",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11687,7 +11704,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p43_5_29",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11743,7 +11760,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p43_6_30",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11797,7 +11814,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p43_7_31",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11853,7 +11870,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p43_8_32",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11907,7 +11924,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p44_1_33",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher/Headmaster",
@@ -11963,7 +11980,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p44_2_34",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "TRE-3",
@@ -12019,7 +12036,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p44_4_36",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "TRE-3",
@@ -12075,7 +12092,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p44_5_37",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "TRE-3",
@@ -12131,7 +12148,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p44_6_38",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "TRE-3",
@@ -12187,7 +12204,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p44_7_39",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "70th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12243,7 +12260,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p44_8_1",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -12299,7 +12316,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p45_1_2",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12353,63 +12370,9 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "subSubject": "Chemistry"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p45_2_3",
-    "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2004",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Hard",
-    "year": "2004",
-    "shift": "",
-    "q": {
-      "en": "Brass is formed by mixing one volume part of Zinc (density 7100 kg/m³) with two volume parts of Copper (density 8900 kg/m³). The density of brass is-",
-      "hi": "जस्ते से एक आयतन भाग (घनत्व 7100 किग्रा./मीटर³) को दो आयतन भाग तांबा (घनत्व 8900 किग्रा./मीटर³) से मिलाने पर पीतल बनता है। पीतल का घनत्व है-"
-    },
-    "options": {
-      "en": [
-        "8000 kg/m³",
-        "8300 kg/m³",
-        "9500 kg/m³",
-        "9800 kg/m³"
-      ],
-      "hi": [
-        "8000 किग्रा./मीटर³",
-        "8300 किग्रा./मीटर³",
-        "9500 किग्रा./मीटर³",
-        "9800 किग्रा./मीटर³"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Density is defined as mass per unit volume (Density = Mass ÷ Volume). When two or more substances are mixed without any volume contraction or expansion, the density of the mixture is calculated by dividing the total mass of all components by their total combined volume.<br>• <b>Mechanism / Key Facts:</b> Here, 1 volume part of Zinc (density 7100 kg/m³) gives a mass of 1 × 7100 = 7100 kg. Two volume parts of Copper (density 8900 kg/m³) give a mass of 2 × 8900 = 17800 kg. Total mass = 7100 + 17800 = 24900 kg, and total volume = 1 + 2 = 3 m³. Therefore, Density = 24900 kg ÷ 3 m³ = 8300 kg/m³.<br>• <b>Exam Application:</b> This numerical problem frequently appears in BPSC, CDS, and railway physics/chemistry sections to test basic concepts of weighted averages, density calculations, and alloy compositions. BPSC General Science section often repeats numericals based on mass, volume, and density formulas.",
-      "hi": "• <b>अवधारणा:</b> घनत्व को प्रति इकाई आयतन द्रव्यमान के रूप में परिभाषित किया जाता है (घनत्व = द्रव्यमान ÷ आयतन)। जब दो या दो से अधिक पदार्थों को बिना किसी आयतन संकुचन या फैलाव के मिलाया जाता है, तो मिश्रण का कुल घनत्व सभी घटकों के कुल द्रव्यमान को उनके कुल संयुक्त आयतन से भाग देकर निकाला जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यहाँ जस्ते (घनत्व 7100 किग्रा./मीटर³) का 1 आयतन भाग 1 × 7100 = 7100 किग्रा द्रव्यमान देता है। तांबे (घनत्व 8900 किग्रा./मीटर³) के 2 आयतन भाग 2 × 8900 = 17800 किग्रा द्रव्यमान देते हैं। कुल द्रव्यमान = 7100 + 17800 = 24900 किग्रा, और कुल आयतन = 1 + 2 = 3 मीटर³ है। इसलिए, घनत्व = 24900 किग्रा ÷ 3 मीटर³ = 8300 किग्रा./मीटर³।<br>• <b>परीक्षा अनुप्रयोग:</b> यह संख्यात्मक प्रश्न BPSC, CDS और रेलवे की भौतिकी/रसायन विज्ञान परीक्षाओं में घनत्व और भारित औसत की बुनियादी अवधारणाओं का परीक्षण करने के लिए अक्सर पूछा जाता है। BPSC सामान्य विज्ञान खंड में द्रव्यमान, आयतन और घनत्व के सूत्रों पर आधारित प्रश्न बार-बार दोहराए जाते हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (8000 kg/m³):</b> This value is incorrect because it underestimates the contribution of the denser copper component (8900 kg/m³) which constitutes two-thirds of the total volume.<br>• <b>Option C (9500 kg/m³):</b> This is wrong because 9500 kg/m³ exceeds the density of both constituent metals (Zinc is 7100 and Copper is 8900), and a mixture density must lie between the individual densities of its components.<br>• <b>Option D (9800 kg/m³):</b> This is incorrect as it is higher than the density of even pure copper (8900 kg/m³), which violates the physical law of weighted average mixtures.",
-      "hi": "• <b>विकल्प A (8000 किग्रा./मीटर³):</b> यह मान गलत है क्योंकि यह सघन तांबे के घटक (8900 किग्रा./मीटर³) के योगदान को कम आंकता है जो कुल आयतन का दो-तिहाई हिस्सा है।<br>• <b>विकल्प C (9500 किग्रा./मीटर³):</b> यह गलत है क्योंकि 9500 किग्रा./मीटर³ दोनों घटक धातुओं के घनत्व से अधिक है (जस्ता 7100 और तांबा 8900 है), और किसी मिश्रण का घनत्व उसके घटकों के व्यक्तिगत घनत्व के बीच होना चाहिए।<br>• <b>विकल्प D (9800 किग्रा./मीटर³):</b> यह गलत है क्योंकि यह शुद्ध तांबे (8900 किग्रा./मीटर³) के घनत्व से भी अधिक है, जो भारित औसत मिश्रण के भौतिक नियम का उल्लंघन करता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Brass Alloy Composition:</b> Brass is a metallic alloy composed primarily of <b>Copper (Cu)</b> and <b>Zinc (Zn)</b>, typically containing around 70% copper and 30% zinc, known for its corrosion resistance and golden appearance.<br>• <b>Density Formula for Mixtures:</b> When mixing substances by volume, always apply <i>Density = (m₁ + m₂) / (V₁ + V₂)</i> where mass <i>m = Density × Volume</i>.<br>• <b>Bounding Rule:</b> The density of any ideal physical mixture of two components always lies strictly between the lowest individual density and the highest individual density.<br><b>Confusion Killer:</b><br>• <b>Mixing by Volume</b> (used in this question: sum individual volumes to get total denominator) vs <b>Mixing by Mass</b> (where total mass is given and individual volumes are calculated as <i>Volume = Mass ÷ Density</i> to find total denominator).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Simple Arithmetic Average vs Weighted Average Trap</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants simply add 7100 and 8900 and divide by 2, getting an incorrect arithmetic mean of 8000 kg/m³.<br><b>Reality:</b> Since volumes are unequal (1 part zinc vs 2 parts copper), a <b>weighted average</b> based on total mass divided by total volume must be used.<br><b>Trap 2: Density Exceeding Individual Limits</b> [SSC / RRB NTPC]<br><b>Myth:</b> Students often fall for higher option choices assuming alloying magically creates a denser composite than its heaviest pure metal.<br><b>Reality:</b> The density of a non-reactive solid mixture cannot exceed the density of its heaviest pure component unless severe chemical compaction occurs.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पीतल मिश्र धातु की संरचना:</b> पीतल मुख्य रूप से <b>तांबा (Cu)</b> और <b>जस्ता (Zn)</b> से बनी एक धात्विक मिश्र धातु है, जिसमें आमतौर पर लगभग 70% तांबा और 30% जस्ता होता है, जो अपने संक्षारण प्रतिरोध और सुनहरे रूप के लिए जानी जाती है।<br>• <b>मिश्रण के लिए घनत्व का सूत्र:</b> आयतन के अनुसार पदार्थों को मिलाते समय हमेशा <i>घनत्व = (m₁ + m₂) ÷ (V₁ + V₂)</i> का उपयोग करें जहाँ द्रव्यमान <i>m = घनत्व × आयतन</i> होता है।<br>• <b>सीमा नियम:</b> दो घटकों के किसी भी आदर्श भौतिक मिश्रण का घनत्व हमेशा सबसे कम व्यक्तिगत घनत्व और सबसे अधिक व्यक्तिगत घनत्व के बीच ही होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>आयतन द्वारा मिलाना</b> (इस प्रश्न में प्रयुक्त: कुल हर प्राप्त करने के लिए व्यक्तिगत आयतन जोड़ें) बनाम <b>द्रव्यमान द्वारा मिलाना</b> (जहाँ कुल द्रव्यमान दिया जाता है और कुल हर खोजने के लिए व्यक्तिगत आयतन <i>आयतन = द्रव्यमान ÷ घनत्व</i> के रूप में निकाले जाते हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: साधारण अंकगणितीय औसत बनाम भारित औसत ट्रैप</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सीधे 7100 और 8900 को जोड़कर 2 से भाग दे देते हैं, जिससे 8000 किग्रा./मीटर³ का गलत अंकगणितीय माध्य आ जाता है।<br><b>सत्य:</b> चूंकि आयतन असमान हैं (1 भाग जस्ता बनाम 2 भाग तांबा), इसलिए कुल द्रव्यमान को कुल आयतन से विभाजित करने वाले <b>भारित औसत</b> का उपयोग किया जाना चाहिए।<br><b>Trap 2: व्यक्तिगत सीमा से अधिक घनत्व</b> [SSC / RRB NTPC]<br><b>भ्रम:</b> छात्र यह मानकर उच्च विकल्पों के झांसे में आ जाते हैं कि मिश्रधातु बनाने से उसकी सबसे भारी शुद्ध धातु से भी अधिक घना पदार्थ बन जाता है।<br><b>सत्य:</b> जब तक कोई तीव्र रासायनिक संकुचन न हो, किसी गैर-प्रतिक्रियाशील ठोस मिश्रण का घनत्व उसके सबसे भारी शुद्ध घटक के घनत्व से अधिक नहीं हो सकता।"
-    },
-    "didYouKnow": {
-      "en": "Brass has been used by human civilizations since prehistoric times—long before iron was discovered. Ancient artisans made it by melting copper ores with calamine (a zinc ore) without even knowing that zinc was a distinct chemical element!",
-      "hi": "मानव सभ्यताओं द्वारा लोहे की खोज से बहुत पहले, प्रागैतिहासिक काल से ही पीतल का उपयोग किया जा रहा है। प्राचीन कारीगर तांबे के अयस्क को कैलामाइन (जस्ते का एक अयस्क) के साथ पिघलाकर इसे बनाते थे, बिना यह जाने कि जस्ता एक अलग रासायनिक तत्व है!"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
     "id": "bpsc_ghatnachakra_science_p06_98_p45_4_5",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12465,7 +12428,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p45_5_6",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -12519,7 +12482,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p45_6_1",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12575,7 +12538,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p45_7_2",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12631,7 +12594,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p45_8_3",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12685,7 +12648,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p45_9_4",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12739,7 +12702,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_1_5",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12793,7 +12756,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_2_6",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Environmental & Atmospheric Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12849,7 +12812,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_3_7",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12903,7 +12866,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_4_8",
     "subject": "Science",
-    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12957,7 +12920,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_5_9",
     "subject": "Science",
-    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13013,7 +12976,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_6_10",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13067,7 +13030,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_7_11",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13123,7 +13086,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_8_12",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13179,7 +13142,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p46_9_13",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13233,7 +13196,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p47_1_14",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -13289,7 +13252,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p47_3_2",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -13343,7 +13306,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p47_4_3",
     "subject": "Science",
-    "topic": "Chemical Bonding & Oxoacids",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -13397,7 +13360,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p47_6_5",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Nuclear Chemistry & Isotopes",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -13451,7 +13414,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p47_7_6",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13507,7 +13470,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p48_1_2",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13563,7 +13526,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p48_2_3",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13619,7 +13582,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p48_3_4",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13675,7 +13638,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p48_4_5",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13731,7 +13694,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p49_1_6",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -13787,7 +13750,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p49_2_7",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -13841,7 +13804,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p49_3_8",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Periodic Table & Chemical Bonding",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -13895,7 +13858,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p49_4_9",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13949,7 +13912,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p49_5_10",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -14005,7 +13968,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p49_6_11",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -14061,7 +14024,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p49_7_12",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -14117,7 +14080,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p49_8_13",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -14173,7 +14136,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p50_1_14",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14227,7 +14190,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p50_2_1",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14281,7 +14244,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p50_3_2",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -14335,7 +14298,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p50_4_3",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14389,7 +14352,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p50_5_4",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14443,7 +14406,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p50_6_5",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -14497,7 +14460,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p50_7_6",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -14551,7 +14514,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p51_1_7",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14605,7 +14568,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p51_2_8",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14659,7 +14622,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p51_3_1",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14713,7 +14676,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p51_4_2",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14767,7 +14730,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p51_5_1",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14821,7 +14784,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p51_6_2",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14875,7 +14838,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p51_7_3",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14929,7 +14892,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p52_1_5",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -14983,7 +14946,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p52_2_6",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -15037,7 +15000,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p52_4_2",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -15091,7 +15054,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p52_5_3",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -15147,7 +15110,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p52_6_4",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -15203,7 +15166,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p52_7_5",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -15259,7 +15222,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p52_8_6",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -15313,7 +15276,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p53_1_1",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Nuclear Chemistry & Isotopes",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -15367,7 +15330,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p53_2_2",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -15423,7 +15386,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p53_3_3",
     "subject": "Science",
-    "topic": "Chemistry (Acids, Bases & Salts)",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -15477,7 +15440,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p53_4_4",
     "subject": "Science",
-    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -15531,7 +15494,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p53_5_5",
     "subject": "Science",
-    "topic": "Chemistry (Acids, Bases & Salts)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -15587,7 +15550,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p53_6_6",
     "subject": "Science",
-    "topic": "Chemistry (Acids, Bases & Salts)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15643,7 +15606,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p53_7_7",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -15699,7 +15662,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p53_8_8",
     "subject": "Science",
-    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -15753,7 +15716,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p54_1_6",
     "subject": "Science",
-    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -15809,7 +15772,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p54_2_7",
     "subject": "Science",
-    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Pre",
@@ -15865,7 +15828,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p54_3_8",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -15921,7 +15884,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p54_4_9",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -15977,7 +15940,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p54_5_10",
     "subject": "Science",
-    "topic": "Chemistry (Acids, Bases & Salts)",
+    "topic": "Polymers, Plastics, Fibres & Explosives",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -16033,7 +15996,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p54_6_1",
     "subject": "Science",
-    "topic": "Chemistry (Acids, Bases & Salts)",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16089,7 +16052,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p55_1_3",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -16145,7 +16108,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p55_2_4",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16199,7 +16162,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p55_3_5",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16253,7 +16216,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p56_1_12",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Environmental & Atmospheric Chemistry",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Prelims",
@@ -16309,7 +16272,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p85_1_14",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16365,7 +16328,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p56_3_14",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "69th BPSC",
       "stage": "Prelims",
@@ -16419,7 +16382,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p56_4_15",
     "subject": "Science",
-    "topic": "Alcohols (Physical Properties)",
+    "topic": "Carbon, Fuels & Organic Chemistry",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Prelims",
@@ -16473,7 +16436,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p56_5_16",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Environmental & Atmospheric Chemistry",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Prelims",
@@ -16527,7 +16490,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p56_6_1",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Prelims",
@@ -16583,7 +16546,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p56_7_2",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Prelims",
@@ -16639,7 +16602,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p57_1_3",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16693,7 +16656,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p57_2_4",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16747,7 +16710,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p57_3_5",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16801,7 +16764,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p57_4_1",
     "subject": "Science",
-    "topic": "Agriculture & Fertilizers (Urea Gold)",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16857,7 +16820,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p57_5_2",
     "subject": "Science",
-    "topic": "Agriculture & Fertilizers (Urea Gold)",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16911,7 +16874,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p57_6_1",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Matter, States & Atomic Structure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16965,7 +16928,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p57_7_2",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17019,7 +16982,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p58_1_3",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Nuclear Chemistry & Isotopes",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -17075,7 +17038,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p58_2_4",
     "subject": "Science",
-    "topic": "Chemistry (Greenhouse Gases)",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "65th BPSC Re-Exam (Pre)",
@@ -17131,7 +17094,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p58_3_5",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
     "source": {
       "exam": "BPSC",
       "stage": "66th BPSC (Pre)",
@@ -17187,7 +17150,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p68_2_7",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC (Pre)",
@@ -17241,63 +17204,9 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "subSubject": "Chemistry"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p71_2_18",
-    "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1997",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1997",
-    "shift": "",
-    "q": {
-      "en": "The chemical name of Vitamin 'C' is-",
-      "hi": "विटामिन 'C' का रासायनिक नाम है-"
-    },
-    "options": {
-      "en": [
-        "Ascorbic acid",
-        "Thiamine",
-        "Citric acid",
-        "Tartaric acid"
-      ],
-      "hi": [
-        "ऐस्कॉर्बिक अम्ल",
-        "थायमीन",
-        "साइट्रिक अम्ल",
-        "टार्टरिक अम्ल"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Vitamin C is chemically known as <b>Ascorbic Acid</b>. It is a water-soluble vitamin essential for the synthesis of collagen, which is the structural protein found in skin, tendons, and blood vessels.<br>• <b>Mechanism / Key Facts:</b> It functions as a powerful <b>antioxidant</b>, protecting cells from oxidative stress caused by free radicals. It also enhances the absorption of non-heme iron (iron from plant sources) in the human digestive tract.<br>• <b>Exam Application:</b> Deficiency of Vitamin C leads to <b>Scurvy</b>, characterized by bleeding gums and poor wound healing. It is highly heat-sensitive and is easily destroyed during cooking, a frequent point of inquiry in BPSC and SSC exams.",
-      "hi": "• <b>अवधारणा:</b> विटामिन C को रासायनिक रूप से <b>ऐस्कॉर्बिक अम्ल</b> के रूप में जाना जाता है। यह एक जल-में-घुलनशील विटामिन है जो कोलेजन के संश्लेषण के लिए आवश्यक है, जो त्वचा, टेंडन और रक्त वाहिकाओं में पाया जाने वाला संरचनात्मक प्रोटीन है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह एक शक्तिशाली <b>एंटीऑक्सीडेंट</b> के रूप में कार्य करता है, जो मुक्त कणों (free radicals) के कारण होने वाले ऑक्सीडेटिव तनाव से कोशिकाओं की रक्षा करता है। यह पाचन तंत्र में गैर-हीम आयरन (पौधों से प्राप्त आयरन) के अवशोषण को भी बढ़ाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> विटामिन C की कमी से <b>स्कर्वी</b> रोग होता है, जिसमें मसूड़ों से खून आना और घाव भरने में देरी होती है। यह ऊष्मा के प्रति अत्यधिक संवेदनशील है और खाना पकाने के दौरान आसानी से नष्ट हो जाता है, जो BPSC और SSC परीक्षाओं में अक्सर पूछा जाता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Thiamine):</b> This is the chemical name for <b>Vitamin B1</b>. Its deficiency causes Beri-Beri, a disease affecting the nervous system and heart.<br>• <b>Option C (Citric acid):</b> This is a weak organic acid found naturally in citrus fruits like lemons and oranges. It is not a vitamin but a common food preservative and flavoring agent.<br>• <b>Option D (Tartaric acid):</b> This is an organic acid found in grapes and tamarind. It is commonly used in baking powder and as an acidulant in food products, not a vitamin.",
-      "hi": "• <b>विकल्प B (थायमीन):</b> यह <b>विटामिन B1</b> का रासायनिक नाम है। इसकी कमी से बेरी-बेरी रोग होता है, जो तंत्रिका तंत्र और हृदय को प्रभावित करता है।<br>• <b>विकल्प C (साइट्रिक अम्ल):</b> यह नींबू और संतरे जैसे खट्टे फलों में प्राकृतिक रूप से पाया जाने वाला एक कमजोर कार्बनिक अम्ल है। यह विटामिन नहीं है, बल्कि एक सामान्य खाद्य परिरक्षक और स्वाद बढ़ाने वाला एजेंट है।<br>• <b>विकल्प D (टार्टरिक अम्ल):</b> यह अंगूर और इमली में पाया जाने वाला एक कार्बनिक अम्ल है। इसका उपयोग आमतौर पर बेकिंग पाउडर में और खाद्य उत्पादों में अम्लता बढ़ाने के लिए किया जाता है, यह विटामिन नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Water-Soluble Nature:</b> Vitamin C is not stored in the body; excess amounts are excreted through urine, requiring daily dietary intake.<br>• <b>Collagen Synthesis:</b> It is the primary cofactor for enzymes that stabilize collagen fibers, making it vital for skin integrity.<br>• <b>Heat Sensitivity:</b> Being thermolabile, it degrades rapidly when exposed to high temperatures, unlike fat-soluble vitamins (A, D, E, K).<br><b>Confusion Killer:</b><br>• <b>Ascorbic Acid (Vitamin C)</b> vs <b>Citric Acid (Organic Acid)</b>: While both are acidic and found in citrus fruits, Ascorbic Acid is a vital nutrient (Vitamin) required for metabolic processes, whereas Citric Acid is a metabolic intermediate and food additive.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Vitamin C in Cooking</b> [BPSC / CDS]<br><b>Myth:</b> Students believe boiling vegetables retains Vitamin C.<br><b>Reality:</b> Vitamin C is highly unstable; boiling or overcooking destroys it completely. It is best consumed in raw or lightly steamed forms.<br><b>Trap 2: Ascorbic Acid vs Citric Acid Source</b> [SSC / RRB]<br><b>Myth:</b> Assuming all sour fruits contain only Citric Acid.<br><b>Reality:</b> While citrus fruits contain both, Amla (Indian Gooseberry) is one of the richest natural sources of Ascorbic Acid, not just Citric Acid.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जल-में-घुलनशील प्रकृति:</b> विटामिन C शरीर में जमा नहीं होता है; अतिरिक्त मात्रा मूत्र के माध्यम से बाहर निकल जाती है, इसलिए इसे दैनिक आहार में लेना आवश्यक है।<br>• <b>कोलेजन संश्लेषण:</b> यह उन एंजाइमों के लिए प्राथमिक को-फैक्टर है जो कोलेजन फाइबर को स्थिर करते हैं, जिससे यह त्वचा के स्वास्थ्य के लिए महत्वपूर्ण हो जाता है।<br>• <b>ऊष्मा संवेदनशीलता:</b> ऊष्मा के प्रति संवेदनशील होने के कारण, यह उच्च तापमान पर तेजी से नष्ट हो जाता है, वसा में घुलनशील विटामिन (A, D, E, K) के विपरीत।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>ऐस्कॉर्बिक अम्ल (विटामिन C)</b> बनाम <b>साइट्रिक अम्ल (कार्बनिक अम्ल)</b>: हालांकि दोनों अम्लीय हैं और खट्टे फलों में पाए जाते हैं, ऐस्कॉर्बिक अम्ल एक महत्वपूर्ण पोषक तत्व (विटामिन) है जो चयापचय प्रक्रियाओं के लिए आवश्यक है, जबकि साइट्रिक अम्ल एक चयापचय मध्यवर्ती और खाद्य योज्य है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: खाना पकाने में विटामिन C</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि सब्जियों को उबालने से विटामिन C बना रहता है।<br><b>सत्य:</b> विटामिन C अत्यधिक अस्थिर है; उबालने या अधिक पकाने से यह पूरी तरह नष्ट हो जाता है। इसे कच्चा या हल्का भाप में पकाकर खाना सबसे अच्छा है।<br><b>ट्रैप 2: ऐस्कॉर्बिक अम्ल बनाम साइट्रिक अम्ल का स्रोत</b> [SSC / RRB]<br><b>भ्रम:</b> यह मान लेना कि सभी खट्टे फलों में केवल साइट्रिक अम्ल होता है।<br><b>सत्य:</b> हालांकि खट्टे फलों में दोनों हो सकते हैं, लेकिन आंवला ऐस्कॉर्बिक अम्ल के सबसे समृद्ध प्राकृतिक स्रोतों में से एक है, न कि केवल साइट्रिक अम्ल का।"
-    },
-    "didYouKnow": {
-      "en": "During the Age of Discovery, sailors suffered from Scurvy due to the lack of fresh produce on long voyages. It was eventually discovered that consuming citrus fruits cured the disease, leading the British Navy to mandate lime juice for sailors, earning them the nickname 'Limeys'.",
-      "hi": "खोज के युग (Age of Discovery) के दौरान, लंबी समुद्री यात्राओं पर ताजे फलों की कमी के कारण नाविक स्कर्वी रोग से पीड़ित हो जाते थे। अंततः यह पता चला कि खट्टे फलों का सेवन इस बीमारी को ठीक करता है, जिसके बाद ब्रिटिश नौसेना ने नाविकों के लिए नींबू का रस अनिवार्य कर दिया, जिससे उन्हें 'लाइमीज़' (Limeys) उपनाम मिला।"
-    },
-    "subSubject": "Chemistry"
-  },
-  {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_5_9",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -17351,7 +17260,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_6_10",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -17405,7 +17314,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_8_12",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17461,7 +17370,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_9_13",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -17517,7 +17426,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p89_2_5",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17571,7 +17480,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p90_3_3",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -17627,7 +17536,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p92_7_15",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17681,7 +17590,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_3_19",
     "subject": "Science",
-    "topic": "Acids, Bases & Everyday Chemistry",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -17735,7 +17644,7 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_4_20",
     "subject": "Science",
-    "topic": "Acids, Bases & Salts",
+    "topic": "Acids, Bases, Salts & pH Scale",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -17783,6 +17692,800 @@ window.STUDYHUB_SHARDS["science_chemistry.js"] = [
     "didYouKnow": {
       "en": "Oxalic acid gets its name from the plant genus Oxalis (wood sorrel), from which it was first isolated in 1776 by Swedish chemist Carl Wilhelm Scheele; its property to dissolve iron oxides makes it the active secret ingredient in industrial rust and ink stain removers!",
       "hi": "ऑक्सैलिक अम्ल का नाम 'ऑक्सैलिस' (Oxalis) पौधे के नाम पर पड़ा, जिससे स्वीडिश रसायनशास्त्री कार्ल विल्हेम शीले ने 1776 में इसे पहली बार अलग किया था; लोहे के ऑक्साइड को घोलने के इसके गुण के कारण इसका उपयोग जंग और स्याही के धब्बे हटाने में होता है!"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aso_40",
+    "subject": "Science",
+    "topic": "Matter, States & Atomic Structure",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Glass is best described as:",
+      "hi": "ग्लास को सबसे अच्छी तरह से वर्णित किया गया है:"
+    },
+    "options": {
+      "en": [
+        "A eutectic mixture",
+        "A supercooled liquid",
+        "A gel",
+        "An alloy"
+      ],
+      "hi": [
+        "एक गलनक्रांतिक मिश्रण",
+        "एक अतिशीतित विलयन / द्रव",
+        "एक जेल",
+        "एक मिश्र धातु"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "Glass is an amorphous solid regarded as a supercooled liquid.",
+      "hi": "काँच एक अक्रिस्टलीय ठोस या अतिशीतित द्रव है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Glass is an <b>amorphous solid</b> (non-crystalline solid) scientifically described as a <b>supercooled liquid</b> or <b>pseudo-solid</b>. It forms when a molten silicate mixture is cooled rapidly past its freezing point, causing viscosity to skyrocket so rapidly that atoms lose mobility before they can settle into a repeating, orderly 3D crystal lattice.<br>• <b>Mechanism / Key Facts:</b> Ordinary soda-lime glass is made by fusing silica sand (SiO₂), soda ash (Na₂CO₃), and limestone (CaCO₃) around 1400–1600°C, yielding an approximate composition of Na₂O·CaO·6SiO₂. Because its particles possess only <b>short-range order</b> (no long-range periodic order), glass lacks a sharp melting point—instead softening gradually over a temperature range—and is <b>isotropic</b>, meaning its physical properties such as refractive index and thermal expansion are identical in every direction.<br>• <b>Exam Application:</b> In BPSC, SSC, RRB, and NCERT Class 12 Chemistry, glass is the benchmark example of a supercooled liquid / amorphous solid alongside rubber and plastics. Its extremely high viscosity explains why NCERT traditionally cites glass panes in very old buildings being slightly thicker at the bottom as classroom evidence of very slow flow over time.",
+      "hi": "• <b>अवधारणा:</b> काँच (ग्लास) एक <b>अक्रिस्टलीय ठोस (Amorphous Solid)</b> है, जिसे वैज्ञानिक रूप से <b>अतिशीतित द्रव (Supercooled Liquid)</b> या <b>आभासी ठोस (Pseudo-solid)</b> कहा जाता है। यह तब बनता है जब पिघले हुए सिलिकेट मिश्रण को उसके हिमांक से नीचे इतनी तेज़ी से ठंडा किया जाता है कि अणुओं की गतिशीलता समाप्त हो जाती है और वे नियमित त्रि-आयामी क्रिस्टल जालक (Crystal Lattice) में व्यवस्थित नहीं हो पाते।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> साधारण सोडा-लाइम काँच को सिलिका रेत (SiO₂), सोडा ऐश (Na₂CO₃) और चूना पत्थर (CaCO₃) को लगभग 1400–1600°C पर पिघलाकर बनाया जाता है, जिसका लगभग सूत्र Na₂O·CaO·6SiO₂ होता है। इसके कणों में केवल <b>लघु-परासी व्यवस्था (Short-range order)</b> होती है, इसलिए इसका कोई निश्चित गलनांक नहीं होता—बल्कि यह तापमान की एक सीमा में धीरे-धीरे नरम होता है। साथ ही यह <b>समदैशिक (Isotropic)</b> होता है, अर्थात् अपवर्तनांक व तापीय प्रसार जैसे गुण सभी दिशाओं में समान रहते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC, RRB और NCERT कक्षा 12 रसायन विज्ञान में रबर और प्लास्टिक के साथ काँच को अतिशीतित द्रव/अक्रिस्टलीय ठोस का मानक उदाहरण माना जाता है। इसकी अत्यधिक उच्च श्यानता के कारण ही NCERT पारंपरिक रूप से पुरानी इमारतों के काँच के निचले हिस्से के थोड़ा मोटा होने को अत्यंत धीमे प्रवाह के उदाहरण के रूप में प्रस्तुत करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (A eutectic mixture):</b> Incorrect because a eutectic mixture is a homogeneous blend of substances that melts and freezes sharply at one single, lowest possible temperature (the eutectic point)—for example, lead-tin solder (63% Sn, 37% Pb melting at 183°C) or a salt-ice freezing mixture. Glass has no sharp melting point.<br>• <b>Option C (A gel):</b> Incorrect because a gel is a <b>colloidal system</b> in which a liquid is dispersed inside a continuous solid network (liquid-in-solid colloid), giving a jelly-like semi-solid form—examples include gelatin, cheese, butter, and shoe polish. Glass is a rigid continuous amorphous silicate network without a trapped dispersed liquid phase.<br>• <b>Option D (An alloy):</b> Incorrect because an alloy is a homogeneous metallic solid solution of two or more metals, or a metal with a non-metal, held by metallic bonds—examples include brass (Cu + Zn), bronze (Cu + Sn), and stainless steel (Fe + Cr + Ni + C). Glass is primarily a non-metallic silicate network.",
+      "hi": "• <b>विकल्प A (एक गलनक्रांतिक मिश्रण):</b> गलत है क्योंकि गलनक्रांतिक मिश्रण (Eutectic Mixture) पदार्थों का वह समांगी मिश्रण है जो एक ही निश्चित व सबसे कम तापमान (गलनक्रांतिक बिंदु) पर पिघलता और जमता है—जैसे लेड-टिन सोल्डर (63% Sn, 37% Pb; गलनांक 183°C) या बर्फ-नमक का मिश्रण। काँच का कोई निश्चित गलनांक नहीं होता।<br>• <b>विकल्प C (एक जेल):</b> गलत है क्योंकि जेल एक <b>कोलॉइडी तंत्र</b> है जिसमें द्रव प्रावस्था किसी ठोस जाल में परिक्षिप्त रहती है (ठोस में द्रव कोलॉइड), जिससे जेली जैसा अर्ध-ठोस रूप बनता है—जैसे जिलेटिन, पनीर, मक्खन और शू पॉलिश। काँच एक कठोर अक्रिस्टलीय सिलिकेट जाल है, जेल नहीं।<br>• <b>विकल्प D (एक मिश्र धातु):</b> गलत है क्योंकि मिश्र धातु (Alloy) दो या अधिक धातुओं अथवा धातु व अधातु का धात्विक बंध से बना समांगी ठोस विलयन है—जैसे पीतल (Cu + Zn), काँसा (Cu + Sn) और स्टेनलेस स्टील (Fe + Cr + Ni + C)। काँच मुख्यतः एक अधात्विक सिलिकेट पदार्थ है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Commercial Glass Types (High-Yield PYQ List):</b> <b>Soda-lime glass</b> (windows, bottles, bulbs; Na₂O·CaO·6SiO₂); <b>Pyrex / Borosilicate glass</b> (contains boron oxide B₂O₃; resists thermal shock, used in laboratory glassware & ovenware); <b>Flint / Lead glass</b> (contains lead oxide PbO; high refractive index, used in optical prisms & lenses); <b>Crookes glass</b> (contains cerium oxide CeO₂; absorbs UV rays, used in sunglasses); and <b>Photochromic glass</b> (contains silver chloride AgCl; darkens reversibly in sunlight).<br>• <b>Role of Annealing & Coloring Oxides:</b> Controlled slow cooling of freshly formed glass in a furnace called a <i>lehr</i> (<b>annealing</b>) removes internal stresses so glass does not shatter easily. Trace oxides impart color: Cobalt oxide (CoO) → deep blue; Iron(II) oxide (FeO) → green; Selenium/gold chloride → ruby red; Manganese dioxide (MnO₂) → neutralizes greenish iron tint (purple in excess).<br>• <b>Isotropic vs Anisotropic Rule:</b> Because atoms are randomly arranged, glass is <b>isotropic</b> (identical refractive index/conductivity in all directions), whereas crystalline solids have ordered lattices and are <b>anisotropic</b>.<br><b>Confusion Killer:</b><br>• <b>Silica Glass (Amorphous SiO₂ / Supercooled Liquid)</b> — random short-range order only, no sharp melting point, <b>isotropic</b>, softens gradually on heating vs <b>Quartz (Crystalline SiO₂)</b> — identical chemical formula (SiO₂), yet long-range repeating crystal lattice, sharp melting point, <b>anisotropic</b>, and exhibits piezoelectricity.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Quartz and Silica Glass Share the Exact Same Formula (SiO₂)!</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Students assume quartz crystal and silica glass are totally different chemical compounds because one is a faceted crystal and the other is transparent windowpane material.<br><b>Reality:</b> Both are chemically <b>SiO₂ (silicon dioxide)</b>! The difference is purely structural: <b>quartz is crystalline</b> (ordered lattice, sharp melting point, anisotropic), whereas <b>glass is amorphous</b> (disordered lattice, no sharp melting point, isotropic).<br><b>Trap 2: Old Windowpanes — Exam Textbook Nuance</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Aspirants get confused after reading online that medieval glass doesn't noticeably flow at room temperature and mistakenly mark glass as a 'crystalline solid'.<br><b>Reality:</b> While modern materials science explains that uneven antique cathedral windows mainly came from crown/cylinder glass-making techniques (room-temperature flow is negligible over centuries), glass IS scientifically classified as an <b>amorphous solid / supercooled liquid</b> (frozen by kinetic glass transition). In all BPSC/SSC/CDS/NCERT exams, always choose <b>supercooled liquid / amorphous solid</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रमुख व्यावसायिक काँच (परीक्षा में बार-बार पूछे जाने वाले):</b> <b>सोडा-लाइम काँच</b> (खिड़की, बोतल, बल्ब; Na₂O·CaO·6SiO₂); <b>पायरेक्स / बोरोसिलिकेट काँच</b> (बोरॉन ऑक्साइड B₂O₃ युक्त; ताप-आघात सहनशील, प्रयोगशाला उपकरण व ओवन के बर्तन); <b>फ्लिंट / लेड काँच</b> (लेड ऑक्साइड PbO युक्त; उच्च अपवर्तनांक, लेंस व प्रिज़्म); <b>क्रुक्स काँच</b> (सीरियम ऑक्साइड CeO₂ युक्त; पराबैंगनी UV किरणें अवशोषित करता है, धूप के चश्मे); तथा <b>फोटोक्रोमिक काँच</b> (सिल्वर क्लोराइड AgCl युक्त; धूप में स्वतः गहरा हो जाता है)।<br>• <b>अनीलीकरण (Annealing) व रंगीन ऑक्साइड:</b> बने हुए काँच को एक विशेष भट्ठी (<i>lehr</i>) में धीरे-धीरे नियंत्रित ढंग से ठंडा करने की क्रिया <b>अनीलीकरण</b> कहलाती है, जिससे आंतरिक तनाव दूर होता है और काँच जल्दी नहीं टूटता। रंग देने वाले ऑक्साइड: कोबाल्ट ऑक्साइड (CoO) → गहरा नीला; आयरन(II) ऑक्साइड (FeO) → हरा; सेलेनियम/गोल्ड क्लोराइड → माणिक्य लाल; मैंगनीज डाइऑक्साइड (MnO₂) → हरेपन को काटकर रंगहीन बनाता है (अधिक मात्रा में बैंगनी)।<br>• <b>समदैशिक बनाम विषमदैशिक नियम:</b> कणों की अनियमित व्यवस्था के कारण काँच <b>समदैशिक (Isotropic)</b> होता है, जबकि क्रिस्टलीय ठोस <b>विषमदैशिक (Anisotropic)</b> होते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सिलिका काँच (अक्रिस्टलीय SiO₂ / अतिशीतित द्रव)</b> — केवल लघु-परासी व्यवस्था, कोई निश्चित गलनांक नहीं, <b>समदैशिक</b>, गर्म करने पर धीरे-धीरे नरम पड़ता है बनाम <b>क्वार्ट्ज़ (क्रिस्टलीय SiO₂)</b> — रासायनिक सूत्र बिल्कुल समान (SiO₂), लेकिन दीर्घ-परासी नियमित क्रिस्टल जालक, निश्चित गलनांक, <b>विषमदैशिक</b> और दाब-विद्युत (Piezoelectric) गुण प्रदर्शित करता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्वार्ट्ज़ और सिलिका काँच का रासायनिक सूत्र एक ही है (SiO₂)!</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र दोनों के बाहरी रूप में अंतर देखकर मान लेते हैं कि क्वार्ट्ज़ और सिलिका काँच अलग-अलग रासायनिक यौगिक हैं।<br><b>सत्य:</b> दोनों रासायनिक रूप से <b>SiO₂ (सिलिकॉन डाइऑक्साइड)</b> ही हैं; अंतर केवल अणुओं की व्यवस्था में है—<b>क्वार्ट्ज़ क्रिस्टलीय</b> (नियमित जालक, निश्चित गलनांक) है जबकि <b>काँच अक्रिस्टलीय</b> (अनियमित संरचना, अनिश्चित गलनांक)।<br><b>ट्रैप 2: पुरानी खिड़कियों के मोटे काँच का परीक्षा-संदर्भ</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> इंटरनेट पर यह पढ़कर कि कमरे के तापमान पर काँच सदियों में न के बराबर बहता है, कुछ छात्र भ्रमित होकर इसे 'क्रिस्टलीय ठोस' चुन लेते हैं।<br><b>सत्य:</b> यद्यपि आधुनिक भौतिकी बताती है कि प्राचीन गिरजाघरों के काँच की असमान मोटाई मुख्यतः पुरानी निर्माण विधि के कारण थी, फिर भी काँच वैज्ञानिक रूप से <b>अक्रिस्टलीय ठोस / अतिशीतित द्रव</b> ही माना जाता है। सभी BPSC/SSC/CDS/NCERT परीक्षाओं में हमेशा <b>अतिशीतित द्रव / अक्रिस्टलीय ठोस</b> ही चुनें।"
+    },
+    "didYouKnow": {
+      "en": "When clear glass slowly and unintentionally turns cloudy and brittle by crystallizing over long periods, the process is called <b>devitrification</b>—and in nature, rapid cooling of silica-rich volcanic lava creates the jet-black natural glass <b>obsidian</b>. Meanwhile, <b>hydrofluoric acid (HF)</b> is the famous acid that chemically attacks and dissolves glass (reacting with SiO₂ to form SiF₄ and H₂SiF₆), which is why HF is used for glass etching and must be stored in plastic (polyethylene/Teflon) bottles rather than glass ones.",
+      "hi": "जब पारदर्शी काँच लंबे समय में अनचाहे ही धीरे-धीरे क्रिस्टलीय होकर धुँधला और भंगुर हो जाता है, तो उस प्रक्रिया को <b>विकाचन (Devitrification)</b> कहते हैं—और प्रकृति में सिलिका-युक्त ज्वालामुखी लावा के तेज़ी से ठंडा होने पर काला प्राकृतिक काँच <b>ऑब्सीडियन (Obsidian)</b> बनता है। वहीं <b>हाइड्रोफ्लोरिक अम्ल (HF)</b> वह प्रसिद्ध अम्ल है जो काँच से अभिक्रिया कर उसे घोल देता है (SiO₂ के साथ SiF₄ व H₂SiF₆ बनाकर); इसी कारण HF का उपयोग काँच पर नक्काशी (Etching) में होता है और इसे काँच की नहीं, बल्कि प्लास्टिक (पॉलीथीन/टेफ्लॉन) की बोतलों में रखा जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aso_64",
+    "subject": "Science",
+    "topic": "Matter, States & Atomic Structure",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Match: i. Sublimation | ii. Distillation | iii. Evaporation | iv. Filtration | v. Condensation",
+      "hi": "सही मिलान चुनें: i. ऊर्ध्वपातन | ii. आसवन | iii. वाष्पीकरण | iv. निस्पंदन | v. संघनन"
+    },
+    "options": {
+      "en": [
+        "i-3, ii-1, iii-5, iv-4, v-2",
+        "i-1, ii-2, iii-3, iv-4, v-5",
+        "i-2, ii-1, iii-5, iv-4, v-3",
+        "i-4, ii-5, iii-2, iv-1, v-3"
+      ],
+      "hi": [
+        "i-3, ii-1, iii-5, iv-4, v-2",
+        "i-1, ii-2, iii-3, iv-4, v-5",
+        "i-2, ii-1, iii-5, iv-4, v-3",
+        "i-4, ii-5, iii-2, iv-1, v-3"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Sublimation=2, Distillation=1, Evaporation=5, Filtration=4, Condensation=3.",
+      "hi": "सही मिलान: i-2, ii-1, iii-5, iv-4, v-3."
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Physical separation techniques are core chemistry methods used to isolate components of mixtures based on differences in their physical properties such as boiling point, particle size, vapour pressure, and solubility without altering their chemical identities.<br>• <b>Mechanism / Key Facts:</b> Sublimation converts a solid directly to gas (e.g., camphor, iodine, ammonium chloride, naphthalene) = 2; Distillation separates miscible liquids with different boiling points (e.g., acetone and water) = 1; Evaporation turns liquid to vapour below its boiling point to recover dissolved solids (e.g., salt from sea water) = 5; Filtration separates insoluble solids from liquids using porous barriers (e.g., sand and water) = 4; Condensation converts gas or vapour back into liquid upon cooling (e.g., water cycle, distillation setup) = 3.<br>• <b>Exam Application:</b> BPSC and state PCS exams frequently test matching-type separation questions where standard everyday laboratory techniques and classic examples (like camphor sublimation or fractional petroleum distillation) are paired together.",
+      "hi": "• <b>अवधारणा:</b> भौतिक पृथक्करण तकनीकें रसायन विज्ञान की वे मुख्य विधियाँ हैं जिनका उपयोग मिश्रण के घटकों को उनके क्वथनांक, कण आकार, वाष्प दाब और घुलनशीलता जैसे भौतिक गुणों में अंतर के आधार पर उनकी रासायनिक पहचान बदले बिना अलग करने के लिए किया जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> ऊर्ध्वपातन ठोस से सीधे गैस में बदलना है (जैसे कपूर, आयोडीन, अमोनियम क्लोराइड, नेफ़थलीन) = 2; आसवन अलग-अलग क्वथनांक वाले घुलनशील द्रवों को अलग करता है (जैसे एसीटोन और पानी) = 1; वाष्पीकरण घुले हुए ठोस पदार्थों को प्राप्त करने के लिए द्रव को क्वथनांक से नीचे वाष्प में बदलता है (जैसे समुद्री जल से नमक) = 5; निस्पंदन छिद्रपूर्ण बाधाओं का उपयोग करके अघुलनशील ठोस पदार्थों को द्रवों से अलग करता है (जैसे रेत और पानी) = 4; संघनन ठंडा होने पर गैस या वाष्प को वापस द्रव में परिवर्तित करता है (जैसे जल चक्र, आसवन सेटअप) = 3।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाओं में मिलान वाले पृथक्करण प्रश्न अक्सर पूछे जाते हैं जहाँ मानक प्रयोगशाला तकनीकों और क्लासिक उदाहरणों (जैसे कपूर का ऊर्ध्वपातन या पेट्रोलियम का प्रभाजी आसवन) का मिलान कराया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (i-3, ii-1, iii-5, iv-4, v-2):</b> Incorrectly pairs Sublimation with condensation/gas-to-liquid (3) instead of direct solid-to-gas transition, disrupting the scientific logic of phase changes.<br>• <b>Option B (i-1, ii-2, iii-3, iv-4, v-5):</b> Misattributes Sublimation to distillation (1) and Distillation to sublimation (2), completely scrambling the fundamental definitions of phase transitions and boiling points.<br>• <b>Option D (i-4, ii-5, iii-2, iv-1, v-3):</b> Swaps filtration (4) with distillation and matches evaporation incorrectly, leading to a flawed combination that violates the standard principles of laboratory separation techniques.",
+      "hi": "• <b>विकल्प A (i-3, ii-1, iii-5, iv-4, v-2):</b> इसमें ऊर्ध्वपातन को सीधे ठोस से गैस में बदलने के बजाय संघनन/गैस-से-द्रव (3) के साथ गलत तरीके से जोड़ा गया है, जिससे प्रावस्था परिवर्तन का वैज्ञानिक तर्क बाधित होता है।<br>• <b>विकल्प B (i-1, ii-2, iii-3, iv-4, v-5):</b> इसमें ऊर्ध्वपातन को आसवन (1) और आसवन को ऊर्ध्वपातन (2) बता दिया गया है, जो प्रावस्था परिवर्तनों और क्वथनांक की बुनियादी परिभाषाओं को पूरी तरह भ्रमित करता है।<br>• <b>Option D (i-4, ii-5, iii-2, iv-1, v-3):</b> यह निस्पंदन (4) को आसवन के साथ बदल देता है और वाष्पीकरण का गलत मिलान करता है, जिससे प्रयोगशाला पृथक्करण तकनीकों के सिद्धांतों का उल्लंघन होता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Sublimation Examples:</b> Classic substances that sublime upon heating include ammonium chloride (NH₄Cl), camphor (C₁₀H₁₆O), iodine (I₂), dry ice (solid CO₂), and naphthalene balls.<br>• <b>Fractional Distillation Application:</b> Used when the boiling point difference between two miscible liquids is less than 25 K, widely applied in petroleum refineries to separate crude oil into gasoline, diesel, and kerosene.<br>• <b>Centrifugation Principle:</b> Operating on Stokes' law, dense particles are forced to the bottom while lighter stay at top under rapid spinning, used in blood tests and separating cream from milk.<br><b>Confusion Killer:</b><br>• <b>Simple Distillation</b> (separates miscible liquids with large boiling point difference, e.g., water and acetone) vs <b>Fractional Distillation</b> (separates liquids with close boiling points using a fractionating column, e.g., petroleum components or liquid air) vs <b>Separating Funnel</b> (separates immiscible liquids like oil and water based on density differences).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sublimation vs Evaporation Phase Boundary</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students often think evaporation occurs only at the boiling point of a liquid and that sublimation produces a liquid intermediate stage.<br><b>Reality:</b> Evaporation takes place at *any* temperature below the boiling point from the surface of the liquid, whereas sublimation involves zero liquid phase—transitioning straight from solid to gas and vice-versa.<br><b>Trap 2: Simple vs Fractional Distillation for Miscible Liquids</b> [CDS / NDA / BPSC]<br><b>Myth:</b> Aspirants assume all miscible liquid mixtures can be separated using standard simple distillation apparatus.<br><b>Reality:</b> If the boiling point difference between two miscible liquids is less than 25 Kelvin, simple distillation fails because their vapors rise together; a fractionating column packed with glass beads must be used instead.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ऊर्ध्वपातन के उदाहरण:</b> गर्म करने पर सीधे वाष्प में बदलने वाले पदार्थ अमोनियम क्लोराइड (NH₄Cl), कपूर (C₁₀H₁₆O), आयोडीन (I₂), शुष्क बर्फ (ठोस CO₂) और नेफ़थलीन की गोलियाँ हैं।<br>• <b>प्रभाजी आसवन अनुप्रयोग:</b> इसका उपयोग तब किया जाता है जब दो घुलनशील द्रवों के बीच क्वथनांक का अंतर 25 K से कम होता है, पेट्रोलियम रिफाइंडियों में कच्चे तेल से पेट्रोल, डीज़ल और केरोसिन अलग करने में व्यापक रूप से प्रयुक्त।<br>• <b>अपकेंद्रीकरण सिद्धांत:</b> स्टोक के नियम पर कार्य करते हुए, तेजी से घूमने पर घने कण नीचे बैठ जाते हैं जबकि हल्के ऊपर रहते हैं, रक्त परीक्षण और दूध से क्रीम अलग करने में प्रयुक्त।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>साधारण आसवन</b> (बड़े क्वथनांक अंतर वाले घुलनशील द्रवों को अलग करता है, जैसे पानी और एसीटोन) बनाम <b>प्रभाजी आसवन</b> (फ्रैक्शनेटिंग कॉलम का उपयोग करके पास के क्वथनांक वाले द्रवों को अलग करता है, जैसे पेट्रोलियम घटक या तरल हवा) बनाम <b>पृथक्करण कीप</b> (घनत्व अंतर के आधार पर तेल और पानी जैसे अमिश्रणीय द्रवों को अलग करती है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: ऊर्ध्वपातन बनाम वाष्पीकरण प्रावस्था सीमा</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि वाष्पीकरण केवल क्वथनांक पर होता है और ऊर्ध्वपातन में बीच में द्रव अवस्था आती है।<br><b>सत्य:</b> वाष्पीकरण क्वथनांक से नीचे *किसी भी* तापमान पर द्रव की सतह से होता है, जबकि ऊर्ध्वपातन में कोई द्रव अवस्था नहीं होती—यह सीधे ठोस से गैस में बदलता है।<br><b>ट्रैप 2: घुलनशील द्रवों के लिए साधारण बनाम प्रभाजी आसवन</b> [CDS / NDA / BPSC]<br><b>भ्रम:</b> अभ्यर्थी मानते हैं कि सभी घुलनशील द्रव मिश्रणों को साधारण आसवन उपकरण से अलग किया जा सकता है।<br><b>सत्य:</b> यदि दो घुलनशील द्रवों के बीच क्वथनांक का अंतर 25 केल्विन से कम है, तो साधारण आसवन विफल हो जाता है क्योंकि उनकी वाष्प एक साथ ऊपर उठती है; इसके लिए कांच के मोतियों से भरे प्रभाजी स्तंभ (Fractionating column) का उपयोग करना पड़ता है।"
+    },
+    "didYouKnow": {
+      "en": "Dry ice, which undergoes sublimation at room temperature instead of melting into a liquid, is actually solid carbon dioxide (CO₂) kept at -78.5°C and is widely used in theatrical fog effects and rapid food refrigeration because it leaves behind zero liquid residue.",
+      "hi": "शुष्क बर्फ (Dry ice), जो पिघलकर द्रव बनने के बजाय कमरे के तापमान पर सीधे ऊर्ध्वपातन से गैस बनती है, वास्तव में ठोस कार्बन डाइऑक्साइड (CO₂) है जिसे -78.5°C पर रखा जाता है। इसका उपयोग नाटकीय कोहरे के प्रभावों और खाद्य पदार्थों को तेजी से ठंडा करने में किया जाता है क्योंकि यह पीछे कोई द्रव अवशेष नहीं छोड़ती।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aso_76",
+    "subject": "Science",
+    "topic": "Environmental & Atmospheric Chemistry",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which of the following statements is INCORRECT?",
+      "hi": "निम्नलिखित में से कौन-सा कथन गलत है?"
+    },
+    "options": {
+      "en": [
+        "Greenhouse effect is a natural phenomenon",
+        "Eutrophication in freshwater bodies is a natural phenomenon",
+        "Ozone in the upper part of the atmosphere is harmful to animals",
+        "Most forests have been lost in tropical areas"
+      ],
+      "hi": [
+        "ग्रीनहाउस प्रभाव एक प्राकृतिक घटना है",
+        "मीठे जल निकायों में सुपोषण एक प्राकृतिक घटना है",
+        "वायुमंडल के ऊपरी भाग में ओज़ोन जंतुओं के लिए हानिकारक है",
+        "उष्णकटिबंधीय क्षेत्रों में अधिकांश वन नष्ट हो गए हैं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Stratospheric ozone in the upper atmosphere protects life from UV radiation.",
+      "hi": "ऊपरी वायुमंडल में ओज़ोन परत हानिकारक UV किरणों से सुरक्षा करती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ozone (O₃) exhibits a dual character depending on its atmospheric location. Stratospheric ozone ('Good Ozone'), located in the upper atmosphere between 15 km and 30 km, acts as an indispensable protective shield absorbing lethal solar ultraviolet (UVB and UVC) radiation, preventing skin cancer, cataracts, and cellular mutations in animals.<br>• <b>Mechanism / Key Facts:</b> The statement claiming that 'Ozone in the upper part of the atmosphere is harmful to animals' is factually <b>INCORRECT</b> (and therefore the correct answer). Ozone is detrimental only in the lower troposphere ('Bad Ozone'), where it forms through photochemical reactions between NOx and VOCs, acting as a toxic secondary pollutant that damages respiratory tracts and plant tissues.<br>• <b>Exam Application:</b> The thickness of the stratospheric ozone layer is measured in <b>Dobson Units (DU)</b> (1 DU = 0.01 mm of pure ozone at standard temperature and pressure). Ozone depletion caused by chlorofluorocarbons (CFCs) led to the adoption of the historic Montreal Protocol in 1987.",
+      "hi": "• <b>अवधारणा:</b> ओज़ोन (O₃) वायुमंडल में अपनी स्थिति के आधार पर दोहरा प्रभाव दर्शाती है। वायुमंडल के ऊपरी भाग यानी समताप मंडल (Stratosphere, 15–30 किमी) में पाई जाने वाली ओज़ोन <b>'अच्छी ओज़ोन'</b> कहलाती है; यह सूर्य से आने वाली हानिकारक पराबैंगनी किरणों (UV-B व UV-C) को सोखकर जीवों की रक्षा करती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> प्रश्न में गलत कथन पूछा गया है। कथन C—'वायुमंडल के ऊपरी भाग में ओज़ोन जंतुओं के लिए हानिकारक है'—पूरी तरह <b>गलत</b> है (इसलिए सही उत्तर है)। ओज़ोन केवल निचले क्षोभमंडल (Troposphere) में हानिकारक ('बुरी ओज़ोन') होती है, जहाँ यह प्रकाश-रासायनिक धुंध (Photochemical smog) का हिस्सा बनकर श्वसन तंत्र को नुकसान पहुँचाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> समताप मंडलीय ओज़ोन परत की मोटाई <b>डॉबसन यूनिट (DU)</b> में मापी जाती है। CFCs द्वारा ओज़ोन क्षरण को रोकने के लिए 1987 में ऐतिहासिक मॉन्ट्रियल प्रोटोकॉल हस्ताक्षरित हुआ था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Greenhouse effect is a natural phenomenon):</b> This statement is correct. The natural greenhouse effect keeps Earth's average surface temperature at a hospitable +15 °C; without it, Earth would be a frozen wasteland at around -18 °C.<br>• <b>Option B (Eutrophication in freshwater bodies is a natural phenomenon):</b> This statement is correct. Natural eutrophication is the normal ecological aging of a water body over centuries as nutrients accumulate; human pollution merely accelerates it ('cultural eutrophication').<br>• <b>Option D (Most forests have been lost in tropical areas):</b> This statement is correct. According to standard NCERT ecology data, nearly 40% of forests have been cleared in the tropics compared to only about 1% in temperate regions.",
+      "hi": "• <b>विकल्प A (ग्रीनहाउस प्रभाव एक प्राकृतिक घटना है):</b> यह कथन सही है। प्राकृतिक ग्रीनहाउस प्रभाव के कारण ही पृथ्वी का औसत तापमान लगभग +15 °C बना रहता है; इसके बिना पृथ्वी का तापमान -18 °C तक गिर जाता और जीवन असंभव होता।<br>• <b>विकल्प B (मीठे जल निकायों में सुपोषण एक प्राकृतिक घटना है):</b> यह कथन सही है। झीलों में पोषक तत्वों के क्रमिक जमाव से होने वाला सुपोषण (Eutrophication) एक प्राकृतिक भू-वैज्ञानिक प्रक्रिया है; मानव जनित प्रदूषण इसे केवल अत्यधिक तीव्र ('त्वरित सुपोषण') कर देता है।<br>• <b>विकल्प D (उष्णकटिबंधीय क्षेत्रों में अधिकांश वन नष्ट हो गए हैं):</b> यह कथन सही है। NCERT के अनुसार, उष्णकटिबंधीय (Tropical) क्षेत्रों में लगभग 40% वन नष्ट हो चुके हैं, जबकि समशीतोष्ण (Temperate) क्षेत्रों में केवल 1% वनों का नुकसान हुआ है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Good Ozone vs Bad Ozone:</b> Stratospheric ozone (15–30 km) protects biosphere from UV radiation = <b>Good Ozone</b>; Tropospheric ground-level ozone (formed by NOx + Volatile Organic Compounds + Sunlight) causes severe lung and crop damage = <b>Bad Ozone</b>.<br>• <b>Ozone Hole Metric:</b> An 'ozone hole' is defined when the total column ozone concentration falls below <b>220 Dobson Units (DU)</b>, typically observed over Antarctica in September–October.<br>• <b>Key Treaties:</b> Vienna Convention (1985) for protection of the ozone layer, Montreal Protocol (1987) for phasing out Ozone Depleting Substances (ODS), and Kigali Amendment (2016) for phasing down HFCs.<br><b>Confusion Killer:</b><br>• <b>Tropospheric Ozone</b> (Bad: toxic secondary air pollutant, smog component) vs <b>Stratospheric Ozone</b> (Good: UV shield, vital for life) vs <b>Greenhouse Gas Nature</b> (Ozone actually acts as a greenhouse gas in both layers, but its protective UV filter in the stratosphere overwhelmingly benefits living organisms).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Natural vs Anthropogenic Phenomena</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants often mark 'Greenhouse effect' or 'Eutrophication' as wrong statements because they view them strictly as man-made pollution problems.<br><b>Reality:</b> Both Greenhouse Effect and Eutrophication are fundamentally <b>natural ecological phenomena</b> that maintain planetary warmth and drive aquatic succession; human actions only hyper-accelerate them.<br><b>Trap 2: Troposphere vs Stratosphere Ozone Roles</b> [CDS / NDA / SSC CGL]<br><b>Myth:</b> Assuming ozone is toxic and harmful everywhere in the atmosphere.<br><b>Reality:</b> Ozone is lethal at ground level (Troposphere) where animals breathe it, but 100% protective and beneficial in the upper atmosphere (Stratosphere).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अच्छी ओज़ोन बनाम बुरी ओज़ोन:</b> समताप मंडल (15–30 किमी) में उपस्थित ओज़ोन हानिकारक UV किरणों को रोकती है = <b>अच्छी ओज़ोन</b>; क्षोभमंडल में वाहनों व उद्योगों के धुएँ से बनने वाली जमीनी ओज़ोन फेफड़ों को नुकसान पहुँचाती है = <b>बुरी ओज़ोन</b>।<br>• <b>ओज़ोन छिद्र का पैमाना:</b> जब वायुमंडलीय ओज़ोन का स्तर <b>220 डॉबसन यूनिट (DU)</b> से नीचे गिर जाता है, तो उसे 'ओज़ोन छिद्र' कहा जाता है; यह प्रतिवर्ष सितंबर-अक्टूबर में अंटार्कटिका के ऊपर देखा जाता है।<br>• <b>अंतरराष्ट्रीय समझौते:</b> वियना कन्वेंशन (1985), मॉन्ट्रियल प्रोटोकॉल (1987 - ODS पदार्थों पर रोक), और किगाली संशोधन (2016 - HFCs को चरणबद्ध रूप से घटाना)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>क्षोभमंडलीय ओज़ोन</b> (बुरी: द्वितीयक प्रदूषक, प्रकाश-रासायनिक धुंध का मुख्य घटक) बनाम <b>समतापमंडलीय ओज़ोन</b> (अच्छी: जीवन रक्षक UV ढाल) बनाम <b>ग्रीनहाउस गैस प्रभाव</b> (ओज़ोन दोनों स्तरों पर ग्रीनहाउस प्रभाव भी डालती है, किंतु समताप मंडल में इसकी मुख्य भूमिका पराबैंगनी किरणों से रक्षा करना है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्राकृतिक बनाम मानवजनित प्रभाव का भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र 'ग्रीनहाउस प्रभाव' और 'सुपोषण' (Eutrophication) को केवल मानवकृत प्रदूषण मानकर उन्हें गलत कथन समझ लेते हैं।<br><b>सत्य:</b> ग्रीनहाउस प्रभाव और सुपोषण दोनों मूलतः <b>प्राकृतिक प्रक्रियाएँ</b> हैं; मानव गतिविधियों ने केवल उनकी दर को असंतुलित और तीव्र किया है।<br><b>ट्रैप 2: क्षोभमंडल बनाम समताप मंडल ओज़ोन का जाल</b> [CDS / NDA / SSC CGL]<br><b>भ्रम:</b> ओज़ोन को हर जगह हानिकारक मान लेना।<br><b>सत्य:</b> ओज़ोन श्वसन स्तर (क्षोभमंडल) पर विषैली है, परंतु ऊपरी वायुमंडल (समताप मंडल) में यह जीवों के लिए सुरक्षा कवच का कार्य करती है।"
+    },
+    "didYouKnow": {
+      "en": "A single chlorine free-radical released from chlorofluorocarbons (CFCs) in the stratosphere can break down more than 100,000 ozone molecules through a catalytic chain reaction before being removed from the atmosphere.",
+      "hi": "समताप मंडल में क्लोरोफ्लोरोकार्बन (CFC) से अलग हुआ क्लोरीन का केवल एक मुक्त मूलक (Free radical), वायुमंडल से हटने से पहले एक लाख (1,00,000) से अधिक ओज़ोन अणुओं को नष्ट कर सकता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aso_86",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+    "exams": [
+      "BPSC",
+      "BPSC ASO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Chloramine-T is a:",
+      "hi": "क्लोरामीन-T है एक:"
+    },
+    "options": {
+      "en": [
+        "Disinfectant",
+        "Antipyretic",
+        "Antiseptic",
+        "Analgesic"
+      ],
+      "hi": [
+        "कीटाणुनाशक",
+        "ज्वरनाशक",
+        "प्रतिसेपक (Antiseptic)",
+        "वेदनाशामक"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Chloramine-T is widely used as a mild antiseptic and water disinfectant; in NCERT Class 12 Chemistry, it is listed under antiseptics.",
+      "hi": "NCERT के अनुसार क्लोरामीन-T एक प्रतिसेपक (Antiseptic) के रूप में उपयोग किया जाता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An <b>antiseptic</b> is a mild antimicrobial agent applied directly to <b>living tissues</b> (wounds, cuts, ulcers, and diseased skin) to kill or arrest the growth of microorganisms without damaging host cells. <b>Chloramine-T</b> (sodium N-chloro-p-toluenesulfonamide) is a classic chlorine-releasing mild antiseptic.<br>• <b>Mechanism / Key Facts:</b> When dissolved in water or exposed to tissue fluids, Chloramine-T slowly hydrolyzes to release <b>hypochlorous acid (HOCl)</b> and active chlorine (Cl⁺), which oxidize bacterial cell membranes and enzymes gently without causing severe chemical burns on living flesh.<br>• <b>Exam Application:</b> Directly tested from NCERT Class 12 Chemistry ('Chemistry in Everyday Life'): standard PYQ antiseptics include <b>Chloramine-T</b>, <b>Dettol</b> (chloroxylenol + terpineol), <b>Bithionol</b> (added to medicated soaps), <b>Tincture of Iodine</b> (2–3% iodine in alcohol-water), and <b>0.2% phenol</b> (whereas 1% phenol is a disinfectant).",
+      "hi": "• <b>अवधारणा:</b> <b>प्रतिसेपक (Antiseptic)</b> वे हल्के सूक्ष्मजीवनाशी रसायन हैं जिन्हें <b>जीवित ऊतकों</b> (घाव, कटने, छाले या संक्रमित त्वचा) पर सुरक्षित रूप से लगाकर जीवाणुओं को नष्ट या नियंत्रित किया जाता है। <b>क्लोरामीन-T</b> (सोडियम N-क्लोरो-p-टॉल्यूईनसल्फोनामाइड) क्लोरीन मुक्त करने वाला एक प्रमुख सौम्य प्रतिसेपक है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> जल या घाव की नमी के संपर्क में आने पर क्लोरामीन-T धीरे-धीरे जल-अपघटित होकर <b>हाइपोक्लोरस अम्ल (HOCl)</b> और सक्रिय क्लोरीन (Cl⁺) मुक्त करता है, जो जीवित कोशिकाओं को जलाए बिना जीवाणुओं के एंजाइम व प्रोटीन को ऑक्सीकृत कर नष्ट कर देता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह सीधे NCERT कक्षा 12 रसायन विज्ञान ('दैनिक जीवन में रसायन') का तथ्य है: प्रमुख PYQ प्रतिसेपकों में <b>क्लोरामीन-T</b>, <b>डेटॉल</b> (क्लोरोज़ाइलिनॉल + टर्पीनियॉल), <b>बायोथायोनॉल</b> (औषधीय साबुनों में), <b>आयोडीन का टिंक्चर</b> (अल्कोहल-जल में 2–3% आयोडीन) और <b>0.2% फीनॉल</b> (जबकि 1% फीनॉल कीटाणुनाशक है) शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Disinfectant):</b> Disinfectants are harsh antimicrobials applied only to <b>non-living (inanimate) surfaces</b> such as floors, drains, and instruments because they harm living skin. <b>PYQ Examples:</b> 1% phenol solution, bleaching powder (CaOCl₂), and 0.2–0.4 ppm chlorine in water.<br>• <b>Option B (Antipyretic):</b> Antipyretics are oral/systemic drugs that lower elevated body temperature (<b>fever</b>) by acting on the hypothalamus. <b>PYQ Examples:</b> Paracetamol (acetaminophen), Aspirin, and Phenacetin.<br>• <b>Option D (Analgesic):</b> Analgesics reduce or abolish <b>pain</b> without causing loss of consciousness or paralysis. <b>PYQ Examples:</b> Non-narcotic (Aspirin, Ibuprofen, Paracetamol) and Narcotic (Morphine, Codeine).",
+      "hi": "• <b>विकल्प A (कीटाणुनाशक / Disinfectant):</b> कीटाणुनाशक वे तीव्र रसायन हैं जिनका उपयोग केवल <b>निर्जीव वस्तुओं</b> (फर्श, नालियाँ, शल्य उपकरण) पर किया जाता है क्योंकि ये जीवित ऊतकों को नुकसान पहुँचाते हैं। <b>PYQ उदाहरण:</b> 1% फीनॉल विलयन, ब्लीचिंग पाउडर (CaOCl₂) और जल में 0.2–0.4 ppm क्लोरीन।<br>• <b>विकल्प B (ज्वरनाशक / Antipyretic):</b> ज्वरनाशक वे औषधियाँ हैं जो हाइपोथैलेमस पर कार्य करके शरीर के बढ़े हुए तापमान (<b>बुखार</b>) को कम करती हैं। <b>PYQ उदाहरण:</b> पैरासिटामोल, एस्पिरिन और फेनासिटिन।<br>• <b>विकल्प D (वेदनाशामक / Analgesic):</b> वेदनाशामक औषधियाँ चेतना खोए बिना <b>दर्द</b> को कम या समाप्त करती हैं। <b>PYQ उदाहरण:</b> नॉन-नार्कोटिक (एस्पिरिन, इबुप्रोफेन, पैरासिटामोल) और नार्कोटिक (मॉर्फिन, कोडीन)।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Concentration Rule (Phenol Dual Action):</b> The same chemical can act as either depending on strength—<b>0.2% Phenol</b> is safe as an <b>antiseptic</b> on skin, whereas <b>1% Phenol</b> acts as a harsh <b>disinfectant</b> for floors and drains.<br>• <b>Must-Know NCERT Antiseptic Composition Facts:</b> <b>Dettol</b> = Chloroxylenol + Terpineol; <b>Tincture of Iodine</b> = 2–3% Iodine in alcohol-water; <b>Iodoform (CHI₃)</b> = wound antiseptic; <b>Boric acid</b> (dilute aqueous solution) = weak antiseptic for eyes; <b>Bithionol</b> = added to soaps to eliminate body odour microbes.<br><b>Confusion Killer:</b><br>• <b>Antiseptic</b> (Applied to <b>living tissues</b>: Chloramine-T, Dettol, Tincture of Iodine, 0.2% Phenol) vs <b>Disinfectant</b> (Applied to <b>inanimate objects</b>: 1% Phenol, Bleaching powder, Formalin) vs <b>Antibiotic</b> (Taken <b>internally</b> to kill microbes inside the body: Penicillin, Ofloxacin, Tetracycline).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Every Chlorine Compound Is NOT a Disinfectant</b> [BPSC / SSC]<br><b>Myth:</b> Seeing 'Chlor-' in Chloramine-T and knowing chlorine/bleaching powder disinfects water, students immediately mark Disinfectant.<br><b>Reality:</b> While free chlorine (0.2–0.4 ppm) and bleaching powder are disinfectants, <b>Chloramine-T</b> releases active chlorine slowly and mildly, so it is safely used on wounds and classified as an <b>antiseptic</b>.<br><b>Trap 2: Dual Action of Aspirin & Paracetamol (Analgesic + Antipyretic)</b> [BPSC / CDS / RRB]<br><b>Myth:</b> Candidates often treat Aspirin strictly as an analgesic or strictly as an antipyretic.<br><b>Reality:</b> Both <b>Aspirin</b> (acetylsalicylic acid) and <b>Paracetamol</b> act as both <b>analgesics</b> (pain relief) and <b>antipyretics</b> (fever reduction); Aspirin additionally inhibits blood platelet clotting and helps prevent heart attacks.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सांद्रता नियम (फीनॉल की दोहरी भूमिका):</b> एक ही रसायन सांद्रता के अनुसार दोनों काम कर सकता है—<b>0.2% फीनॉल</b> त्वचा के लिए <b>प्रतिसेपक (Antiseptic)</b> है, जबकि <b>1% फीनॉल</b> फर्श व नालियों के लिए <b>कीटाणुनाशक (Disinfectant)</b> है।<br>• <b>प्रमुख NCERT प्रतिसेपक संघटन तथ्य:</b> <b>डेटॉल</b> = क्लोरोज़ाइलिनॉल + टर्पीनियॉल; <b>आयोडीन टिंक्चर</b> = अल्कोहल-जल में 2–3% आयोडीन; <b>आयोडोफॉर्म (CHI₃)</b> = घावों का प्रतिसेपक; <b>बोरिक अम्ल</b> (तनु जलीय विलयन) = आँखों के लिए दुर्बल प्रतिसेपक; <b>बायोथायोनॉल</b> = दुर्गंध पैदा करने वाले जीवाणुओं को रोकने हेतु साबुनों में मिलाया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रतिसेपक / Antiseptic</b> (<b>जीवित ऊतकों</b> पर: क्लोरामीन-T, डेटॉल, आयोडीन टिंक्चर, 0.2% फीनॉल) बनाम <b>कीटाणुनाशक / Disinfectant</b> (<b>निर्जीव सतहों</b> पर: 1% फीनॉल, ब्लीचिंग पाउडर, फॉर्मेलिन) बनाम <b>प्रतिजैविक / Antibiotic</b> (शरीर के <b>भीतर</b> जीवाणु नष्ट करने हेतु: पेनिसिलिन, ओफ़्लॉक्सासिन, टेट्रासाइक्लिन)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्लोरीन युक्त हर यौगिक कीटाणुनाशक नहीं होता</b> [BPSC / SSC]<br><b>भ्रम:</b> क्लोरामीन-T नाम में 'क्लोर' देखकर और ब्लीचिंग पाउडर/क्लोरीन को जल कीटाणुनाशक जानकर छात्र इसे कीटाणुनाशक मान लेते हैं।<br><b>सत्य:</b> मुक्त क्लोरीन (0.2–0.4 ppm) व ब्लीचिंग पाउडर कीटाणुनाशक हैं, किंतु <b>क्लोरामीन-T</b> सक्रिय क्लोरीन को बहुत धीरे और सौम्य रूप से छोड़ता है, इसलिए यह घावों पर प्रयुक्त <b>प्रतिसेपक (Antiseptic)</b> है।<br><b>ट्रैप 2: एस्पिरिन और पैरासिटामोल की दोहरी भूमिका</b> [BPSC / CDS / RRB]<br><b>भ्रम:</b> छात्र एस्पिरिन को केवल दर्द निवारक या केवल बुखार की दवा मान लेते हैं।<br><b>सत्य:</b> <b>एस्पिरिन</b> (एसिटिलसैलिसिलिक अम्ल) और <b>पैरासिटामोल</b> दोनों <b>वेदनाशामक (Analgesic)</b> और <b>ज्वरनाशक (Antipyretic)</b> दोनों हैं; इसके अलावा एस्पिरिन रक्त का थक्का जमने (प्लेटलेट एकत्रीकरण) से भी रोकती है, जिससे हृदयाघात से बचाव में मदद मिलती है।"
+    },
+    "didYouKnow": {
+      "en": "During World War I, chemist Henry Drysdale Dakin and surgeon Alexis Carrel revolutionized battlefield wound care using stabilized chlorine antiseptics (Dakin's solution and Chloramine-T) to continuously irrigate deep shrapnel wounds—saving thousands of soldiers from fatal gas gangrene decades before penicillin became available.",
+      "hi": "प्रथम विश्व युद्ध के दौरान रसायनज्ञ हेनरी ड्रायस्डेल डैकिन और सर्जन एलेक्सिस कैरेल ने गहरे युद्ध घावों की लगातार धुलाई के लिए स्थिर क्लोरीन प्रतिसेपकों (डैकिन विलयन और क्लोरामीन-T) का उपयोग करके क्रांति ला दी—जिससे पेनिसिलिन की उपलब्धता से दशकों पहले हजारों सैनिकों की जान घातक गैस गैंग्रीन से बचाई जा सकी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aso_98",
+    "subject": "Science",
+    "topic": "Periodic Table & Chemical Bonding",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "In which compound is Manganese present in its highest oxidation state?",
+      "hi": "किसमें मैंगनीज उच्चतम ऑक्सीकरण अवस्था में मौजूद है?"
+    },
+    "options": {
+      "en": [
+        "KMnO₄",
+        "Mn₂(CO)₁₀",
+        "MnO₄²⁻",
+        "MnO₂"
+      ],
+      "hi": [
+        "KMnO₄",
+        "Mn₂(CO)₁₀",
+        "MnO₄²⁻",
+        "MnO₂"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "In KMnO4, Manganese has its maximum oxidation state of +7.",
+      "hi": "KMnO4 में मैंगनीज अपनी उच्चतम ऑक्सीकरण अवस्था (+7) में होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Oxidation State):</b> Oxidation state (oxidation number) is the hypothetical charge an atom would carry if all its chemical bonds were 100% ionic. For any transition metal, the maximum possible oxidation state equals the total number of valence electrons available in its outermost <i>s</i> and partially filled <i>(n−1)d</i> orbitals.<br>• <b>Mechanism / Key Facts:</b> Manganese (<b>Mn</b>, atomic number <b>25</b>) has the ground-state electronic configuration <b>[Ar] 3d⁵ 4s²</b>—giving <b>7 valence electrons</b> (five in 3d + two in 4s). In Potassium Permanganate (<b>KMnO₄</b>), the compound is neutral (total charge = 0), Potassium (alkali metal, Group 1) is <b>+1</b>, and each Oxygen is <b>−2</b>. Setting up the balance: <b>(+1) + x + 4(−2) = 0 → x − 7 = 0 → x = +7</b>.<br>• <b>Exam Application:</b> <b>+7</b> is the highest oxidation state achievable by Manganese—and in fact the highest shown by any element in the entire <b>3d transition series</b> (Scandium to Zinc). Because Mn⁷⁺ cannot lose any more electrons, KMnO₄ acts purely as a <b>powerful oxidizing agent</b> (it can only be reduced, never oxidized further).",
+      "hi": "• <b>अवधारणा (ऑक्सीकरण अवस्था):</b> ऑक्सीकरण अवस्था वह काल्पनिक आवेश है जो किसी परमाणु पर तब होता जब उसके सभी रासायनिक बंध पूर्णतः आयनिक होते। किसी भी संक्रमण धातु (Transition Metal) की अधिकतम संभव ऑक्सीकरण अवस्था उसके बाह्यतम <i>s</i> और आंशिक भरे <i>(n−1)d</i> कक्षकों के कुल संयोजकता इलेक्ट्रॉनों के योग के बराबर होती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> मैंगनीज (<b>Mn</b>, परमाणु क्रमांक <b>25</b>) का इलेक्ट्रॉनिक विन्यास <b>[Ar] 3d⁵ 4s²</b> है, जिसमें कुल <b>7 संयोजकता इलेक्ट्रॉन</b> हैं। पोटैशियम परमैंगनेट (<b>KMnO₄</b>) एक उदासीन यौगिक है, जिसमें पोटैशियम (क्षार धातु, वर्ग 1) = <b>+1</b> और प्रत्येक ऑक्सीजन = <b>−2</b> होता है। गणना: <b>(+1) + x + 4(−2) = 0 → x − 7 = 0 → x = +7</b>।<br>• <b>परीक्षा अनुप्रयोग:</b> <b>+7</b> मैंगनीज की उच्चतम संभव ऑक्सीकरण अवस्था है और संपूर्ण <b>3d संक्रमण श्रेणी</b> (स्कैंडियम से जिंक तक) के किसी भी तत्व द्वारा दिखाई जाने वाली अधिकतम अवस्था है। चूँकि Mn⁷⁺ और इलेक्ट्रॉन नहीं त्याग सकता, इसलिए KMnO₄ केवल एक <b>प्रबल ऑक्सीकारक (Oxidizing Agent)</b> के रूप में कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Mn₂(CO)₁₀ | Oxidation state = 0):</b> Dimanganese decacarbonyl is an organometallic complex containing <b>Carbon Monoxide (CO)</b>, which is a <b>neutral ligand</b> (charge = 0). Thus 2x + 10(0) = 0 → <b>x = 0</b>. Transition metals in metal carbonyls like Ni(CO)₄ and Fe(CO)₅ routinely sit at oxidation state <b>0</b>.<br>• <b>Option C (MnO₄²⁻ | Oxidation state = +6):</b> This is the green <b>manganate ion</b> (found in K₂MnO₄). Because the ion carries a net charge of <b>−2</b>, the calculation gives x + 4(−2) = −2 → <b>x = +6</b>. It is strictly one oxidation state below KMnO₄ and is paramagnetic (1 unpaired d¹ electron).<br>• <b>Option D (MnO₂ | Oxidation state = +4):</b> Manganese dioxide (naturally occurring as the ore <b>pyrolusite</b>) is a neutral oxide: x + 2(−2) = 0 → <b>x = +4</b>. In PYQs, MnO₂ is famous as the <b>depolarizer</b> in dry (Leclanché) cells and as a catalyst in preparing O₂ from KClO₃.",
+      "hi": "• <b>विकल्प B (Mn₂(CO)₁₀ | ऑक्सीकरण अवस्था = 0):</b> डाइमैंगनीज डेकाकार्बोनिल एक कार्बधात्विक यौगिक है जिसमें <b>कार्बन मोनोऑक्साइड (CO)</b> एक <b>उदासीन लिगैंड</b> (आवेश = 0) है। अतः 2x + 10(0) = 0 → <b>x = 0</b>। Ni(CO)₄ और Fe(CO)₅ जैसे धातु कार्बोनिलों में भी धातु की ऑक्सीकरण अवस्था <b>शून्य (0)</b> होती है।<br>• <b>विकल्प C (MnO₄²⁻ | ऑक्सीकरण अवस्था = +6):</b> यह हरे रंग का <b>मैंगनेट आयन</b> है (जैसे K₂MnO₄ में)। इस आयन पर कुल आवेश <b>−2</b> है, इसलिए x + 4(−2) = −2 → <b>x = +6</b>। यह KMnO₄ (+7) से एक स्तर कम है और एक अयुग्मित d¹ इलेक्ट्रॉन के कारण अनुचुंबकीय (Paramagnetic) है।<br>• <b>विकल्प D (MnO₂ | ऑक्सीकरण अवस्था = +4):</b> मैंगनीज डाइऑक्साइड (प्रमुख अयस्क <b>पाइरोलुसाइट</b>) एक उदासीन ऑक्साइड है: x + 2(−2) = 0 → <b>x = +4</b>। परीक्षाओं में MnO₂ शुष्क सेल (लेक्लांशी सेल) में <b>विध्रुवक (Depolarizer)</b> और KClO₃ से O₂ बनाने में उत्प्रेरक के रूप में प्रसिद्ध है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Quick Oxidation-State Ladder of Mn:</b> Manganese shows the widest oxidation-state range in the 3d series: <b>0</b> in Mn₂(CO)₁₀, <b>+2</b> in MnSO₄/MnO (basic, most stable in acid), <b>+3</b> in Mn₂O₃, <b>+4</b> in MnO₂ (amphoteric), <b>+6</b> in K₂MnO₄ (green manganate), and <b>+7</b> in KMnO₄ &amp; Mn₂O₇ (acidic, purple permanganate).<br>• <b>Oxide Nature Rule (Fajan's / Oxidation State Rule):</b> As a transition metal's oxidation state rises, its oxides shift smoothly from <b>basic → amphoteric → acidic</b>. Thus MnO (+2) is basic, MnO₂ (+4) is amphoteric, and Mn₂O₇ (+7) is strongly acidic (forms permanganic acid, HMnO₄, in water).<br>• <b>Highest Known Oxidation State in Periodic Table:</b> While Mn caps the 3d series at +7, <b>Osmium (Os)</b> in OsO₄ and <b>Ruthenium (Ru)</b> in RuO₄ reach <b>+8</b> (commonly asked in CDS/NDA/BPSC).<br><b>Confusion Killer:</b><br>• <b>Permanganate Ion (MnO₄⁻)</b> [Mn = <b>+7</b>, <b>Purple/Violet</b>, d⁰ = <b>Diamagnetic</b>, e.g. KMnO₄] vs <b>Manganate Ion (MnO₄²⁻)</b> [Mn = <b>+6</b>, <b>Green</b>, d¹ = <b>Paramagnetic</b>, e.g. K₂MnO₄] vs <b>Dichromate Ion (Cr₂O₇²⁻)</b> [Cr = <b>+6</b>, <b>Orange</b>, e.g. K₂Cr₂O₇].<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Deep Purple Colour of KMnO₄ — Not d–d Transition!</b> [CDS / NDA / BPSC]<br><b>Myth:</b> Students assume KMnO₄ is intensely purple because transition-metal compounds get colour from d–d electronic transitions.<br><b>Reality:</b> In KMnO₄, Mn⁷⁺ has a <b>3d⁰ configuration</b> (zero d-electrons), so d–d transition is completely impossible. Its deep purple colour arises from <b>Ligand-to-Metal Charge Transfer (LMCT)</b>—temporary electron transfer from filled O²⁻ orbitals to empty Mn⁷⁺ orbitals.<br><b>Trap 2: Neutral Ligand CO &amp; Negative Ion Charge</b> [BPSC / SSC / NDA]<br><b>Myth:</b> Aspirants mistakenly assign O = −2 inside CO of Mn₂(CO)₁₀ (wrongly getting +10) or drop the 2− charge in MnO₄²⁻ (wrongly getting +8).<br><b>Reality:</b> Always treat the whole <b>CO molecule as 0 charge</b> (so Mn = 0 in Mn₂(CO)₁₀), and set the algebraic sum equal to the <b>net ion charge</b> (−2 for MnO₄²⁻ → Mn = +6, −1 for MnO₄⁻ → Mn = +7).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मैंगनीज की ऑक्सीकरण सीढ़ी:</b> 3d श्रेणी में मैंगनीज सर्वाधिक ऑक्सीकरण अवस्थाएँ दिखाता है—<b>0</b> (Mn₂(CO)₁₀), <b>+2</b> (MnSO₄/MnO, क्षारीय व अम्ल में सर्वाधिक स्थायी), <b>+3</b> (Mn₂O₃), <b>+4</b> (MnO₂, उभयधर्मी), <b>+6</b> (K₂MnO₄, हरा मैंगनेट), और <b>+7</b> (KMnO₄ व Mn₂O₇, बैंगनी परमैंगनेट, अम्लीय)।<br>• <b>ऑक्साइड की प्रकृति का नियम:</b> संक्रमण धातु की ऑक्सीकरण अवस्था बढ़ने पर ऑक्साइड की प्रकृति <b>क्षारीय → उभयधर्मी → अम्लीय</b> होती जाती है। इसलिए MnO (+2) क्षारीय, MnO₂ (+4) उभयधर्मी और Mn₂O₇ (+7) प्रबल अम्लीय (जल में HMnO₄ बनाता है) है।<br>• <b>आवर्त सारणी में उच्चतम अवस्था:</b> 3d श्रेणी में Mn अधिकतम +7 दिखाता है, जबकि संपूर्ण आवर्त सारणी में <b>ऑस्मियम (Os)</b> (OsO₄ में) और <b>रुथेनियम (Ru)</b> (RuO₄ में) <b>+8</b> ऑक्सीकरण अवस्था तक पहुँचते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>परमैंगनेट आयन (MnO₄⁻)</b> [Mn = <b>+7</b>, <b>बैंगनी</b>, d⁰ = <b>प्रतिचुंबकीय (Diamagnetic)</b>, जैसे KMnO₄] बनाम <b>मैंगनेट आयन (MnO₄²⁻)</b> [Mn = <b>+6</b>, <b>हरा</b>, d¹ = <b>अनुचुंबकीय (Paramagnetic)</b>, जैसे K₂MnO₄] बनाम <b>डाइक्रोमेट आयन (Cr₂O₇²⁻)</b> [Cr = <b>+6</b>, <b>नारंगी</b>, जैसे K₂Cr₂O₇]।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: KMnO₄ का गहरा बैंगनी रंग d–d संक्रमण से नहीं होता!</b> [CDS / NDA / BPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि KMnO₄ का गहरा रंग अन्य संक्रमण धातु यौगिकों की तरह d–d इलेक्ट्रॉन संक्रमण के कारण होता है।<br><b>सत्य:</b> KMnO₄ में Mn⁷⁺ का विन्यास <b>3d⁰</b> (शून्य d-इलेक्ट्रॉन) है, इसलिए d–d संक्रमण असंभव है। इसका गहरा बैंगनी रंग <b>लिगैंड-टू-मेटल चार्ज ट्रांसफर (LMCT)</b> (O²⁻ से Mn⁷⁺ कक्षकों में क्षणिक इलेक्ट्रॉन स्थानांतरण) से आता है।<br><b>ट्रैप 2: उदासीन लिगैंड CO और आयन का कुल आवेश</b> [BPSC / SSC / NDA]<br><b>भ्रम:</b> छात्र Mn₂(CO)₁₀ में O = −2 मान लेते हैं या MnO₄²⁻ में 2− आवेश को जोड़ना भूल जाते हैं।<br><b>सत्य:</b> संपूर्ण <b>CO अणु का आवेश सदैव 0</b> लें (जिससे Mn₂(CO)₁₀ में Mn = 0 आता है), और आयन की गणना में योग को <b>शुद्ध आवेश</b> के बराबर रखें (MnO₄²⁻ में −2 → Mn = +6; MnO₄⁻ में −1 → Mn = +7)।"
+    },
+    "didYouKnow": {
+      "en": "A dilute alkaline cold solution of KMnO₄ is known in organic chemistry as <b>Baeyer's reagent</b>—it turns from purple to colourless (depositing brown MnO₂) to confirm the presence of double or triple carbon bonds (unsaturation). In India, dilute KMnO₄ crystals are also widely remembered as <i>'Lal Dawa'</i>, historically used to disinfect drinking-water wells and wounds, while Mn₂(CO)₁₀ features a direct Mn–Mn covalent bond obeying the <b>18-electron rule</b> (7 + 5×2 + 1 = 18).",
+      "hi": "कार्बनिक रसायन में KMnO₄ के ठंडे तनु क्षारीय विलयन को <b>बेयर अभिकर्मक (Baeyer's Reagent)</b> कहते हैं—यह असंतृप्त हाइड्रोकार्बन (द्वि/त्रि-बंध) की जाँच में बैंगनी से रंगहीन हो जाता है। भारत में KMnO₄ के क्रिस्टल को बोलचाल में <i>'लाल दवा'</i> भी कहा जाता है (कुएँ के जल और घाव के कीटाणुनाशक के रूप में), जबकि Mn₂(CO)₁₀ में सीधा Mn–Mn सहसंयोजक बंध होता है जो <b>18-इलेक्ट्रॉन नियम</b> (7 + 5×2 + 1 = 18) का पालन करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aso_109",
+    "subject": "Science",
+    "topic": "Acids, Bases, Salts & pH Scale",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which elements are found in high amounts in Hard water?",
+      "hi": "कठोर जल (Hard water) में निम्नलिखित में से कौन-से तत्व अधिक मात्रा में पाए जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "Calcium and Sodium",
+        "Sodium and Magnesium",
+        "Calcium and Magnesium",
+        "Sodium and Manganese"
+      ],
+      "hi": [
+        "कैल्शियम और सोडियम",
+        "सोडियम और मैग्नीशियम",
+        "कैल्शियम और मैग्नीशियम",
+        "सोडियम और मैंगनीज़"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Hardness of water is caused by dissolved bicarbonates, chlorides, and sulfates of Calcium and Magnesium.",
+      "hi": "कठोर जल में कैल्शियम और मैग्नीशियम के लवण अधिक मात्रा में पाए जाते हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hardness in water is primarily caused by dissolved polyvalent metallic cations, predominantly Calcium (Ca²⁺) and Magnesium (Mg²⁺) ions, which react with ordinary sodium-based soap to form an insoluble greyish precipitate called scum (calcium or magnesium stearate) instead of readily producing a rich lather.<br>• <b>Mechanism / Key Facts:</b> Hardness exists in two distinct forms: <b>Temporary Hardness</b> (caused by dissolved bicarbonates of calcium and magnesium, Ca(HCO₃)₂ and Mg(HCO₃)₂, which can be easily removed by simple boiling or adding slaked lime in Clark's process) and <b>Permanent Hardness</b> (caused by dissolved chlorides and sulphates such as CaCl₂, MgCl₂, CaSO₄, and MgSO₄, which cannot be removed by boiling and require chemical softening agents like washing soda Na₂CO₃, Zeolite/Permutit exchange, or synthetic ion-exchange resins).<br>• <b>Exam Application:</b> In BPSC, SSC, and State PCS chemistry exams, water hardness is quantitatively expressed in terms of parts per million (ppm) or mg/L equivalent of Calcium Carbonate (CaCO₃), even though the actual dissolved salts are chlorides, sulphates, or bicarbonates of calcium and magnesium.",
+      "hi": "• <b>अवधारणा:</b> जल की कठोरता (Water Hardness) मुख्य रूप से उसमें घुले हुए द्विसंयोजी धात्विक धनायनों—विशेषकर कैल्शियम (Ca²⁺) और मैग्नीशियम (Mg²⁺) के कारण होती है, जो सामान्य साबुन के साथ क्रिया करके झाग बनाने के बजाय अघुलनशील चिपचिपा अवक्षेप (Scum/स्कम) बनाते हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> जल की कठोरता दो प्रकार की होती है: <b>अस्थायी कठोरता</b> (कैल्शियम और मैग्नीशियम के बाइकार्बोनेट—Ca(HCO₃)₂ व Mg(HCO₃)₂ के कारण, जिसे केवल उबालकर या क्लार्क विधि में बुझा चूना मिलाकर दूर किया जा सकता है) और <b>स्थायी कठोरता</b> (कैल्शियम और मैग्नीशियम के क्लोराइड तथा सल्फेट—CaCl₂, MgCl₂, CaSO₄, MgSO₄ के कारण, जिसे उबालकर दूर नहीं किया जा सकता बल्कि धावन सोडा Na₂CO₃, परम्यूटिट/ज़ियोलाइट विधि या आयन-विनिमय रेजिन द्वारा हटाया जाता है)।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC व राज्य सेवा परीक्षाओं में जल की कुल कठोरता को हमेशा 'कैल्शियम कार्बोनेट (CaCO₃) के समतुल्य' ppm या mg/L में मापा जाता है, भले ही उसमें विभिन्न लवण घुले हों।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Calcium and Sodium):</b> Incorrect because monovalent sodium ions (Na⁺) do not cause water hardness; sodium salts (such as NaCl and Na₂SO₄) remain completely soluble and lather freely with soap, which is why sodium-based zeolite softening replaces Ca²⁺/Mg²⁺ with Na⁺.<br>• <b>Option B (Sodium and Magnesium):</b> Incorrect because although magnesium (Mg²⁺) is a major cause of hardness, sodium (Na⁺) is an alkali metal cation that forms soluble stearates and does not contribute to hardness.<br>• <b>Option D (Sodium and Manganese):</b> Incorrect because sodium does not cause hardness, and while manganese (Mn²⁺) can cause minor hardness in rare deep groundwater, it primarily causes staining and discoloration of plumbing fixtures rather than bulk hardness.",
+      "hi": "• <b>विकल्प A (कैल्शियम और सोडियम):</b> गलत है क्योंकि एकसंयोजी सोडियम आयन (Na⁺) जल में कठोरता उत्पन्न नहीं करते; सोडियम के लवण (जैसे NaCl) पानी में पूरी तरह घुलकर साबुन के साथ आसानी से झाग देते हैं, इसीलिए ज़ियोलाइट वाटर सॉफ्टनर में Ca²⁺/Mg²⁺ को Na⁺ से बदला जाता है।<br>• <b>विकल्प B (सोडियम और मैग्नीशियम):</b> गलत है क्योंकि यद्यपि मैग्नीशियम कठोरता पैदा करता है, किंतु सोडियम क्षार धातु धनायन होने के कारण कठोरता का कारक नहीं है।<br>• <b>विकल्प D (सोडियम और मैंगनीज़):</b> गलत है क्योंकि सोडियम से कठोरता नहीं होती, और मैंगनीज़ (Mn²⁺) दुर्लभ भूजल में केवल मामूली कठोरता और पाइपों पर काले-भूरे धब्बे पैदा करता है, मुख्य कठोरता का कारण नहीं बनता।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Clark's Method for Temporary Hardness:</b> Calculated amounts of slaked lime [Ca(OH)₂] are added, precipitating calcium as insoluble CaCO₃ and magnesium as insoluble Mg(OH)₂.<br>• <b>Calgon Process for Permanent Hardness:</b> Sodium hexametaphosphate, (NaPO₃)₆ or Na₂[Na₄(PO₃)₆], binds and sequesters Ca²⁺ and Mg²⁺ into a soluble complex anion, preventing scum formation.<br>• <b>Permutit / Zeolite Process:</b> Hydrated sodium aluminium silicate (Na₂Z) exchanges its Na⁺ ions with incoming Ca²⁺ and Mg²⁺; the exhausted zeolite bed is easily regenerated by flushing with a 10% brine (NaCl) solution.<br><b>Confusion Killer:</b><br>• <b>Temporary Hardness</b> (Bicarbonates: Ca(HCO₃)₂ & Mg(HCO₃)₂ — removed by simple boiling) vs <b>Permanent Hardness</b> (Chlorides & Sulphates: CaCl₂, MgCl₂, CaSO₄, MgSO₄ — NOT removed by boiling; requires Na₂CO₃, Zeolite, or Calgon).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Boiling Removes ALL Hardness Fallacy</b> [BPSC / CDS]<br><b>Myth:</b> Boiling removes both temporary and permanent hardness from drinking water.<br><b>Reality:</b> Boiling precipitates only bicarbonates (temporary hardness) as carbonates: Ca(HCO₃)₂ → CaCO₃↓ + CO₂↑ + H₂O. Chlorides and sulphates (permanent hardness) remain entirely dissolved and unaffected by boiling.<br><b>Trap 2: Sodium vs Calcium in Detergents vs Soaps</b> [SSC CGL / RRB JE]<br><b>Myth:</b> Synthetic detergents also fail to lather in hard water containing Ca²⁺ and Mg²⁺.<br><b>Reality:</b> Detergents are sodium salts of alkyl benzene sulphonates; their calcium and magnesium salts are completely water-soluble and form copious lather even in very hard water, unlike carboxylic soaps.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>क्लार्क विधि (अस्थायी कठोरता):</b> पानी में बुझा चूना [Ca(OH)₂] मिलाने पर Ca(HCO₃)₂ अघुलनशील CaCO₃ में और Mg(HCO₃)₂ अघुलनशील Mg(OH)₂ में बदलकर नीचे बैठ जाता है।<br>• <b>कैलगन विधि (स्थायी कठोरता):</b> सोडियम हेक्सा मेटाफॉस्फेट, (NaPO₃)₆ या Na₂[Na₄(PO₃)₆], Ca²⁺ और Mg²⁺ आयनों को एक घुलनशील जटिल आयन में बांध लेता है, जिससे वे साबुन को खराब नहीं कर पाते।<br>• <b>परम्यूटिट / ज़ियोलाइट विधि:</b> हाइड्रेटेड सोडियम एल्युमिनियम सिलिकेट (Na₂Z) अपने Na⁺ आयनों का विनिमय जल के Ca²⁺ और Mg²⁺ से करता है; निष्क्रिय ज़ियोलाइट को 10% नमक के घोल (NaCl) से धोकर पुनः सक्रिय किया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अस्थायी कठोरता</b> (बाइकार्बोनेट: Ca(HCO₃)₂ व Mg(HCO₃)₂ — केवल उबालने से दूर) बनाम <b>स्थायी कठोरता</b> (क्लोराइड व सल्फेट: CaCl₂, MgCl₂, CaSO₄, MgSO₄ — उबालने से दूर नहीं होती; Na₂CO₃, कैलगन या ज़ियोलाइट आवश्यक)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'उबालने से सभी प्रकार की कठोरता समाप्त हो जाती है' भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि पानी को उबालने से हर तरह की कठोरता खत्म हो जाती है।<br><b>सत्य:</b> उबालने से केवल बाइकार्बोनेट (अस्थायी कठोरता) टूटकर CaCO₃ अवक्षेप बनाते हैं। क्लोराइड और सल्फेट (स्थायी कठोरता) पर उबालने का कोई असर नहीं होता।<br><b>ट्रैप 2: साबुन बनाम डिटर्जेंट की कठोर जल में कार्यप्रणाली</b> [SSC CGL / RRB JE]<br><b>भ्रम:</b> छात्र मानते हैं कि कठोर जल में डिटर्जेंट भी साबुन की तरह मैल/स्कम बनाता है और झाग नहीं देता।<br><b>सत्य:</b> डिटर्जेंट सल्फोनेट लवण होते हैं; इनके कैल्शियम व मैग्नीशियम लवण जल में घुलनशील होते हैं, अतः डिटर्जेंट कठोर जल में भी आसानी से भरपूर झाग देते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Hard water, while damaging to boilers and plumbing by depositing thick calcium carbonate scale ('limescale'), actually provides beneficial dietary minerals and lowers cardiovascular mortality rates compared to extremely soft or demineralized water.",
+      "hi": "कठोर जल जहां औद्योगिक बॉयलरों और पानी के पाइपों में कैल्शियम कार्बोनेट की पपड़ी (Limescale) जमाकर उन्हें नुकसान पहुँचाता है, वहीं पीने के लिए यह शरीर को आवश्यक कैल्शियम और मैग्नीशियम देकर हृदय रोगों के जोखिम को कम करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_94",
+    "subject": "Science",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Which of the following is the strongest oxidising agent?",
+      "hi": "इनमें से किसकी ऑक्सीकरण क्षमता सबसे अधिक है?"
+    },
+    "options": {
+      "en": [
+        "I₂",
+        "Cl₂",
+        "F₂",
+        "Br₂"
+      ],
+      "hi": [
+        "I₂",
+        "Cl₂",
+        "F₂",
+        "Br₂"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Oxidising Agent):</b> An oxidising agent is a substance that gains electrons (gets reduced) and causes the oxidation of another substance. Fluorine (F₂) is the strongest oxidising agent in the periodic table.<br>• <b>Mechanism / Key Facts:</b> Its strength is due to three factors: (1) Highest standard reduction potential (+2.87 V), (2) Low bond dissociation enthalpy of the F–F bond due to inter-electronic repulsion between small atoms, and (3) Very high hydration enthalpy of the small F⁻ ion.<br>• <b>Exam Application:</b> In the halogen group (Group 17), oxidising power decreases down the group (F₂ > Cl₂ > Br₂ > I₂). F₂ can displace all other halides (Cl⁻, Br⁻, I⁻) from their salt solutions, confirming its superior reactivity.",
+      "hi": "• <b>अवधारणा (ऑक्सीकारक):</b> ऑक्सीकारक वह पदार्थ है जो इलेक्ट्रॉन ग्रहण करता है (अपचयित होता है) और दूसरे पदार्थ का ऑक्सीकरण करता है। फ्लोरीन (F₂) आवर्त सारणी का सबसे शक्तिशाली ऑक्सीकारक है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इसकी शक्ति तीन कारकों के कारण है: (1) उच्चतम मानक अपचयन विभव (+2.87 V), (2) छोटे परमाणुओं के बीच इंटर-इलेक्ट्रॉनिक प्रतिकर्षण के कारण F–F बंध की कम वियोजन ऊर्जा, और (3) छोटे F⁻ आयन की बहुत उच्च जलयोजन ऊर्जा (Hydration Enthalpy)।<br>• <b>परीक्षा अनुप्रयोग:</b> हैलोजन समूह (समूह 17) में, ऑक्सीकरण क्षमता समूह में नीचे जाने पर घटती है (F₂ > Cl₂ > Br₂ > I₂)। F₂ अपने लवणों के घोल से अन्य सभी हैलाइड्स (Cl⁻, Br⁻, I⁻) को विस्थापित कर सकता है, जो इसकी श्रेष्ठ अभिक्रियाशीलता को सिद्ध करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (I₂):</b> Iodine has the lowest standard reduction potential among halogens, making it the weakest oxidising agent in this group.<br>• <b>Option B (Cl₂):</b> Chlorine is a strong oxidising agent but is weaker than Fluorine because it has a lower reduction potential (+1.36 V) and higher bond dissociation energy.<br>• <b>Option D (Br₂):</b> Bromine has intermediate oxidising strength, weaker than Cl₂ but stronger than I₂. It cannot displace Chlorine from chloride salts.",
+      "hi": "• <b>विकल्प A (I₂):</b> आयोडीन का मानक अपचयन विभव हैलोजन में सबसे कम होता है, जिससे यह इस समूह का सबसे दुर्बल ऑक्सीकारक बन जाता है।<br>• <b>विकल्प B (Cl₂):</b> क्लोरीन एक शक्तिशाली ऑक्सीकारक है लेकिन फ्लोरीन से दुर्बल है क्योंकि इसका अपचयन विभव (+1.36 V) कम है और बंध वियोजन ऊर्जा अधिक है।<br>• <b>विकल्प D (Br₂):</b> ब्रोमीन की ऑक्सीकरण क्षमता मध्यम होती है, जो Cl₂ से कम लेकिन I₂ से अधिक होती है। यह क्लोराइड लवणों से क्लोरीन को विस्थापित नहीं कर सकता।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Halogen Trend:</b> Oxidising power follows the order F₂ > Cl₂ > Br₂ > I₂. This is inversely proportional to the size of the halogen atom.<br>• <b>Displacement Rule:</b> A halogen with higher oxidising potential can displace a halogen with lower oxidising potential from its salt solution (e.g., Cl₂ + 2KBr → 2KCl + Br₂).<br>• <b>Fluorine Anomaly:</b> Despite being the most electronegative, F₂ is the strongest oxidising agent due to the cumulative effect of its high hydration energy and low F-F bond energy.<br><b>Confusion Killer:</b><br>• <b>Electronegativity vs Oxidising Power:</b> While both follow the same trend in halogens, 'Electronegativity' refers to the tendency to attract shared electrons in a bond, whereas 'Oxidising Power' refers to the ability to gain electrons in a redox reaction.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Bond Dissociation Energy Trap</b> [BPSC / CDS]<br><b>Myth:</b> Students think F₂ has the highest bond energy because it is the most reactive.<br><b>Reality:</b> F₂ has the <i>lowest</i> bond dissociation energy among halogens due to lone-pair repulsions between small F atoms, which actually helps it react faster.<br><b>Trap 2: Displacement Reaction Logic</b> [SSC / RRB]<br><b>Myth:</b> Assuming I₂ can displace Br₂.<br><b>Reality:</b> Only a stronger oxidising agent can displace a weaker one. Since I₂ is the weakest, it cannot displace any other halogen from its salt.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>हैलोजन प्रवृत्ति:</b> ऑक्सीकरण क्षमता का क्रम F₂ > Cl₂ > Br₂ > I₂ है। यह हैलोजन परमाणु के आकार के व्युत्क्रमानुपाती होता है।<br>• <b>विस्थापन नियम:</b> उच्च ऑक्सीकरण क्षमता वाला हैलोजन अपने लवण घोल से कम क्षमता वाले हैलोजन को विस्थापित कर सकता है (जैसे Cl₂ + 2KBr → 2KCl + Br₂)।<br>• <b>फ्लोरीन विसंगति:</b> सबसे अधिक विद्युत ऋणात्मक होने के साथ-साथ, फ्लोरीन अपनी उच्च जलयोजन ऊर्जा और कम F-F बंध ऊर्जा के कारण सबसे शक्तिशाली ऑक्सीकारक है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>विद्युत ऋणात्मकता बनाम ऑक्सीकरण क्षमता:</b> हालाँकि दोनों हैलोजन में एक ही प्रवृत्ति का पालन करते हैं, 'विद्युत ऋणात्मकता' का अर्थ बंध में साझा इलेक्ट्रॉनों को आकर्षित करने की प्रवृत्ति है, जबकि 'ऑक्सीकरण क्षमता' का अर्थ रेडॉक्स अभिक्रिया में इलेक्ट्रॉन प्राप्त करने की क्षमता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: बंध वियोजन ऊर्जा ट्रैप</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि F₂ की बंध ऊर्जा सबसे अधिक होती है क्योंकि यह सबसे अधिक अभिक्रियाशील है।<br><b>सत्य:</b> F₂ की बंध वियोजन ऊर्जा हैलोजन में <i>सबसे कम</i> होती है क्योंकि छोटे F परमाणुओं के बीच लोन-पेयर प्रतिकर्षण होता है, जो इसे तेज़ी से अभिक्रिया करने में मदद करता है।<br><b>ट्रैप 2: विस्थापन अभिक्रिया तर्क</b> [SSC / RRB]<br><b>भ्रम:</b> यह मान लेना कि I₂ ब्रोमीन (Br₂) को विस्थापित कर सकता है।<br><b>सत्य:</b> केवल एक शक्तिशाली ऑक्सीकारक ही कमजोर को विस्थापित कर सकता है। चूंकि I₂ सबसे कमजोर है, यह किसी अन्य हैलोजन को उसके लवण से विस्थापित नहीं कर सकता।"
+    },
+    "didYouKnow": {
+      "en": "Fluorine is so reactive that it was not isolated in its pure form until 1886 by Henri Moissan, who won the Nobel Prize for it. It reacts explosively with almost everything, including water and glass, which is why it must be handled in specialized containers made of Monel metal or Teflon.",
+      "hi": "फ्लोरीन इतना अधिक अभिक्रियाशील है कि इसे 1886 तक शुद्ध रूप में अलग नहीं किया जा सका था, जिसके लिए हेनरी मोइसन को नोबेल पुरस्कार मिला। यह पानी और कांच सहित लगभग हर चीज़ के साथ विस्फोटक रूप से अभिक्रिया करता है, इसीलिए इसे मोनेल धातु या टेफ्लॉन से बने विशेष कंटेनरों में रखा जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_95",
+    "subject": "Science",
+    "topic": "Matter, States & Atomic Structure",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The rate of diffusion of methane at a given temperature is twice that of an unknown gas. The molar mass of the unknown gas is:",
+      "hi": "किसी निश्चित ताप पर मीथेन (CH₄) के विसरण की गति किसी अज्ञात गैस के विसरण की दोगुनी है। अज्ञात गैस का अणुभार है:"
+    },
+    "options": {
+      "en": [
+        "8",
+        "4",
+        "64",
+        "32"
+      ],
+      "hi": [
+        "8",
+        "4",
+        "64",
+        "32"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Graham's Law):</b> The rate of diffusion (r) of a gas is inversely proportional to the square root of its molar mass (M) at constant temperature and pressure (r ∝ 1/√M).<br>• <b>Mechanism:</b> Given r(CH₄) = 2 × r(X) and M(CH₄) = 16 g/mol. Applying the formula r(CH₄)/r(X) = √(M(X)/M(CH₄)), we get 2 = √(M(X)/16). Squaring both sides yields 4 = M(X)/16, resulting in M(X) = 64 g/mol.<br>• <b>Exam Application:</b> This law is fundamental in gas separation processes and isotope enrichment. Always calculate the molar mass of the known gas correctly (CH₄: 12 + 4×1 = 16) before applying the square root relationship.",
+      "hi": "• <b>अवधारणा (ग्राहम का नियम):</b> किसी निश्चित ताप और दाब पर गैस के विसरण की दर (r) उसके अणुभार (M) के वर्गमूल के व्युत्क्रमानुपाती होती है (r ∝ 1/√M)।<br>• <b>प्रक्रिया:</b> दिया है r(CH₄) = 2 × r(X) और M(CH₄) = 16 ग्राम/मोल। सूत्र r(CH₄)/r(X) = √(M(X)/M(CH₄)) का उपयोग करने पर, 2 = √(M(X)/16) प्राप्त होता है। दोनों पक्षों का वर्ग करने पर 4 = M(X)/16, जिससे M(X) = 64 ग्राम/मोल आता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह नियम गैस पृथक्करण और समस्थानिक संवर्धन (isotope enrichment) में महत्वपूर्ण है। सूत्र लगाने से पहले ज्ञात गैस का अणुभार (CH₄: 12 + 4×1 = 16) सही से निकालें।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (8):</b> Incorrect; results from failing to square the ratio (2) or incorrectly dividing 16 by 2 instead of using the square root relationship.<br>• <b>Option B (4):</b> Incorrect; this is a common trap where students take the square root of the molar mass of methane instead of squaring the diffusion ratio.<br>• <b>Option D (32):</b> Incorrect; this often arises from miscalculating the molar mass of methane or failing to account for the 'twice' factor in the diffusion rate correctly.",
+      "hi": "• <b>विकल्प A (8):</b> गलत; यह अनुपात (2) का वर्ग न करने या 16 को 2 से सीधे विभाजित करने की गलती के कारण आता है।<br>• <b>विकल्प B (4):</b> गलत; यह एक सामान्य भ्रम है जहाँ छात्र मीथेन के अणुभार का वर्गमूल ले लेते हैं, जबकि उन्हें विसरण अनुपात का वर्ग करना चाहिए।<br>• <b>विकल्प D (32):</b> गलत; यह अक्सर मीथेन के अणुभार की गणना में गलती या विसरण दर के 'दोगुने' प्रभाव को सही से न समझने के कारण होता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Graham's Law Formula:</b> r₁/r₂ = √(M₂/M₁). Remember that the rate is inversely proportional to the square root of density (d) or molar mass (M).<br>• <b>Diffusion vs Effusion:</b> Diffusion is the spontaneous mixing of gases, while effusion is the escape of gas through a tiny hole. Both follow Graham's Law.<br>• <b>Molar Mass Calculation:</b> Always sum atomic masses accurately (e.g., CH₄ = 16, O₂ = 32, SO₂ = 64).<br><b>Confusion Killer:</b><br>• <b>Rate vs Time:</b> If the question gives 'time taken' (t) instead of 'rate' (r), the formula flips: t₂/t₁ = √(M₂/M₁). Rate is distance/time, so rate is inversely proportional to time.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Rate vs Time Swap</b> [BPSC / CDS]<br><b>Myth:</b> Students use r₁/r₂ = √(M₂/M₁) even when time is given.<br><b>Reality:</b> If gas A takes 't' time and gas B takes '2t' time, the rate of A is higher. Always check if the value provided is 'rate' or 'time'.<br><b>Trap 2: Square Root Neglect</b> [SSC / RRB]<br><b>Myth:</b> Students assume r ∝ 1/M (linear inverse).<br><b>Reality:</b> It is r ∝ 1/√M. The square root is mandatory for all Graham's Law calculations.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ग्राहम का नियम सूत्र:</b> r₁/r₂ = √(M₂/M₁)। याद रखें कि विसरण की दर घनत्व (d) या अणुभार (M) के वर्गमूल के व्युत्क्रमानुपाती होती है।<br>• <b>विसरण बनाम नि:सरण:</b> विसरण गैसों का स्वतः मिलना है, जबकि नि:सरण (effusion) गैस का छोटे छिद्र से निकलना है। दोनों ग्राहम के नियम का पालन करते हैं।<br>• <b>अणुभार गणना:</b> परमाणु भारों का योग हमेशा सटीक रखें (जैसे CH₄ = 16, O₂ = 32, SO₂ = 64)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>दर बनाम समय:</b> यदि प्रश्न में 'दर' (r) के बजाय 'समय' (t) दिया हो, तो सूत्र उल्टा हो जाता है: t₂/t₁ = √(M₂/M₁)। दर = दूरी/समय, इसलिए दर समय के व्युत्क्रमानुपाती होती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: दर बनाम समय का फेर</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र समय दिए जाने पर भी r₁/r₂ = √(M₂/M₁) का उपयोग करते हैं।<br><b>सत्य:</b> यदि गैस A को 't' समय और गैस B को '2t' समय लगता है, तो A की दर अधिक है। हमेशा देखें कि दिया गया मान 'दर' है या 'समय'।<br><b>ट्रैप 2: वर्गमूल की अनदेखी</b> [SSC / RRB]<br><b>भ्रम:</b> छात्र मान लेते हैं कि r ∝ 1/M (सीधा व्युत्क्रमानुपाती)।<br><b>सत्य:</b> यह r ∝ 1/√M है। ग्राहम के नियम की सभी गणनाओं के लिए वर्गमूल अनिवार्य है।"
+    },
+    "didYouKnow": {
+      "en": "Graham's Law is the principle behind the 'Gaseous Diffusion' method used to separate Uranium-235 from Uranium-238 during the Manhattan Project. Because U-235 is slightly lighter, it diffuses through porous membranes marginally faster than U-238, allowing for enrichment.",
+      "hi": "ग्राहम का नियम 'गैसीय विसरण' विधि का आधार है, जिसका उपयोग मैनहट्टन प्रोजेक्ट के दौरान यूरेनियम-235 को यूरेनियम-238 से अलग करने के लिए किया गया था। चूँकि U-235 थोड़ा हल्का होता है, यह छिद्रपूर्ण झिल्लियों से U-238 की तुलना में थोड़ा तेज़ विसरित होता है, जिससे संवर्धन (enrichment) संभव हो पाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_96",
+    "subject": "Science",
+    "topic": "Periodic Table & Chemical Bonding",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Boron cannot form which one of the following anions?",
+      "hi": "निम्नलिखित में से बोरोन कौन-सा ऋणायन (anion) नहीं बना सकता है?"
+    },
+    "options": {
+      "en": [
+        "B(OH)₄⁻",
+        "BH₄⁻",
+        "BO₂⁻",
+        "BF₆³⁻"
+      ],
+      "hi": [
+        "B(OH)₄⁻",
+        "BH₄⁻",
+        "BO₂⁻",
+        "BF₆³⁻"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Maximum Covalency):</b> Boron is a Period 2 element with the electronic configuration 1s² 2s² 2p¹. It has only four valence orbitals (one 2s and three 2p) available for bonding.<br>• <b>Mechanism / Key Facts:</b> Because Boron lacks vacant d-orbitals in its valence shell, it cannot expand its octet beyond 8 electrons. Consequently, its maximum covalency is strictly limited to 4. The anion [BF₆]³⁻ would require a coordination number of 6, which is impossible for Boron.<br>• <b>Exam Application:</b> In competitive exams like BPSC or JEE/NEET, this is a classic test of the 'octet rule' and 'd-orbital availability'. While Aluminum (Period 3) can form [AlF₆]³⁻ due to vacant 3d-orbitals, Boron is strictly restricted to a maximum coordination number of 4.",
+      "hi": "• <b>अवधारणा (अधिकतम सहसंयोजकता):</b> बोरोन आवर्त 2 का तत्व है जिसका इलेक्ट्रॉनिक विन्यास 1s² 2s² 2p¹ है। इसके पास बंधन के लिए केवल चार संयोजी कक्षक (एक 2s और तीन 2p) उपलब्ध होते हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> बोरोन के संयोजी कोश में रिक्त d-कक्षक नहीं होते, इसलिए यह अपने अष्टक (octet) का विस्तार 8 इलेक्ट्रॉनों से अधिक नहीं कर सकता। परिणामस्वरूप, इसकी अधिकतम सहसंयोजकता 4 तक सीमित है। [BF₆]³⁻ ऋणायन के लिए 6 की समन्वय संख्या (coordination number) की आवश्यकता होती है, जो बोरोन के लिए असंभव है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC या अन्य प्रतियोगी परीक्षाओं में यह 'अष्टक नियम' और 'd-कक्षक की उपलब्धता' का एक मानक प्रश्न है। जहाँ एल्युमिनियम (आवर्त 3) रिक्त 3d-कक्षकों के कारण [AlF₆]³⁻ बना सकता है, वहीं बोरोन की समन्वय संख्या 4 तक ही सीमित रहती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (B(OH)₄⁻):</b> This is the tetrahydroxoborate(III) ion, which is stable and commonly formed in aqueous alkaline solutions of boric acid.<br>• <b>Option B (BH₄⁻):</b> This is the borohydride ion, a well-known reducing agent where Boron maintains a coordination number of 4.<br>• <b>Option C (BO₂⁻):</b> This is the metaborate ion, a stable anion where Boron is sp² hybridized with a coordination number of 3.",
+      "hi": "• <b>विकल्प A (B(OH)₄⁻):</b> यह टेट्राहाइड्रॉक्सोबोरेट(III) आयन है, जो बोरिक एसिड के जलीय क्षारीय घोल में स्थिर रूप से बनता है।<br>• <b>विकल्प B (BH₄⁻):</b> यह बोरोहाइड्राइड आयन है, जो एक प्रसिद्ध अपचायक (reducing agent) है जहाँ बोरोन की समन्वय संख्या 4 होती है।<br>• <b>विकल्प C (BO₂⁻):</b> यह मेटाबोरेट आयन है, एक स्थिर ऋणायन जहाँ बोरोन sp² संकरित होता है और इसकी समन्वय संख्या 3 होती है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Octet Rule Limit:</b> Elements of the second period (Li to Ne) cannot exceed an octet of 8 electrons because they lack d-orbitals. Boron, being in group 13, typically forms electron-deficient compounds (Lewis acids).<br>• <b>Coordination Number:</b> Boron's maximum coordination number is 4 (e.g., in BF₄⁻ or B(OH)₄⁻).<br>• <b>Comparison with Aluminum:</b> Aluminum (Group 13, Period 3) has vacant 3d-orbitals, allowing it to form [AlF₆]³⁻, unlike Boron.<br><b>Confusion Killer:</b><br>• <b>Boron (Period 2) vs Aluminum (Period 3):</b> Boron cannot form hexacoordinate complexes (like BF₆³⁻) due to the absence of d-orbitals, whereas Aluminum readily forms [AlF₆]³⁻ because it can utilize its empty 3d-orbitals to expand its octet.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Size' Fallacy</b> [BPSC / CDS]<br><b>Myth:</b> Students think Boron cannot form BF₆³⁻ because it is too small to fit 6 Fluorine atoms.<br><b>Reality:</b> While steric hindrance is a factor, the <b>primary chemical reason</b> is the <b>absence of vacant d-orbitals</b>, which prevents the expansion of the octet beyond 8 electrons.<br><b>Trap 2: BF₃ vs BF₄⁻</b> [SSC / RRB]<br><b>Myth:</b> Assuming BF₃ is the most stable form and Boron cannot accept more electrons.<br><b>Reality:</b> BF₃ is an electron-deficient Lewis acid and readily accepts a lone pair from F⁻ to form the stable tetrahedral BF₄⁻ ion (sp³ hybridization).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अष्टक नियम की सीमा:</b> दूसरे आवर्त के तत्व (Li से Ne) 8 इलेक्ट्रॉनों के अष्टक से अधिक नहीं हो सकते क्योंकि उनमें d-कक्षक नहीं होते। बोरोन, समूह 13 में होने के कारण, इलेक्ट्रॉन-न्यून (electron-deficient) यौगिक बनाता है।<br>• <b>समन्वय संख्या:</b> बोरोन की अधिकतम समन्वय संख्या 4 है (जैसे BF₄⁻ या B(OH)₄⁻ में)।<br>• <b>एल्युमिनियम के साथ तुलना:</b> एल्युमिनियम (समूह 13, आवर्त 3) में रिक्त 3d-कक्षक होते हैं, जो इसे [AlF₆]³⁻ बनाने की अनुमति देते हैं, बोरोन के विपरीत।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>बोरोन (आवर्त 2) बनाम एल्युमिनियम (आवर्त 3):</b> बोरोन d-कक्षकों की अनुपस्थिति के कारण हेक्सा-समन्वय संकुल (जैसे BF₆³⁻) नहीं बना सकता, जबकि एल्युमिनियम अपने रिक्त 3d-कक्षकों का उपयोग करके आसानी से [AlF₆]³⁻ बना लेता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'आकार' का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि बोरोन BF₆³⁻ इसलिए नहीं बना सकता क्योंकि वह 6 फ्लोरीन परमाणुओं को समायोजित करने के लिए बहुत छोटा है।<br><b>सत्य:</b> हालांकि त्रिविम बाधा (steric hindrance) एक कारक है, लेकिन <b>मुख्य रासायनिक कारण</b> <b>रिक्त d-कक्षकों की अनुपस्थिति</b> है, जो अष्टक को 8 से अधिक बढ़ने से रोकता है।<br><b>ट्रैप 2: BF₃ बनाम BF₄⁻</b> [SSC / RRB]<br><b>भ्रम:</b> यह मानना कि BF₃ सबसे स्थिर रूप है और बोरोन और इलेक्ट्रॉन स्वीकार नहीं कर सकता।<br><b>सत्य:</b> BF₃ एक इलेक्ट्रॉन-न्यून लुईस अम्ल है और F⁻ से एकाकी इलेक्ट्रॉन युग्म (lone pair) लेकर आसानी से स्थिर चतुष्फलकीय BF₄⁻ आयन (sp³ संकरण) बनाता है।"
+    },
+    "didYouKnow": {
+      "en": "Boron is the only non-metal in Group 13. Its unique chemistry, specifically the inability to expand its octet, is why Boron compounds like BF₃ act as strong Lewis acids, eagerly accepting electron pairs to complete their octet.",
+      "hi": "बोरोन समूह 13 का एकमात्र अधातु है। इसकी अनूठी रसायन विज्ञान, विशेष रूप से अपने अष्टक का विस्तार करने में असमर्थता, यही कारण है कि BF₃ जैसे बोरोन यौगिक मजबूत लुईस अम्ल के रूप में कार्य करते हैं और अपने अष्टक को पूरा करने के लिए इलेक्ट्रॉन युग्मों को स्वीकार करते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "q_1796741744223_83",
+    "subject": "Science",
+    "topic": "Periodic Table & Chemical Bonding",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which noble gas is most abundant in Earth's atmosphere?",
+      "hi": "पृथ्वी के वायुमंडल में कौन-सी अक्रिय गैस (Noble gas) सर्वाधिक मात्रा में पाई जाती है?"
+    },
+    "options": {
+      "en": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Krypton"
+      ],
+      "hi": [
+        "हीलियम",
+        "नियॉन",
+        "आर्गन (Argon)",
+        "क्रिप्टॉन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Noble Gases):</b> Noble gases are inert elements in Group 18 of the periodic table, characterized by a stable, full valence electron shell, making them chemically unreactive.<br>• <b>Mechanism / Key Facts:</b> Argon (Ar) is the most abundant noble gas in Earth's atmosphere, comprising approximately 0.93% by volume. It is produced primarily by the radioactive decay of Potassium-40 (⁴⁰K) within the Earth's crust, which then escapes into the atmosphere.<br>• <b>Exam Application:</b> In the hierarchy of atmospheric gases, Argon ranks third after Nitrogen (~78%) and Oxygen (~21%). It is a standard PYQ fact for BPSC and SSC that Argon is the most abundant noble gas, while Helium is the second most abundant in the universe but very rare in Earth's atmosphere.",
+      "hi": "• <b>अवधारणा (अक्रिय गैसें):</b> अक्रिय गैसें आवर्त सारणी के समूह 18 के तत्व हैं, जिनका बाहरी इलेक्ट्रॉन कोश पूर्ण होता है, जिससे वे रासायनिक रूप से निष्क्रिय रहती हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> आर्गन (Ar) पृथ्वी के वायुमंडल में सबसे प्रचुर मात्रा में पाई जाने वाली अक्रिय गैस है, जो आयतन के अनुसार लगभग 0.93% है। यह मुख्य रूप से पृथ्वी की पपड़ी में पोटेशियम-40 (⁴⁰K) के रेडियोधर्मी क्षय से उत्पन्न होती है और फिर वायुमंडल में मिल जाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> वायुमंडलीय गैसों के क्रम में, नाइट्रोजन (~78%) और ऑक्सीजन (~21%) के बाद आर्गन तीसरे स्थान पर है। BPSC और SSC के लिए यह एक मानक PYQ तथ्य है कि आर्गन सबसे प्रचुर अक्रिय गैस है, जबकि हीलियम ब्रह्मांड में दूसरी सबसे प्रचुर गैस है लेकिन पृथ्वी के वायुमंडल में बहुत दुर्लभ है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Helium):</b> It is the second lightest element but is very rare in Earth's atmosphere (~0.0005%) because it is light enough to escape Earth's gravity into space.<br>• <b>Option B (Neon):</b> Neon is present in the atmosphere in very small trace amounts (~0.0018%) and is primarily used in discharge lamps and advertising signs.<br>• <b>Option D (Krypton):</b> Krypton is a rare gas found in even smaller concentrations (~0.0001%) than Argon, Neon, or Helium, making it insignificant in terms of atmospheric abundance.",
+      "hi": "• <b>विकल्प A (हीलियम):</b> यह दूसरा सबसे हल्का तत्व है लेकिन पृथ्वी के वायुमंडल में बहुत दुर्लभ (~0.0005%) है क्योंकि यह इतना हल्का है कि पृथ्वी के गुरुत्वाकर्षण से बचकर अंतरिक्ष में निकल जाता है।<br>• <b>विकल्प B (नियॉन):</b> नियॉन वायुमंडल में बहुत कम मात्रा (~0.0018%) में मौजूद है और इसका उपयोग मुख्य रूप से डिस्चार्ज लैंप और विज्ञापन संकेतों में किया जाता है।<br>• <b>विकल्प D (क्रिप्टॉन):</b> क्रिप्टॉन एक दुर्लभ गैस है जो आर्गन, नियॉन या हीलियम की तुलना में भी कम सांद्रता (~0.0001%) में पाई जाती है, इसलिए वायुमंडलीय प्रचुरता के मामले में यह नगण्य है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Atmospheric Composition:</b> Nitrogen (78.08%) > Oxygen (20.95%) > Argon (0.93%) > Carbon Dioxide (0.04%). Argon is the only noble gas present in significant quantity.<br>• <b>Origin of Argon:</b> Unlike other noble gases that were present during Earth's formation, atmospheric Argon-40 is 'radiogenic,' meaning it accumulated over billions of years from the decay of Potassium-40 in rocks.<br>• <b>Industrial Use:</b> Argon is used in incandescent light bulbs and as an inert shield in welding to prevent oxidation of metals.<br><b>Confusion Killer:</b><br>• <b>Argon vs Helium:</b> Helium is the most abundant noble gas in the <i>Universe</i> (due to stellar fusion), but Argon is the most abundant noble gas in <i>Earth's Atmosphere</i>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Most Abundant' Trap</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse 'most abundant gas' (Nitrogen) with 'most abundant noble gas' (Argon).<br><b>Reality:</b> Always read the question carefully—if it asks for the most abundant gas, it is Nitrogen; if it specifies 'noble gas' or 'inert gas', it is Argon.<br><b>Trap 2: Radon Presence</b> [CDS / NDA]<br><b>Myth:</b> Students assume Radon is a common atmospheric component because it is a noble gas.<br><b>Reality:</b> Radon is a radioactive noble gas that is <i>not</i> found in the atmosphere in any significant amount because it has a very short half-life and decays quickly.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वायुमंडलीय संरचना:</b> नाइट्रोजन (78.08%) > ऑक्सीजन (20.95%) > आर्गन (0.93%) > कार्बन डाइऑक्साइड (0.04%)। आर्गन एकमात्र अक्रिय गैस है जो महत्वपूर्ण मात्रा में मौजूद है।<br>• <b>आर्गन की उत्पत्ति:</b> अन्य अक्रिय गैसों के विपरीत जो पृथ्वी के निर्माण के समय मौजूद थीं, वायुमंडलीय आर्गन-40 'रेडियोजेनिक' है, जिसका अर्थ है कि यह चट्टानों में पोटेशियम-40 के क्षय से अरबों वर्षों में जमा हुई है।<br>• <b>औद्योगिक उपयोग:</b> आर्गन का उपयोग गरमागरम (incandescent) बल्बों में और वेल्डिंग में धातुओं के ऑक्सीकरण को रोकने के लिए एक अक्रिय ढाल के रूप में किया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>आर्गन बनाम हीलियम:</b> हीलियम <i>ब्रह्मांड</i> में सबसे प्रचुर अक्रिय गैस है (तारकीय संलयन के कारण), लेकिन आर्गन <i>पृथ्वी के वायुमंडल</i> में सबसे प्रचुर अक्रिय गैस है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'सबसे प्रचुर' का जाल</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर 'सबसे प्रचुर गैस' (नाइट्रोजन) और 'सबसे प्रचुर अक्रिय गैस' (आर्गन) के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> प्रश्न को ध्यान से पढ़ें—यदि यह सबसे प्रचुर गैस पूछता है, तो यह नाइट्रोजन है; यदि यह 'अक्रिय गैस' निर्दिष्ट करता है, तो यह आर्गन है।<br><b>ट्रैप 2: रेडॉन की उपस्थिति</b> [CDS / NDA]<br><b>भ्रम:</b> छात्र मान लेते हैं कि रेडॉन वायुमंडल का एक सामान्य घटक है क्योंकि यह एक अक्रिय गैस है।<br><b>सत्य:</b> रेडॉन एक रेडियोधर्मी अक्रिय गैस है जो वायुमंडल में महत्वपूर्ण मात्रा में नहीं पाई जाती है क्योंकि इसका अर्ध-आयु काल (half-life) बहुत कम होता है और यह जल्दी क्षय हो जाती है।"
+    },
+    "didYouKnow": {
+      "en": "Argon was the first noble gas to be discovered, identified by Lord Rayleigh and William Ramsay in 1894. Its name is derived from the Greek word 'argos,' meaning 'lazy' or 'inactive,' perfectly describing its reluctance to form chemical bonds.",
+      "hi": "आर्गन खोजी जाने वाली पहली अक्रिय गैस थी, जिसे 1894 में लॉर्ड रेले और विलियम रामसे द्वारा पहचाना गया था। इसका नाम ग्रीक शब्द 'आर्गोस' से लिया गया है, जिसका अर्थ है 'आलसी' या 'निष्क्रिय', जो रासायनिक बंधन बनाने के प्रति इसकी अनिच्छा का सटीक वर्णन करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "q_1796741744223_93",
+    "subject": "Science",
+    "topic": "Environmental & Atmospheric Chemistry",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which gas is primarily responsible for the 'Greenhouse Effect' and global warming due to human activities?",
+      "hi": "मानवीय गतिविधियों के कारण 'ग्रीनहाउस प्रभाव' और ग्लोबल वार्मिंग के लिए मुख्य रूप से कौन-सी गैस उत्तरदायी है?"
+    },
+    "options": {
+      "en": [
+        "Nitrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "hi": [
+        "नाइट्रोजन",
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "ऑक्सीजन",
+        "हाइड्रोजन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Greenhouse Effect is a natural process where atmospheric gases trap heat radiating from Earth, keeping the planet habitable. Carbon dioxide (CO₂) is the primary anthropogenic (human-caused) driver of this effect.<br>• <b>Mechanism:</b> CO₂ molecules absorb outgoing long-wave infrared radiation (heat) from the Earth's surface and re-emit it in all directions, including back toward the surface, causing global warming.<br>• <b>Exam Application:</b> While water vapor is the most abundant greenhouse gas, CO₂ is the most significant contributor to <i>enhanced</i> global warming due to massive emissions from fossil fuel combustion, deforestation, and industrial processes.",
+      "hi": "• <b>अवधारणा:</b> ग्रीनहाउस प्रभाव एक प्राकृतिक प्रक्रिया है जिसमें वायुमंडलीय गैसें पृथ्वी से निकलने वाली गर्मी को सोख लेती हैं, जिससे ग्रह रहने योग्य बना रहता है। कार्बन डाइऑक्साइड (CO₂) इस प्रभाव का मुख्य मानवीय (anthropogenic) कारक है।<br>• <b>प्रक्रिया:</b> CO₂ के अणु पृथ्वी की सतह से निकलने वाली लंबी तरंगों वाली अवरक्त विकिरण (गर्मी) को अवशोषित करते हैं और इसे सभी दिशाओं में पुनः उत्सर्जित करते हैं, जिससे ग्लोबल वार्मिंग होती है।<br>• <b>परीक्षा अनुप्रयोग:</b> यद्यपि जल वाष्प सबसे प्रचुर ग्रीनहाउस गैस है, लेकिन जीवाश्म ईंधन के जलने, वनों की कटाई और औद्योगिक प्रक्रियाओं से होने वाले उत्सर्जन के कारण CO₂ <i>बढ़ी हुई</i> ग्लोबल वार्मिंग में सबसे बड़ा योगदानकर्ता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Nitrogen):</b> Nitrogen makes up 78% of the atmosphere but is transparent to infrared radiation and does not contribute to the greenhouse effect.<br>• <b>Option C (Oxygen):</b> Oxygen makes up 21% of the atmosphere but, like nitrogen, it does not absorb infrared radiation and is not a greenhouse gas.<br>• <b>Option D (Hydrogen):</b> Hydrogen is a trace gas in the atmosphere and does not play a significant role in the greenhouse effect or global warming.",
+      "hi": "• <b>विकल्प A (नाइट्रोजन):</b> नाइट्रोजन वायुमंडल का 78% हिस्सा है, लेकिन यह अवरक्त विकिरण के लिए पारदर्शी है और ग्रीनहाउस प्रभाव में योगदान नहीं देता है।<br>• <b>विकल्प C (ऑक्सीजन):</b> ऑक्सीजन वायुमंडल का 21% हिस्सा है, लेकिन नाइट्रोजन की तरह यह भी अवरक्त विकिरण को अवशोषित नहीं करती है और ग्रीनहाउस गैस नहीं है।<br>• <b>विकल्प D (हाइड्रोजन):</b> हाइड्रोजन वायुमंडल में बहुत कम मात्रा में पाई जाती है और ग्रीनहाउस प्रभाव या ग्लोबल वार्मिंग में इसकी कोई महत्वपूर्ण भूमिका नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Greenhouse Gases (GHGs):</b> The major gases are CO₂, CH₄ (Methane), N₂O (Nitrous Oxide), and CFCs. CO₂ has the highest total radiative forcing impact due to its concentration and long atmospheric lifetime.<br>• <b>Global Warming Potential (GWP):</b> This measures how much heat a gas traps relative to CO₂ over a specific period (usually 100 years). While CO₂ is the baseline (GWP=1), Methane (CH₄) has a GWP of ~28-36, making it more potent per molecule.<br>• <b>Carbon Cycle:</b> Human activities disrupt the natural carbon cycle by releasing carbon stored in fossil fuels (coal, oil, gas) into the atmosphere as CO₂ at a rate faster than natural sinks (oceans/forests) can absorb it.<br><b>Confusion Killer:</b><br>• <b>Greenhouse Effect vs. Ozone Depletion:</b> The Greenhouse Effect is caused by CO₂/CH₄ trapping heat (Global Warming), whereas Ozone Depletion is caused by CFCs/Halons breaking down the O₃ layer (UV radiation increase).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Most Abundant vs. Most Significant</b> [BPSC / CDS]<br><b>Myth:</b> Students often mark Water Vapor as the answer because it is the most abundant greenhouse gas.<br><b>Reality:</b> The question asks for the gas responsible for global warming <i>due to human activities</i>; CO₂ is the primary anthropogenic driver, not water vapor.<br><b>Trap 2: Nitrogen/Oxygen as Greenhouse Gases</b> [SSC / RRB]<br><b>Myth:</b> Assuming all atmospheric gases contribute to the greenhouse effect.<br><b>Reality:</b> Only gases with three or more atoms (like CO₂, CH₄, N₂O) or asymmetric molecules can absorb infrared radiation. Diatomic molecules like N₂ and O₂ cannot.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ग्रीनहाउस गैसें (GHGs):</b> प्रमुख गैसें CO₂, CH₄ (मीथेन), N₂O (नाइट्रस ऑक्साइड) और CFCs हैं। अपनी सांद्रता और वायुमंडलीय जीवनकाल के कारण CO₂ का कुल विकिरण प्रभाव सबसे अधिक है।<br>• <b>ग्लोबल वार्मिंग क्षमता (GWP):</b> यह मापता है कि एक गैस CO₂ की तुलना में कितनी गर्मी सोखती है। CO₂ का GWP 1 है, जबकि मीथेन (CH₄) का GWP ~28-36 है, जो इसे प्रति अणु अधिक शक्तिशाली बनाता है।<br>• <b>कार्बन चक्र:</b> मानवीय गतिविधियाँ जीवाश्म ईंधन (कोयला, तेल, गैस) में जमा कार्बन को CO₂ के रूप में वायुमंडल में छोड़ती हैं, जिसे प्राकृतिक सिंक (महासागर/वन) उतनी तेज़ी से सोख नहीं पाते।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>ग्रीनहाउस प्रभाव बनाम ओजोन क्षरण:</b> ग्रीनहाउस प्रभाव CO₂/CH₄ द्वारा गर्मी रोकने (ग्लोबल वार्मिंग) के कारण होता है, जबकि ओजोन क्षरण CFCs द्वारा O₃ परत को तोड़ने (UV विकिरण में वृद्धि) के कारण होता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सबसे प्रचुर बनाम सबसे महत्वपूर्ण</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर जल वाष्प को उत्तर मान लेते हैं क्योंकि यह सबसे प्रचुर ग्रीनहाउस गैस है।<br><b>सत्य:</b> प्रश्न <i>मानवीय गतिविधियों</i> के कारण होने वाली ग्लोबल वार्मिंग के बारे में है; CO₂ प्राथमिक मानवीय कारक है, जल वाष्प नहीं।<br><b>ट्रैप 2: नाइट्रोजन/ऑक्सीजन को ग्रीनहाउस गैस मानना</b> [SSC / RRB]<br><b>भ्रम:</b> यह मान लेना कि सभी वायुमंडलीय गैसें ग्रीनहाउस प्रभाव में योगदान देती हैं।<br><b>सत्य:</b> केवल तीन या अधिक परमाणुओं वाली गैसें (जैसे CO₂, CH₄, N₂O) ही अवरक्त विकिरण को अवशोषित कर सकती हैं। N₂ और O₂ जैसे द्वि-परमाणुक अणु ऐसा नहीं कर सकते।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Greenhouse Effect' was coined by Joseph Fourier in 1824, but it was Eunice Newton Foote in 1856 who first experimentally demonstrated that a cylinder containing CO₂ trapped more heat from sunlight than one containing common air. This discovery laid the foundation for understanding modern climate change.",
+      "hi": "'ग्रीनहाउस प्रभाव' शब्द 1824 में जोसेफ फूरियर द्वारा दिया गया था, लेकिन 1856 में यूनिस न्यूटन फूट ने पहली बार प्रयोगात्मक रूप से सिद्ध किया कि CO₂ से भरे सिलेंडर में सामान्य हवा की तुलना में सूर्य के प्रकाश से अधिक गर्मी रुकती है। इसी खोज ने आधुनिक जलवायु परिवर्तन को समझने की नींव रखी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_100",
+    "subject": "Science",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Match List-I (Metal) with List-II (Refining Process):\na) Ni | 1) Van Arkel process\nb) Cu | 2) Electrolysis\nc) Zr | 3) Mond process\nd) Ge | 4) Zone refining",
+      "hi": "सूची-I (धातु) तथा सूची-II (शोधन विधि का नाम) का मिलान कीजिए:\na) Ni (निकल) | 1) वान आर्केल विधि\nb) Cu (तांबा) | 2) विद्युत अपघटन\nc) Zr (जिरकोनियम) | 3) मॉण्ड प्रक्रम\nd) Ge (जर्मेनियम) | 4) क्षेत्र शोधन (Zone refining)"
+    },
+    "options": {
+      "en": [
+        "a-1, b-4, c-3, d-2",
+        "a-2, b-3, c-4, d-1",
+        "a-4, b-1, c-2, d-3",
+        "a-3, b-2, c-1, d-4"
+      ],
+      "hi": [
+        "a-1, b-4, c-3, d-2",
+        "a-2, b-3, c-4, d-1",
+        "a-4, b-1, c-2, d-3",
+        "a-3, b-2, c-1, d-4"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Metal Refining Processes):</b> Metallurgy requires the removal of impurities from crude metals to achieve high purity. Different refining techniques are applied based on the chemical and physical properties of the specific metal.<br>• <b>Mechanism / Key Facts:</b> Nickel (Ni) is purified using the <b>Mond process</b> via a volatile carbonyl intermediate [Ni(CO)₄] (a-3). Copper (Cu) is universally refined via <b>Electrolytic refining</b> using an impure copper anode and pure copper cathode in copper sulfate solution (b-2). Zirconium (Zr) and Titanium (Ti) are refined by the <b>Van Arkel process</b> using volatile iodides decomposed on a heated tungsten filament (c-1). Germanium (Ge), Silicon (Si), and Gallium (Ga) are purified via <b>Zone refining</b> based on the differential solubility of impurities in molten versus solid zones (d-4).<br>• <b>Exam Application:</b> This exact pairing is a staple in BPSC, CDS, and GATE chemistry exams. Knowing the volatile intermediate technique (Mond for Ni, Van Arkel for Zr) versus phase-change techniques (Zone refining for semiconductors) guarantees full marks in matching questions.",
+      "hi": "• <b>अवधारणा (धातु शोधन प्रक्रियाएँ):</b> धातुकर्म (Metallurgy) में अशुद्ध धातुओं से उच्च शुद्धता प्राप्त करने के लिए अशुद्धियों को हटाया जाता है। विशिष्ट धातु के रासायनिक और भौतिक गुणों के आधार पर विभिन्न शोधन तकनीकों का उपयोग किया जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> निकल (Ni) को वाष्पशील कार्बोनिल यौगिक [Ni(CO)₄] के माध्यम से <b>मॉण्ड प्रक्रम (Mond process)</b> द्वारा शुद्ध किया जाता है (a-3)। तांबे (Cu) का शोधन कॉपर सल्फेट विलयन में अशुद्ध एनोड और शुद्ध कैथोड का उपयोग करके <b>विद्युत अपघटनी शोधन (Electrolytic refining)</b> द्वारा किया जाता है (b-2)। जिरकोनियम (Zr) और टाइटेनियम (Ti) को गर्म टंगस्टन फिलामेंट पर वाष्पशील आयोडाइड के तापीय अपघटन द्वारा <b>वान आर्केल विधि (Van Arkel process)</b> से शुद्ध किया जाता है (c-1)। जर्मेनियम (Ge), सिलिकॉन (Si), और गैलियम (Ga) जैसी अर्धचालक धातुओं को पिघली हुई और ठोस अवस्था में अशुद्धियों की विलेयता के अंतर पर आधारित <b>क्षेत्र शोधन (Zone refining)</b> द्वारा शुद्ध किया जाता है (d-4)।<br>• <b>परीक्षा अनुप्रयोग:</b> यह मिलान प्रश्न BPSC, CDS और अन्य परीक्षाओं में बार-बार पूछा जाता है। वाष्पशील मध्यवर्ती तकनीकों (निकल के लिए मॉण्ड, जिरकोनियम के लिए वान आर्केल) बनाम प्रावस्था-परिवर्तन तकनीकों (सेमीकंडक्टर के लिए ज़ोन रिफ़ाइनिंग) को स्पष्ट रूप से याद रखना परीक्षाओं के लिए अत्यंत महत्वपूर्ण है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (a-1, b-4, c-3, d-2):</b> Incorrectly pairs Nickel with the Van Arkel process and Copper with Zone refining. Van Arkel is exclusively reserved for ultra-pure refractory metals like Zirconium/Titanium, while Zone refining is meant for semiconductor-grade Germanium/Silicon.<br>• <b>Option B (a-2, b-3, c-4, d-1):</b> Mismatches all four elements. Copper is not refined by the Mond process (which is specific to Nickel carbonyl formation), and Germanium is not refined by the Van Arkel method.<br>• <b>Option C (a-4, b-1, c-2, d-3):</b> Incorrectly assigns Zone refining to Nickel and Van Arkel to Copper. Electrolysis is the standard industrial method for bulk refining of Copper (such as blister copper purification).",
+      "hi": "• <b>विकल्प A (a-1, b-4, c-3, d-2):</b> इसमें निकल को वान आर्केल विधि के साथ और तांबे को ज़ोन रिफ़ाइनिंग के साथ गलत तरीके से जोड़ा गया है। वान आर्केल विधि केवल जिरकोनियम और टाइटेनियम जैसी उच्च-गलनांक वाली धातुओं के लिए है, जबकि ज़ोन रिफ़ाइनिंग जर्मेनियम/सिलिकॉन के लिए है।<br>• <b>विकल्प B (a-2, b-3, c-4, d-1):</b> इसमें चारों तत्वों के मिलान गलत हैं। तांबे का शोधन मॉण्ड प्रक्रम द्वारा नहीं होता (जो केवल निकल कार्बोनिल निर्माण के लिए विशिष्ट है), और जर्मेनियम का शोधन वान आर्केल विधि से नहीं होता।<br>• <b>विकल्प C (a-4, b-1, c-2, d-3):</b> इसमें ज़ोन रिफ़ाइनिंग को निकल के साथ और वान आर्केल को तांबे के साथ गलत रूप से मिलाया गया है। तांबे (ब्लिस्टर कॉपर) के वृहद स्तर पर शोधन के लिए विद्युत अपघटन (Electrolysis) ही मानक औद्योगिक विधि है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Mond Process for Nickel:</b> Crude nickel is heated with carbon monoxide (CO) at 330-350 K to form a volatile nickel tetracarbonyl complex, [Ni(CO)₄], which is subsequently thermally decomposed at 450-470 K to yield 99.9% pure nickel and release CO for reuse.<br>• <b>Van Arkel Method (Barkel Method):</b> Used for obtaining ultra-pure Titanium (Ti) and Zirconium (Zr). The crude metal is heated with iodine in an evacuated vessel to form volatile tetra-iodides, which are then deposited onto a heated tungsten filament at ~1700 K.<br>• <b>Zone Refining Principle:</b> Based on the principle that impurities are more soluble in the molten state (melt) than in the solid state of a metal. A circular mobile heater moves slowly along a metal rod, sweeping impurities to one end, which is later cut off.<br><b>Confusion Killer:</b><br>• <b>Mond Process</b> (Uses carbon monoxide gas to form volatile Ni(CO)₄ for Nickel) vs <b>Van Arkel Process</b> (Uses iodine gas to form volatile tetraiodides for Zirconium/Titanium) vs <b>Liquation</b> (Uses melting point differences to separate low-melting metals like Tin/Bismuth from high-melting impurities).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Mond Process Impurity Confusion</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants believe that iron is also purified alongside nickel using the Mond process since both are transition metals.<br><b>Reality:</b> Iron forms iron pentacarbonyl [Fe(CO)₅], but the Mond process is specifically optimized, industrialised, and selective for extracting and refining <b>Nickel</b> by separating it from cobalt and iron impurities.<br><b>Trap 2: Zone Refining Application Trap</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students assume zone refining is used for bulk structural metals like iron or copper.<br><b>Reality:</b> Zone refining is strictly used for obtaining extremely high-purity <b>semiconductors</b> (such as Germanium and Silicon) required in electronic microchips where even parts-per-billion impurities ruin functionality.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>निकल के लिए मॉण्ड प्रक्रम (Mond Process):</b> अशुद्ध निकल को 330-350 K पर कार्बन मोनोऑक्साइड (CO) गैस के साथ गर्म करके वाष्पशील निकल टेट्राकार्बोनिल [Ni(CO)₄] बनाया जाता है, जिसे बाद में 450-470 K पर गर्म करने पर शुद्ध निकल प्राप्त होता है और CO गैस पुनः प्राप्त हो जाती है।<br>• <b>वान आर्केल विधि (Van Arkel Method):</b> इसका उपयोग अति-शुद्ध टाइटेनियम (Ti) और जिरकोनियम (Zr) प्राप्त करने के लिए किया जाता है। अशुद्ध धातु को निर्वात में आयोडीन के साथ गर्म करके वाष्पशील आयोडाइड बनाते हैं, जिसे लगभग 1700 K पर गर्म टंगस्टन फिलामेंट पर विघटित किया जाता है।<br>• <b>क्षेत्र शोधन (Zone Refining) का सिद्धांत:</b> यह इस सिद्धांत पर आधारित है कि अशुद्धियाँ धातु की ठोस अवस्था की तुलना में पिघली हुई अवस्था (Melt) में अधिक घुलनशील होती हैं। एक गोलाकार हीटर धातु की छड़ पर धीरे-धीरे चलता है, जिससे अशुद्धियाँ एक छोर पर जमा हो जाती हैं जिसे बाद में काट दिया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मॉण्ड प्रक्रम</b> (निकल के लिए कार्बन मोनोऑक्साइड द्वारा वाष्पशील Ni(CO)₄ बनाना) बनाम <b>वान आर्केल विधि</b> (जिरकोनियम/टाइटेनियम के लिए आयोडीन द्वारा वाष्पशील आयोडाइड बनाना) बनाम <b>द्रवण (Liquation)</b> (गलनांक के अंतर का उपयोग करके टिन या बिस्मथ जैसी कम गलनांक वाली धातुओं को अलग करना)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मॉण्ड प्रक्रम में अशुद्धि का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थियों को लगता है कि निकल के साथ-साथ लोहे (Iron) को भी मॉण्ड प्रक्रम से शुद्ध किया जा सकता है क्योंकि दोनों संक्रमण धातुएँ हैं।<br><b>सत्य:</b> यद्यपि लोहा आयरन पेंटाकार्बोनिल [Fe(CO)₅] बनाता है, लेकिन मॉण्ड प्रक्रम विशेष रूप से कोबाल्ट और लोहे की अशुद्धियों से <b>निकल</b> को अलग करने और शुद्ध करने के लिए अनुकूलित और व्यावसायिक रूप से प्रयुक्त होता है।<br><b>ट्रैप 2: ज़ोन रिफ़ाइनिंग का अनुप्रयोग भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र सोचते हैं कि ज़ोन रिफ़ाइनिंग का उपयोग लोहे या तांबे जैसी भारी संरचनात्मक धातुओं के लिए किया जाता है।<br><b>सत्य:</b> ज़ोन रिफ़ाइनिंग का उपयोग सख्ती से केवल अत्यधिक उच्च शुद्धता वाले <b>अर्धचालकों</b> (जैसे जर्मेनियम और सिलिकॉन) को प्राप्त करने के लिए किया जाता है, जिनका उपयोग इलेक्ट्रॉनिक माइक्रोकैप्सुल में होता है जहाँ अरबवें हिस्से की अशुद्धि भी कार्यप्रणाली खराब कर सकती है।"
+    },
+    "didYouKnow": {
+      "en": "The Mond process was discovered in 1899 by Ludwig Mond, Carl Langer, and Friedrich Quincke, and it played a pivotal role in establishing the industrial production of nickel, which soon became essential for manufacturing durable nickel-steel armor plating and coinage.",
+      "hi": "मॉण्ड प्रक्रम की खोज 1899 में लुडविग मॉण्ड, कार्ल लैंगर और फ्रेडरिक क्विन्के द्वारा की गई थी। इस प्रक्रिया ने निकल के औद्योगिक उत्पादन को स्थापित करने में महत्वपूर्ण भूमिका निभाई, जो शीघ्र ही टिकाऊ निकल-स्टील कवच प्लेटिंग और सिक्कों के निर्माण के लिए अनिवार्य बन गया।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "q_1796741744223_46",
+    "subject": "Science",
+    "topic": "Metals, Non-Metals, Alloys & Metallurgy",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which allotrope of carbon is a good conductor of electricity?",
+      "hi": "कार्बन का कौन-सा अपरूप विद्युत का सुचालक (good conductor) होता है?"
+    },
+    "options": {
+      "en": [
+        "Diamond",
+        "Graphite",
+        "Fullerene",
+        "Charcoal"
+      ],
+      "hi": [
+        "हीरा",
+        "ग्रेफाइट",
+        "फुलरीन",
+        "चारकोल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Allotropy):</b> Allotropy is the property of an element to exist in two or more different physical forms in the same physical state. Graphite is the only non-metal allotrope of carbon that conducts electricity.<br>• <b>Mechanism / Key Facts:</b> In graphite, each carbon atom is sp² hybridized and covalently bonded to three other carbon atoms in a hexagonal planar layer. This leaves one valence electron per carbon atom <b>delocalized</b> (free), which moves through the layers, allowing the flow of electric current.<br>• <b>Exam Application:</b> Graphite is widely used as electrodes in dry cells, arc lamps, and electrolysis processes due to its high electrical conductivity and high melting point. It is a standard BPSC/SSC science question regarding carbon properties.",
+      "hi": "• <b>अवधारणा (अपरूपता):</b> अपरूपता किसी तत्व का एक ही भौतिक अवस्था में दो या दो से अधिक विभिन्न रूपों में रहने का गुण है। ग्रेफाइट कार्बन का एकमात्र अधात्विक अपरूप है जो विद्युत का सुचालक है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> ग्रेफाइट में प्रत्येक कार्बन परमाणु sp² संकरित होता है और तीन अन्य कार्बन परमाणुओं से षट्कोणीय परतों में जुड़ा होता है। इससे प्रत्येक कार्बन परमाणु का एक संयोजी इलेक्ट्रॉन <b>विस्थानीकृत (delocalized)</b> या मुक्त रहता है, जो परतों के बीच घूमकर विद्युत धारा प्रवाहित करने में सक्षम होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> अपनी उच्च विद्युत चालकता और उच्च गलनांक के कारण ग्रेफाइट का उपयोग शुष्क सेल (dry cells), आर्क लैंप और इलेक्ट्रोलेसिस प्रक्रियाओं में इलेक्ट्रोड के रूप में किया जाता है। यह BPSC/SSC विज्ञान का एक मानक प्रश्न है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Diamond):</b> Diamond is an electrical insulator because all four valence electrons of each carbon atom are involved in strong covalent bonds, leaving no free electrons for conduction.<br>• <b>Option C (Fullerene):</b> Fullerenes (like C₆₀) are generally poor conductors of electricity in their pure state because the electrons are trapped within the closed cage structure, though they can be doped to become superconductors.<br>• <b>Option D (Charcoal):</b> Charcoal is an amorphous form of carbon with a disordered structure and many impurities; it is a poor conductor compared to the crystalline structure of graphite.",
+      "hi": "• <b>विकल्प A (हीरा):</b> हीरा विद्युत का कुचालक है क्योंकि इसमें प्रत्येक कार्बन परमाणु के चारों संयोजी इलेक्ट्रॉन मजबूत सहसंयोजक बंधों में बंधे होते हैं, जिससे विद्युत चालन के लिए कोई मुक्त इलेक्ट्रॉन नहीं बचता।<br>• <b>विकल्प C (फुलरीन):</b> फुलरीन (जैसे C₆₀) अपनी शुद्ध अवस्था में विद्युत के खराब चालक होते हैं क्योंकि उनके इलेक्ट्रॉन बंद पिंजरे जैसी संरचना के भीतर फंसे होते हैं, हालांकि डोपिंग द्वारा इन्हें सुपरकंडक्टर बनाया जा सकता है।<br>• <b>विकल्प D (चारकोल):</b> चारकोल कार्बन का एक अक्रिस्टलीय (amorphous) रूप है जिसकी संरचना अव्यवस्थित होती है और इसमें कई अशुद्धियाँ होती हैं; यह ग्रेफाइट की क्रिस्टलीय संरचना की तुलना में बहुत खराब चालक है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Structure of Graphite:</b> It consists of stacked layers of hexagonal carbon sheets held together by weak Van der Waals forces, making it soft and slippery (used as a dry lubricant).<br>• <b>Hybridization Rule:</b> Diamond is sp³ hybridized (tetrahedral, insulator), while Graphite is sp² hybridized (hexagonal, conductor).<br>• <b>Amorphous Carbon:</b> Forms like coal, coke, and charcoal lack a defined crystalline lattice and do not exhibit the same electrical properties as crystalline allotropes.<br><b>Confusion Killer:</b><br>• <b>Diamond vs Graphite:</b> Diamond is the hardest natural substance (used in cutting tools) and an insulator, whereas Graphite is soft/greasy (used as lubricant) and a conductor. The difference arises solely from the arrangement of carbon atoms and the presence of free electrons.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Graphite as a Metal</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse graphite's conductivity with it being a metal.<br><b>Reality:</b> Graphite is a <b>non-metal</b>; its conductivity is an exception due to its unique sp² structure, not because it is metallic.<br><b>Trap 2: Fullerene Conductivity</b> [SSC / RRB]<br><b>Myth:</b> Assuming all carbon allotropes conduct electricity.<br><b>Reality:</b> Only graphite conducts electricity under normal conditions; diamond and fullerenes do not.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ग्रेफाइट की संरचना:</b> इसमें षट्कोणीय कार्बन परतों की स्टैक्ड लेयर्स होती हैं जो कमजोर वैन डेर वाल्स बलों द्वारा जुड़ी होती हैं, जिससे यह नरम और फिसलन भरा होता है (सूखे स्नेहक के रूप में प्रयुक्त)।<br>• <b>संकरण नियम:</b> हीरा sp³ संकरित (चतुष्फलकीय, कुचालक) होता है, जबकि ग्रेफाइट sp² संकरित (षट्कोणीय, सुचालक) होता है।<br>• <b>अक्रिस्टलीय कार्बन:</b> कोयला, कोक और चारकोल जैसे रूपों में कोई निश्चित क्रिस्टलीय जाली नहीं होती और ये क्रिस्टलीय अपरूपों के समान विद्युत गुण नहीं दिखाते।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>हीरा बनाम ग्रेफाइट:</b> हीरा सबसे कठोर प्राकृतिक पदार्थ (काटने वाले औजारों में प्रयुक्त) और कुचालक है, जबकि ग्रेफाइट नरम/चिकना (स्नेहक के रूप में प्रयुक्त) और सुचालक है। यह अंतर केवल कार्बन परमाणुओं की व्यवस्था और मुक्त इलेक्ट्रॉनों की उपस्थिति के कारण है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: ग्रेफाइट को धातु समझना</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर ग्रेफाइट की चालकता को धातु होने से जोड़ देते हैं।<br><b>सत्य:</b> ग्रेफाइट एक <b>अधातु</b> है; इसकी चालकता इसकी अनूठी sp² संरचना के कारण एक अपवाद है, न कि इसलिए कि यह धातु है।<br><b>ट्रैप 2: फुलरीन की चालकता</b> [SSC / RRB]<br><b>भ्रम:</b> यह मान लेना कि सभी कार्बन अपरूप विद्युत का चालन करते हैं।<br><b>सत्य:</b> सामान्य परिस्थितियों में केवल ग्रेफाइट विद्युत का चालन करता है; हीरा और फुलरीन नहीं।"
+    },
+    "didYouKnow": {
+      "en": "The name 'Graphite' is derived from the Greek word 'graphein', meaning 'to write', because it leaves a dark mark on paper. This property is why it is used in pencil leads, which are actually a mixture of graphite and clay.",
+      "hi": "'ग्रेफाइट' नाम ग्रीक शब्द 'graphein' से आया है, जिसका अर्थ है 'लिखना', क्योंकि यह कागज पर गहरा निशान छोड़ता है। इसी गुण के कारण इसका उपयोग पेंसिल की लीड में किया जाता है, जो वास्तव में ग्रेफाइट और मिट्टी का मिश्रण होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_51",
+    "subject": "Science",
+    "topic": "Chemical Reactions, Solutions & Catalysts",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The process involved in achieving Green Hydrogen is:",
+      "hi": "हरित हाइड्रोजन (Green Hydrogen) प्राप्ति का कौन-सा तरीका है?"
+    },
+    "options": {
+      "en": [
+        "Electrolysis",
+        "Dehydrogenesis",
+        "Dehydration",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इलेक्ट्रोलाइसिस (विद्युत अपघटन)",
+        "डीहाइड्रोजेनेसिस",
+        "निर्जलीकरण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> <b>Electrolysis</b> is a chemical decomposition process in which electric current breaks a compound into simpler substances. Green Hydrogen is specifically defined as hydrogen gas produced by splitting water (H₂O) through electrolysis powered exclusively by <b>renewable energy sources</b> such as solar, wind, hydro, or geothermal electricity—resulting in near-zero greenhouse gas emissions.<br>• <b>Mechanism / Key Facts:</b> The balanced overall reaction is <b>2H₂O (l) + Electrical Energy → 2H₂ (g) + O₂ (g)</b>. Because pure distilled water is a poor conductor of electricity, a small amount of electrolyte (like dilute H₂SO₄ or KOH) is added to carry ions. During electrolysis, <b>hydrogen gas (H₂) is liberated at the negative Cathode</b> via reduction (2H₂O + 2e⁻ → H₂ + 2OH⁻ in alkaline medium), while <b>oxygen gas (O₂) is liberated at the positive Anode</b> via oxidation, in an exact <b>2:1 volume ratio (H₂ : O₂)</b>.<br>• <b>Exam Application:</b> Green Hydrogen is central to decarbonizing hard-to-abate sectors like steel, ammonia/fertilizers, refineries, and heavy transport. Under India's <b>National Green Hydrogen Mission</b> (approved in January 2023), the government targets producing at least <b>5 Million Metric Tonnes (MMT)</b> of green hydrogen annually by 2030, backed by roughly 125 GW of associated renewable energy capacity.",
+      "hi": "• <b>अवधारणा:</b> <b>इलेक्ट्रोलाइसिस (विद्युत अपघटन)</b> वह रासायनिक वियोजन प्रक्रिया है जिसमें विद्युत धारा प्रवाहित करके किसी यौगिक को उसके सरल तत्वों में तोड़ा जाता है। हरित हाइड्रोजन (Green Hydrogen) उस हाइड्रोजन गैस को कहते हैं जिसे केवल <b>नवीकरणीय ऊर्जा स्रोतों</b> (जैसे सौर, पवन, जल या भू-तापीय ऊर्जा) से प्राप्त बिजली द्वारा पानी (H₂O) के विद्युत अपघटन से तैयार किया जाता है, जिससे कार्बन उत्सर्जन लगभग शून्य रहता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इसकी संतुलित अभिक्रिया <b>2H₂O (l) + विद्युत ऊर्जा → 2H₂ (g) + O₂ (g)</b> है। शुद्ध आसुत जल विद्युत का कुचालक होता है, इसलिए चालकता बढ़ाने के लिए उसमें थोड़ा-सा विद्युत अपघट्य (जैसे तनु H₂SO₄ या KOH) मिलाया जाता है। इसमें <b>ऋणात्मक कैथोड (Cathode) पर अपचयन द्वारा हाइड्रोजन (H₂)</b> तथा <b>धनात्मक एनोड (Anode) पर ऑक्सीकरण द्वारा ऑक्सीजन (O₂)</b> गैस निकलती है, और दोनों का आयतन अनुपात ठीक <b>2:1 (H₂ : O₂)</b> होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> हरित हाइड्रोजन का उपयोग इस्पात, उर्वरक (अमोनिया), तेल शोधन और भारी परिवहन जैसे अधिक प्रदूषण वाले क्षेत्रों को कार्बन-मुक्त बनाने में होता है। जनवरी 2023 में स्वीकृत भारत के <b>राष्ट्रीय हरित हाइड्रोजन मिशन</b> के तहत 2030 तक प्रतिवर्ष कम से कम <b>5 मिलियन मीट्रिक टन (MMT)</b> हरित हाइड्रोजन उत्पादन क्षमता और लगभग 125 GW नवीकरणीय ऊर्जा क्षमता का लक्ष्य रखा गया है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Dehydrogenesis):</b> Refers closely to <b>dehydrogenation</b> (removal of hydrogen atoms from an organic molecule) or the action of dehydrogenase enzymes, not splitting water with renewable electricity. <b>PYQ Examples:</b> Converting ethanol into ethanal using a hot Cu catalyst at 573 K, or cellular respiration enzymes transferring H⁺/e⁻ to NAD⁺.<br>• <b>Option C (Dehydration):</b> Means the removal of a water (H₂O) molecule from a compound, which yields unsaturated compounds or anhydrous salts rather than green hydrogen gas. <b>PYQ Examples:</b> Heating ethanol with conc. H₂SO₄ at 443 K (170°C) produces ethene + H₂O, and heating blue vitriol (CuSO₄·5H₂O) turns it white.<br>• <b>Option D (More than one of the above):</b> Does not apply because neither dehydrogenesis/dehydrogenation nor dehydration produces green hydrogen from water using renewable electricity.<br>• <b>Option E (None of the above):</b> Does not apply because Option A (Electrolysis) is the exact standard method used to generate green hydrogen.",
+      "hi": "• <b>विकल्प B (डीहाइड्रोजेनेसिस):</b> यह शब्द मुख्यतः <b>विहाइड्रोजनीकरण (Dehydrogenation)</b>—अर्थात् किसी कार्बनिक अणु से हाइड्रोजन परमाणु हटाने—या डीहाइड्रोजिनेज़ एंज़ाइम की क्रिया से संबंधित है, न कि पानी से हरित हाइड्रोजन बनाने से। <b>PYQ उदाहरण:</b> 573 K पर गर्म तांबे (Cu) उत्प्रेरक से इथेनॉल को इथेनल में बदलना तथा कोशिकीय श्वसन में एंज़ाइम द्वारा H⁺/e⁻ का स्थानांतरण।<br>• <b>विकल्प C (निर्जलीकरण / Dehydration):</b> इसका अर्थ किसी यौगिक से पानी (H₂O) का अणु बाहर निकालना है, जिससे हाइड्रोजन गैस नहीं बल्कि असंतृप्त यौगिक या निर्जल लवण बनता है। <b>PYQ उदाहरण:</b> सांद्र H₂SO₄ के साथ 443 K (170°C) पर इथेनॉल गर्म करने से एथीन + H₂O बनना और नीला थोथा (CuSO₄·5H₂O) गर्म करने पर उसका सफ़ेद पड़ जाना।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> लागू नहीं होता क्योंकि डीहाइड्रोजेनेसिस और निर्जलीकरण दोनों ही नवीकरणीय बिजली से पानी तोड़कर हरित हाइड्रोजन बनाने की विधियाँ नहीं हैं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> लागू नहीं होता क्योंकि विकल्प A (इलेक्ट्रोलाइसिस) हरित हाइड्रोजन उत्पादन की सटीक एवं प्रमाणित प्रक्रिया है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Types of Electrolysers:</b> Commercial green hydrogen primarily uses <b>Alkaline Electrolysers</b> (mature, lower cost, KOH electrolyte), <b>PEM (Proton Exchange Membrane) Electrolysers</b> (compact, rapid response ideal for variable solar/wind power), and <b>SOEC (Solid Oxide Electrolyser Cells)</b> (operate at high temperature for higher efficiency).<br>• <b>Energy Density & Fuel Cell Link:</b> Hydrogen has a very high gravimetric energy density (~120–142 MJ/kg, nearly 3× petrol by mass), and in a <b>Hydrogen Fuel Cell</b>, H₂ reacts with O₂ back into <b>pure water (H₂O) + electricity + heat</b>—the exact reverse of electrolysis.<br>• <b>Global Standards:</b> Under India's official definition (MNRE, 2023), hydrogen qualifies as 'Green' only if its well-to-gate life-cycle emissions do not exceed <b>2 kg CO₂ equivalent per kg of H₂</b> produced.<br><b>Confusion Killer:</b><br>• <b>Green H₂</b> (water electrolysis using renewable solar/wind power — near-zero CO₂) vs <b>Pink H₂</b> (electrolysis using nuclear energy) vs <b>Grey H₂</b> (Steam Methane Reforming of natural gas without carbon capture — most common globally, emits high CO₂) vs <b>Blue H₂</b> (natural gas SMR coupled with Carbon Capture, Utilization & Storage — CCUS) vs <b>Brown/Black H₂</b> (coal gasification — highest emissions) vs <b>Turquoise H₂</b> (methane pyrolysis yielding solid carbon + H₂).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Electrode Polarity & Gas Volume Ratio</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Students swap which gas forms at which electrode or pick a 1:2 ratio for H₂ : O₂.<br><b>Reality:</b> <b>Hydrogen (H₂)</b> always forms at the <b>Cathode (negative electrode)</b> and <b>Oxygen (O₂)</b> at the <b>Anode (positive electrode)</b>, strictly in the <b>2:1 volume ratio</b> (twice as much H₂ as O₂ because every water molecule holds 2 H atoms per 1 O atom).<br><b>Trap 2: Assuming All Electrolysis Produces Green Hydrogen</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants believe any hydrogen made by splitting water is automatically 'Green Hydrogen'.<br><b>Reality:</b> If grid electricity from coal powers the electrolyser, it is still carbon-intensive; only <b>renewable electricity</b> gives <b>Green</b> hydrogen, while <b>nuclear-powered</b> electrolysis produces <b>Pink</b> hydrogen.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>इलेक्ट्रोलाइज़र के प्रकार:</b> व्यावसायिक हरित हाइड्रोजन निर्माण में मुख्यतः <b>एल्कलाइन इलेक्ट्रोलाइज़र</b> (परिपक्व तकनीक, KOH अपघट्य), <b>PEM (प्रोटॉन एक्सचेंज मेम्ब्रेन) इलेक्ट्रोलाइज़र</b> (सौर/पवन ऊर्जा के उतार-चढ़ाव के साथ तेज़ प्रतिक्रिया), और <b>SOEC (सॉलिड ऑक्साइड)</b> (उच्च तापमान पर अधिक दक्षता) का उपयोग होता है।<br>• <b>ऊर्जा घनत्व व फ़्यूल सेल संबंध:</b> द्रव्यमान के अनुसार हाइड्रोजन का ऊर्जा घनत्व बहुत अधिक (~120–142 MJ/kg, पेट्रोल से लगभग 3 गुना) होता है। <b>हाइड्रोजन फ़्यूल सेल</b> में इलेक्ट्रोलाइसिस की ठीक उल्टी क्रिया होती है—H₂ और O₂ मिलकर <b>शुद्ध जल (H₂O), बिजली और ऊष्मा</b> देते हैं।<br>• <b>भारत का मानक:</b> नवीन एवं नवीकरणीय ऊर्जा मंत्रालय (MNRE, 2023) की अधिसूचना के अनुसार, केवल वही हाइड्रोजन 'हरित' मानी जाती है जिसके उत्पादन में उत्सर्जन <b>प्रति 1 किग्रा H₂ पर 2 किग्रा CO₂ समतुल्य</b> से अधिक न हो।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>ग्रीन H₂</b> (नवीकरणीय ऊर्जा से जल का इलेक्ट्रोलाइसिस — लगभग शून्य CO₂) बनाम <b>पिंक H₂</b> (परमाणु ऊर्जा से इलेक्ट्रोलाइसिस) बनाम <b>ग्रे H₂</b> (बिना कार्बन कैप्चर के प्राकृतिक गैस की स्टीम मीथेन रीफॉर्मिंग — सबसे आम व उच्च उत्सर्जन) बनाम <b>ब्लू H₂</b> (प्राकृतिक गैस + कार्बन कैप्चर व स्टोरेज/CCUS) बनाम <b>ब्राउन/ब्लैक H₂</b> (कोयला गैसीकरण — सर्वाधिक उत्सर्जन) बनाम <b>टर्क्वॉइज़ H₂</b> (मीथेन पायरोलिसिस, जिससे ठोस कार्बन व H₂ बनता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: इलेक्ट्रोड पर गैस और आयतन अनुपात का भ्रम</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> छात्र कैथोड व एनोड पर बनने वाली गैसों को उलट देते हैं या H₂ : O₂ अनुपात 1:2 मान लेते हैं।<br><b>सत्य:</b> <b>हाइड्रोजन (H₂)</b> सदैव <b>कैथोड (ऋण इलेक्ट्रोड)</b> पर और <b>ऑक्सीजन (O₂)</b> सदैव <b>एनोड (धन इलेक्ट्रोड)</b> पर निकलती है, और इनका आयतन अनुपात ठीक <b>2:1</b> होता है (क्योंकि H₂O में H के 2 और O का 1 परमाणु होता है)।<br><b>ट्रैप 2: हर इलेक्ट्रोलाइसिस को 'ग्रीन हाइड्रोजन' मान लेना</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> अभ्यर्थी समझते हैं कि पानी तोड़कर बनी कोई भी हाइड्रोजन गैस हरित हाइड्रोजन होती है।<br><b>सत्य:</b> यदि बिजली कोयले से बनी हो तो वह हरित नहीं कहलाती। केवल <b>नवीकरणीय ऊर्जा</b> से बने इलेक्ट्रोलाइसिस से <b>ग्रीन</b>, जबकि <b>परमाणु ऊर्जा</b> के उपयोग से <b>पिंक</b> हाइड्रोजन बनती है।"
+    },
+    "didYouKnow": {
+      "en": "Hydrogen was first isolated in 1766 by Henry Cavendish (who called it 'inflammable air') and named 'hydrogen' ('water-former') by Antoine Lavoisier in 1783. Just 17 years later, in 1800, William Nicholson and Anthony Carlisle used Alessandro Volta's newly invented battery to perform the world's first electrolysis of water—laying the foundation for modern green hydrogen electrolysers.",
+      "hi": "हाइड्रोजन को सबसे पहले 1766 में हेनरी कैवेंडिश ने अलग किया था (और इसे 'ज्वलनशील वायु' कहा था), जबकि 1783 में एंटोनी लैवोज़ियर ने इसे 'हाइड्रोजन' (अर्थात् जल बनाने वाला) नाम दिया। ठीक 17 वर्ष बाद 1800 में विलियम निकोलसन और एंथोनी कार्लिस्ले ने अलेसांद्रो वोल्टा की नई बैटरी की मदद से पहली बार पानी का विद्युत अपघटन कर दिखाया—यही आज के हरित हाइड्रोजन इलेक्ट्रोलाइज़र की नींव बनी।"
     },
     "subSubject": "Chemistry"
   }

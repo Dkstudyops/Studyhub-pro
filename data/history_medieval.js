@@ -1,9 +1,279 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
+    "id": "bpsc_aedo_p2_2026_27",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "In whose reign were the Mongols seen on the bank of the Indus river for the first time?",
+      "hi": "किसके शासनकाल में मंगोलों को पहली बार सिंधु नदी के तट पर देखा गया था?"
+    },
+    "options": {
+      "en": [
+        "Raziya",
+        "Iltutmish",
+        "Qutubuddin Aibak",
+        "Balban"
+      ],
+      "hi": [
+        "रजिया",
+        "इल्तुतमिश",
+        "कुतुबुद्दीन ऐबक",
+        "बलबन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Mongol Incursion):</b> The Mongols appeared on the banks of the Indus River for the very first time in 1221 CE during the reign of Shams-ud-din Iltutmish.<br>• <b>Mechanism / Historical Context:</b> Genghis Khan, the fierce Mongol leader, chased the fleeing Khwarizm prince, Jalal-ud-din Mangburni, right up to the border of the Indus River when the prince sought asylum in the Delhi Sultanate.<br>• <b>Exam Application:</b> Iltutmish diplomatically refused refuge to Jalal-ud-din, thereby saving the nascent Delhi Sultanate from the wrath of Genghis Khan and securing his fledgling empire from catastrophic destruction.",
+      "hi": "• <b>अवधारणा (मंगोल आक्रमण):</b> शम्स-उद-दीन इल्तुतमिश के शासनकाल में वर्ष 1221 ईस्वी में पहली बार मंगोलों को सिंधु नदी के तट पर देखा गया था।<br>• <b>प्रक्रिया / ऐतिहासिक संदर्भ:</b> ख्वारिज़्म के भागे हुए राजकुमार जलाल-उद-दीन मंगबर्नी का पीछा करते हुए क्रूर मंगोल शासक चंगेज खान सिंधु नदी के तट तक आ पहुँचा था, क्योंकि वह राजकुमार दिल्ली सल्तनत में शरण चाहता था।<br>• <b>परीक्षा अनुप्रयोग:</b> इल्तुतमिश ने कूटनीतिक रूप से जलाल-उद-दीन को शरण देने से इनकार कर दिया, जिससे नवजात दिल्ली सल्तनत चंगेज खान के प्रकोप से बच गई और उसका उभरता हुआ साम्राज्य पूर्ण विनाश से सुरक्षित रहा।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Raziya):</b> Raziya Sultan reigned later (1236–1240 CE) and faced internal nobles' conspiracies and the rebellion of Altunia rather than direct Genghis Khan-led Mongol incursions on the Indus.<br>• <b>Option C (Qutubuddin Aibak):</b> Aibak was the founder of the Slave Dynasty (1206–1210 CE), and during his short tenure, the primary focus was consolidating North Indian territories rather than dealing with the Trans-Oxiana Mongol threat.<br>• <b>Option D (Balban):</b> Balban faced heavy Mongol threats decades later (post-1266 CE) and instituted a robust 'Blood and Iron' policy alongside constructing frontier forts, but he was not the ruler when Mongols first appeared on the Indus in 1221 CE.",
+      "hi": "• <b>विकल्प A (रजिया):</b> रजिया सुल्तान ने बाद में शासन किया (1236–1240 ई.) और उन्हें सिंधु नदी पर चंगेज खान के सीधे मंगोल आक्रमणों के बजाय आंतरिक अमीरों के षड्यंत्रों तथा अल्तूनिया के विद्रोह का सामना करना पड़ा था।<br>• <b>विकल्प C (कुतुबुद्दीन ऐबक):</b> ऐबक गुलाम वंश के संस्थापक थे (1206–1210 ई.) और उनके छोटे कार्यकाल का मुख्य ध्यान उत्तर भारतीय क्षेत्रों को समेकित करने पर था, न कि ट्रांस-ऑक्सियाना के मंगोल खतरे से निपटने पर।<br>• <b>विकल्प द (बलबन):</b> बलबन को दशकों बाद (1266 ई. के बाद) गंभीर मंगोल खतरों का सामना करना पड़ा और उन्होंने सीमावर्ती किलों के निर्माण के साथ कठोर 'लहौ और रक्त की नीति' अपनाई, लेकिन 1221 ई. में जब मंगोल पहली बार सिंधु पर आए थे, तब वे शासक नहीं थे।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Diplomatic Astuteness of Iltutmish:</b> By politely declining asylum to Jalal-ud-din Mangburni, Iltutmish displayed supreme statesmanship, averting the devastating Mongol onslaught that destroyed the Khwarizm Empire.<br>• <b>Consolidation of Delhi Sultanate:</b> Iltutmish is universally recognized as the real consolidator of the Delhi Sultanate, organizing the administrative machinery, introducing the silver <i>Tanka</i> and copper <i>Jital</i>, and establishing the <i>Iqta</i> system.<br>• <b>Genghis Khan's Strategy:</b> Genghis Khan operated with absolute ruthlessness against resisting states, but once his objective (pursuing Mangburni) ended, he withdrew his main forces back across Central Asia, sparing India.<br><b>Confusion Killer:</b><br>• <b>First Mongol Appearance on Indus (1221 CE under Iltutmish)</b> vs <b>Major Mongol Raids and Internal Devastation (During Ala-ud-din Khilji's reign, when generals like Zafar Khan and Malik Kafur defeated them repeatedly)</b> vs <b>Tughlaq Era Mongol Threat (Tarmashirin's invasion during Muhammad bin Tughlaq's reign)</b>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Who Defeated Genghis Khan on the Battlefield in India?</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants believe Iltutmish gathered a massive army and bravely defeated Genghis Khan in a pitched battle on the banks of the Indus.<br><b>Reality:</b> There was <b>no battle fought</b>; Iltutmish avoided war altogether through clever diplomacy by refusing asylum to the fugitive prince, thus giving Genghis Khan no pretext to invade India.<br><b>Trap 2: Tanka and Jital Currency Attribution</b> [BPSC / SSC]<br><b>Myth:</b> Students confuse the introduction of the standard Islamic currency system of Delhi Sultanate with Qutubuddin Aibak.<br><b>Reality:</b> Aibak and early Turkic rulers issued loose token currencies, but the pure silver <i>Tanka</i> and copper <i>Jital</i> were officially introduced and standardized exclusively by <b>Iltutmish</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>इल्तुतमिश की कूटनीतिक चतुराई:</b> जलाल-उद-दीन मंगबर्नी को शरण देने से विनम्रता से इनकार करके, इल्तुतमिश ने उत्कृष्ट राजनेता का परिचय दिया और उस विध्वंसक मंगोल आक्रमण को टाल दिया जिसने ख्वारिज़्म साम्राज्य को नष्ट कर दिया था।<br>• <b>दिल्ली सल्तनत का समेकन:</b> इल्तुतमिश को दिल्ली सल्तनत के वास्तविक संस्थापक/समेकितकर्ता के रूप में जाना जाता है, जिन्होंने प्रशासनिक मशीनरी को व्यवस्थित किया, चांदी का <i>टका</i> और तांबे का <i>जीतल</i> चलाया, तथा <i>इक्ता</i> प्रणाली की स्थापना की।<br>• <b>चंगेज खान की रणनीति:</b> चंगेज खान प्रतिरोध करने वाले राज्यों के प्रति अत्यंत क्रूर था, लेकिन जैसे ही उसका उद्देश्य (मंगबर्नी का पीछा करना) पूरा हुआ, उसने अपनी मुख्य सेनाओं को वापस मध्य एशिया बुला लिया और भारत को बख्श दिया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सिंधु पर मंगोलों का पहला आगमन (1221 ई. में इल्तुतमिश के काल में)</b> बनाम <b>बड़े पैमाने पर मंगोल छापे और आंतरिक तबाही (अलाउद्दीन खिलजी के शासनकाल के दौरान, जब जफर खान और मलिक काफूर जैसे सेनापतियों ने उन्हें बार-बार हराया)</b> बनाम <b>तुगलक काल का मंगोल खतरा (मुहम्मद बिन तुगलक के शासनकाल में तरगी/तारमाशिरिन का आक्रमण)</b>।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्या इल्तुतमिश ने युद्ध के मैदान में चंगेज खान को हराया था?</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि इल्तुतमिश ने एक विशाल सेना जुटाई और सिंधु नदी के तट पर एक भीषण युद्ध में चंगेज खान को पराजित किया।<br><b>सत्य:</b> कोई युद्ध <b>नहीं लड़ा गया था</b>; इल्तुतमिश ने भगोड़े राजकुमार को शरण न देकर चंगेज खान को भारत पर आक्रमण करने का कोई बहाना नहीं दिया और चतुराई से युद्ध को टाल दिया।<br><b>Trap 2: टका और जीतल मुद्रा का श्रेय</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र दिल्ली सल्तनत की मानक इस्लामी मुद्रा प्रणाली की शुरुआत कुतुबुद्दीन ऐबक से जोड़ देते हैं।<br><b>सत्य:</b> ऐबक और शुरुआती तुर्क शासकों ने अनियोजित मुद्राएँ जारी कीं, लेकिन शुद्ध चांदी का <i>टका</i> और तांबे का <i>जीतल</i> आधिकारिक तौर पर केवल <b>इल्तुतमिश</b> द्वारा शुरू और मानकीकृत किए गए थे।"
+    },
+    "didYouKnow": {
+      "en": "Genghis Khan is reputed to have respected clever rulers and strategic retreats; because Iltutmish denied shelter to Mangburni without throwing a hostile challenge, the terrifying Mongol storm skirted India entirely, sparing the nascent Indo-Islamic culture from premature devastation.",
+      "hi": "चंगेज खान चतुर शासकों और रणनीतिक संयम का सम्मान करने के लिए जाना जाता था; चूँकि इल्तुतमिश ने शत्रुतापूर्ण चुनौती दिए बिना मंगबर्नी को शरण देने से इनकार कर दिया था, इसलिए भयावह मंगोल आंधी भारत को पूरी तरह से बचाकर निकल गई और नवजात भारत-इस्लामिक संस्कृति अकाल विध्वंस से सुरक्षित रह गई।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "q_1796741744223_15",
+    "subject": "History",
+    "topic": "Mughal Administration, Art & Literature",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Assertion (A): The tomb of Itimad-ud-Daulah at Agra marks a transition from red sandstone to white marble in Mughal architecture.\nReason (R): It was built by Nur Jahan in memory of her father, Mirza Ghiyas Beg.",
+      "hi": "कथन (A): आगरा में एत्माद-उद-दौला का मकबरा मुगल स्थापत्य कला में लाल बलुआ पत्थर से सफेद संगमरमर की ओर संक्रमण को दर्शाता है।\nकारण (R): इसे नूरजहाँ ने अपने पिता मिर्जा ग्यास बेग की स्मृति में बनवाया था।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+        "(A) is false but (R) is true",
+        "(A) is true but (R) is false"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सत्य हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) गलत है लेकिन (R) सत्य है",
+        "(A) सत्य है लेकिन (R) गलत है"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The tomb of Itimad-ud-Daulah is a landmark in Mughal architecture, serving as the first major structure to transition from the dominant red sandstone style of Akbar's era to the refined white marble aesthetic of Shah Jahan's period.<br>• <b>Mechanism / Key Facts:</b> Built between 1622 and 1628 by Nur Jahan for her father, Mirza Ghiyas Beg, the tomb is famous for being the first Mughal building to use <i>Pietra Dura</i> (inlay work of semi-precious stones into marble) extensively, marking a shift in material and decorative technique.<br>• <b>Exam Application:</b> Both statements are historically accurate. However, the reason (R) explains the patronage and purpose of the tomb, whereas the assertion (A) describes an architectural stylistic evolution. Since the patronage does not inherently explain the architectural transition, (R) is not the correct explanation of (A).",
+      "hi": "• <b>अवधारणा:</b> एत्माद-उद-दौला का मकबरा मुगल वास्तुकला में एक मील का पत्थर है, जो अकबर के काल की लाल बलुआ पत्थर शैली से शाहजहाँ के काल की परिष्कृत सफेद संगमरमर शैली की ओर संक्रमण का प्रतीक है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> 1622 और 1628 के बीच नूरजहाँ द्वारा अपने पिता मिर्जा ग्यास बेग के लिए निर्मित यह मकबरा, <i>पिएत्रा ड्यूरा</i> (संगमरमर में कीमती पत्थरों की जड़ाई) का बड़े पैमाने पर उपयोग करने वाली पहली मुगल इमारत है, जो सामग्री और सजावटी तकनीक में बदलाव को दर्शाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> दोनों कथन ऐतिहासिक रूप से सत्य हैं। हालाँकि, कारण (R) मकबरे के संरक्षक और उद्देश्य को स्पष्ट करता है, जबकि कथन (A) स्थापत्य शैली के विकास का वर्णन करता है। चूँकि संरक्षण का कार्य स्थापत्य संक्रमण का कारण नहीं है, इसलिए (R), (A) की सही व्याख्या नहीं है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Both true, R is explanation):</b> Incorrect because the patronage (Nur Jahan building it) is a historical fact but does not explain the architectural shift from sandstone to marble.<br>• <b>Option C (A is false, R is true):</b> Incorrect because the assertion (A) is factually correct; it is widely recognized as the 'jewel box' and the first transition point to marble.<br>• <b>Option D (A is true, R is false):</b> Incorrect because the reason (R) is also factually true; the tomb was indeed commissioned by Nur Jahan for her father, Mirza Ghiyas Beg.",
+      "hi": "• <b>विकल्प A (दोनों सत्य, R सही व्याख्या):</b> गलत है क्योंकि संरक्षण (नूरजहाँ द्वारा निर्माण) एक ऐतिहासिक तथ्य है, लेकिन यह लाल बलुआ पत्थर से संगमरमर की ओर स्थापत्य बदलाव का कारण नहीं है।<br>• <b>विकल्प C (A गलत, R सत्य):</b> गलत है क्योंकि कथन (A) तथ्यात्मक रूप से सही है; इसे 'ज्वेल बॉक्स' और संगमरमर की ओर संक्रमण का पहला बिंदु माना जाता है।<br>• <b>विकल्प D (A सत्य, R गलत):</b> गलत है क्योंकि कारण (R) भी तथ्यात्मक रूप से सत्य है; मकबरा वास्तव में नूरजहाँ द्वारा अपने पिता मिर्जा ग्यास बेग के लिए ही बनवाया गया था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Architectural Transition:</b> Akbar's period focused on red sandstone (e.g., Humayun's Tomb, Fatehpur Sikri). Itimad-ud-Daulah acts as a bridge, while Shah Jahan's reign (e.g., Taj Mahal) perfected the white marble style.<br>• <b>Pietra Dura:</b> This technique, also called <i>Parchin Kari</i>, involves embedding cut and polished colored stones into marble to create intricate floral or geometric patterns.<br>• <b>Patronage:</b> Nur Jahan was the daughter of Mirza Ghiyas Beg (Itimad-ud-Daulah), who served as the Wazir (Prime Minister) to Jahangir.<br><b>Confusion Killer:</b><br>• <b>Itimad-ud-Daulah</b> (First use of Pietra Dura, transition to marble) vs <b>Taj Mahal</b> (Peak of marble usage and symmetry). Do not confuse the 'transition' phase with the 'peak' phase.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Marble Building</b> [BPSC / SSC]<br><b>Myth:</b> Students often mistake the Taj Mahal as the first Mughal building made of white marble.<br><b>Reality:</b> Itimad-ud-Daulah's tomb is the first major Mughal structure to fully utilize white marble and inlay work, predating the Taj Mahal by several years.<br><b>Trap 2: Patronage vs Style</b> [CDS / NDA]<br><b>Myth:</b> Assuming that if both statements are true, the reason must be the explanation.<br><b>Reality:</b> Always check if the 'Reason' logically causes the 'Assertion'. Here, the builder's identity is independent of the architectural material choice.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>स्थापत्य संक्रमण:</b> अकबर का काल लाल बलुआ पत्थर पर केंद्रित था (जैसे हुमायूँ का मकबरा, फतेहपुर सीकरी)। एत्माद-उद-दौला एक सेतु का कार्य करता है, जबकि शाहजहाँ का शासन (जैसे ताजमहल) सफेद संगमरमर शैली का चरमोत्कर्ष था।<br>• <b>पिएत्रा ड्यूरा:</b> इस तकनीक को <i>पर्चीन कारी</i> भी कहा जाता है, जिसमें संगमरमर में कटे हुए रंगीन पत्थरों को जड़कर जटिल फूल या ज्यामितीय पैटर्न बनाए जाते हैं।<br>• <b>संरक्षण:</b> नूरजहाँ मिर्जा ग्यास बेग (एत्माद-उद-दौला) की बेटी थी, जो जहाँगीर के वजीर (प्रधानमंत्री) थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>एत्माद-उद-दौला</b> (पिएत्रा ड्यूरा का पहला उपयोग, संगमरमर की ओर संक्रमण) बनाम <b>ताजमहल</b> (संगमरमर के उपयोग और समरूपता का शिखर)। 'संक्रमण' चरण और 'शिखर' चरण में भ्रमित न हों।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहली संगमरमर की इमारत</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर ताजमहल को पहली मुगल संगमरमर की इमारत मान लेते हैं।<br><b>सत्य:</b> एत्माद-उद-दौला का मकबरा पहली प्रमुख मुगल संरचना है जिसने पूरी तरह से सफेद संगमरमर और जड़ाई का काम किया, जो ताजमहल से कई साल पहले बनी थी।<br><b>ट्रैप 2: संरक्षण बनाम शैली</b> [CDS / NDA]<br><b>भ्रम:</b> यह मान लेना कि यदि दोनों कथन सत्य हैं, तो कारण ही व्याख्या होगी।<br><b>सत्य:</b> हमेशा जाँचें कि क्या 'कारण' तार्किक रूप से 'कथन' का कारण बनता है। यहाँ, निर्माता की पहचान स्थापत्य सामग्री के चुनाव से स्वतंत्र है।"
+    },
+    "didYouKnow": {
+      "en": "The tomb of Itimad-ud-Daulah is often referred to as a 'Draft of the Taj Mahal' because it introduced the delicate inlay work and marble aesthetic that would later be perfected on a grand scale in the Taj Mahal. It remains one of the most significant examples of the transition from the robust, masculine architecture of Akbar to the feminine, ornamental style of the later Mughal era.",
+      "hi": "एत्माद-उद-दौला के मकबरे को अक्सर 'ताजमहल का मसौदा' (Draft of the Taj Mahal) कहा जाता है क्योंकि इसने उस नाजुक जड़ाई और संगमरमर की सुंदरता को पेश किया जिसे बाद में ताजमहल में बड़े पैमाने पर पूर्णता दी गई। यह अकबर की मजबूत, मर्दाना वास्तुकला से बाद के मुगल युग की स्त्री-सुलभ, सजावटी शैली में संक्रमण के सबसे महत्वपूर्ण उदाहरणों में से एक है।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p10_3_1",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Whose contribution was greatest in the development of the Bhagavata sect?",
+      "hi": "भागवत संप्रदाय के विकास में किसकी देन अत्यधिक थी?"
+    },
+    "options": {
+      "en": [
+        "Parthians",
+        "Indo-Greeks",
+        "Kushanas",
+        "Guptas"
+      ],
+      "hi": [
+        "पार्थियन",
+        "हिंद-यूनानी लोग",
+        "कुषाण",
+        "गुप्त"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Background & Rise of Bhagavata:</b> The Bhagavata sect, centered on the worship of Vasudeva-Krishna, evolved from the earlier Vedic traditions and the Pancharatra cult. It gained significant momentum during the post-Mauryan period but reached its zenith under the Gupta dynasty.<br>• <b>The Gupta Patronage:</b> The Gupta rulers were staunch Vaishnavas who elevated the Bhagavata sect to the status of a state religion. Most Gupta monarchs, including Chandragupta II and Samudragupta, adopted the title 'Paramabhagavata' (Supreme Devotee of Vishnu).<br>• <b>Historical Outcome:</b> During the Gupta era (circa 319–550 CE), the sect was formalized through the synthesis of Vedic rituals and Puranic devotion. The construction of numerous Vishnu temples and the widespread use of the Garuda emblem on royal coins solidified the sect's dominance in Indian religious life.",
+      "hi": "• <b>पृष्ठभूमि और भागवत का उदय:</b> वासुदेव-कृष्ण की पूजा पर केंद्रित भागवत संप्रदाय का विकास प्रारंभिक वैदिक परंपराओं और पांचरात्र पंथ से हुआ। इसने मौर्योत्तर काल में गति पकड़ी, लेकिन गुप्त राजवंश के दौरान यह अपने चरमोत्कर्ष पर पहुँचा।<br>• <b>गुप्त संरक्षण:</b> गुप्त शासक कट्टर वैष्णव थे जिन्होंने भागवत संप्रदाय को राज्य धर्म का दर्जा दिया। चंद्रगुप्त द्वितीय और समुद्रगुप्त सहित अधिकांश गुप्त सम्राटों ने 'परमभागवत' की उपाधि धारण की।<br>• <b>ऐतिहासिक परिणाम:</b> गुप्त काल (लगभग 319–550 ईस्वी) के दौरान, वैदिक अनुष्ठानों और पौराणिक भक्ति के समन्वय से इस संप्रदाय को औपचारिक रूप दिया गया। विष्णु मंदिरों के निर्माण और शाही सिक्कों पर गरुड़ के प्रतीक के व्यापक उपयोग ने भारतीय धार्मिक जीवन में इस संप्रदाय की प्रधानता को स्थापित किया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Parthians):</b> The Parthians (Pahlavas) were primarily focused on consolidating their rule in the northwestern regions and did not contribute significantly to the theological development of the Bhagavata sect.<br>• <b>Option B (Indo-Greeks):</b> While the Indo-Greek ruler Heliodorus (at Besnagar) is famous for erecting a Garuda pillar in honor of Vasudeva, their overall contribution to the systemic development of the sect was limited compared to the Guptas.<br>• <b>Option C (Kushanas):</b> The Kushanas, particularly Kanishka, were major patrons of Buddhism and Shaivism, and their influence on the development of the Vaishnava-Bhagavata tradition was minimal.",
+      "hi": "• <b>विकल्प A (पार्थियन):</b> पार्थियन (पहलव) मुख्य रूप से उत्तर-पश्चिमी क्षेत्रों में अपने शासन को मजबूत करने पर केंद्रित थे और उन्होंने भागवत संप्रदाय के वैचारिक विकास में कोई महत्वपूर्ण योगदान नहीं दिया।<br>• <b>विकल्प B (हिंद-यूनानी लोग):</b> हालांकि हिंद-यूनानी शासक हेलियोडोरस (बेस नगर में) वासुदेव के सम्मान में गरुड़ स्तंभ स्थापित करने के लिए प्रसिद्ध हैं, लेकिन गुप्तों की तुलना में संप्रदाय के व्यवस्थित विकास में उनका योगदान सीमित था।<br>• <b>विकल्प C (कुषाण):</b> कुषाण, विशेष रूप से कनिष्क, बौद्ध धर्म और शैव धर्म के प्रमुख संरक्षक थे, और वैष्णव-भागवत परंपरा के विकास पर उनका प्रभाव नगण्य था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Early Vedic/Pancharatra Roots → Heliodorus Pillar (2nd Century BCE) → Gupta Golden Age (4th–6th Century CE) → Puranic Vaishnavism.<br>• <b>State Religion:</b> The Guptas were the first to make Vaishnavism the official state religion, marking a shift from the Buddhist patronage of the Mauryas and Kushanas.<br>• <b>Bihar Linkage:</b> The Gupta heartland included Magadha (Bihar), where the Vaishnava influence is reflected in the architectural remnants and inscriptions found in the region.<br><b>Confusion Killer:</b><br>• <b>Heliodorus (Indo-Greek) vs. Gupta Rulers:</b> Heliodorus is a <i>devotee</i> who provides the earliest epigraphic evidence of the sect, whereas the Guptas are the <i>institutional patrons</i> who transformed it into a pan-Indian state religion.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Origin vs. Development</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the <i>origin</i> of the Bhagavata sect (which lies in the pre-Gupta era) with its <i>greatest development</i> (which occurred under the Guptas).<br><b>Reality:</b> While the sect existed earlier, the Guptas provided the structural, literary, and political framework that defined its classical form.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> प्रारंभिक वैदिक/पांचरात्र जड़ें → हेलियोडोरस स्तंभ (दूसरी शताब्दी ईसा पूर्व) → गुप्त स्वर्ण युग (चौथी-छठी शताब्दी ईस्वी) → पौराणिक वैष्णववाद।<br>• <b>राज्य धर्म:</b> गुप्त पहले शासक थे जिन्होंने वैष्णववाद को आधिकारिक राज्य धर्म बनाया, जो मौर्यों और कुषाणों के बौद्ध संरक्षण से एक बड़ा बदलाव था।<br>• <b>बिहार संबंध:</b> गुप्त साम्राज्य का केंद्र मगध (बिहार) था, जहाँ वैष्णव प्रभाव इस क्षेत्र में पाए गए स्थापत्य अवशेषों और शिलालेखों में स्पष्ट रूप से झलकता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>हेलियोडोरस (हिंद-यूनानी) बनाम गुप्त शासक:</b> हेलियोडोरस एक <i>भक्त</i> थे जिन्होंने संप्रदाय का सबसे प्रारंभिक पुरालेखीय प्रमाण दिया, जबकि गुप्त <i>संस्थागत संरक्षक</i> थे जिन्होंने इसे अखिल भारतीय राज्य धर्म में बदल दिया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: उत्पत्ति बनाम विकास</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर भागवत संप्रदाय की <i>उत्पत्ति</i> (जो गुप्त-पूर्व काल में है) और इसके <i>सर्वाधिक विकास</i> (जो गुप्तों के अधीन हुआ) के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> हालांकि संप्रदाय पहले से मौजूद था, लेकिन गुप्तों ने वह संरचनात्मक, साहित्यिक और राजनीतिक ढांचा प्रदान किया जिसने इसके शास्त्रीय स्वरूप को परिभाषित किया।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Besnagar Evidence:</b> The Heliodorus Pillar (c. 113 BCE) is the earliest archaeological evidence of a Greek adopting the Bhagavata faith, where the ambassador calls himself a 'Bhagavata' (devotee of Vasudeva).<br>• <b>Gupta Numismatic Devotion:</b> Gupta gold coins (Dinara) frequently depict the king as a devotee of Vishnu, often showing the king holding a Garuda-dhvaja (standard), symbolizing the divine authority of the monarch under the protection of the Bhagavata sect.",
+      "hi": "• <b>बेस नगर का प्रमाण:</b> हेलियोडोरस स्तंभ (लगभग 113 ईसा पूर्व) भागवत धर्म को अपनाने वाले किसी यूनानी का सबसे प्रारंभिक पुरातात्विक प्रमाण है, जहाँ राजदूत खुद को 'भागवत' (वासुदेव का भक्त) कहता है।<br>• <b>गुप्त सिक्कों पर भक्ति:</b> गुप्त स्वर्ण मुद्राएं (दीनार) अक्सर राजा को विष्णु के भक्त के रूप में चित्रित करती हैं, जिसमें राजा को गरुड़-ध्वज धारण किए हुए दिखाया गया है, जो भागवत संप्रदाय के संरक्षण में सम्राट के दैवीय अधिकार का प्रतीक है।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p10_4_2",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Nathpanthis, Siddhas and Yogis popularized the Bhakti religion in which region?",
+      "hi": "नाथपंथियों, सिद्धों और योगियों ने भक्ति धर्म को किस क्षेत्र में लोकप्रिय बनाया?"
+    },
+    "options": {
+      "en": [
+        "North India",
+        "South India",
+        "East India",
+        "West India"
+      ],
+      "hi": [
+        "उत्तर भारत",
+        "दक्षिण भारत",
+        "पूर्व भारत",
+        "पश्चिम भारत"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Background & Ideology:</b> The Nathpanthis, Siddhas, and Yogis emerged as a counter-culture movement challenging the rigid caste hierarchies and complex Vedic rituals of the medieval period. They advocated for <i>Nirguna</i> (formless) devotion, emphasizing the realization of the divine through internal meditation rather than external temple worship.<br>• <b>Main Event & Spread:</b> During the 10th to 14th centuries, these groups gained significant influence across the Indo-Gangetic plains. By utilizing vernacular languages and simple logic, they made spiritual practices accessible to the common masses, effectively laying the foundational bedrock for the later Bhakti movement in North India.<br>• <b>Historical Outcome:</b> Their emphasis on <i>Hatha Yoga</i> and mental discipline created a bridge between the ascetic traditions of the past and the devotional fervor of the later Bhakti saints like Kabir and Guru Nanak, who continued to critique orthodox religious practices.",
+      "hi": "• <b>पृष्ठभूमि और विचारधारा:</b> नाथपंथी, सिद्ध और योगी मध्यकालीन युग के कठोर जाति पदानुक्रम और जटिल वैदिक अनुष्ठानों को चुनौती देने वाले एक प्रति-सांस्कृतिक आंदोलन के रूप में उभरे। उन्होंने <i>निर्गुण</i> भक्ति की वकालत की, जिसमें बाहरी मंदिर पूजा के बजाय आंतरिक ध्यान के माध्यम से ईश्वर की प्राप्ति पर जोर दिया गया।<br>• <b>मुख्य घटना और विस्तार:</b> 10वीं से 14वीं शताब्दी के दौरान, इन समूहों ने गंगा के मैदानी इलाकों में व्यापक प्रभाव प्राप्त किया। स्थानीय भाषाओं और सरल तर्क का उपयोग करके, उन्होंने आध्यात्मिक प्रथाओं को आम जनता के लिए सुलभ बनाया, जिसने उत्तर भारत में बाद के भक्ति आंदोलन के लिए आधार तैयार किया।<br>• <b>ऐतिहासिक परिणाम:</b> <i>हठ योग</i> और मानसिक अनुशासन पर उनके जोर ने अतीत की तपस्वी परंपराओं और बाद के भक्ति संतों जैसे कबीर और गुरु नानक के बीच एक सेतु का काम किया, जिन्होंने रूढ़िवादी धार्मिक प्रथाओं की आलोचना जारी रखी।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (South India):</b> South India was the birthplace of the Alvars (Vaishnava) and Nayanars (Shaiva) who pioneered the Bhakti movement between the 7th and 9th centuries, distinct from the Nathpanthi tradition.<br>• <b>Option C (East India):</b> While Siddhas had a presence in Bengal and Bihar, the specific movement of Nathpanthis and Yogis as a pan-regional force is historically categorized as a North Indian phenomenon.<br>• <b>Option D (West India):</b> West India (Maharashtra/Gujarat) became the center of the Varkari tradition and the Bhakti movement led by saints like Jnaneshwar and Namdev, which evolved separately from the Nathpanthi ascetic tradition.",
+      "hi": "• <b>विकल्प B (दक्षिण भारत):</b> दक्षिण भारत अलवारों (वैष्णव) और नयनारों (शैव) की जन्मभूमि था, जिन्होंने 7वीं से 9वीं शताब्दी के बीच भक्ति आंदोलन की शुरुआत की थी, जो नाथपंथी परंपरा से भिन्न है।<br>• <b>विकल्प C (पूर्व भारत):</b> यद्यपि सिद्धों की उपस्थिति बंगाल और बिहार में थी, लेकिन नाथपंथियों और योगियों का विशिष्ट आंदोलन एक अखिल-क्षेत्रीय शक्ति के रूप में ऐतिहासिक रूप से उत्तर भारतीय घटना के रूप में वर्गीकृत है।<br>• <b>विकल्प D (पश्चिम भारत):</b> पश्चिम भारत (महाराष्ट्र/गुजरात) वारकरी परंपरा और ज्ञानेश्वर व नामदेव जैसे संतों के नेतृत्व वाले भक्ति आंदोलन का केंद्र बना, जो नाथपंथी तपस्वी परंपरा से अलग विकसित हुआ।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Alvars/Nayanars (7th–9th Century) → Nathpanthis/Siddhas (10th–14th Century) → Kabir/Nanak/Chaitanya (15th–16th Century).<br>• <b>Core Philosophy:</b> These groups rejected the authority of the Vedas and the Brahmanical priesthood, advocating for <i>Shunya</i> (void) and the liberation of the soul through physical control (Yoga).<br>• <b>Bihar Linkage:</b> The Siddhas (specifically the 84 Mahasiddhas) had deep roots in the monastic culture of Bihar, influencing the early development of vernacular literature (Charyapada).<br><b>Confusion Killer:</b><br>• <b>Nathpanthis vs. Alvars/Nayanars:</b> Nathpanthis focused on <i>Hatha Yoga</i> and asceticism (Nirguna), whereas Alvars/Nayanars focused on emotional devotion to Vishnu/Shiva (Saguna).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Regional Overlap</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume Bhakti movement started simultaneously across India.<br><b>Reality:</b> It originated in the South (Alvars/Nayanars) and moved North, where it was heavily influenced by the existing Nathpanthi and Sufi traditions.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> अलवार/नयनार (7वीं-9वीं शताब्दी) → नाथपंथी/सिद्ध (10वीं-14वीं शताब्दी) → कबीर/नानक/चैतन्य (15वीं-16वीं शताब्दी)।<br>• <b>मूल दर्शन:</b> इन समूहों ने वेदों और ब्राह्मणवादी पुरोहित वर्ग के अधिकार को अस्वीकार कर दिया और <i>शून्य</i> तथा शारीरिक नियंत्रण (योग) के माध्यम से आत्मा की मुक्ति की वकालत की।<br>• <b>बिहार लिंक:</b> सिद्धों (विशेषकर 84 महासिद्धों) की जड़ें बिहार की मठवासी संस्कृति में गहरी थीं, जिसने स्थानीय साहित्य (चर्यापद) के शुरुआती विकास को प्रभावित किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नाथपंथी बनाम अलवार/नयनार:</b> नाथपंथियों ने <i>हठ योग</i> और तपस्या (निर्गुण) पर ध्यान केंद्रित किया, जबकि अलवार/नयनारों ने विष्णु/शिव के प्रति भावनात्मक भक्ति (सगुण) पर ध्यान केंद्रित किया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्षेत्रीय अतिव्याप्ति (Regional Overlap)</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मानते हैं कि भक्ति आंदोलन पूरे भारत में एक साथ शुरू हुआ।<br><b>सत्य:</b> इसकी उत्पत्ति दक्षिण (अलवार/नयनार) में हुई और यह उत्तर की ओर बढ़ा, जहाँ यह पहले से मौजूद नाथपंथी और सूफी परंपराओं से अत्यधिक प्रभावित हुआ।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The 84 Mahasiddhas:</b> The Siddha tradition, which heavily influenced the Nathpanthis, is famously associated with the 84 Mahasiddhas, many of whom were believed to be historical figures who attained spiritual perfection through tantric and yogic practices in the regions of Bihar and Bengal.<br>• <b>Etymology of 'Nath':</b> The term 'Nath' literally means 'Lord' or 'Master', reflecting the sect's focus on mastering the body and mind to achieve a state of divine consciousness, a practice that remains a core component of Indian yogic heritage today.",
+      "hi": "• <b>84 महासिद्ध:</b> सिद्ध परंपरा, जिसने नाथपंथियों को गहराई से प्रभावित किया, प्रसिद्ध रूप से 84 महासिद्धों से जुड़ी है। माना जाता है कि इनमें से कई ऐतिहासिक व्यक्ति थे जिन्होंने बिहार और बंगाल के क्षेत्रों में तांत्रिक और योगिक प्रथाओं के माध्यम से आध्यात्मिक पूर्णता प्राप्त की थी।<br>• <b>'नाथ' की व्युत्पत्ति:</b> 'नाथ' शब्द का शाब्दिक अर्थ 'स्वामी' या 'मालिक' है, जो शरीर और मन को नियंत्रित करके दिव्य चेतना की स्थिति प्राप्त करने पर इस संप्रदाय के ध्यान को दर्शाता है, जो आज भी भारतीय योग विरासत का एक मुख्य घटक है।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_29",
+    "subject": "History",
+    "topic": "Mughal Administration, Art & Literature",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Who built Gujari Mahal?",
+      "hi": "'गुजरी महल' किसने बनवाया था?"
+    },
+    "options": {
+      "en": [
+        "Akbar",
+        "Man Singh",
+        "Tej Karan",
+        "Suraj Sen"
+      ],
+      "hi": [
+        "अकबर",
+        "मान सिंह",
+        "तेज करन",
+        "सूरज सेन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Tomar Dynasty Architecture):</b> Gujari Mahal is a prominent monument of medieval Indian architecture built during the Tomar Rajput dynasty. The correct builder is Raja Man Singh Tomar, who commissioned it in the 15th century.<br>• <b>Mechanism / Key Facts:</b> Located inside the magnificent Gwalior Fort complex in Madhya Pradesh, the palace was specially constructed for his beloved queen, Mrignayani, who belonged to the Gujar community and requested her own separate palace with a dedicated water supply channel.<br>• <b>Exam Application:</b> Frequently asked in BPSC and SSC examinations as a classic example of regional pre-Mughal Sultanate-era art, showcasing the synthesis of Hindu and Islamic architectural styles in Gwalior.",
+      "hi": "• <b>अवधारणा (तोमर राजवंश वास्तुकला):</b> गुजरी महल मध्यकालीन भारतीय वास्तुकला का एक प्रमुख स्मारक है, जिसका निर्माण तोमर राजपूत राजवंश के शासनकाल में हुआ था। इसके सही निर्माता राजा मान सिंह तोमर हैं, जिन्होंने 15वीं शताब्दी में इसका निर्माण करवाया था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> मध्य प्रदेश में भव्य ग्वालियर किले के परिसर के भीतर स्थित इस महल का निर्माण विशेष रूप से उनकी प्रिय रानी मृगनैनी के लिए किया गया था, जो गुर्जर समुदाय से थीं और उन्होंने अपनी एक अलग जल आपूर्ति प्रणाली वाले स्वतंत्र महल की मांग की थी।<br>• <b>परीक्षा अनुप्रयोग:</b> बीपीएससी और एसएससी परीक्षाओं में अक्सर पूर्व-मुगल सल्तनत काल की क्षेत्रीय कला के एक क्लासिक उदाहरण के रूप में पूछा जाता है, जो ग्वालियर में हिंदू और इस्लामी वास्तुकला शैलियों के समन्वय को दर्शाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Akbar):</b> Akbar was a Mughal emperor (16th century) who expanded Mughal control over North India, but he did not build Gujari Mahal, though Mughal emperors later used parts of Gwalior Fort as a state prison.<br>• <b>Option C (Tej Karan):</b> Tej Karan is traditionally associated in local folklore with the early foundational legends of Gwalior, but he is not the historical builder of Gujari Mahal.<br>• <b>Option D (Suraj Sen):</b> Suraj Sen is traditionally credited in local Gwalior chronicles with founding the original Gwalior Fort in the 8th century AD, centuries before Gujari Mahal was built.",
+      "hi": "• <b>विकल्प A (अकबर):</b> अकबर एक मुगल सम्राट (16वीं शताब्दी) थे जिन्होंने उत्तर भारत पर मुगल नियंत्रण का विस्तार किया, लेकिन उन्होंने गुजरी महल का निर्माण नहीं कराया था, हालांकि बाद के मुगल सम्राटों ने ग्वालियर किले के कुछ हिस्सों का उपयोग राजकीय कारागार के रूप में किया था।<br>• <b>विकल्प C (तेज करन):</b> तेज करन स्थानीय लोककथाओं में ग्वालियर की प्रारंभिक संस्थापक कथाओं से जुड़े हैं, लेकिन वे गुजरी महल के ऐतिहासिक निर्माता नहीं हैं।<br>• <b>विकल्प D (सूरज सेन):</b> सूरज सेन को पारंपरिक ग्वालियर इतिहास में 8वीं शताब्दी ईस्वी में मूल ग्वालियर किले की स्थापना का श्रेय दिया जाता है, जो गुजरी महल के बनने से सदियों पहले की बात है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Location & Purpose:</b> Built in 15th-century Gwalior, Madhya Pradesh, Gujari Mahal now houses a state archaeological museum containing rare stone sculptures, Jain tirthankara statues, and famous terracotta artifacts like the 'Salabhanjika'.<br>• <b>Mrignayani's Legend:</b> Queen Mrignayani was renowned not only for her beauty and martial valour but also for her skill in music and her insistence on breaking social barriers by demanding an independent palace.<br>• <b>Gwalior Fort Monuments:</b> The Gwalior Fort complex also includes Man Mandir Palace, Teli ka Mandir, Sas-Bahu Temple, and Gurdwara Data Bandi Chhor.<br><b>Confusion Killer:</b><br>• <b>Suraj Sen</b> (Founder of the original 8th-century Gwalior Fort) vs <b>Raja Man Singh Tomar</b> (Builder of 15th-century Man Mandir Palace and Gujari Mahal within the same fort complex).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Mughal vs Tomar Attribution</b> [BPSC / SSC]<br><b>Myth:</b> Students often attribute major stone palaces in Madhya Pradesh forts to Mughal emperors like Akbar or Shah Jahan due to general familiarity with Mughal history.<br><b>Reality:</b> Gujari Mahal and Man Mandir Palace were built by the indigenous <b>Tomar Rajput rulers of Gwalior</b>, long before Mughal dominance in the region.<br><b>Trap 2: Fort Foundation vs Palace Construction</b> [BPSC / RRB]<br><b>Myth:</b> Candidates confuse the 8th-century origin of Gwalior Fort with the 15th-century architectural additions made by the Tomars.<br><b>Reality:</b> While the fort's origin dates back to Suraj Sen in the 8th century, the iconic Gujari Mahal and blue-tiled Man Mandir were constructed by Raja Man Singh Tomar.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>स्थान और उद्देश्य:</b> 15वीं शताब्दी में ग्वालियर (मध्य प्रदेश) में निर्मित, गुजरी महल में अब एक राजकीय पुरातत्व संग्रहालय है जिसमें दुर्लभ पाषाण मूर्तियां, जैन तीर्थंकर प्रतिमाएं और 'सालभंजिका' जैसी प्रसिद्ध टेराकोटा कलाकृतियां रखी गई हैं।<br>• <b>मृगनैनी की गाथा:</b> रानी मृगनैनी न केवल अपनी सुंदरता और युद्ध कौशल के लिए जानी जाती थीं, बल्कि संगीत में उनकी दक्षता और एक स्वतंत्र महल की मांग करके सामाजिक बाधाओं को तोड़ने के लिए भी प्रसिद्ध थीं।<br>• <b>ग्वालियर किला स्मारक:</b> ग्वालियर किला परिसर में मान मंदिर पैलेस, तेल का मंदिर, सास-बहू मंदिर और गुरुद्वारा दाता बंदी छोड़ भी शामिल हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सूरज सेन</b> (8वीं शताब्दी के मूल ग्वालियर किले के संस्थापक) बनाम <b>राजा मान सिंह तोमर</b> (उसी किला परिसर के भीतर 15वीं शताब्दी के मान मंदिर पैलेस और गुजरी महल के निर्माता)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मुगल बनाम तोमर श्रेय देना</b> [BPSC / SSC]<br><b>भ्रम:</b> मुगल इतिहास से सामान्य परिचय के कारण छात्र अक्सर मध्य प्रदेश के किलों के प्रमुख महलों का निर्माण अकबर या शाहजहाँ जैसे मुगल सम्राटों से जोड़ देते हैं।<br><b>सत्य:</b> गुजरी महल और मान मंदिर पैलेस का निर्माण क्षेत्र में मुगल प्रभुत्व से बहुत पहले <b>ग्वालियर के स्वदेशी तोमर राजपूत शासकों</b> द्वारा किया गया था।<br><b>ट्रैप 2: किले की स्थापना बनाम महल का निर्माण</b> [BPSC / RRB]<br><b>भ्रम:</b> उम्मीदवार ग्वालियर किले के 8वीं शताब्दी के उद्गम को तोमरों द्वारा किए गए 15वीं शताब्दी के स्थापत्य विस्तार के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> जबकि किले की उत्पत्ति 8वीं शताब्दी में सूरज सेन से जुड़ी है, प्रतिष्ठित गुजरी महल और नीले टाइलों वाला मान मंदिर राजा मान सिंह तोमर द्वारा बनवाया गया था।"
+    },
+    "didYouKnow": {
+      "en": "Raja Man Singh Tomar was not only a patron of architecture but also a legendary pioneer of Hindustani classical music who established the Gwalior Gharana and patronized the creation of the monumental musical treatise 'Man Kuthuhal'.",
+      "hi": "राजा मान सिंह तोमर न केवल वास्तुकला के संरक्षक थे, बल्कि हिंदुस्तानी शास्त्रीय संगीत के एक महान अग्रदूत भी थे जिन्होंने ग्वालियर घराने की नींव रखी थी और प्रसिद्ध संगीत ग्रंथ 'मान कुतूहल' के संकलन को संरक्षण दिया था।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
     "id": "bpsc_aso_36",
     "subject": "History",
-    "topic": "Mughal Administration",
+    "topic": "Mughal Administration, Art & Literature",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -62,7 +332,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "bpsc_aso_53",
     "subject": "History",
-    "topic": "Later Mughals",
+    "topic": "Later Mughals & Regional States",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -122,7 +392,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "bpsc_aso_66",
     "subject": "History",
-    "topic": "Vijayanagara Empire",
+    "topic": "Vijayanagara & Bahmani Kingdoms",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -182,7 +452,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_28",
     "subject": "History",
-    "topic": "Delhi Sultanate (Khalji Dynasty)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -236,7 +506,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_30",
     "subject": "History",
-    "topic": "Later Mughals",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -398,7 +668,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "q_1796741744223_61",
     "subject": "History",
-    "topic": "Mughal Administration",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -452,7 +722,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "q_1796741744223_70",
     "subject": "History",
-    "topic": "Bihar Special (Ancient & Medieval)",
+    "topic": "Sher Shah Suri & Sur Dynasty",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -506,7 +776,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "q_1796741744223_80",
     "subject": "History",
-    "topic": "Vijayanagara Empire",
+    "topic": "Vijayanagara & Bahmani Kingdoms",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -560,7 +830,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_15",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -614,7 +884,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_16",
     "subject": "History",
-    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -668,7 +938,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_17",
     "subject": "History",
-    "topic": "Mughal Empire (Akbar & Rajput Policy)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -722,7 +992,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_18",
     "subject": "History",
-    "topic": "Sur Empire (Sher Shah Suri)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -770,334 +1040,6 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
     "didYouKnow": {
       "en": "Sher Shah Suri reformed the Indian monetary system by introducing the silver coin called 'Rupaiya' (178 grains) and copper coin 'Dam' (380 grains), maintaining a stable ratio of 1 Rupaiya = 64 Dams that lasted into British rule.",
       "hi": "शेरशाह सूरी ने 178 ग्रेन के चांदी के 'रुपया' और 380 ग्रेन के तांबे के 'दाम' की शुरुआत करके भारतीय मुद्रा प्रणाली को पुनर्गठित किया, जिसमें 1 रुपया = 64 दाम का अनुपात ब्रिटिश काल तक बना रहा।"
-    },
-    "subSubject": "Medieval"
-  },
-  {
-    "id": "gc_history_p23_5_3",
-    "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
-    "source": {
-      "exam": "43rd BPSC",
-      "stage": "Pre",
-      "date": "1999",
-      "shift": ""
-    },
-    "exams": [
-      "43rd BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1999",
-    "shift": "",
-    "q": {
-      "en": "Who were the patrons in the construction of Khajuraho temple architecture?",
-      "hi": "खजुराहो मंदिर स्थापत्य के निर्माण में सहयोगी थे-"
-    },
-    "options": {
-      "en": [
-        "Chandelas",
-        "Gurjara-Pratiharas",
-        "Chahamanas",
-        "Paramaras"
-      ],
-      "hi": [
-        "चंदेल",
-        "गुर्जर-प्रतिहार",
-        "चाहमान",
-        "परमार"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Historical Background & Patronage:</b> The Khajuraho temple complex, located in the Chhatarpur district of Madhya Pradesh, was developed under the patronage of the <b>Chandela dynasty</b>, who ruled the Bundelkhand region (then known as Jejakabhukti) between the 9th and 13th centuries.<br>• <b>Main Construction Phase:</b> The majority of the surviving temples, including the iconic <b>Kandariya Mahadeva Temple</b>, were constructed during the peak of Chandela power between <b>950 AD and 1050 AD</b>.<br>• <b>Historical Outcome:</b> These temples represent the zenith of the <b>Nagara style</b> of architecture, characterized by the <i>shikhara</i> (tower), <i>mandapa</i> (pillared hall), and intricate erotic and secular sculptures, serving as a testament to the cultural and economic prosperity of the Chandela kingdom.",
-      "hi": "• <b>ऐतिहासिक पृष्ठभूमि और संरक्षण:</b> मध्य प्रदेश के छतरपुर जिले में स्थित खजुराहो मंदिर परिसर का विकास <b>चंदेल राजवंश</b> के संरक्षण में हुआ, जिन्होंने 9वीं से 13वीं शताब्दी के बीच बुंदेलखंड क्षेत्र (तत्कालीन जेजाकभुक्ति) पर शासन किया था।<br>• <b>निर्माण का मुख्य चरण:</b> अधिकांश जीवित मंदिर, जिनमें प्रतिष्ठित <b>कंदरिया महादेव मंदिर</b> शामिल है, <b>950 ईस्वी से 1050 ईस्वी</b> के बीच चंदेल शक्ति के चरमोत्कर्ष के दौरान निर्मित किए गए थे।<br>• <b>ऐतिहासिक परिणाम:</b> ये मंदिर <b>नागर शैली</b> की वास्तुकला के शिखर को दर्शाते हैं, जो अपने ऊंचे शिखर, मंडप और जटिल कामुक व धर्मनिरपेक्ष मूर्तिकला के लिए प्रसिद्ध हैं, जो चंदेल साम्राज्य की सांस्कृतिक और आर्थिक समृद्धि का प्रमाण हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Gurjara-Pratiharas):</b> While they were a major power in North India and influenced early temple styles, they were not the patrons of the Khajuraho complex.<br>• <b>Option C (Chahamanas):</b> Also known as the Chauhans, they ruled over the Ajmer and Delhi regions and were contemporaries of the Chandelas, but they did not build the Khajuraho temples.<br>• <b>Option D (Paramaras):</b> The Paramaras ruled the Malwa region (Dhar) and were famous for their own temple architecture, such as the Bhojeshwar Temple, but they were not involved in the Khajuraho project.",
-      "hi": "• <b>विकल्प B (गुर्जर-प्रतिहार):</b> यद्यपि वे उत्तर भारत की एक प्रमुख शक्ति थे और उन्होंने प्रारंभिक मंदिर शैलियों को प्रभावित किया, लेकिन वे खजुराहो परिसर के संरक्षक नहीं थे।<br>• <b>विकल्प C (चाहमान):</b> चौहानों के रूप में भी जाने जाने वाले, उन्होंने अजमेर और दिल्ली क्षेत्रों पर शासन किया और वे चंदेलों के समकालीन थे, लेकिन उन्होंने खजुराहो मंदिरों का निर्माण नहीं किया।<br>• <b>विकल्प D (परमार):</b> परमारों ने मालवा क्षेत्र (धार) पर शासन किया और वे अपने स्वयं के मंदिर वास्तुकला, जैसे भोजेश्वर मंदिर, के लिए प्रसिद्ध थे, लेकिन वे खजुराहो परियोजना में शामिल नहीं थे।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Rise of Chandela Power (c. 831 AD) → Peak Temple Construction (950–1050 AD) → Decline of Chandela Power (13th Century).<br>• <b>Architectural Marker:</b> Khajuraho temples are the finest examples of the <b>Nagara Style</b>, specifically the <i>Panchayatana</i> layout, where the main shrine is surrounded by four subsidiary shrines.<br>• <b>Bihar Linkage:</b> Like the Chandela temples, the <b>Mundeshwari Temple</b> in Bihar (Kaimur district) is one of the oldest functional temples in India, showcasing the evolution of early Nagara-style stone architecture.<br><b>Confusion Killer:</b><br>• <b>Chandela (Khajuraho) vs. Solanki (Modhera/Dilwara):</b> Both are famous for medieval temple architecture, but the Chandelas built in Madhya Pradesh (Khajuraho) while the Solankis built in Gujarat (Modhera Sun Temple, Dilwara Jain Temples).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Religious Exclusivity</b> [BPSC / SSC]<br><b>Myth:</b> Students often assume Khajuraho is exclusively a Hindu temple site.<br><b>Reality:</b> It is a mixed site containing both <b>Hindu and Jain temples</b> (e.g., Parsvanatha and Adinatha temples), reflecting the religious tolerance of the Chandela rulers.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> चंदेल शक्ति का उदय (लगभग 831 ईस्वी) → मंदिर निर्माण का चरमोत्कर्ष (950–1050 ईस्वी) → चंदेल शक्ति का पतन (13वीं शताब्दी)।<br>• <b>वास्तुकला संकेतक:</b> खजुराहो मंदिर <b>नागर शैली</b> के बेहतरीन उदाहरण हैं, विशेष रूप से <i>पंचायतन</i> लेआउट, जहाँ मुख्य मंदिर चार सहायक मंदिरों से घिरा होता है।<br>• <b>बिहार लिंक:</b> चंदेल मंदिरों की तरह, बिहार (कैमूर जिला) का <b>मुंडेश्वरी मंदिर</b> भारत के सबसे पुराने कार्यात्मक मंदिरों में से एक है, जो प्रारंभिक नागर-शैली की पत्थर वास्तुकला के विकास को दर्शाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंदेल (खजुराहो) बनाम सोलंकी (मोढेरा/दिलवाड़ा):</b> दोनों मध्यकालीन मंदिर वास्तुकला के लिए प्रसिद्ध हैं, लेकिन चंदेलों ने मध्य प्रदेश (खजुराहो) में निर्माण किया जबकि सोलंकी शासकों ने गुजरात (मोढेरा सूर्य मंदिर, दिलवाड़ा जैन मंदिर) में निर्माण किया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: धार्मिक विशिष्टता</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर मान लेते हैं कि खजुराहो केवल एक हिंदू मंदिर स्थल है।<br><b>सत्य:</b> यह एक मिश्रित स्थल है जिसमें <b>हिंदू और जैन दोनों मंदिर</b> शामिल हैं (जैसे पार्श्वनाथ और आदिनाथ मंदिर), जो चंदेल शासकों की धार्मिक सहिष्णुता को दर्शाता है।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Forgotten Site:</b> Khajuraho remained largely unknown to the outside world for centuries, hidden in the dense forests of Bundelkhand until it was 'rediscovered' by British surveyor T.S. Burt in 1838, who was guided to the site by local villagers.<br>• <b>Engineering Marvel:</b> The temples are built using a dry masonry technique where stones are held together by mortise and tenon joints, without the use of mortar, allowing the structures to withstand centuries of seismic activity in the region.",
-      "hi": "• <b>विस्मृत स्थल:</b> खजुराहो सदियों तक बाहरी दुनिया के लिए लगभग अज्ञात रहा और बुंदेलखंड के घने जंगलों में छिपा रहा, जब तक कि 1838 में ब्रिटिश सर्वेक्षक टी.एस. बर्ट ने इसे 'पुनः खोजा' नहीं, जिन्हें स्थानीय ग्रामीणों ने इस स्थल तक पहुँचाया था।<br>• <b>इंजीनियरिंग चमत्कार:</b> इन मंदिरों का निर्माण 'ड्राई मेसनरी' तकनीक का उपयोग करके किया गया है, जहाँ पत्थरों को बिना किसी गारे (मोर्टार) के उपयोग के, मॉर्टिस और टेनन जोड़ों (खांचे) के माध्यम से एक साथ जोड़ा गया है, जिससे ये संरचनाएं क्षेत्र में सदियों की भूकंपीय गतिविधियों को झेलने में सक्षम रही हैं।"
-    },
-    "subSubject": "Medieval"
-  },
-  {
-    "id": "gc_history_p28_4_14",
-    "subject": "History",
-    "topic": "Ancient India",
-    "source": {
-      "exam": "43rd BPSC",
-      "stage": "Pre",
-      "date": "1999",
-      "shift": ""
-    },
-    "exams": [
-      "43rd BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1999",
-    "shift": "",
-    "q": {
-      "en": "Who is the author of 'Prithviraj Raso'?",
-      "hi": "‘पृथ्वीराज रासो’ के लेखक हैं-"
-    },
-    "options": {
-      "en": [
-        "Kalhana",
-        "Bilhana",
-        "Jayanaka",
-        "Chand Bardai"
-      ],
-      "hi": [
-        "कल्हण",
-        "बिल्हण",
-        "जयानक",
-        "चंदबरदाई"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Historical Context & Authorship:</b> 'Prithviraj Raso' is an epic poem written in Braj Bhasha, attributed to the court poet Chand Bardai. He served as the close companion and chronicler of the Chahamana (Chauhan) ruler Prithviraj III, also known as Rai Pithora.<br>• <b>Narrative Scope:</b> The text chronicles the life, military campaigns, and the legendary romance of Prithviraj Chauhan, culminating in the pivotal battles of Tarain (1191–1192) against Muhammad Ghori, which marked a significant turning point in the establishment of Islamic rule in Northern India.",
-      "hi": "• <b>ऐतिहासिक संदर्भ और रचनाकार:</b> 'पृथ्वीराज रासो' ब्रज भाषा में रचित एक महाकाव्य है, जिसके रचयिता चंदबरदाई माने जाते हैं। वे चाहमान (चौहान) शासक पृथ्वीराज तृतीय, जिन्हें राय पिथौरा के नाम से भी जाना जाता है, के दरबारी कवि और घनिष्ठ मित्र थे।<br>• <b>वर्णन का दायरा:</b> यह ग्रंथ पृथ्वीराज चौहान के जीवन, उनके सैन्य अभियानों और उनकी वीरतापूर्ण कथाओं का वर्णन करता है। इसका समापन मोहम्मद गोरी के विरुद्ध तराइन के निर्णायक युद्धों (1191–1192) के साथ होता है, जो उत्तर भारत में इस्लामी शासन की स्थापना का एक महत्वपूर्ण मोड़ साबित हुआ।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Kalhana):</b> He is the author of 'Rajatarangini', a historical chronicle of the kings of Kashmir, written in the 12th century.<br>• <b>Option B (Bilhana):</b> He was a Kashmiri poet who wrote 'Vikramankadeva Charita', a biography of the Chalukya king Vikramaditya VI.<br>• <b>Option C (Jayanaka):</b> He was the author of 'Prithviraja Vijaya', another significant historical poem detailing the life of Prithviraj III, often considered more historically accurate than the Raso.",
-      "hi": "• <b>विकल्प A (कल्हण):</b> ये 12वीं शताब्दी के कश्मीरी इतिहासकार थे, जिन्होंने कश्मीर के राजाओं के इतिहास पर 'राजतरंगिणी' की रचना की थी।<br>• <b>विकल्प B (बिल्हण):</b> ये एक कश्मीरी कवि थे जिन्होंने चालुक्य राजा विक्रमादित्य VI की जीवनी पर 'विक्रमांकदेव चरित' लिखा था।<br>• <b>विकल्प C (जयानक):</b> इन्होंने 'पृथ्वीराज विजय' की रचना की थी, जो पृथ्वीराज तृतीय के जीवन पर आधारित एक अन्य महत्वपूर्ण ऐतिहासिक काव्य है, जिसे अक्सर रासो की तुलना में अधिक ऐतिहासिक रूप से सटीक माना जाता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Prithviraj III (1177–1192) → First Battle of Tarain (1191) → Second Battle of Tarain (1192) → Establishment of Delhi Sultanate (1206).<br>• <b>Literary Significance:</b> 'Prithviraj Raso' is considered the first epic poem in Hindi literature, providing a heroic account of the Rajput resistance against the Ghurid invasions.<br><b>Confusion Killer:</b><br>• <b>Prithviraj Raso (Chand Bardai)</b> vs <b>Prithviraja Vijaya (Jayanaka)</b>. While both focus on the same ruler, 'Raso' is a legendary epic in Braj Bhasha, whereas 'Vijaya' is a Sanskrit work written by a Kashmiri scholar who lived in Prithviraj's court.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Historical Accuracy vs Literary Epic</b> [BPSC / UPSC]<br><b>Myth:</b> Students treat 'Prithviraj Raso' as a strictly factual historical document.<br><b>Reality:</b> Historians view it as a 'heroic poem' (Charit Kavya) containing significant poetic embellishments and legendary elements, unlike the more contemporary and sober 'Prithviraja Vijaya'.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> पृथ्वीराज तृतीय (1177–1192) → तराइन का प्रथम युद्ध (1191) → तराइन का द्वितीय युद्ध (1192) → दिल्ली सल्तनत की स्थापना (1206)।<br>• <b>साहित्यिक महत्व:</b> 'पृथ्वीराज रासो' को हिंदी साहित्य का प्रथम महाकाव्य माना जाता है, जो घुरिद आक्रमणों के विरुद्ध राजपूत प्रतिरोध का वीरतापूर्ण विवरण प्रस्तुत करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पृथ्वीराज रासो (चंदबरदाई)</b> बनाम <b>पृथ्वीराज विजय (जयानक)</b>। यद्यपि दोनों एक ही शासक पर केंद्रित हैं, 'रासो' ब्रज भाषा में रचित एक पौराणिक महाकाव्य है, जबकि 'विजय' एक कश्मीरी विद्वान द्वारा संस्कृत में लिखा गया ग्रंथ है जो पृथ्वीराज के दरबार में रहते थे।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: ऐतिहासिक सटीकता बनाम साहित्यिक महाकाव्य</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र 'पृथ्वीराज रासो' को पूरी तरह से तथ्यात्मक ऐतिहासिक दस्तावेज़ मानते हैं।<br><b>सत्य:</b> इतिहासकार इसे एक 'वीरगाथा काव्य' (चरित काव्य) के रूप में देखते हैं जिसमें काफी काव्यात्मक अतिशयोक्ति और पौराणिक तत्व शामिल हैं, जो 'पृथ्वीराज विजय' की तुलना में कम ऐतिहासिक रूप से सटीक है।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Legend of the Blind Archer:</b> According to the Raso, after being captured and blinded by Muhammad Ghori, Prithviraj Chauhan used the 'Shabdbhedi' (sound-piercing) arrow technique to kill Ghori, guided only by the voice of Chand Bardai who recited a couplet to pinpoint the Sultan's location.<br>• <b>The Linguistic Evolution:</b> While the Raso is traditionally attributed to the 12th century, modern linguistic analysis suggests that the text underwent significant interpolations and expansions over several centuries, leading to multiple versions (recensions) of the manuscript.",
-      "hi": "• <b>अंधे तीरंदाज की किंवदंती:</b> रासो के अनुसार, मोहम्मद गोरी द्वारा बंदी बनाए जाने और आँखें फोड़े जाने के बाद, पृथ्वीराज चौहान ने 'शब्दभेदी' बाण तकनीक का उपयोग करके गोरी को मार गिराया था। इसमें चंदबरदाई ने एक दोहा सुनाकर सुल्तान की सटीक स्थिति का संकेत दिया था।<br>• <b>भाषाई विकास:</b> यद्यपि रासो को पारंपरिक रूप से 12वीं शताब्दी का माना जाता है, आधुनिक भाषाई विश्लेषण से पता चलता है कि इस ग्रंथ में कई शताब्दियों तक महत्वपूर्ण प्रक्षेप और विस्तार हुए, जिसके कारण पांडुलिपि के कई संस्करण (पाठ) अस्तित्व में आए।"
-    },
-    "subSubject": "Medieval"
-  },
-  {
-    "id": "gc_history_p28_5_15",
-    "subject": "History",
-    "topic": "Ancient India",
-    "source": {
-      "exam": "BPSC CDPO",
-      "stage": "Pre",
-      "date": "2005",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC CDPO"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2005",
-    "shift": "",
-    "q": {
-      "en": "By whom was the book titled 'Prithviraj Raso' written?",
-      "hi": "‘पृथ्वीराज रासो’ नामक पुस्तक किसके द्वारा लिखी गई?"
-    },
-    "options": {
-      "en": [
-        "Kalidasa",
-        "Chand Bardai",
-        "Kalhana",
-        "Vishakhadatta"
-      ],
-      "hi": [
-        "कालिदास",
-        "चंदबरदाई",
-        "कल्हण",
-        "विशाखदत्त"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Historical Background & Patronage:</b> In the late 12th century, Prithviraj Chauhan (Prithviraj III) of the Chahamana (Chauhan) dynasty ruled over Ajmer and Delhi during the advancing campaigns of Muhammad Ghori (Mu'izz ad-Din Muhammad) into northwestern India. <b>Chand Bardai</b> served as Prithviraj III's court poet and close companion.<br>• <b>Composition & Key Event:</b> Chand Bardai composed the heroic epic <b><i>Prithviraj Raso</i></b> in early Hindi/Apabhramsha diction known as <b>Pingal</b> (a blend of <b>Brajbhasha and Rajasthani</b>). The epic chronicles Prithviraj's lineage, military feats, marriage to Samyukta, victory over Ghori in the <b>First Battle of Tarain (1191 CE)</b>, and defeat in the <b>Second Battle of Tarain (1192 CE)</b>.<br>• <b>Literary & Historical Impact:</b> The Second Battle of Tarain shattered Chauhan dominance and opened northern India to Turkish rule, laying the foundation for the Delhi Sultanate. In literature, <i>Prithviraj Raso</i> stands as a landmark text of the <b>Adi Kala (Viragatha Kala)</b> and established the Rajput <i>Raso</i> epic tradition celebrating chivalry (<i>veer rasa</i>).",
-      "hi": "• <b>ऐतिहासिक पृष्ठभूमि व संरक्षण:</b> 12वीं सदी के उत्तरार्ध में चाहमान (चौहान) वंश के शासक पृथ्वीराज चौहान (पृथ्वीराज तृतीय) ने अजमेर और दिल्ली पर शासन किया, जब उत्तर-पश्चिमी भारत में मुहम्मद गोरी (मुइज़-उद-दीन मुहम्मद) के अभियान तेज़ हो रहे थे। <b>चंदबरदाई</b> पृथ्वीराज तृतीय के दरबारी कवि और घनिष्ठ मित्र थे।<br>• <b>रचना व प्रमुख घटनाक्रम:</b> चंदबरदाई ने <b><i>पृथ्वीराज रासो</i></b> नामक वीरकाव्य की रचना <b>पिंगल</b> शैली (<b>ब्रजभाषा और राजस्थानी</b> का मिश्रित प्रारंभिक रूप) में की। इसमें पृथ्वीराज के वंश, युद्ध-अभियानों, संयोगिता विवाह, <b>तराइन के प्रथम युद्ध (1191 ई.)</b> में विजय और <b>तराइन के द्वितीय युद्ध (1192 ई.)</b> में पराजय का वर्णन है।<br>• <b>ऐतिहासिक व साहित्यिक प्रभाव:</b> तराइन के द्वितीय युद्ध ने उत्तर भारत में चौहान सत्ता को समाप्त कर तुर्क शासन और दिल्ली सल्तनत की नींव रखी। साहित्यिक दृष्टि से <i>पृथ्वीराज रासो</i> हिंदी के <b>आदिकाल (वीरगाथा काल)</b> का प्रमुख महाकाव्य माना जाता है, जिसने राजपूत वीर रस परंपरा को स्थापित किया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Kalidasa):</b> Celebrated Gupta-era Sanskrit poet and playwright (c. 4th–5th century CE), associated with Chandragupta II Vikramaditya. <b>PYQ Works:</b> <i>Abhijnanashakuntalam</i>, <i>Meghaduta</i>, <i>Raghuvamsha</i>, <i>Kumarasambhava</i>, and <i>Malavikagnimitram</i>.<br>• <b>Option C (Kalhana):</b> 12th-century Kashmiri Brahmin historian who authored <i>Rajatarangini</i> (1148–1149 CE), a Sanskrit historical chronicle tracing the dynasties of Kashmir.<br>• <b>Option D (Vishakhadatta):</b> Classical Sanskrit dramatist known for political-historical plays. <b>PYQ Works:</b> <i>Mudrarakshasa</i> (rise of Chandragupta Maurya with Chanakya's diplomacy) and <i>Devichandraguptam</i>.",
-      "hi": "• <b>विकल्प A (कालिदास):</b> गुप्तकालीन (लगभग चौथी–पाँचवीं सदी ई.) महान संस्कृत कवि व नाटककार, जो चंद्रगुप्त द्वितीय विक्रमादित्य के दरबार से संबद्ध थे। <b>प्रमुख PYQ रचनाएँ:</b> <i>अभिज्ञानशाकुंतलम्</i>, <i>मेघदूत</i>, <i>रघुवंश</i>, <i>कुमारसंभव</i> और <i>मालविकाग्निमित्रम्</i>।<br>• <b>विकल्प C (कल्हण):</b> 12वीं सदी के कश्मीरी ब्राह्मण इतिहासकार, जिन्होंने 1148–1149 ई. में कश्मीर के राजवंशों का प्रामाणिक संस्कृत इतिहास <i>राजतरंगिणी</i> लिखा।<br>• <b>विकल्प D (विशाखदत्त):</b> प्रसिद्ध संस्कृत नाटककार, जो राजनीतिक-ऐतिहासिक नाटकों के लिए जाने जाते हैं। <b>प्रमुख PYQ रचनाएँ:</b> <i>मुद्राराक्षस</i> (चाणक्य की कूटनीति और चंद्रगुप्त मौर्य का उदय) तथा <i>देवीचंद्रगुप्तम्</i>।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain of Late-12th-Century Battles:</b> Battle of Kasahrada / Kayadara (1178 CE, Bhima II of Gujarat defeats Ghori) → First Battle of Tarain (1191 CE, Prithviraj III defeats Ghori) → Second Battle of Tarain (1192 CE, Ghori defeats Prithviraj III) → Battle of Chandawar (1194 CE, Ghori defeats Jayachandra of Kannauj).<br>• <b>Regional & Bihar Linkage:</b> Following the decisive victories at Tarain (1192) and Chandawar (1194), Ghori's commander Bakhtiyar Khilji advanced eastward through Bihar and Bengal, leading to the destruction of Nalanda, Vikramashila, and Odantapuri around 1193–1203 CE.<br>• <b>Literary Classification:</b> <i>Prithviraj Raso</i> belongs to the medieval <i>Raso</i> kavya tradition and is widely cited as the first major epic poem of the early Hindi literary stream (completed, per tradition, by Chand Bardai's son Jalhana).<br><b>Confusion Killer:</b><br>• <b><i>Prithviraj Raso</i></b> (Chand Bardai — early Hindi / Pingal / Brajbhasha-Rajasthani, heroic legend expanded in later centuries) vs <b><i>Prithviraj Vijaya</i></b> (Jayanaka — contemporary 12th-century Sanskrit poem, regarded by historians as chronologically more reliable) vs <b><i>Alha-Khand</i> / <i>Parmal Raso</i></b> (Jagnik — Bundeli ballads on Chandel heroes Alha and Udal).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: <i>Prithviraj Raso</i> vs <i>Prithviraj Vijaya</i></b> [BPSC / UPPCS]<br><b>Myth:</b> Aspirants attribute both Prithviraj epics to Chand Bardai or classify <i>Prithviraj Raso</i> as a Sanskrit work.<br><b>Reality:</b> Chand Bardai composed <b><i>Prithviraj Raso</i></b> in <b>Brajbhasha/Pingal</b>, whereas the Kashmiri poet <b>Jayanaka</b> composed <b><i>Prithviraj Vijaya</i></b> in <b>Sanskrit</b>.<br><b>Trap 2: Contemporary Chronology vs Legendary Account</b> [CDS / State PCS]<br><b>Myth:</b> Students treat every episode in <i>Prithviraj Raso</i>—including the killing of Muhammad Ghori by a blindfolded Prithviraj—as verified contemporary fact.<br><b>Reality:</b> Contemporary Persian chronicles such as Minhaj-us-Siraj's <b><i>Tabaqat-i-Nasiri</i></b> state that Prithviraj was executed soon after Tarain II (1192 CE), whereas Ghori survived until his assassination in <b>1206 CE</b> near the Jhelum.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>12वीं सदी के उत्तरार्ध के प्रमुख युद्धों का कालक्रम:</b> कासहरदा / कयादरा का युद्ध (1178 ई., गुजरात के भीम द्वितीय ने गोरी को हराया) → तराइन का प्रथम युद्ध (1191 ई., पृथ्वीराज तृतीय की विजय) → तराइन का द्वितीय युद्ध (1192 ई., गोरी की विजय) → चंदावर का युद्ध (1194 ई., गोरी ने कन्नौज के जयचंद्र को हराया)।<br>• <b>बिहार व पूर्वी भारत से संबंध:</b> तराइन (1192) और चंदावर (1194) की निर्णायक विजयों के बाद गोरी के सेनानायक बख्तियार खिलजी ने बिहार व बंगाल की ओर कूच किया और लगभग 1193–1203 ई. के बीच नालंदा, विक्रमशिला तथा ओदंतपुरी महाविहारों को नष्ट कर दिया।<br>• <b>साहित्यिक वर्ग:</b> <i>पृथ्वीराज रासो</i> मध्यकालीन <i>रासो</i> काव्य परंपरा की कृति है और प्रारंभिक हिंदी साहित्य के प्रथम महाकाव्य के रूप में चर्चित है (परंपरा के अनुसार इसे चंदबरदाई के पुत्र जल्हण ने पूर्ण किया)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b><i>पृथ्वीराज रासो</i></b> (चंदबरदाई — प्रारंभिक हिंदी / पिंगल / ब्रजभाषा-राजस्थानी, वीरगाथात्मक महाकाव्य) बनाम <b><i>पृथ्वीराज विजय</i></b> (जयानक — 12वीं सदी का समकालीन संस्कृत काव्य, ऐतिहासिक दृष्टि से अधिक विश्वसनीय) बनाम <b><i>आल्हा-खंड</i> / <i>परमाल रासो</i></b> (जगनिक — चंदेल वीरों आल्हा और ऊदल की बुंदेली गाथा)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: <i>पृथ्वीराज रासो</i> बनाम <i>पृथ्वीराज विजय</i></b> [BPSC / UPPCS]<br><b>भ्रम:</b> छात्र दोनों ग्रंथों का लेखक चंदबरदाई मान लेते हैं या <i>पृथ्वीराज रासो</i> को संस्कृत की रचना समझ बैठते हैं।<br><b>सत्य:</b> <b>चंदबरदाई</b> ने <i>पृथ्वीराज रासो</i> की रचना <b>ब्रजभाषा/पिंगल</b> में की थी, जबकि कश्मीरी कवि <b>जयानक</b> ने <i>पृथ्वीराज विजय</i> की रचना <b>संस्कृत</b> में की थी।<br><b>ट्रैप 2: लोक-गाथा बनाम समकालीन ऐतिहासिक साक्ष्य</b> [CDS / State PCS]<br><b>भ्रम:</b> छात्र <i>पृथ्वीराज रासो</i> की हर घटना—विशेषकर नेत्रहीन पृथ्वीराज द्वारा गोरी को मारने की कथा—को अक्षरशः ऐतिहासिक तथ्य मान लेते हैं।<br><b>सत्य:</b> मिनहाज-उस-सिराज की समकालीन फ़ारसी कृति <b><i>तबक़ात-ए-नासिरी</i></b> के अनुसार पृथ्वीराज को तराइन के द्वितीय युद्ध (1192 ई.) के शीघ्र बाद मार दिया गया था, जबकि मुहम्मद गोरी <b>1206 ई.</b> तक जीवित रहा।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The <i>Shabda-Bhedi Baan</i> Episode vs Persian Chronicles:</b> <i>Prithviraj Raso</i> ends dramatically with the blinded Prithviraj shooting Muhammad Ghori using sound alone, guided by Chand Bardai's famous couplet specifying Ghori's exact distance (<i>'Char baans chaubis gaj, angul ashta praman'</i>). By contrast, medieval Persian histories record that Ghori ruled for fourteen more years before being assassinated on the banks of the Jhelum in 1206 CE.<br>• <b>Source of the Mount Abu <i>Agnikula</i> Myth:</b> <i>Prithviraj Raso</i> is one of the earliest major texts popularizing the <i>Agnikula</i> origin legend, describing how sage Vashishtha summoned four warrior clans—the Pratiharas, Paramaras, Chalukyas (Solankis), and Chahamanas—from a sacred fire pit on Mount Abu.<br>• <b>Scholarly Footprint of Ajmer Before Tarain II:</b> Before the Chauhan capital fell in 1192 CE, Prithviraj's predecessor Vigraharaja IV (Visaladeva) established a renowned Sanskrit college in Ajmer and authored the stone-inscribed drama <i>Harikeli Nataka</i>; its pillars were later repurposed into the mosque known as <i>Adhai Din Ka Jhonpra</i>.",
-      "hi": "• <b>शब्दभेदी बाण का प्रसंग बनाम फ़ारसी इतिहास:</b> <i>पृथ्वीराज रासो</i> का चरम दृश्य नेत्रहीन पृथ्वीराज द्वारा चंदबरदाई के प्रसिद्ध दोहे (<i>'चार बांस चौबीस गज, अंगुल अष्ट प्रमाण'</i>) के आधार पर शब्दभेदी बाण से गोरी को मारने का वर्णन करता है। इसके विपरीत, मध्यकालीन फ़ारसी ग्रंथों के अनुसार गोरी उसके बाद चौदह वर्षों तक शासन करता रहा और 1206 ई. में झेलम नदी के तट पर मारा गया।<br>• <b>माउंट आबू के अग्निकुल सिद्धांत का प्रमुख स्रोत:</b> <i>पृथ्वीराज रासो</i> उन प्रारंभिक प्रमुख ग्रंथों में है जिन्होंने राजपूतों के <i>अग्निकुल</i> सिद्धांत को लोकप्रिय बनाया—जिसके अनुसार ऋषि वशिष्ठ ने माउंट आबू के यज्ञकुंड से चार योद्धा कुलों (प्रतिहार, परमार, चालुक्य/सोलंकी और चाहमान) की उत्पत्ति की।<br>• <b>तराइन से पूर्व अजमेर की साहित्यिक विरासत:</b> 1192 ई. से पहले चौहान शासक विग्रहराज चतुर्थ (वीसलदेव) ने अजमेर में एक प्रसिद्ध संस्कृत महाविद्यालय बनवाया था और स्वयं शिलालेखों पर अंकित नाटक <i>हरिकेलि</i> की रचना की थी; बाद में इसी परिसर को <i>अढ़ाई दिन का झोंपड़ा</i> मस्जिद में रूपांतरित कर दिया गया।"
-    },
-    "subSubject": "Medieval"
-  },
-  {
-    "id": "gc_history_p29_4_1",
-    "subject": "History",
-    "topic": "Karkota Dynasty",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2014",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2014",
-    "shift": "",
-    "q": {
-      "en": "Who was the founder of the Karnata dynasty?",
-      "hi": "कर्नाट वंश का संस्थापक कौन था?"
-    },
-    "options": {
-      "en": [
-        "Nanyadeva",
-        "Narasimhadeva",
-        "Vijayadeva",
-        "Harideva",
-        "More than one of the above"
-      ],
-      "hi": [
-        "नान्यदेव",
-        "नरसिंहदेव",
-        "विजयदेव",
-        "हरिदेव",
-        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background & Foundation:</b> The Karnata dynasty emerged in the Mithila region of Bihar during the late 11th century, following the decline of the Pala dynasty's influence in the area.<br>• <b>The Founder (1097 AD):</b> Nanyadeva established the Karnata dynasty in 1097 AD. He successfully consolidated power in the Mithila region and set up his capital at Simraongarh (modern-day Nepal-Bihar border area).<br>• <b>Historical Outcome:</b> Nanyadeva's reign marked the beginning of a distinct cultural and political era in Mithila, often referred to as the 'Golden Age' of Mithila, which lasted until the mid-14th century.",
-      "hi": "• <b>पृष्ठभूमि और स्थापना:</b> कर्नाट वंश का उदय 11वीं शताब्दी के अंत में बिहार के मिथिला क्षेत्र में हुआ, जो पाल वंश के प्रभाव के कम होने के बाद अस्तित्व में आया।<br>• <b>संस्थापक (1097 ईस्वी):</b> नान्यदेव ने 1097 ईस्वी में कर्नाट वंश की स्थापना की। उन्होंने मिथिला क्षेत्र में अपनी सत्ता को सुदृढ़ किया और सिमराँवगढ़ (वर्तमान नेपाल-बिहार सीमा क्षेत्र) को अपनी राजधानी बनाया।<br>• <b>ऐतिहासिक परिणाम:</b> नान्यदेव का शासन मिथिला में एक विशिष्ट सांस्कृतिक और राजनीतिक युग की शुरुआत थी, जिसे अक्सर 'मिथिला का स्वर्ण युग' कहा जाता है, जो 14वीं शताब्दी के मध्य तक चला।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Narasimhadeva):</b> He was a later ruler of the Karnata dynasty, known for his conflict with the Sena dynasty, not the founder.<br>• <b>Option C (Vijayadeva):</b> He is not recognized as a ruler of the Karnata dynasty in historical records.<br>• <b>Option D (Harideva):</b> He was the last ruler of the Karnata dynasty, whose reign ended with the invasion of Ghiyasuddin Tughlaq in 1324 AD.<br>• <b>Option E (More than one of the above):</b> Since only Nanyadeva is the founder, this option is incorrect.",
-      "hi": "• <b>विकल्प B (नरसिंहदेव):</b> यह कर्नाट वंश के बाद के शासक थे, जो सेन वंश के साथ अपने संघर्ष के लिए जाने जाते हैं, न कि संस्थापक के रूप में।<br>• <b>विकल्प C (विजयदेव):</b> ऐतिहासिक अभिलेखों में इन्हें कर्नाट वंश के शासक के रूप में मान्यता प्राप्त नहीं है।<br>• <b>विकल्प D (हरिदेव):</b> ये कर्नाट वंश के अंतिम शासक थे, जिनका शासन 1324 ईस्वी में गयासुद्दीन तुगलक के आक्रमण के साथ समाप्त हुआ।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> चूँकि केवल नान्यदेव ही संस्थापक हैं, इसलिए यह विकल्प गलत है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Nanyadeva (1097 AD) → Gangadeva → Narasimhadeva → Harideva (Last Ruler, 1324 AD).<br>• <b>Bihar Linkage:</b> The Karnata dynasty is crucial for BPSC as it represents the independent political identity of Mithila after the collapse of the Pala Empire.<br>• <b>Capital Significance:</b> Simraongarh served as the strategic capital, acting as a gateway between the Gangetic plains and the Himalayan foothills.<br><b>Confusion Killer:</b><br>• <b>Nanyadeva (Founder) vs Harideva (Last Ruler):</b> Nanyadeva established the dynasty in 1097 AD, while Harideva was the final ruler who faced the Tughlaq invasion in 1324 AD.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Karnata vs Pala Dynasty</b> [BPSC]<br><b>Myth:</b> Students often confuse the Karnata dynasty with the Pala dynasty.<br><b>Reality:</b> The Palas ruled over a much larger territory including Bengal and Bihar, while the Karnatas were a regional power specifically centered in Mithila after the Pala decline.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> नान्यदेव (1097 ईस्वी) → गंगदेव → नरसिंहदेव → हरिदेव (अंतिम शासक, 1324 ईस्वी)।<br>• <b>बिहार लिंक:</b> कर्नाट वंश BPSC के लिए महत्वपूर्ण है क्योंकि यह पाल साम्राज्य के पतन के बाद मिथिला की स्वतंत्र राजनीतिक पहचान को दर्शाता है।<br>• <b>राजधानी का महत्व:</b> सिमराँवगढ़ एक रणनीतिक राजधानी थी, जो गंगा के मैदानों और हिमालय की तलहटी के बीच एक प्रवेश द्वार के रूप में कार्य करती थी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नान्यदेव (संस्थापक) बनाम हरिदेव (अंतिम शासक):</b> नान्यदेव ने 1097 ईस्वी में वंश की स्थापना की, जबकि हरिदेव अंतिम शासक थे जिन्हें 1324 ईस्वी में तुगलक आक्रमण का सामना करना पड़ा।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कर्नाट बनाम पाल वंश</b> [BPSC]<br><b>भ्रम:</b> छात्र अक्सर कर्नाट वंश को पाल वंश के साथ मिला देते हैं।<br><b>सत्य:</b> पाल वंश ने बंगाल और बिहार सहित एक बहुत बड़े क्षेत्र पर शासन किया, जबकि कर्नाट वंश पाल साम्राज्य के पतन के बाद विशेष रूप से मिथिला में केंद्रित एक क्षेत्रीय शक्ति थी।"
-    },
-    "didYouKnow": {
-      "en": "• <b>Cultural Patronage:</b> Nanyadeva was not only a warrior but also a scholar and a patron of music; he is credited with writing the 'Nanyabhupala-nataka' and is often associated with the development of the classical music traditions of Mithila.<br>• <b>The Tughlaq Invasion (1324 AD):</b> The end of the Karnata dynasty came when Ghiyasuddin Tughlaq, while returning from his Bengal campaign, invaded Mithila and defeated Harideva, effectively ending the dynasty's rule and bringing the region under the Delhi Sultanate's influence.",
-      "hi": "• <b>सांस्कृतिक संरक्षण:</b> नान्यदेव न केवल एक योद्धा थे, बल्कि एक विद्वान और संगीत के संरक्षक भी थे; उन्हें 'नान्यभूपाल-नाटक' लिखने का श्रेय दिया जाता है और अक्सर उन्हें मिथिला की शास्त्रीय संगीत परंपराओं के विकास से जोड़ा जाता है।<br>• <b>तुगलक आक्रमण (1324 ईस्वी):</b> कर्नाट वंश का अंत तब हुआ जब गयासुद्दीन तुगलक ने अपने बंगाल अभियान से लौटते समय मिथिला पर आक्रमण किया और हरिदेव को पराजित किया, जिससे वंश का शासन समाप्त हो गया और यह क्षेत्र दिल्ली सल्तनत के प्रभाव में आ गया।"
-    },
-    "subSubject": "Medieval"
-  },
-  {
-    "id": "gc_history_p29_5_2",
-    "subject": "History",
-    "topic": "Karkota Dynasty",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2016",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2016",
-    "shift": "",
-    "q": {
-      "en": "Who was the last ruler of the Karnata dynasty?",
-      "hi": "कर्नाट वंश का अंतिम शासक कौन था?"
-    },
-    "options": {
-      "en": [
-        "Harisimhadeva",
-        "Ramsimha",
-        "Matisimha",
-        "Shyamsimha",
-        "More than one of the above"
-      ],
-      "hi": [
-        "हरिसिंह",
-        "रामसिंह",
-        "मतिसिंह",
-        "श्यामसिंह",
-        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background & Rise of Karnata Dynasty:</b> Established in 1097 AD by Nanyadeva in the Mithila region of Bihar, the Karnata dynasty served as a crucial buffer state between the Pala and Sena empires.<br>• <b>Reign of Harisimhadeva:</b> Harisimhadeva was the final and most prominent ruler of this dynasty, known for his administrative reforms and patronage of literature. He introduced the <i>Panji Prabandha</i> (a system of genealogical records) to regulate marriage alliances in Mithila, which remains a unique cultural feature of the region today.<br>• <b>Historical Outcome:</b> His reign ended in 1324–1325 AD when the Sultan of Delhi, Ghiyas-ud-din Tughlaq, invaded Mithila. Harisimhadeva fled to the Nepal hills, marking the formal collapse of the Karnata dynasty and the beginning of the Oinwar dynasty's influence in the region.",
-      "hi": "• <b>पृष्ठभूमि और कर्नाट वंश का उदय:</b> 1097 ईस्वी में नान्यदेव द्वारा बिहार के मिथिला क्षेत्र में स्थापित, कर्नाट वंश पाल और सेन साम्राज्यों के बीच एक महत्वपूर्ण बफर राज्य के रूप में कार्य करता था।<br>• <b>हरिसिंहदेव का शासन:</b> हरिसिंहदेव इस वंश के अंतिम और सबसे प्रमुख शासक थे, जो अपने प्रशासनिक सुधारों और साहित्य के संरक्षण के लिए जाने जाते हैं। उन्होंने मिथिला में विवाह संबंधों को विनियमित करने के लिए 'पंजी प्रबंध' (वंशावली रिकॉर्ड प्रणाली) की शुरुआत की, जो आज भी इस क्षेत्र की एक अनूठी सांस्कृतिक विशेषता है।<br>• <b>ऐतिहासिक परिणाम:</b> उनका शासन 1324-1325 ईस्वी में समाप्त हुआ जब दिल्ली के सुल्तान गयासुद्दीन तुगलक ने मिथिला पर आक्रमण किया। हरिसिंहदेव नेपाल की पहाड़ियों की ओर पलायन कर गए, जिससे कर्नाट वंश का औपचारिक पतन हुआ और क्षेत्र में ओइनवार वंश के प्रभाव की शुरुआत हुई।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Ramsimha):</b> He is not a historically recognized ruler of the Karnata dynasty; this name is often confused with later figures in Mithila history.<br>• <b>Option C (Matisimha):</b> There is no record of a ruler by this name in the established lineage of the Karnata dynasty of Mithila.<br>• <b>Option D (Shyamsimha):</b> This name does not appear in the chronological list of the Karnata rulers, which concludes with Harisimhadeva.<br>• <b>Option E (More than one/None):</b> Since Harisimhadeva is the universally accepted last ruler, this option is inapplicable.",
-      "hi": "• <b>विकल्प B (रामसिंह):</b> यह कर्नाट वंश का ऐतिहासिक रूप से मान्यता प्राप्त शासक नहीं है; यह नाम अक्सर मिथिला इतिहास के बाद के व्यक्तियों के साथ भ्रमित होता है।<br>• <b>विकल्प C (मतिसिंह):</b> मिथिला के कर्नाट वंश की स्थापित वंशावली में इस नाम के किसी शासक का कोई उल्लेख नहीं है।<br>• <b>विकल्प D (श्यामसिंह):</b> यह नाम कर्नाट शासकों की कालानुक्रमिक सूची में नहीं आता है, जो हरिसिंहदेव पर समाप्त होती है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक/कोई नहीं):</b> चूंकि हरिसिंहदेव सर्वमान्य अंतिम शासक हैं, इसलिए यह विकल्प लागू नहीं होता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Nanyadeva (1097) → Gangadeva → Narsimhadeva → Harisimhadeva (Last Ruler, 1324).<br>• <b>Bihar Linkage:</b> The Karnata dynasty is central to the history of Mithila; their administration laid the foundation for the social and cultural identity of the region, particularly through the <i>Panji</i> system.<br>• <b>Administrative Legacy:</b> Harisimhadeva's <i>Panji Prabandha</i> is a rare historical example of a state-sponsored genealogical registry used to prevent consanguineous marriages.<br><b>Confusion Killer:</b><br>• <b>Karnata Dynasty (Mithila) vs. Chalukyas of Kalyani (Karnata):</b> The Karnata dynasty of Mithila (1097–1324) is distinct from the Chalukyas of Kalyani (often referred to as the Later Chalukyas of Karnataka). The Mithila dynasty was founded by Nanyadeva, who is believed to have migrated from the Deccan region.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusion with Nanyadeva</b> [BPSC]<br><b>Myth:</b> Students often confuse the founder with the last ruler.<br><b>Reality:</b> Nanyadeva is the <b>founder</b> (1097 AD), while Harisimhadeva is the <b>last ruler</b> (1324 AD).<br><b>Trap 2: Invasion Context</b> [BPSC]<br><b>Myth:</b> Attributing the fall of the Karnata dynasty to Alauddin Khilji.<br><b>Reality:</b> The dynasty fell during the invasion of <b>Ghiyas-ud-din Tughlaq</b>, not the Khilji dynasty.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालानुक्रम श्रृंखला:</b> नान्यदेव (1097) → गंगदेव → नरसिंहदेव → हरिसिंहदेव (अंतिम शासक, 1324)।<br>• <b>बिहार संबंध:</b> कर्नाट वंश मिथिला के इतिहास के लिए केंद्रीय है; उनके प्रशासन ने मिथिला की सामाजिक और सांस्कृतिक पहचान की नींव रखी, विशेष रूप से 'पंजी' प्रणाली के माध्यम से।<br>• <b>प्रशासनिक विरासत:</b> हरिसिंहदेव का 'पंजी प्रबंध' राज्य द्वारा प्रायोजित वंशावली रजिस्ट्री का एक दुर्लभ ऐतिहासिक उदाहरण है, जिसका उपयोग निकट-रक्त संबंधों में विवाह को रोकने के लिए किया जाता था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कर्नाट वंश (मिथिला) बनाम कल्याणी के चालुक्य (कर्नाटक):</b> मिथिला का कर्नाट वंश (1097-1324) कल्याणी के चालुक्यों (जिन्हें अक्सर कर्नाटक के बाद के चालुक्य कहा जाता है) से पूरी तरह अलग है। मिथिला वंश की स्थापना नान्यदेव ने की थी, जिनके बारे में माना जाता है कि वे दक्कन क्षेत्र से आए थे।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: नान्यदेव के साथ भ्रम</b> [BPSC]<br><b>भ्रम:</b> छात्र अक्सर संस्थापक और अंतिम शासक के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> नान्यदेव <b>संस्थापक</b> (1097 ईस्वी) हैं, जबकि हरिसिंहदेव <b>अंतिम शासक</b> (1324 ईस्वी) हैं।<br><b>ट्रैप 2: आक्रमण का संदर्भ</b> [BPSC]<br><b>भ्रम:</b> कर्नाट वंश के पतन का श्रेय अलाउद्दीन खिलजी को देना।<br><b>सत्य:</b> यह वंश <b>गयासुद्दीन तुगलक</b> के आक्रमण के दौरान समाप्त हुआ, न कि खिलजी वंश के समय।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Panji System Legacy:</b> The <i>Panji Prabandha</i> introduced by Harisimhadeva was so effective that it remains a living tradition in Mithila today; <i>Panjikars</i> (genealogists) still maintain records of families to ensure marriage alliances are made outside prohibited degrees of kinship.<br>• <b>The Tughlaq Connection:</b> Ghiyas-ud-din Tughlaq's invasion of Mithila in 1324 was not just a military conquest but a strategic move to secure the route to Bengal; the coins minted by the Tughlaqs in the region following this victory provide archaeological evidence of their rapid consolidation of power in North Bihar.",
-      "hi": "• <b>पंजी प्रणाली की विरासत:</b> हरिसिंहदेव द्वारा शुरू की गई 'पंजी प्रबंध' प्रणाली इतनी प्रभावी थी कि यह आज भी मिथिला में एक जीवित परंपरा है; 'पंजीकार' (वंशावली विशेषज्ञ) आज भी परिवारों का रिकॉर्ड रखते हैं ताकि यह सुनिश्चित किया जा सके कि विवाह संबंध रक्त संबंधों की निषिद्ध श्रेणियों से बाहर हों।<br>• <b>तुगलक संबंध:</b> 1324 में गयासुद्दीन तुगलक का मिथिला पर आक्रमण केवल एक सैन्य विजय नहीं थी, बल्कि बंगाल के मार्ग को सुरक्षित करने के लिए एक रणनीतिक कदम था; इस जीत के बाद तुगलकों द्वारा क्षेत्र में ढाले गए सिक्के उत्तर बिहार में उनकी शक्ति के तेजी से सुदृढ़ीकरण का पुरातात्विक प्रमाण प्रदान करते हैं।"
-    },
-    "subSubject": "Medieval"
-  },
-  {
-    "id": "gc_history_p30_4_7",
-    "subject": "History",
-    "topic": "Bihar Special (Ancient & Medieval)",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "The development of Maithili language began during the reign of which of the following?",
-      "hi": "मैथिली भाषा का विकास निम्नलिखित में से किसके शासनकाल के दौरान शुरू हुआ?"
-    },
-    "options": {
-      "en": [
-        "Pithipati",
-        "Chero dynasty",
-        "Oiniwar dynasty",
-        "Karkota dynasty"
-      ],
-      "hi": [
-        "पिथिपति",
-        "चेरो राजवंश",
-        "ओइनिवार राजवंश",
-        "कर्नाट राजवंश"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Background & Rise of the Karnat Dynasty:</b> Established in 1097 AD by <b>Nanyadeva</b>, the Karnat dynasty emerged in the Mithila region of Bihar following the decline of the Pala empire. This period marked a transition from the dominance of Sanskrit to the patronage of regional vernaculars.<br>• <b>Main Event (Language Patronage):</b> The Karnat rulers, particularly under the influence of the courtly culture of Mithila, actively encouraged the use of the local Maithili dialect. This patronage provided the necessary stability for the language to evolve from its Apabhramsha roots into a distinct literary form.<br>• <b>Historical Outcome:</b> The foundation laid during the Karnat era (11th–14th century) paved the way for the later 'Golden Age' of Maithili literature under the Oiniwar dynasty, establishing Maithili as a sophisticated medium for poetry and religious texts.",
-      "hi": "• <b>पृष्ठभूमि और कर्नाट राजवंश का उदय:</b> 1097 ईस्वी में <b>नान्यदेव</b> द्वारा स्थापित, कर्नाट राजवंश पाल साम्राज्य के पतन के बाद बिहार के मिथिला क्षेत्र में उभरा। यह काल संस्कृत के प्रभुत्व से हटकर क्षेत्रीय भाषाओं को संरक्षण देने की शुरुआत का प्रतीक था।<br>• <b>मुख्य घटना (भाषा संरक्षण):</b> कर्नाट शासकों, विशेषकर मिथिला की दरबारी संस्कृति के प्रभाव में, ने स्थानीय मैथिली बोली के उपयोग को सक्रिय रूप से प्रोत्साहित किया। इस संरक्षण ने भाषा को अपभ्रंश से एक विशिष्ट साहित्यिक रूप में विकसित होने के लिए आवश्यक स्थिरता प्रदान की।<br>• <b>ऐतिहासिक परिणाम:</b> कर्नाट युग (11वीं-14वीं शताब्दी) के दौरान रखी गई नींव ने बाद में ओइनिवार राजवंश के तहत मैथिली साहित्य के 'स्वर्ण युग' का मार्ग प्रशस्त किया, जिससे मैथिली कविता और धार्मिक ग्रंथों के लिए एक परिष्कृत माध्यम के रूप में स्थापित हुई।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Pithipati):</b> The Pithipati dynasty (Sena-era feudatories) ruled the Gaya region and focused on local administration rather than the linguistic evolution of the Mithila region.<br>• <b>Option B (Chero Dynasty):</b> The Chero dynasty primarily ruled the Shahabad and Palamu regions of Bihar during the medieval period, long after the foundational development of Maithili had already occurred.<br>• <b>Option C (Oiniwar Dynasty):</b> While the Oiniwar dynasty is famous for the 'Golden Age' of Maithili literature (notably under Vidyapati), the initial development and formalization of the language began earlier under the preceding Karnat dynasty.",
-      "hi": "• <b>विकल्प A (पिथिपति):</b> पिथिपति राजवंश (सेन-युगीन सामंत) गया क्षेत्र पर शासन करता था और इनका ध्यान मिथिला क्षेत्र के भाषाई विकास के बजाय स्थानीय प्रशासन पर अधिक था।<br>• <b>विकल्प B (चेरो राजवंश):</b> चेरो राजवंश ने मुख्य रूप से मध्यकाल के दौरान बिहार के शाहाबाद और पलामू क्षेत्रों पर शासन किया, जो मैथिली के प्रारंभिक विकास के काफी बाद का समय है।<br>• <b>विकल्प C (ओइनिवार राजवंश):</b> हालांकि ओइनिवार राजवंश मैथिली साहित्य के 'स्वर्ण युग' (विशेषकर विद्यापति के संरक्षण में) के लिए प्रसिद्ध है, लेकिन भाषा का प्रारंभिक विकास और औपचारिकता इससे पहले कर्नाट राजवंश के शासनकाल में शुरू हो चुकी थी।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Karnat Dynasty (1097–1325 AD) → Oiniwar Dynasty (1325–1526 AD) → Khandavala Dynasty (1556–1947 AD).<br>• <b>Mithila Cultural Legacy:</b> The Karnat dynasty established the administrative and cultural framework that allowed Maithili to flourish, with Nanyadeva being a patron of both music and literature.<br>• <b>BPSC Linkage:</b> The Karnat dynasty is a high-yield topic in Bihar history, specifically regarding the transition from Pala rule to the regional kingdoms of the 11th century.<br><b>Confusion Killer:</b><br>• <b>Karnat Dynasty vs Oiniwar Dynasty:</b> The Karnat dynasty (Nanyadeva) is credited with the <i>initial development</i> and formalization of Maithili, whereas the Oiniwar dynasty (Shiv Singh/Vidyapati) is credited with the <i>literary peak</i> and widespread popularity of the language.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Vidyapati' Trap</b> [BPSC]<br><b>Myth:</b> Students often attribute the birth of Maithili to the Oiniwar dynasty because of the fame of the poet Vidyapati.<br><b>Reality:</b> Vidyapati flourished during the Oiniwar period, but the linguistic roots and the start of Maithili's development as a distinct language date back to the earlier Karnat dynasty.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> कर्नाट राजवंश (1097–1325 ईस्वी) → ओइनिवार राजवंश (1325–1526 ईस्वी) → खंडवाला राजवंश (1556–1947 ईस्वी)।<br>• <b>मिथिला सांस्कृतिक विरासत:</b> कर्नाट राजवंश ने वह प्रशासनिक और सांस्कृतिक ढांचा तैयार किया जिसने मैथिली को फलने-फूलने का अवसर दिया, जिसमें नान्यदेव स्वयं संगीत और साहित्य के संरक्षक थे।<br>• <b>BPSC लिंक:</b> कर्नाट राजवंश बिहार के इतिहास में एक महत्वपूर्ण विषय है, विशेष रूप से पाल शासन से 11वीं शताब्दी के क्षेत्रीय राज्यों में संक्रमण के संदर्भ में।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कर्नाट राजवंश बनाम ओइनिवार राजवंश:</b> कर्नाट राजवंश (नान्यदेव) को मैथिली के <i>प्रारंभिक विकास</i> और औपचारिकता का श्रेय दिया जाता है, जबकि ओइनिवार राजवंश (शिव सिंह/विद्यापति) को भाषा के <i>साहित्यिक शिखर</i> और व्यापक लोकप्रियता का श्रेय दिया जाता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'विद्यापति' ट्रैप</b> [BPSC]<br><b>भ्रम:</b> छात्र अक्सर कवि विद्यापति की प्रसिद्धि के कारण मैथिली के जन्म का श्रेय ओइनिवार राजवंश को दे देते हैं।<br><b>सत्य:</b> विद्यापति ओइनिवार काल के दौरान फले-फूले, लेकिन भाषाई जड़ें और एक विशिष्ट भाषा के रूप में मैथिली के विकास की शुरुआत पहले के कर्नाट राजवंश के समय से ही हो गई थी।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Musical King:</b> Nanyadeva, the founder of the Karnat dynasty, was not just a political ruler but also a profound scholar of music. He authored the <i>Bharatabhashya</i>, a comprehensive treatise on Indian music, which highlights the high level of intellectual and cultural refinement in the Mithila court during the 11th century.<br>• <b>The Simraon Fort Legacy:</b> The capital of the Karnat dynasty was Simraon (in modern-day Nepal/Bihar border region). Archaeological surveys of the site reveal sophisticated terracotta art and stone sculptures that reflect the distinct artistic style of the Karnat period, serving as a physical testament to the era's prosperity.",
-      "hi": "• <b>संगीतज्ञ राजा:</b> कर्नाट राजवंश के संस्थापक नान्यदेव न केवल एक राजनीतिक शासक थे, बल्कि संगीत के भी गहरे विद्वान थे। उन्होंने भारतीय संगीत पर एक व्यापक ग्रंथ <i>भरतभाष्य</i> लिखा, जो 11वीं शताब्दी में मिथिला दरबार में उच्च स्तर के बौद्धिक और सांस्कृतिक परिष्कार को दर्शाता है।<br>• <b>सिमरौन गढ़ की विरासत:</b> कर्नाट राजवंश की राजधानी सिमरौन (आधुनिक नेपाल/बिहार सीमा क्षेत्र) थी। इस स्थल के पुरातात्विक सर्वेक्षणों में परिष्कृत टेराकोटा कला और पत्थर की मूर्तियां मिली हैं जो कर्नाट काल की विशिष्ट कलात्मक शैली को दर्शाती हैं, जो उस युग की समृद्धि का भौतिक प्रमाण हैं।"
     },
     "subSubject": "Medieval"
   },
@@ -1820,7 +1762,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p33_2_1",
     "subject": "History",
-    "topic": "Delhi Sultanate (Khalji Dynasty)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -1874,7 +1816,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p33_3_2",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -1930,7 +1872,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p33_4_3",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -1984,7 +1926,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p33_5_4",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -2038,7 +1980,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p33_6_5",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -2092,7 +2034,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p33_7_6",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -2146,7 +2088,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p34_1_7",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2200,7 +2142,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p34_2_8",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2254,7 +2196,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p34_3_9",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2310,7 +2252,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p34_4_10",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2420,7 +2362,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p34_6_12",
     "subject": "History",
-    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2476,7 +2418,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p35_1_13",
     "subject": "History",
-    "topic": "Delhi Sultanate (Khalji Dynasty)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -2586,7 +2528,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p35_3_1",
     "subject": "History",
-    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -2640,7 +2582,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p35_4_2",
     "subject": "History",
-    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -2694,7 +2636,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p35_5_3",
     "subject": "History",
-    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -2748,7 +2690,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p35_6_4",
     "subject": "History",
-    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -2802,7 +2744,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p36_1_5",
     "subject": "History",
-    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2856,7 +2798,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p36_2_6",
     "subject": "History",
-    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2912,7 +2854,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p36_3_7",
     "subject": "History",
-    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "topic": "Delhi Sultanate",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4671,7 +4613,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p41_4_3",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4891,7 +4833,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p42_2_4",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5053,7 +4995,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p42_5_7",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Sher Shah Suri & Sur Dynasty",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5275,7 +5217,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p43_2_1",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5331,7 +5273,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p43_3_2",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5387,7 +5329,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p43_4_3",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5443,7 +5385,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p43_5_4",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5499,7 +5441,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p43_6_5",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5555,7 +5497,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p44_1_6",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -5611,7 +5553,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p44_2_1",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5667,7 +5609,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p44_3_2",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5721,7 +5663,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p44_4_3",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5775,7 +5717,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p44_5_4",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5831,7 +5773,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p44_6_1",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5885,7 +5827,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p45_1_2",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5939,7 +5881,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p45_2_3",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6101,7 +6043,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p45_6_2",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6155,7 +6097,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p45_7_3",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6209,7 +6151,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p46_1_4",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6263,7 +6205,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p46_2_5",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -6317,7 +6259,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p46_3_6",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6373,7 +6315,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p46_4_1",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6430,7 +6372,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p46_5_2",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6487,7 +6429,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p46_6_3",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6543,7 +6485,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p47_1_4",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Pre",
@@ -6599,7 +6541,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p47_2_5",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -6709,7 +6651,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p47_4_2",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -6763,7 +6705,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p47_5_3",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -6819,7 +6761,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p47_6_4",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -6983,7 +6925,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p48_3_1",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7037,7 +6979,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p48_4_2",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7091,7 +7033,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p48_5_3",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -7147,7 +7089,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p49_1_4",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7201,7 +7143,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p49_2_5",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7257,7 +7199,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p49_3_1",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Maratha Empire & Sikh Gurus",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7311,7 +7253,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p49_4_2",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Maratha Empire & Sikh Gurus",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7365,7 +7307,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p49_5_1",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Maratha Empire & Sikh Gurus",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7419,7 +7361,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p49_6_2",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Maratha Empire & Sikh Gurus",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7475,7 +7417,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p50_1_3",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Maratha Empire & Sikh Gurus",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -7529,7 +7471,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p50_2_4",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Maratha Empire & Sikh Gurus",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -7585,7 +7527,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p50_3_5",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Maratha Empire & Sikh Gurus",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -7639,7 +7581,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p50_4_6",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Maratha Empire & Sikh Gurus",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -7693,7 +7635,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p50_5_1",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -7747,7 +7689,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p50_6_2",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -7801,7 +7743,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p50_7_3",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -7856,65 +7798,9 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
     "subSubject": "Medieval"
   },
   {
-    "id": "gc_history_p51_2_2",
-    "subject": "History",
-    "topic": "Bihar Special (Medieval)",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2019",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2019",
-    "shift": "",
-    "q": {
-      "en": "Who used Hooghly as a base for piracy in the Bay of Bengal?",
-      "hi": "बंगाल की खाड़ी में समुद्री डकैती हेतु हुगली का उपयोग कौन करता था?"
-    },
-    "options": {
-      "en": [
-        "Dutch",
-        "French",
-        "Portuguese",
-        "English",
-        "None of the above/More than one of the above"
-      ],
-      "hi": [
-        "डच",
-        "फ्रांसीसी",
-        "पुर्तगाली",
-        "अंग्रेज",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Background & Establishment:</b> Following the arrival of Vasco da Gama in 1498, the Portuguese established a dominant maritime presence in India. By the 16th century, they secured royal permission from the Mughal governor of Bengal to establish a trading factory at Hooghly.<br>• <b>Main Event & Piracy:</b> Using their naval superiority, the Portuguese transformed Hooghly into a hub for slave trading and piracy. They frequently intercepted merchant ships in the Bay of Bengal, demanding protection money and looting cargo, which severely disrupted local trade.<br>• <b>Historical Outcome:</b> Their aggressive activities and religious intolerance eventually led to a direct conflict with the Mughal Empire. In 1632, Emperor Shah Jahan ordered the siege of Hooghly, resulting in the expulsion of the Portuguese from the region and the destruction of their base.",
-      "hi": "• <b>पृष्ठभूमि और स्थापना:</b> 1498 में वास्को डी गामा के आगमन के बाद, पुर्तगालियों ने भारत में अपनी समुद्री शक्ति स्थापित की। 16वीं शताब्दी तक, उन्होंने बंगाल के मुगल सूबेदार से हुगली में व्यापारिक कोठी स्थापित करने की शाही अनुमति प्राप्त कर ली थी।<br>• <b>मुख्य घटना और समुद्री डकैती:</b> अपनी नौसैनिक श्रेष्ठता का उपयोग करते हुए, पुर्तगालियों ने हुगली को दास व्यापार और समुद्री डकैती का केंद्र बना लिया। वे बंगाल की खाड़ी में अक्सर व्यापारी जहाजों को रोकते थे, सुरक्षा शुल्क की मांग करते थे और माल लूटते थे, जिससे स्थानीय व्यापार बुरी तरह प्रभावित हुआ।<br>• <b>ऐतिहासिक परिणाम:</b> उनकी आक्रामक गतिविधियों और धार्मिक असहिष्णुता के कारण अंततः मुगल साम्राज्य के साथ सीधा संघर्ष हुआ। 1632 में, सम्राट शाहजहाँ ने हुगली की घेराबंदी का आदेश दिया, जिसके परिणामस्वरूप पुर्तगालियों को क्षेत्र से खदेड़ दिया गया और उनके अड्डे को नष्ट कर दिया गया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Dutch):</b> The Dutch focused primarily on the spice trade in the Coromandel Coast and Indonesia; they did not use Hooghly as a base for piracy.<br>• <b>Option B (French):</b> The French East India Company arrived in India much later (1664) and focused on establishing trading centers like Pondicherry, not piracy in the Bay of Bengal.<br>• <b>Option D (English):</b> While the English eventually became the dominant power in Bengal after the Battle of Plassey (1757), they did not use Hooghly as a base for piracy in the 16th or 17th centuries.<br>• <b>Option E (None of the above/More than one of the above):</b> Since the Portuguese are the historically documented culprits for the piracy at Hooghly, this option is incorrect.",
-      "hi": "• <b>विकल्प A (डच):</b> डच मुख्य रूप से कोरोमंडल तट और इंडोनेशिया में मसाला व्यापार पर केंद्रित थे; उन्होंने हुगली का उपयोग समुद्री डकैती के लिए नहीं किया था।<br>• <b>विकल्प B (फ्रांसीसी):</b> फ्रांसीसी ईस्ट इंडिया कंपनी भारत में बहुत बाद में (1664) आई और उनका ध्यान पांडिचेरी जैसे व्यापारिक केंद्र स्थापित करने पर था, न कि बंगाल की खाड़ी में डकैती पर।<br>• <b>विकल्प D (अंग्रेज):</b> हालाँकि अंग्रेज प्लासी के युद्ध (1757) के बाद बंगाल में प्रमुख शक्ति बन गए, लेकिन उन्होंने 16वीं या 17वीं शताब्दी में हुगली का उपयोग समुद्री डकैती के अड्डे के रूप में नहीं किया था।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> चूँकि हुगली में समुद्री डकैती के लिए पुर्तगाली ऐतिहासिक रूप से जिम्मेदार हैं, इसलिए यह विकल्प गलत है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Arrival of Portuguese (1498) → Establishment of Hooghly Factory (1579) → Peak of Piracy (Early 17th Century) → Siege of Hooghly by Shah Jahan (1632).<br>• <b>BPSC Linkage:</b> The 1632 siege is a critical event in Bihar-Bengal history, marking the end of Portuguese influence in the region and the consolidation of Mughal authority.<br><b>Confusion Killer:</b><br>• <b>Portuguese vs English:</b> The Portuguese were primarily 'sea-pirates' and 'mercenaries' in the 16th century, whereas the English (East India Company) were 'corporate traders' who used diplomacy and military alliances to gain political control in the 18th century.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Piracy vs Trade Monopoly</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the Portuguese 'Cartaz' system (a naval trade license) with general piracy.<br><b>Reality:</b> While the Cartaz system was a form of state-sponsored extortion, the specific activities at Hooghly involved direct kidnapping and looting, which went beyond standard trade regulation.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> पुर्तगालियों का आगमन (1498) → हुगली फैक्ट्री की स्थापना (1579) → समुद्री डकैती का चरम (17वीं शताब्दी की शुरुआत) → शाहजहाँ द्वारा हुगली की घेराबंदी (1632)।<br>• <b>BPSC लिंक:</b> 1632 की घेराबंदी बिहार-बंगाल के इतिहास की एक महत्वपूर्ण घटना है, जो इस क्षेत्र में पुर्तगाली प्रभाव के अंत और मुगल सत्ता के सुदृढ़ीकरण का प्रतीक है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पुर्तगाली बनाम अंग्रेज:</b> पुर्तगाली 16वीं शताब्दी में मुख्य रूप से 'समुद्री लुटेरे' और 'भाड़े के सैनिक' थे, जबकि अंग्रेज (ईस्ट इंडिया कंपनी) 'कॉर्पोरेट व्यापारी' थे जिन्होंने 18वीं शताब्दी में राजनीतिक नियंत्रण पाने के लिए कूटनीति और सैन्य गठबंधनों का उपयोग किया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: समुद्री डकैती बनाम व्यापार एकाधिकार</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर पुर्तगाली 'कार्टाज़' प्रणाली (एक नौसैनिक व्यापार लाइसेंस) को सामान्य समुद्री डकैती के साथ मिला देते हैं।<br><b>सत्य:</b> हालाँकि कार्टाज़ प्रणाली राज्य-प्रायोजित जबरन वसूली का एक रूप थी, लेकिन हुगली में की गई विशिष्ट गतिविधियों में सीधे अपहरण और लूटपाट शामिल थी, जो मानक व्यापार विनियमन से कहीं अधिक थी।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Slave Trade Hub:</b> During their occupation of Hooghly, the Portuguese frequently kidnapped local villagers and even children from Bengal, selling them as slaves in markets across the Indian Ocean, which earned them the reputation of 'Ferangis' (foreigners) associated with terror.<br>• <b>The 1632 Siege Anecdote:</b> When Shah Jahan ordered the attack, the Portuguese were so confident in their naval defenses that they initially ignored the Mughal ultimatum; however, the Mughal forces successfully blockaded the river, forcing the Portuguese to flee or face execution, effectively ending their dominance in the Bengal delta.",
-      "hi": "• <b>दास व्यापार का केंद्र:</b> हुगली पर अपने कब्जे के दौरान, पुर्तगाली अक्सर स्थानीय ग्रामीणों और यहाँ तक कि बंगाल के बच्चों का अपहरण कर लेते थे और उन्हें हिंद महासागर के बाजारों में गुलामों के रूप में बेचते थे, जिससे उन्हें आतंक से जुड़े 'फिरंगी' (विदेशी) होने की प्रतिष्ठा मिली।<br>• <b>1632 की घेराबंदी का किस्सा:</b> जब शाहजहाँ ने हमले का आदेश दिया, तो पुर्तगाली अपनी नौसैनिक सुरक्षा को लेकर इतने आश्वस्त थे कि उन्होंने शुरू में मुगल अल्टीमेटम को नजरअंदाज कर दिया; हालाँकि, मुगल सेना ने नदी की घेराबंदी कर दी, जिससे पुर्तगालियों को भागने या मृत्युदंड का सामना करने के लिए मजबूर होना पड़ा, जिसने बंगाल डेल्टा में उनके प्रभुत्व को प्रभावी ढंग से समाप्त कर दिया।"
-    },
-    "subSubject": "Medieval"
-  },
-  {
     "id": "gc_history_p143_4_37",
     "subject": "History",
-    "topic": "Books & Authors (2025)",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7970,7 +7856,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p144_6_1",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mughal Administration, Art & Literature",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8024,7 +7910,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p145_2_4",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8078,7 +7964,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p145_6_8",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "BPSC",
       "stage": "District Art & Culture Officer",
@@ -8132,7 +8018,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p145_7_9",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "BPSC",
       "stage": "Assistant",
@@ -8186,7 +8072,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p146_1_13",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Later Mughals & Regional States",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "Pre",
@@ -8238,63 +8124,9 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
     "subSubject": "Medieval"
   },
   {
-    "id": "gc_history_p146_2_14",
-    "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
-    "source": {
-      "exam": "BPSC District Art & Culture Officer",
-      "stage": "",
-      "date": "2021",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC District Art & Culture Officer"
-    ],
-    "stage": "",
-    "difficulty": "Hard",
-    "year": "2021",
-    "shift": "",
-    "q": {
-      "en": "Consider the following statements regarding Hoysala art:<br>1. The Hoysala style (1050 - 1300 AD) developed in the southern region of Karnataka.<br>2. The beginning of Hoysala art can be considered in the early Chalukya temples at Aihole, Badami and Pattadakal.<br>3. An important monument planning this art is the Kesava Temple located in Belur.<br>4. Apart from the architectural plan, the Hoysala style acquired some more specific features. For example, chloritic schist was abandoned due to more convenient sandstone.<br>Which of the above statements is/are correct?",
-      "hi": "होयसल कला के संबंध में निम्नलिखित कथनों पर विचार करें:<br>1. होयसल शैली (1050 - 1300 ई.) कर्नाटक के दक्षिणी क्षेत्र में विकसित हुई।<br>2. होयसल कला की शुरुआत एहोल, बादामी और पट्टडकल में आरंभिक चालुक्य मंदिरों में मानी जा सकती है।<br>3. इस कला को नियोजित करने वाला एक महत्वपूर्ण स्मारक बेलूर में स्थित केशव मंदिर है।<br>4. वास्तुशिल्प योजना के अलावा, होयसल शैली ने कुछ अधिक विशिष्ट विशेषताओं को प्राप्त किया। उदाहरण के लिए, अधिक सुविधाजनक रेतीले पत्थर के कारण क्लोरीटिक शीस्ट को त्याग दिया गया।<br>दिए गए उपर्युक्त कथनों में से कौन-सा/से कथन सही है/हैं?"
-    },
-    "options": {
-      "en": [
-        "1 and 2 only",
-        "3 and 4 only",
-        "2 and 3 only",
-        "1, 2 and 3"
-      ],
-      "hi": [
-        "केवल 1 और 2",
-        "केवल 3 और 4",
-        "केवल 2 और 3",
-        "1, 2 और 3"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Origin & Core Geography (Statements 1 & 2):</b> Between <b>1050 and 1300 CE</b>, the <b>Hoysala dynasty</b> developed its distinctive temple architecture across southern Karnataka (centred around Belur, Halebidu, and Somanathapura). Stylistically, Hoysala art belongs to the <b>Vesara</b> hybrid tradition—tracing its architectural lineage back to the early <b>Badami Chalukya</b> experimental temples at <b>Aihole, Badami, and Pattadakal</b>, evolved through the Western (Kalyani) Chalukyas.<br>• <b>Flagship Monument (Statement 3):</b> The <b>Chennakeshava (Keshava) Temple at Belur</b>, commissioned by Hoysala king <b>Vishnuvardhana</b> in <b>1117 CE</b> to commemorate his decisive victory over the Cholas at Talakad, stands as one of the finest masterpieces of Hoysala planning and ornamentation.<br>• <b>Material Science Error in Statement 4:</b> Hoysala artisans did <b>not</b> abandon chloritic schist for sandstone. On the contrary, their hallmark achievement rested precisely on adopting <b>chloritic schist (soapstone / steatite)</b>, because this stone is soft and pliable when freshly quarried—allowing deep, jewellery-like carving and lathe-turned bell pillars—and gradually hardens upon exposure to air.",
-      "hi": "• <b>उत्पत्ति और मुख्य क्षेत्र (कथन 1 और 2):</b> <b>1050 से 1300 ई.</b> के मध्य <b>होयसल राजवंश</b> ने दक्षिणी कर्नाटक (मुख्यतः बेलूर, हलेबिदु और सोमनाथपुर के आसपास) में अपनी विशिष्ट मंदिर स्थापत्य शैली विकसित की। कलात्मक रूप से होयसल शैली <b>वेसर</b> (मिश्रित) परंपरा का हिस्सा है, जिसकी प्रारंभिक जड़ें <b>एहोल, बादामी और पट्टडकल</b> के आरंभिक <b>चालुक्य मंदिरों</b> और तत्पश्चात पश्चिमी (कल्याणी) चालुक्य कला में मानी जाती हैं।<br>• <b>प्रमुख स्मारक (कथन 3):</b> <b>बेलूर स्थित चेन्नकेशव (केशव) मंदिर</b>, जिसका निर्माण होयसल शासक <b>विष्णुवर्धन</b> ने <b>1117 ई.</b> में तलकाड में चोलों पर अपनी निर्णायक विजय के उपलक्ष्य में करवाया था, इस शैली के सर्वोत्तम उदाहरणों में से एक है।<br>• <b>कथन 4 में पत्थर संबंधी त्रुटि:</b> होयसल शिल्पकारों ने बलुआ पत्थर के लिए क्लोरीटिक शीस्ट का त्याग <b>नहीं</b> किया था। इसके विपरीत, उनकी संपूर्ण कलात्मक विशिष्टता <b>क्लोरीटिक शीस्ट (सोपस्टोन / सेलखड़ी-नुमा पत्थर)</b> के प्रयोग पर आधारित थी, क्योंकि यह खदान से निकलते समय नरम होता है—जिससे आभूषण जैसी बारीक नक्काशी और खराद से बने स्तंभ संभव हुए—और हवा के संपर्क में आने पर धीरे-धीरे कठोर हो जाता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (1 and 2 only):</b> Incorrect because it omits statement 3; the <b>Chennakeshava Temple at Belur</b> (1117 CE) is the foremost surviving monument celebrating early Hoysala royal patronage.<br>• <b>Option B (3 and 4 only):</b> Incorrect because it omits valid statements 1 and 2 while mistakenly accepting statement 4—Hoysala sculptors <i>preferred</i> soft <b>chloritic schist (soapstone)</b> over coarser sandstone to achieve intricate miniature carvings.<br>• <b>Option C (2 and 3 only):</b> Incorrect because it drops statement 1, whereas the golden phase of Hoysala temple building (c. 1050–1300 CE) undeniably flourished in the southern region of Karnataka.",
-      "hi": "• <b>विकल्प A (केवल 1 और 2):</b> गलत है क्योंकि इसमें कथन 3 छोड़ दिया गया है; <b>बेलूर का चेन्नकेशव मंदिर</b> (1117 ई.) प्रारंभिक होयसल राजकीय संरक्षण का सबसे प्रमुख जीवित स्मारक है।<br>• <b>विकल्प B (केवल 3 और 4):</b> गलत है क्योंकि यह सही कथन 1 और 2 को छोड़ देता है और गलत कथन 4 को स्वीकार करता है—होयसल मूर्तिकारों ने महीन नक्काशी के लिए खुरदरे बलुआ पत्थर के बजाय नरम <b>क्लोरीटिक शीस्ट (सोपस्टोन)</b> को <i>अपनाया</i> था।<br>• <b>विकल्प C (केवल 2 और 3):</b> गलत है क्योंकि इसमें कथन 1 को छोड़ दिया गया है, जबकि होयसल कला का स्वर्णिम काल (लगभग 1050–1300 ई.) निश्चित रूप से दक्षिणी कर्नाटक क्षेत्र में ही विकसित हुआ था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Early Chalukyas at Badami, Aihole & Pattadakal (6th–8th c. CE) → Western/Kalyani Chalukyas (10th–12th c. CE) → Chennakeshava Temple, Belur (1117 CE) → Hoysaleswara Temple, Halebidu (1121–1160 CE) → Keshava Temple, Somanathapura (1268 CE) → UNESCO World Heritage Inscription (2023).<br>• <b>Defining Architectural Features:</b> <b>Stellate (star-shaped) ground plan</b> set atop a raised platform (<i>jagati</i>) that serves as an open circumambulatory path (<i>pradakshina patha</i>), intricate horizontal wall friezes (elephants, horses, floral scrolls, epics), highly polished <b>lathe-turned bell-shaped pillars</b>, and bracket sculptures (<i>Madanikas</i>).<br>• <b>UNESCO Recognition:</b> In September 2023, the <i>Sacred Ensembles of the Hoysalas</i> (Belur, Halebidu, and Somanathapura) became India's <b>42nd UNESCO World Heritage Site</b>.<br><b>Confusion Killer:</b><br>• <b>Nagara (North India)</b> — curvilinear <i>rekha-prasada</i> tower, no boundary wall vs <b>Dravida (South India)</b> — stepped pyramidal <i>vimana</i> and tall entrance <i>gopurams</i> vs <b>Hoysala / Vesara (Southern Karnataka)</b> — hybrid plan built on a star-shaped raised platform using <b>soapstone (chloritic schist)</b>.<br>• <b>Three Great Hoysala Temples:</b> <b>Belur</b> (Chennakeshava, dedicated to <b>Vishnu</b>) vs <b>Halebidu</b> (Hoysaleswara, dedicated to <b>Shiva</b>) vs <b>Somanathapura</b> (Keshava, dedicated to <b>Vishnu</b>, <i>trikuta</i> or triple-shrine plan).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sandstone vs Chloritic Schist (Soapstone) Inversion</b> [BPSC / UPSC]<br><b>Myth:</b> Examiners flip the material description by claiming Hoysalas abandoned soapstone for sandstone or built with granite like the Cholas.<br><b>Reality:</b> <b>Cholas</b> (Brihadisvara) mastered hard <b>granite</b>; <b>Pallavas/Early Chalukyas</b> used rock-cut caves & sandstone; <b>Hoysalas</b> mastered <b>chloritic schist (soapstone)</b> specifically for extreme micro-carving detail.<br><b>Trap 2: Temple–Deity Mismatch (Belur vs Halebidu)</b> [BPSC / CDS]<br><b>Myth:</b> Candidates often assume both Belur and Halebidu temples are dedicated to Lord Shiva or both to Lord Vishnu.<br><b>Reality:</b> The Belur temple honours <b>Vishnu</b> (Chennakeshava), whereas the twin-shrined Halebidu temple honours <b>Shiva</b> (Hoysaleswara).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> बादामी, एहोल व पट्टडकल के आरंभिक चालुक्य (6वीं–8वीं सदी ई.) → पश्चिमी/कल्याणी चालुक्य (10वीं–12वीं सदी ई.) → चेन्नकेशव मंदिर, बेलूर (1117 ई.) → होयसलेश्वर मंदिर, हलेबिदु (1121–1160 ई.) → केशव मंदिर, सोमनाथपुर (1268 ई.) → यूनेस्को विश्व धरोहर सूची में शामिल (2023)।<br>• <b>प्रमुख वास्तुशिल्प विशेषताएँ:</b> ऊँचे चबूतरे (<i>जगती</i>) पर बना <b>ताराकार (स्टैलेट) तल-विन्यास</b> जो खुले प्रदक्षिणा पथ का काम करता है, दीवारों पर हाथी-घोड़ों व महाकाव्यों की क्षैतिज पट्टियाँ, चमकीले <b>खराद से बने घंटाकार स्तंभ</b> और कोणीय देवकन्या प्रतिमाएँ (<i>मदनिकाएँ</i>)।<br>• <b>यूनेस्को मान्यता:</b> सितंबर 2023 में <i>होयसल के पवित्र समूह</i> (बेलूर, हलेबिदु और सोमनाथपुर) भारत का <b>42वाँ यूनेस्को विश्व धरोहर स्थल</b> घोषित हुआ।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नागर (उत्तर भारत)</b> — वक्ररेखीय शिखर, चारदीवारी रहित बनाम <b>द्रविड़ (दक्षिण भारत)</b> — पिरामिडनुमा <i>विमान</i> और विशाल प्रवेश <i>गोपुरम</i> बनाम <b>होयसल / वेसर (दक्षिणी कर्नाटक)</b> — ऊँचे ताराकार चबूतरे पर <b>सोपस्टोन (क्लोरीटिक शीस्ट)</b> से निर्मित मिश्रित शैली।<br>• <b>तीन प्रमुख होयसल मंदिर:</b> <b>बेलूर</b> (चेन्नकेशव, <b>विष्णु</b> को समर्पित) बनाम <b>हलेबिदु</b> (होयसलेश्वर, <b>शिव</b> को समर्पित) बनाम <b>सोमनाथपुर</b> (केशव, <b>विष्णु</b> को समर्पित, <i>त्रिकूट</i> या त्रि-गर्भगृह योजना)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: बलुआ पत्थर बनाम क्लोरीटिक शीस्ट (सोपस्टोन) का उलटफेर</b> [BPSC / UPSC]<br><b>भ्रम:</b> परीक्षक अक्सर कथन पलटकर लिख देते हैं कि होयसलों ने बलुआ पत्थर के लिए सोपस्टोन छोड़ दिया या चोलों की तरह ग्रेनाइट का उपयोग किया।<br><b>सत्य:</b> <b>चोलों</b> (बृहदीश्वर) ने कठोर <b>ग्रेनाइट</b> का प्रयोग किया; <b>पल्लव/आरंभिक चालुक्यों</b> ने चट्टान-काट गुफाओं व बलुआ पत्थर का; जबकि <b>होयसलों</b> ने अत्यधिक सूक्ष्म नक्काशी के लिए <b>क्लोरीटिक शीस्ट (सोपस्टोन)</b> का उपयोग किया।<br><b>ट्रैप 2: मंदिर–देवता युग्म भ्रम (बेलूर बनाम हलेबिदु)</b> [BPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी मान लेते हैं कि बेलूर और हलेबिदु दोनों मंदिर शिव के हैं या दोनों विष्णु के।<br><b>सत्य:</b> बेलूर का मंदिर <b>विष्णु</b> (चेन्नकेशव) को और हलेबिदु का युगल-गर्भगृह मंदिर <b>शिव</b> (होयसलेश्वर) को समर्पित है।"
-    },
-    "didYouKnow": {
-      "en": "• <b>Named Sculptors Who Signed Their Stonework:</b> Unlike most medieval Indian temples where master artisans stayed anonymous, over 40 Hoysala sculptors—including renowned figures such as <b>Dasoja</b> and his son <b>Chavana</b>—signed their carvings at Belur. Because freshly cut chloritic schist was soft like dense clay, they hollowed out stone jewellery and bangles so finely that thin stalks or threads could pass behind them.<br>• <b>A Century-Long Victory Monument (1117 CE):</b> Originally named Bittideva, Hoysala ruler <b>Vishnuvardhana</b> converted to Sri Vaishnavism under the influence of philosopher <b>Ramanujacharya</b>. After routing the Cholas at Talakad in 1117 CE, he shifted royal patronage toward the Chennakeshava Temple at Belur—a project so intricately planned that construction spanned <b>103 years</b> across three generations of kings.<br>• <b>Why Halebidu's Temple Has No Tall Tower:</b> Despite possessing some of the densest figurative sculpture in Asia (over 20,000 carvings on its outer friezes), the Hoysaleswara Temple at Halebidu (ancient capital Dwarasamudra) lacks a completed towering <i>vimana</i> today. Frequent raids by Delhi Sultanate commander <b>Malik Kafur</b> in <b>1311 CE</b> disrupted Hoysala royal patronage before its superstructure could be raised.",
-      "hi": "• <b>वे मूर्तिकार जिन्होंने अपनी कृतियों पर हस्ताक्षर किए:</b> अधिकांश मध्यकालीन भारतीय मंदिरों के अनाम शिल्पकारों के विपरीत, बेलूर में 40 से अधिक होयसल मूर्तिकारों—जिनमें प्रसिद्ध <b>दासो जा</b> और उनके पुत्र <b>चवण</b> शामिल हैं—ने अपनी मूर्तियों के नीचे नाम अंकित किए। ताज़ा कटा क्लोरीटिक शीस्ट चिकनी मिट्टी की तरह नरम होने के कारण वे पत्थर की चूड़ियों और आभूषणों को अंदर से इतना खोखला तराशते थे कि उनके पीछे से बारीक धागा आर-पार निकल जाता था।<br>• <b>एक शताब्दी तक बना विजय स्मारक (1117 ई.):</b> मूल रूप से बिट्टिदेव नाम के होयसल शासक <b>विष्णुवर्धन</b> ने दार्शनिक <b>रामानुजाचार्य</b> के प्रभाव से श्री वैष्णव मत अपनाया था। 1117 ई. में तलकाड में चोलों को पराजित करने के बाद उन्होंने बेलूर में चेन्नकेशव मंदिर का निर्माण आरंभ कराया, जिसकी सूक्ष्म योजना के कारण इसे पूर्ण होने में तीन पीढ़ियों व <b>103 वर्षों</b> का समय लगा।<br>• <b>हलेबिदु मंदिर पर ऊँचे शिखर का न होना:</b> बाहरी दीवारों पर 20,000 से अधिक सघन मूर्तियाँ होने के बावजूद प्राचीन राजधानी द्वारसमुद्र (हलेबिदु) स्थित होयसलेश्वर मंदिर में आज पूर्ण <i>विमान</i> (शिखर) नहीं है। <b>1311 ई.</b> में दिल्ली सल्तनत के सेनापति <b>मलिक काफूर</b> के आक्रमण से होयसल राजकीय संरक्षण बाधित हो गया और मंदिर का शीर्ष भाग अधूरा रह गया।"
-    },
-    "subSubject": "Medieval"
-  },
-  {
     "id": "gc_history_p146_3_15",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC",
       "stage": "",
@@ -8348,7 +8180,7 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
   {
     "id": "gc_history_p147_2_17",
     "subject": "History",
-    "topic": "Bihar Special (Medieval)",
+    "topic": "Sultanate Administration, Economy & Culture",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8450,6 +8282,442 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
     "didYouKnow": {
       "en": "• <b>The Flower Miracle:</b> According to popular legend, when Kabir passed away in Maghar, his followers from Hindu and Muslim backgrounds argued over his funeral rites. When they lifted the shroud, they found only a pile of fresh flowers, which they divided between themselves—the Hindus cremated their share in Kashi, and the Muslims buried theirs in Maghar.<br>• <b>The Kabir Chaura Connection:</b> The Kabir Chaura in Varanasi is believed to be the site where Kabir was discovered as an infant by a weaver couple, Niru and Nima, marking the beginning of his life as a weaver-saint who would later challenge the social fabric of medieval India.",
       "hi": "• <b>फूलों का चमत्कार:</b> लोकप्रिय किंवदंती के अनुसार, जब मगहर में कबीर का निधन हुआ, तो हिंदू और मुस्लिम पृष्ठभूमि के उनके अनुयायी अंतिम संस्कार को लेकर आपस में भिड़ गए। जब उन्होंने कफन उठाया, तो उन्हें केवल ताजे फूलों का ढेर मिला, जिसे उन्होंने आपस में बांट लिया—हिंदुओं ने अपना हिस्सा काशी में जलाया और मुसलमानों ने अपना हिस्सा मगहर में दफनाया।<br>• <b>कबीर चौरा का संबंध:</b> वाराणसी में कबीर चौरा को वह स्थान माना जाता है जहाँ कबीर को एक जुलाहा दंपत्ति, नीरू और नीमा ने शिशु के रूप में पाया था, जो एक जुलाहा-संत के रूप में उनके जीवन की शुरुआत थी, जिन्होंने बाद में मध्यकालीन भारत के सामाजिक ताने-बाने को चुनौती दी।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p45_4_2",
+    "subject": "History",
+    "topic": "Mughal Empire (Babur to Aurangzeb)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which Mughal ruler first fought against the British?",
+      "hi": "सर्वप्रथम किस मुगल शासक ने ब्रिटिश के विरुद्ध संघर्ष किया था?"
+    },
+    "options": {
+      "en": [
+        "Jahangir",
+        "Aurangzeb",
+        "Shah Jahan",
+        "Bahadur Shah Zafar",
+        "More than one of the above"
+      ],
+      "hi": [
+        "जहांगीर",
+        "औरंगजेब",
+        "शाहजहां",
+        "बहादुरशाह जफर",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Background:</b> By the late 17th century, the British East India Company sought to expand its trade influence in Bengal, often bypassing local customs duties and fortifying their factories without imperial permission.<br>• <b>The Conflict (1686):</b> In 1686, tensions escalated into open hostilities when the British attempted to seize control of the Hooghly region. Aurangzeb, the reigning Mughal Emperor, viewed this as a direct challenge to imperial sovereignty.<br>• <b>Outcome:</b> Aurangzeb ordered his governor in Bengal, Shaista Khan, to take decisive action. The Mughal forces successfully expelled the British, including Job Charnock, from Hooghly, forcing them to retreat to the island of Hijli and eventually seek a humiliating peace treaty in 1690.",
+      "hi": "• <b>पृष्ठभूमि:</b> 17वीं शताब्दी के अंत तक, ब्रिटिश ईस्ट इंडिया कंपनी बंगाल में अपना व्यापारिक प्रभाव बढ़ाना चाहती थी, जिसके लिए वे अक्सर स्थानीय सीमा शुल्क से बचते थे और शाही अनुमति के बिना अपने कारखानों की किलेबंदी करते थे।<br>• <b>संघर्ष (1686):</b> 1686 में, जब अंग्रेजों ने हुगली क्षेत्र पर कब्जा करने का प्रयास किया, तो तनाव खुले संघर्ष में बदल गया। तत्कालीन मुगल सम्राट औरंगजेब ने इसे शाही संप्रभुता के लिए सीधी चुनौती माना।<br>• <b>परिणाम:</b> औरंगजेब ने बंगाल के सूबेदार शाइस्ता खान को निर्णायक कार्रवाई का आदेश दिया। मुगल सेना ने जॉब चारनॉक सहित अंग्रेजों को हुगली से खदेड़ दिया, जिससे उन्हें हिजली द्वीप पर शरण लेने और अंततः 1690 में अपमानजनक संधि के लिए मजबूर होना पड़ा।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Jahangir):</b> During Jahangir's reign (1605–1627), the British (Captain William Hawkins and Sir Thomas Roe) were granted trading concessions and diplomatic recognition, not military conflict.<br>• <b>Option C (Shah Jahan):</b> Shah Jahan maintained a stable, albeit strictly regulated, trade relationship with the British; he did not engage in direct military conflict with them.<br>• <b>Option D (Bahadur Shah Zafar):</b> He was the last Mughal Emperor (1837–1857) and was a symbolic leader during the 1857 Revolt, long after the British had already established political dominance.<br>• <b>Option E (More than one of the above):</b> Incorrect, as only Aurangzeb initiated the first direct military confrontation with the British.",
+      "hi": "• <b>विकल्प A (जहांगीर):</b> जहांगीर के शासनकाल (1605–1627) में, अंग्रेजों (कैप्टन विलियम हॉकिन्स और सर थॉमस रो) को व्यापारिक रियायतें और राजनयिक मान्यता दी गई थी, न कि सैन्य संघर्ष।<br>• <b>विकल्प C (शाहजहां):</b> शाहजहां ने अंग्रेजों के साथ एक स्थिर, हालांकि सख्ती से विनियमित, व्यापारिक संबंध बनाए रखा; उसने उनके साथ सीधे सैन्य संघर्ष नहीं किया।<br>• <b>विकल्प D (बहादुरशाह जफर):</b> वह अंतिम मुगल सम्राट (1837–1857) थे और 1857 के विद्रोह के दौरान एक प्रतीकात्मक नेता थे, जब तक अंग्रेज पहले ही राजनीतिक प्रभुत्व स्थापित कर चुके थे।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> गलत, क्योंकि केवल औरंगजेब ने ही अंग्रेजों के साथ पहला सीधा सैन्य टकराव शुरू किया था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Arrival of Hawkins (1608) → Establishment of Factory at Surat (1613) → First Mughal-British Conflict (1686) → Battle of Plassey (1757).<br>• <b>Bihar Linkage:</b> The British presence in Bihar was initially an extension of their Bengal trade operations, which were severely restricted by the Mughal administration until the post-1690 reconciliation.<br><b>Confusion Killer:</b><br>• <b>Diplomatic Era (Jahangir) vs Conflict Era (Aurangzeb):</b> Jahangir's period was defined by 'Petition and Permission' (seeking trade rights), whereas Aurangzeb's period was defined by 'Sovereignty and Suppression' (enforcing imperial authority over defiant traders).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Factory vs First Conflict</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse the establishment of the first factory (Surat, 1613) with the first military conflict.<br><b>Reality:</b> The first factory was established with imperial permission under Jahangir, while the first military conflict occurred decades later under Aurangzeb.<br><b>Trap 2: Job Charnock's Role</b> [BPSC]<br><b>Myth:</b> Students assume Job Charnock was always a successful diplomat.<br><b>Reality:</b> Charnock was the primary target of Aurangzeb's expulsion order in 1686, marking a low point in early British-Mughal relations.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> हॉकिन्स का आगमन (1608) → सूरत में फैक्ट्री की स्थापना (1613) → प्रथम मुगल-ब्रिटिश संघर्ष (1686) → प्लासी का युद्ध (1757)।<br>• <b>बिहार लिंक:</b> बिहार में ब्रिटिश उपस्थिति शुरू में उनके बंगाल व्यापार संचालन का विस्तार थी, जिसे 1690 के बाद के सुलह से पहले मुगल प्रशासन द्वारा सख्ती से प्रतिबंधित किया गया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>राजनयिक युग (जहांगीर) बनाम संघर्ष युग (औरंगजेब):</b> जहांगीर का काल 'याचिका और अनुमति' (व्यापारिक अधिकारों की मांग) द्वारा परिभाषित था, जबकि औरंगजेब का काल 'संप्रभुता और दमन' (विद्रोही व्यापारियों पर शाही अधिकार लागू करना) द्वारा परिभाषित था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहली फैक्ट्री बनाम पहला संघर्ष</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर पहली फैक्ट्री (सूरत, 1613) की स्थापना को पहले सैन्य संघर्ष के साथ मिला देते हैं।<br><b>सत्य:</b> पहली फैक्ट्री जहांगीर के तहत शाही अनुमति से स्थापित की गई थी, जबकि पहला सैन्य संघर्ष दशकों बाद औरंगजेब के शासनकाल में हुआ था।<br><b>ट्रैप 2: जॉब चारनॉक की भूमिका</b> [BPSC]<br><b>भ्रम:</b> छात्र मानते हैं कि जॉब चारनॉक हमेशा एक सफल राजनयिक थे।<br><b>सत्य:</b> चारनॉक 1686 में औरंगजेब के निष्कासन आदेश का मुख्य लक्ष्य थे, जो शुरुआती ब्रिटिश-मुगल संबंधों में एक निम्न बिंदु था।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Hijli Retreat:</b> After being expelled from Hooghly in 1686, the British forces were forced to take refuge on the marshy, malaria-ridden island of Hijli. The conditions were so dire that Job Charnock was forced to sue for peace, leading to a humiliating settlement where the British had to pay a fine of 1.5 lakh rupees to the Mughal treasury.<br>• <b>Imperial Authority:</b> Aurangzeb's firm stance against the British was consistent with his policy of maintaining absolute control over the empire's internal trade and revenue, viewing the British attempts to fortify their factories as an illegal encroachment on his sovereign rights.",
+      "hi": "• <b>हिजली का पलायन:</b> 1686 में हुगली से निकाले जाने के बाद, ब्रिटिश सेना को दलदली और मलेरिया से ग्रस्त हिजली द्वीप पर शरण लेने के लिए मजबूर होना पड़ा। स्थितियाँ इतनी खराब थीं कि जॉब चारनॉक को शांति की गुहार लगानी पड़ी, जिसके परिणामस्वरूप एक अपमानजनक समझौता हुआ जहाँ अंग्रेजों को मुगल खजाने में 1.5 लाख रुपये का जुर्माना भरना पड़ा।<br>• <b>शाही अधिकार:</b> अंग्रेजों के खिलाफ औरंगजेब का सख्त रुख साम्राज्य के आंतरिक व्यापार और राजस्व पर पूर्ण नियंत्रण बनाए रखने की उनकी नीति के अनुरूप था, क्योंकि वे ब्रिटिशों द्वारा अपने कारखानों की किलेबंदी करने के प्रयासों को अपने संप्रभु अधिकारों पर अवैध अतिक्रमण मानते थे।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p53_4_1",
+    "subject": "History",
+    "topic": "Later Mughals & Regional States",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Tipu Sultan made his capital at-",
+      "hi": "टीपू सुल्तान ने अपनी राजधानी बनाई-"
+    },
+    "options": {
+      "en": [
+        "Srirangapatnam",
+        "Mysore",
+        "Bangalore",
+        "Coimbatore"
+      ],
+      "hi": [
+        "श्रीरंगपट्टनम में",
+        "मैसूर में",
+        "बैंगलोर में",
+        "कोयम्बटूर में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Background & Strategic Shift:</b> Following the death of his father Hyder Ali in 1782 during the Second Anglo-Mysore War, Tipu Sultan consolidated power and shifted his administrative focus to Srirangapatnam.<br>• <b>Capital Establishment:</b> Tipu Sultan transformed Srirangapatnam into a fortified, modern capital. It served as the nerve center for his military innovations, diplomatic missions to France, and the establishment of the 'Tree of Liberty' in 1792 to commemorate his alliance with the French Republic.<br>• <b>Historical Outcome:</b> The city remained the primary seat of power until the Fourth Anglo-Mysore War in 1799, where Tipu Sultan died defending its walls against the British forces led by Lord Wellesley.",
+      "hi": "• <b>पृष्ठभूमि और रणनीतिक बदलाव:</b> द्वितीय आंग्ल-मैसूर युद्ध के दौरान 1782 में अपने पिता हैदर अली की मृत्यु के बाद, टीपू सुल्तान ने सत्ता संभाली और प्रशासनिक केंद्र के रूप में श्रीरंगपट्टनम को चुना।<br>• <b>राजधानी की स्थापना:</b> टीपू सुल्तान ने श्रीरंगपट्टनम को एक अभेद्य और आधुनिक राजधानी में बदल दिया। यह उनके सैन्य नवाचारों, फ्रांस के साथ राजनयिक संबंधों और 1792 में फ्रांसीसी गणराज्य के साथ गठबंधन के प्रतीक के रूप में 'लिबर्टी ट्री' (स्वतंत्रता का वृक्ष) लगाने का मुख्य केंद्र था।<br>• <b>ऐतिहासिक परिणाम:</b> यह शहर 1799 के चतुर्थ आंग्ल-मैसूर युद्ध तक सत्ता का केंद्र बना रहा, जहाँ लॉर्ड वेलेस्ली के नेतृत्व वाली ब्रिटिश सेना के खिलाफ लड़ते हुए टीपू सुल्तान ने वीरगति प्राप्त की।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Mysore):</b> Mysore was the traditional capital of the Wodeyar dynasty, but Tipu Sultan moved the administrative and military focus to Srirangapatnam to better manage his defenses.<br>• <b>Option C (Bangalore):</b> Bangalore was a significant military outpost and a strategic fort for the Mysore kingdom, but it never served as the primary capital under Tipu Sultan.<br>• <b>Option D (Coimbatore):</b> Coimbatore was a key administrative district in the southern part of the Mysore kingdom but lacked the political and strategic importance to function as the capital.",
+      "hi": "• <b>विकल्प B (मैसूर):</b> मैसूर वोडियार राजवंश की पारंपरिक राजधानी थी, लेकिन टीपू सुल्तान ने अपनी रक्षात्मक रणनीतियों को बेहतर ढंग से प्रबंधित करने के लिए प्रशासनिक केंद्र श्रीरंगपट्टनम स्थानांतरित कर दिया था।<br>• <b>विकल्प C (बैंगलोर):</b> बैंगलोर मैसूर साम्राज्य का एक महत्वपूर्ण सैन्य अड्डा और रणनीतिक किला था, लेकिन यह टीपू सुल्तान के अधीन कभी मुख्य राजधानी नहीं रहा।<br>• <b>विकल्प D (कोयम्बटूर):</b> कोयम्बटूर मैसूर साम्राज्य के दक्षिणी भाग में एक महत्वपूर्ण प्रशासनिक जिला था, लेकिन इसमें राजधानी के रूप में कार्य करने के लिए आवश्यक राजनीतिक और रणनीतिक महत्व नहीं था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Hyder Ali's Rise (1761) → Second Anglo-Mysore War & Tipu's Accession (1782) → Treaty of Srirangapatnam (1792) → Fall of Srirangapatnam & Death of Tipu (1799).<br>• <b>Administrative Reforms:</b> Tipu introduced a new calendar, a new coinage system, and standard weights and measures, all managed from his capital at Srirangapatnam.<br>• <b>Bihar Linkage:</b> While Tipu operated in the South, his resistance against the British East India Company was a major concern for the Company's administration, which was simultaneously consolidating its control in Bengal and Bihar.<br><b>Confusion Killer:</b><br>• <b>Mysore vs Srirangapatnam:</b> Mysore was the ancestral seat of the Wodeyars, whereas Srirangapatnam was the strategic, fortified capital chosen by Tipu Sultan to facilitate his modern military and diplomatic agenda.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Capital vs Birthplace</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse Tipu's birthplace (Devanahalli) with his capital (Srirangapatnam).<br><b>Reality:</b> Tipu was born in Devanahalli (near Bangalore) in 1750, but he ruled exclusively from Srirangapatnam.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> हैदर अली का उत्थान (1761) → द्वितीय आंग्ल-मैसूर युद्ध और टीपू का राज्यारोहण (1782) → श्रीरंगपट्टनम की संधि (1792) → श्रीरंगपट्टनम का पतन और टीपू की मृत्यु (1799)।<br>• <b>प्रशासनिक सुधार:</b> टीपू ने अपनी राजधानी श्रीरंगपट्टनम से ही एक नया कैलेंडर, नई मुद्रा प्रणाली और मानक माप-तौल लागू किए।<br>• <b>बिहार लिंक:</b> यद्यपि टीपू दक्षिण में सक्रिय थे, लेकिन ब्रिटिश ईस्ट इंडिया कंपनी के खिलाफ उनका प्रतिरोध कंपनी के लिए एक बड़ी चिंता थी, जो उसी समय बंगाल और बिहार में अपनी पकड़ मजबूत कर रही थी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मैसूर बनाम श्रीरंगपट्टनम:</b> मैसूर वोडियार राजवंश की पैतृक सीट थी, जबकि श्रीरंगपट्टनम वह रणनीतिक और किलेबंद राजधानी थी जिसे टीपू सुल्तान ने अपने आधुनिक सैन्य और राजनयिक एजेंडे को पूरा करने के लिए चुना था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राजधानी बनाम जन्मस्थान</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर टीपू के जन्मस्थान (देवनहल्ली) और उनकी राजधानी (श्रीरंगपट्टनम) के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> टीपू का जन्म 1750 में देवनहल्ली (बैंगलोर के पास) में हुआ था, लेकिन उन्होंने शासन पूरी तरह से श्रीरंगपट्टनम से किया।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Rocket Pioneer:</b> Tipu Sultan is widely recognized as the world's first military innovator to use iron-cased rockets (Mysorean rockets) in warfare, which were later studied and adapted by the British Royal Artillery.<br>• <b>Diplomatic Global Reach:</b> Tipu sent embassies to France, Turkey, and Afghanistan to seek alliances against the British, famously becoming a member of the Jacobin Club and styling himself as 'Citizen Tipu' to align with revolutionary French ideals.",
+      "hi": "• <b>रॉकेट के अग्रदूत:</b> टीपू सुल्तान को दुनिया का पहला सैन्य अन्वेषक माना जाता है जिसने युद्ध में लोहे के खोल वाले रॉकेट (मैसूरियन रॉकेट) का उपयोग किया, जिनका बाद में ब्रिटिश रॉयल आर्टिलरी द्वारा अध्ययन और अनुकूलन किया गया।<br>• <b>वैश्विक राजनयिक पहुँच:</b> टीपू ने अंग्रेजों के खिलाफ गठबंधन बनाने के लिए फ्रांस, तुर्की और अफगानिस्तान में दूतावास भेजे। वे जैकोबिन क्लब के सदस्य बने और फ्रांसीसी क्रांतिकारी आदर्शों के साथ जुड़ने के लिए खुद को 'सिटिजन टीपू' (नागरिक टीपू) कहलाना पसंद करते थे।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p53_5_2",
+    "subject": "History",
+    "topic": "Later Mughals & Regional States",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Assistant",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Assistant",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "In the year ........... the Treaty of Mangalore was signed between Tipu Sultan and the British East India Company.",
+      "hi": "वर्ष ........... में टीपू सुल्तान और ब्रिटिश ईस्ट इंडिया कंपनी के बीच मंगलुरू की संधि पर हस्ताक्षर किए गए थे।"
+    },
+    "options": {
+      "en": [
+        "1782",
+        "1792",
+        "1779",
+        "1784"
+      ],
+      "hi": [
+        "1782",
+        "1792",
+        "1779",
+        "1784"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Background: Second Anglo-Mysore War (1780–1784):</b> The conflict began when the British attacked the French port of Mahe, which was under Haider Ali's protection. Following Haider Ali's death in 1782, his son Tipu Sultan continued the struggle.<br>• <b>The Treaty of Mangalore (1784):</b> With both sides exhausted and lacking decisive military gains, Tipu Sultan and the British East India Company signed this treaty in March 1784. It was a status quo ante bellum agreement, meaning both parties agreed to return the territories captured from each other and release prisoners of war.<br>• <b>Historical Outcome:</b> The treaty provided a temporary respite for Tipu Sultan to consolidate his power, but it was viewed by the British Governor-General Warren Hastings as a humiliating truce that merely delayed the inevitable final confrontation.",
+      "hi": "• <b>पृष्ठभूमि: द्वितीय आंग्ल-मैसूर युद्ध (1780–1784):</b> यह संघर्ष तब शुरू हुआ जब अंग्रेजों ने हैदर अली के संरक्षण वाले फ्रांसीसी बंदरगाह माहे पर हमला किया। 1782 में हैदर अली की मृत्यु के बाद, उनके पुत्र टीपू सुल्तान ने युद्ध जारी रखा।<br>• <b>मंगलौर की संधि (1784):</b> दोनों पक्षों के थक जाने और कोई निर्णायक सैन्य लाभ न मिलने के कारण, टीपू सुल्तान और ब्रिटिश ईस्ट इंडिया कंपनी ने मार्च 1784 में इस संधि पर हस्ताक्षर किए। यह 'यथापूर्व स्थिति' (Status quo ante bellum) का समझौता था, जिसमें दोनों पक्षों ने एक-दूसरे से जीते गए क्षेत्र लौटाने और युद्धबंदियों को रिहा करने पर सहमति व्यक्त की।<br>• <b>ऐतिहासिक परिणाम:</b> इस संधि ने टीपू सुल्तान को अपनी शक्ति मजबूत करने के लिए अस्थायी राहत दी, लेकिन ब्रिटिश गवर्नर-जनरल वॉरेन हेस्टिंग्स ने इसे एक अपमानजनक समझौता माना जिसने केवल अंतिम संघर्ष को कुछ समय के लिए टाल दिया था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1782):</b> This year marks the death of Haider Ali during the Second Anglo-Mysore War, not the signing of the treaty.<br>• <b>Option B (1792):</b> This is the year the Treaty of Seringapatam was signed, which concluded the Third Anglo-Mysore War (1790–1792).<br>• <b>Option C (1779):</b> This year does not correspond to any major treaty between Tipu Sultan and the British; it precedes the outbreak of the Second Anglo-Mysore War.",
+      "hi": "• <b>विकल्प A (1782):</b> यह वर्ष द्वितीय आंग्ल-मैसूर युद्ध के दौरान हैदर अली की मृत्यु का प्रतीक है, न कि संधि पर हस्ताक्षर का।<br>• <b>विकल्प B (1792):</b> इस वर्ष श्रीरंगपट्टनम की संधि पर हस्ताक्षर किए गए थे, जिसने तृतीय आंग्ल-मैसूर युद्ध (1790–1792) को समाप्त किया था।<br>• <b>विकल्प C (1779):</b> यह वर्ष टीपू सुल्तान और अंग्रेजों के बीच किसी प्रमुख संधि से संबंधित नहीं है; यह द्वितीय आंग्ल-मैसूर युद्ध के शुरू होने से पहले का समय है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> First Anglo-Mysore War (1767–1769) → Second Anglo-Mysore War (1780–1784) → Third Anglo-Mysore War (1790–1792) → Fourth Anglo-Mysore War (1799).<br>• <b>Treaty Mapping:</b> Treaty of Madras (1769) ended the 1st War → Treaty of Mangalore (1784) ended the 2nd War → Treaty of Seringapatam (1792) ended the 3rd War.<br><b>Confusion Killer:</b><br>• <b>Treaty of Mangalore (1784) vs Treaty of Seringapatam (1792):</b> The Mangalore treaty was a mutual restoration of territories (status quo), whereas the Seringapatam treaty was a crushing defeat for Tipu, forcing him to cede half his kingdom and pay a massive war indemnity.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Haider Ali vs Tipu Sultan</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse which ruler signed which treaty.<br><b>Reality:</b> Haider Ali was the primary combatant in the 1st and early 2nd War; Tipu Sultan signed the Treaty of Mangalore (1784) and all subsequent treaties.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> प्रथम आंग्ल-मैसूर युद्ध (1767–1769) → द्वितीय आंग्ल-मैसूर युद्ध (1780–1784) → तृतीय आंग्ल-मैसूर युद्ध (1790–1792) → चतुर्थ आंग्ल-मैसूर युद्ध (1799)।<br>• <b>संधि मानचित्रण:</b> मद्रास की संधि (1769) ने प्रथम युद्ध समाप्त किया → मंगलौर की संधि (1784) ने द्वितीय युद्ध समाप्त किया → श्रीरंगपट्टनम की संधि (1792) ने तृतीय युद्ध समाप्त किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मंगलौर की संधि (1784) बनाम श्रीरंगपट्टनम की संधि (1792):</b> मंगलौर की संधि क्षेत्रों की आपसी बहाली (यथापूर्व स्थिति) का समझौता था, जबकि श्रीरंगपट्टनम की संधि टीपू की करारी हार थी, जिसमें उन्हें अपना आधा राज्य और भारी युद्ध हर्जाना देना पड़ा था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: हैदर अली बनाम टीपू सुल्तान</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर भ्रमित हो जाते हैं कि किस शासक ने कौन सी संधि पर हस्ताक्षर किए थे।<br><b>सत्य:</b> हैदर अली प्रथम और द्वितीय युद्ध के शुरुआती दौर के मुख्य योद्धा थे; टीपू सुल्तान ने मंगलौर की संधि (1784) और उसके बाद की सभी संधियों पर हस्ताक्षर किए थे।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Diplomatic Gamble:</b> Tipu Sultan was the only Indian ruler who understood the importance of modern diplomacy; he sent embassies to France, Turkey, and Afghanistan to form an anti-British coalition, a move that deeply alarmed the East India Company.<br>• <b>The Tiger of Mysore:</b> Tipu's obsession with the tiger motif—seen on his throne, his soldiers' uniforms, and his famous mechanical toy 'Tipu's Tiger' (now in the V&A Museum, London)—was a calculated psychological tactic to project power and defiance against the British lion.",
+      "hi": "• <b>राजनयिक दांव:</b> टीपू सुल्तान एकमात्र भारतीय शासक थे जिन्होंने आधुनिक कूटनीति के महत्व को समझा; उन्होंने ब्रिटिश विरोधी गठबंधन बनाने के लिए फ्रांस, तुर्की और अफगानिस्तान में दूतावास भेजे, एक ऐसा कदम जिसने ईस्ट इंडिया कंपनी को गहराई से चिंतित कर दिया था।<br>• <b>मैसूर का शेर:</b> टीपू का बाघ के प्रतीक के प्रति जुनून—जो उनके सिंहासन, उनके सैनिकों की वर्दी और उनके प्रसिद्ध यांत्रिक खिलौने 'टीपूज़ टाइगर' (अब लंदन के वी एंड ए संग्रहालय में) पर देखा जा सकता है—ब्रिटिश शेर के खिलाफ शक्ति और अवज्ञा प्रदर्शित करने के लिए एक सोची-समझी मनोवैज्ञानिक रणनीति थी।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p53_6_3",
+    "subject": "History",
+    "topic": "Later Mughals & Regional States",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "With whom did the British sign the Treaty of Srirangapatnam?",
+      "hi": "अंग्रेजों ने श्रीरंगपट्टनम की संधि किसके साथ की थी?"
+    },
+    "options": {
+      "en": [
+        "Hyder Ali",
+        "Dupleix",
+        "Tipu Sultan",
+        "Nandraj"
+      ],
+      "hi": [
+        "हैदर अली",
+        "डूप्ले",
+        "टीपू सुल्तान",
+        "नंदराज"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Background & Conflict:</b> The Third Anglo-Mysore War (1790–1792) was triggered by Tipu Sultan's attack on the British-allied state of Travancore. Lord Cornwallis, leading the British forces, successfully besieged Srirangapatnam.<br>• <b>The Treaty (1792):</b> Facing military defeat and the loss of his capital, Tipu Sultan was forced to sign the Treaty of Srirangapatnam with Lord Cornwallis in March 1792.<br>• <b>Historical Outcome:</b> Tipu was compelled to cede half of his kingdom to the British and their allies (the Nizam and the Marathas) and pay a massive war indemnity of 3 crore rupees, while also surrendering two of his sons as hostages to ensure compliance.",
+      "hi": "• <b>पृष्ठभूमि और संघर्ष:</b> तृतीय आंग्ल-मैसूर युद्ध (1790–1792) टीपू सुल्तान द्वारा ब्रिटिश सहयोगी त्रावणकोर राज्य पर हमले के कारण शुरू हुआ था। लॉर्ड कॉर्नवालिस के नेतृत्व में ब्रिटिश सेना ने श्रीरंगपट्टनम की घेराबंदी की।<br>• <b>संधि (1792):</b> सैन्य हार और अपनी राजधानी के पतन के डर से, टीपू सुल्तान को मार्च 1792 में लॉर्ड कॉर्नवालिस के साथ श्रीरंगपट्टनम की संधि पर हस्ताक्षर करने के लिए मजबूर होना पड़ा।<br>• <b>ऐतिहासिक परिणाम:</b> टीपू को अपने राज्य का आधा हिस्सा अंग्रेजों और उनके सहयोगियों (निज़ाम और मराठों) को सौंपना पड़ा और 3 करोड़ रुपये का भारी युद्ध हर्जाना देना पड़ा। साथ ही, संधि का पालन सुनिश्चित करने के लिए उन्हें अपने दो बेटों को बंधक के रूप में अंग्रेजों को सौंपना पड़ा।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Hyder Ali):</b> Hyder Ali fought the First and Second Anglo-Mysore Wars but died in 1782, a decade before this treaty was signed.<br>• <b>Option B (Dupleix):</b> Joseph François Dupleix was a French Governor-General in India during the mid-18th century, long before the Third Anglo-Mysore War.<br>• <b>Option D (Nandraj):</b> Nandraj was the powerful Dalwai (Prime Minister) of Mysore during the early reign of Hyder Ali, not involved in the 1792 treaty.",
+      "hi": "• <b>विकल्प A (हैदर अली):</b> हैदर अली ने प्रथम और द्वितीय आंग्ल-मैसूर युद्ध लड़े थे, लेकिन 1782 में उनकी मृत्यु हो गई थी, जो इस संधि से एक दशक पहले की घटना है।<br>• <b>विकल्प B (डूप्ले):</b> जोसेफ फ्रांस्वा डूप्ले 18वीं सदी के मध्य में भारत में फ्रांसीसी गवर्नर-जनरल थे, जिनका तृतीय आंग्ल-मैसूर युद्ध से कोई संबंध नहीं है।<br>• <b>विकल्प D (नंदराज):</b> नंदराज हैदर अली के शासनकाल के शुरुआती दौर में मैसूर के शक्तिशाली दलवाई (प्रधानमंत्री) थे, जिनका 1792 की संधि से कोई लेना-देना नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> First Anglo-Mysore War (1767–69) → Second Anglo-Mysore War (1780–84) → Third Anglo-Mysore War (1790–92) → Fourth Anglo-Mysore War (1799).<br>• <b>Treaty Terms:</b> The 1792 treaty effectively crippled Tipu's power by stripping him of half his territory and forcing him to pay a massive indemnity, setting the stage for his eventual defeat in 1799.<br>• <b>Bihar Linkage:</b> While the Anglo-Mysore wars were fought in the South, the British used the wealth extracted from Bengal (post-Plassey 1757 and Buxar 1764) to finance these expensive campaigns against Mysore.<br><b>Confusion Killer:</b><br>• <b>Treaty of Madras (1769)</b> ended the First War (Hyder Ali won) vs <b>Treaty of Mangalore (1784)</b> ended the Second War (Status Quo) vs <b>Treaty of Srirangapatnam (1792)</b> ended the Third War (Tipu lost).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Treaty of Mangalore vs Srirangapatnam</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse the treaties of the Second and Third wars.<br><b>Reality:</b> The Treaty of Mangalore (1784) was signed by Tipu Sultan after Hyder Ali's death, whereas the Treaty of Srirangapatnam (1792) was the punitive treaty signed after the Third War.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> प्रथम आंग्ल-मैसूर युद्ध (1767–69) → द्वितीय आंग्ल-मैसूर युद्ध (1780–84) → तृतीय आंग्ल-मैसूर युद्ध (1790–92) → चतुर्थ आंग्ल-मैसूर युद्ध (1799)।<br>• <b>संधि की शर्तें:</b> 1792 की संधि ने टीपू की शक्ति को पंगु बना दिया, क्योंकि उन्हें अपने राज्य का आधा हिस्सा खोना पड़ा और भारी हर्जाना देना पड़ा, जिसने 1799 में उनकी अंतिम हार की नींव रखी।<br>• <b>बिहार लिंकेज:</b> यद्यपि आंग्ल-मैसूर युद्ध दक्षिण में लड़े गए थे, लेकिन अंग्रेजों ने मैसूर के खिलाफ इन महंगे अभियानों को वित्तपोषित करने के लिए बंगाल (प्लासी 1757 और बक्सर 1764 के बाद) से लूटे गए धन का उपयोग किया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मद्रास की संधि (1769)</b> प्रथम युद्ध को समाप्त किया (हैदर अली जीते) बनाम <b>मंगलौर की संधि (1784)</b> द्वितीय युद्ध को समाप्त किया (यथास्थिति) बनाम <b>श्रीरंगपट्टनम की संधि (1792)</b> तृतीय युद्ध को समाप्त किया (टीपू हारे)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मंगलौर की संधि बनाम श्रीरंगपट्टनम की संधि</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर दूसरे और तीसरे युद्ध की संधियों में भ्रमित हो जाते हैं।<br><b>सत्य:</b> मंगलौर की संधि (1784) हैदर अली की मृत्यु के बाद टीपू सुल्तान द्वारा हस्ताक्षरित की गई थी, जबकि श्रीरंगपट्टनम की संधि (1792) तीसरे युद्ध के बाद हस्ताक्षरित दंडात्मक संधि थी।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Hostage Princes:</b> As part of the 1792 treaty, Tipu Sultan had to send his two young sons, Abdul Khaliq and Muiz-ud-din, to the British camp as hostages. Lord Cornwallis treated them with great courtesy, which was widely publicized by the British to project a 'civilized' image of their colonial administration.<br>• <b>The 'Tiger of Mysore' Symbolism:</b> Tipu Sultan's obsession with the tiger motif (seen on his throne, weapons, and uniforms) was a deliberate psychological defiance against the British lion. Even his mechanical toy, 'Tipu's Tiger' (now in the V&A Museum, London), depicts a tiger mauling a British soldier, symbolizing his lifelong resistance against the East India Company.",
+      "hi": "• <b>बंधक राजकुमार:</b> 1792 की संधि के हिस्से के रूप में, टीपू सुल्तान को अपने दो युवा बेटों, अब्दुल खालिक और मुइज-उद-दीन को बंधक के रूप में ब्रिटिश शिविर में भेजना पड़ा। लॉर्ड कॉर्नवालिस ने उनके साथ बहुत शिष्टता का व्यवहार किया, जिसका अंग्रेजों ने अपने औपनिवेशिक प्रशासन की 'सभ्य' छवि पेश करने के लिए व्यापक प्रचार किया।<br>• <b>'मैसूर का शेर' प्रतीकवाद:</b> टीपू सुल्तान का बाघ के प्रति जुनून (जो उनके सिंहासन, हथियारों और वर्दी पर देखा जा सकता है) ब्रिटिश शेर के खिलाफ एक जानबूझकर किया गया मनोवैज्ञानिक विद्रोह था। यहाँ तक कि उनका यांत्रिक खिलौना, 'टीपू का बाघ' (जो अब लंदन के वी एंड ए संग्रहालय में है), एक बाघ को ब्रिटिश सैनिक पर हमला करते हुए दिखाता है, जो ईस्ट इंडिया कंपनी के खिलाफ उनके आजीवन प्रतिरोध का प्रतीक है।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p54_1_4",
+    "subject": "History",
+    "topic": "Later Mughals & Regional States",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Ranjit Singh received the famous Koh-i-Noor diamond from-",
+      "hi": "रणजीत सिंह ने सुप्रसिद्ध कोहिनूर हीरा प्राप्त किया था-"
+    },
+    "options": {
+      "en": [
+        "Shah Shuja",
+        "Zaman Shah",
+        "Dost Mohammad",
+        "Sher Ali"
+      ],
+      "hi": [
+        "शाहशुजा से",
+        "जमां शाह से",
+        "दोस्त मोहम्मद से",
+        "शेर अली से"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Refuge and Treaty Background (1809):</b> Shah Shuja, the deposed ruler of Afghanistan and grandson of Ahmad Shah Abdali, was driven out of his homeland amidst internal dynastic strife and sought military refuge in Punjab.<br>• <b>Negotiation and Transfer of the Diamond (1809):</b> When Shah Shuja approached Maharaja Ranjit Singh for military assistance to recover the Afghan throne, Ranjit Singh demanded the legendary Koh-i-Noor diamond as his price.<br>• <b>Historical Outcome:</b> In 1809, during their meeting in Lahore, Shah Shuja handed over the Koh-i-Noor to Maharaja Ranjit Singh, bringing the famous diamond into the possession of the Sikh Empire before it eventually passed to the British Crown in 1849.",
+      "hi": "• <b>शरण और संधि की पृष्ठभूमि (1809):</b> अफगानिस्तान के अपदस्थ शासक और अहमद शाह अब्दाली के पोते शाह शुजा को आंतरिक संघर्ष के कारण अपने देश से भागना पड़ा और उन्होंने पंजाब में शरण ली।<br>• <b>बातचीत और हीरे का हस्तांतरण (1809):</b> जब शाह शुजा ने अफगान सिंहासन को पुनः प्राप्त करने के लिए महाराजा रणजीत सिंह से सैन्य सहायता मांगी, तो रणजीत सिंह ने इसके मूल्य के रूप में प्रसिद्ध कोहिनूर हीरे की मांग की।<br>• <b>ऐतिहासिक परिणाम:</b> 1809 में लाहौर में हुई अपनी मुलाकात के दौरान शाह शुजा ने कोहिनूर हीरा महाराजा रणजीत सिंह को सौंप दिया, जिससे यह हीरा सिख साम्राज्य के अधिकार में आ गया और बाद में 1849 में ब्रिटिश राज के पास चला गया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Zaman Shah):</b> Zaman Shah was the brother and predecessor of Shah Shuja who had briefly threatened India in the late 18th century and gifted Peshawar to Ranjit Singh in 1798, but he did not give the Koh-i-Noor.<br>• <b>Option C (Dost Mohammad):</b> Dost Mohammad Khan was a prominent Afghan Amir of the Barakzai dynasty who fought the British during the First Anglo-Afghan War, long after Ranjit Singh had already secured the diamond.<br>• <b>Option D (Sher Ali):</b> Sher Ali Khan was an Afghan Amir during the late 19th century (Second Anglo-Afghan War era) and had no historical connection to the transfer of the Koh-i-Noor diamond to Ranjit Singh.",
+      "hi": "• <b>विकल्प B (जमां शाह):</b> जमां शाह, शाह शुजा का भाई और पूर्ववर्ती था जिसने 18वीं शताब्दी के अंत में भारत पर आक्रमण का खतरा पैदा किया था और 1798 में रणजीत सिंह को पेशावर की जागीर दी थी, लेकिन उसने कोहिनूर हीरा नहीं दिया था।<br>• <b>विकल्प C (दोस्त मोहम्मद):</b> दोस्त मोहम्मद खान Barakzai वंश का एक प्रमुख अफगान अमीर था जिसने प्रथम आंग्ल-अफगान युद्ध के दौरान अंग्रेजों से लड़ाई लड़ी थी, जब रणजीत सिंह पहले ही हीरा प्राप्त कर चुके थे।<br>• <b>विकल्प D (शेर Ali):</b> शेर अली खान 19वीं शताब्दी के उत्तरार्ध (द्वितीय आंग्ल-अफगान युद्ध काल) के दौरान एक अफगान अमीर थे जिनका रणजीत सिंह को कोहिनूर हीरा मिलने से कोई ऐतिहासिक संबंध नहीं था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Koh-i-Noor Ownership Chain:</b> Nadir Shah (1739) → Ahmad Shah Abdali (1747) → Shah Shuja (c. 1803) → Maharaja Ranjit Singh (1809) → Maharaja Duleep Singh → British Crown (1849).<br>• <b>Treaty of Lahore (1849):</b> Following the Second Anglo-Sikh War, the minor Maharaja Duleep Singh was forced to formally cede the sovereignty of Punjab and the Koh-i-Noor diamond to Queen Victoria under Article III of the Treaty of Lahore.<br>• <b>Origin of the Name:</b> Meaning 'Mountain of Light' in Persian, the diamond was originally mined in the Golconda region of South India (Kakatiya dynasty mines) before entering the Mughal and Persian treasuries.<br><b>Confusion Killer:</b><br>• <b>Shah Shuja vs Zaman Shah:</b> While both were Afghan rulers from the Durrani dynasty, Shah Shuja is specifically linked to the gifting of the Koh-i-Noor to Ranjit Singh in 1809 in exchange for help, whereas Zaman Shah interacted with Ranjit Singh earlier regarding territorial administration in Punjab.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Giver vs Seizer Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse Nadir Shah (who looted it from Delhi in 1739) with Shah Shuja (who handed it to Ranjit Singh in 1809).<br><b>Reality:</b> Nadir Shah looted the diamond from the Mughal treasury in Delhi, whereas Shah Shuja—decades later as a refugee—surrendered it to Ranjit Singh.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कोहिनूर स्वामित्व श्रृंखला:</b> नादिर शाह (1739) → अहमद शाह अब्दाली (1747) → शाह शुजा (लगभग 1803) → महाराजा रणजीत सिंह (1809) → महाराजा दलीप सिंह → ब्रिटिश क्राउन (1849)।<br>• <b>लाहौर की संधि (1849):</b> द्वितीय आंग्ल-सिख युद्ध के बाद, लाहौर की संधि के अनुच्छेद III के तहत अल्पवयस्क महाराजा दलीप सिंह को पंजाब की संप्रभुता और कोहिनूर हीरा महारानी विक्टोरिया को सौंपने के लिए मजबूर किया गया था।<br>• <b>नाम की उत्पत्ति:</b> फारसी में 'प्रकाश का पर्वत' अर्थ वाला यह हीरा मूल रूप से दक्षिण भारत के गोलकुंडा क्षेत्र (काकतीय राजवंश की खानों) से निकाला गया था, जो बाद में मुगल और फारसी खजाने में पहुंचा।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शाह शुजा बनाम जमां शाह:</b> हालांकि दोनों दुरानी राजवंश के अफगान शासक थे, लेकिन शाह शुजा विशेष रूप से 1809 में मदद के बदले रणजीत सिंह को कोहिनूर हीरा देने के लिए जाने जाते हैं, जबकि जमां शाह ने पंजाब में प्रादेशिक प्रशासन के संबंध में पहले संपर्क किया था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: हीरा लूटने वाले बनाम सौंपने वाले का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर नादिर शाह (जिन्होंने 1739 में इसे दिल्ली से लूटा था) और शाह शुजा (जिन्होंने 1809 में इसे रणजीत सिंह को सौंपा था) को लेकर भ्रमित होते हैं।<br><b>सत्य:</b> नादिर शाह ने इसे दिल्ली के मुगल खजाने से लूटा था, जबकि शाह शुजा ने दशकों बाद एक शरणार्थी के रूप में इसे रणजीत सिंह को सौंपा था।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Turban Exchange & Tax Holiday (1739):</b> Nadir Shah's Delhi haul was so vast that he exempted all of Persia from taxes for three years. Muhammad Shah hid the Koh-i-Noor inside his royal turban; tipped off by an insider, Nadir Shah proposed exchanging turbans as a sign of brotherhood at the farewell feast and walked away with the diamond.<br>• <b>Costlier Than the Taj Mahal:</b> Contemporary chroniclers record that the Peacock Throne cost roughly double the Taj Mahal. After Nadir Shah's assassination in 1747, the throne was dismantled during Persian turmoil and vanished, while the Koh-i-Noor moved across empires.",
+      "hi": "• <b>पगड़ी का आदान-प्रदान और कर अवकाश (1739):</b> नादिर शाह की दिल्ली की लूट इतनी विशाल थी कि उसने तीन साल के लिए पूरे फारस को करों से मुक्त कर दिया था। मोहम्मद शाह ने कोहिनूर को अपनी पगड़ी के अंदर छिपा लिया था; एक अंदरूनी सूत्र द्वारा सूचना मिलने पर, नादिर शाह ने विदाई भोज में भाईाचारे के प्रतीक के रूप में पगड़ी बदलने का प्रस्ताव रखा और हीरा अपने कब्जे में ले लिया।<br>• <b>ताजमहल से भी महंगा:</b> समकालीन इतिहासकार दर्ज करते हैं कि मयूर सिंहासन (Peacock Throne) की लागत ताजमहल से लगभग दोगुनी थी। 1747 में नादिर शाह की हत्या के बाद फारसी उथल-पुथल के दौरान सिंहासन को नष्ट कर दिया गया और वह गायब हो गया, जबकि कोहिनूर विभिन्न साम्राज्यों से होता हुआ आगे बढ़ा।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p74_3_1",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "47th BPSC / 40th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC / 40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which section of the population was mainly attracted by the religious and social reform movements of the nineteenth century?<br>(i) Intellectuals<br>(ii) Urban upper castes<br>(iii) Poor common masses<br>(iv) Liberal princes<br>Select your answer from the codes given below:",
+      "hi": "उन्नीसवीं शताब्दी के धर्म एवं समाज सुधार आंदोलनों ने जनसंख्या के किस वर्ग को मुख्यत: आकर्षित किया?<br>(i) बुद्धिजीवी<br>(ii) नगरीय उच्च जातियां<br>(iii) निर्धन सर्वसाधारण वर्ग<br>(iv) उदार रजवाड़े<br>अपने उत्तर का चयन निम्नांकित कूटों से करें—"
+    },
+    "options": {
+      "en": [
+        "Only (i)",
+        "(i) and (ii)",
+        "(i), (ii) and (iii)",
+        "(i), (ii) and (iv)"
+      ],
+      "hi": [
+        "केवल (i)",
+        "(i) एवं (ii)",
+        "(i), (ii) एवं (iii)",
+        "(i), (ii) एवं (iv)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Historical Cause & Urban Rise:</b> The spread of Western education, print culture, and colonial administrative jobs during the 19th century created a small but vocal English-educated class concentrated in port cities and urban centers such as Calcutta, Bombay, and Madras.<br>• <b>Main Social Base — (i), (ii) & (iv):</b> Organizations like the Brahmo Samaj, Prarthana Samaj, and early reform societies primarily drew <b>intellectuals</b> (lawyers, teachers, journalists), <b>urban upper castes</b> (who had earliest access to schooling and print), and a handful of <b>liberal princes</b> (such as Maharaja Sayajirao Gaekwad III of Baroda and Shahu Maharaj of Kolhapur) who patronized modern schooling and anti-caste reforms.<br>• <b>Historical Limitation & Turning Point:</b> The <b>poor common masses</b> remained largely outside this first wave because of widespread illiteracy, rural isolation, and debates conducted largely in English or high classical prose. Broader popular participation arrived only with later movements like the Satyashodhak Samaj, Arya Samaj, and 20th-century Gandhian mass politics.",
+      "hi": "• <b>ऐतिहासिक कारण एवं नगरीय वर्ग का उदय:</b> उन्नीसवीं सदी में पश्चिमी शिक्षा, मुद्रण संस्कृति और औपनिवेशिक प्रशासनिक नौकरियों के प्रसार ने कलकत्ता, बंबई और मद्रास जैसे नगरों में एक सीमित किंतु मुखर अंग्रेज़ी-शिक्षित वर्ग को जन्म दिया।<br>• <b>प्रमुख सामाजिक आधार — (i), (ii) एवं (iv):</b> ब्रह्म समाज, प्रार्थना समाज और प्रारंभिक सुधार आंदोलनों ने मुख्यतः <b>बुद्धिजीवियों</b> (वकील, शिक्षक, पत्रकार), <b>नगरीय उच्च जातियों</b> (जिन्हें शिक्षा व प्रेस तक सबसे पहले पहुँच मिली) तथा कुछ <b>उदार रजवाड़ों</b> (जैसे बड़ौदा के महाराजा सयाजीराव गायकवाड़ तृतीय और कोल्हापुर के शाहू महाराज) को आकर्षित किया, जिन्होंने आधुनिक शिक्षा व सुधारों को संरक्षण दिया।<br>• <b>ऐतिहासिक सीमा एवं मोड़:</b> व्यापक निरक्षरता, ग्रामीण अलगाव और अंग्रेज़ी या संस्कृतनिष्ठ भाषा में चलने वाली बहसों के कारण <b>निर्धन सर्वसाधारण वर्ग</b> इस प्रथम चरण से अधिकांशतः अछूता रहा। जन-सामान्य की बड़ी भागीदारी बाद में सत्यशोधक समाज, आर्य समाज और 20वीं सदी की गांधीवादी जन-राजनीति के साथ शुरू हुई।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Only (i)):</b> Too narrow because reform societies were not restricted solely to individual scholars; urban upper-caste families and liberal princely patrons actively sustained schools, journals, and reform campaigns.<br>• <b>Option B ((i) and (ii)):</b> Omits statement (iv) — progressive <b>liberal princes</b> (e.g., Sayajirao Gaekwad III of Baroda, Shahu Maharaj of Kolhapur) provided vital financial and legal patronage for social and educational reforms.<br>• <b>Option C ((i), (ii) and (iii)):</b> Incorrectly includes the <b>poor common masses</b>, who remained largely untouched by early 19th-century elite-led religious debates and issues centered mainly on upper-caste practices.",
+      "hi": "• <b>विकल्प A (केवल (i)):</b> यह विकल्प अधूरा है क्योंकि सुधार आंदोलन केवल मुट्ठी भर विद्वानों तक सीमित नहीं थे; नगरीय उच्च जातीय परिवारों और उदार रजवाड़ों ने भी संस्थाओं, पत्रिकाओं और अभियानों को सक्रिय समर्थन दिया था।<br>• <b>विकल्प B ((i) एवं (ii)):</b> इसमें कथन (iv) छूट जाता है — <b>उदार रजवाड़ों</b> (जैसे बड़ौदा के सयाजीराव गायकवाड़ तृतीय और कोल्हापुर के शाहू महाराज) ने समाज व शिक्षा सुधारों को महत्वपूर्ण वित्तीय एवं कानूनी संरक्षण प्रदान किया था।<br>• <b>विकल्प C ((i), (ii) एवं (iii)):</b> इसमें <b>निर्धन सर्वसाधारण वर्ग</b> को गलत रूप से शामिल किया गया है, जो मुख्यतः उच्च जातियों की प्रथाओं पर केंद्रित प्रारंभिक अभिजात्य सुधार बहसों से अधिकांशतः दूर रहा।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Social-Base Chronology Chain:</b> Elite Urban Phase (Atmiya Sabha 1815, Young Bengal 1826–31, Brahmo Samaj 1828, Prarthana Samaj 1867) → Wider Lower/Middle-Strata Phase (Satyashodhak Samaj 1873, Arya Samaj 1875, Ramakrishna Mission 1897) → Mass National Phase (Self-Respect Movement 1925, Gandhian Harijan Campaign 1930s).<br>• <b>Why Early Reforms Focused on Women & Caste:</b> Practices like Sati, child marriage, and strict bans on widow remarriage were most deeply entrenched among upper castes, shaping the immediate agenda of the urban educated reformers.<br><b>Confusion Killer:</b><br>• <b>Reformist Movements</b> (Brahmo Samaj, Prarthana Samaj, Aligarh Movement — appealed to Western rationalism and urban educated groups) vs <b>Revivalist Movements</b> (Arya Samaj, Deoband, Ramakrishna Mission — appealed to purified indigenous traditions, reaching small towns and broader communities) vs <b>Anti-Caste Movements</b> (Satyashodhak Samaj of Jyotirao Phule, 1873 — explicitly targeted rural and non-Brahmin masses).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Equating 'Social Reform' with 'Mass Movement'</b> [BPSC]<br><b>Myth:</b> Aspirants assume that because reformers fought social evils, poor peasants and labourers formed their core following.<br><b>Reality:</b> Historians emphasize the <b>narrow social base</b> of 19th-century reform movements—mainly intellectuals, urban upper castes, and liberal princes—while rural masses remained largely disconnected.<br><b>Trap 2: Uniform Practice of Sati & Widow Remarriage Bans</b> [BPSC / CDS]<br><b>Myth:</b> Students treat Sati and strict widow celibacy as equally prevalent across all castes in 19th-century India.<br><b>Reality:</b> Both practices were overwhelmingly concentrated among <b>upper-caste</b> households, which is why lower-caste poor communities saw less direct urgency in those early debates.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सामाजिक आधार कालक्रम श्रृंखला:</b> अभिजात्य नगरीय चरण (आत्मीय सभा 1815, यंग बंगाल 1826–31, ब्रह्म समाज 1828, प्रार्थना समाज 1867) → व्यापक मध्य/निम्न वर्ग चरण (सत्यशोधक समाज 1873, आर्य समाज 1875, रामकृष्ण मिशन 1897) → जन-व्यापक चरण (आत्मसम्मान आंदोलन 1925, गांधीवादी हरिजन अभियान 1930 का दशक)।<br>• <b>महिला एवं जाति सुधारों पर केंद्रित होने का कारण:</b> सती प्रथा, बाल विवाह और विधवा पुनर्विवाह पर कठोर प्रतिबंध मुख्यतः उच्च जातियों में सर्वाधिक प्रचलित थे, इसलिए प्रारंभिक नगरीय सुधारकों का एजेंडा भी उन्हीं विषयों के इर्द-गिर्द रहा।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सुधारवादी आंदोलन</b> (ब्रह्म समाज, प्रार्थना समाज, अलीगढ़ आंदोलन — पश्चिमी तर्कवाद और नगरीय शिक्षित वर्ग से जुड़े) बनाम <b>पुनरुत्थानवादी आंदोलन</b> (आर्य समाज, देवबंद, रामकृष्ण मिशन — प्राचीन मूल परंपराओं के शुद्ध रूप से जुड़कर छोटे नगरों तक पहुँचे) बनाम <b>जाति-विरोधी आंदोलन</b> (ज्योतिराव फुले का सत्यशोधक समाज, 1873 — सीधे ग्रामीण व गैर-ब्राह्मण जनसामान्य पर केंद्रित)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'समाज सुधार' को स्वतः 'जन आंदोलन' मान लेना</b> [BPSC]<br><b>भ्रम:</b> अभ्यर्थी सोचते हैं कि सामाजिक कुरीतियों के विरुद्ध होने के कारण गरीब किसान और मजदूर इन आंदोलनों के मुख्य आधार रहे होंगे।<br><b>सत्य:</b> इतिहासकार 19वीं सदी के सुधार आंदोलनों के <b>सीमित सामाजिक आधार</b> को रेखांकित करते हैं—मुख्यतः बुद्धिजीवी, नगरीय उच्च जातियाँ और उदार रजवाड़े—जबकि ग्रामीण जनसामान्य अधिकांशतः इससे दूर रहा।<br><b>ट्रैप 2: सती एवं विधवा पुनर्विवाह निषेध की सार्वभौमिकता</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सती प्रथा और विधवा विवाह निषेध को सभी जातियों में समान रूप से प्रचलित मान लेते हैं।<br><b>सत्य:</b> ये दोनों प्रथाएँ मुख्यतः <b>उच्च जातीय</b> परिवारों में केंद्रित थीं, इसलिए प्रारंभिक सुधार बहसों में निर्धन निचले वर्गों की सीधी भागीदारी कम थी।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Petition Numbers Reveal the Social Divide (1856):</b> During the debate over the Hindu Widows' Remarriage Act of 1856, Ishwar Chandra Vidyasagar's reform petition gathered roughly 987 signatures, whereas orthodox opponents led by Radhakanta Deb collected over 36,000 signatures—showing how strongly conservative sentiment outnumbered the small circle of early urban reformers.<br>• <b>A Liberal Prince Who Sponsored Dr. B. R. Ambedkar:</b> Maharaja Sayajirao Gaekwad III of Baroda introduced free and compulsory primary education in Amreli division as early as 1893 (extending it state-wide in 1906) and later granted the overseas scholarship that allowed young Dr. B. R. Ambedkar to study at Columbia University in 1913.<br>• <b>Practice Beyond Preaching:</b> Following the passage of the 1856 Act, Vidyasagar personally financed the first legal widow remarriage on 7 December 1856 (between Srishchandra Vidyaratna and Kalimati Devi) and later married his own son, Narayan Chandra, to a widow in 1870.",
+      "hi": "• <b>हस्ताक्षर अभियानों में दिखता सामाजिक अंतर (1856):</b> हिंदू विधवा पुनर्विवाह अधिनियम, 1856 की बहस के दौरान ईश्वरचंद्र विद्यासागर के सुधार समर्थक प्रार्थना-पत्र पर लगभग 987 हस्ताक्षर हुए थे, जबकि राधाकांत देव के नेतृत्व वाले रूढ़िवादी विरोध-पत्र पर 36,000 से अधिक हस्ताक्षर एकत्र किए गए—जो प्रारंभिक नगरीय सुधारकों के सीमित दायरे को स्पष्ट दर्शाता है।<br>• <b>डॉ. भीमराव आंबेडकर को छात्रवृत्ति देने वाले उदार शासक:</b> बड़ौदा के महाराजा सयाजीराव गायकवाड़ तृतीय ने 1893 में ही अमरेली प्रांत में निःशुल्क एवं अनिवार्य प्राथमिक शिक्षा शुरू की (1906 में पूरे राज्य में लागू) और आगे चलकर 1913 में डॉ. भीमराव आंबेडकर को कोलंबिया विश्वविद्यालय में उच्च अध्ययन हेतु छात्रवृत्ति प्रदान की।<br>• <b>उपदेश से आगे व्यक्तिगत उदाहरण:</b> 1856 का अधिनियम पारित होने के बाद विद्यासागर ने 7 दिसंबर 1856 को पहले कानूनी विधवा पुनर्विवाह (श्रीशचंद्र विद्यारत्न और कालीमती देवी) का पूरा खर्च स्वयं उठाया और 1870 में अपने ही पुत्र नारायण चंद्र का विवाह एक विधवा से कराया।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p78_3_28",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was Saradamani?",
+      "hi": "शारदामणि कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Wife of Raja Rammohan Roy",
+        "Wife of Ramakrishna Paramahansa",
+        "Mother of Vivekananda",
+        "Daughter of Keshab Chandra Sen"
+      ],
+      "hi": [
+        "राजा राममोहन राय की पत्नी",
+        "रामकृष्ण परमहंस की पत्नी",
+        "विवेकानंद की मां",
+        "केशवचंद्र सेन की पुत्री"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Background & Marriage (1859):</b> Saradamani Mukhopadhyay, later revered as Sarada Devi, was born in Jayrambati. In 1859, she was married to Gadadhar Chattopadhyay (Ramakrishna Paramahansa) in a traditional child marriage, a common social practice of that era.<br>• <b>Spiritual Partnership:</b> Despite the marriage, the relationship remained strictly spiritual. Ramakrishna viewed her as the embodiment of the Divine Mother (Shakti), and she eventually became his primary disciple and spiritual successor.<br>• <b>Historical Outcome:</b> Following Ramakrishna's passing in 1886, Sarada Devi played a pivotal role in guiding the nascent Ramakrishna Order, providing the moral and spiritual foundation for the movement that Swami Vivekananda later expanded globally.",
+      "hi": "• <b>पृष्ठभूमि और विवाह (1859):</b> जयरामबाटी में जन्मीं शारदामणि मुखोपाध्याय, जिन्हें बाद में शारदा देवी के रूप में पूजा गया, का विवाह 1859 में गदाधर चट्टोपाध्याय (रामकृष्ण परमहंस) से हुआ। यह उस समय की प्रचलित बाल विवाह प्रथा के अनुरूप था।<br>• <b>आध्यात्मिक साझेदारी:</b> विवाह के बावजूद, उनका संबंध पूरी तरह से आध्यात्मिक रहा। रामकृष्ण ने उन्हें 'दिव्य मातृशक्ति' का स्वरूप माना और वे अंततः उनकी प्रमुख शिष्या और आध्यात्मिक उत्तराधिकारी बनीं।<br>• <b>ऐतिहासिक परिणाम:</b> 1886 में रामकृष्ण परमहंस के महाप्रयाण के बाद, शारदा देवी ने रामकृष्ण मठ और मिशन के शुरुआती दौर में मार्गदर्शक की भूमिका निभाई और उस आंदोलन को नैतिक आधार प्रदान किया जिसे बाद में स्वामी विवेकानंद ने वैश्विक स्तर पर विस्तारित किया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Wife of Raja Rammohan Roy):</b> Raja Rammohan Roy's wife was Uma Devi. He is primarily associated with the Brahmo Samaj and the abolition of Sati, not the 19th-century Bhakti revival.<br>• <b>Option C (Mother of Vivekananda):</b> Swami Vivekananda's mother was Bhuvaneshwari Devi, a devout woman who played a significant role in shaping his early character.<br>• <b>Option D (Daughter of Keshab Chandra Sen):</b> Keshab Chandra Sen, a prominent Brahmo Samaj leader, is historically noted for the controversial marriage of his daughter, Suniti Devi, to the Maharaja of Cooch Behar, which led to a split in the Brahmo movement.",
+      "hi": "• <b>विकल्प A (राजा राममोहन राय की पत्नी):</b> राजा राममोहन राय की पत्नी उमा देवी थीं। वे मुख्य रूप से ब्रह्म समाज और सती प्रथा के उन्मूलन के लिए जाने जाते हैं, न कि 19वीं सदी के भक्ति पुनर्जागरण के लिए।<br>• <b>विकल्प C (विवेकानंद की मां):</b> स्वामी विवेकानंद की मां भुवनेश्वरी देवी थीं, जो एक अत्यंत धार्मिक महिला थीं और उन्होंने विवेकानंद के प्रारंभिक चरित्र निर्माण में महत्वपूर्ण भूमिका निभाई थी।<br>• <b>विकल्प D (केशवचंद्र सेन की पुत्री):</b> ब्रह्म समाज के प्रमुख नेता केशवचंद्र सेन अपनी पुत्री सुनीति देवी का कूचबिहार के महाराजा के साथ विवाह करने के लिए चर्चा में रहे, जिसके कारण ब्रह्म समाज में विभाजन हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Birth of Sarada Devi (1853) → Marriage to Ramakrishna (1859) → Ramakrishna's Passing (1886) → Sarada Devi's Leadership (1886–1920).<br>• <b>BPSC/Bihar Linkage:</b> The Ramakrishna Mission established several centers in Bihar (e.g., Patna, Ranchi) that continue to focus on education and rural development, reflecting the mission's core philosophy of 'Service to Man is Service to God'.<br><b>Confusion Killer:</b><br>• <b>Sarada Devi (Saradamani)</b> vs <b>Bhuvaneshwari Devi</b>: Sarada Devi was the spiritual consort of Ramakrishna Paramahansa, whereas Bhuvaneshwari Devi was the biological mother of Swami Vivekananda.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Brahmo' vs 'Ramakrishna' Association</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse the wives/daughters of Brahmo Samaj leaders (like Keshab Chandra Sen) with the figures of the Ramakrishna movement.<br><b>Reality:</b> Sarada Devi is exclusively linked to the Ramakrishna movement, while the Brahmo Samaj figures are distinct and historically separate in their social reform agendas.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> शारदा देवी का जन्म (1853) → रामकृष्ण से विवाह (1859) → रामकृष्ण का महाप्रयाण (1886) → शारदा देवी का नेतृत्व (1886–1920)।<br>• <b>BPSC/बिहार संबंध:</b> रामकृष्ण मिशन ने बिहार (जैसे पटना, रांची) में कई केंद्र स्थापित किए हैं जो शिक्षा और ग्रामीण विकास पर केंद्रित हैं, जो 'नर सेवा ही नारायण सेवा' के मूल दर्शन को दर्शाते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शारदा देवी (शारदामणि)</b> बनाम <b>भुवनेश्वरी देवी</b>: शारदा देवी रामकृष्ण परमहंस की आध्यात्मिक पत्नी थीं, जबकि भुवनेश्वरी देवी स्वामी विवेकानंद की जैविक मां थीं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'ब्रह्म' बनाम 'रामकृष्ण' जुड़ाव</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर ब्रह्म समाज के नेताओं (जैसे केशवचंद्र सेन) के परिवार के सदस्यों को रामकृष्ण आंदोलन की हस्तियों के साथ मिला देते हैं।<br><b>सत्य:</b> शारदा देवी विशेष रूप से रामकृष्ण आंदोलन से जुड़ी हैं, जबकि ब्रह्म समाज के नेता और उनके परिवार के सदस्य सामाजिक सुधार के अपने अलग एजेंडे के लिए जाने जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The 'Holy Mother' Title:</b> Ramakrishna Paramahansa addressed Sarada Devi as 'Mother' (Ma) throughout their lives, a practice that led her followers to revere her as the 'Holy Mother' (Sri Sri Ma), symbolizing the universal motherhood of the Divine.<br>• <b>The Jayrambati Connection:</b> Sarada Devi spent much of her later life in her native village of Jayrambati, which transformed into a major pilgrimage site. Despite her lack of formal education, she was known for her immense practical wisdom and ability to provide spiritual solace to thousands of devotees from all castes and backgrounds.",
+      "hi": "• <b>'पवित्र माँ' की उपाधि:</b> रामकृष्ण परमहंस ने जीवन भर शारदा देवी को 'माँ' कहकर संबोधित किया, जिसके कारण उनके अनुयायी उन्हें 'पवित्र माँ' (श्री श्री माँ) के रूप में पूजने लगे, जो ईश्वरीय मातृत्व का प्रतीक है।<br>• <b>जयरामबाटी का महत्व:</b> शारदा देवी ने अपने जीवन का अधिकांश उत्तरार्ध अपने पैतृक गाँव जयरामबाटी में बिताया, जो बाद में एक प्रमुख तीर्थ स्थल बन गया। औपचारिक शिक्षा के अभाव के बावजूद, वे अपनी व्यावहारिक बुद्धिमत्ता और सभी जातियों व पृष्ठभूमि के हजारों भक्तों को आध्यात्मिक सांत्वना देने की क्षमता के लिए जानी जाती थीं।"
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p102_3_6",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Peasant leader Motilal Tejawat is related to-",
+      "hi": "किसान नेता मोतीलाल तेजावत संबंधित हैं-"
+    },
+    "options": {
+      "en": [
+        "Bijolia Movement",
+        "Bhil Tribal Movement of Mewar",
+        "Peasant Movement of Marwar",
+        "Peasant Movement of U.P.",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बिजौलिया आंदोलन से",
+        "मेवाड़ के भील आदिवासी आंदोलन से",
+        "मारवाड़ के किसान आंदोलन से",
+        "यू.पी. के किसान आंदोलन से",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Background and Cause:</b> In the early 20th century, the Bhil tribals of the Mewar princely state (modern-day Rajasthan) faced severe oppression due to high agrarian taxes, forced unpaid labor (begar), and arbitrary forest restrictions imposed by local feudal chiefs and the British administration.<br>• <b>Main Event (1921–1922):</b> Motilal Tejawat, a prominent social reformer and leader from Udaipur often called 'Bavji' (Father) by the tribals, organized and led the Bhil peasant movement. He united the marginalized Adivasis through the <b>Eki Movement</b> (Unity Movement) launched around 1921, establishing the 'Mewar Bhil Kisan Andolan' to protest against excessive taxes and landlord exploitation.<br>• <b>Historical Outcome and Turning Point:</b> The movement gained massive momentum, culminating in tragic atrocities such as the <b>Pal Dadhavao firing (1922)</b> where British forces and princely troops massacred hundreds of unarmed Bhils. Despite severe state repression, Tejawat's leadership permanently awakened tribal consciousness, laying the foundation for organized peasant and Adivasi rights in Western India.",
+      "hi": "• <b>पृष्ठभूमि और कारण:</b> 20वीं सदी की शुरुआत में, मेवाड़ रियासत (वर्तमान राजस्थान) के भील आदिवासियों को अत्यधिक कृषि कर, जबरन बेगार (बिना वेतन काम) और स्थानीय जागीरदारों तथा ब्रिटिश प्रशासन द्वारा लगाए गए मनमाने वन प्रतिबंधों के कारण भारी उत्पीड़न का सामना करना पड़ा था।<br>• <b>मुख्य घटना (1921–1922):</b> उदयपुर के एक प्रमुख समाज सुधारक और नेता मोतीलाल तेजावत, जिन्हें आदिवासी प्यार से 'बावजी' कहते थे, ने भील आदिवासी आंदोलन का संगठन और नेतृत्व किया। उन्होंने 1921 के आसपास <b>एक आंदोलन</b> (एकी आंदोलन) शुरू कर हाशिए के आदिवासियों को एकजुट किया और अत्यधिक करों तथा जमींदारी शोषण के विरोध में 'मेवाड़ भील किसान आंदोलन' की स्थापना की।<br>• <b>ऐतिहासिक परिणाम और मोड़:</b> इस आंदोलन ने भारी गति पकड़ ली, जो <b>पाल दाधावाव गोलीकांड (1922)</b> जैसी त्रासदियों में परिणत हुआ, जहाँ ब्रिटिश सेना और रियासती बलों ने सैकड़ों निहत्थे भीलों का नरसंहार किया। भीषण राजकीय दमन के बावजूद, तेजावत के नेतृत्व ने आदिवासी चेतना को स्थायी रूप से जागृत किया, जिससे पश्चिमी भारत में संगठित किसान और आदिवासी अधिकारों की नींव पड़ी।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Bijolia Movement):</b> The Bijolia peasant movement was led by figures like Sitaram Das, Vijay Singh Pathik, and Manikya Lal Verma in Mewar, focusing primarily on upper-caste landholding peasants rather than the Bhil tribals.<br>• <b>Option C (Peasant Movement of Marwar):</b> Marwar peasant agitations were centered around Jodhpur state under leaders like Jai Narayan Vyas, addressing distinct jagirdari taxes separate from the Mewar Bhil movements.<br>• <b>Option D (Peasant Movement of U.P.):</b> Uttar Pradesh peasant movements (such as the Awadh Kisan Sabha) were spearheaded by figures like Baba Ramchandra and Jawaharlal Nehru, operating in a completely different geographic and demographic zone.<br>• <b>Option E (None of the above / More than one of the above):</b> Incorrect because Option B accurately identifies the correct tribal leader and movement, making the single-choice format valid.",
+      "hi": "• <b>विकल्प A (बिजौलिया आंदोलन):</b> बिजौलिया किसान आंदोलन का नेतृत्व मेवाड़ में सीताराम दास, विजय सिंह पथिक और माणिक्य लाल वर्मा जैसे नेताओं ने किया था, जो भील आदिवासियों के बजाय मुख्य रूप से सवर्ण भूमिधारक किसानों पर केंद्रित था।<br>• <b>विकल्प C (मारवाड़ का किसान आंदोलन):</b> मारवाड़ के किसान आंदोलन जय नारायण व्यास जैसे नेताओं के नेतृत्व में जोधपुर रियासत के इर्द-गिर्द केंद्रित थे, जो मेवाड़ के भील आंदोलनों से अलग जागीरदारी करों से संबंधित थे।<br>• <b>विकल्प D (यू.पी. का किसान आंदोलन):</b> उत्तर प्रदेश के किसान आंदोलन (जैसे अवध किसान सभा) का नेतृत्व बाबा रामचंद्र और जवाहरलाल नेहरू जैसे दिग्गजों ने किया था, जो एक पूरी तरह से अलग भौगोलिक और जनसांख्यिकीय क्षेत्र में सक्रिय थे।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि विकल्प B सही आदिवासी नेता और आंदोलन की सटीक पहचान करता है, जिससे एकल-विकल्प प्रारूप वैध हो जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain & Eki Movement:</b> 1921 (Launch of Eki Movement at Kumbhalgarh) → 1922 (Pal Dadhavao firing incident) → 1929 (Surrender of Motilal Tejawat following sustained manhunts).<br>• <b>Vanvasi Sangh:</b> Motilal Tejawat founded organizations like the Vanvasi Sangh to institutionalize Adivasi welfare, prohibition of liquor, and refusal of forced begar in southern Rajasthan.<br>• <b>Bhil Seva Mandal Connection:</b> While Tejawat spearheaded Mewar Bhil activism, social reformers like Amritlal Thakkar (Thakkar Bapa) subsequently institutionalized Bhil upliftment across Gujarat and Rajasthan through bodies like the Bhil Seva Mandal.<br><b>Confusion Killer:</b><br>• <b>Motilal Tejawat</b> (Bhil Tribal Movement of Mewar, 1921 Eki Movement, Adivasi rights) vs <b>Vijay Singh Pathik</b> (Bijolia Peasant Movement, 1916 No-Tax campaign, caste-peasant ryots) vs <b>Baba Ramchandra</b> (Awadh Kisan Sabha, 1920 U.P. tenant farmers, rent grievances).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Eki Movement with Bijolia</b> [BPSC / UPSC / Rajasthan PCS]<br><b>Myth:</b> Aspirants frequently attribute all peasant and tribal upheavals in Mewar to Vijay Singh Pathik and the Bijolia agitation.<br><b>Reality:</b> Vijay Singh Pathik led the <i>Bijolia</i> caste-peasant movement against land revenue, whereas Motilal Tejawat led the <i>Eki</i> movement specifically addressing Bhil tribal grievances, forest rights, and begar.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला और एकी आंदोलन:</b> 1921 (कुंभलगढ़ में एकी आंदोलन की शुरुआत) → 1922 (पाल दाधावाव गोलीकांड की घटना) → 1929 (निरंतर तलाश के बाद मोतीलाल तेजावत का आत्मसमर्पण)।<br>• <b>वनवासी संघ:</b> मोतीलाल तेजावत ने दक्षिणी राजस्थान में आदिवासी कल्याण, मद्य निषेध और जबरन बेगार के बहिष्कार को संस्थागत बनाने के लिए वनवासी संघ जैसे संगठनों की स्थापना की।<br>• <b>भील सेवा मंडल संबंध:</b> जहाँ तेजावत ने मेवाड़ भील सक्रियता का नेतृत्व किया, वहीं अमृतलाल ठक्कर (ठक्कर बापा) जैसे समाज सुधारकों ने बाद में भील सेवा मंडल जैसी संस्थाओं के माध्यम से गुजरात और राजस्थान में भील उत्थान को संस्थागत रूप दिया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मोतीलाल तेजावत</b> (मेवाड़ का भील आदिवासी आंदोलन, 1921 का एकी आंदोलन, आदिवासी अधिकार) बनाम <b>विजय सिंह पथिक</b> (बिजौलिया किसान आंदोलन, 1916 का कर-बहिष्कार अभियान, सवर्ण/जातिगत किसान) बनाम <b>बाबा रामचंद्र</b> (अवध किसान सभा, 1920 का यू.पी. का काश्तकार आंदोलन, किराया संबंधी शिकायतें)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: एकी आंदोलन को बिजौलिया से मिला देना</b> [BPSC / UPSC / राजस्थान PCS]<br><b>भ्रम:</b> छात्र अक्सर मेवाड़ के सभी किसान और आदिवासी आंदोलनों का श्रेय विजय सिंह पथिक और बिजौलिया आंदोलन को दे देते हैं।<br><b>सत्य:</b> विजय सिंह पथिक ने भू-राजस्व के खिलाफ <i>बिजौलिया</i> जाति-किसान आंदोलन का नेतृत्व किया, जबकि मोतीलाल तेजावत ने विशेष रूप से भील आदिवासी शिकायतों, वन अधिकारों और बेगार के समाधान के लिए <i>एकी</i> आंदोलन का नेतृत्व किया।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Title 'Bavji':</b> Motilal Tejawat was a Jain bania by birth who gave up his petty trade to live among the impoverished Bhils of the Mewar-Banswara border, earning the affectionate title 'Bavji' (Respected Father) for his relentless crusade against feudal oppression.<br>• <b>The Pal Dadhavao Tragedy (1922):</b> On March 7, 1922, during a peaceful gathering of over 1,000 Bhils at Pal village to protest taxes, Major H.G. Sutton of the Mewar Bhil Corps opened machine-gun fire, resulting in a forgotten Adivasi massacre that claimed hundreds of lives.",
+      "hi": "• <b>'बावजी' की उपाधि:</b> मोतीलाल तेजावत जन्म से एक जैन व्यवसायी थे जिन्होंने सामंती उत्पीड़न के खिलाफ अपने अथक अभियान के लिए मेवाड़-बांसवाड़ा सीमा के गरीब भीलों के बीच रहने के लिए अपना छोटा व्यापार छोड़ दिया और 'बावजी' (आदरणीय पिता) की स्नेहपूर्ण उपाधि प्राप्त की।<br>• <b>पाल दाधावाव त्रासदी (1922):</b> 7 मार्च 1922 को, करों के विरोध में पाल गाँव में 1,000 से अधिक भीलों की एक शांतिपूर्ण सभा के दौरान, मेवाड़ भील कॉर्प्स के मेजर एच.जी. सटन ने मशीनगन से गोलियां चलवा दीं, जिसके परिणामस्वरूप एक भूला हुआ आदिवासी नरसंहार हुआ जिसमें सैकड़ों जानें गईं।"
     },
     "subSubject": "Medieval"
   }

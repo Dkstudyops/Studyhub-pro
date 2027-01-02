@@ -1,9 +1,1332 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
+    "id": "gc_history_p59_1_1",
+    "subject": "History",
+    "topic": "British Economic & Land Revenue Policies",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What was the impact of railways on Indian industries during the colonial period?",
+      "hi": "औपनिवेशिक काल के दौरान रेलवे का भारतीय उद्योगों पर क्या प्रभाव पड़ा?"
+    },
+    "options": {
+      "en": [
+        "Hindered industrial development by promoting imports",
+        "Encouraged entrepreneurship in remote areas",
+        "Promoted industrial development by providing cheap transport",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आयात को बढ़ावा देकर औद्योगिक विकास में बाधा डाली",
+        "दूरदराज के क्षेत्रों में उद्यमिता को प्रोत्साहित किया गया",
+        "सस्ता परिवहन प्रदान करके औद्योगिक विकास को बढ़ावा दिया",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Colonial Railway Strategy:</b> The introduction of the railway network in British India—initiated formally under Lord Dalhousie in 1853—was primarily engineered to serve British imperial and economic interests rather than native industrialization.<br>• <b>One-Way Free Trade & Deindustrialization:</b> Railways connected India's interior raw material producing regions directly to the export ports (such as Bombay, Calcutta, and Madras). This facilitated the unhindered inflow of cheap, machine-made British manufactured goods into domestic markets while draining essential raw materials (cotton, jute, and food grains) out of the country.<br>• <b>Discriminatory Freight Policy:</b> The freight rate policy adopted by British railway companies was heavily skewed against internal manufacturing. Raw materials were transported to ports at heavily discounted rates, while finished indigenous goods carried within the country faced exorbitant shipping costs, effectively destroying traditional Indian cottage industries and handicrafts.",
+      "hi": "• <b>औपनिवेशिक रेलवे रणनीति:</b> ब्रिटिश भारत में रेलवे नेटवर्क की शुरुआत—जिसे लॉर्ड डलहौजी के अधीन 1853 में औपचारिक रूप से आगे बढ़ाया गया—मुख्य रूप से देशी औद्योगीकरण के बजाय ब्रिटिश साम्राज्य और आर्थिक हितों की सेवा के लिए की गई थी।<br>• <b>एकतरफा मुक्त व्यापार और विऔद्योगीकरण:</b> रेलवे ने भारत के आंतरिक कच्चे माल उत्पादक क्षेत्रों को सीधे निर्यात बंदरगाहों (जैसे बॉम्बे, कलकत्ता और मद्रास) से जोड़ दिया। इससे घरेलू बाजारों में सस्ते, मशीन-निर्मित ब्रिटिश निर्मित सामानों का अबाध प्रवाह सुगम हुआ, जबकि देश से आवश्यक कच्चे माल (कपास, जूट और खाद्यान्न) बाहर निकाले गए।<br>• <b>भेदभावपूर्ण मालभाड़ा नीति:</b> ब्रिटिश रेलवे कंपनियों द्वारा अपनाई गई मालभाड़ा नीति घरेलू विनिर्माण के खिलाफ भारी रूप से पक्षपाती थी। कच्चे माल को भारी छूट वाली दरों पर बंदरगाहों तक पहुँचाया जाता था, जबकि देश के भीतर ले जाए जाने वाले तैयार स्वदेशी सामानों पर अत्यधिक शिपिंग शुल्क लगता था, जिससे पारंपरिक भारतीय कुटीर उद्योगों और हस्तशिल्प का प्रभावी ढंग से विनाश हुआ।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Encouraged entrepreneurship in remote areas):</b> Colonial railways bypassed regional industrial integration; instead of boosting remote local entrepreneurship, they integrated interior markets merely as captive consumers for Manchester goods and suppliers of cheap agrarian raw materials.<br>• <b>Option C (Promoted industrial development by providing cheap transport):</b> While transport was cheap for British imperial trade and troop movement, discriminatory freight structures penalized domestic producers, causing systematic deindustrialization rather than growth.<br>• <b>Option D (More than one of the above):</b> Incorrect because only Option A correctly identifies the negative colonial impact on Indian industries, making options B and C factually invalid.<br>• <b>Option E (None of the above):</b> Incorrect because Option A accurately represents the established historical consensus regarding colonial railway economics.",
+      "hi": "• <b>विकल्प B (दूरदराज के क्षेत्रों में उद्यमिता को प्रोत्साहित किया गया):</b> औपनिवेशिक रेलवे ने क्षेत्रीय औद्योगिक एकीकरण की उपेक्षा की; दूरदराज के स्थानीय उद्यम को बढ़ावा देने के बजाय, उन्होंने आंतरिक बाजारों को केवल मैनचेस्टर के सामानों के लिए कैदियों के रूप में और सस्ते कृषि कच्चे माल के आपूर्तिकर्ताओं के रूप में एकीकृत किया।<br>• <b>विकल्प C (सस्ता परिवहन प्रदान करके औद्योगिक विकास को बढ़ावा दिया):</b> हालांकि ब्रिटिश शाही व्यापार और सेना की आवाजाही के लिए परिवहन सस्ता था, लेकिन भेदभावपूर्ण मालभाड़ा संरचनाओं ने घरेलू उत्पादकों को दंडित किया, जिससे विकास के बजाय व्यवस्थित विऔद्योगीकरण हुआ।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि केवल विकल्प A भारतीय उद्योगों पर नकारात्मक औपनिवेशिक प्रभाव की सही पहचान करता है, जिससे विकल्प B और C तथ्यात्मक रूप से अमान्य हो जाते हैं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि विकल्प A औपनिवेशिक रेलवे अर्थशास्त्र के संबंध में स्थापित ऐतिहासिक सर्वसम्मति का सटीक प्रतिनिधित्व करता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Strategic Imperial Motive:</b> British capital invested in Indian railways was guaranteed a minimum return (often 5%) from Indian revenues, shifting financial risk to Indian taxpayers while profits flowed to British shareholders.<br>• <b>Classic Deindustrialization:</b> The synergy of steamships and railways dismantled India's self-sufficient village economy, converting a premier global exporter of finished textiles into a net exporter of raw produce.<br><b>Confusion Killer:</b><br>• <b>Colonial Railway Economic Impact</b> (promoted British imports, drained raw materials, caused deindustrialization) vs <b>Post-Independence Railway Economic Impact</b> (integrated domestic markets, moved heavy industrial coal/iron ore, and supported nation-building PSU heavy industries).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Modernization vs Exploitation Fallacy</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants assume that because railways represented high-tech modernization infrastructure, their primary socioeconomic outcome in colonial India must have been progressive and industrializing.<br><b>Reality:</b> Historians (such as Dadabhai Naoroji and R.C. Dutt) established that colonial infrastructure operated as a 'free gift' to foreign capital, designed explicitly to suck wealth out of the colony and suppress domestic manufacturing.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>रणनीतिक शाही उद्देश्य:</b> भारतीय रेलवे में निवेश की गई ब्रिटिश पूंजी को भारतीय राजस्व से न्यूनतम रिटर्न (अक्सर 5%) की गारंटी दी गई थी, जिससे वित्तीय जोखिम भारतीय करदाताओं पर स्थानांतरित हो गया जबकि मुनाफा ब्रिटिश शेयरधारकों के पास गया।<br>• <b>शास्त्रीय विऔद्योगीकरण:</b> स्टीमशिप और रेलवे के तालमेल ने भारत की आत्मनिर्भर ग्रामीण अर्थव्यवस्था को नष्ट कर दिया, जिससे तैयार कपड़ों के एक प्रमुख वैश्विक निर्यातक को कच्चे माल के शुद्ध निर्यातक में बदल दिया गया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>औपनिवेशिक रेलवे का आर्थिक प्रभाव</b> (ब्रिटिश आयात को बढ़ावा दिया, कच्चे माल की निकासी की, विऔद्योगीकरण का कारण बना) बनाम <b>स्वतंत्रता के बाद का रेलवे का आर्थिक प्रभाव</b> (घरेलू बाजारों को एकीकृत किया, भारी औद्योगिक कोयला/लोह अयस्क को स्थानांतरित किया, और राष्ट्र-निर्माण भारी उद्योगों का समर्थन किया)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: आधुनिकीकरण बनाम शोषण भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि चूँकि रेलवे ने उच्च-तकनीकी आधुनिकीकरण के बुनियादी ढाँचे का प्रतिनिधित्व किया था, इसलिए औपनिवेशिक भारत में उनका प्राथमिक सामाजिक-आर्थिक परिणाम प्रगतिशील और औद्योगिकीकरण वाला रहा होगा।<br><b>सत्य:</b> इतिहासकारों (जैसे दादाभाई नौरोजी और आर.सी. दत्त) ने स्थापित किया कि औपनिवेशिक बुनियादी ढाँचा विदेशी पूंजी के लिए एक 'मुफ्त उपहार' के रूप में संचालित था, जिसे colony से धन बाहर निकालने और घरेलू विनिर्माण को दबाने के लिए स्पष्ट रूप से डिज़ाइन किया गया था।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Guaranteed Returns & Zero Financial Risk:</b> British investors in Indian railways enjoyed a state-guaranteed interest of 5 percent on their capital, paid directly from Indian tax revenues regardless of whether the rail lines turned a profit or a loss.<br>• <b>Strategic Troop Movement Priority:</b> Following the Revolt of 1857, railway expansion was aggressively accelerated not for public convenience or trade integration, but to ensure rapid mobilization of British military troops to any troubled interior district within hours.",
+      "hi": "• <b>गारंटीशुदा रिटर्न और शून्य वित्तीय जोखिम:</b> भारतीय रेलवे में ब्रिटिश निवेशकों ने अपनी पूंजी पर 5 प्रतिशत के राज्य-गारंटीशुदा ब्याज का आनंद लिया, जिसका भुगतान सीधे भारतीय कर राजस्व से किया जाता था, चाहे रेल लाइनों को लाभ हुआ हो या हानि।<br>• <b>रणनीतिक सेना आवाजाही प्राथमिकता:</b> 1857 के विद्रोह के बाद, जनता की सुविधा या व्यापार एकीकरण के लिए नहीं, बल्कि किसी भी अशांत आंतरिक जिले में कुछ ही घंटों के भीतर ब्रिटिश सैनिकों की तीव्र गतिशीलता सुनिश्चित करने के लिए रेलवे विस्तार को आक्रामक रूप से तेज किया गया था।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "q_1796741744223_66",
+    "subject": "History",
+    "topic": "Revolutionary Movements (India & Abroad)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Hindustan Socialist Republican Association (HSRA) was founded in 1928 at:",
+      "hi": "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन (HSRA) की स्थापना 1928 में कहाँ हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Kanpur",
+        "Lahore",
+        "Feroz Shah Kotla, Delhi",
+        "Allahabad"
+      ],
+      "hi": [
+        "कानपुर",
+        "लाहौर",
+        "फिरोजशाह कोटला, दिल्ली",
+        "इलाहाबाद"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The HSRA was formed by reorganizing the Hindustan Republican Association (HRA) to incorporate socialist ideals, marking a shift from individual heroism to mass-based revolutionary struggle.<br>• <b>Mechanism / Key Facts:</b> In September 1928, key revolutionaries including Chandrashekhar Azad, Bhagat Singh, Sukhdev, and Bhagwati Charan Vohra met at the ruins of the Feroz Shah Kotla ground in Delhi to finalize the new name and manifesto.<br>• <b>Exam Application:</b> This event is a landmark in Indian revolutionary history. BPSC and other state exams frequently test the location (Feroz Shah Kotla) and the year (1928) to distinguish it from the earlier HRA formation.",
+      "hi": "• <b>अवधारणा:</b> HSRA का गठन हिंदुस्तान रिपब्लिकन एसोसिएशन (HRA) को पुनर्गठित करके किया गया था ताकि इसमें समाजवादी आदर्शों को शामिल किया जा सके, जो व्यक्तिगत वीरता से जन-आधारित क्रांतिकारी संघर्ष की ओर एक बदलाव था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सितंबर 1928 में, चंद्रशेखर आजाद, भगत सिंह, सुखदेव और भगवती चरण वोहरा सहित प्रमुख क्रांतिकारियों ने दिल्ली के फिरोजशाह कोटला मैदान के खंडहरों में मुलाकात की और नए नाम और घोषणापत्र को अंतिम रूप दिया।<br>• <b>परीक्षा अनुप्रयोग:</b> यह घटना भारतीय क्रांतिकारी इतिहास में एक मील का पत्थर है। BPSC और अन्य राज्य परीक्षाएं अक्सर स्थान (फिरोजशाह कोटला) और वर्ष (1928) के बारे में पूछती हैं ताकि इसे पहले हुए HRA गठन से अलग किया जा सके।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Kanpur):</b> This is where the HRA (Hindustan Republican Association) was founded in October 1924 by Sachindra Nath Sanyal and Jogesh Chandra Chatterjee, not the HSRA.<br>• <b>Option B (Lahore):</b> While the Lahore Conspiracy Case (1929) involved HSRA members, the organization was not founded here; it was the site of the trial and execution of Bhagat Singh, Sukhdev, and Rajguru.<br>• <b>Option D (Allahabad):</b> This is where Chandrashekhar Azad died fighting the police at Alfred Park in 1931, but it is not the site of the HSRA's founding.",
+      "hi": "• <b>विकल्प A (कानपुर):</b> यहाँ अक्टूबर 1924 में सचिंद्र नाथ सान्याल और योगेश चंद्र चटर्जी द्वारा HRA (हिंदुस्तान रिपब्लिकन एसोसिएशन) की स्थापना की गई थी, न कि HSRA की।<br>• <b>विकल्प B (लाहौर):</b> हालाँकि लाहौर षड्यंत्र केस (1929) में HSRA के सदस्य शामिल थे, लेकिन संगठन की स्थापना यहाँ नहीं हुई थी; यह भगत सिंह, सुखदेव और राजगुरु के मुकदमे और फांसी का स्थल था।<br>• <b>विकल्प D (इलाहाबाद):</b> यहाँ 1931 में अल्फ्रेड पार्क में चंद्रशेखर आजाद पुलिस से लड़ते हुए शहीद हुए थे, लेकिन यह HSRA की स्थापना का स्थल नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>HRA vs HSRA:</b> HRA (1924, Kanpur) focused on armed revolution; HSRA (1928, Delhi) added 'Socialist' to its name, reflecting the influence of Marxist-Leninist ideology and the need for a socio-economic revolution alongside political independence.<br>• <b>Key Leaders:</b> The core leadership of HSRA included Chandrashekhar Azad (Commander-in-Chief), Bhagat Singh, Sukhdev, and Bhagwati Charan Vohra (who drafted the 'Philosophy of the Bomb').<br><b>Confusion Killer:</b><br>• <b>HRA (1924)</b> was founded by Sanyal/Chatterjee in Kanpur vs <b>HSRA (1928)</b> was founded by Azad/Bhagat Singh in Delhi. The addition of 'Socialist' is the key differentiator.<br><b>Examiner's Trap Zone:</b><br>• <b>Trap 1: HRA vs HSRA Location</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse the founding locations of HRA (Kanpur) and HSRA (Delhi).<br><b>Reality:</b> Always remember the 'S' (Socialist) was added in Delhi (1928), while the original HRA was formed in Kanpur (1924).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>HRA बनाम HSRA:</b> HRA (1924, कानपुर) सशस्त्र क्रांति पर केंद्रित था; HSRA (1928, दिल्ली) ने अपने नाम में 'सोशलिस्ट' जोड़ा, जो मार्क्सवादी-लेनिनवादी विचारधारा के प्रभाव और राजनीतिक स्वतंत्रता के साथ-साथ सामाजिक-आर्थिक क्रांति की आवश्यकता को दर्शाता है।<br>• <b>प्रमुख नेता:</b> HSRA के मुख्य नेतृत्व में चंद्रशेखर आजाद (कमांडर-इन-चीफ), भगत सिंह, सुखदेव और भगवती चरण वोहरा (जिन्होंने 'फिलॉसफी ऑफ द बॉम्ब' का मसौदा तैयार किया) शामिल थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>HRA (1924)</b> की स्थापना सान्याल/चटर्जी ने कानपुर में की थी बनाम <b>HSRA (1928)</b> की स्थापना आजाद/भगत सिंह ने दिल्ली में की थी। 'सोशलिस्ट' शब्द का जुड़ना ही मुख्य अंतर है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br>• <b>ट्रैप 1: HRA बनाम HSRA स्थान</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर HRA (कानपुर) और HSRA (दिल्ली) के स्थापना स्थलों को लेकर भ्रमित हो जाते हैं।<br><b>सत्य:</b> हमेशा याद रखें कि 'S' (सोशलिस्ट) दिल्ली (1928) में जोड़ा गया था, जबकि मूल HRA का गठन कानपुर (1924) में हुआ था।"
+    },
+    "didYouKnow": {
+      "en": "The manifesto of the HSRA, titled 'The Philosophy of the Bomb', was written by Bhagwati Charan Vohra. It was a direct response to Mahatma Gandhi's article 'The Cult of the Bomb', which criticized the revolutionary movement, and it aimed to justify the necessity of revolutionary violence against colonial oppression.",
+      "hi": "HSRA का घोषणापत्र, जिसका शीर्षक 'फिलॉसफी ऑफ द बॉम्ब' (बम का दर्शन) था, भगवती चरण वोहरा द्वारा लिखा गया था। यह महात्मा गांधी के लेख 'द कल्ट ऑफ द बॉम्ब' का सीधा जवाब था, जिसमें क्रांतिकारी आंदोलन की आलोचना की गई थी, और इसका उद्देश्य औपनिवेशिक दमन के खिलाफ क्रांतिकारी हिंसा की आवश्यकता को सही ठहराना था।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aso_85",
+    "subject": "History",
+    "topic": "Advent of Europeans & British Expansion",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "First Anglo-Mysore War (1767–1769) ended with which treaty?",
+      "hi": "प्रथम आंग्ल-मैसूर युद्ध (1767–1769) का समापन किस समझौते के साथ हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Treaty of Salbai",
+        "Treaty of Madras",
+        "Treaty of Mangalore",
+        "Treaty of Seringapatam"
+      ],
+      "hi": [
+        "सालबाई की संधि",
+        "मद्रास की संधि",
+        "मैंगलोर की संधि",
+        "श्रीरंगपट्टनम की संधि"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "First Anglo-Mysore War ended with the Treaty of Madras in 1769.",
+      "hi": "यह युद्ध 1769 में मद्रास की संधि के साथ समाप्त हुआ था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The First Anglo-Mysore War (1767–1769) pitted Hyder Ali of Mysore against the British East India Company (initially backed by the Marathas and Nizam of Hyderabad) and ended decisively in Hyder Ali's favour through the <b>Treaty of Madras</b>.<br>• <b>Mechanism / Key Facts:</b> Through sharp diplomacy, Hyder Ali bought off the Marathas and won over the Nizam, then swept past British forces right up to the outskirts of Madras (Chennai), compelling a panicked Madras Council to sign peace terms on <b>4 April 1769</b>. The treaty provided for mutual restitution of conquered territories, exchange of prisoners, and a <b>defensive alliance</b> obligating the British to aid Mysore if attacked by a third power.<br>• <b>Exam Application:</b> Modern History PYQs repeatedly test the exact war-treaty pairing of the four Anglo-Mysore Wars; furthermore, the British betrayal of the Treaty of Madras's defensive clause when the Marathas invaded Mysore in 1771 directly sowed the seeds for the Second Anglo-Mysore War.",
+      "hi": "• <b>अवधारणा:</b> प्रथम आंग्ल-मैसूर युद्ध (1767–1769) मैसूर के शासक हैदर अली और ब्रिटिश ईस्ट इंडिया कंपनी (आरंभ में मराठों व हैदराबाद के निज़ाम के साथ) के बीच लड़ा गया था, जिसका समापन हैदर अली की शर्तों पर <b>मद्रास की संधि</b> के साथ हुआ।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> हैदर अली ने कूटनीति से मराठों को धन देकर तटस्थ किया और निज़ाम को अपने पक्ष में मिला लिया; इसके बाद वे तेज़ी से मद्रास (चेन्नई) के द्वार तक पहुँच गए, जिससे घबराकर ब्रिटिश मद्रास परिषद को <b>4 अप्रैल 1769</b> को अपमानजनक संधि करनी पड़ी। इस संधि में विजित क्षेत्रों व बंदियों की परस्पर वापसी तथा किसी तीसरी शक्ति के आक्रमण पर अंग्रेजों द्वारा मैसूर की सहायता करने का <b>रक्षात्मक समझौता</b> शामिल था।<br>• <b>परीक्षा अनुप्रयोग:</b> आधुनिक भारत के प्रश्नों में चारों आंग्ल-मैसूर युद्धों की संधियों का सही मिलान बार-बार पूछा जाता है; 1771 में मराठा आक्रमण के समय अंग्रेजों द्वारा मद्रास की संधि के रक्षात्मक प्रावधान से मुकर जाना ही द्वितीय आंग्ल-मैसूर युद्ध का प्रमुख कारण बना।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Treaty of Salbai):</b> Signed in May 1782 between the British East India Company and the Maratha Empire (mediated by Mahadji Scindia), ending the <b>First Anglo-Maratha War (1775–1782)</b> and securing 20 years of Anglo-Maratha peace.<br>• <b>Option C (Treaty of Mangalore):</b> Signed in March 1784 on equal footing between <b>Tipu Sultan</b> and Madras Governor Lord Macartney, concluding the <b>Second Anglo-Mysore War (1780–1784)</b> after Hyder Ali's death in 1782.<br>• <b>Option D (Treaty of Seringapatam):</b> Signed in March 1792 between <b>Tipu Sultan</b> and Lord Cornwallis, ending the <b>Third Anglo-Mysore War (1790–1792)</b>; Tipu ceded half his kingdom, paid 3 crore rupees indemnity, and gave two sons as hostages.",
+      "hi": "• <b>विकल्प A (सालबाई की संधि):</b> यह मई 1782 में ब्रिटिश ईस्ट इंडिया कंपनी और मराठा साम्राज्य के बीच (महादजी सिंधिया की मध्यस्थता से) हुई थी, जिससे <b>प्रथम आंग्ल-मराठा युद्ध (1775–1782)</b> समाप्त हुआ और दोनों के बीच 20 वर्षों की शांति स्थापित हुई।<br>• <b>विकल्प C (मैंगलोर की संधि):</b> यह मार्च 1784 में <b>टीपू सुल्तान</b> और मद्रास के गवर्नर लॉर्ड मैकार्टनी के बीच बराबरी की शर्तों पर हुई, जिससे <b>द्वितीय आंग्ल-मैसूर युद्ध (1780–1784)</b> समाप्त हुआ।<br>• <b>विकल्प D (श्रीरंगपट्टनम की संधि):</b> यह मार्च 1792 में <b>टीपू सुल्तान</b> और लॉर्ड कॉर्नवालिस के बीच हुई, जिससे <b>तृतीय आंग्ल-मैसूर युद्ध (1790–1792)</b> समाप्त हुआ; इसमें टीपू को आधा राज्य, 3 करोड़ रुपये हर्जाना और दो पुत्र बंधक के रूप में देने पड़े।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Complete Timeline of the 4 Anglo-Mysore Wars:</b> <b>1st (1767–69):</b> Hyder Ali vs British → <b>Treaty of Madras (1769)</b>; <b>2nd (1780–84):</b> Hyder Ali / Tipu Sultan vs Warren Hastings → <b>Treaty of Mangalore (1784)</b>; <b>3rd (1790–92):</b> Tipu Sultan vs Lord Cornwallis → <b>Treaty of Seringapatam (1792)</b>; <b>4th (1799):</b> Tipu Sultan vs Lord Wellesley → Fall of Seringapatam & Tipu's death (no treaty; Mysore brought under Subsidiary Alliance).<br>• <b>Turning Point in the 2nd War:</b> Hyder Ali defeated Colonel Baillie at Pollilur (1780), suffered setbacks at Porto Novo (1781) under Sir Eyre Coote, and died of cancer in December 1782 before Tipu Sultan concluded peace at Mangalore.<br><b>Confusion Killer:</b><br>• Remember the treaty sequence <b>M-M-S</b>: <b>Madras (1769, 1st War)</b> → <b>Mangalore (1784, 2nd War)</b> → <b>Seringapatam (1792, 3rd War)</b>. Do not mix these up with <b>Treaty of Salbai (1782, 1st Anglo-Maratha War)</b> or <b>Treaty of Bassein (1802, Subsidiary Alliance with Peshwa Baji Rao II)</b>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Madras vs Mangalore Swapping & Ruler Confusion</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Because both start with 'M', aspirants frequently swap Madras (1769) and Mangalore (1784) or assume Tipu Sultan signed the Treaty of Madras.<br><b>Reality:</b> <b>Treaty of Madras (1769)</b> ended the <b>1st War</b> and was dictated by <b>Hyder Ali</b>, whereas <b>Treaty of Mangalore (1784)</b> ended the <b>2nd War</b> and was signed by <b>Tipu Sultan</b>.<br><b>Trap 2: No Peace Treaty Ended the Fourth Anglo-Mysore War (1799)</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Students often look for a 'Treaty of Seringapatam II' or another peace treaty for the 1799 war.<br><b>Reality:</b> The <b>4th Anglo-Mysore War (1799)</b> ended with Tipu Sultan's death defending Seringapatam (4 May 1799); no treaty was signed with Tipu—instead, Lord Wellesley restored a shrunken Mysore to minor Wodeyar prince Krishnaraja III under the <b>Subsidiary Alliance</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चारों आंग्ल-मैसूर युद्धों का पूर्ण क्रम:</b> <b>प्रथम (1767–69):</b> हैदर अली बनाम अंग्रेज → <b>मद्रास की संधि (1769)</b>; <b>द्वितीय (1780–84):</b> हैदर अली / टीपू सुल्तान बनाम वॉरेन हेस्टिंग्स → <b>मैंगलोर की संधि (1784)</b>; <b>तृतीय (1790–92):</b> टीपू सुल्तान बनाम लॉर्ड कॉर्नवालिस → <b>श्रीरंगपट्टनम की संधि (1792)</b>; <b>चतुर्थ (1799):</b> टीपू सुल्तान बनाम लॉर्ड वेलेजली → श्रीरंगपट्टनम का पतन व टीपू की मृत्यु (कोई संधि नहीं; सहायक संधि लागू)।<br>• <b>द्वितीय युद्ध का मोड़:</b> हैदर अली ने पोलिलुर (1780) में अंग्रेजों को हराया, पोर्टो नोवो (1781) में सर आयर कूट से पराजित हुए और दिसंबर 1782 में कैंसर से उनकी मृत्यु के बाद टीपू सुल्तान ने मैंगलोर की संधि की।<br><b>कन्फ़्यूज़न किलर:</b><br>• संधियों का क्रम <b>M-M-S</b> याद रखें: <b>मद्रास (1769, प्रथम युद्ध)</b> → <b>मैंगलोर (1784, द्वितीय युद्ध)</b> → <b>श्रीरंगपट्टनम (1792, तृतीय युद्ध)</b>। इन्हें मराठा संधियों जैसे <b>सालबाई की संधि (1782, प्रथम आंग्ल-मराठा युद्ध)</b> या <b>बसीन की संधि (1802, पेशवा बाजीराव द्वितीय की सहायक संधि)</b> से न मिलाएँ।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मद्रास बनाम मैंगलोर और शासक का भ्रम</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> दोनों नाम 'म' से शुरू होने के कारण छात्र अक्सर मद्रास (1769) व मैंगलोर (1784) को आपस में बदल देते हैं या मद्रास की संधि को टीपू सुल्तान से जोड़ देते हैं।<br><b>सत्य:</b> <b>मद्रास की संधि (1769)</b> <b>प्रथम युद्ध</b> के अंत में <b>हैदर अली</b> ने की थी, जबकि <b>मैंगलोर की संधि (1784)</b> <b>द्वितीय युद्ध</b> के अंत में <b>टीपू सुल्तान</b> ने की थी।<br><b>ट्रैप 2: चतुर्थ आंग्ल-मैसूर युद्ध (1799) में कोई संधि नहीं हुई</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र 1799 के युद्ध के लिए भी किसी शांति संधि का नाम खोजते हैं।<br><b>सत्य:</b> <b>चतुर्थ युद्ध (1799)</b> में 4 मई 1799 को श्रीरंगपट्टनम की रक्षा करते हुए टीपू सुल्तान की मृत्यु हो गई—कोई संधि नहीं हुई, बल्कि लॉर्ड वेलेजली ने मैसूर के छोटे हिस्से को वाडियार वंश के बालक कृष्णराज तृतीय को <b>सहायक संधि</b> के तहत सौंप दिया।"
+    },
+    "didYouKnow": {
+      "en": "Hyder Ali and Tipu Sultan pioneered iron-cased Mysorean rockets—far deadlier and longer-ranged than European paper-cased rockets—which shattered British formations at the Battle of Pollilur (1780). Impressed by captured Mysorean rockets, British inventor Sir William Congreve later designed the famous Congreve rockets used in the Napoleonic Wars.",
+      "hi": "हैदर अली और टीपू सुल्तान ने लोहे के खोल वाले 'मैसूरी रॉकेटों' का सैन्य उपयोग शुरू किया था, जो यूरोपीय कागज़ के खोल वाले रॉकेटों से कहीं अधिक घातक थे और जिन्होंने 1780 के पोलिलुर युद्ध में ब्रिटिश सेना में तबाही मचा दी थी। इन्हीं ज़ब्त मैसूरी रॉकेटों के अध्ययन से प्रेरित होकर सर विलियम कॉन्ग्रीव ने बाद में नेपोलियन युद्धों में प्रयुक्त प्रसिद्ध 'कॉन्ग्रीव रॉकेट' विकसित किए।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aso_101",
+    "subject": "History",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
+    "exams": [
+      "BPSC",
+      "BPSC ASO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which Act brought the three separate Presidencies (Madras, Bombay, Bengal) into a common legislative system?",
+      "hi": "किस अधिनियम ने तीन अलग-अलग प्रेसीडेंसी (मद्रास, बंबई और बंगाल) को एक सामान्य प्रणाली में लाया?"
+    },
+    "options": {
+      "en": [
+        "Indian Councils Act, 1861",
+        "Indian Councils Act, 1892",
+        "Government of India Act, 1858",
+        "Regulating Act, 1773"
+      ],
+      "hi": [
+        "भारतीय परिषद अधिनियम, 1861",
+        "भारतीय परिषद अधिनियम, 1892",
+        "भारत सरकार अधिनियम, 1858",
+        "रेगुलेटिंग एक्ट, 1773"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "Indian Councils Act, 1861 integrated the Presidencies into a unified legislative system.",
+      "hi": "भारतीय परिषद अधिनियम, 1861 ने तीनों प्रेसीडेंसी को एक सामान्य प्रणाली में लाया।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Indian Councils Act, 1861):</b> Enacted during the tenure of Viceroy <b>Lord Canning</b>, the <b>Indian Councils Act, 1861</b> initiated the era of <b>legislative decentralization</b> while simultaneously binding the three Presidencies—<b>Bengal, Bombay, and Madras</b>—into a single common legislative system under the supreme authority of the Viceroy.<br>• <b>Mechanism / Key Facts:</b> It reversed the extreme legislative centralization of the <b>Charter Act of 1833</b> by restoring law-making powers to the <b>Bombay and Madras Presidencies</b>, and authorized new Legislative Councils for <b>Bengal (1862)</b>, <b>North-Western Provinces (1886)</b>, and <b>Punjab (1897)</b>. However, provincial bills required the <b>Viceroy's assent</b> to become law, and key subjects (defence, currency, foreign affairs, public debt) required prior sanction—creating a unified tiered legislative hierarchy across all three Presidencies.<br>• <b>Exam Application:</b> This landmark Act also began <b>associating Indians with law-making</b> (in 1862 Lord Canning nominated 3 non-official Indians: <b>Raja of Benaras, Maharaja of Patiala, and Sir Dinkar Rao</b>), gave statutory recognition to the <b>Portfolio System</b> (started in 1859), and empowered the Viceroy to issue emergency <b>Ordinances</b> valid for up to <b>6 months</b>.",
+      "hi": "• <b>अवधारणा (भारतीय परिषद अधिनियम, 1861):</b> वायसराय <b>लॉर्ड कैनिंग</b> के समय पारित <b>भारतीय परिषद अधिनियम, 1861</b> ने भारत में <b>विधायी विकेंद्रीकरण</b> की शुरुआत की और साथ ही तीनों प्रेसीडेंसी—<b>बंगाल, बंबई और मद्रास</b>—को वायसराय के सर्वोच्च नियंत्रण के अंतर्गत एक साझा (सामान्य) विधायी प्रणाली में जोड़ा।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इसने <b>1833 के चार्टर अधिनियम</b> के अत्यधिक विधायी केंद्रीकरण को पलटते हुए <b>बंबई और मद्रास प्रेसीडेंसी</b> को विधायी शक्तियाँ पुनः लौटा दीं तथा <b>बंगाल (1862)</b>, <b>उत्तर-पश्चिम प्रांत (1886)</b> और <b>पंजाब (1897)</b> के लिए नई विधान परिषदों के गठन का प्रावधान किया। किंतु प्रांतीय विधेयकों के कानून बनने के लिए <b>वायसराय की स्वीकृति</b> अनिवार्य थी और रक्षा, मुद्रा व ऋण जैसे विषयों पर पूर्व अनुमति ज़रूरी थी—इस प्रकार तीनों प्रेसीडेंसी एक एकीकृत विधायी ढाँचे में आ गईं।<br>• <b>परीक्षा अनुप्रयोग:</b> इसी अधिनियम ने <b>कानून निर्माण में भारतीयों के सहयोग</b> की शुरुआत की (1862 में लॉर्ड कैनिंग ने 3 गैर-सरकारी भारतीयों—<b>बनारस के राजा, पटियाला के महाराजा और सर दिनकर राव</b>—को मनोनीत किया), 1859 की <b>पोर्टफोलियो (विभागीय) प्रणाली</b> को कानूनी मान्यता दी, और वायसराय को आपातकाल में <b>6 माह</b> तक वैध <b>अध्यादेश (Ordinance)</b> जारी करने की शक्ति दी।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Indian Councils Act, 1892):</b> Built upon the 1861 framework but did not create the common Presidency legislative system. It increased non-official members, introduced an <b>indirect election</b> mechanism (without using the word 'election', via nominations on recommendation of municipalities, district boards, universities, and chambers of commerce), and let members <b>discuss the budget</b> and ask questions (no voting or supplementary questions).<br>• <b>Option C (Government of India Act, 1858):</b> Enacted right after the 1857 Revolt (known as the Act for the Good Government of India), it focused on <b>executive and imperial transfer</b>: abolished East India Company rule, placed India directly under the <b>British Crown</b>, replaced the Governor-General with the <b>Viceroy</b> (Lord Canning), ended Double Government (abolished Court of Directors &amp; Board of Control), and created the <b>Secretary of State for India</b> with a 15-member Council in London.<br>• <b>Option D (Regulating Act, 1773):</b> The first parliamentary control over the Company; it renamed the Governor of Bengal as <b>Governor-General of Bengal</b> (Warren Hastings), established the <b>Supreme Court at Calcutta (1774)</b>, and made Bombay and Madras Governors <i>executively subordinate</i> to Bengal in matters of war and peace—NOT within a common legislative council system (a legislative framework came decades later, peaking with 1833 centralization and reorganized in 1861).",
+      "hi": "• <b>विकल्प B (भारतीय परिषद अधिनियम, 1892):</b> यह 1861 के ढाँचे का विस्तार था, इसने साझा प्रेसीडेंसी विधायी प्रणाली नहीं बनाई। इसने गैर-सरकारी सदस्यों की संख्या बढ़ाई, <b>अप्रत्यक्ष चुनाव</b> जैसा तत्व जोड़ा ('चुनाव' शब्द का प्रयोग किए बिना विश्वविद्यालयों, नगर पालिकाओं, ज़िला बोर्डों की सिफ़ारिश पर मनोनयन), तथा सदस्यों को <b>बजट पर बहस</b> करने और प्रश्न पूछने (पूरक प्रश्न या मतदान नहीं) का अधिकार दिया।<br>• <b>विकल्प C (भारत सरकार अधिनियम, 1858):</b> 1857 की क्रांति के बाद पारित इस अधिनियम ('भारत के शासन को बेहतर बनाने वाला अधिनियम') का मुख्य ध्यान <b>कार्यकारी व सत्ता हस्तांतरण</b> पर था—इसने ईस्ट इंडिया कंपनी का शासन समाप्त कर सीधे <b>ब्रिटिश क्राउन</b> का शासन लगाया, <b>वायसराय</b> पद सृजित किया (लॉर्ड कैनिंग), द्वैध नियंत्रण समाप्त किया, और लंदन में 15-सदस्यीय परिषद सहित <b>भारत राज्य सचिव</b> का पद बनाया।<br>• <b>विकल्प D (रेगुलेटिंग एक्ट, 1773):</b> यह कंपनी पर ब्रिटिश संसद का पहला नियंत्रण था। इसने बंगाल के गवर्नर को <b>बंगाल का गवर्नर-जनरल</b> (वारेन हेस्टिंग्स) बनाया, <b>कलकत्ता में सर्वोच्च न्यायालय (1774)</b> स्थापित किया, और बंबई व मद्रास के गवर्नरों को युद्ध-संधि मामलों में बंगाल के <i>कार्यकारी अधीन</i> किया—परंतु इसने कोई साझा विधान परिषद प्रणाली नहीं बनाई।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Evolution Arc of Centralization → Decentralization:</b> <b>1773 Regulating Act</b> (executive subordination of Bombay &amp; Madras to Bengal) → <b>1833 Charter Act</b> (peak legislative centralization; stripped Bombay &amp; Madras of law-making power; Governor-General of India = Lord William Bentinck) → <b>1861 Councils Act</b> (legislative decentralization began; restored Bombay &amp; Madras powers + common Viceroy-linked framework) → <b>1919 Act</b> (dyarchy in provinces) → <b>1935 Act</b> (provincial autonomy).<br>• <b>Core Pillars of 1861 Act (BPSC Favourite):</b> (1) Restored legislative power to Bombay &amp; Madras; (2) New councils for Bengal (1862), NWP (1886), Punjab (1897); (3) <b>Portfolio System</b> legalized; (4) First <b>Ordinance power</b> (6 months); (5) First 3 Indians nominated to Legislative Council (1862).<br>• <b>Executive vs Legislative Inclusion:</b> Remember the exact distinction—Indian Councils Act <b>1861</b> added the first Indians to the <b>Legislative Council</b> (non-official), whereas Indian Councils Act <b>1909 (Morley-Minto)</b> added the first Indian (<b>Satyendra Prasad Sinha</b>, Law Member) to the <b>Viceroy's Executive Council</b>.<br><b>Confusion Killer:</b><br>• <b>Regulating Act 1773</b> (<i>executive</i> control of Bombay/Madras by Bengal + SC at Calcutta) vs <b>Charter Act 1833</b> (<i>removed</i> Bombay/Madras law-making powers for complete centralization) vs <b>Indian Councils Act 1861</b> (<i>restored</i> Bombay/Madras law-making powers within a common legislative council framework under the Viceroy's assent).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Picking 1773 Instead of 1861 for Shared Legislative System</b> [BPSC / CDS / State PCS]<br><b>Myth:</b> Students instinctively select Regulating Act 1773 whenever a question mentions bringing Madras, Bombay, and Bengal together.<br><b>Reality:</b> 1773 only subordinated Madras and Bombay to Bengal <b>executively</b> (in war/treaties)—it created <i>no</i> legislative councils. In contrast, the <b>1861 Act</b> restored law-making to Madras and Bombay, created Bengal's council (1862), and integrated all three into a single <b>common legislative council framework</b> subject to the Viceroy's assent.<br><b>Trap 2: Charter Act 1833 vs Councils Act 1861 &amp; Portfolio System Year</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants confuse the introduction of the Portfolio System with the 1858 Act or mix up 1861's legislative inclusion with 1909's executive inclusion.<br><b>Reality:</b> Lord Canning started the Portfolio System informally in <b>1859</b>, and the <b>1861 Act</b> gave it statutory recognition. Also note: 1861 gave the power of decentralization, while provincial budgets began separating under <b>Lord Mayo's resolution (1870)</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>केंद्रीकरण से विकेंद्रीकरण की यात्रा:</b> <b>1773 रेगुलेटिंग एक्ट</b> (बंबई व मद्रास को युद्ध-संधि में बंगाल के कार्यकारी अधीन किया) → <b>1833 चार्टर एक्ट</b> (विधायी केंद्रीकरण चरम पर; बंबई व मद्रास से कानून बनाने की शक्ति छीनी; भारत के गवर्नर-जनरल = लॉर्ड विलियम बेंटिंक) → <b>1861 परिषद अधिनियम</b> (विधायी विकेंद्रीकरण की शुरुआत; बंबई व मद्रास की शक्तियाँ बहाल + वायसराय के अधीन साझा प्रणाली) → <b>1919 अधिनियम</b> (प्रांतों में द्वैध शासन) → <b>1935 अधिनियम</b> (प्रांतीय स्वायत्तता)।<br>• <b>1861 अधिनियम के प्रमुख स्तंभ (BPSC का पसंदीदा):</b> (1) बंबई व मद्रास की विधायी शक्तियाँ बहाल; (2) बंगाल (1862), उत्तर-पश्चिम प्रांत (1886) व पंजाब (1897) की नई परिषदें; (3) <b>पोर्टफोलियो प्रणाली</b> को वैधानिक मान्यता; (4) प्रथम <b>अध्यादेश शक्ति</b> (6 माह); (5) विधान परिषद में प्रथम 3 भारतीयों (बनारस के राजा, पटियाला के महाराजा, सर दिनकर राव) का मनोनयन।<br>• <b>कार्यकारी बनाम विधायी प्रवेश:</b> <b>1861 अधिनियम</b> में पहली बार भारतीयों को <b>विधान परिषद</b> में गैर-सरकारी सदस्य बनाया गया, जबकि <b>1909 अधिनियम (मॉर्ले-मिंटो)</b> में पहली बार एक भारतीय (<b>सत्येंद्र प्रसाद सिन्हा</b>, विधि सदस्य) को <b>वायसराय की कार्यकारी परिषद</b> में शामिल किया गया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>रेगुलेटिंग एक्ट 1773</b> (बंगाल के अधीन <i>कार्यकारी</i> नियंत्रण + कलकत्ता सर्वोच्च न्यायालय) बनाम <b>चार्टर एक्ट 1833</b> (बंबई व मद्रास की विधायी शक्तियाँ <i>समाप्त</i> कर पूर्ण केंद्रीकरण) बनाम <b>भारतीय परिषद अधिनियम 1861</b> (वायसराय की स्वीकृति वाली साझा विधायी प्रणाली के अंतर्गत बंबई व मद्रास की शक्तियाँ <i>बहाल</i>)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: साझा विधायी प्रणाली के लिए 1861 की बजाय 1773 चुन लेना</b> [BPSC / CDS / State PCS]<br><b>भ्रम:</b> प्रश्न में 'मद्रास, बंबई और बंगाल को एक साथ लाने' का उल्लेख देखते ही छात्र रेगुलेटिंग एक्ट 1773 टिक कर देते हैं।<br><b>सत्य:</b> 1773 ने केवल युद्ध व संधि जैसे मामलों में <b>कार्यकारी अधीनता</b> स्थापित की थी, विधान परिषदें नहीं बनाईं। जबकि <b>1861 अधिनियम</b> ने मद्रास व बंबई को कानून बनाने की शक्ति लौटाई, बंगाल परिषद (1862) बनाई और तीनों को वायसराय की स्वीकृति वाली एक <b>साझा विधायी प्रणाली</b> में जोड़ा।<br><b>ट्रैप 2: पोर्टफोलियो प्रणाली व वित्तीय विकेंद्रीकरण में भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र पोर्टफोलियो प्रणाली की कानूनी मान्यता को 1858 के अधिनियम से जोड़ देते हैं।<br><b>सत्य:</b> लॉर्ड कैनिंग ने इसे <b>1859</b> में प्रारंभ किया था और <b>1861 अधिनियम</b> ने इसे वैधानिक दर्ज़ा दिया। वहीं प्रांतों में वित्तीय विकेंद्रीकरण की शुरुआत बाद में <b>लॉर्ड मेयो के प्रस्ताव (1870)</b> से हुई।"
+    },
+    "didYouKnow": {
+      "en": "Two foundational pillars of independent India's Constitution trace straight back to the <b>Indian Councils Act, 1861</b>: its <b>Portfolio System</b> (making each member independently responsible for one government department like Home or Finance) evolved directly into our modern <b>Cabinet Ministry system</b>, and its <b>6-month emergency Ordinance power</b> lives on today in <b>Article 123</b> (President) and <b>Article 213</b> (Governor) of the Constitution of India.",
+      "hi": "स्वतंत्र भारत के संविधान के दो महत्वपूर्ण स्तंभ सीधे <b>भारतीय परिषद अधिनियम, 1861</b> से जुड़े हैं: इसकी <b>पोर्टफोलियो (विभागीय) प्रणाली</b> ही आगे चलकर हमारे आधुनिक <b>मंत्रिमंडल (कैबिनेट) तंत्र</b> का आधार बनी, और वायसराय की <b>6 माह की आपातकालीन अध्यादेश शक्ति</b> आज भारतीय संविधान के <b>अनुच्छेद 123</b> (राष्ट्रपति) व <b>अनुच्छेद 213</b> (राज्यपाल) में जीवित है।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_31",
+    "subject": "History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Kuka movement was organized by:",
+      "hi": "कूका आंदोलन किसके द्वारा आयोजित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Guru Gobind Singh",
+        "Guru Nanak",
+        "Guru Ram Singh",
+        "Guru Ram Das"
+      ],
+      "hi": [
+        "गुरु गोविंद सिंह",
+        "गुरु नानक",
+        "गुरु राम सिंह",
+        "गुरु राम दास"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Kuka / Namdhari Movement):</b> The Kuka movement, also known as the Namdhari movement, was a socio-religious reform movement that transformed into a powerful anti-British political uprising in Punjab, successfully organized and expanded by <b>Baba Guru Ram Singh</b>.<br>• <b>Mechanism / Key Facts:</b> Founded originally in 1840 by Bhagat Jawahar Mal (known as Sian Saheb), the movement gained militant anti-colonial zeal and mass mobilization after Guru Ram Singh formally institutionalized it on April 12, 1857 (Baisakhi day at Hazro), emphasizing swadeshi (boycott of British goods, courts, and postal services), cow protection, and the wearing of white hand-spun khadi.<br>• <b>Exam Application:</b> BPSC, UPSC, and CDS frequently test the dual identity of the Kuka movement as both a socio-religious purification sect (Namdharis, who keep turbans tied straight horizontally) and India's early precursor to the Non-Cooperation movement due to its total boycott of British institutions.",
+      "hi": "• <b>अवधारणा (कूका / नामधारी आंदोलन):</b> कूका आंदोलन, जिसे नामधारी आंदोलन के रूप में भी जाना जाता है, पंजाब में एक सामाजिक-धार्मिक सुधार आंदोलन था जो एक शक्तिशाली ब्रिटिश-विरोधी राजनीतिक विद्रोह में बदल गया, जिसे <b>बाबा गुरु राम सिंह</b> द्वारा सफलतापर्वक संगठित और विस्तारित किया गया था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> मूल रूप से 1840 में भगत जवाहर मल (सियान साहेब) द्वारा स्थापित, इस आंदोलन को 12 अप्रैल 1857 (हजरो में बैसाखी के दिन) गुरु राम सिंह द्वारा औपचारिक रूप से संस्थागत बनाने के बाद उग्र उपनिवेशवाद-विरोधी उत्साह मिला, जिसमें स्वदेशी (ब्रिटिश वस्तुओं, अदालतों और डाक सेवाओं का बहिष्कार), गोहत्या निषेध और सफेद हाथ से काते गए खादी वस्त्र पहनने पर जोर दिया गया था।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, UPSC और CDS अक्सर कूका आंदोलन की दोहरी पहचान का परीक्षण करते हैं - यह एक सामाजिक-धार्मिक शुद्धि संप्रदाय (नामधारी, जो सीधी पगड़ी बांधते हैं) और ब्रिटिश संस्थाओं के पूर्ण बहिष्कार के कारण असहयोग आंदोलन का अग्रदूत दोनों था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Guru Gobind Singh):</b> He was the 10th Sikh Guru who established the Khalsa Panth in 1699 to defend righteousness against Mughal oppression, living nearly two centuries before the 19th-century Kuka uprising.<br>• <b>Option B (Guru Nanak):</b> He was the founder of Sikhism and the first Sikh Guru in the 15th-16th century, preaching universal brotherhood, monotheism, and equality, long preceding the British annexation of Punjab.<br>• <b>Option D (Guru Ram Das):</b> He was the 4th Sikh Guru (16th century) who founded the city of Amritsar (Ramdaspur) and initiated the construction of the holy Harmandir Sahib, having no chronological or historical link to the Kuka movement.",
+      "hi": "• <b>विकल्प A (गुरु गोविंद सिंह):</b> वह 10वें सिख गुरु थे जिन्होंने 1699 में मुगल अत्याचार के खिलाफ धर्म की रक्षा के लिए खालसा पंथ की स्थापना की थी, और वे 19वीं सदी के कूका विद्रोह से लगभग दो शताब्दी पहले हुए थे।<br>• <b>विकल्प B (गुरु नानक):</b> वह सिख धर्म के संस्थापक और 15वीं-16वीं शताब्दी के पहले सिख गुरु थे, जिन्होंने सार्वभौमिक भाईचारे, एकेश्वरवाद और समानता का उपदेश दिया, जो पंजाब के ब्रिटिश विलय से बहुत पहले का समय है।<br>• <b>विकल्प D (गुरु राम दास):</b> वह चौथे सिख गुरु (16वीं शताब्दी) थे जिन्होंने अमृतसर (रामदासपुर) शहर की स्थापना की और पवित्र हरमंदिर साहिब के निर्माण की शुरुआत की, जिनका कूका आंदोलन से कोई कालानुक्रमिक या ऐतिहासिक संबंध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Pioneer vs Organizer Nuance:</b> The Kuka movement was originally initiated by <b>Bhagat Jawahar Mal (Sian Saheb)</b> in 1840 in Hazro (now Pakistan), but it was transformed into a mass political movement by <b>Guru Ram Singh</b> in 1857, making Ram Singh the definitive correct answer for its active organization.<br>• <b>The Malerkotla Incident (1872):</b> In response to British oppression and cow slaughter policies, Kukas attacked Malerkotla; consequently, the British brutally executed 65 Kukas by blowing them away from canon mouths without trial on January 17, 1872, and exiled Guru Ram Singh to Rangoon (Burma), where he died in 1885.<br>• <b>Early Boycott Pioneer:</b> Long before Mahatma Gandhi launched the Non-Cooperation Movement (1920), Guru Ram Singh instructed his followers to boycott British law courts, schools, currency, and railways, making Kukas the earliest practitioners of non-violent non-cooperation.<br><b>Confusion Killer:</b><br>• <b>Bhagat Jawahar Mal</b> (Initiator/Founder of the sect in 1840 focusing on spiritual purification) vs <b>Guru Ram Singh</b> (Organizer who converted it into a mass anti-British political movement with military discipline in 1857).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Initiator vs Organizer Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse Bhagat Jawahar Mal with Guru Ram Singh and mark Bhagat Jawahar Mal when asked who 'organized' the movement into a mass political force.<br><b>Reality:</b> While Bhagat Jawahar Mal initiated the sect, <b>Guru Ram Singh</b> organized it into a powerful socio-political and anti-British movement.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संस्थापक बनाम आयोजक का अंतर:</b> कूका आंदोलन मूल रूप से 1840 में हजरो (अब पाकिस्तान) में <b>भगत जवाहर मल (सियान साहेब)</b> द्वारा शुरू किया गया था, लेकिन इसे 1857 में <b>गुरु राम सिंह</b> द्वारा एक जन राजनीतिक आंदोलन में बदला गया, जिससे राम सिंह इसके संगठनात्मक नेतृत्व के लिए सही उत्तर बनते हैं।<br>• <b>मालेरकोटला कांड (1872):</b> ब्रिटिश दमन और गोहत्या नीतियों के जवाब में कूकाओं ने मालेरकोटला पर हमला किया; जिसके परिणामस्वरूप अंग्रेजों ने 17 जनवरी 1872 को बिना मुकदमे के तोप के मुंह से उड़ाकर 65 कूकाओं को बेरहमी से फांसी दे दी और गुरु राम सिंह को रंगून (बर्मा) निर्वासित कर दिया, जहां 1885 में उनकी मृत्यु हो गई।<br>• <b>बहिष्कार के अग्रदूत:</b> महात्मा गांधी द्वारा असहयोग आंदोलन (1920) शुरू करने से बहुत पहले, गुरु राम सिंह ने अपने अनुयायियों को ब्रिटिश अदालतों, स्कूलों, मुद्रा और रेलवे का बहिष्कार करने का निर्देश दिया था, जिससे कूका अहिंसक असहयोग के सबसे पहले अभ्यासकर्ता बन गए।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>भगत जवाहर मल</b> (1840 में आध्यात्मिक शुद्धि पर ध्यान केंद्रित करते हुए संप्रदाय के आरंभकर्ता) बनाम <b>गुरु राम सिंह</b> (आयोजक जिन्होंने 1857 में इसे सैन्य अनुशासन के साथ एक बड़े ब्रिटिश-विरोधी राजनीतिक आंदोलन में बदल दिया)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: आरंभकर्ता बनाम आयोजक की उलझन</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र भगत जवाहर मल और गुरु राम सिंह के बीच भ्रमित हो जाते हैं और जब यह पूछा जाता है कि आंदोलन को जन राजनीतिक ताकत के रूप में किसने 'संगठित' किया, तो वे भगत जवाहर मल का चयन कर देते हैं।<br><b>सत्य:</b> हालांकि भगत जवाहर मल ने संप्रदाय की शुरुआत की थी, लेकिन <b>गुरु राम सिंह</b> ने इसे एक शक्तिशाली सामाजिक-राजनीतिक और ब्रिटिश-विरोधी आंदोलन के रूप में संगठित किया।"
+    },
+    "didYouKnow": {
+      "en": "The Kukas were famously called 'Namdharis' because they wore plain, unstitched white khadi clothes and wrapped their turbans straight across their forehead (nam). They were also India's very first to use the postal and communication network of 'Chithis' (secret coded messages) and horse-riders to coordinate anti-British resistance across Punjab.",
+      "hi": "कूकाओं को 'नामधारी' कहा जाता था क्योंकि वे सादे, बिना सिले सफेद खादी के कपड़े पहनते थे और अपनी पगड़ी को माथे पर सीधा (नाम) बांधते थे। वे पंजाब भर में ब्रिटिश-विरोधी प्रतिरोध का समन्वय करने के लिए 'चिट्ठियों' (गुप्त कोडित संदेश) और घुड़सवारों के डाक और संचार नेटवर्क का उपयोग करने वाले भारत के सबसे पहले लोग भी थे।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_32",
+    "subject": "History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The Pagalpanthi rebellion was indeed a rebellion of:",
+      "hi": "पागलपंथी विद्रोह वास्तव में किसका विद्रोह था?"
+    },
+    "options": {
+      "en": [
+        "Koliya",
+        "Garos",
+        "Gonds",
+        "Bhils"
+      ],
+      "hi": [
+        "कोलिया",
+        "गारो",
+        "गोंड",
+        "भील"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Pagalpanthi Movement):</b> The Pagalpanthi movement was a prominent semi-religious and peasant uprising that erupted in the Sherpur and Mymensingh regions of undivided Bengal (now mostly in Bangladesh) during the early 19th century (active majorly between 1825 and 1835).<br>• <b>Tribal Leadership & Composition:</b> The uprising was predominantly driven by the <b>Garo</b> and <b>Hajong</b> tribal communities, who were organized under the leadership of <b>Karam Shah</b> and later his dynamic son <b>Tipu Shah</b>, aiming to protect peasants from tyrannical zamindars and British revenue extortion.<br>• <b>Exam Application:</b> BPSC frequently asks about tribal uprisings and their ethnic base. While often classified generally as a peasant revolt due to socio-economic grievances, the ethnic core of the Pagalpanthis consisted specifically of the <b>Garo</b> tribes of the northern frontiers of Bengal.",
+      "hi": "• <b>अवधारणा (पागलपंथी आंदोलन):</b> पागलपंथी आंदोलन एक प्रमुख अर्ध-धार्मिक और किसान विद्रोह था जो 19वीं शताब्दी के पूर्वार्ध (मुख्य रूप से 1825 से 1835 के बीच) में अविभाजित बंगाल (वर्तमान में अधिकांश बांग्लादेश में) के शेरपुर और मैमनसिंह क्षेत्रों में हुआ था।<br>• <b>जनजातीय नेतृत्व और संघटन:</b> इस विद्रोह का मुख्य हिस्सा <b>गारो</b> और <b>हाजोंग</b> जनजातीय समुदायों द्वारा संचालित था, जो करम शाह और बाद में उनके ऊर्जावान पुत्र <b>टीपू शाह</b> के नेतृत्व में संगठित हुए थे, जिनका उद्देश्य किसानों को क्रूर जमींदारों और ब्रिटिश भू-राजस्व शोषण से बचाना था।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC अक्सर जनजातीय विद्रोहों और उनके मूल जातीय आधार के बारे में पूछता है। हालांकि सामाजिक-ऐतिहासिक शिकायतों के कारण इसे अक्सर सामान्य किसान विद्रोह के रूप में वर्गीकृत किया जाता है, लेकिन पागलपंथियों का जातीय मूल विशेष रूप से बंगाल की उत्तरी सीमाओं की <b>गारो</b> जनजातियाँ थीं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Koliya):</b> The Kolis (or Kolias) were involved in various Koli uprisings and disturbances in Western India (such as Gujarat and Maharashtra) against the British revenue settlements, not the Pagalpanthi movement in Bengal.<br>• <b>Option C (Gonds):</b> The Gonds staged significant rebellions in the central Indian highlands (such as the Gond and Madia rebellions in Bastar and Central Provinces) against British forest laws and feudal oppression, entirely separate from Bengal's geography.<br>• <b>Option D (Bhils):</b> The Bhil uprisings occurred primarily in the Western Satpura and Vindhya ranges (Khandesh, Mewar, and Rajpipla regions) led by figures like Sewaram against Company rule and agrarian exploitation, not in Mymensingh.",
+      "hi": "• <b>विकल्प A (कोलिया):</b> कोली (या कोलिया) पश्चिमी भारत (जैसे गुजरात और महाराष्ट्र) में ब्रिटिश भू-राजस्व बंदोबस्त के खिलाफ विभिन्न कोली विद्रोहों और disturbances में शामिल थे, बंगाल के पागलपंथी आंदोलन में नहीं।<br>• <b>विकल्प C (गोंड):</b> गोंडों ने मध्य भारत के उच्चभूमि क्षेत्रों (जैसे बस्तर और सेंट्रल प्रोविंसेस में गोंड और मारिया विद्रोह) में ब्रिटिश वन कानूनों और सामंती उत्पीड़न के खिलाफ महत्वपूर्ण विद्रोह किए, जो बंगाल के भूगोल से पूरी तरह अलग थे।<br>• <b>विकल्प D (भील):</b> भील विद्रोह मुख्य रूप से पश्चिमी सतपुड़ा और विंध्य पर्वतमाला (खानदेश, मेवाड़ और राजपीपला क्षेत्रों) में कंपनी के शासन और कृषि शोषण के खिलाफ सेवा राम जैसे नेताओं के नेतृत्व में हुए थे, मैमनसिंह में नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Religious & Social Roots:</b> Founded by Karam Shah, the sect propagated a syncretic faith combining Sufism, animism, and Hindu principles of religious equality, teaching that all men are equal.<br>• <b>No-Tax Campaign:</b> Tipu Shah organized an effective no-rent/no-tax campaign, established a parallel government, and even tried to drive out the British revenue collectors from Sherpur before the movement was brutally suppressed by British military force in the 1830s.<br><b>Confusion Killer:</b><br>• <b>Pagalpanthi Uprising</b> (Led by Tipu Shah, active in Mymensingh/Bengal, base: <b>Garo & Hajong tribes</b>, 1825–1835) vs <b>Faqir-Sannyasi Uprising</b> (Led by Majnu Shah and Chinmoyee/Bhavani Devi, active in Bengal, base: displaced religious ascetics and peasants, 1770–1800) vs <b>Santhal Rebellion</b> (Led by Sidhu and Kanhu, active in Damin-i-Koh/Jharkhand, base: Santhal tribals, 1855–1856).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Religious Sect Confusion vs Tribal Identity</b> [BPSC / UPSC]<br><b>Myth:</b> Since the term 'Pagalpanthi' sounds like a religious order of deranged ascetics ('Pagal'), aspirants assume it had no connection to actual indigenous tribal groups like the Garos.<br><b>Reality:</b> The sect was founded by Karam Shah, but its military and social mass base overwhelmingly comprised the <b>Garo and Hajong hill tribes</b> of the Garo Hills periphery.<br><b>Trap 2: Region and Chronology Trap</b> [CDS / SSC]<br><b>Myth:</b> Students often confuse Pagalpanthi with the Pagal Panth of North-Western India or mistake its timeline for post-1857 uprisings.<br><b>Reality:</b> Pagalpanthi is strictly a pre-1857 peasant-tribal movement (1825–1835) localized in the Mymensingh district of pre-partition Bengal.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>धार्मिक और सामाजिक जड़ें:</b> करम शाह द्वारा स्थापित इस संप्रदाय ने सूफीवाद, जीववाद और धार्मिक समानता के हिंदू सिद्धांतों को मिलाने वाले एक समेकित विश्वास का प्रचार किया, जिसमें सिखाया गया कि सभी मनुष्य समान हैं।<br>• <b>कर-अदायगी विरोधी अभियान:</b> टीपू शाह ने एक प्रभावी लगान/कर-विरोधी अभियान आयोजित किया, एक समानांतर सरकार स्थापित की, और 1830 के दशक में ब्रिटिश सैन्य बल द्वारा आंदोलन के क्रूरता से दबाए जाने से पहले शेरपुर से ब्रिटिश राजस्व संग्रहकर्ताओं को बाहर खदेड़ने की कोशिश की।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पागलपंथी विद्रोह</b> (टीपू शाह द्वारा नेतृत्व, मैमनसिंह/बंगाल में सक्रिय, आधार: <b>गारो और हाजोंग जनजातियाँ</b>, 1825–1835) बनाम <b>फ़कीर-संन्यासी विद्रोह</b> (मजनू शाह द्वारा नेतृत्व, बंगाल में सक्रिय, आधार: विस्थापित धार्मिक संन्यासी और किसान, 1770–1800) बनाम <b>संथाल विद्रोह</b> (सिद्धू और कान्हू द्वारा नेतृत्व, दामिन-इ-कोह/झारखंड में सक्रिय, आधार: संथाल जनजाति, 1855–1856)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: धार्मिक संप्रदाय भ्रम बनाम जनजातीय पहचान</b> [BPSC / UPSC]<br><b>भ्रम:</b> चूँकि 'पागलपंथी' शब्द विक्षिप्त संन्यासियों ('पागल') के धार्मिक आदेश जैसा लगता है, इसलिए अभ्यर्थी यह मान लेते हैं कि इसका गारो जैसे वास्तविक स्वदेशी जनजातीय समूहों से कोई संबंध नहीं था।<br><b>सत्य:</b> इस संप्रदाय की स्थापना करम शाह ने की थी, लेकिन इसका सैन्य और सामाजिक जनआधार मुख्य रूप से गारो पहाड़ियों की परिधि की <b>गारो और हाजोंग पहाड़ी जनजातियाँ</b> थीं।<br><b>Trap 2: क्षेत्र और कालक्रम का जाल</b> [CDS / SSC]<br><b>Myth:</b> छात्र अक्सर पागलपंथी को उत्तर-पश्चिम भारत के पागल पंथ से भ्रमित कर देते हैं या 1857 के बाद के विद्रोहों के साथ इसका समय गलत मान लेते हैं।<br><b>Reality:</b> पागलपंथी कड़ाई से एक पूर्व-1857 किसान-जनजातीय आंदोलन (1825–1835) है जो विभाजन पूर्व बंगाल के मैमनसिंह जिले तक सीमित था।"
+    },
+    "didYouKnow": {
+      "en": "The leader Tipu Shah did not name himself after the legendary ruler Tipu Sultan of Mysore; rather, 'Tipu' was a common local nomenclature, and under his command, the Pagalpanthis established their own independent tribunal courts where they dispensed justice and collected rent, effectively defying the East India Company's sovereignty for nearly a decade.",
+      "hi": "नेता टीपू शाह ने मैसूर के प्रसिद्ध शासक टीपू سلطان के नाम पर अपना नाम नहीं रखा था; बल्कि 'टीपू' एक सामान्य स्थानीय नामकरण था, और उनके नेतृत्व में पागलपंथियों ने अपनी स्वतंत्र न्यायाधिकरण अदालतें स्थापित कीं जहाँ उन्होंने लगभग एक दशक तक ईस्ट इंडिया कंपनी की संप्रभुता को प्रभावी ढंग से चुनौती देते हुए न्याय प्रदान किया और लगान वसूला।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_33",
+    "subject": "History",
+    "topic": "Socio-Religious Reform Movements",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "'The Swadesh Vahini' was edited by:",
+      "hi": "'स्वदेश वाहिनी' किसके द्वारा संपादित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Motilal Nehru",
+        "C.N. Mudaliar",
+        "K. Ramakrishna Pillai",
+        "C.V. Raman Pillai"
+      ],
+      "hi": [
+        "मोतीलाल नेहरू",
+        "सी. एन. मुदालियर",
+        "के. रामकृष्ण पिल्लै",
+        "सी. वी. रमन पिल्लै"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> 'The Swadesh Vahini' (or <i>Swadeshabhimani</i>) was a legendary nationalist Malayalam newspaper that played a revolutionary role in awakening political consciousness in the princely state of Travancore.<br>• <b>Mechanism / Key Facts:</b> It was founded in 1905 by Vakkom Moulavi and edited fearlessly by <b>K. Ramakrishna Pillai</b> starting from 1906, using the press as a weapon against administrative corruption, autocracy, and the misrule of the Travancore Diwan (P. Rajagopalachari).<br>• <b>Exam Application:</b> Due to its unrelenting criticism of royal despotism, the Travancore government confiscated the newspaper press in 1910 and exiled K. Ramakrishna Pillai from the state, making him an enduring martyr of press freedom in Indian history.",
+      "hi": "• <b>अवधारणा:</b> 'स्वदेश वाहिनी' (या <i>स्वदेशभिमानी</i>) एक प्रसिद्ध राष्ट्रवादी मलयालम समाचार पत्र था जिसने त्रावणकोर रियासत में राजनीतिक चेतना जगाने में क्रांतिकारी भूमिका निभाई थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इसकी स्थापना 1905 में वाक्कोम मौलवी द्वारा की गई थी और 1906 से <b>के. रामकृष्ण पिल्लै</b> द्वारा निर्भीकता से इसका संपादन किया गया, जिन्होंने त्रावणकोर के दीवान (पी. राजगोपालाचारी) के कुशासन, भ्रष्टाचार और तानाशाही के खिलाफ इसे हथियार बनाया।<br>• <b>परीक्षा अनुप्रयोग:</b> राजशाही की निरंकुशता की लगातार आलोचना करने के कारण, त्रावणकोर सरकार ने 1910 में इस प्रेस को ज़ब्त कर लिया और के. रामकृष्ण पिल्लै को राज्य से निष्कासित कर दिया, जिससे वे भारतीय इतिहास में प्रेस की स्वतंत्रता के एक अमर शहीद बन गए।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Motilal Nehru):</b> Motilal Nehru was a prominent nationalist leader from Allahabad and founded the nationalist English daily <i>The Independent</i> in 1919 to counter moderate views and voice Swarajist demands.<br>• <b>Option B (C.N. Mudaliar):</b> C.N. Mudaliar was a South Indian politician associated with the Justice Party and the Non-Brahmin movement in the Madras Presidency, unrelated to <i>Swadesh Vahini</i>.<br>• <b>Option D (C.V. Raman Pillai):</b> C.V. Raman Pillai was a pioneering Malayalam historical novelist (author of <i>Marthandavarma</i>) rather than the editor of <i>Swadesh Vahini</i>.",
+      "hi": "• <b>विकल्प A (मोतीलाल नेहरू):</b> मोतीलाल नेहरू इलाहाबाद के एक प्रमुख राष्ट्रवादी नेता थे और उन्होंने उदारवादी विचारों का मुकाबला करने तथा स्वराज्य की मांग उठाने के लिए 1919 में अंग्रेजी दैनिक <i>द इंडिपेंडेंट</i> की स्थापना की थी।<br>• <b>विकल्प B (सी. एन. मुदालियर):</b> सी. एन. मुदालियर मद्रास प्रेसीडेंसी में जस्टिस पार्टी और गैर-ब्राह्मण आंदोलन से जुड़े एक दक्षिण भारतीय राजनीतिज्ञ थे, जिनका 'स्वदेश वाहिनी' से कोई संबंध नहीं था।<br>• <b>विकल्प D (सी. वी. रमन पिल्लै):</b> सी. वी. रमन पिल्लै एक अग्रणी मलयालम ऐतिहासिक उपन्यासकार (<i>मार्तंडवर्मा</i> के रचयिता) थे, न कि 'स्वदेश वाहिनी' के संपादक।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Founder vs Editor Distinction:</b> While <i>Swadeshabhimani</i> was established and owned by the social reformer Vakkom Moulavi in 1905, it gained immortal fame because of its fiery editor, K. Ramakrishna Pillai, who joined in 1906.<br>• <b>Travancore Press Deportation:</b> In October 1910, the Diwan of Travancore issued a royal proclamation deporting Pillai out of the state and confiscating the printing press at Anjengo, marking the first major crackdown on an independent press in a southern princely state.<br>• <b>Legacy of Political Journalism:</b> K. Ramakrishna Pillai wrote the first-ever biography of Karl Marx in Malayalam language (1912), showcasing his deep social democratic and anti-imperialist intellect beyond journalism.<br><b>Confusion Killer:</b><br>• <b>Vakkom Moulavi</b> (Founder/Owner who provided the platform and finances) vs <b>K. Ramakrishna Pillai</b> (Fearless Editor who wrote the sharp editorials attacking the Diwan and faced exile).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Founder Confusion</b> [BPSC / Kerala PSC]<br><b>Myth:</b> Aspirants mark Vakkom Moulavi when asked who edited <i>Swadesh Vahini</i>, or mark Ramakrishna Pillai as its sole founder.<br><b>Reality:</b> Vakkom Moulavi founded the newspaper, but K. Ramakrishna Pillai was the legendary editor who gave it its militant anti-corruption voice.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संस्थापक बनाम संपादक अंतर:</b> हालांकि 'स्वदेशभिमानी' की स्थापना और स्वामित्व सामाजिक सुधारक वाक्कोम मौलवी ने 1905 में किया था, लेकिन इसे अमर प्रसिद्धि इसके निडर संपादक के. रामकृष्ण पिल्लै के कारण मिली जिन्होंने 1906 में कार्यभार संभाला था।<br>• <b>त्रावणकोर प्रेस निर्वासन:</b> अक्टूबर 1910 में त्रावणकोर के दीवान ने एक शाही उद्घोषणा जारी कर पिल्लै को राज्य से बाहर निकाल दिया और अंजेगो स्थित मुद्रण प्रेस को ज़ब्त कर लिया, जो किसी दक्षिण रियासत में स्वतंत्र प्रेस पर पहली बड़ी कार्रवाई थी।<br>• <b>पत्रकारिता की विरासत:</b> के. रामकृष्ण पिल्लै ने मलयालम भाषा में कार्ल मार्क्स की पहली जीवनी (1912) लिखी, जो पत्रकारिता से परे उनकी गहरी समाजवादी और साम्राज्यवाद-विरोधी बुद्धि को दर्शाती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>वाक्कोम मौलवी</b> (संस्थापक/मालिक जिन्होंने मंच और वित्त प्रदान किया) बनाम <b>के. रामकृष्ण पिल्लै</b> (निडर संपादक जिन्होंने दीवान पर तीखे संपादकीय लिखे और निर्वासन झेला)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: संस्थापक और संपादक की भ्रमित करने वाली भूमिकाएँ</b> [BPSC / Kerala PSC]<br><b>भ्रम:</b> छात्र यह पूछे जाने पर कि 'स्वदेश वाहिनी' का संपादन किसने किया, वाक्कोम मौलवी का चयन कर लेते हैं या पिल्लै को एकमात्र संस्थापक मान लेते हैं।<br><b>सत्य:</b> अखबार की स्थापना वाक्कोम मौलवी ने की थी, लेकिन के. रामकृष्ण पिल्लै इसके वे प्रसिद्ध संपादक थे जिन्होंने इसे इसकी उग्र और भ्रष्टाचार विरोधी आवाज़ दी।"
+    },
+    "didYouKnow": {
+      "en": "K. Ramakrishna Pillai wrote the very first political biography of Karl Marx in the Malayalam language while in exile in 1912, proving that his journalistic vision extended far beyond regional politics into global political economy.",
+      "hi": "के. रामकृष्ण पिल्लै ने 1912 में अपने निर्वासन के दौरान मलयालम भाषा में कार्ल मार्क्स की पहली राजनीतिक जीवनी लिखी थी, जो यह साबित करती है कि उनकी पत्रकारिता की दृष्टि क्षेत्रीय राजनीति से परे वैश्विक राजनीतिक अर्थव्यवस्था तक फैली हुई थी।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_38",
+    "subject": "History",
+    "topic": "Bihar in Freedom Struggle & State Formation",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The Bihar Provincial Kisan Sabha was founded by:",
+      "hi": "बिहार प्रांतीय किसान सभा की स्थापना किसके द्वारा की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Jaiprakash Narayan",
+        "Swami Sahajanand Saraswati",
+        "Rajendra Prasad",
+        "Shri Krishna Sinha"
+      ],
+      "hi": [
+        "जयप्रकाश नारायण",
+        "स्वामी सहजानंद सरस्वती",
+        "राजेन्द्र प्रसाद",
+        "श्री कृष्ण सिन्हा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Peasant Mobilization):</b> The Bihar Provincial Kisan Sabha (BPKS) was established to organize the agrarian peasantry, voice their grievances against arbitrary evictions, heavy taxation, and forced labor, and demand the abolition of the oppressive zamindari system.<br>• <b>Mechanism / Key Facts:</b> Founded in November 1929 by Swami Sahajanand Saraswati at the historic Sonepur Fair, it later paved the way for the formation of the All India Kisan Sabha (AIKS) in 1936, where Swami Sahajanand served as its first president and Prof. N.G. Ranga as its general secretary.<br>• <b>Exam Application:</b> BPSC and State PCS exams frequently test the exact year (1929), location (Sonepur Fair), and founder of BPKS, making Swami Sahajanand Saraswati one of the most critical socio-political figures in modern Bihar history.",
+      "hi": "• <b>अवधारणा (किसान गोलबंदी):</b> बिहार प्रांतीय किसान सभा (BPKS) की स्थापना कृषक वर्ग को संगठित करने, मनमाने बेदखली, भारी करों और बेगार के खिलाफ उनकी आवाज उठाने और दमनकारी जमींदारी प्रथा को समाप्त करने की मांग के लिए की गई थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इसकी स्थापना नवंबर 1929 में स्वामी सहजानंद सरस्वती द्वारा ऐतिहासिक सोनपुर मेले में की गई थी; इसने आगे चलकर 1936 में अखिल भारतीय किसान सभा (AIKS) के गठन का मार्ग प्रशस्त किया, जिसके पहले अध्यक्ष स्वामी सहजानंद और महासचिव प्रोफेसर एन.जी. रंगा बने थे।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS की परीक्षाओं में अक्सर BPKS के गठन का वर्ष (1929), स्थान (सोनपुर मेला) और संस्थापक से जुड़े प्रश्न पूछे जाते हैं, जो आधुनिक बिहार के इतिहास में स्वामी सहजानंद सरस्वती को एक अत्यंत महत्वपूर्ण व्यक्तित्व बनाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Jaiprakash Narayan):</b> A prominent socialist leader, freedom fighter, and key founder of the Congress Socialist Party (1934) and the leader of the 1974 Total Revolution (Sampoorna Kranti), but he did not found the Kisan Sabha.<br>• <b>Option C (Rajendra Prasad):</b> India's first President, a stalwart freedom fighter from Bihar, and chairman of the Constituent Assembly who actively participated in the Satyagraha movements, but he was not the founder of the Kisan Sabha.<br>• <b>Option D (Shri Krishna Sinha):</b> The first Chief Minister of Bihar (from 1937 to 1961), a towering political leader who led the 1937 Kisan-Zamindar agreements and temple entry movements in Bihar, but the Kisan Sabha was founded by Swami Sahajanand.",
+      "hi": "• <b>विकल्प A (जयप्रकाश नारायण):</b> एक प्रमुख समाजवादी नेता, स्वतंत्रता सेनानी, कांग्रेस सोशलिस्ट पार्टी (1934) के मुख्य संस्थाओं में से एक और 1974 के संपूर्ण क्रांति आंदोलन के नेता थे, लेकिन उन्होंने किसान सभा की स्थापना नहीं की थी।<br>• <b>विकल्प C (राजेन्द्र प्रसाद):</b> भारत के पहले राष्ट्रपति, बिहार के एक दिग्गज स्वतंत्रता सेनानी और संविधान सभा के अध्यक्ष थे जिन्होंने सत्याग्रह आंदोलनों में सक्रिय भाग लिया, परंतु वे किसान सभा के संस्थापक नहीं थे।<br>• <b>विकल्प D (श्री कृष्ण सिन्हा):</b> बिहार के पहले मुख्यमंत्री (1937 से 1961 तक), एक कद्दावर राजनीतिक नेता जिन्होंने 1937 के किसान-जमींदार समझौते और बिहार में मंदिर प्रवेश आंदोलनों का नेतृत्व किया, किंतु किसान सभा की स्थापना स्वामी सहजानंद ने की थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Foundation Date & Venue:</b> The Bihar Provincial Kisan Sabha was formally launched in November 1929 at the famous Sonepur Fair (Asia's largest cattle fair) in Bihar to address agrarian distress.<br>• <b>All India Kisan Sabha (AIKS):</b> Built upon the foundation of BPKS, the AIKS was established at the Lucknow session of the Indian National Congress in April 1936, marking the peak of peasant nationalism.<br>• <b>Bakridi Movement & Hul:</b> Swami Sahajanand Saraswati later mobilized peasants through movements against the commutation of produce rent and against zamindari excesses, moving from Gandhian nationalism to radical Marxism in his later years.<br><b>Confusion Killer:</b><br>• <b>Swami Sahajanand Saraswati</b> (Founder of Bihar Provincial Kisan Sabha in 1929 and All India Kisan Sabha in 1936) vs <b>Sahjanand's ideological shift</b> (started as a conservative ascetic/Bhumihar Brahmin reformer and later evolved into a radical peasant leader aligned with the left-wing and communist movements).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusion between BPKS Foundation Year and AIKS Foundation Year</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse 1929 (when the Bihar Provincial Kisan Sabha was founded) with 1936 (when the All India Kisan Sabha was founded at Lucknow).<br><b>Reality:</b> BPKS was founded in 1929 in Bihar by Swami Sahajanand Saraswati, whereas AIKS was established on an all-India scale in 1936 under his presidency.<br><b>Trap 2: Assuming Leftist Ideology from Inception</b> [BPSC / CDS]<br><b>Myth:</b> Students assume Swami Sahajanand Saraswati was a communist from the very beginning of his political career.<br><b>Reality:</b> He started as a traditional religious ascetic (Bhumiar Brahman socio-religious reformer) and Gandhian nationalist before turning toward peasant radicalism and socialist/communist ideologies in the mid-1930s.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>स्थापना वर्ष और स्थल:</b> कृषि संकट के समाधान के लिए नवंबर 1929 में बिहार के प्रसिद्ध सोनपुर मेले (एशिया का सबसे बड़ा पशु मेला) में बिहार प्रांतीय किसान सभा का औपचारिक शुभारंभ किया गया था।<br>• <b>अखिल भारतीय किसान सभा (AIKS):</b> BPKS की नींव पर ही अप्रैल 1936 में भारतीय राष्ट्रीय कांग्रेस के लखनऊ अधिवेशन में AIKS की स्थापना की गई, जो कृषक राष्ट्रवाद का एक प्रमुख शिखर था।<br>• <b>बकरीदी आंदोलन और संघर्ष:</b> स्वामी सहजानंद सरस्वती ने बाद में फसल के किराए के रूपांतरण और जमींदारी ज्यादतियों के खिलाफ आंदोलनों के माध्यम से किसानों को संगठित किया, और अपने जीवन के अंतिम वर्षों में गांधीवादी राष्ट्रवाद से कट्टर मार्क्सवाद की ओर अग्रसर हुए।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>स्वामी सहजानंद सरस्वती</b> (1929 में बिहार प्रांतीय किसान सभा और 1936 में अखिल भारतीय किसान सभा के संस्थापक) बनाम <b>सहजानंद की वैचारिक यात्रा</b> (शुरुआत में एक पारंपरिक तपस्वी/भूमिहार ब्राह्मण सुधारक और बाद में वामपंथी व कम्युनिस्ट आंदोलनों से जुड़े एक कट्टर किसान नेता)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: BPKS और AIKS की स्थापना के वर्षों में भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र 1929 (जब बिहार प्रांतीय किसान सभा बनी थी) को 1936 (जब लखनऊ में अखिल भारतीय किसान सभा बनी थी) के साथ मिला देते हैं।<br><b>सत्य:</b> BPKS की स्थापना 1929 में बिहार में स्वामी सहजानंद द्वारा हुई थी, जबकि AIKS का गठन अखिल स्तर पर 1936 में उनके ही नेतृत्व में हुआ था।<br><b>Trap 2: शुरुआत से ही वामपंथी विचारधारा मान लेना</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि स्वामी सहजानंद सरस्वती अपने राजनीतिक जीवन की शुरुआत से ही एक कम्युनिस्ट थे।<br><b>सत्य:</b> उन्होंने 1930 के दशक के मध्य में किसान कट्टरपंथ और समाजवादी/कम्युनिस्ट विचारधारा की ओर मुड़ने से पहले एक पारंपरिक धार्मिक तपस्वी (भूमिहार ब्राह्मण समाज-सुधारक) और गांधीवादी राष्ट्रवादी के रूप में शुरुआत की थी।"
+    },
+    "didYouKnow": {
+      "en": "Swami Sahajanand Saraswati was not just a political organizer but also a profound scholar and ascetic who renounced worldly life at the age of nineteen, later dedicating his entire existence to liberating the exploited tenant farmers of Bihar from the crushing burden of feudal dues.",
+      "hi": "स्वामी सहजानंद सरस्वती केवल एक राजनीतिक संगठनकर्ता ही नहीं, बल्कि एक प्रखर विद्वान और तपस्वी थे जिन्होंने उन्नीस वर्ष की आयु में सांसारिक जीवन त्याग दिया था, और बाद में अपना पूरा जीवन बिहार के शोषित पट्टेदार किसानों को सामंती बकाए के भारी बोझ से मुक्त कराने के लिए समर्पित कर दिया।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_43",
+    "subject": "History",
+    "topic": "Socio-Religious Reform Movements",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "All India Depressed Classes League was established by:",
+      "hi": "अखिल भारतीय दलित वर्ग लीग (All India Depressed Classes League) की स्थापना किसके द्वारा की गई थी?"
+    },
+    "options": {
+      "en": [
+        "M. Jyotiba Phule",
+        "Babu Jagjivan Ram",
+        "N.S. Kajrolkar",
+        "Dr. B.R. Ambedkar"
+      ],
+      "hi": [
+        "म. ज्योतिबा फुले",
+        "बाबू जगजीवन राम",
+        "एन. एस. काजरोलकर",
+        "डॉ. बी. आर. अम्बेडकर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept & Foundation:</b> The All India Depressed Classes League was established in 1935 by Babu Jagjivan Ram, a towering freedom fighter and social reformer from Bihar, to champion the rights, social equality, and political empowerment of marginalized and depressed classes.<br>• <b>Mechanism & Ideological Stand:</b> Babu Jagjivan Ram organized this body to unify depressed classes at the national level, challenging the rigid caste system, fighting untouchability, and demanding adequate political representation within democratic institutions alongside the national freedom movement.<br>• <b>Exam Application:</b> BPSC frequently tests leaders from Bihar who played pan-Indian roles. Babu Jagjivan Ram later served as India's longest-serving Labour Minister and first Dalit Deputy Prime Minister, making this organization a high-yield fact for Bihar-centric and national competitive exams.",
+      "hi": "• <b>अवधारणा और स्थापना:</b> अखिल भारतीय दलित वर्ग लीग (All India Depressed Classes League) की स्थापना 1935 में बिहार के महान स्वतंत्रता सेनानी और समाज सुधारक बाबू जगजीवन राम द्वारा शोषित और दलित वर्गों के अधिकारों, सामाजिक समानता तथा राजनीतिक सशक्तिकरण के लिए की गई थी।<br>• <b>प्रक्रिया और वैचारिक रुख:</b> बाबू जगजीवन राम ने राष्ट्रीय स्तर पर दलित वर्गों को एकजुट करने, कठोर जाति व्यवस्था को चुनौती देने, छुआछूत के खिलाफ लड़ने और राष्ट्रीय स्वतंत्रता आंदोलन के साथ लोकतांत्रिक संस्थाओं में पर्याप्त राजनीतिक प्रतिनिधित्व की मांग करने के लिए इस निकाय का गठन किया था।<br>• <b>परीक्षा अनुप्रयोग:</b> बीपीएससी अक्सर उन नेताओं से जुड़े प्रश्न पूछता है जिनका संबंध बिहार से हो और जिन्होंने अखिल भारतीय भूमिका निभाई हो। बाबू जगजीवन राम बाद में भारत के सबसे लंबे समय तक श्रम मंत्री और पहले दलित उप प्रधानमंत्री रहे, जिससे यह संगठन बिहार-केंद्रित और राष्ट्रीय परीक्षाओं के लिए अत्यंत महत्वपूर्ण है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (M. Jyotiba Phule):</b> Jyotiba Phule established the <i>Satyashodhak Samaj</i> (Society of Seekers of Truth) in 1873 in Maharashtra to fight caste oppression and advocate for education among lower castes and women. He is not associated with the All India Depressed Classes League.<br>• <b>Option C (N.S. Kajrolkar):</b> N.S. Kajrolkar was a prominent Dalit leader associated with the All India Scheduled Castes Federation and the Congress, but he did not found this specific League.<br>• <b>Option D (Dr. B.R. Ambedkar):</b> Dr. B.R. Ambedkar founded the <i>Bahishkrit Hitakarini Sabha</i> (1924), the <i>Independent Labour Party</i> (1936), and the <i>All India Scheduled Castes Federation</i> (1942), but the All India Depressed Classes League (1935) was established by Babu Jagjivan Ram.",
+      "hi": "• <b>विकल्प A (म. ज्योतिबा फुले):</b> ज्योतिबा फुले ने 1873 में महाराष्ट्र में जातिगत उत्पीड़न के खिलाफ लड़ने और निचली जातियों व महिलाओं के बीच शिक्षा की वकालत करने के लिए <i>सत्यशोधक समाज</i> की स्थापना की थी। उनका अखिल भारतीय दलित वर्ग लीग से कोई संबंध नहीं है।<br>• <b>विकल्प C (एन. एस. काजरोलकर):</b> एन. एस. काजरोलकर एक प्रमुख दलित नेता थे जो ऑल इंडिया शेड्यूल कास्ट्स फेडरेशन और कांग्रेस से जुड़े थे, लेकिन उन्होंने इस विशिष्ट लीग की स्थापना नहीं की थी।<br>• <b>विकल्प D (डॉ. बी. आर. अम्बेडकर):</b> डॉ. बी. आर. अम्बेडकर ने <i>बहिष्कृत हितकारिणी सभा</i> (1924), <i>इंडिपेंडेंट लेबर पार्टी</i> (1936), और <i>ऑल इंडिया शेड्यूल कास्ट्स फेडरेशन</i> (1942) की स्थापना की थी, लेकिन अखिल भारतीय दलित वर्ग लीग (1935) की स्थापना बाबू जगजीवन राम द्वारा की गई थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Founding Year & Context:</b> Established in 1935, the All India Depressed Classes League worked closely alongside the Indian National Congress to mainstream Dalit rights into the freedom struggle.<br>• <b>Babu Jagjivan Ram's Legacy:</b> Affectionately known as 'Babuji', he was born in Chandwa, Bihar, and became a member of the Constituent Assembly, championing fundamental rights and social justice.<br>• <b>Major Dalit Organizations Comparison:</b> Knowing which leader founded which sabha or federation is a staple of UPSC, BPSC, and SSC exams.<br><b>Confusion Killer:</b><br>• <b>All India Depressed Classes League (1935)</b> founded by <i>Babu Jagjivan Ram</i> vs <b>All India Depressed Classes Association (1930)</b> founded by <i>M.C. Rajah</i> vs <b>Bahishkrit Hitakarini Sabha (1924)</b> and <b>Scheduled Castes Federation (1942)</b> founded by <i>Dr. B.R. Ambedkar</i>. Students frequently mix up Rajah, Ram, and Ambedkar due to similar organization names.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Ambedkar vs Jagjivan Ram Organization Attribution</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants automatically assume that any organization working for depressed classes or untouchables in British India was founded by Dr. B.R. Ambedkar.<br><b>Reality:</b> While Ambedkar was the undisputed tallest icon of the Dalit movement, parallel organizations like the Depressed Classes League (1935) were founded by independent leaders like Babu Jagjivan Ram to broaden the political coalition against untouchability.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>स्थापना वर्ष और संदर्भ:</b> 1935 में स्थापित, अखिल भारतीय दलित वर्ग लीग ने दलित अधिकारों को स्वतंत्रता संग्राम की मुख्यधारा में शामिल करने के लिए भारतीय राष्ट्रीय कांग्रेस के साथ मिलकर काम किया था।<br>• <b>बाबू जगजीवन राम की विरासत:</b> जिन्हें प्यार से 'बाबूजी' कहा जाता है, उनका जन्म चंदवा, बिहार में हुआ था और वे संविधान सभा के सदस्य बने, जिन्होंने मौलिक अधिकारों और सामाजिक न्याय की पुरजोर वकालत की।<br>• <b>प्रमुख दलित संगठनों की तुलना:</b> किस नेता ने कौन सी सभा या फेडरेशन की स्थापना की, यह यूपीएससी, बीपीएससी और एसएससी परीक्षाओं का एक मुख्य हिस्सा है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अखिल भारतीय दलित वर्ग लीग (1935)</b> के संस्थापक <i>बाबू जगजीवन राम</i> थे, जबकि <b>अखिल भारतीय दलित वर्ग एसोसिएशन (1930)</b> के संस्थापक <i>एम. सी. राजा</i> थे और <b>बहिष्कृत हितकारिणी सभा (1924)</b> व <b>शेड्यूल कास्ट्स फेडरेशन (1942)</b> के संस्थापक <i>डॉ. बी. आर. अम्बेडकर</i> थे। समान नामों के कारण छात्र अक्सर राजा, राम और अम्बेडकर में भ्रमित हो जाते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अम्बेडकर बनाम जगजीवन राम संगठन का श्रेय</b> [BPSC / UPSC / CDS]<br><b>Myth (भ्रम):</b> छात्र स्वतः मान लेते हैं कि ब्रिटिश भारत में दलितों या अछूतों के लिए काम करने वाला कोई भी संगठन डॉ. बी. आर. अम्बेडकर द्वारा ही स्थापित किया गया था।<br><b>Reality (सत्य):</b> हालांकि अम्बेडकर दलित आंदोलन के सबसे ऊंचे प्रतीक थे, लेकिन छुआछूत के खिलाफ राजनीतिक गठबंधन को व्यापक बनाने के लिए बाबू जगजीवन राम जैसे स्वतंत्र नेताओं ने दलित वर्ग लीग (1935) जैसे समानांतर संगठनों की स्थापना की थी।"
+    },
+    "didYouKnow": {
+      "en": "Babu Jagjivan Ram holds the monumental distinction of being a minister in every single Indian Cabinet from 1946 (Interim Government) until 1979—spanning over three decades under Jawaharlal Nehru, Lal Bahadur Shastri, Indira Gandhi, and Morarji Desai, a political record unmatched in Indian parliamentary history.",
+      "hi": "बाबू जगजीवन राम के नाम यह ऐतिहासिक रिकॉर्ड है कि वे 1946 (अंतरिम सरकार) से लेकर 1979 तक भारत के हर एक केंद्रीय मंत्रिमंडल में मंत्री रहे—यानी तीन दशकों से अधिक समय तक जवाहरलाल नेहरू, लाल बहादुर शास्त्री, इंदिरा गांधी और मोरारजी Desai के अधीन कार्य किया, जो भारतीय संसदीय इतिहास में अद्वितीय है।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_44",
+    "subject": "History",
+    "topic": "Quit India, INA & Independence (1940-1947)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The Pakistan Resolution (1940) was drafted by:",
+      "hi": "पाकिस्तान प्रस्ताव (1940) का मसौदा किसके द्वारा तैयार किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Fazlul Haque",
+        "Sikandar Hayat Khan",
+        "Muhammad Ali Jinnah",
+        "Rahmat Ali"
+      ],
+      "hi": [
+        "फजलुल हक",
+        "सिकंदर हयात खान",
+        "मुहम्मद अली जिन्ना",
+        "रहमत अली"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Lahore Resolution 1940):</b> The Pakistan Resolution, formally passed at the Lahore session of the Muslim League in March 1940, demanded autonomous and sovereign Muslim-majority zones in the northwestern and eastern parts of British India.<br>• <b>Drafting Responsibility:</b> Although Muhammad Ali Jinnah presided over the session and provided the overarching political vision, the actual text and drafting of the resolution were carried out by <b>Sir Sikandar Hayat Khan</b>, the then Premier of Punjab and leader of the Unionist Party.<br>• <b>Exam Application:</b> BPSC frequently tests the precise distinction between who drafted, who moved, and who presided over historical resolutions: Sikandar Hayat Khan drafted it, A.K. Fazlul Huq moved it, and Jinnah presided over the session.",
+      "hi": "• <b>अवधारणा (लाहौर प्रस्ताव 1940):</b> मार्च 1940 में मुस्लिम लीग के लाहौर अधिवेशन में पारित पाकिस्तान प्रस्ताव में ब्रिटिश भारत के उत्तर-पश्चिमी और पूर्वी क्षेत्रों में स्वायत्त और संप्रभु मुस्लिम बहुसंख्यक क्षेत्रों की मांग की गई थी।<br>• <b>मसौदा तैयार करने की जिम्मेदारी:</b> यद्यपि मुहम्मद अली जिन्ना ने इस सत्र की अध्यक्षता की और राजनीतिक दृष्टिकोण प्रदान किया, लेकिन इस प्रस्ताव का वास्तविक पाठ और मसौदा पंजाब के तत्कालीन प्रीमियर और यूनियनिस्ट पार्टी के नेता <b>सर सिकंदर हयात खान</b> द्वारा तैयार किया गया था।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC अक्सर ऐतिहासिक प्रस्तावों का मसौदा तैयार करने वाले, उसे पेश करने वाले और उसकी अध्यक्षता करने वाले व्यक्तियों के बीच सूक्ष्म अंतर पूछता है: सिकंदर हयात खान ने इसका मसौदा तैयार किया, ए.के. फजलुल हक ने इसे पेश किया, और जिन्ना ने सत्र की अध्यक्षता की।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Fazlul Haque):</b> A.K. Fazlul Huq (Premier of Bengal) did not draft the resolution; instead, he was the prominent leader who formally moved or presented the Pakistan Resolution at the Lahore session.<br>• <b>Option C (Muhammad Ali Jinnah):</b> Jinnah presided over the 1940 Lahore session and shaped the demand for Pakistan, but he entrusted the drafting of the resolution to Sikandar Hayat Khan.<br>• <b>Option D (Rahmat Ali):</b> Choudhry Rahmat Ali was a Cambridge student who coined the term 'Pakistan' in his 1933 pamphlet 'Now or Never', but he had no direct hand in drafting the 1940 Lahore Resolution.",
+      "hi": "• <b>विकल्प A (फजलुल हक):</b> ए.के. फजलुल हक (बंगाल के प्रीमियर) ने प्रस्ताव का मसौदा तैयार नहीं किया था; इसके बजाय, वे वह प्रमुख नेता थे जिन्होंने लाहौर अधिवेशन में औपचारिक रूप से पाकिस्तान प्रस्ताव को प्रस्तुत या पेश किया था।<br>• <b>विकल्प C (मुहम्मद अली जिन्ना):</b> जिन्ना ने 1940 के लाहौर सत्र की अध्यक्षता की और पाकिस्तान की मांग को आकार दिया, लेकिन उन्होंने प्रस्ताव का मसौदा तैयार करने का कार्य सिकंदर हयात खान को सौंपा था।<br>• <b>विकल्प D (रहमत अली):</b> चौधरी रहमत अली एक कैम्ब्रिज के छात्र थे जिन्होंने अपने 1933 के पर्चे 'नाउ ऑर नेवर' में 'पाकिस्तान' शब्द गढ़ा था, लेकिन 1940 के लाहौर प्रस्ताव का मसौदा तैयार करने में उनकी कोई प्रत्यक्ष भूमिका नहीं थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>The Lahore Session Triad:</b> Remember the clear division of roles in March 1940: Drafted by Sikandar Hayat Khan (Punjab Premier), Moved by A.K. Fazlul Huq (Bengal Premier), and Seconded by Chaudhry Khaliquzzaman.<br>• <b>Origin of the Name 'Pakistan':</b> The word 'Pakistan' (referring to Punjab, Afghan province, Kashmir, Sindh, and Baluchistan) was coined in 1933 by Choudhry Rahmat Ali, though the Muslim League leadership initially dismissed it as a 'student scheme'.<br>• <b>Two-Nation Theory Formalization:</b> Jinnah famously declared in his presidential address at this Lahore session that Hindus and Muslims belong to two different religious philosophies, social customs, and literatures.<br><b>Confusion Killer:</b><br>• <b>Sikandar Hayat Khan</b> (Drafted the 1940 Lahore Resolution) vs <b>A.K. Fazlul Huq</b> (Moved/Presented the 1940 Lahore Resolution) vs <b>Choudhry Rahmat Ali</b> (Coined the term 'Pakistan' in 1933).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Jinnah as the Drafter</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants automatically assume that because Jinnah was the undisputed supreme leader of the Muslim League demanding Pakistan, he personally wrote and drafted the 1940 Lahore Resolution.<br><b>Reality:</b> Jinnah was the ideological head and presiding officer, but the practical administrative drafting was assigned to regional heavyweights like Sikandar Hayat Khan to build consensus within provincial ministries.<br><b>Trap 2: Origin of the Word vs 1940 Resolution</b> [SSC / State PCS]<br><b>Myth:</b> Students confuse Choudhry Rahmat Ali's 1933 coinage of 'Pakistan' with the official adoption of the Pakistan Resolution at Lahore in 1940.<br><b>Reality:</b> Rahmat Ali operated outside official League circles for years, and the League only formally adopted a separate homeland objective at Lahore in 1940.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>लाहौर अधिवेशन त्रय (Triad):</b> मार्च 1940 में भूमिकाओं का स्पष्ट विभाजन याद रखें: मसौदा सिकंदर हयात खान (पंजाब प्रीमियर) ने तैयार किया, प्रस्ताव ए.के. फजलुल हक (बंगाल प्रीमियर) ने पेश किया, और चौधरी खलीकुज्जमान ने इसका समर्थन किया।<br>• <b>'पाकिस्तान' नाम की उत्पत्ति:</b> 'पाकिस्तान' शब्द (पंजाब, अफ़ग़ान प्रांत, कश्मीर, सिंध और बलूचिस्तान को मिलाकर) 1933 में चौधरी रहमत अली द्वारा गढ़ा गया था, हालांकि मुस्लिम लीग के नेतृत्व ने शुरुआत में इसे 'छात्रों की योजना' कहकर खारिज कर दिया था।<br>• <b>द्वि-राष्ट्र सिद्धांत का औपचारिकीकरण:</b> जिन्ना ने इस लाहौर सत्र के अपने अध्यक्षीय भाषण में प्रसिद्ध रूप से घोषणा की कि हिंदू और मुस्लिम दो अलग-अलग धार्मिक दर्शन, सामाजिक रीति-रिवाजों और साहित्यों से संबंधित हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सिकंदर हयात खान</b> (1940 के लाहौर प्रस्ताव का मसौदा तैयार किया) बनाम <b>ए.के. फजलुल हक</b> (1940 के लाहौर प्रस्ताव को पेश किया) बनाम <b>चौधरी रहमत अली</b> (1933 में 'पाकिस्तान' शब्द गढ़ा)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: जिन्ना को मसौदाकार मानना</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र स्वतः मान लेते हैं कि चूँकि जिन्ना पाकिस्तान की मांग करने वाले मुस्लिम लीग के सर्वसम्मत सर्वोच्च नेता थे, इसलिए उन्होंने ही व्यक्तिगत रूप से 1940 के लाहौर प्रस्ताव को लिखा और उसका मसौदा तैयार किया था।<br><b>सत्य:</b> जिन्ना वैचारिक प्रमुख और पीठासीन अधिकारी थे, लेकिन प्रांतीय मंत्रालयों के भीतर आम सहमति बनाने के लिए व्यावहारिक प्रशासनिक मसौदा तैयार करने का काम सिकंदर हयात खान जैसे क्षेत्रीय दिग्गजों को सौंपा गया था।<br><b>ट्रैप 2: शब्द की उत्पत्ति बनाम 1940 का प्रस्ताव</b> [SSC / State PCS]<br><b>भ्रम:</b> छात्र चौधरी रहमत अली द्वारा 1933 में 'पाकिस्तान' शब्द गढ़े जाने को 1940 में लाहौर में पाकिस्तान प्रस्ताव के आधिकारिक तौर पर अपनाने से मिला देते हैं।<br><b>सत्य:</b> रहमत अली वर्षों तक आधिकारिक लीग के दायरे से बाहर काम करते रहे, और लीग ने केवल 1940 में लाहौर में एक अलग मातृभूमि के उद्देश्य को औपचारिक रूप से अपनाया था।"
+    },
+    "didYouKnow": {
+      "en": "Interestingly, Sir Sikandar Hayat Khan was a staunch supporter of a united Punjab within a loose Indian federation and strongly opposed the partition of Punjab, yet ironically, he authored the very foundational text that paved the path for Pakistan's creation.",
+      "hi": "दिलचस्प बात यह है कि सर सिकंदर हयात खान एक ढीले भारतीय संघ के भीतर एक संयुक्त पंजाब के कट्टर समर्थक थे और उन्होंने पंजाब के विभाजन का कड़ाई से विरोध किया था, फिर भी विडंबना यह है कि उन्होंने ही उस मूल पाठ को लिखा जिसने पाकिस्तान के निर्माण का मार्ग प्रशस्त किया।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_45",
+    "subject": "History",
+    "topic": "Quit India, INA & Independence (1940-1947)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "In which year was the Indian National Army (INA) founded?",
+      "hi": "किस वर्ष आई.एन.ए. (आज़ाद हिंद फ़ौज) की स्थापना हुई थी?"
+    },
+    "options": {
+      "en": [
+        "1943",
+        "1941",
+        "1942",
+        "1940"
+      ],
+      "hi": [
+        "1943",
+        "1941",
+        "1942",
+        "1940"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Indian National Army (INA), popularly known as Azad Hind Fauj, was formally founded in 1942 in Southeast Asia (primarily Malaya and Singapore) with the primary objective of securing India's independence from British colonial rule through armed struggle.<br>• <b>Mechanism / Key Facts:</b> The initial conception and formation of the INA in 1942 were spearheaded by Captain Mohan Singh, an officer of the British Indian Army who was captured by Japanese forces after the fall of Singapore. It comprised thousands of Indian Prisoners of War (POWs) who chose to join the armed resistance rather than suffer miserable camp conditions under Japanese captivity, later receiving immense impetus when Rash Behari Bose handed over leadership to Netaji Subhas Chandra Bose in 1943.<br>• <b>Exam Application:</b> Competitive exams like BPSC and UPSC frequently test the distinction between the <i>initial formation year (1942 by Mohan Singh)</i> and the <i>reorganization/provisional government phase (1943 by Subhas Chandra Bose in Singapore)</i>, making 1942 the correct foundational year.",
+      "hi": "• <b>अवधारणा:</b> भारतीय राष्ट्रीय सेना (INA), जिसे लोकप्रिय रूप से आज़ाद हिंद फ़ौज के नाम से जाना जाता है, की स्थापना आधिकारिक तौर पर वर्ष 1942 में दक्षिण-पूर्व एशिया (मुख्य रूप से मलाया और सिंगापुर) में सशस्त्र संघर्ष के माध्यम से ब्रिटिश औपनिवेशिक शासन से भारत की स्वतंत्रता सुरक्षित करने के प्राथमिक उद्देश्य के साथ की गई थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> 1942 में INA की प्रारंभिक अवधारणा और गठन का नेतृत्व ब्रिटिश भारतीय सेना के एक अधिकारी कैप्टन मोहन सिंह द्वारा किया गया था, जिन्हें सिंगापुर के पतन के बाद जापानी सेना ने बंदी बना लिया था। इसमें हजारों भारतीय युद्धबंदी (POWs) शामिल थे जिन्होंने जापानी कैद में दयनीय शिविर स्थितियों में रहने के बजाय सशस्त्र प्रतिरोध में शामिल होना चुना, और बाद में 1943 में जब रास बिहारी बोस ने नेताजी सुभाष चंद्र बोस को नेतृत्व सौंपा, तो इसे अपार गति मिली।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और UPSC जैसी प्रतियोगी परीक्षाएं अक्सर <i>प्रारंभिक स्थापना वर्ष (1942 मोहन सिंह द्वारा)</i> और <i>पुनर्गठन/अस्थायी सरकार चरण (1943 सुभाष चंद्र बोस द्वारा सिंगापुर में)</i> के बीच के अंतर का परीक्षण करती हैं, जिससे 1942 सही संस्थापक वर्ष बन जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1943):</b> While 1943 marks the momentous year when Netaji Subhas Chandra Bose arrived in Singapore, assumed supreme command of the INA, and established the Provisional Government of Free India (Arzi Hukumat-e-Hind), it is the year of <i>reorganization and peak expansion</i>, not the initial founding year.<br>• <b>Option B (1941):</b> The year 1941 is notable in Subhas Chandra Bose's escape from British surveillance in India (the Great Escape to Germany via Peshawar and Kabul), but the INA had not yet been conceptualized or founded.<br>• <b>Option D (1940):</b> In 1940, Subhas Chandra Bose was arrested due to the Holwell Monument agitation in Calcutta and later placed under house arrest before his escape, with no connection to the creation of the INA.",
+      "hi": "• <b>विकल्प A (1943):</b> हालांकि 1943 वह महत्वपूर्ण वर्ष है जब नेताजी सुभाष चंद्र बोस सिंगापुर पहुंचे, INA की सर्वोच्च कमान संभाली और स्वतंत्र भारत की अनंतिम सरकार (आर्ज़ी हुकूमत-ए-हिंद) की स्थापना की, यह शुरुआती स्थापना वर्ष नहीं बल्कि <i>पुनर्गठन और चरम विस्तार</i> का वर्ष है।<br>• <b>विकल्प B (1941):</b> वर्ष 1941 भारत में सुभाष चंद्र बोस के ब्रिटिश निगरानी से पलायन (पेशावर और काबुल के रास्ते जर्मनी के लिए द ग्रेट एस्केप) के लिए उल्लेखनीय है, लेकिन तब तक INA की अवधारणा या स्थापना नहीं हुई थी।<br>• <b>विकल्प D (1940):</b> 1940 में, कलकत्ता में हॉलवेल स्मारक आंदोलन के कारण सुभाष चंद्र बोस को गिरफ्तार किया गया था और बाद में उनके भागने से पहले उन्हें नजरबंद कर दिया गया था, जिसका INA के निर्माण से कोई संबंध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Foundational Figures:</b> Captain Mohan Singh conceived the idea and formed the first division of the INA in 1942, while veteran nationalist leader Rash Behari Bose organized the Indian Independence League and laid the groundwork in Southeast Asia.<br>• <b>Netaji's Leadership (1943):</b> Subhas Chandra Bose arrived in Southeast Asia from Germany via a perilous submarine journey in 1943, giving the iconic battle cry 'Dilli Chalo' and establishing the Provisional Government of Free India.<br>• <b>Red Fort Trials (1945-46):</b> The historic court-martials of INA officers (Shah Nawaz Khan, G.S. Dhillon, and Prem Sahgal) at the Red Fort ignited unprecedented nationwide anti-British upsurge and sympathy.<br><b>Confusion Killer:</b><br>• <b>1942 (Initial Foundation)</b> under Captain Mohan Singh with Japanese backing and Indian POWs vs <b>1943 (Revival & Command Shift)</b> when Netaji Subhas Chandra Bose took over absolute leadership and expanded it into a massive national liberation movement.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Foundation Year vs Subhas Chandra Bose's Takeover</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants automatically associate the INA exclusively with Subhas Chandra Bose and choose 1943 as its founding year.<br><b>Reality:</b> The INA was originally conceptualized and founded in 1942 by Captain Mohan Singh; Bose took command a year later in 1943.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संस्थापक व्यक्ति:</b> कैप्टन मोहन सिंह ने 1942 में INA का विचार सोचा और इसकी पहली टुकड़ी बनाई, जबकि दिग्गज राष्ट्रवादी नेता रास बिहारी बोस ने भारतीय स्वतंत्रता लीग का आयोजन किया और दक्षिण-पूर्व एशिया में आधार तैयार किया।<br>• <b>नेताजी का नेतृत्व (1943):</b> सुभाष चंद्र बोस 1943 में जर्मनी से एक खतरनाक पनडुब्बी यात्रा के माध्यम से दक्षिण-पूर्व एशिया पहुंचे, उन्होंने 'दिल्लीचलो' का प्रतिष्ठित युद्धनाग बजाया और स्वतंत्र भारत की अनंतिम सरकार की स्थापना की।<br>• <b>लाल किला मुकदमा (1945-46):</b> लाल किले में INA अधिकारियों (शाहनवाज खान, जी.एस. ढिल्लों और प्रेम सहगल) के ऐतिहासिक कोर्ट-मार्शल ने देश भर में अभूतपूर्व राष्ट्रव्यापी ब्रिटिश विरोधी रोष और सहानुभूति को जन्म दिया।<br><b>कन्फ़्यूज़न किलर:</b><br>• कैप्टन मोहन सिंह के अधीन जापानी समर्थन और भारतीय युद्धबंदियों के साथ <b>1942 (प्रारंभिक स्थापना)</b> बनाम जब नेताजी सुभाष चंद्र बोस ने पूर्ण नेतृत्व संभाला और इसे एक बड़े राष्ट्रीय मुक्ति आंदोलन में विस्तारित किया <b>1943 (पुनरुत्थान और कमान परिवर्तन)</b>।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्थापना वर्ष बनाम सुभाष चंद्र बोस का कार्यभार संभालना</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र स्वचालित रूप से INA को विशेष रूप से सुभाष चंद्र बोस से जोड़ते हैं और इसके संस्थापक वर्ष के रूप में 1943 चुनते हैं।<br><b>सत्य:</b> INA की मूल रूप से कल्पना और स्थापना 1942 में कैप्टन मोहन सिंह द्वारा की गई थी; बोस ने एक साल बाद 1943 में कमान संभाली थी।"
+    },
+    "didYouKnow": {
+      "en": "The INA had an entirely dedicated women's combat regiment named the 'Jhansi Regiment' (Rani of Jhansi Regiment), led by Captain Lakshmi Sahgal, making it one of the very few all-female military combat units of World War II.",
+      "hi": "INA में 'झांसी रेजीमेंट' (रानी झांसी रेजीमेंट) नामक महिलाओं की एक पूरी तरह से समर्पित लड़ाकू रेजिमेंट थी, जिसका नेतृत्व कैप्टन लक्ष्मी सहगल ने किया था, जो इसे द्वितीय विश्व युद्ध की बहुत कम पूर्ण-महिला सैन्य लड़ाकू इकाइयों में से एक बनाती है।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_46",
+    "subject": "History",
+    "topic": "Quit India, INA & Independence (1940-1947)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Who was the Prime Minister of England when India attained independence?",
+      "hi": "भारत की आज़ादी के समय इंग्लैंड का प्रधानमंत्री कौन था?"
+    },
+    "options": {
+      "en": [
+        "W. Churchill",
+        "Clement Attlee",
+        "Harold Macmillan",
+        "None of these"
+      ],
+      "hi": [
+        "विंस्टन चर्चिल",
+        "क्लीमेंट एटली",
+        "हैरोल्ड मैकमिलन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Clement Attlee):</b> Clement Attlee served as the Prime Minister of the United Kingdom from July 1945 to October 1951, heading the Labour Party government that officially transferred power to India on 15 August 1947.<br>• <b>Mechanism / Key Facts:</b> Attlee's administration was ideologically committed to decolonization and Indian self-determination, leading to the dispatch of the Cabinet Mission in 1946 and the announcement of the Mountbatten Plan, culminating in the Indian Independence Act 1947 passed by the British Parliament.<br>• <b>Exam Application:</b> BPSC, UPSC, and SSC frequently test this fact to distinguish between the wartime PM (Winston Churchill) who opposed Indian independence and the postwar Labour PM who actually granted it.",
+      "hi": "• <b>अवधारणा (क्लीमेंट एटली):</b> क्लीमेंट एटली जुलाई 1945 से अक्टूबर 1951 तक यूनाइटेड किंगडम के प्रधानमंत्री रहे और उन्होंने लेबर पार्टी की सरकार का नेतृत्व किया जिसने 15 अगस्त 1947 को भारत को आधिकारिक रूप से सत्ता सौंपी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> एटली का प्रशासन वैचारिक रूप से उपनिवेशवाद-विरोधी और भारतीय आत्मनिर्णय के प्रति प्रतिबद्ध था, जिसके परिणामस्वरूप 1946 में कैबिनेट मिशन भेजा गया और माउंटबेटन योजना की घोषणा हुई, जिससे ब्रिटिश संसद द्वारा भारतीय स्वतंत्रता अधिनियम 1947 पारित किया गया।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, UPSC और SSC अक्सर इस तथ्य का परीक्षण करते हैं कि युद्धकालीन प्रधानमंत्री (विंस्टन चर्चिल), जिन्होंने भारतीय स्वतंत्रता का विरोध किया था, और युद्धोत्तर लेबर प्रधानमंत्री, जिन्होंने वास्तव में इसे प्रदान किया, के बीच अंतर स्पष्ट किया जा सके।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Winston Churchill):</b> Winston Churchill was the Conservative Prime Minister of the UK during World War II (1940–1945) and strongly opposed Indian self-rule (famous for calling Gandhi a 'seditious fakir'). He was defeated in the July 1945 general election before India's independence.<br>• <b>Option C (Harold Macmillan):</b> Harold Macmillan served as the British Prime Minister much later, from 1957 to 1963, and is famous for his 'Wind of Change' speech regarding African decolonization, long after Indian independence.<br>• <b>Option D (None of these):</b> Incorrect because Option B (Clement Attlee) is the correct historical Prime Minister of England during India's independence in August 1947.",
+      "hi": "• <b>विकल्प A (विंस्टन चर्चिल):</b> विंस्टन चर्चिल द्वितीय विश्व युद्ध (1940-1945) के दौरान यूके के कंजर्वेटिव प्रधानमंत्री थे और उन्होंने भारतीय स्वशासन का कड़ा विरोध किया था (गांधीजी को 'देशद्रोही फकीर' कहने के लिए कुख्यात)। भारत की आज़ादी से पहले जुलाई 1945 के आम चुनाव में वे हार गए थे।<br>• <b>विकल्प C (हैरोल्ड मैकमिलन):</b> हैरोल्ड मैकमिलन बहुत बाद में 1957 से 1963 तक ब्रिटिश प्रधानमंत्री रहे और अफ्रीकी उपनिवेशवाद मुक्ति के संबंध में अपने 'विंड ऑफ चेंज' भाषण के लिए जाने जाते हैं।<br>• <b>विकल्प D (उपर्युक्त में से कोई नहीं):</b> यह गलत है क्योंकि विकल्प B (क्लीमेंट एटली) अगस्त 1947 में भारत की आज़ादी के समय इंग्लैंड के सही ऐतिहासिक प्रधानमंत्री हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Labour Party Ideology:</b> Unlike the Conservative Party led by Churchill, the British Labour Party under Attlee had long maintained a sympathetic stance toward the Indian National Congress and self-governance demands.<br>• <b>Cabinet Mission Plan (1946):</b> Sent by Attlee’s government to broker a peaceful transfer of power and establish a Constituent Assembly, laying the institutional blueprint for independent India.<br>• <b>Mountbatten Plan (June 3, 1947):</b> The final blueprint announced under Attlee's administration that partitioned British India into the two separate dominions of India and Pakistan.<br><b>Confusion Killer:</b><br>• <b>Winston Churchill</b> (wartime Conservative PM, opposed Indian independence, 1940–1945) vs <b>Clement Attlee</b> (postwar Labour PM, oversaw Indian independence in August 1947).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusion Between Wartime and Independence PMs</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants often assume Winston Churchill remained in office through the entirety of the 1940s and thus oversaw the 1947 independence.<br><b>Reality:</b> Churchill's wartime coalition government collapsed immediately after WWII, and the Labour Party won a landslide victory under Clement Attlee in July 1945, two years prior to Indian independence.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>लेबर पार्टी की विचारधारा:</b> चर्चिल के नेतृत्व वाली कंजर्वेटिव पार्टी के विपरीत, एटली के अधीन ब्रिटिश लेबर पार्टी का भारतीय राष्ट्रीय कांग्रेस और स्वशासन की माँगों के प्रति लंबे समय से सहानुभूतिपूर्ण रुख रहा था।<br>• <b>कैबिनेट मिशन योजना (1946):</b> सत्ता के शांतिपूर्ण हस्तांतरण और एक संविधान सभा की स्थापना के लिए एटली की सरकार द्वारा भेजा गया, जिसने स्वतंत्र भारत के लिए संस्थागत खाका तैयार किया।<br>• <b>माउंटबेटन योजना (3 जून 1947):</b> एटली के प्रशासन के तहत घोषित अंतिम खाका जिसने ब्रिटिश भारत को भारत और पाकिस्तान नामक दो अलग डोमिनियन में विभाजित किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>विंस्टन चर्चिल</b> (युद्धकालीन कंजर्वेटिव पीएम, भारतीय स्वतंत्रता का विरोध किया, 1940-1945) बनाम <b>क्लीमेंट एटली</b> (युद्धोत्तर लेबर पीएम, अगस्त 1947 में भारतीय स्वतंत्रता की देखरेख की)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: युद्धकालीन और स्वतंत्रता के समय के प्रधानमंत्रियों के बीच भ्रम</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर यह मान लेते हैं कि विंस्टन चर्चिल 1940 के दशक के अंत तक पद पर बने रहे और इस प्रकार उन्होंने 1947 की स्वतंत्रता की देखरेख की।<br><b>सत्य:</b> द्वितीय विश्व युद्ध के तुरंत बाद चर्चिल की सरकार गिर गई और भारतीय स्वतंत्रता से दो साल पहले जुलाई 1945 में क्लीमेंट एटली के नेतृत्व में लेबर पार्टी ने भारी बहुमत से जीत हासिल की।"
+    },
+    "didYouKnow": {
+      "en": "Clement Attlee was a member of the historic Simon Commission (1927–1930) dispatched to review constitutional reform in India, giving him firsthand knowledge of the Indian political landscape long before he became Prime Minister and granted independence.",
+      "hi": "क्लीमेंट एटली भारत में संवैधानिक सुधारों की समीक्षा के लिए भेजे गए ऐतिहासिक साइमन कमीशन (1927-1930) के सदस्य थे, जिससे उन्हें प्रधानमंत्री बनने और स्वतंत्रता प्रदान करने से बहुत पहले ही भारतीय राजनीतिक परिदृश्य का प्रत्यक्ष ज्ञान मिल गया था।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_47",
+    "subject": "History",
+    "topic": "Quit India, INA & Independence (1940-1947)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The Indian Independence Act, 1947 came into force (received Royal Assent) on:",
+      "hi": "भारतीय स्वतंत्रता अधिनियम, 1947 कब लागू हुआ (शाही स्वीकृति मिली)?"
+    },
+    "options": {
+      "en": [
+        "August 14, 1947",
+        "July 10, 1947",
+        "July 18, 1947",
+        "July 4, 1947"
+      ],
+      "hi": [
+        "अगस्त 14, 1947",
+        "जुलाई 10, 1947",
+        "जुलाई 18, 1947",
+        "जुलाई 4, 1947"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Indian Independence Act, 1947):</b> The historic legislation framed by the British Parliament to partition British India into two independent dominions—India and Pakistan—which officially came into effect upon receiving Royal Assent on July 18, 1947.<br>• <b>Mechanism / Legislative Timeline:</b> The Indian Independence Bill was first introduced in the British House of Commons by Prime Minister Clement Attlee on July 4, 1947, passed through both houses rapidly, and attained final legal sanction as an Act through the formal Royal Assent granted by King George VI on July 18, 1947.<br>• <b>Exam Application:</b> A classic factual question frequently asked in BPSC and state PCS exams to distinguish between the bill introduction date, passage dates, royal assent date (July 18, 1947), and the actual date of independence transfer of power (August 15, 1947).",
+      "hi": "• <b>अवधारणा (भारतीय स्वतंत्रता अधिनियम, 1947):</b> ब्रिटिश संसद द्वारा ब्रिटिश भारत को भारत और पाकिस्तान नामक दो स्वतंत्र डोमिनियन में विभाजित करने के लिए बनाया गया ऐतिहासिक कानून, जिसे शाही स्वीकृति मिलने पर आधिकारिक रूप से अधिनियमित किया गया था।<br>• <b>प्रक्रिया / विधायी समयरेखा:</b> भारतीय स्वतंत्रता विधेयक को पहली बार प्रधानमंत्री क्लेमेंट एटली द्वारा 4 जुलाई, 1947 को ब्रिटिश हाउस ऑफ कॉमन्स में पेश किया गया था, जो दोनों सदनों से तेजी से पारित होने के बाद 18 जुलाई, 1947 को किंग जॉर्ज षष्ठम (George VI) की शाही स्वीकृति पाकर कानून बन गया।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाओं में यह अंतर स्पष्ट करने के लिए पूछा जाने वाला एक महत्वपूर्ण तथ्यात्मक प्रश्न है कि विधेयक पेश करने की तिथि, शाही स्वीकृति की तिथि (18 जुलाई, 1947) और सत्ता हस्तांतरण व स्वतंत्रता की तिथि (15 अगस्त, 1947) अलग-अलग हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (August 14, 1947):</b> This date marks the official creation and independence day of Pakistan, as power was transferred to Pakistan a day earlier to allow its Governor-General Muhammad Ali Jinnah to attend ceremonies in Karachi, making it incorrect for the enactment of the British Act.<br>• <b>Option B (July 10, 1947):</b> This is an incorrect distractor date with no direct historical legislative milestone regarding the Indian Independence Act in the British Parliament.<br>• <b>Option D (July 4, 1947):</b> This date marks the introduction of the Indian Independence Bill in the British Parliament by Clement Attlee, not the date it received Royal Assent to become an Act.",
+      "hi": "• <b>विकल्प A (अगस्त 14, 1947):</b> यह तिथि पाकिस्तान के आधिकारिक सृजन और स्वतंत्रता दिवस को दर्शाती है, क्योंकि पाकिस्तान के गवर्नर-जनरल मोहम्मद अली जिन्ना को कराची में समारोहों में शामिल होने की अनुमति देने के लिए एक दिन पहले सत्ता सौंपी गई थी, इसलिए यह अधिनियम लागू होने की तिथि नहीं है।<br>• <b>विकल्प B (जुलाई 10, 1947):</b> यह एक भ्रामक तिथि है जिसका ब्रिटिश संसद में भारतीय स्वतंत्रता अधिनियम से जुड़ा कोई ऐतिहासिक विधायी मील का पत्थर नहीं है।<br>• <b>विकल्प D (जुलाई 4, 1947):</b> यह वह तिथि है जब क्लेमेंट एटली द्वारा ब्रिटिश संसद में भारतीय स्वतंत्रता विधेयक पेश किया गया था, न कि वह तिथि जब इसे अधिनियम बनने के लिए शाही स्वीकृति मिली थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Mountbatten Plan Link:</b> The Indian Independence Act, 1947, was formulated based on the 3rd June Plan (Mountbatten Plan) announced on June 3, 1947, accepting the partition of India.<br>• <b>End of Paramountcy:</b> The Act formally ended British paramountcy over the princely states, giving them the legal option to accede to either India or Pakistan or remain independent (though most joined through Instrument of Accession).<br>• <b>Transitional Provisions:</b> Until the new Constitutions were framed, both dominions were governed under the provisions of the Government of India Act, 1935, with necessary modifications.<br><b>Confusion Killer:</b><br>• <b>July 4, 1947</b> (Bill introduced in British Parliament) vs <b>July 18, 1947</b> (Received Royal Assent and became an Act) vs <b>August 15, 1947</b> (Act came into operation and power transferred to India). Aspirants often confuse the bill introduction date with the royal assent date.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Bill Introduction vs Royal Assent Date</b> [BPSC / CDS]<br><b>Myth:</b> Students often mark July 4, 1947, thinking it was the date the Independence Act was enacted.<br><b>Reality:</b> July 4, 1947, was merely the date of *introduction* of the bill by Clement Attlee; it became law only two weeks later on July 18, 1947.<br><b>Trap 2: Pakistan's Independence Date Confusion</b> [SSC / BPSC]<br><b>Myth:</b> Candidates assume India and Pakistan both celebrated independence legally on the exact same stroke of midnight on August 15.<br><b>Reality:</b> Pakistan celebrates its Independence Day on August 14, 1947, while India celebrates on August 15, 1947.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>माउंटबेटन योजना संबंध:</b> भारतीय स्वतंत्रता अधिनियम, 1947 को 3 जून, 1947 को घोषित माउंटबेटन योजना (3 June Plan) के आधार पर तैयार किया गया था, जिसमें भारत के विभाजन को स्वीकार किया गया था।<br>• <b>सर्वोच्चता की समाप्ति:</b> इस अधिनियम ने रियासतों पर ब्रिटिश सर्वोच्चता को औपचारिक रूप से समाप्त कर दिया और उन्हें भारत या पाकिस्तान में शामिल होने या स्वतंत्र रहने का विकल्प दिया (हालाँकि अधिकांश ने विलय पत्र के माध्यम से प्रवेश किया)।<br>• <b>संक्रमणकालीन प्रावधान:</b> नए संविधान के बनने तक दोनों डोमिनियन को आवश्यक संशोधनों के साथ भारत सरकार अधिनियम, 1935 के प्रावधानों के तहत शासित किया गया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>4 जुलाई, 1947</b> (ब्रिटिश संसद में विधेयक प्रस्तुत किया गया) बनाम <b>18 जुलाई, 1947</b> (शाही स्वीकृति मिली और अधिनियम बना) बनाम <b>15 अगस्त, 1947</b> (अधिनियम लागू हुआ और भारत को सत्ता हस्तांतरित हुई)। छात्र अक्सर विधेयक प्रस्तुत करने की तिथि को शाही स्वीकृति की तिथि समझ लेते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विधेयक प्रस्तुति बनाम शाही स्वीकृति तिथि</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर 4 जुलाई, 1947 को सही मान लेते हैं, यह सोचते हुए कि यह अधिनियम लागू होने की तिथि थी।<br><b>सत्य:</b> 4 जुलाई, 1947 केवल क्लेमेंट एटली द्वारा विधेयक के *प्रस्तुत* किए जाने की तिथि थी; यह कानून दो हफ्ते बाद 18 जुलाई, 1947 को बना।<br><b>ट्रैप 2: पाकिस्तान की स्वतंत्रता तिथि का भ्रम</b> [SSC / BPSC]<br><b>भ्रम:</b> उम्मीदवारों को लगता है कि भारत और दोनों ने 15 अगस्त की आधी रात को एक साथ स्वतंत्रता मनाई थी।<br><b>सत्य:</b> पाकिस्तान अपना स्वतंत्रता दिवस 14 अगस्त, 1947 को मनाता है, जबकि भारत 15 अगस्त, 1947 को मनाता है।"
+    },
+    "didYouKnow": {
+      "en": "The Indian Independence Bill moved through the British Parliament at lightning speed, taking a mere two weeks from its introduction on July 4 to receiving Royal Assent from King George VI on July 18, 1947—making it one of the most rapidly enacted constitutional measures in imperial history.",
+      "hi": "भारतीय स्वतंत्रता विधेयक ब्रिटिश संसद से बिजली की तेजी से गुजरा, 4 जुलाई को पेश होने से लेकर 18 जुलाई, 1947 को किंग जॉर्ज षष्ठम से शाही स्वीकृति मिलने तक इसे मात्र दो सप्ताह का समय लगा—जो इसे औपनिवेशिक इतिहास के सबसे तेजी से पारित किए गए संवैधानिक उपायों में से एक बनाता है।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "q_1796741744223_49",
+    "subject": "History",
+    "topic": "Socio-Religious Reform Movements",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who founded the 'Satyashodhak Samaj' in 1873?",
+      "hi": "1873 में 'सत्यशोधक समाज' की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Swami Dayananda Saraswati",
+        "Jyotirao Phule",
+        "Raja Ram Mohan Roy",
+        "Ishwar Chandra Vidyasagar"
+      ],
+      "hi": [
+        "स्वामी दयानंद सरस्वती",
+        "ज्योतिराव फुले",
+        "राजा राम मोहन राय",
+        "ईश्वर चंद्र विद्यासागर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Satyashodhak Samaj (Truth-Seekers' Society) was a social reform organization founded on 24 September 1873 in Pune, Maharashtra, by Jyotirao Phule to challenge the rigid caste system and Brahmanical hegemony.<br>• <b>Mechanism / Key Facts:</b> The society aimed to liberate the Shudras and Ati-Shudras (Dalits) from exploitation by promoting rational thinking, education, and social equality. It rejected the authority of the Vedas and the caste-based hierarchy, advocating for human rights and justice for all.<br>• <b>Exam Application:</b> Jyotirao Phule is a recurring figure in BPSC and state PCS exams. His seminal work, <i>Gulamgiri</i> (Slavery), published in 1873, is often linked to the ideology of the Satyashodhak Samaj, which focused on the emancipation of women and lower castes.",
+      "hi": "• <b>अवधारणा:</b> सत्यशोधक समाज (सत्य की खोज करने वाला समाज) की स्थापना 24 सितंबर 1873 को पुणे, महाराष्ट्र में ज्योतिराव फुले द्वारा की गई थी, जिसका उद्देश्य कठोर जाति व्यवस्था और ब्राह्मणवादी वर्चस्व को चुनौती देना था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस समाज का मुख्य लक्ष्य शूद्रों और अति-शूद्रों (दलितों) को शोषण से मुक्त करना था। यह तर्कसंगत सोच, शिक्षा और सामाजिक समानता को बढ़ावा देता था। इसने वेदों की सत्ता और जाति-आधारित पदानुक्रम को पूरी तरह नकार दिया और सभी के लिए मानवाधिकारों की वकालत की।<br>• <b>परीक्षा अनुप्रयोग:</b> ज्योतिराव फुले BPSC और अन्य राज्य स्तरीय परीक्षाओं में एक महत्वपूर्ण व्यक्तित्व हैं। उनकी प्रसिद्ध पुस्तक <i>गुलामगिरी</i> (1873) का वैचारिक आधार सत्यशोधक समाज ही था, जो विशेष रूप से महिलाओं और दलितों की शिक्षा और मुक्ति पर केंद्रित था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Swami Dayananda Saraswati):</b> He founded the Arya Samaj in 1875 in Bombay. His philosophy was 'Back to the Vedas', which is the opposite of Phule's rejection of Vedic authority.<br>• <b>Option C (Raja Ram Mohan Roy):</b> He founded the Brahmo Samaj in 1828, focusing on monotheism and the abolition of Sati, rather than the caste-based mass mobilization seen in Phule's movement.<br>• <b>Option D (Ishwar Chandra Vidyasagar):</b> He was a key reformer focused on Widow Remarriage and female education in Bengal, but he was not associated with the founding of the Satyashodhak Samaj.",
+      "hi": "• <b>विकल्प A (स्वामी दयानंद सरस्वती):</b> इन्होंने 1875 में बॉम्बे में आर्य समाज की स्थापना की थी। इनका दर्शन 'वेदों की ओर लौटो' था, जो फुले द्वारा वेदों की सत्ता को नकारने के बिल्कुल विपरीत है।<br>• <b>विकल्प C (राजा राम मोहन राय):</b> इन्होंने 1828 में ब्रह्म समाज की स्थापना की थी, जो एकेश्वरवाद और सती प्रथा के उन्मूलन पर केंद्रित था, न कि फुले के आंदोलन जैसी जाति-आधारित जन लामबंदी पर।<br>• <b>विकल्प D (ईश्वर चंद्र विद्यासागर):</b> ये बंगाल में विधवा पुनर्विवाह और महिला शिक्षा पर केंद्रित एक प्रमुख सुधारक थे, लेकिन इनका सत्यशोधक समाज की स्थापना से कोई संबंध नहीं था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Core Objective:</b> The Satyashodhak Samaj focused on 'social democracy' and the upliftment of the oppressed classes through education, specifically targeting the monopoly of the upper castes in religious and social spheres.<br>• <b>Literary Contribution:</b> Jyotirao Phule's <i>Gulamgiri</i> and his wife Savitribai Phule's contributions to women's education are inseparable from the Samaj's history.<br>• <b>Ideological Shift:</b> Unlike the Brahmo Samaj or Arya Samaj which sought to reform Hinduism from within, the Satyashodhak Samaj was more radical in its critique of traditional religious texts.<br><b>Confusion Killer:</b><br>• <b>Arya Samaj (1875) vs Satyashodhak Samaj (1873):</b> Arya Samaj (Dayananda Saraswati) sought to purify Hinduism by returning to Vedic roots, whereas Satyashodhak Samaj (Phule) rejected Vedic authority as the source of caste oppression.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Mahatma' Title Origin</b> [BPSC / SSC]<br><b>Myth:</b> Students often think Mahatma Gandhi gave the title 'Mahatma' to Jyotirao Phule.<br><b>Reality:</b> The title 'Mahatma' was conferred upon Jyotirao Phule by Vithalrao Krishnaji Vandekar in 1888 at a public meeting in Mumbai, long before Gandhi's prominence.<br><b>Trap 2: Brahmo Samaj vs Satyashodhak Samaj</b> [CDS / NDA]<br><b>Myth:</b> Confusing the reformist focus of Bengal (Brahmo Samaj) with the anti-caste focus of Maharashtra (Satyashodhak Samaj).<br><b>Reality:</b> Brahmo Samaj was largely an elite-led intellectual movement, while Satyashodhak Samaj was a grassroots movement for the lower castes.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मुख्य उद्देश्य:</b> सत्यशोधक समाज का ध्यान शिक्षा के माध्यम से शोषित वर्गों के उत्थान और 'सामाजिक लोकतंत्र' पर था, जो विशेष रूप से धार्मिक और सामाजिक क्षेत्रों में उच्च जातियों के एकाधिकार को चुनौती देता था।<br>• <b>साहित्यिक योगदान:</b> ज्योतिराव फुले की <i>गुलामगिरी</i> और उनकी पत्नी सावित्रीबाई फुले का महिला शिक्षा में योगदान इस समाज के इतिहास से अभिन्न रूप से जुड़ा है।<br>• <b>वैचारिक बदलाव:</b> ब्रह्म समाज या आर्य समाज के विपरीत, जो हिंदू धर्म को भीतर से सुधारना चाहते थे, सत्यशोधक समाज पारंपरिक धार्मिक ग्रंथों की आलोचना में अधिक कट्टरपंथी था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>आर्य समाज (1875) बनाम सत्यशोधक समाज (1873):</b> आर्य समाज (दयानंद सरस्वती) ने वेदों की ओर लौटकर हिंदू धर्म को शुद्ध करने का प्रयास किया, जबकि सत्यशोधक समाज (फुले) ने जातिगत उत्पीड़न के स्रोत के रूप में वैदिक सत्ता को ही नकार दिया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'महात्मा' उपाधि का स्रोत</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि ज्योतिराव फुले को 'महात्मा' की उपाधि महात्मा गांधी ने दी थी।<br><b>सत्य:</b> ज्योतिराव फुले को 'महात्मा' की उपाधि 1888 में मुंबई में एक सार्वजनिक बैठक में विट्ठलराव कृष्णजी वंडेकर द्वारा दी गई थी, जो गांधीजी के प्रसिद्ध होने से बहुत पहले की बात है।<br><b>ट्रैप 2: ब्रह्म समाज बनाम सत्यशोधक समाज</b> [CDS / NDA]<br><b>भ्रम:</b> बंगाल के सुधारवादी आंदोलन (ब्रह्म समाज) और महाराष्ट्र के जाति-विरोधी आंदोलन (सत्यशोधक समाज) के उद्देश्यों को मिला देना।<br><b>सत्य:</b> ब्रह्म समाज मुख्य रूप से अभिजात वर्ग द्वारा संचालित बौद्धिक आंदोलन था, जबकि सत्यशोधक समाज निचली जातियों के लिए एक जमीनी स्तर का जन आंदोलन था।"
+    },
+    "didYouKnow": {
+      "en": "Jyotirao Phule and his wife Savitribai Phule opened the first school for girls in India in 1848 at Bhide Wada, Pune. This act was so revolutionary that they were ostracized by their own community, yet they persisted, laying the foundation for the social reform movement that culminated in the Satyashodhak Samaj.",
+      "hi": "ज्योतिराव फुले और उनकी पत्नी सावित्रीबाई फुले ने 1848 में पुणे के भिड़े वाड़ा में भारत में लड़कियों के लिए पहला स्कूल खोला था। यह कदम इतना क्रांतिकारी था कि उन्हें अपने ही समुदाय द्वारा बहिष्कृत कर दिया गया, फिर भी वे डटे रहे और उसी सामाजिक सुधार आंदोलन की नींव रखी जो बाद में सत्यशोधक समाज के रूप में फला-फूला।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "q_1796741744223_75",
+    "subject": "History",
+    "topic": "British Economic & Land Revenue Policies",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who introduced the 'Permanent Settlement' (Zamindari System) in Bengal and Bihar in 1793?",
+      "hi": "1793 में बंगाल और बिहार में 'स्थायी बंदोबस्त' (Permanent Settlement) किसने लागू किया था?"
+    },
+    "options": {
+      "en": [
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord Wellesley",
+        "Lord Dalhousie"
+      ],
+      "hi": [
+        "वारेन हेस्टिंग्स",
+        "लॉर्ड कॉर्नवालिस",
+        "लॉर्ड वेलेज़ली",
+        "लॉर्ड डलहौज़ी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Permanent Settlement (also known as the Zamindari System) was a land revenue agreement between the British East India Company and the Zamindars, introduced in 1793 by Lord Cornwallis.<br>• <b>Mechanism / Key Facts:</b> Under this system, the Zamindars were recognized as the permanent owners of the land, provided they paid a fixed amount of revenue to the British government annually. The revenue demand was fixed in perpetuity, meaning it could not be increased later, regardless of the actual agricultural yield.<br>• <b>Exam Application:</b> This system was primarily implemented in Bengal, Bihar, and Orissa. It was designed by Sir John Shore and implemented by Cornwallis to create a loyal class of landlords who would support British rule. It is a frequent topic in BPSC and other state PCS exams regarding colonial land revenue policies.",
+      "hi": "• <b>अवधारणा:</b> स्थायी बंदोबस्त (जिसे ज़मींदारी प्रणाली भी कहा जाता है) ब्रिटिश ईस्ट इंडिया कंपनी और ज़मींदारों के बीच 1793 में लॉर्ड कॉर्नवालिस द्वारा शुरू किया गया एक भू-राजस्व समझौता था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस प्रणाली के तहत, ज़मींदारों को भूमि का स्थायी मालिक माना गया, बशर्ते वे ब्रिटिश सरकार को सालाना एक निश्चित राशि का भुगतान करें। राजस्व की मांग को हमेशा के लिए तय कर दिया गया था, जिसका अर्थ है कि वास्तविक कृषि उपज की परवाह किए बिना इसे बाद में बढ़ाया नहीं जा सकता था।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्रणाली मुख्य रूप से बंगाल, बिहार और उड़ीसा में लागू की गई थी। इसे सर जॉन शोर द्वारा तैयार किया गया था और कॉर्नवालिस द्वारा लागू किया गया था ताकि ज़मींदारों का एक ऐसा वफादार वर्ग बनाया जा सके जो ब्रिटिश शासन का समर्थन करे। यह BPSC और अन्य राज्य PCS परीक्षाओं में औपनिवेशिक भू-राजस्व नीतियों के संबंध में एक महत्वपूर्ण विषय है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Warren Hastings):</b> He introduced the 'Ijaradari' or 'Farm System' (auctioning land revenue rights to the highest bidder) before the Permanent Settlement, not the 1793 system.<br>• <b>Option C (Lord Wellesley):</b> He is famous for the 'Subsidiary Alliance' system (1798), which forced Indian princely states to keep British troops and pay for them, not land revenue reforms.<br>• <b>Option D (Lord Dalhousie):</b> He is known for the 'Doctrine of Lapse' (1848), which allowed the British to annex states without a natural heir, and for introducing the railway and telegraph in India.",
+      "hi": "• <b>विकल्प A (वारेन हेस्टिंग्स):</b> उन्होंने स्थायी बंदोबस्त से पहले 'इजारेदारी' या 'फार्म प्रणाली' (सबसे ऊंची बोली लगाने वाले को राजस्व अधिकार नीलाम करना) शुरू की थी, न कि 1793 वाली प्रणाली।<br>• <b>विकल्प C (लॉर्ड वेलेज़ली):</b> वे 'सहायक संधि' प्रणाली (1798) के लिए प्रसिद्ध हैं, जिसने भारतीय रियासतों को ब्रिटिश सेना रखने और उसका खर्च उठाने के लिए मजबूर किया था, न कि भू-राजस्व सुधारों के लिए।<br>• <b>विकल्प D (लॉर्ड डलहौज़ी):</b> वे 'व्यपगत का सिद्धांत' (Doctrine of Lapse, 1848) के लिए जाने जाते हैं, जिसने अंग्रेजों को बिना प्राकृतिक उत्तराधिकारी वाले राज्यों को हड़पने की अनुमति दी थी, और भारत में रेलवे व टेलीग्राफ शुरू करने के लिए प्रसिद्ध हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Revenue Structure:</b> The Permanent Settlement fixed revenue at 10/11th for the Company and 1/11th for the Zamindar. It led to the 'Sunset Law', where if a Zamindar failed to pay by sunset on the due date, their land was auctioned.<br>• <b>Geographical Scope:</b> It covered about 19% of British India, primarily Bengal, Bihar, Orissa, and parts of North Madras and Varanasi.<br>• <b>Impact:</b> It created a class of absentee landlords and led to the exploitation of tenants (ryots) who lost their customary rights to the land.<br><b>Confusion Killer:</b><br>• <b>Permanent Settlement (Cornwallis)</b> vs <b>Ryotwari System (Munro/Read)</b> vs <b>Mahalwari System (Holt Mackenzie).</b> In Ryotwari, the government dealt directly with the peasant (ryot). In Mahalwari, the village headman or the entire village (mahal) was responsible for revenue collection.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Permanent Settlement vs Sir John Shore</b> [BPSC / UPSC]<br><b>Myth:</b> Students often think Cornwallis acted alone.<br><b>Reality:</b> While Cornwallis implemented it, the plan was primarily drafted by Sir John Shore. If a question asks who 'planned' it, the answer is Shore; if it asks who 'introduced/implemented' it, the answer is Cornwallis.<br><b>Trap 2: Permanent Settlement vs Bengal/Bihar/Orissa</b> [BPSC]<br><b>Myth:</b> Students assume it was applied everywhere in India.<br><b>Reality:</b> It was restricted to Bengal, Bihar, Orissa, and parts of Varanasi/Madras. It was NOT applied in the Punjab or Bombay regions, where other systems prevailed.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>राजस्व संरचना:</b> स्थायी बंदोबस्त में राजस्व का 10/11 भाग कंपनी के लिए और 1/11 भाग ज़मींदार के लिए तय किया गया था। इसने 'सूर्यास्त कानून' (Sunset Law) को जन्म दिया, जिसके तहत यदि ज़मींदार नियत तिथि पर सूर्यास्त तक भुगतान करने में विफल रहता था, तो उसकी ज़मीन नीलाम कर दी जाती थी।<br>• <b>भौगोलिक दायरा:</b> यह ब्रिटिश भारत के लगभग 19% हिस्से में लागू था, मुख्य रूप से बंगाल, बिहार, उड़ीसा और उत्तरी मद्रास व वाराणसी के कुछ हिस्सों में।<br>• <b>प्रभाव:</b> इसने अनुपस्थित ज़मींदारों का एक वर्ग बनाया और काश्तकारों (रैयतों) के शोषण को जन्म दिया, जिन्होंने भूमि पर अपने पारंपरिक अधिकार खो दिए।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>स्थायी बंदोबस्त (कॉर्नवालिस)</b> बनाम <b>रैयतवाड़ी प्रणाली (मुनरो/रीड)</b> बनाम <b>महलवाड़ी प्रणाली (होल्ट मैकेंजी)।</b> रैयतवाड़ी में सरकार सीधे किसान (रैयत) से निपटती थी। महलवाड़ी में राजस्व संग्रह के लिए गाँव का मुखिया या पूरा गाँव (महल) जिम्मेदार होता था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्थायी बंदोबस्त बनाम सर जॉन शोर</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि कॉर्नवालिस ने अकेले यह निर्णय लिया था।<br><b>सत्य:</b> हालांकि कॉर्नवालिस ने इसे लागू किया, लेकिन योजना मुख्य रूप से सर जॉन शोर द्वारा तैयार की गई थी। यदि प्रश्न पूछे कि इसे 'किसने तैयार किया', तो उत्तर शोर होगा; यदि पूछे कि 'किसने लागू किया', तो उत्तर कॉर्नवालिस होगा।<br><b>ट्रैप 2: स्थायी बंदोबस्त बनाम बंगाल/बिहार/उड़ीसा</b> [BPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि यह पूरे भारत में लागू था।<br><b>सत्य:</b> यह केवल बंगाल, बिहार, उड़ीसा और वाराणसी/मद्रास के कुछ हिस्सों तक सीमित था। यह पंजाब या बॉम्बे क्षेत्रों में लागू नहीं था, जहाँ अन्य प्रणालियाँ प्रचलित थीं।"
+    },
+    "didYouKnow": {
+      "en": "The Permanent Settlement was so rigid that it caused the bankruptcy of many old Zamindari families, leading to their lands being bought by urban merchants and money-lenders who had no traditional connection to the land. This transformed the social structure of rural Bengal, creating a new class of 'absentee landlords' who lived in cities and extracted rent through intermediaries.",
+      "hi": "स्थायी बंदोबस्त इतना कठोर था कि इसने कई पुराने ज़मींदार परिवारों को दिवालिया कर दिया, जिससे उनकी ज़मीनें उन शहरी व्यापारियों और साहूकारों द्वारा खरीद ली गईं जिनका ज़मीन से कोई पारंपरिक संबंध नहीं था। इसने ग्रामीण बंगाल की सामाजिक संरचना को बदल दिया और 'अनुपस्थित ज़मींदारों' (absentee landlords) का एक नया वर्ग पैदा किया जो शहरों में रहते थे और बिचौलियों के माध्यम से किराया वसूलते थे।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "q_1796741744223_85",
+    "subject": "History",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who started the Home Rule League movement in India in 1916?",
+      "hi": "1916 में भारत में होम रूल लीग आंदोलन की शुरुआत किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi and Sardar Patel",
+        "Bal Gangadhar Tilak and Annie Besant",
+        "Lala Lajpat Rai and Bipin Chandra Pal",
+        "Motilal Nehru and C.R. Das"
+      ],
+      "hi": [
+        "महात्मा गांधी और सरदार पटेल",
+        "बाल गंगाधर तिलक और एनी बेसेंट",
+        "लाला लाजपत राय और बिपिन चंद्र पाल",
+        "मोतीलाल नेहरू और सी.आर. दास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Home Rule League movement was a political campaign in India modeled after the Irish Home Rule League, aiming for 'Swaraj' (self-government) within the British Empire.<br>• <b>Mechanism / Key Facts:</b> Two separate leagues were established in 1916 to avoid conflict: Bal Gangadhar Tilak launched his league in April 1916 (headquartered in Poona, covering Maharashtra, Karnataka, and Berar), while Annie Besant launched hers in September 1916 (headquartered in Adyar, Madras, covering the rest of India).<br>• <b>Exam Application:</b> Both leaders worked in coordination; Tilak's league focused on agitation through his newspapers <i>Maratha</i> and <i>Kesari</i>, while Besant used her newspapers <i>New India</i> and <i>Commonweal</i> to mobilize public opinion.",
+      "hi": "• <b>अवधारणा:</b> होम रूल लीग आंदोलन आयरिश होम रूल लीग की तर्ज पर भारत में शुरू किया गया एक राजनीतिक अभियान था, जिसका उद्देश्य ब्रिटिश साम्राज्य के भीतर 'स्वराज' (स्वशासन) प्राप्त करना था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> आपसी टकराव से बचने के लिए 1916 में दो अलग-अलग लीग स्थापित की गईं: बाल गंगाधर तिलक ने अप्रैल 1916 में अपनी लीग शुरू की (मुख्यालय पुणे, कार्यक्षेत्र महाराष्ट्र, कर्नाटक और बरार), जबकि एनी बेसेंट ने सितंबर 1916 में अपनी लीग शुरू की (मुख्यालय अड्यार, मद्रास, कार्यक्षेत्र शेष भारत)।<br>• <b>परीक्षा अनुप्रयोग:</b> दोनों नेताओं ने समन्वय में काम किया; तिलक की लीग ने अपने समाचार पत्रों <i>मराठा</i> और <i>केसरी</i> के माध्यम से आंदोलन पर ध्यान केंद्रित किया, जबकि बेसेंट ने जनमत जुटाने के लिए अपने समाचार पत्रों <i>न्यू इंडिया</i> और <i>कॉमनवील</i> का उपयोग किया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Mahatma Gandhi and Sardar Patel):</b> Gandhi was not involved in the Home Rule movement; he was focused on local issues like Champaran (1917) and Kheda (1918) during this period.<br>• <b>Option C (Lala Lajpat Rai and Bipin Chandra Pal):</b> While they were prominent extremists, they were not the founders of the Home Rule League. Lajpat Rai was in the USA during this time, organizing the India Home Rule League of America.<br>• <b>Option D (Motilal Nehru and C.R. Das):</b> These leaders were associated with the Swaraj Party formed later in 1923 after the withdrawal of the Non-Cooperation Movement.",
+      "hi": "• <b>विकल्प A (महात्मा गांधी और सरदार पटेल):</b> गांधीजी होम रूल आंदोलन में शामिल नहीं थे; इस दौरान वे चंपारण (1917) और खेड़ा (1918) जैसे स्थानीय मुद्दों पर ध्यान केंद्रित कर रहे थे।<br>• <b>विकल्प C (लाला लाजपत राय और बिपिन चंद्र पाल):</b> ये प्रमुख चरमपंथी नेता थे, लेकिन होम रूल लीग के संस्थापक नहीं थे। लाजपत राय उस समय अमेरिका में थे और वहाँ 'इंडिया होम रूल लीग ऑफ अमेरिका' का संचालन कर रहे थे।<br>• <b>विकल्प D (मोतीलाल नेहरू और सी.आर. दास):</b> ये नेता 1923 में असहयोग आंदोलन की वापसी के बाद गठित 'स्वराज पार्टी' से जुड़े थे।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Objective:</b> The primary goal was to achieve self-government for India within the British Empire, not complete independence (Purna Swaraj) at that stage.<br>• <b>Organizational Structure:</b> Tilak's league had 6 branches, while Besant's league was more widespread with nearly 200 branches, making it a pan-India movement.<br>• <b>Merger:</b> The two leagues never formally merged, but they worked in close cooperation until the movement declined after the Montagu Declaration of 1917.<br><b>Confusion Killer:</b><br>• <b>Tilak's League vs Besant's League:</b> Tilak's league was restricted to Maharashtra, Karnataka, and Berar, whereas Besant's league operated across the rest of India. Tilak's movement was more aggressive, while Besant's was more organizational and pan-Indian.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Home Rule League Founders</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the founders with the Swaraj Party or the Indian National Congress leadership of the 1920s.<br><b>Reality:</b> Always remember the 1916 timeline; it is strictly Tilak and Besant. Any other combination is a distractor.<br><b>Trap 2: Home Rule League vs Swaraj Party</b> [SSC / CDS]<br><b>Myth:</b> Assuming C.R. Das or Motilal Nehru were involved in the 1916 Home Rule movement.<br><b>Reality:</b> C.R. Das and Motilal Nehru are exclusively linked to the 1923 Swaraj Party, not the 1916 Home Rule League.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>उद्देश्य:</b> मुख्य लक्ष्य ब्रिटिश साम्राज्य के भीतर भारत के लिए स्वशासन प्राप्त करना था, न कि उस चरण में पूर्ण स्वतंत्रता (पूर्ण स्वराज)।<br>• <b>संगठनात्मक ढांचा:</b> तिलक की लीग की 6 शाखाएँ थीं, जबकि बेसेंट की लीग लगभग 200 शाखाओं के साथ अधिक व्यापक थी, जिससे यह एक अखिल भारतीय आंदोलन बन गया।<br>• <b>विलय:</b> दोनों लीगों का औपचारिक रूप से कभी विलय नहीं हुआ, लेकिन 1917 की मोंटेग्यू घोषणा के बाद आंदोलन के कमजोर होने तक उन्होंने निकट सहयोग में काम किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>तिलक की लीग बनाम बेसेंट की लीग:</b> तिलक की लीग महाराष्ट्र, कर्नाटक और बरार तक सीमित थी, जबकि बेसेंट की लीग शेष भारत में संचालित थी। तिलक का आंदोलन अधिक आक्रामक था, जबकि बेसेंट का आंदोलन अधिक संगठनात्मक और अखिल भारतीय था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: होम रूल लीग के संस्थापक</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर संस्थापकों को स्वराज पार्टी या 1920 के दशक के कांग्रेस नेतृत्व के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> हमेशा 1916 की समयरेखा याद रखें; यह केवल तिलक और बेसेंट हैं। कोई अन्य संयोजन केवल भ्रमित करने के लिए है।<br><b>ट्रैप 2: होम रूल लीग बनाम स्वराज पार्टी</b> [SSC / CDS]<br><b>भ्रम:</b> यह मान लेना कि सी.आर. दास या मोतीलाल नेहरू 1916 के होम रूल आंदोलन में शामिल थे।<br><b>सत्य:</b> सी.आर. दास और मोतीलाल नेहरू विशेष रूप से 1923 की स्वराज पार्टी से जुड़े हैं, 1916 की होम रूल लीग से नहीं।"
+    },
+    "didYouKnow": {
+      "en": "Annie Besant was the first woman to become the President of the Indian National Congress in 1917, a position she reached largely due to the massive popularity she gained during the Home Rule League movement. Interestingly, the movement was so influential that the British government was forced to issue the 'Montagu Declaration' in August 1917, promising the gradual development of self-governing institutions.",
+      "hi": "एनी बेसेंट 1917 में भारतीय राष्ट्रीय कांग्रेस की अध्यक्ष बनने वाली पहली महिला थीं, जिस पद तक वे मुख्य रूप से होम रूल लीग आंदोलन के दौरान मिली अपार लोकप्रियता के कारण पहुँची थीं। दिलचस्प बात यह है कि यह आंदोलन इतना प्रभावशाली था कि ब्रिटिश सरकार को अगस्त 1917 में 'मोंटेग्यू घोषणा' जारी करने के लिए मजबूर होना पड़ा, जिसमें स्वशासी संस्थानों के क्रमिक विकास का वादा किया गया था।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_65",
+    "subject": "History",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who among the following is also known as the 'Grand Old Man of India'?",
+      "hi": "निम्नलिखित में से किसको 'ग्रैंड ओल्ड मैन ऑफ इंडिया' के नाम से भी जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Dadabhai Naoroji",
+        "Gopal Krishna Gokhale",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "दादाभाई नौरोजी",
+        "गोपाल कृष्ण गोखले",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> <b>Dadabhai Naoroji (1825–1917)</b> is famously revered in Indian history as the <b>'Grand Old Man of India'</b> and the <b>'Unofficial Ambassador of India'</b> in Britain for his lifelong constitutional struggle and pioneering critique of British economic exploitation.<br>• <b>Mechanism / Key Facts:</b> He propounded the landmark <b>Drain of Wealth Theory</b> through his 1867 paper <i>England's Debt to India</i> and his 1901 classic <i>Poverty and Un-British Rule in India</i>, becoming the first person to attempt a statistical estimate of India's per capita income (calculated at <b>₹20 per annum</b> for 1867–68). In <b>1892</b>, he became the <b>first Indian elected to the British House of Commons</b> (Finsbury Central constituency, Liberal Party).<br>• <b>Exam Application:</b> Naoroji served as <b>INC President three times</b>—1886 (Calcutta), 1893 (Lahore), and 1906 (Calcutta, where he first declared <b>'Swaraj'</b> as the Congress goal)—and founded the <b>London Indian Society (1865)</b>, <b>East India Association (1866)</b>, and the Gujarati newspaper <b><i>Rast Goftar</i></b> ('Truth Teller', 1851).",
+      "hi": "• <b>अवधारणा:</b> <b>दादाभाई नौरोजी (1825–1917)</b> को भारतीय इतिहास में आजीवन संवैधानिक संघर्ष और ब्रिटिश आर्थिक शोषण के प्रथम वैज्ञानिक विरोध के लिए <b>'ग्रैंड ओल्ड मैन ऑफ इंडिया'</b> तथा ब्रिटेन में <b>'भारत का अनौपचारिक राजदूत'</b> कहा जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> उन्होंने 1867 के लेख <i>इंग्लैंड्स डेट टू इंडिया</i> और 1901 की प्रसिद्ध पुस्तक <i>पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया</i> में <b>धन के निष्कासन का सिद्धांत (Drain of Wealth Theory)</b> दिया तथा 1867–68 के लिए भारत की पहली प्रति व्यक्ति आय का आकलन (<b>₹20 प्रति वर्ष</b>) किया। वे <b>1892</b> में फिंसबरी सेंट्रल सीट से लिबरल पार्टी के टिकट पर <b>ब्रिटिश हाउस ऑफ कॉमन्स के पहले भारतीय सांसद</b> बने।<br>• <b>परीक्षा अनुप्रयोग:</b> नौरोजी <b>तीन बार कांग्रेस अध्यक्ष</b> रहे—1886 (कलकत्ता), 1893 (लाहौर) और 1906 (कलकत्ता, जहां उन्होंने पहली बार कांग्रेस मंच से <b>'स्वराज'</b> शब्द की घोषणा की)। उन्होंने <b>लंदन इंडियन सोसाइटी (1865)</b>, <b>ईस्ट इंडिया एसोसिएशन (1866)</b> की स्थापना की और <b><i>रास्त गोफ्तार</i></b> (1851) पत्र का संपादन किया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Bal Gangadhar Tilak):</b> He is known as <b>'Lokmanya'</b> and was labelled the 'Father of Indian Unrest' by British journalist Valentine Chirol. <b>PYQ Facts:</b> He edited <i>Kesari</i> (Marathi) and <i>Mahratta</i> (English) and founded the Indian Home Rule League in April 1916.<br>• <b>Option C (Gopal Krishna Gokhale):</b> He was the <b>political guru of Mahatma Gandhi</b> and founder of the <b>Servants of India Society (1905)</b>. <b>PYQ Facts:</b> He presided over the 1905 Banaras INC session where the Swadeshi resolution was adopted.<br>• <b>Option D (More than one of the above):</b> Incorrect because the honorific title 'Grand Old Man of India' belongs exclusively to Dadabhai Naoroji, not Tilak or Gokhale.<br>• <b>Option E (None of the above):</b> Incorrect because Dadabhai Naoroji is directly provided in Option B.",
+      "hi": "• <b>विकल्प A (बाल गंगाधर तिलक):</b> उन्हें <b>'लोकमान्य'</b> कहा जाता है और ब्रिटिश पत्रकार वैलेंटाइन चिरोल ने उन्हें 'भारतीय अशांति का जनक' कहा था। <b>PYQ तथ्य:</b> उन्होंने <i>केसरी</i> (मराठी) व <i>मराठा</i> (अंग्रेज़ी) पत्र चलाए और अप्रैल 1916 में होमरूल लीग की स्थापना की।<br>• <b>विकल्प C (गोपाल कृष्ण गोखले):</b> वे <b>महात्मा गांधी के राजनीतिक गुरु</b> और <b>सर्वेंट्स ऑफ इंडिया सोसाइटी (1905)</b> के संस्थापक थे। <b>PYQ तथ्य:</b> उन्होंने 1905 के बनारस कांग्रेस अधिवेशन की अध्यक्षता की थी।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि 'ग्रैंड ओल्ड मैन ऑफ इंडिया' की उपाधि विशेष रूप से केवल दादाभाई नौरोजी को दी जाती है, तिलक या गोखले को नहीं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि सही उत्तर दादाभाई नौरोजी विकल्प B में मौजूद हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Economic Nationalism Trio:</b> Alongside Dadabhai Naoroji (<i>Poverty and Un-British Rule in India</i>), <b>R. C. Dutt</b> (<i>The Economic History of India</i>) and <b>M. G. Ranade</b> exposed how Britain drained India's wealth via 'Home Charges' (salaries, pensions, debt interest, and military expenses paid to Britain without return).<br>• <b>Welby Commission (1895):</b> Naoroji served as a member of the Royal Commission on Indian Expenditure (Welby Commission) to examine British financial mismanagement in India, and he also co-founded the <b>Rahnumai Mazdayasnan Sabha (1851)</b> for Parsi social reform.<br><b>Confusion Killer:</b><br>• <b>'Grand Old Man of India' (Dadabhai Naoroji) vs 'Grand Old Lady of Indian Independence' (Aruna Asaf Ali) vs 'Grand Old Man of South India' (S. Subramania Iyer):</b> Remember all three distinct epithets—Naoroji for economic nationalism & early INC, Aruna Asaf Ali for hoisting the Tricolour at Gowalia Tank in 1942, and S. Subramania Iyer for South Indian public life and Home Rule activism.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Indian in British Parliament vs ICS vs Viceroy's Council</b> [BPSC / SSC / CDS]<br><b>Myth:</b> Students often confuse Naoroji's 1892 British Parliament feat with the first Indian in the ICS or the Viceroy's Executive Council.<br><b>Reality:</b> <b>Dadabhai Naoroji</b> (1892) was the first Indian MP in the British House of Commons; <b>Satyendranath Tagore</b> (1863/1864) was the first Indian in the Indian Civil Service (ICS); and <b>Satyendra Prasanna Sinha</b> (1909) was the first Indian in the Viceroy's Executive Council.<br><b>Trap 2: Who Presided Over the 1906 Calcutta Session (Swaraj Resolution)?</b> [BPSC / State PCS]<br><b>Myth:</b> Because Bal Gangadhar Tilak popularized 'Swaraj is my birthright', aspirants mark Tilak as the President of the 1906 Calcutta session.<br><b>Reality:</b> To prevent a split between Moderates and Extremists in 1906, <b>Dadabhai Naoroji</b> was brought in as a consensus President, and it was <b>Naoroji</b> who officially proclaimed 'Swaraj' from the INC platform in 1906 (the split eventually happened in 1907 at Surat under Rash Behari Ghosh).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>आर्थिक राष्ट्रवाद की त्रिमूर्ति:</b> दादाभाई नौरोजी (<i>पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया</i>) के साथ <b>आर. सी. दत्त</b> (<i>द इकोनॉमिक हिस्ट्री ऑफ इंडिया</i>) और <b>एम. जी. रानाडे</b> ने बताया कि ब्रिटेन 'होम चार्जेज़' (वेतन, पेंशन, ऋण ब्याज व सैन्य खर्च) के जरिए भारत का धन बिना किसी प्रतिफल के ब्रिटेन भेज रहा था।<br>• <b>वेल्बी आयोग (1895):</b> नौरोजी भारतीय व्यय की जांच करने वाले शाही आयोग (वेल्बी कमीशन) के सदस्य रहे, और उन्होंने पारसी समाज सुधार के लिए <b>रहनुमाई मजदायसन सभा (1851)</b> की भी सह-स्थापना की।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>'ग्रैंड ओल्ड मैन ऑफ इंडिया' (दादाभाई नौरोजी) बनाम 'ग्रैंड ओल्ड लेडी ऑफ इंडियन इंडिपेंडेंस' (अरुणा आसफ अली) बनाम 'दक्षिण भारत के ग्रैंड ओल्ड मैन' (एस. सुब्रमण्यम अय्यर):</b> नौरोजी आर्थिक राष्ट्रवाद व प्रारंभिक कांग्रेस से, अरुणा आसफ अली 1942 में ग्वालिया टैंक पर तिरंगा फहराने से, और एस. सुब्रमण्यम अय्यर दक्षिण भारतीय जनजीवन व होमरूल आंदोलन से जुड़े थे।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: ब्रिटिश संसद बनाम ICS बनाम वायसराय की कार्यकारिणी में प्रथम भारतीय</b> [BPSC / SSC / CDS]<br><b>भ्रम:</b> छात्र 1892 में ब्रिटिश संसद पहुंचने की नौरोजी की उपलब्धि को ICS या वायसराय की परिषद से मिला देते हैं।<br><b>सत्य:</b> <b>दादाभाई नौरोजी</b> (1892) ब्रिटिश हाउस ऑफ कॉमन्स के पहले भारतीय सांसद थे; <b>सत्येंद्रनाथ टैगोर</b> (1863/1864) पहले भारतीय ICS अधिकारी थे; और <b>सत्येंद्र प्रसन्न सिन्हा</b> (1909) वायसराय की कार्यकारिणी परिषद में पहले भारतीय थे।<br><b>ट्रैप 2: 1906 के कलकत्ता अधिवेशन (स्वराज प्रस्ताव) के अध्यक्ष कौन थे?</b> [BPSC / State PCS]<br><b>भ्रम:</b> 'स्वराज मेरा जन्मसिद्ध अधिकार है' नारे के कारण छात्र 1906 के कलकत्ता अधिवेशन का अध्यक्ष बाल गंगाधर तिलक को मान लेते हैं।<br><b>सत्य:</b> 1906 में नरम दल और गरम दल के विभाजन को टालने के लिए <b>दादाभाई नौरोजी</b> को सर्वसम्मति से अध्यक्ष बनाया गया और उन्होंने ही 1906 में कांग्रेस मंच से 'स्वराज' की घोषणा की (विभाजन अंततः 1907 के सूरत अधिवेशन में रास बिहारी घोष की अध्यक्षता में हुआ)।"
+    },
+    "didYouKnow": {
+      "en": "When Conservative British Prime Minister Lord Salisbury dismissively remarked in 1888 that an English constituency would not elect a 'black man', the insult backfired by rallying British liberals and Irish nationalists behind Dadabhai Naoroji. In the 1892 general election, Naoroji won Finsbury Central by a razor-thin margin of just 5 votes—earning him the affectionate nickname 'Narrow Majority' Naoroji in the London press.",
+      "hi": "1888 में जब ब्रिटिश प्रधानमंत्री लॉर्ड सैलिसबरी ने अपमानजनक टिप्पणी की कि कोई अंग्रेज़ निर्वाचन क्षेत्र एक 'काले व्यक्ति' को नहीं चुनेगा, तो यह बयान उलटा पड़ गया और ब्रिटिश उदारवादियों व आयरिश राष्ट्रवादियों ने दादाभाई नौरोजी का खुलकर समर्थन किया। 1892 के चुनाव में नौरोजी ने फिंसबरी सेंट्रल सीट मात्र 5 वोटों के बेहद कम अंतर से जीती, जिससे लंदन के अखबारों ने उन्हें 'नैरो मेजॉरिटी नौरोजी' नाम दिया।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_67",
+    "subject": "History",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who was the leader of the Bardoli Satyagraha?",
+      "hi": "बारदोली सत्याग्रह का नेता कौन था?"
+    },
+    "options": {
+      "en": [
+        "Sardar Vallabhbhai Patel",
+        "Bal Gangadhar Tilak",
+        "Jawaharlal Nehru",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सरदार वल्लभभाई पटेल",
+        "बाल गंगाधर तिलक",
+        "जवाहरलाल नेहरू",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Bardoli Satyagraha (1928) was a landmark non-violent, no-tax peasant movement in Bardoli taluka (Surat district, Gujarat) launched against an arbitrary hike in land revenue by the Bombay Presidency government, and it was successfully led by <b>Sardar Vallabhbhai Patel</b>.<br>• <b>Mechanism / Key Facts:</b> Local activists Kunvarji Mehta, Kalyanji Mehta, and Dayalji Desai invited Patel to take command against the revenue hike (originally recommended at 30% and later revised to 22%). Patel organized peaceful tax refusal, social boycott of officials and defaulters, disciplined protest camps (<i>chhavanis</i>), and published the <i>Bardoli Satyagraha Patrika</i>, while local women (including Mithuben Petit, Bhaktiba Desai, Maniben Patel, and Kasturba Gandhi) mobilized households en masse. Facing unified resistance, the government set up the <b>Broomfield–Maxwell Inquiry Committee</b>, which declared the hike unjustified and slashed it from 22% to <b>6.03%</b>.<br>• <b>Exam Application:</b> It was during this triumphant 1928 struggle that the <b>women of Bardoli</b> conferred the title <b>'Sardar'</b> (meaning leader/chief) upon Vallabhbhai Patel, making him one of the top national leaders of the freedom struggle—a very frequently asked fact across BPSC, State PCS, SSC, and CDS.",
+      "hi": "• <b>अवधारणा:</b> बारदोली सत्याग्रह (1928) गुजरात के सूरत ज़िले की बारदोली तालुका में बॉम्बे प्रेसीडेंसी सरकार द्वारा भू-राजस्व (लगान) में की गई मनमानी वृद्धि के विरुद्ध एक ऐतिहासिक अहिंसक कर-बन्दी किसान आंदोलन था, जिसका सफल नेतृत्व <b>सरदार वल्लभभाई पटेल</b> ने किया था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> स्थानीय कार्यकर्ताओं कुँवरजी मेहता, कल्याणजी मेहता और दयालजी देसाई के आमंत्रण पर पटेल ने लगान वृद्धि (मूल रूप से 30% प्रस्तावित और बाद में 22% निर्धारित) के खिलाफ़ कमान संभाली। उन्होंने शांतिपूर्ण कर-न-अदायगी, सरकारी अधिकारियों और कर देने वालों के सामाजिक बहिष्कार, अनुशासित शिविरों (<i>छावनियों</i>) तथा <i>बारदोली सत्याग्रह पत्रिका</i> के माध्यम से आंदोलन चलाया। इसमें महिलाओं (मिठूबेन पेटिट, भक्तिबा देसाई, मणिबेन पटेल और कस्तूरबा गाँधी आदि) ने निर्णायक भागीदारी की। अंततः सरकार को <b>ब्रूमफील्ड–मैक्सवेल जाँच समिति</b> बनानी पड़ी, जिसने वृद्धि को अनुचित ठहराकर 22% से घटाकर मात्र <b>6.03%</b> कर दिया।<br>• <b>परीक्षा अनुप्रयोग:</b> इसी ऐतिहासिक सफलता के दौरान <b>बारदोली की महिलाओं</b> ने वल्लभभाई पटेल को <b>'सरदार'</b> की उपाधि प्रदान की थी, जो BPSC, राज्य PCS, SSC और CDS परीक्षाओं में बार-बार पूछा जाने वाला अत्यधिक महत्वपूर्ण तथ्य है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Bal Gangadhar Tilak):</b> He passed away on <b>1 August 1920</b> (the day the Non-Cooperation Movement began), so he could not have led the 1928 Bardoli Satyagraha. <b>PYQ Identity:</b> Tilak founded the Indian Home Rule League (April 1916, Belgaum), edited <i>Kesari</i> (Marathi) and <i>Mahratta</i> (English), and wrote <i>Gita Rahasya</i>.<br>• <b>Option C (Jawaharlal Nehru):</b> He did not lead the Bardoli Satyagraha; in 1928 he was focused on anti-Simon Commission protests and co-founding the <i>Independence for India League</i> demanding complete independence (<i>Purna Swaraj</i>). <b>PYQ Identity:</b> Nehru presided over the historic Lahore Session of INC (1929) and the rural Faizpur Session (1936).<br>• <b>Option D (More than one of the above):</b> Incorrect because only Sardar Vallabhbhai Patel led the Bardoli Satyagraha; Tilak was deceased and Nehru played no leadership role in this agitation.<br>• <b>Option E (None of the above):</b> Incorrect because Option A (Sardar Vallabhbhai Patel) is explicitly the historically verified leader of the 1928 Bardoli Satyagraha.",
+      "hi": "• <b>विकल्प B (बाल गंगाधर तिलक):</b> इनका निधन <b>1 अगस्त 1920</b> (असहयोग आंदोलन की शुरुआत के दिन) को ही हो चुका था, इसलिए वे 1928 के बारदोली सत्याग्रह का नेतृत्व नहीं कर सकते थे। <b>PYQ पहचान:</b> तिलक ने अप्रैल 1916 में बेलगाम में होम रूल लीग की स्थापना की, <i>केसरी</i> (मराठी) व <i>मराठा</i> (अंग्रेज़ी) पत्रों का संपादन किया तथा <i>गीता रहस्य</i> लिखी।<br>• <b>विकल्प C (जवाहरलाल नेहरू):</b> वे बारदोली सत्याग्रह के नेता नहीं थे; 1928 में वे साइमन कमीशन विरोधी आंदोलनों और पूर्ण स्वराज की माँग हेतु <i>इंडिपेंडेंस फॉर इंडिया लीग</i> के गठन में सक्रिय थे। <b>PYQ पहचान:</b> नेहरू ने कांग्रेस के ऐतिहासिक लाहौर अधिवेशन (1929) और प्रथम ग्रामीण फैज़पुर अधिवेशन (1936) की अध्यक्षता की थी।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है, क्योंकि बारदोली सत्याग्रह का नेतृत्व केवल सरदार वल्लभभाई पटेल ने किया था; तिलक जीवित नहीं थे और नेहरू इसके नेता नहीं थे।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है, क्योंकि विकल्प A (सरदार वल्लभभाई पटेल) स्पष्ट रूप से इस आंदोलन के सर्वमान्य नेता हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Bardoli Timeline & Committee (1928):</b> Unjust revenue hike (recommended 30%, fixed at 22%) → peaceful no-tax campaign led by Patel → <b>Broomfield–Maxwell Inquiry Committee</b> (Judicial member R. S. Broomfield & Revenue member R. M. Maxwell) reduced it to <b>6.03%</b>.<br>• <b>Patel's Earlier Grassroots Campaigns:</b> Before Bardoli, Patel proved his organizational mastery in the <b>Kheda Satyagraha (1918)</b> alongside Gandhi, the <b>Nagpur Flag Satyagraha (1923)</b>, and the <b>Borsad Satyagraha (1923–24)</b> against an unjust punitive police tax in Gujarat.<br>• <b>Role of Women & Title 'Sardar':</b> The Bardoli women's wing transformed a regional tax protest into a nationwide social awakening; they conferred the honorary title <b>'Sardar'</b> on Patel (announced publicly with Gandhi's endorsement).<br><b>Confusion Killer:</b><br>• <b>Champaran (1917, Bihar)</b> — Gandhi vs Indigo <i>Tinkathia</i> system (3/20th of land) vs <b>Kheda (1918, Gujarat)</b> — Gandhi & Patel for tax remission after crop failure vs <b>Bardoli (1928, Gujarat)</b> — Patel alone leading a no-tax refusal against an arbitrary 22% revenue hike (cut to 6.03%).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Who Conferred the Title 'Sardar' on Patel?</b> [BPSC / SSC / CDS]<br><b>Myth:</b> Students routinely mark Mahatma Gandhi or the Indian National Congress session as the direct giver of the title 'Sardar'.<br><b>Reality:</b> The title <b>'Sardar'</b> was conferred by the <b>women of Bardoli</b> during the 1928 Satyagraha; Gandhi publicized and endorsed their honorific. If 'women of Bardoli' is in the options, always pick it over Gandhi.<br><b>Trap 2: Inquiry Committee & Final Revenue Rate</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants assume the British abolished land revenue completely in Bardoli or confuse the inquiry body with the Champaran Agrarian Committee.<br><b>Reality:</b> Revenue was NOT abolished—the <b>Broomfield–Maxwell Committee</b> cut the unjust <b>22% hike down to 6.03%</b> (and returned confiscated lands and cattle to peasants).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>बारदोली कालक्रम व जाँच समिति (1928):</b> अनुचित लगान वृद्धि (30% प्रस्तावित, 22% लागू) → पटेल के नेतृत्व में शांतिपूर्ण कर-बन्दी आंदोलन → <b>ब्रूमफील्ड–मैक्सवेल जाँच समिति</b> (न्यायिक सदस्य आर. एस. ब्रूमफील्ड एवं राजस्व सदस्य आर. एम. मैक्सवेल) ने लगान वृद्धि घटाकर <b>6.03%</b> कर दी।<br>• <b>पटेल के पूर्व के प्रमुख सत्याग्रह:</b> बारदोली से पहले पटेल ने गाँधीजी के साथ <b>खेड़ा सत्याग्रह (1918)</b>, <b>नागपुर झंडा सत्याग्रह (1923)</b> और गुजरात के दंडात्मक पुलिस कर के विरुद्ध <b>बोरसद सत्याग्रह (1923–24)</b> में अपनी संगठन क्षमता सिद्ध की थी।<br>• <b>महिलाओं की भूमिका व 'सरदार' उपाधि:</b> बारदोली की महिलाओं ने इस आंदोलन को जन-जागरण का स्वरूप दिया और पटेल को सम्मानस्वरूप <b>'सरदार'</b> की उपाधि प्रदान की (जिसे गाँधीजी ने सार्वजनिक रूप से लोकप्रिय बनाया)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण (1917, बिहार)</b> — गाँधीजी, नील की <i>तिनकठिया</i> प्रणाली (3/20 भाग) के विरुद्ध बनाम <b>खेड़ा (1918, गुजरात)</b> — गाँधीजी व पटेल, फसल नष्ट होने पर लगान माफ़ी हेतु बनाम <b>बारदोली (1928, गुजरात)</b> — पटेल के नेतृत्व में मनमानी 22% लगान वृद्धि के खिलाफ़ कर-बन्दी (घटकर 6.03%)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पटेल को 'सरदार' की उपाधि किसने दी?</b> [BPSC / SSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर जल्दबाज़ी में महात्मा गाँधी या कांग्रेस अधिवेशन को इस उपाधि का सीधा दाता मान लेते हैं।<br><b>सत्य:</b> <b>'सरदार'</b> की उपाधि 1928 के बारदोली सत्याग्रह के दौरान <b>बारदोली की महिलाओं</b> ने दी थी; गाँधीजी ने इसे उनकी ओर से प्रचारित व समर्थित किया। विकल्प में 'बारदोली की महिलाएँ' होने पर हमेशा उसी को चुनें।<br><b>ट्रैप 2: जाँच समिति और अंतिम लगान दर</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र समझते हैं कि सरकार ने बारदोली में लगान पूरी तरह माफ़ कर दिया था या वे इसे चंपारण एग्रेरियन कमेटी से मिला देते हैं।<br><b>सत्य:</b> लगान पूरी तरह समाप्त नहीं हुआ था—<b>ब्रूमफील्ड–मैक्सवेल समिति</b> ने <b>22% वृद्धि को घटाकर 6.03%</b> किया था और ज़ब्त की गई ज़मीन व मवेशी किसानों को लौटाए गए थे।"
+    },
+    "didYouKnow": {
+      "en": "Before Bardoli (1928), Vallabhbhai Patel's lesser-known victory in the Borsad Satyagraha (1923–24)—where he forced the Bombay government to scrap an unfair 'dacoit-protection' police tax in just weeks—earned him the nickname 'King of Borsad'. After Bardoli cemented his national stature, Patel presided over the Karachi Session of the INC (1931), which adopted the landmark resolution on Fundamental Rights and the National Economic Programme.",
+      "hi": "बारदोली (1928) से पहले गुजरात के बोरसद सत्याग्रह (1923–24) में पटेल ने बॉम्बे सरकार को कुछ ही हफ्तों में अनुचित दंडात्मक पुलिस कर वापस लेने पर मजबूर कर दिया था, जिसके बाद उन्हें 'बोरसद का राजा' भी कहा गया। बारदोली की सफलता ने उन्हें राष्ट्रीय नेता बना दिया और वे 1931 के कराची कांग्रेस अधिवेशन के अध्यक्ष बने, जहाँ मौलिक अधिकारों और राष्ट्रीय आर्थिक कार्यक्रम का ऐतिहासिक प्रस्ताव पारित हुआ था।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_68",
+    "subject": "History",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who among the following is NOT associated with the Home Rule Movement?",
+      "hi": "निम्नलिखित में से कौन होम रूल आंदोलन से संबद्ध नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Annie Besant",
+        "Bal Gangadhar Tilak",
+        "Sarojini Naidu",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एनी बेसेंट",
+        "बाल गंगाधर तिलक",
+        "सरोजिनी नायडू",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The <b>Home Rule Movement (1916)</b> was modeled on the Irish Home Rule League to demand <b>self-government (Swaraj) within the British Empire</b> through peaceful constitutional agitation. Between the listed names, <b>Sarojini Naidu</b> was NOT one of its founders or primary leaders.<br>• <b>Mechanism / Key Facts:</b> To prevent friction among supporters, two separate leagues worked in coordination: <b>Bal Gangadhar Tilak</b> founded the Indian Home Rule League in <b>April 1916</b> (Belgaum, HQ Poona; covering Maharashtra except Bombay city, Karnataka, Central Provinces, and Berar), while <b>Annie Besant</b> launched the All-India Home Rule League in <b>September 1916</b> (Adyar, Madras; covering the rest of India including Bombay city). Key associates of Besant's league included George Arundale (organizing secretary), B. W. Wadia, C. P. Ramaswami Aiyar, and S. Subramaniya Iyer—whereas Sarojini Naidu was not part of this founding or core organizational leadership.<br>• <b>Exam Application:</b> In BPSC and State PCS questions on the 1916 Home Rule Movement, examiners routinely test the contrast between the twin founders (Tilak and Besant) and prominent leaders of later Gandhian phases such as <b>Sarojini Naidu</b> (famous for Kanpur INC Session 1925 and Dharasana Salt Satyagraha 1930).",
+      "hi": "• <b>अवधारणा:</b> <b>होम रूल आंदोलन (1916)</b> आयरिश होम रूल लीग की तर्ज पर शुरू किया गया था, जिसका उद्देश्य शांतिपूर्ण और संवैधानिक तरीकों से <b>ब्रिटिश साम्राज्य के भीतर स्वशासन (स्वराज)</b> प्राप्त करना था। दिए गए विकल्पों में <b>सरोजिनी नायडू</b> इस आंदोलन के संस्थापकों या प्रमुख नेताओं में शामिल नहीं थीं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> समर्थकों के बीच मतभेद रोकने के लिए दो अलग-अलग लेकिन समन्वित लीगें बनीं: <b>बाल गंगाधर तिलक</b> ने <b>अप्रैल 1916</b> में इंडियन होम रूल लीग (बेलगाम; मुख्यालय पूना; कार्यक्षेत्र—बंबई शहर को छोड़कर महाराष्ट्र, कर्नाटक, मध्य प्रांत व बरार) स्थापित की, जबकि <b>एनी बेसेंट</b> ने <b>सितंबर 1916</b> में अखिल भारतीय होम रूल लीग (अडयार, मद्रास; कार्यक्षेत्र—बंबई शहर सहित शेष भारत) शुरू की। बेसेंट की लीग में जॉर्ज अरुंडेल (संगठन सचिव), बी. डब्ल्यू. वाडिया, सी. पी. रामास्वामी अय्यर और एस. सुब्रमण्यम अय्यर प्रमुख सहयोगी थे, न कि सरोजिनी नायडू।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाओं में 1916 के होम रूल आंदोलन पर प्रश्न अक्सर इसके दोनों संस्थापकों (तिलक व बेसेंट) को बाद के गाँधीवादी चरण की प्रमुख नेत्रियों—जैसे <b>सरोजिनी नायडू</b> (कानपुर अधिवेशन 1925 की प्रथम भारतीय महिला अध्यक्ष व धरासना नमक सत्याग्रह 1930)—से अलग करने के लिए पूछे जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Annie Besant):</b> Directly associated as the founder of the <b>All-India Home Rule League (September 1916, Adyar, Madras)</b>. <b>PYQ Identity:</b> Propagated Home Rule via newspapers <i>New India</i> and <i>Commonweal</i>, and became the <b>first woman President of INC</b> at the Calcutta Session (1917).<br>• <b>Option B (Bal Gangadhar Tilak):</b> Directly associated as the founder of the <b>Indian Home Rule League (April 1916, Belgaum)</b>—launched five months before Besant's league. <b>PYQ Identity:</b> Demanded linguistic states and vernacular education; famously declared <i>'Swaraj is my birthright and I shall have it'</i>.<br>• <b>Option D (More than one of the above):</b> Incorrect because only one person among the three (Sarojini Naidu) is outside the core leadership of the Home Rule Movement, while both Tilak and Besant founded it.<br>• <b>Option E (None of the above):</b> Incorrect because Option C (Sarojini Naidu) correctly identifies the figure not associated with the Home Rule Movement leadership.",
+      "hi": "• <b>विकल्प A (एनी बेसेंट):</b> ये होम रूल आंदोलन से सीधे तौर पर संबद्ध थीं और इन्होंने <b>सितंबर 1916 में अडयार (मद्रास)</b> से अखिल भारतीय होम रूल लीग की स्थापना की थी। <b>PYQ पहचान:</b> इन्होंने <i>न्यू इंडिया</i> व <i>कॉमनवील</i> पत्रों से विचार फैलाए और कलकत्ता अधिवेशन (1917) में कांग्रेस की <b>प्रथम महिला अध्यक्ष</b> बनीं।<br>• <b>विकल्प B (बाल गंगाधर तिलक):</b> ये भी सीधे तौर पर संबद्ध थे और इन्होंने एनी बेसेंट से पाँच माह पूर्व <b>अप्रैल 1916 में बेलगाम</b> में इंडियन होम रूल लीग की स्थापना की थी। <b>PYQ पहचान:</b> इन्होंने भाषाई राज्यों और मातृभाषा में शिक्षा की माँग की तथा 'स्वराज मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा' का नारा दिया।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है, क्योंकि तीनों विकल्पों में केवल सरोजिनी नायडू ही होम रूल आंदोलन के मुख्य नेतृत्व से बाहर थीं, जबकि तिलक और बेसेंट इसके संस्थापक थे।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है, क्योंकि विकल्प C (सरोजिनी नायडू) प्रश्न की शर्त (संबद्ध नहीं) को सही रूप से पूरा करता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Core Objective & Newspapers:</b> The movement demanded self-government inside the British Empire (not full independence). Tilak used <i>Kesari</i> (Marathi) and <i>Mahratta</i> (English); Annie Besant used <i>New India</i> (daily) and <i>Commonweal</i> (weekly).<br>• <b>Prominent Leaders Who Joined Besant's League:</b> Motilal Nehru, Jawaharlal Nehru, Mohammad Ali Jinnah, Tej Bahadur Sapru, Madan Mohan Malaviya, Lala Lajpat Rai, Bhulabhai Desai, Chittaranjan Das, and S. Subramaniya Iyer—reflecting rare unity across Moderates, Extremists, and Muslim League members.<br>• <b>Decline & Montagu Declaration (1917):</b> After the British arrested Annie Besant (June 1917), nationwide outrage forced Secretary of State Edwin Montagu to issue the <b>August Declaration (20 August 1917)</b> promising gradual self-governing institutions, which pacified Besant and weakened the agitation.<br><b>Confusion Killer:</b><br>• <b>Tilak's League (April 1916)</b> — Belgaum launch, 6 branches, compact regional base (Maharashtra excluding Bombay, Karnataka, Central Provinces, Berar) vs <b>Besant's League (September 1916)</b> — Madras/Adyar launch, ~200 branches, pan-India reach (including Bombay city), loosely structured.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Woman vs First Indian Woman INC President</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Students often swap Annie Besant and Sarojini Naidu when asked who was the first Indian woman President of the Congress.<br><b>Reality:</b> <b>Annie Besant</b> (Irish origin) was the <b>first woman President (Calcutta, 1917)</b>, whereas <b>Sarojini Naidu</b> was the <b>first Indian woman President (Kanpur, 1925)</b> (and Nellie Sengupta was the third woman/second foreign-origin woman President at Calcutta, 1933).<br><b>Trap 2: Who Renounced Knighthood over Besant's Arrest?</b> [BPSC / CDS / State PCS]<br><b>Myth:</b> Candidates immediately link 'renouncing knighthood' only to Rabindranath Tagore.<br><b>Reality:</b> <b>Sir S. Subramaniya Iyer</b> renounced his knighthood in <b>June 1917</b> specifically to protest the arrest of Annie Besant during the Home Rule Movement; Rabindranath Tagore renounced his knighthood later in <b>1919</b> over the <b>Jallianwala Bagh massacre</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मुख्य उद्देश्य व प्रमुख समाचार पत्र:</b> आंदोलन का लक्ष्य ब्रिटिश साम्राज्य के अधीन स्वशासन था (पूर्ण स्वतंत्रता नहीं)। तिलक ने <i>केसरी</i> (मराठी) व <i>मराठा</i> (अंग्रेज़ी) तथा एनी बेसेंट ने <i>न्यू इंडिया</i> (दैनिक) व <i>कॉमनवील</i> (साप्ताहिक) से प्रचार किया।<br>• <b>बेसेंट की लीग से जुड़े प्रमुख नेता:</b> मोतीलाल नेहरू, जवाहरलाल नेहरू, मोहम्मद अली जिन्ना, तेज बहादुर सप्रू, मदन मोहन मालवीय, लाला लाजपत राय, भूलाभाई देसाई, चित्तरंजन दास और एस. सुब्रमण्यम अय्यर—जिससे नरमपंथी, गरमपंथी व मुस्लिम लीग में अभूतपूर्व एकता दिखी।<br>• <b>मोंटेग्यू घोषणा (1917) और पतन:</b> जून 1917 में एनी बेसेंट की गिरफ्तारी से उपजे आक्रोश के बाद भारत सचिव एडविन मोंटेग्यू ने <b>अगस्त घोषणा (20 अगस्त 1917)</b> की, जिसमें क्रमिक स्वशासी संस्थाओं का आश्वासन दिया गया; इसके बाद बेसेंट शांत हो गईं और आंदोलन धीमा पड़ गया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>तिलक की लीग (अप्रैल 1916)</b> — बेलगाम से शुरुआत, 6 शाखाएँ, सीमित लेकिन संगठित क्षेत्र (बंबई छोड़कर महाराष्ट्र, कर्नाटक, मध्य प्रांत, बरार) बनाम <b>बेसेंट की लीग (सितंबर 1916)</b> — मद्रास/अडयार से शुरुआत, लगभग 200 शाखाएँ, अखिल भारतीय विस्तार (बंबई शहर सहित)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रथम महिला बनाम प्रथम भारतीय महिला कांग्रेस अध्यक्ष</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> छात्र कांग्रेस की पहली महिला अध्यक्ष और पहली भारतीय महिला अध्यक्ष में एनी बेसेंट व सरोजिनी नायडू को आपस में बदल देते हैं।<br><b>सत्य:</b> <b>एनी बेसेंट</b> (आयरिश मूल) कांग्रेस की <b>प्रथम महिला अध्यक्ष (कलकत्ता, 1917)</b> थीं, जबकि <b>सरोजिनी नायडू</b> <b>प्रथम भारतीय महिला अध्यक्ष (कानपुर, 1925)</b> थीं (तीसरी महिला अध्यक्ष नेली सेनगुप्ता, कलकत्ता 1933)।<br><b>ट्रैप 2: बेसेंट की गिरफ्तारी पर नाइटहुड किसने त्यागा?</b> [BPSC / CDS / State PCS]<br><b>भ्रम:</b> छात्र 'नाइटहुड त्यागने' का नाम सुनते ही केवल रवींद्रनाथ टैगोर का उत्तर लगा देते हैं।<br><b>सत्य:</b> <b>सर एस. सुब्रमण्यम अय्यर</b> ने <b>जून 1917</b> में एनी बेसेंट की गिरफ्तारी के विरोध में अपनी नाइटहुड उपाधि त्यागी थी; रवींद्रनाथ टैगोर ने <b>1919 में जलियाँवाला बाग हत्याकांड</b> के विरोध में नाइटहुड लौटाया था।"
+    },
+    "didYouKnow": {
+      "en": "In 1920, Mahatma Gandhi took over as President of the All-India Home Rule League and formally renamed it 'Swarajya Sabha', merging its constitutional agitation network into the broader mass-based Non-Cooperation Movement. Also note that Tilak's league (April 1916) had a memorable role in the famous Lucknow Session (December 1916), where Home Rule volunteers helped bridge the 9-year gap between Moderates and Extremists.",
+      "hi": "1920 में महात्मा गाँधी ने अखिल भारतीय होम रूल लीग की अध्यक्षता स्वीकार की और इसका नाम बदलकर 'स्वराज्य सभा' रख दिया, जिससे इसका संवैधानिक नेटवर्क व्यापक असहयोग आंदोलन में समाहित हो गया। इसके अतिरिक्त, दिसंबर 1916 के ऐतिहासिक लखनऊ अधिवेशन में नरमपंथियों और गरमपंथियों के नौ वर्ष पुराने मतभेद मिटाने में होम रूल कार्यकर्ताओं की अहम भूमिका रही थी।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_70",
+    "subject": "History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The All India Kisan Sabha (AIKS) was founded in 1936 under the leadership of:",
+      "hi": "1936 में अखिल भारतीय किसान सभा (AIKS) की स्थापना किसके नेतृत्व में हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Dr. Rajendra Prasad",
+        "Jai Prakash Narayan",
+        "Swami Sahajanand Saraswati",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डॉ. राजेन्द्र प्रसाद",
+        "जयप्रकाश नारायण",
+        "स्वामी सहजानंद सरस्वती",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The <b>All India Kisan Sabha (AIKS)</b>—originally named the <i>All India Kisan Congress</i>—was founded in <b>April 1936 at Lucknow</b> to unite India's regional peasant organizations under a common anti-zamindari, anti-imperialist platform, and it was established under the leadership and founding presidency of <b>Swami Sahajanand Saraswati</b>.<br>• <b>Mechanism / Key Facts:</b> Formed concurrently with the Lucknow Session of the INC (presided over by Jawaharlal Nehru), the AIKS elected <b>Swami Sahajanand Saraswati</b> (the pioneer of Bihar's Kisan Sabha movement) as its <b>first President</b> and Andhra peasant leader <b>N. G. Ranga</b> as its <b>first General Secretary</b>. Building on his Bihar Provincial Kisan Sabha (1929, Sonepur), Swami Sahajanand championed the abolition of zamindari, a 50% cut in land revenue, cancellation/moratorium of rural debts, and legal protection for tenant cultivators—later issuing the influential <b>Kisan Manifesto (August 1936)</b> ahead of the 1937 provincial elections.<br>• <b>Exam Application:</b> Swami Sahajanand Saraswati is one of BPSC's most repeatedly tested Bihar personalities—remember his Bihar newspaper <b><i>Hunkar</i></b> (Patna), his autobiography <b><i>Mera Jeevan Sangharsh</i></b>, and his relentless struggle during Bihar's <b><i>Bakasht</i> land movement</b> (1937–39) against eviction of tenant farmers.",
+      "hi": "• <b>अवधारणा:</b> <b>अखिल भारतीय किसान सभा (AIKS)</b>—जिसे प्रारंभ में <i>अखिल भारतीय किसान कांग्रेस</i> कहा गया था—की स्थापना <b>अप्रैल 1936 में लखनऊ</b> में हुई थी। इसका उद्देश्य देश के क्षेत्रीय किसान आंदोलनों को ज़मींदारी व साम्राज्यवाद विरोधी साझा मंच पर एकजुट करना था और इसकी स्थापना <b>स्वामी सहजानंद सरस्वती</b> के नेतृत्व व अध्यक्षता में हुई थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> लखनऊ में कांग्रेस के वार्षिक अधिवेशन (अध्यक्ष: जवाहरलाल नेहरू) के समानांतर गठित AIKS के <b>प्रथम अध्यक्ष स्वामी सहजानंद सरस्वती</b> (बिहार के किसान आंदोलन के जनक) और <b>प्रथम महासचिव एन. जी. रंगा</b> (आंध्र प्रदेश के किसान नेता) चुने गए। अपनी बिहार प्रांतीय किसान सभा (1929, सोनपुर) के अनुभव पर स्वामी सहजानंद ने ज़मींदारी उन्मूलन, लगान में 50% कटौती, ग्रामीण ऋणों से मुक्ति और काश्तकारों की सुरक्षा की माँग उठाई। अगस्त 1936 में जारी <b>किसान घोषणापत्र</b> ने 1937 के प्रांतीय चुनावों में गहरी छाप छोड़ी।<br>• <b>परीक्षा अनुप्रयोग:</b> स्वामी सहजानंद सरस्वती BPSC के सबसे अधिक पूछे जाने वाले व्यक्तित्वों में से हैं—इनका प्रसिद्ध हिंदी साप्ताहिक पत्र <b><i>हुंकार</i></b> (पटना), आत्मकथा <b><i>मेरा जीवन संघर्ष</i></b> तथा बिहार में काश्तकारों की बेदखली के खिलाफ़ लड़ा गया <b><i>बकाश्त</i> भूमि आंदोलन (1937–39)</b> विशेष रूप से महत्वपूर्ण हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Dr. Rajendra Prasad):</b> Although he played a pivotal role in the Champaran Satyagraha (1917) and headed the Bihar Congress's inquiry into agrarian distress, he was NOT the founder or first President of the All India Kisan Sabha (1936). <b>PYQ Identity:</b> First President of India (1950–62) and permanent President of the Constituent Assembly.<br>• <b>Option B (Jai Prakash Narayan):</b> Though left-wing socialists strongly supported peasant mobilization and the AIKS platform, JP was primarily the chief architect of the <b>Congress Socialist Party (CSP, 1934)</b>—not the founding President of AIKS. <b>PYQ Identity:</b> Founded CSP along with Acharya Narendra Deva and led the 1942 underground <i>Azad Dasta</i>.<br>• <b>Option D (More than one of the above):</b> Incorrect because only Swami Sahajanand Saraswati served as the founding President and leader of the AIKS at Lucknow in April 1936 (alongside N. G. Ranga as General Secretary, who is not in the options).<br>• <b>Option E (None of the above):</b> Incorrect because Option C (Swami Sahajanand Saraswati) directly and accurately answers the question.",
+      "hi": "• <b>विकल्प A (डॉ. राजेन्द्र प्रसाद):</b> यद्यपि उन्होंने चंपारण सत्याग्रह (1917) में अहम भूमिका निभाई और बिहार कांग्रेस की किसान जाँच समिति से जुड़े रहे, लेकिन वे 1936 की अखिल भारतीय किसान सभा के संस्थापक या प्रथम अध्यक्ष नहीं थे। <b>PYQ पहचान:</b> भारत के प्रथम राष्ट्रपति (1950–62) एवं संविधान सभा के स्थायी अध्यक्ष।<br>• <b>विकल्प B (जयप्रकाश नारायण):</b> यद्यपि समाजवादियों ने किसान आंदोलन और AIKS को सक्रिय समर्थन दिया, पर जेपी मुख्य रूप से <b>कांग्रेस सोशलिस्ट पार्टी (CSP, 1934)</b> के प्रमुख सूत्रधार थे, AIKS के संस्थापक अध्यक्ष नहीं। <b>PYQ पहचान:</b> आचार्य नरेन्द्र देव के साथ CSP के गठन और 1942 के भूमिगत <i>आज़ाद दस्ता</i> के नेतृत्व हेतु प्रसिद्ध।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है, क्योंकि अप्रैल 1936 में लखनऊ में AIKS की स्थापना व प्रथम अध्यक्षता केवल स्वामी सहजानंद सरस्वती ने की थी (महासचिव एन. जी. रंगा थे, जो विकल्प में नहीं हैं)।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है, क्योंकि विकल्प C (स्वामी सहजानंद सरस्वती) स्पष्ट एवं सटीक उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Founding & Second Session of AIKS (1936):</b> Founded <b>11 April 1936 at Lucknow</b> (President: <b>Swami Sahajanand Saraswati</b>; General Secretary: <b>N. G. Ranga</b>). The <b>second session</b> met at <b>Faizpur (December 1936)</b> concurrently with the first rural INC session (presided over by Nehru), with <b>N. G. Ranga</b> presiding over AIKS.<br>• <b>Key Peasant Mobilizations in Bihar:</b> Swami Sahajanand founded the <b>Bihar Provincial Kisan Sabha (BPKS)</b> in <b>November 1929 at Sonepur Mela</b>; prominent Bihar colleagues included <b>Pandit Karyanand Sharma</b> (Barahiya Tal / Munger Bakasht struggle), <b>Yadunandan Sharma</b> (Reora Bakasht struggle, Gaya), and <b>Rahul Sankrityayan</b> (Amwari, Saran).<br>• <b>Literary Weapons:</b> Swami Sahajanand edited <i>Hunkar</i> (with contributions from Ramdhari Singh Dinkar and Rahul Sankrityayan) and authored <i>Kisan Sabha Ke Sansmaran</i> and <i>Mera Jeevan Sangharsh</i>.<br><b>Confusion Killer:</b><br>• <b>UP Kisan Sabha (Feb 1918)</b> — Gauri Shankar Mishra, Indra Narayan Dwivedi & Madan Mohan Malaviya vs <b>Awadh Kisan Sabha (Oct 1920)</b> — Baba Ramchandra (Pratapgarh) vs <b>Bihar Provincial Kisan Sabha (1929, Sonepur)</b> — Swami Sahajanand Saraswati vs <b>All India Kisan Sabha (1936, Lucknow)</b> — Swami Sahajanand (President) & N. G. Ranga (General Secretary).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: AIKS First President vs General Secretary vs INC Host</b> [BPSC / UPPCS / CDS]<br><b>Myth:</b> Students frequently swap Swami Sahajanand Saraswati and N. G. Ranga, or pick Jawaharlal Nehru because the 1936 INC session met at Lucknow at the same time.<br><b>Reality:</b> At Lucknow (April 1936), <b>Swami Sahajanand Saraswati</b> was the <b>first President</b>, <b>N. G. Ranga</b> was the <b>first General Secretary</b>, and Jawaharlal Nehru merely addressed the inaugural gathering.<br><b>Trap 2: Early Munger Kisan Sabha (1922–23) vs 1929 BPKS</b> [BPSC]<br><b>Myth:</b> Candidates assume Swami Sahajanand Saraswati founded the very first Kisan Sabha in Bihar in 1922–23.<br><b>Reality:</b> The earlier <b>Kisan Sabha at Munger (1922–23)</b> was organized by <b>Shah Mohammad Zubair</b> (President) and <b>Sri Krishna Sinha</b> (Vice-President); <b>Swami Sahajanand Saraswati</b> later founded the <b>Bihar Provincial Kisan Sabha (BPKS) in 1929 at Sonepur</b> and the <b>AIKS in 1936 at Lucknow</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>AIKS की स्थापना व दूसरा अधिवेशन (1936):</b> स्थापना <b>11 अप्रैल 1936 को लखनऊ</b> में (अध्यक्ष: <b>स्वामी सहजानंद सरस्वती</b>; महासचिव: <b>एन. जी. रंगा</b>)। इसका <b>दूसरा अधिवेशन</b> दिसंबर 1936 में <b>फैज़पुर</b> में प्रथम ग्रामीण कांग्रेस अधिवेशन (अध्यक्ष: नेहरू) के साथ हुआ, जिसकी अध्यक्षता <b>एन. जी. रंगा</b> ने की।<br>• <b>बिहार के प्रमुख किसान संग्राम:</b> स्वामी सहजानंद ने <b>नवंबर 1929 में सोनपुर मेला</b> में <b>बिहार प्रांतीय किसान सभा (BPKS)</b> बनाई। बिहार में उनके प्रमुख सहयोगी थे—<b>पंडित कार्यानंद शर्मा</b> (बड़हिया टाल / मुंगेर बकाश्त संघर्ष), <b>यदुनंदन शर्मा</b> (रेवड़ा बकाश्त संघर्ष, गया) और <b>राहुल सांकृत्यायन</b> (अमवारी, सारण)।<br>• <b>साहित्यिक योगदान:</b> स्वामी सहजानंद ने <i>हुंकार</i> साप्ताहिक निकाला (जिसमें रामधारी सिंह 'दिनकर' व राहुल सांकृत्यायन भी लिखते थे) और <i>किसान सभा के संस्मरण</i> तथा <i>मेरा जीवन संघर्ष</i> जैसी कृतियाँ रचीं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>यूपी किसान सभा (फरवरी 1918)</b> — गौरी शंकर मिश्र, इन्द्र नारायण द्विवेदी व मदन मोहन मालवीय बनाम <b>अवध किसान सभा (अक्टूबर 1920)</b> — बाबा रामचन्द्र (प्रतापगढ़) बनाम <b>बिहार प्रांतीय किसान सभा (1929, सोनपुर)</b> — स्वामी सहजानंद सरस्वती बनाम <b>अखिल भारतीय किसान सभा (1936, लखनऊ)</b> — स्वामी सहजानंद (अध्यक्ष) व एन. जी. रंगा (महासचिव)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: AIKS के प्रथम अध्यक्ष बनाम महासचिव बनाम कांग्रेस अध्यक्ष</b> [BPSC / UPPCS / CDS]<br><b>भ्रम:</b> छात्र अक्सर स्वामी सहजानंद सरस्वती और एन. जी. रंगा के पद बदल देते हैं या उसी समय लखनऊ कांग्रेस की अध्यक्षता करने के कारण जवाहरलाल नेहरू को चुन लेते हैं।<br><b>सत्य:</b> लखनऊ (अप्रैल 1936) में <b>स्वामी सहजानंद सरस्वती प्रथम अध्यक्ष</b> थे, <b>एन. जी. रंगा प्रथम महासचिव</b> थे, जबकि जवाहरलाल नेहरू ने केवल उद्घाटन सत्र को संबोधित किया था।<br><b>ट्रैप 2: मुंगेर किसान सभा (1922–23) बनाम 1929 BPKS</b> [BPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि बिहार में 1922–23 की पहली किसान सभा भी स्वामी सहजानंद सरस्वती ने बनाई थी।<br><b>सत्य:</b> <b>मुंगेर में 1922–23 की किसान सभा</b> का गठन <b>शाह मोहम्मद जुबैर</b> (अध्यक्ष) और <b>श्रीकृष्ण सिंह</b> (उपाध्यक्ष) ने किया था; <b>स्वामी सहजानंद सरस्वती</b> ने बाद में <b>1929 में सोनपुर में बिहार प्रांतीय किसान सभा</b> और <b>1936 में लखनऊ में AIKS</b> की स्थापना की।"
+    },
+    "didYouKnow": {
+      "en": "Born Naurang Rai in Ghazipur (UP), Swami Sahajanand Saraswati originally entered public life in Bihar as a Sanskrit scholar and ascetic leading the Bhumihar-Brahmin community's social reform movement—yet after witnessing landlords brutally evicting poor tenants, he broke with elite patrons, adopted the Red Flag as the emblem of peasant solidarity, and dedicated his life to fighting zamindari across India.",
+      "hi": "गाज़ीपुर (उ.प्र.) में 'नौरंग राय' के रूप में जन्मे स्वामी सहजानंद सरस्वती शुरुआत में बिहार में संस्कृत विद्वान और संन्यासी के रूप में भूमिहार-ब्राह्मण समाज सुधार आंदोलन से जुड़े थे। किंतु ज़मींदारों द्वारा गरीब काश्तकारों पर किए जा रहे अत्याचारों को देखकर उन्होंने संपन्न संरक्षकों से नाता तोड़ लिया, किसान एकजुटता के प्रतीक के रूप में लाल झंडा अपनाया और जीवन भर ज़मींदारी के खिलाफ़ संघर्ष किया।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_27",
+    "subject": "History",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which Indian freedom fighter said, \"We will not achieve any success in our labour if we croak once a year like a frog\"?",
+      "hi": "किस भारतीय स्वतंत्रता सेनानी ने कहा था, \"यदि हम वर्ष में एक बार मेंढक की तरह टर्राएँगे, तो हमें अपने श्रम में कोई सफलता नहीं मिलेगी\"?"
+    },
+    "options": {
+      "en": [
+        "Bipin Chandra Pal",
+        "Lala Lajpat Rai",
+        "Aurobindo Ghosh",
+        "Bal Gangadhar Tilak"
+      ],
+      "hi": [
+        "बिपिन चंद्र पाल",
+        "लाला लाजपत राय",
+        "अरविंद घोष",
+        "बाल गंगाधर तिलक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Radical Critique of Moderates):</b> Bal Gangadhar Tilak used the powerful frog metaphor (\"croak once a year like a frog\") to fiercely condemn the early Moderate leadership of the Indian National Congress for their passive and petition-based political methods.<br>• <b>Mechanism / Key Facts:</b> Moderates traditionally limited their national agitation to an annual three-day December conference session, which Tilak and fellow Extremists dismissively termed a 'Three-day Tamasha' characterized by fruitless 'Prayer, Petition, and Protest'.<br>• <b>Exam Application:</b> This quote is a classic BPSC PYQ hallmark for the Extremist Phase (1905–1919), distinguishing Tilak’s aggressive Swadeshi and Boycott philosophy from Gopal Krishna Gokhale and Surendranath Banerjee's gradualist constitutionalism.",
+      "hi": "• <b>अवधारणा (उदारवादियों की तीखी आलोचना):</b> बाल गंगाधर तिलक ने मेंढक वाले रूपक (\"यदि हम वर्ष में एक बार मेंढक की तरह टर्राएँगे...\") का उपयोग कांग्रेस के शुरुआती उदारवादी नेतृत्व की निष्क्रिय और याचिका-आधारित राजनीतिक विधियों की तीव्र आलोचना करने के लिए किया था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> उदारवादी नेता अपने राष्ट्रीय आंदोलन को दिसंबर के सालाना तीन-दिवसीय सम्मेलन तक सीमित रखते थे, जिसे तिलक और अन्य गरम दल के नेताओं ने 'तीन-दिवसीय तमाशा' कहा था, जो 'प्रार्थना, याचिका और विरोध' पर आधारित था।<br>• <b>परीक्षा अनुप्रयोग:</b> यह कथन उग्रवादी चरण (1905–1919) से जुड़ा एक महत्वपूर्ण BPSC PYQ है, जो गोपाल कृष्ण गोखले और सुरेंद्रनाथ बनर्जी की क्रमिक संवैधानिक राजनीति से तिलक के आक्रामक स्वदेशी और बहिष्कार दर्शन को अलग करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Bipin Chandra Pal):</b> A prominent Extremist leader and part of the Lal-Bal-Pal triumvirate known for aggressive nationalism, but this specific frog critique belongs to Tilak's famous 1904 essay/speech 'New Lamps for Old' or subsequent critiques.<br>• <b>Option B (Lala Lajpat Rai):</b> Famous as the 'Punjab Kesari' who criticized Congress methods as 'political mendicancy' (begging), but did not author this exact frog quote.<br>• <b>Option C (Aurobindo Ghosh):</b> Wrote the radical series 'New Lamps for Old' in 1893 attacking Moderate policy, but the frog analogy was coined and delivered by Tilak.",
+      "hi": "• <b>विकल्प A (बिपिन चंद्र पाल):</b> आक्रामक राष्ट्रवाद के लिए प्रसिद्ध 'लाल-बाल-पाल' तिकड़ी के प्रमुख उग्रवादी नेता, लेकिन मेंढक की यह विशिष्ट आलोचना तिलक द्वारा की गई थी।<br>• <b>विकल्प B (लाला लाजपत राय):</b> 'पंजाब केसरी' के रूप में प्रसिद्ध जिन्होंने कांग्रेस की नीतियों को 'राजनीतिक भिक्षावृत्ति' (Political Mendicancy) कहा था, परंतु यह कथन उनका नहीं है।<br>• <b>विकल्प C (अरविंद घोष):</b> इन्होंने 1893 में 'न्यू लैम्प्स फॉर ओल्ड' लेखमाला लिखकर उदारवादी नीतियों पर कड़ा प्रहार किया था, किंतु मेंढक का यह रूपक तिलक का दिया हुआ है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Day Tamasha:</b> Extremist leaders argued that annual sessions were inadequate to build real national consciousness and demanded permanent, year-round active political mobilization.<br>• <b>Political Mendicancy:</b> A term popularized by critics to describe the Moderates' polite appeals to British sense of justice, which yielded negligible substantial reforms.<br><b>Confusion Killer:</b><br>• <b>Tilak's Frog Metaphor / Annual Tamasha criticism</b> vs <b>Aurobindo Ghosh's 'New Lamps for Old' (1893)</b> — both attacked Moderates, but Aurobindo focused on awakening the spiritual and proletarian base of nationalism, while Tilak directly targeted the ceremonial brevity of Congress meetings.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Authorship Confusion among Lal-Bal-Pal</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants attribute all aggressive anti-Moderate quotes interchangeably to Lal, Bal, or Pal.<br><b>Reality:</b> While all three opposed Moderate tactics, specific quotes like the 'frog croaking once a year' belong strictly to <b>Lokmanya Tilak</b>, whereas 'political mendicancy' is frequently associated with Lala Lajpat Rai.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>तीन-दिवसीय तमाशा:</b> उग्रवादी नेताओं का तर्क था कि वार्षिक सत्र वास्तविक राष्ट्रीय चेतना जगाने के लिए नाकाफी थे और वे वर्ष भर सक्रिय राजनीतिक लामबंदी चाहते थे।<br>• <b>राजनीतिक भिक्षावृत्ति (Political Mendicancy):</b> आलोचकों द्वारा उदारवादियों की ब्रिटिश न्यायप्रियता के प्रति विनम्र अपीलों को कहा गया व्यंग्य, जिससे नगण्य सुधार मिले।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>तिलक का मेंढक रूपक / वार्षिक तमाशा आलोचना</b> बनाम <b>अरविंद घोष के 'न्यू लैम्प्स फॉर ओल्ड' (1893) लेख</b> — दोनों ने उदारवादियों पर हमला किया, लेकिन अरविंद घोष ने राष्ट्रवाद के आध्यात्मिक और जन-आधार पर जोर दिया, जबकि तिलक ने कांग्रेस बैठकों की संक्षिप्तता पर निशाना साधा।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: लाल-बाल-पाल के कथनों में भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र सभी आक्रामक उग्रवादी उद्धरणों को 'लाल, बाल या पाल' में से किसी के भी नाम से जोड़ देते हैं।<br><b>सत्य:</b> यद्यपि तीनों ने विरोध किया, लेकिन 'वर्ष में एक बार मेंढक की तरह टर्राना' वाला कथन विशेष रूप से <b>लोकमान्य तिलक</b> का है, जबकि 'राजनीतिक भिक्षावृत्ति' लाला Lajpat Rai से संबंधित है।"
+    },
+    "didYouKnow": {
+      "en": "Lokmanya Tilak was the first leader to demand 'Swaraj' as a birthright, transforming the freedom struggle from an elite drawing-room debate into a mass movement by initiating public celebrations of Ganpati and Shivaji festivals.",
+      "hi": "लोकमान्य तिलक पहले ऐसे नेता थे जिन्होंने 'स्वराज' को अपना जन्मसिद्ध अधिकार माना और गणेश तथा शिवाजी उत्सवों की सार्वजनिक शुरुआत करके स्वतंत्रता संग्राम को संभ्रांत वर्गीय बैठकों से निकालकर एक जनआंदोलन में बदल दिया।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_32",
+    "subject": "History",
+    "topic": "Revolutionary Movements (India & Abroad)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who hired the 'Komagata Maru' ship to go to Vancouver?",
+      "hi": "वैंकूवर जाने के लिए 'कोमागाटा मारू' (Komagata Maru) जहाज़ किसने किराए पर लिया था?"
+    },
+    "options": {
+      "en": [
+        "Gurdit Singh",
+        "Kartar Singh Sarabha",
+        "Balwant Singh",
+        "Sohan Singh"
+      ],
+      "hi": [
+        "गुरदित सिंह",
+        "करतार सिंह सराभा",
+        "बलवंत सिंह",
+        "सोहन सिंह"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept (Komagata Maru Charter):</b> Baba Gurdit Singh, a prominent Sikh businessman and contractor based in Singapore, chartered the Japanese steamship 'Komagata Maru' (later renamed 'Guru Nanak Jahaz') in April 1914 to challenge British-Canadian exclusionary immigration laws.<br>• <b>Mechanism / Key Facts:</b> The ship carried 376 passengers—primarily Punjabi Sikhs, along with a few Muslims and Hindus—from Hong Kong to Vancouver, Canada, aiming to test the legality of Canada's discriminatory 'Continuous Journey Regulation'.<br>• <b>Exam Application:</b> This event exposed systemic racial discrimination within the British Empire and radicalized expatriate Indians, directly fueling the Ghadar Movement and revolutionary anti-colonial sentiments.",
+      "hi": "• <b>अवधारणा (कोमागाटा मारू चार्टर):</b> सिंगापुर के एक प्रमुख सिख व्यवसायी और ठेकेदार बाबा गुरदित सिंह ने ब्रिटिश-कनाडा के भेदभावपूर्ण आव्रजन कानूनों को चुनौती देने के लिए अप्रैल 1914 में जापानी स्टीमशिप 'कोमागाटा मारू' (जिसे बाद में 'गुरु नानक जहाज' नाम दिया गया) किराए पर लिया था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस जहाज पर 376 यात्री सवार थे—मुख्य रूप से पंजाबी सिख, साथ ही कुछ मुस्लिम और हिंदू—जो हांगकांग से कनाडा के वैंकूवर जा रहे थे, जिसका उद्देश्य कनाडा के भेदभावपूर्ण 'सतत यात्रा नियम' (Continuous Journey Regulation) की वैधता का परीक्षण करना था।<br>• <b>परीक्षा अनुप्रयोग:</b> इस घटना ने ब्रिटिश साम्राज्य के भीतर प्रणालीगत नस्लीय भेदभाव को उजागर किया और प्रवासी भारतीयों को उग्र कर दिया, जिससे गदर आंदोलन और क्रांतिकारी राष्ट्रवाद को सीधी प्रेरणा मिली।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Kartar Singh Sarabha):</b> A brilliant young revolutionary and founding member of the Ghadar Party in the USA who edited the 'Ghadar' paper and later returned to India to organize the 1915 Ghadar Mutiny, not the charterer of the ship.<br>• <b>Option C (Balwant Singh):</b> A priest (Granthi) of the Khalsa Diwan Society in Vancouver who actively supported the passengers and legal defense fund during the crisis, but did not charter the ship.<br>• <b>Option D (Sohan Singh):</b> Sohan Singh Bhakna was the founding president of the Ghadar Party (1913) and a prominent freedom fighter, but he was not involved in hiring the Komagata Maru vessel.",
+      "hi": "• <b>विकल्प B (करतार सिंह सराभा):</b> अमेरिका में गदर पार्टी के संस्थापक सदस्य और एक प्रतिभाशाली युवा क्रांतिकारी जिन्होंने 'गदर' अखबार का संपादन किया और 1915 के गदर विद्रोह का नेतृत्व करने भारत लौटे, न कि जहाज के चार्टरर।<br>• <b>विकल्प C (बलवंत सिंह):</b> वैंकूवर की खालसा दीवान सोसाइटी के ग्रंथी जिन्होंने संकट के दौरान यात्रियों का समर्थन किया और कानूनी सहायता कोष का नेतृत्व किया, लेकिन उन्होंने जहाज किराए पर नहीं लिया था।<br>• <b>विकल्प D (सोहन सिंह):</b> सोहन सिंह भकना 1913 में गदर पार्टी के संस्थापक अध्यक्ष और प्रमुख स्वतंत्रता सेनानी थे, लेकिन कोमागाटा मारू जहाज को किराए पर लेने में उनकी कोई भूमिका नहीं थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Continuous Journey Regulation:</b> Enacted by Canada in 1908, this law mandated that immigrants must travel to Canada by a continuous journey from their country of origin on through-tickets—virtually impossible for Indians since no direct steamship lines existed between India and Canada.<br>• <b>Shore Committee:</b> Formed by local Indian expatriates in Vancouver (including Hussain Rahim, Sohan Singh, and Balwant Singh) to fight legal battles for the stranded passengers who were denied entry and kept confined aboard the ship for two months.<br>• <b>Tragic Return:</b> After being forced back by a Canadian naval cruiser (HMCS Rainbow), the ship docked at Budge Budge near Calcutta in September 1914, where a deadly clash with British police resulted in the deaths of 19 passengers.<br><b>Confusion Killer:</b><br>• <b>Baba Gurdit Singh</b> (Chartered the Komagata Maru ship to test Canadian laws) vs <b>Sohan Singh Bhakna</b> (Founding President of the Ghadar Party in San Francisco, USA) vs <b>Lala Hardayal</b> (Intellectual mastermind and founder of the Ghadar Party).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Who owned the Komagata Maru?</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants assume the ship was owned or operated by the Ghadar Party or the British government.<br><b>Reality:</b> The ship was a Japanese commercial steamship owned by a local company, chartered privately by Baba Gurdit Singh.<br><b>Trap 2: Where did the ship originate its journey?</b> [BPSC / SSC]<br><b>Myth:</b> Students often think the ship sailed directly from Calcutta or Bombay.<br><b>Reality:</b> The voyage actually began from <b>Hong Kong</b>, picking up passengers at Shanghai, Moji, and Yokohama before heading to Vancouver.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सतत यात्रा नियम (Continuous Journey Regulation):</b> कनाडा द्वारा 1908 में बनाया गया यह कानून अनिवार्य करता था कि अप्रवासी सीधे अपने मूल देश से नॉन-स्टॉप टिकट के साथ कनाडा आएँ—भारत और कनाडा के बीच कोई सीधी स्टीमशिप सेवा न होने के कारण भारतीयों के लिए यह असंभव था।<br>• <b>शोर कमेटी (Shore Committee):</b> वैंकूवर के स्थानीय प्रवासी भारतीयों (जैसे हुसैन रहीम, सोहन सिंह और बलवंत सिंह) द्वारा बनाई गई समिति, जिसने दो महीने तक जहाज पर कैद रखे गए यात्रियों के लिए कानूनी लड़ाई लड़ी।<br>• <b>त्रासदीपूर्ण वापसी:</b> कनाडाई युद्धपोत (HMCS Rainbow) द्वारा बलपूर्वक वापस भेजे जाने के बाद, सितंबर 1914 में यह जहाज कलकत्ता के पास बज बज बंदरगाह पहुँचा, जहाँ ब्रिटिश पुलिस के साथ हुई हिंसक झड़प में 19 यात्री मारे गए।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>बाबा गुरदित सिंह</b> (कनाडाई कानूनों को चुनौती देने के लिए कोमागाटा मारू जहाज किराए पर लिया) बनाम <b>सोहन सिंह भकना</b> (सैन फ्रांसिस्को, यूएसए में गदर पार्टी के संस्थापक अध्यक्ष) बनाम <b>लाला हरदयाल</b> (गदर पार्टी के बौद्धिक मास्टरमाइंड)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कोमागाटा मारू का स्वामित्व किसका था?</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि जहाज गदर पार्टी या ब्रिटिश सरकार का था।<br><b>सत्य:</b> यह एक जापानी व्यावसायिक स्टीमशिप था जिसे बाबा Gurdit Singh ने व्यक्तिगत रूप से किराए पर लिया था।<br><b>ट्रैप 2: जहाज ने अपनी यात्रा कहाँ से शुरू की थी?</b> [BPSC / SSC]<br><b>Myth:</b> छात्र सोचते हैं कि जहाज कलकत्ता या बॉम्बे से चला था।<br><b>सत्य:</b> यह यात्रा वास्तव में <b>हांगकांग</b> से शुरू हुई थी, जिसने शंघाई, मoji और योकोहामा से यात्रियों को लेते हुए वैंकूवर की ओर प्रस्थान किया था।"
+    },
+    "didYouKnow": {
+      "en": "In 2016, more than a century after the tragedy, Canadian Prime Minister Justin Trudeau offered a formal and emotional apology in the House of Commons for the discriminatory laws and government actions that led to the Komagata Maru tragedy.",
+      "hi": "इस त्रासदी के एक सदी से अधिक समय बाद, 2016 में कनाडाई प्रधानमंत्री जस्टिन ट्रूडो ने हाउस ऑफ कॉमन्स में उन भेदभावपूर्ण कानूनों और सरकारी कार्रवाइयों के लिए औपचारिक और भावनात्मक माफी माँगी, जिनके कारण कोमागाटा मारू की दुर्घटना हुई थी।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_35",
+    "subject": "History",
+    "topic": "Quit India, INA & Independence (1940-1947)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which date was observed as 'Direct Action Day' by the Muslim League in 1946?",
+      "hi": "1946 में मुस्लिम लीग द्वारा किस तिथि को 'प्रत्यक्ष कार्यवाही दिवस' (Direct Action Day) के रूप में मनाया गया?"
+    },
+    "options": {
+      "en": [
+        "14 August",
+        "15 August",
+        "16 August",
+        "18 August"
+      ],
+      "hi": [
+        "14 अगस्त",
+        "15 अगस्त",
+        "16 अगस्त",
+        "18 अगस्त"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> 'Direct Action Day' (Yaum-e-Rast Iqdam) was a call by the All-India Muslim League to demonstrate the strength of Muslim sentiment for a separate Pakistan through mass protests and hartals.<br>• <b>Mechanism / Key Facts:</b> Following the breakdown of the Cabinet Mission Plan negotiations—triggered by Nehru's statement on 10 July 1946 regarding the Constituent Assembly's sovereignty—Jinnah declared 16 August 1946 as the day for direct action to force the British to accept the demand for Pakistan.<br>• <b>Exam Application:</b> This event is historically significant as it triggered the 'Great Calcutta Killings,' a period of intense communal violence that spread across Bengal and later to Bihar and Punjab, marking a point of no return for the partition of India.",
+      "hi": "• <b>अवधारणा:</b> 'प्रत्यक्ष कार्यवाही दिवस' (यौम-ए-रास्त इकदाम) मुस्लिम लीग द्वारा पाकिस्तान की मांग के समर्थन में अपनी शक्ति प्रदर्शित करने के लिए आहूत एक राष्ट्रव्यापी विरोध प्रदर्शन था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कैबिनेट मिशन योजना की वार्ता विफल होने के बाद—जो 10 जुलाई 1946 को जवाहरलाल नेहरू द्वारा संविधान सभा की संप्रभुता पर दिए गए बयान के कारण हुई—मुहम्मद अली जिन्ना ने 16 अगस्त 1946 को प्रत्यक्ष कार्यवाही दिवस घोषित किया ताकि ब्रिटिश सरकार पर पाकिस्तान की मांग स्वीकार करने का दबाव बनाया जा सके।<br>• <b>परीक्षा अनुप्रयोग:</b> यह घटना 'ग्रेट कलकत्ता किलिंग्स' (कलकत्ता के भीषण दंगों) के लिए जानी जाती है, जिसने बंगाल, बिहार और पंजाब में सांप्रदायिक हिंसा की आग भड़का दी और भारत के विभाजन को अपरिहार्य बना दिया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (14 August):</b> This date is celebrated as the Independence Day of Pakistan, marking the formal transfer of power in 1947, not the 1946 protest.<br>• <b>Option B (15 August):</b> This is India's Independence Day (1947), commemorating the end of British colonial rule, which is unrelated to the 1946 Muslim League call.<br>• <b>Option D (18 August):</b> This date holds no specific historical significance regarding the Direct Action Day call or the 1946 political timeline of the Muslim League.",
+      "hi": "• <b>विकल्प A (14 अगस्त):</b> यह तिथि पाकिस्तान के स्वतंत्रता दिवस के रूप में मनाई जाती है, जो 1947 में सत्ता के हस्तांतरण का प्रतीक है, न कि 1946 के विरोध प्रदर्शन का।<br>• <b>विकल्प B (15 अगस्त):</b> यह भारत का स्वतंत्रता दिवस (1947) है, जो ब्रिटिश औपनिवेशिक शासन के अंत का प्रतीक है, जिसका 1946 के मुस्लिम लीग के आह्वान से कोई संबंध नहीं है।<br>• <b>विकल्प D (18 अगस्त):</b> इस तिथि का प्रत्यक्ष कार्यवाही दिवस या मुस्लिम लीग की 1946 की राजनीतिक समयरेखा के संदर्भ में कोई विशेष ऐतिहासिक महत्व नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Trigger Point:</b> The failure of the Cabinet Mission Plan (1946) and Nehru's press conference regarding the Constituent Assembly's freedom to modify the plan led Jinnah to abandon 'Constitutional Methods'.<br>• <b>The Calcutta Context:</b> The violence started in Calcutta under the H.S. Suhrawardy-led Muslim League government in Bengal, leading to thousands of deaths and widespread displacement.<br>• <b>Political Aftermath:</b> The violence forced the British to accelerate the process of transfer of power, leading to the formation of the Interim Government and eventually the Mountbatten Plan.<br><b>Confusion Killer:</b><br>• <b>Direct Action Day (16 Aug 1946)</b> vs <b>Cabinet Mission Plan (March 1946)</b>: The former was a reaction to the failure of the latter. Direct Action Day was a protest for Pakistan, while the Cabinet Mission was an attempt to keep India united under a federal structure.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The Nehru Statement Trap</b> [BPSC / UPSC]<br><b>Myth:</b> Students often think Jinnah called for Direct Action because of the Mountbatten Plan.<br><b>Reality:</b> The call was specifically a reaction to the 10 July 1946 press conference by Nehru, where he stated the Congress was not bound by the grouping clauses of the Cabinet Mission Plan.<br><b>Trap 2: Direct Action Day vs Partition Date</b> [SSC / RRB]<br><b>Myth:</b> Confusing 16 August 1946 with the date of partition (14/15 August 1947).<br><b>Reality:</b> Direct Action Day was a political protest in 1946, one year before the actual independence and partition of the country.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ट्रिगर पॉइंट:</b> कैबिनेट मिशन योजना (1946) की विफलता और संविधान सभा द्वारा योजना में बदलाव करने की नेहरू की प्रेस कॉन्फ्रेंस ने जिन्ना को 'संवैधानिक तरीकों' को छोड़ने के लिए मजबूर किया।<br>• <b>कलकत्ता संदर्भ:</b> हिंसा की शुरुआत बंगाल में एच.एस. सुहरावर्दी के नेतृत्व वाली मुस्लिम लीग सरकार के दौरान कलकत्ता में हुई, जिससे हजारों मौतें और बड़े पैमाने पर विस्थापन हुआ।<br>• <b>राजनीतिक परिणाम:</b> इस हिंसा ने अंग्रेजों को सत्ता हस्तांतरण की प्रक्रिया तेज करने के लिए मजबूर किया, जिससे अंतरिम सरकार का गठन हुआ और अंततः माउंटबेटन योजना आई।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रत्यक्ष कार्यवाही दिवस (16 अगस्त 1946)</b> बनाम <b>कैबिनेट मिशन योजना (मार्च 1946)</b>: प्रत्यक्ष कार्यवाही दिवस कैबिनेट मिशन की विफलता की प्रतिक्रिया थी। प्रत्यक्ष कार्यवाही दिवस पाकिस्तान के लिए एक विरोध था, जबकि कैबिनेट मिशन भारत को संघीय ढांचे के तहत एकजुट रखने का प्रयास था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: नेहरू का बयान ट्रैप</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि जिन्ना ने माउंटबेटन योजना के कारण प्रत्यक्ष कार्यवाही का आह्वान किया था।<br><b>सत्य:</b> यह आह्वान विशेष रूप से 10 जुलाई 1946 को नेहरू की प्रेस कॉन्फ्रेंस की प्रतिक्रिया थी, जिसमें उन्होंने कहा था कि कांग्रेस कैबिनेट मिशन योजना के समूहीकरण खंडों (grouping clauses) से बंधी नहीं है।<br><b>ट्रैप 2: प्रत्यक्ष कार्यवाही दिवस बनाम विभाजन की तिथि</b> [SSC / RRB]<br><b>भ्रम:</b> 16 अगस्त 1946 को विभाजन की तिथि (14/15 अगस्त 1947) के साथ भ्रमित करना।<br><b>सत्य:</b> प्रत्यक्ष कार्यवाही दिवस 1946 में एक राजनीतिक विरोध था, जो देश की वास्तविक स्वतंत्रता और विभाजन से एक साल पहले हुआ था।"
+    },
+    "didYouKnow": {
+      "en": "The violence of Direct Action Day was so severe that it is often referred to as the 'Great Calcutta Killings.' It fundamentally altered the political climate, convincing many Congress leaders, including Sardar Patel, that partition was the only way to avoid a total civil war in India.",
+      "hi": "प्रत्यक्ष कार्यवाही दिवस की हिंसा इतनी भीषण थी कि इसे अक्सर 'ग्रेट कलकत्ता किलिंग्स' कहा जाता है। इसने राजनीतिक माहौल को पूरी तरह बदल दिया और सरदार पटेल सहित कई कांग्रेस नेताओं को यह विश्वास दिला दिया कि भारत में पूर्ण गृहयुद्ध से बचने का एकमात्र तरीका विभाजन ही है।"
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p51_2_2",
+    "subject": "History",
+    "topic": "Advent of Europeans & British Expansion",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who used Hooghly as a base for piracy in the Bay of Bengal?",
+      "hi": "बंगाल की खाड़ी में समुद्री डकैती हेतु हुगली का उपयोग कौन करता था?"
+    },
+    "options": {
+      "en": [
+        "Dutch",
+        "French",
+        "Portuguese",
+        "English",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "डच",
+        "फ्रांसीसी",
+        "पुर्तगाली",
+        "अंग्रेज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Background & Establishment:</b> Following the arrival of Vasco da Gama in 1498, the Portuguese established a dominant maritime presence in India. By the 16th century, they secured royal permission from the Mughal governor of Bengal to establish a trading factory at Hooghly.<br>• <b>Main Event & Piracy:</b> Using their naval superiority, the Portuguese transformed Hooghly into a hub for slave trading and piracy. They frequently intercepted merchant ships in the Bay of Bengal, demanding protection money and looting cargo, which severely disrupted local trade.<br>• <b>Historical Outcome:</b> Their aggressive activities and religious intolerance eventually led to a direct conflict with the Mughal Empire. In 1632, Emperor Shah Jahan ordered the siege of Hooghly, resulting in the expulsion of the Portuguese from the region and the destruction of their base.",
+      "hi": "• <b>पृष्ठभूमि और स्थापना:</b> 1498 में वास्को डी गामा के आगमन के बाद, पुर्तगालियों ने भारत में अपनी समुद्री शक्ति स्थापित की। 16वीं शताब्दी तक, उन्होंने बंगाल के मुगल सूबेदार से हुगली में व्यापारिक कोठी स्थापित करने की शाही अनुमति प्राप्त कर ली थी।<br>• <b>मुख्य घटना और समुद्री डकैती:</b> अपनी नौसैनिक श्रेष्ठता का उपयोग करते हुए, पुर्तगालियों ने हुगली को दास व्यापार और समुद्री डकैती का केंद्र बना लिया। वे बंगाल की खाड़ी में अक्सर व्यापारी जहाजों को रोकते थे, सुरक्षा शुल्क की मांग करते थे और माल लूटते थे, जिससे स्थानीय व्यापार बुरी तरह प्रभावित हुआ।<br>• <b>ऐतिहासिक परिणाम:</b> उनकी आक्रामक गतिविधियों और धार्मिक असहिष्णुता के कारण अंततः मुगल साम्राज्य के साथ सीधा संघर्ष हुआ। 1632 में, सम्राट शाहजहाँ ने हुगली की घेराबंदी का आदेश दिया, जिसके परिणामस्वरूप पुर्तगालियों को क्षेत्र से खदेड़ दिया गया और उनके अड्डे को नष्ट कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Dutch):</b> The Dutch focused primarily on the spice trade in the Coromandel Coast and Indonesia; they did not use Hooghly as a base for piracy.<br>• <b>Option B (French):</b> The French East India Company arrived in India much later (1664) and focused on establishing trading centers like Pondicherry, not piracy in the Bay of Bengal.<br>• <b>Option D (English):</b> While the English eventually became the dominant power in Bengal after the Battle of Plassey (1757), they did not use Hooghly as a base for piracy in the 16th or 17th centuries.<br>• <b>Option E (None of the above/More than one of the above):</b> Since the Portuguese are the historically documented culprits for the piracy at Hooghly, this option is incorrect.",
+      "hi": "• <b>विकल्प A (डच):</b> डच मुख्य रूप से कोरोमंडल तट और इंडोनेशिया में मसाला व्यापार पर केंद्रित थे; उन्होंने हुगली का उपयोग समुद्री डकैती के लिए नहीं किया था।<br>• <b>विकल्प B (फ्रांसीसी):</b> फ्रांसीसी ईस्ट इंडिया कंपनी भारत में बहुत बाद में (1664) आई और उनका ध्यान पांडिचेरी जैसे व्यापारिक केंद्र स्थापित करने पर था, न कि बंगाल की खाड़ी में डकैती पर।<br>• <b>विकल्प D (अंग्रेज):</b> हालाँकि अंग्रेज प्लासी के युद्ध (1757) के बाद बंगाल में प्रमुख शक्ति बन गए, लेकिन उन्होंने 16वीं या 17वीं शताब्दी में हुगली का उपयोग समुद्री डकैती के अड्डे के रूप में नहीं किया था।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> चूँकि हुगली में समुद्री डकैती के लिए पुर्तगाली ऐतिहासिक रूप से जिम्मेदार हैं, इसलिए यह विकल्प गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Arrival of Portuguese (1498) → Establishment of Hooghly Factory (1579) → Peak of Piracy (Early 17th Century) → Siege of Hooghly by Shah Jahan (1632).<br>• <b>BPSC Linkage:</b> The 1632 siege is a critical event in Bihar-Bengal history, marking the end of Portuguese influence in the region and the consolidation of Mughal authority.<br><b>Confusion Killer:</b><br>• <b>Portuguese vs English:</b> The Portuguese were primarily 'sea-pirates' and 'mercenaries' in the 16th century, whereas the English (East India Company) were 'corporate traders' who used diplomacy and military alliances to gain political control in the 18th century.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Piracy vs Trade Monopoly</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the Portuguese 'Cartaz' system (a naval trade license) with general piracy.<br><b>Reality:</b> While the Cartaz system was a form of state-sponsored extortion, the specific activities at Hooghly involved direct kidnapping and looting, which went beyond standard trade regulation.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> पुर्तगालियों का आगमन (1498) → हुगली फैक्ट्री की स्थापना (1579) → समुद्री डकैती का चरम (17वीं शताब्दी की शुरुआत) → शाहजहाँ द्वारा हुगली की घेराबंदी (1632)।<br>• <b>BPSC लिंक:</b> 1632 की घेराबंदी बिहार-बंगाल के इतिहास की एक महत्वपूर्ण घटना है, जो इस क्षेत्र में पुर्तगाली प्रभाव के अंत और मुगल सत्ता के सुदृढ़ीकरण का प्रतीक है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पुर्तगाली बनाम अंग्रेज:</b> पुर्तगाली 16वीं शताब्दी में मुख्य रूप से 'समुद्री लुटेरे' और 'भाड़े के सैनिक' थे, जबकि अंग्रेज (ईस्ट इंडिया कंपनी) 'कॉर्पोरेट व्यापारी' थे जिन्होंने 18वीं शताब्दी में राजनीतिक नियंत्रण पाने के लिए कूटनीति और सैन्य गठबंधनों का उपयोग किया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: समुद्री डकैती बनाम व्यापार एकाधिकार</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर पुर्तगाली 'कार्टाज़' प्रणाली (एक नौसैनिक व्यापार लाइसेंस) को सामान्य समुद्री डकैती के साथ मिला देते हैं।<br><b>सत्य:</b> हालाँकि कार्टाज़ प्रणाली राज्य-प्रायोजित जबरन वसूली का एक रूप थी, लेकिन हुगली में की गई विशिष्ट गतिविधियों में सीधे अपहरण और लूटपाट शामिल थी, जो मानक व्यापार विनियमन से कहीं अधिक थी।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Slave Trade Hub:</b> During their occupation of Hooghly, the Portuguese frequently kidnapped local villagers and even children from Bengal, selling them as slaves in markets across the Indian Ocean, which earned them the reputation of 'Ferangis' (foreigners) associated with terror.<br>• <b>The 1632 Siege Anecdote:</b> When Shah Jahan ordered the attack, the Portuguese were so confident in their naval defenses that they initially ignored the Mughal ultimatum; however, the Mughal forces successfully blockaded the river, forcing the Portuguese to flee or face execution, effectively ending their dominance in the Bengal delta.",
+      "hi": "• <b>दास व्यापार का केंद्र:</b> हुगली पर अपने कब्जे के दौरान, पुर्तगाली अक्सर स्थानीय ग्रामीणों और यहाँ तक कि बंगाल के बच्चों का अपहरण कर लेते थे और उन्हें हिंद महासागर के बाजारों में गुलामों के रूप में बेचते थे, जिससे उन्हें आतंक से जुड़े 'फिरंगी' (विदेशी) होने की प्रतिष्ठा मिली।<br>• <b>1632 की घेराबंदी का किस्सा:</b> जब शाहजहाँ ने हमले का आदेश दिया, तो पुर्तगाली अपनी नौसैनिक सुरक्षा को लेकर इतने आश्वस्त थे कि उन्होंने शुरू में मुगल अल्टीमेटम को नजरअंदाज कर दिया; हालाँकि, मुगल सेना ने नदी की घेराबंदी कर दी, जिससे पुर्तगालियों को भागने या मृत्युदंड का सामना करने के लिए मजबूर होना पड़ा, जिसने बंगाल डेल्टा में उनके प्रभुत्व को प्रभावी ढंग से समाप्त कर दिया।"
+    },
+    "subSubject": "Modern"
+  },
+  {
     "id": "bpsc_aso_73",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -62,7 +1385,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_12",
     "subject": "History",
-    "topic": "Revolt of 1857 (Ajnala Well Study)",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -116,7 +1439,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_34",
     "subject": "History",
-    "topic": "Social Reforms in British India",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -170,7 +1493,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_35",
     "subject": "History",
-    "topic": "Revolutionary Movements Abroad",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -224,7 +1547,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_41",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Civil Disobedience & Round Table Conferences (1930-1939)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -278,7 +1601,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_42",
     "subject": "History",
-    "topic": "Civil Disobedience Movement",
+    "topic": "Civil Disobedience & Round Table Conferences (1930-1939)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -332,7 +1655,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "q_1796741744223_5",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -386,7 +1709,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "q_1796741744223_20",
     "subject": "History",
-    "topic": "Modern Indian History (1857 Revolt)",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -440,7 +1763,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "q_1796741744223_30",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Quit India, INA & Independence (1940-1947)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -494,7 +1817,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "q_1796741744223_58",
     "subject": "History",
-    "topic": "Modern India (Bengal Partition)",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -548,7 +1871,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "q_1796741744223_90",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Bihar in Freedom Struggle & State Formation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -602,7 +1925,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_54",
     "subject": "History",
-    "topic": "Champaran Satyagraha (1917)",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -659,7 +1982,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_63",
     "subject": "History",
-    "topic": "Indian National Movement (1919)",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -716,7 +2039,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_64",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -773,7 +2096,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_66",
     "subject": "History",
-    "topic": "Gandhian Era",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -830,7 +2153,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_69",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Bihar in Freedom Struggle & State Formation",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -887,7 +2210,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_19",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -941,7 +2264,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_20",
     "subject": "History",
-    "topic": "British Foreign Policy (Lord Wellesley)",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -995,7 +2318,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_21",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1049,7 +2372,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_24",
     "subject": "History",
-    "topic": "Bihar in Freedom Struggle (Non-Cooperation)",
+    "topic": "Bihar in Freedom Struggle & State Formation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1103,7 +2426,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_25",
     "subject": "History",
-    "topic": "Revolutionary Nationalism & Bihar",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1157,7 +2480,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_26",
     "subject": "History",
-    "topic": "Pre-Congress Political Organizations",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1211,7 +2534,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_28",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1265,7 +2588,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_29",
     "subject": "History",
-    "topic": "Lucknow Session & Lucknow Pact (1916)",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1319,7 +2642,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_30",
     "subject": "History",
-    "topic": "Partition of Bengal & Swadeshi Movement (1905)",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1373,7 +2696,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_31",
     "subject": "History",
-    "topic": "Revolutionary Movements Abroad (Ghadar Party)",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1427,7 +2750,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_33",
     "subject": "History",
-    "topic": "Mahatma Gandhi & Early Life",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1481,7 +2804,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_34",
     "subject": "History",
-    "topic": "Non-Cooperation Movement (1920)",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1533,119 +2856,9 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
     "subSubject": "Modern"
   },
   {
-    "id": "gc_geography_p71_4_18",
-    "subject": "History",
-    "topic": "Indian National Movement",
-    "source": {
-      "exam": "38th BPSC",
-      "stage": "Pre",
-      "date": "1992",
-      "shift": ""
-    },
-    "exams": [
-      "38th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1992",
-    "shift": "",
-    "q": {
-      "en": "Which was the first republic of the former Soviet Union to declare itself independent?<br>(a) Russia<br>(b) Estonia<br>(c) Lithuania<br>(d) Ukraine",
-      "hi": "पूर्व सोवियत संघ का कौन-सा पहला गणराज्य था, जिसने अपने को स्वतंत्र घोषित किया?<br>(a) रूस<br>(b) एस्टोनिया<br>(c) लिथुआनिया<br>(d) यूक्रेन"
-    },
-    "options": {
-      "en": [
-        "Russia",
-        "Estonia",
-        "Lithuania",
-        "Ukraine"
-      ],
-      "hi": [
-        "रूस",
-        "एस्टोनिया",
-        "लिथुआनिया",
-        "यूक्रेन"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The disintegration of the Union of Soviet Socialist Republics (USSR) marked a major geopolitical shift in the late 20th century, where constituent republics declared sovereignty one by one.<br>• <b>Mechanism / Key Facts:</b> Lithuania was the very first Soviet republic to officially declare its independence from the USSR on March 11, 1990, led by Vytautas Landsbergis and the Supreme Council of Lithuania.<br>• <b>Exam Application:</b> This historical milestone is a frequent question in BPSC and SSC examinations to test specific chronological events leading to the collapse of the Soviet Union in December 1991.",
-      "hi": "• <b>अवधारणा:</b> सोवियत समाजवादी गणराज्यों के संघ (USSR) का विघटन 20वीं शताब्दी के उत्तरार्ध में एक बड़ा भू-राजनीतिक बदलाव था, जिसमें घटक गणराज्यों ने एक-एक करके अपनी संप्रभुता घोषित की।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> लिथुआनिया सोवियत संघ से अपनी स्वतंत्रता की आधिकारिक घोषणा करने वाला पहला सोवियत गणराज्य था, जिसने 11 मार्च 1990 को व्यातौतास लैंड्सबर्गिस और लिथुआनिया की सर्वोच्च परिषद के नेतृत्व में यह कदम उठाया था।<br>• <b>परीक्षा अनुप्रयोग:</b> यह ऐतिहासिक मील का पत्थर दिसंबर 1991 में सोवियत संघ के पतन से जुड़ी घटनाओं के सटीक क्रम को परखने के लिए BPSC और SSC परीक्षाओं में अक्सर पूछा जाता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Russia):</b> While Russia under Boris Yeltsin declared state sovereignty in June 1990 and played a pivotal role in the dissolution, it was not the first republic to declare total independence.<br>• <b>Option B (Estonia):</b> Estonia declared its independence shortly after Lithuania on August 20, 1991, during the chaotic aftermath of the failed August Coup in Moscow.<br>• <b>Option D (Ukraine):</b> Ukraine declared independence on August 24, 1991, which was subsequently validated by a massive public referendum held in December 1991, sealing the formal dissolution of the USSR.",
-      "hi": "• <b>विकल्प A (रूस):</b> हालांकि बोरिस येल्तसिन के नेतृत्व में रूस ने जून 1990 में अपनी राजकीय संप्रभुता घोषित की थी और विघटन में अहम भूमिका निभाई थी, लेकिन यह पूर्ण स्वतंत्रता की घोषणा करने वाला पहला गणराज्य नहीं था।<br>• <b>विकल्प B (एस्टोनिया):</b> एस्टोनिया ने लिथुआनिया के बाद, 20 अगस्त 1991 को मास्को में विफल अगस्त तख्तापलट के दौरान अपनी स्वतंत्रता की घोषणा की थी।<br>• <b>विकल्प D (यूक्रेन):</b> यूक्रेन ने 24 अगस्त 1991 को स्वतंत्रता की घोषणा की थी, जिसे दिसंबर 1991 में आयोजित एक बड़े जनमत संग्रह द्वारा वैध बनाया गया था, जिससे USSR का औपचारिक विघटन पक्का हो गया।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Baltic States Independence:</b> The three Baltic republics—Lithuania, Estonia, and Latvia—were annexed by the Soviet Union in 1940 under the Molotov-Ribbentrop Pact and were the most vocal advocates for breaking away.<br>• <b>Collapse Timeline:</b> Lithuania's declaration in March 1990 triggered the 'Parade of Sovereignties', eventually culminating in the Belavezha Accords in December 1991 and the formal resignation of Mikhail Gorbachev.<br><b>Confusion Killer:</b><br>• <b>Lithuania</b> (First overall to declare independence on March 11, 1990) vs <b>Georgia</b> (First Caucasus republic to declare independence in April 1991) vs <b>Russia</b> (Declared state sovereignty in June 1990 but remained the core successor state).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Russia vs Lithuania Independence Order</b> [BPSC / SSC]<br><b>Myth:</b> Students assume Russia, being the largest and most powerful Soviet republic, was the first to secede or declare independence from the USSR.<br><b>Reality:</b> Lithuania was the first to formally declare total independence, whereas Russia declared 'State Sovereignty' within the Union framework before the final collapse.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>बाल्टिक राज्यों की स्वतंत्रता:</b> तीन बाल्टिक गणराज्यों—लिथुआनिया, एस्टोनिया और लातविया—को 1940 में मोलोटोव-रिबेंट्रोप समझौते के तहत सोवियत संघ में मिला लिया गया था और वे इससे अलग होने के लिए सबसे मुखर थे।<br>• <b>पतन की समय-रेखा:</b> मार्च 1990 में लिथुआनिया की घोषणा ने 'संप्रभुता की परेड' को जन्म दिया, जो अंततः दिसंबर 1991 में बेलोवेझा समझौतों और मिखाइल गोर्बाचोव के औपचारिक इस्तीफे पर समाप्त हुई।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लिथुआनिया</b> (11 मार्च 1990 को स्वतंत्रता की घोषणा करने वाला सबसे पहला गणराज्य) बनाम <b>जॉर्जिया</b> (अप्रैल 1991 में स्वतंत्रता घोषित करने वाला काकेशस का पहला गणराज्य) बनाम <b>रूस</b> (जून 1990 में राज्य संप्रभुता घोषित की लेकिन मुख्य उत्तराधिकारी राज्य बना रहा)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: रूस बनाम लिथुआनिया की स्वतंत्रता का क्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि रूस सबसे बड़ा और शक्तिशाली सोवियत गणराज्य होने के कारण USSR से अलग होने या स्वतंत्रता की घोषणा करने वाला पहला देश था।<br><b>सत्य:</b> लिथुआनिया सबसे पहले पूर्ण स्वतंत्रता की घोषणा करने वाला देश था, जबकि रूस ने अंतिम पतन से पहले संघ के भीतर 'राज्य संप्रभुता' की घोषणा की थी।"
-    },
-    "didYouKnow": {
-      "en": "To protest Soviet control, on August 23, 1989, approximately two million people formed a human chain over 600 kilometers long across Lithuania, Estonia, and Latvia—known as the Baltic Way—which became one of the largest peaceful protests in history and paved the way for Lithuania's historic declaration.",
-      "hi": "सोवियत नियंत्रण के खिलाफ विरोध दर्ज करने के लिए, 23 अगस्त 1989 को लगभग बीस लाख लोगों ने लिथुआनिया, एस्टोनिया और लातविया में 600 किलोमीटर से अधिक लंबी मानव श्रृंखला बनाई थी—जिसे 'बाल्टिक वे' कहा जाता है—जो इतिहास के सबसे बड़े शांतिपूर्ण प्रदर्शनों में से एक बनी और लिथुआनिया की ऐतिहासिक घोषणा का मार्ग प्रशस्त किया।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p45_4_2",
-    "subject": "History",
-    "topic": "Indian National Movement",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2022",
-      "shift": "Re-Exam"
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2022",
-    "shift": "Re-Exam",
-    "q": {
-      "en": "Which Mughal ruler first fought against the British?",
-      "hi": "सर्वप्रथम किस मुगल शासक ने ब्रिटिश के विरुद्ध संघर्ष किया था?"
-    },
-    "options": {
-      "en": [
-        "Jahangir",
-        "Aurangzeb",
-        "Shah Jahan",
-        "Bahadur Shah Zafar",
-        "More than one of the above"
-      ],
-      "hi": [
-        "जहांगीर",
-        "औरंगजेब",
-        "शाहजहां",
-        "बहादुरशाह जफर",
-        "उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Background:</b> By the late 17th century, the British East India Company sought to expand its trade influence in Bengal, often bypassing local customs duties and fortifying their factories without imperial permission.<br>• <b>The Conflict (1686):</b> In 1686, tensions escalated into open hostilities when the British attempted to seize control of the Hooghly region. Aurangzeb, the reigning Mughal Emperor, viewed this as a direct challenge to imperial sovereignty.<br>• <b>Outcome:</b> Aurangzeb ordered his governor in Bengal, Shaista Khan, to take decisive action. The Mughal forces successfully expelled the British, including Job Charnock, from Hooghly, forcing them to retreat to the island of Hijli and eventually seek a humiliating peace treaty in 1690.",
-      "hi": "• <b>पृष्ठभूमि:</b> 17वीं शताब्दी के अंत तक, ब्रिटिश ईस्ट इंडिया कंपनी बंगाल में अपना व्यापारिक प्रभाव बढ़ाना चाहती थी, जिसके लिए वे अक्सर स्थानीय सीमा शुल्क से बचते थे और शाही अनुमति के बिना अपने कारखानों की किलेबंदी करते थे।<br>• <b>संघर्ष (1686):</b> 1686 में, जब अंग्रेजों ने हुगली क्षेत्र पर कब्जा करने का प्रयास किया, तो तनाव खुले संघर्ष में बदल गया। तत्कालीन मुगल सम्राट औरंगजेब ने इसे शाही संप्रभुता के लिए सीधी चुनौती माना।<br>• <b>परिणाम:</b> औरंगजेब ने बंगाल के सूबेदार शाइस्ता खान को निर्णायक कार्रवाई का आदेश दिया। मुगल सेना ने जॉब चारनॉक सहित अंग्रेजों को हुगली से खदेड़ दिया, जिससे उन्हें हिजली द्वीप पर शरण लेने और अंततः 1690 में अपमानजनक संधि के लिए मजबूर होना पड़ा।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Jahangir):</b> During Jahangir's reign (1605–1627), the British (Captain William Hawkins and Sir Thomas Roe) were granted trading concessions and diplomatic recognition, not military conflict.<br>• <b>Option C (Shah Jahan):</b> Shah Jahan maintained a stable, albeit strictly regulated, trade relationship with the British; he did not engage in direct military conflict with them.<br>• <b>Option D (Bahadur Shah Zafar):</b> He was the last Mughal Emperor (1837–1857) and was a symbolic leader during the 1857 Revolt, long after the British had already established political dominance.<br>• <b>Option E (More than one of the above):</b> Incorrect, as only Aurangzeb initiated the first direct military confrontation with the British.",
-      "hi": "• <b>विकल्प A (जहांगीर):</b> जहांगीर के शासनकाल (1605–1627) में, अंग्रेजों (कैप्टन विलियम हॉकिन्स और सर थॉमस रो) को व्यापारिक रियायतें और राजनयिक मान्यता दी गई थी, न कि सैन्य संघर्ष।<br>• <b>विकल्प C (शाहजहां):</b> शाहजहां ने अंग्रेजों के साथ एक स्थिर, हालांकि सख्ती से विनियमित, व्यापारिक संबंध बनाए रखा; उसने उनके साथ सीधे सैन्य संघर्ष नहीं किया।<br>• <b>विकल्प D (बहादुरशाह जफर):</b> वह अंतिम मुगल सम्राट (1837–1857) थे और 1857 के विद्रोह के दौरान एक प्रतीकात्मक नेता थे, जब तक अंग्रेज पहले ही राजनीतिक प्रभुत्व स्थापित कर चुके थे।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> गलत, क्योंकि केवल औरंगजेब ने ही अंग्रेजों के साथ पहला सीधा सैन्य टकराव शुरू किया था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Arrival of Hawkins (1608) → Establishment of Factory at Surat (1613) → First Mughal-British Conflict (1686) → Battle of Plassey (1757).<br>• <b>Bihar Linkage:</b> The British presence in Bihar was initially an extension of their Bengal trade operations, which were severely restricted by the Mughal administration until the post-1690 reconciliation.<br><b>Confusion Killer:</b><br>• <b>Diplomatic Era (Jahangir) vs Conflict Era (Aurangzeb):</b> Jahangir's period was defined by 'Petition and Permission' (seeking trade rights), whereas Aurangzeb's period was defined by 'Sovereignty and Suppression' (enforcing imperial authority over defiant traders).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Factory vs First Conflict</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse the establishment of the first factory (Surat, 1613) with the first military conflict.<br><b>Reality:</b> The first factory was established with imperial permission under Jahangir, while the first military conflict occurred decades later under Aurangzeb.<br><b>Trap 2: Job Charnock's Role</b> [BPSC]<br><b>Myth:</b> Students assume Job Charnock was always a successful diplomat.<br><b>Reality:</b> Charnock was the primary target of Aurangzeb's expulsion order in 1686, marking a low point in early British-Mughal relations.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> हॉकिन्स का आगमन (1608) → सूरत में फैक्ट्री की स्थापना (1613) → प्रथम मुगल-ब्रिटिश संघर्ष (1686) → प्लासी का युद्ध (1757)।<br>• <b>बिहार लिंक:</b> बिहार में ब्रिटिश उपस्थिति शुरू में उनके बंगाल व्यापार संचालन का विस्तार थी, जिसे 1690 के बाद के सुलह से पहले मुगल प्रशासन द्वारा सख्ती से प्रतिबंधित किया गया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>राजनयिक युग (जहांगीर) बनाम संघर्ष युग (औरंगजेब):</b> जहांगीर का काल 'याचिका और अनुमति' (व्यापारिक अधिकारों की मांग) द्वारा परिभाषित था, जबकि औरंगजेब का काल 'संप्रभुता और दमन' (विद्रोही व्यापारियों पर शाही अधिकार लागू करना) द्वारा परिभाषित था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहली फैक्ट्री बनाम पहला संघर्ष</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर पहली फैक्ट्री (सूरत, 1613) की स्थापना को पहले सैन्य संघर्ष के साथ मिला देते हैं।<br><b>सत्य:</b> पहली फैक्ट्री जहांगीर के तहत शाही अनुमति से स्थापित की गई थी, जबकि पहला सैन्य संघर्ष दशकों बाद औरंगजेब के शासनकाल में हुआ था।<br><b>ट्रैप 2: जॉब चारनॉक की भूमिका</b> [BPSC]<br><b>भ्रम:</b> छात्र मानते हैं कि जॉब चारनॉक हमेशा एक सफल राजनयिक थे।<br><b>सत्य:</b> चारनॉक 1686 में औरंगजेब के निष्कासन आदेश का मुख्य लक्ष्य थे, जो शुरुआती ब्रिटिश-मुगल संबंधों में एक निम्न बिंदु था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Hijli Retreat:</b> After being expelled from Hooghly in 1686, the British forces were forced to take refuge on the marshy, malaria-ridden island of Hijli. The conditions were so dire that Job Charnock was forced to sue for peace, leading to a humiliating settlement where the British had to pay a fine of 1.5 lakh rupees to the Mughal treasury.<br>• <b>Imperial Authority:</b> Aurangzeb's firm stance against the British was consistent with his policy of maintaining absolute control over the empire's internal trade and revenue, viewing the British attempts to fortify their factories as an illegal encroachment on his sovereign rights.",
-      "hi": "• <b>हिजली का पलायन:</b> 1686 में हुगली से निकाले जाने के बाद, ब्रिटिश सेना को दलदली और मलेरिया से ग्रस्त हिजली द्वीप पर शरण लेने के लिए मजबूर होना पड़ा। स्थितियाँ इतनी खराब थीं कि जॉब चारनॉक को शांति की गुहार लगानी पड़ी, जिसके परिणामस्वरूप एक अपमानजनक समझौता हुआ जहाँ अंग्रेजों को मुगल खजाने में 1.5 लाख रुपये का जुर्माना भरना पड़ा।<br>• <b>शाही अधिकार:</b> अंग्रेजों के खिलाफ औरंगजेब का सख्त रुख साम्राज्य के आंतरिक व्यापार और राजस्व पर पूर्ण नियंत्रण बनाए रखने की उनकी नीति के अनुरूप था, क्योंकि वे ब्रिटिशों द्वारा अपने कारखानों की किलेबंदी करने के प्रयासों को अपने संप्रभु अधिकारों पर अवैध अतिक्रमण मानते थे।"
-    },
-    "subSubject": "Modern"
-  },
-  {
     "id": "gc_history_p51_1_1",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1699,7 +2912,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p51_3_3",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1753,7 +2966,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p51_4_4",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1807,7 +3020,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p51_5_5",
     "subject": "History",
-    "topic": "Anglo-Mysore Wars",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1861,7 +3074,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p51_6_6",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1917,7 +3130,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p52_1_7",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1971,7 +3184,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p52_2_8",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2025,7 +3238,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p52_3_9",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2079,7 +3292,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p52_4_10",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2133,7 +3346,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p52_5_1",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2187,7 +3400,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p52_6_2",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2241,7 +3454,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p53_1_3",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2295,7 +3508,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p53_2_4",
     "subject": "History",
-    "topic": "Bihar Special (Modern History)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2351,7 +3564,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p53_3_5",
     "subject": "History",
-    "topic": "British Foreign Policy (Lord Wellesley)",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Teacher",
@@ -2405,225 +3618,9 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
     "subSubject": "Modern"
   },
   {
-    "id": "gc_history_p53_4_1",
-    "subject": "History",
-    "topic": "Anglo-Mysore Wars",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1992",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1992",
-    "shift": "",
-    "q": {
-      "en": "Tipu Sultan made his capital at-",
-      "hi": "टीपू सुल्तान ने अपनी राजधानी बनाई-"
-    },
-    "options": {
-      "en": [
-        "Srirangapatnam",
-        "Mysore",
-        "Bangalore",
-        "Coimbatore"
-      ],
-      "hi": [
-        "श्रीरंगपट्टनम में",
-        "मैसूर में",
-        "बैंगलोर में",
-        "कोयम्बटूर में"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background & Strategic Shift:</b> Following the death of his father Hyder Ali in 1782 during the Second Anglo-Mysore War, Tipu Sultan consolidated power and shifted his administrative focus to Srirangapatnam.<br>• <b>Capital Establishment:</b> Tipu Sultan transformed Srirangapatnam into a fortified, modern capital. It served as the nerve center for his military innovations, diplomatic missions to France, and the establishment of the 'Tree of Liberty' in 1792 to commemorate his alliance with the French Republic.<br>• <b>Historical Outcome:</b> The city remained the primary seat of power until the Fourth Anglo-Mysore War in 1799, where Tipu Sultan died defending its walls against the British forces led by Lord Wellesley.",
-      "hi": "• <b>पृष्ठभूमि और रणनीतिक बदलाव:</b> द्वितीय आंग्ल-मैसूर युद्ध के दौरान 1782 में अपने पिता हैदर अली की मृत्यु के बाद, टीपू सुल्तान ने सत्ता संभाली और प्रशासनिक केंद्र के रूप में श्रीरंगपट्टनम को चुना।<br>• <b>राजधानी की स्थापना:</b> टीपू सुल्तान ने श्रीरंगपट्टनम को एक अभेद्य और आधुनिक राजधानी में बदल दिया। यह उनके सैन्य नवाचारों, फ्रांस के साथ राजनयिक संबंधों और 1792 में फ्रांसीसी गणराज्य के साथ गठबंधन के प्रतीक के रूप में 'लिबर्टी ट्री' (स्वतंत्रता का वृक्ष) लगाने का मुख्य केंद्र था।<br>• <b>ऐतिहासिक परिणाम:</b> यह शहर 1799 के चतुर्थ आंग्ल-मैसूर युद्ध तक सत्ता का केंद्र बना रहा, जहाँ लॉर्ड वेलेस्ली के नेतृत्व वाली ब्रिटिश सेना के खिलाफ लड़ते हुए टीपू सुल्तान ने वीरगति प्राप्त की।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Mysore):</b> Mysore was the traditional capital of the Wodeyar dynasty, but Tipu Sultan moved the administrative and military focus to Srirangapatnam to better manage his defenses.<br>• <b>Option C (Bangalore):</b> Bangalore was a significant military outpost and a strategic fort for the Mysore kingdom, but it never served as the primary capital under Tipu Sultan.<br>• <b>Option D (Coimbatore):</b> Coimbatore was a key administrative district in the southern part of the Mysore kingdom but lacked the political and strategic importance to function as the capital.",
-      "hi": "• <b>विकल्प B (मैसूर):</b> मैसूर वोडियार राजवंश की पारंपरिक राजधानी थी, लेकिन टीपू सुल्तान ने अपनी रक्षात्मक रणनीतियों को बेहतर ढंग से प्रबंधित करने के लिए प्रशासनिक केंद्र श्रीरंगपट्टनम स्थानांतरित कर दिया था।<br>• <b>विकल्प C (बैंगलोर):</b> बैंगलोर मैसूर साम्राज्य का एक महत्वपूर्ण सैन्य अड्डा और रणनीतिक किला था, लेकिन यह टीपू सुल्तान के अधीन कभी मुख्य राजधानी नहीं रहा।<br>• <b>विकल्प D (कोयम्बटूर):</b> कोयम्बटूर मैसूर साम्राज्य के दक्षिणी भाग में एक महत्वपूर्ण प्रशासनिक जिला था, लेकिन इसमें राजधानी के रूप में कार्य करने के लिए आवश्यक राजनीतिक और रणनीतिक महत्व नहीं था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Hyder Ali's Rise (1761) → Second Anglo-Mysore War & Tipu's Accession (1782) → Treaty of Srirangapatnam (1792) → Fall of Srirangapatnam & Death of Tipu (1799).<br>• <b>Administrative Reforms:</b> Tipu introduced a new calendar, a new coinage system, and standard weights and measures, all managed from his capital at Srirangapatnam.<br>• <b>Bihar Linkage:</b> While Tipu operated in the South, his resistance against the British East India Company was a major concern for the Company's administration, which was simultaneously consolidating its control in Bengal and Bihar.<br><b>Confusion Killer:</b><br>• <b>Mysore vs Srirangapatnam:</b> Mysore was the ancestral seat of the Wodeyars, whereas Srirangapatnam was the strategic, fortified capital chosen by Tipu Sultan to facilitate his modern military and diplomatic agenda.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Capital vs Birthplace</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse Tipu's birthplace (Devanahalli) with his capital (Srirangapatnam).<br><b>Reality:</b> Tipu was born in Devanahalli (near Bangalore) in 1750, but he ruled exclusively from Srirangapatnam.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> हैदर अली का उत्थान (1761) → द्वितीय आंग्ल-मैसूर युद्ध और टीपू का राज्यारोहण (1782) → श्रीरंगपट्टनम की संधि (1792) → श्रीरंगपट्टनम का पतन और टीपू की मृत्यु (1799)।<br>• <b>प्रशासनिक सुधार:</b> टीपू ने अपनी राजधानी श्रीरंगपट्टनम से ही एक नया कैलेंडर, नई मुद्रा प्रणाली और मानक माप-तौल लागू किए।<br>• <b>बिहार लिंक:</b> यद्यपि टीपू दक्षिण में सक्रिय थे, लेकिन ब्रिटिश ईस्ट इंडिया कंपनी के खिलाफ उनका प्रतिरोध कंपनी के लिए एक बड़ी चिंता थी, जो उसी समय बंगाल और बिहार में अपनी पकड़ मजबूत कर रही थी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मैसूर बनाम श्रीरंगपट्टनम:</b> मैसूर वोडियार राजवंश की पैतृक सीट थी, जबकि श्रीरंगपट्टनम वह रणनीतिक और किलेबंद राजधानी थी जिसे टीपू सुल्तान ने अपने आधुनिक सैन्य और राजनयिक एजेंडे को पूरा करने के लिए चुना था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राजधानी बनाम जन्मस्थान</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर टीपू के जन्मस्थान (देवनहल्ली) और उनकी राजधानी (श्रीरंगपट्टनम) के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> टीपू का जन्म 1750 में देवनहल्ली (बैंगलोर के पास) में हुआ था, लेकिन उन्होंने शासन पूरी तरह से श्रीरंगपट्टनम से किया।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Rocket Pioneer:</b> Tipu Sultan is widely recognized as the world's first military innovator to use iron-cased rockets (Mysorean rockets) in warfare, which were later studied and adapted by the British Royal Artillery.<br>• <b>Diplomatic Global Reach:</b> Tipu sent embassies to France, Turkey, and Afghanistan to seek alliances against the British, famously becoming a member of the Jacobin Club and styling himself as 'Citizen Tipu' to align with revolutionary French ideals.",
-      "hi": "• <b>रॉकेट के अग्रदूत:</b> टीपू सुल्तान को दुनिया का पहला सैन्य अन्वेषक माना जाता है जिसने युद्ध में लोहे के खोल वाले रॉकेट (मैसूरियन रॉकेट) का उपयोग किया, जिनका बाद में ब्रिटिश रॉयल आर्टिलरी द्वारा अध्ययन और अनुकूलन किया गया।<br>• <b>वैश्विक राजनयिक पहुँच:</b> टीपू ने अंग्रेजों के खिलाफ गठबंधन बनाने के लिए फ्रांस, तुर्की और अफगानिस्तान में दूतावास भेजे। वे जैकोबिन क्लब के सदस्य बने और फ्रांसीसी क्रांतिकारी आदर्शों के साथ जुड़ने के लिए खुद को 'सिटिजन टीपू' (नागरिक टीपू) कहलाना पसंद करते थे।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p53_5_2",
-    "subject": "History",
-    "topic": "Anglo-Mysore Wars",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Assistant",
-      "date": "2019",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Assistant",
-    "difficulty": "Easy",
-    "year": "2019",
-    "shift": "",
-    "q": {
-      "en": "In the year ........... the Treaty of Mangalore was signed between Tipu Sultan and the British East India Company.",
-      "hi": "वर्ष ........... में टीपू सुल्तान और ब्रिटिश ईस्ट इंडिया कंपनी के बीच मंगलुरू की संधि पर हस्ताक्षर किए गए थे।"
-    },
-    "options": {
-      "en": [
-        "1782",
-        "1792",
-        "1779",
-        "1784"
-      ],
-      "hi": [
-        "1782",
-        "1792",
-        "1779",
-        "1784"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Background: Second Anglo-Mysore War (1780–1784):</b> The conflict began when the British attacked the French port of Mahe, which was under Haider Ali's protection. Following Haider Ali's death in 1782, his son Tipu Sultan continued the struggle.<br>• <b>The Treaty of Mangalore (1784):</b> With both sides exhausted and lacking decisive military gains, Tipu Sultan and the British East India Company signed this treaty in March 1784. It was a status quo ante bellum agreement, meaning both parties agreed to return the territories captured from each other and release prisoners of war.<br>• <b>Historical Outcome:</b> The treaty provided a temporary respite for Tipu Sultan to consolidate his power, but it was viewed by the British Governor-General Warren Hastings as a humiliating truce that merely delayed the inevitable final confrontation.",
-      "hi": "• <b>पृष्ठभूमि: द्वितीय आंग्ल-मैसूर युद्ध (1780–1784):</b> यह संघर्ष तब शुरू हुआ जब अंग्रेजों ने हैदर अली के संरक्षण वाले फ्रांसीसी बंदरगाह माहे पर हमला किया। 1782 में हैदर अली की मृत्यु के बाद, उनके पुत्र टीपू सुल्तान ने युद्ध जारी रखा।<br>• <b>मंगलौर की संधि (1784):</b> दोनों पक्षों के थक जाने और कोई निर्णायक सैन्य लाभ न मिलने के कारण, टीपू सुल्तान और ब्रिटिश ईस्ट इंडिया कंपनी ने मार्च 1784 में इस संधि पर हस्ताक्षर किए। यह 'यथापूर्व स्थिति' (Status quo ante bellum) का समझौता था, जिसमें दोनों पक्षों ने एक-दूसरे से जीते गए क्षेत्र लौटाने और युद्धबंदियों को रिहा करने पर सहमति व्यक्त की।<br>• <b>ऐतिहासिक परिणाम:</b> इस संधि ने टीपू सुल्तान को अपनी शक्ति मजबूत करने के लिए अस्थायी राहत दी, लेकिन ब्रिटिश गवर्नर-जनरल वॉरेन हेस्टिंग्स ने इसे एक अपमानजनक समझौता माना जिसने केवल अंतिम संघर्ष को कुछ समय के लिए टाल दिया था।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (1782):</b> This year marks the death of Haider Ali during the Second Anglo-Mysore War, not the signing of the treaty.<br>• <b>Option B (1792):</b> This is the year the Treaty of Seringapatam was signed, which concluded the Third Anglo-Mysore War (1790–1792).<br>• <b>Option C (1779):</b> This year does not correspond to any major treaty between Tipu Sultan and the British; it precedes the outbreak of the Second Anglo-Mysore War.",
-      "hi": "• <b>विकल्प A (1782):</b> यह वर्ष द्वितीय आंग्ल-मैसूर युद्ध के दौरान हैदर अली की मृत्यु का प्रतीक है, न कि संधि पर हस्ताक्षर का।<br>• <b>विकल्प B (1792):</b> इस वर्ष श्रीरंगपट्टनम की संधि पर हस्ताक्षर किए गए थे, जिसने तृतीय आंग्ल-मैसूर युद्ध (1790–1792) को समाप्त किया था।<br>• <b>विकल्प C (1779):</b> यह वर्ष टीपू सुल्तान और अंग्रेजों के बीच किसी प्रमुख संधि से संबंधित नहीं है; यह द्वितीय आंग्ल-मैसूर युद्ध के शुरू होने से पहले का समय है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> First Anglo-Mysore War (1767–1769) → Second Anglo-Mysore War (1780–1784) → Third Anglo-Mysore War (1790–1792) → Fourth Anglo-Mysore War (1799).<br>• <b>Treaty Mapping:</b> Treaty of Madras (1769) ended the 1st War → Treaty of Mangalore (1784) ended the 2nd War → Treaty of Seringapatam (1792) ended the 3rd War.<br><b>Confusion Killer:</b><br>• <b>Treaty of Mangalore (1784) vs Treaty of Seringapatam (1792):</b> The Mangalore treaty was a mutual restoration of territories (status quo), whereas the Seringapatam treaty was a crushing defeat for Tipu, forcing him to cede half his kingdom and pay a massive war indemnity.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Haider Ali vs Tipu Sultan</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse which ruler signed which treaty.<br><b>Reality:</b> Haider Ali was the primary combatant in the 1st and early 2nd War; Tipu Sultan signed the Treaty of Mangalore (1784) and all subsequent treaties.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> प्रथम आंग्ल-मैसूर युद्ध (1767–1769) → द्वितीय आंग्ल-मैसूर युद्ध (1780–1784) → तृतीय आंग्ल-मैसूर युद्ध (1790–1792) → चतुर्थ आंग्ल-मैसूर युद्ध (1799)।<br>• <b>संधि मानचित्रण:</b> मद्रास की संधि (1769) ने प्रथम युद्ध समाप्त किया → मंगलौर की संधि (1784) ने द्वितीय युद्ध समाप्त किया → श्रीरंगपट्टनम की संधि (1792) ने तृतीय युद्ध समाप्त किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मंगलौर की संधि (1784) बनाम श्रीरंगपट्टनम की संधि (1792):</b> मंगलौर की संधि क्षेत्रों की आपसी बहाली (यथापूर्व स्थिति) का समझौता था, जबकि श्रीरंगपट्टनम की संधि टीपू की करारी हार थी, जिसमें उन्हें अपना आधा राज्य और भारी युद्ध हर्जाना देना पड़ा था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: हैदर अली बनाम टीपू सुल्तान</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर भ्रमित हो जाते हैं कि किस शासक ने कौन सी संधि पर हस्ताक्षर किए थे।<br><b>सत्य:</b> हैदर अली प्रथम और द्वितीय युद्ध के शुरुआती दौर के मुख्य योद्धा थे; टीपू सुल्तान ने मंगलौर की संधि (1784) और उसके बाद की सभी संधियों पर हस्ताक्षर किए थे।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Diplomatic Gamble:</b> Tipu Sultan was the only Indian ruler who understood the importance of modern diplomacy; he sent embassies to France, Turkey, and Afghanistan to form an anti-British coalition, a move that deeply alarmed the East India Company.<br>• <b>The Tiger of Mysore:</b> Tipu's obsession with the tiger motif—seen on his throne, his soldiers' uniforms, and his famous mechanical toy 'Tipu's Tiger' (now in the V&A Museum, London)—was a calculated psychological tactic to project power and defiance against the British lion.",
-      "hi": "• <b>राजनयिक दांव:</b> टीपू सुल्तान एकमात्र भारतीय शासक थे जिन्होंने आधुनिक कूटनीति के महत्व को समझा; उन्होंने ब्रिटिश विरोधी गठबंधन बनाने के लिए फ्रांस, तुर्की और अफगानिस्तान में दूतावास भेजे, एक ऐसा कदम जिसने ईस्ट इंडिया कंपनी को गहराई से चिंतित कर दिया था।<br>• <b>मैसूर का शेर:</b> टीपू का बाघ के प्रतीक के प्रति जुनून—जो उनके सिंहासन, उनके सैनिकों की वर्दी और उनके प्रसिद्ध यांत्रिक खिलौने 'टीपूज़ टाइगर' (अब लंदन के वी एंड ए संग्रहालय में) पर देखा जा सकता है—ब्रिटिश शेर के खिलाफ शक्ति और अवज्ञा प्रदर्शित करने के लिए एक सोची-समझी मनोवैज्ञानिक रणनीति थी।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p53_6_3",
-    "subject": "History",
-    "topic": "Anglo-Mysore Wars",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1998",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1998",
-    "shift": "",
-    "q": {
-      "en": "With whom did the British sign the Treaty of Srirangapatnam?",
-      "hi": "अंग्रेजों ने श्रीरंगपट्टनम की संधि किसके साथ की थी?"
-    },
-    "options": {
-      "en": [
-        "Hyder Ali",
-        "Dupleix",
-        "Tipu Sultan",
-        "Nandraj"
-      ],
-      "hi": [
-        "हैदर अली",
-        "डूप्ले",
-        "टीपू सुल्तान",
-        "नंदराज"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Background & Conflict:</b> The Third Anglo-Mysore War (1790–1792) was triggered by Tipu Sultan's attack on the British-allied state of Travancore. Lord Cornwallis, leading the British forces, successfully besieged Srirangapatnam.<br>• <b>The Treaty (1792):</b> Facing military defeat and the loss of his capital, Tipu Sultan was forced to sign the Treaty of Srirangapatnam with Lord Cornwallis in March 1792.<br>• <b>Historical Outcome:</b> Tipu was compelled to cede half of his kingdom to the British and their allies (the Nizam and the Marathas) and pay a massive war indemnity of 3 crore rupees, while also surrendering two of his sons as hostages to ensure compliance.",
-      "hi": "• <b>पृष्ठभूमि और संघर्ष:</b> तृतीय आंग्ल-मैसूर युद्ध (1790–1792) टीपू सुल्तान द्वारा ब्रिटिश सहयोगी त्रावणकोर राज्य पर हमले के कारण शुरू हुआ था। लॉर्ड कॉर्नवालिस के नेतृत्व में ब्रिटिश सेना ने श्रीरंगपट्टनम की घेराबंदी की।<br>• <b>संधि (1792):</b> सैन्य हार और अपनी राजधानी के पतन के डर से, टीपू सुल्तान को मार्च 1792 में लॉर्ड कॉर्नवालिस के साथ श्रीरंगपट्टनम की संधि पर हस्ताक्षर करने के लिए मजबूर होना पड़ा।<br>• <b>ऐतिहासिक परिणाम:</b> टीपू को अपने राज्य का आधा हिस्सा अंग्रेजों और उनके सहयोगियों (निज़ाम और मराठों) को सौंपना पड़ा और 3 करोड़ रुपये का भारी युद्ध हर्जाना देना पड़ा। साथ ही, संधि का पालन सुनिश्चित करने के लिए उन्हें अपने दो बेटों को बंधक के रूप में अंग्रेजों को सौंपना पड़ा।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Hyder Ali):</b> Hyder Ali fought the First and Second Anglo-Mysore Wars but died in 1782, a decade before this treaty was signed.<br>• <b>Option B (Dupleix):</b> Joseph François Dupleix was a French Governor-General in India during the mid-18th century, long before the Third Anglo-Mysore War.<br>• <b>Option D (Nandraj):</b> Nandraj was the powerful Dalwai (Prime Minister) of Mysore during the early reign of Hyder Ali, not involved in the 1792 treaty.",
-      "hi": "• <b>विकल्प A (हैदर अली):</b> हैदर अली ने प्रथम और द्वितीय आंग्ल-मैसूर युद्ध लड़े थे, लेकिन 1782 में उनकी मृत्यु हो गई थी, जो इस संधि से एक दशक पहले की घटना है।<br>• <b>विकल्प B (डूप्ले):</b> जोसेफ फ्रांस्वा डूप्ले 18वीं सदी के मध्य में भारत में फ्रांसीसी गवर्नर-जनरल थे, जिनका तृतीय आंग्ल-मैसूर युद्ध से कोई संबंध नहीं है।<br>• <b>विकल्प D (नंदराज):</b> नंदराज हैदर अली के शासनकाल के शुरुआती दौर में मैसूर के शक्तिशाली दलवाई (प्रधानमंत्री) थे, जिनका 1792 की संधि से कोई लेना-देना नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> First Anglo-Mysore War (1767–69) → Second Anglo-Mysore War (1780–84) → Third Anglo-Mysore War (1790–92) → Fourth Anglo-Mysore War (1799).<br>• <b>Treaty Terms:</b> The 1792 treaty effectively crippled Tipu's power by stripping him of half his territory and forcing him to pay a massive indemnity, setting the stage for his eventual defeat in 1799.<br>• <b>Bihar Linkage:</b> While the Anglo-Mysore wars were fought in the South, the British used the wealth extracted from Bengal (post-Plassey 1757 and Buxar 1764) to finance these expensive campaigns against Mysore.<br><b>Confusion Killer:</b><br>• <b>Treaty of Madras (1769)</b> ended the First War (Hyder Ali won) vs <b>Treaty of Mangalore (1784)</b> ended the Second War (Status Quo) vs <b>Treaty of Srirangapatnam (1792)</b> ended the Third War (Tipu lost).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Treaty of Mangalore vs Srirangapatnam</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse the treaties of the Second and Third wars.<br><b>Reality:</b> The Treaty of Mangalore (1784) was signed by Tipu Sultan after Hyder Ali's death, whereas the Treaty of Srirangapatnam (1792) was the punitive treaty signed after the Third War.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> प्रथम आंग्ल-मैसूर युद्ध (1767–69) → द्वितीय आंग्ल-मैसूर युद्ध (1780–84) → तृतीय आंग्ल-मैसूर युद्ध (1790–92) → चतुर्थ आंग्ल-मैसूर युद्ध (1799)।<br>• <b>संधि की शर्तें:</b> 1792 की संधि ने टीपू की शक्ति को पंगु बना दिया, क्योंकि उन्हें अपने राज्य का आधा हिस्सा खोना पड़ा और भारी हर्जाना देना पड़ा, जिसने 1799 में उनकी अंतिम हार की नींव रखी।<br>• <b>बिहार लिंकेज:</b> यद्यपि आंग्ल-मैसूर युद्ध दक्षिण में लड़े गए थे, लेकिन अंग्रेजों ने मैसूर के खिलाफ इन महंगे अभियानों को वित्तपोषित करने के लिए बंगाल (प्लासी 1757 और बक्सर 1764 के बाद) से लूटे गए धन का उपयोग किया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मद्रास की संधि (1769)</b> प्रथम युद्ध को समाप्त किया (हैदर अली जीते) बनाम <b>मंगलौर की संधि (1784)</b> द्वितीय युद्ध को समाप्त किया (यथास्थिति) बनाम <b>श्रीरंगपट्टनम की संधि (1792)</b> तृतीय युद्ध को समाप्त किया (टीपू हारे)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मंगलौर की संधि बनाम श्रीरंगपट्टनम की संधि</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर दूसरे और तीसरे युद्ध की संधियों में भ्रमित हो जाते हैं।<br><b>सत्य:</b> मंगलौर की संधि (1784) हैदर अली की मृत्यु के बाद टीपू सुल्तान द्वारा हस्ताक्षरित की गई थी, जबकि श्रीरंगपट्टनम की संधि (1792) तीसरे युद्ध के बाद हस्ताक्षरित दंडात्मक संधि थी।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Hostage Princes:</b> As part of the 1792 treaty, Tipu Sultan had to send his two young sons, Abdul Khaliq and Muiz-ud-din, to the British camp as hostages. Lord Cornwallis treated them with great courtesy, which was widely publicized by the British to project a 'civilized' image of their colonial administration.<br>• <b>The 'Tiger of Mysore' Symbolism:</b> Tipu Sultan's obsession with the tiger motif (seen on his throne, weapons, and uniforms) was a deliberate psychological defiance against the British lion. Even his mechanical toy, 'Tipu's Tiger' (now in the V&A Museum, London), depicts a tiger mauling a British soldier, symbolizing his lifelong resistance against the East India Company.",
-      "hi": "• <b>बंधक राजकुमार:</b> 1792 की संधि के हिस्से के रूप में, टीपू सुल्तान को अपने दो युवा बेटों, अब्दुल खालिक और मुइज-उद-दीन को बंधक के रूप में ब्रिटिश शिविर में भेजना पड़ा। लॉर्ड कॉर्नवालिस ने उनके साथ बहुत शिष्टता का व्यवहार किया, जिसका अंग्रेजों ने अपने औपनिवेशिक प्रशासन की 'सभ्य' छवि पेश करने के लिए व्यापक प्रचार किया।<br>• <b>'मैसूर का शेर' प्रतीकवाद:</b> टीपू सुल्तान का बाघ के प्रति जुनून (जो उनके सिंहासन, हथियारों और वर्दी पर देखा जा सकता है) ब्रिटिश शेर के खिलाफ एक जानबूझकर किया गया मनोवैज्ञानिक विद्रोह था। यहाँ तक कि उनका यांत्रिक खिलौना, 'टीपू का बाघ' (जो अब लंदन के वी एंड ए संग्रहालय में है), एक बाघ को ब्रिटिश सैनिक पर हमला करते हुए दिखाता है, जो ईस्ट इंडिया कंपनी के खिलाफ उनके आजीवन प्रतिरोध का प्रतीक है।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p54_1_4",
-    "subject": "History",
-    "topic": "Anglo-Mysore Wars",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1996",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1996",
-    "shift": "",
-    "q": {
-      "en": "Ranjit Singh received the famous Koh-i-Noor diamond from-",
-      "hi": "रणजीत सिंह ने सुप्रसिद्ध कोहिनूर हीरा प्राप्त किया था-"
-    },
-    "options": {
-      "en": [
-        "Shah Shuja",
-        "Zaman Shah",
-        "Dost Mohammad",
-        "Sher Ali"
-      ],
-      "hi": [
-        "शाहशुजा से",
-        "जमां शाह से",
-        "दोस्त मोहम्मद से",
-        "शेर अली से"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Refuge and Treaty Background (1809):</b> Shah Shuja, the deposed ruler of Afghanistan and grandson of Ahmad Shah Abdali, was driven out of his homeland amidst internal dynastic strife and sought military refuge in Punjab.<br>• <b>Negotiation and Transfer of the Diamond (1809):</b> When Shah Shuja approached Maharaja Ranjit Singh for military assistance to recover the Afghan throne, Ranjit Singh demanded the legendary Koh-i-Noor diamond as his price.<br>• <b>Historical Outcome:</b> In 1809, during their meeting in Lahore, Shah Shuja handed over the Koh-i-Noor to Maharaja Ranjit Singh, bringing the famous diamond into the possession of the Sikh Empire before it eventually passed to the British Crown in 1849.",
-      "hi": "• <b>शरण और संधि की पृष्ठभूमि (1809):</b> अफगानिस्तान के अपदस्थ शासक और अहमद शाह अब्दाली के पोते शाह शुजा को आंतरिक संघर्ष के कारण अपने देश से भागना पड़ा और उन्होंने पंजाब में शरण ली।<br>• <b>बातचीत और हीरे का हस्तांतरण (1809):</b> जब शाह शुजा ने अफगान सिंहासन को पुनः प्राप्त करने के लिए महाराजा रणजीत सिंह से सैन्य सहायता मांगी, तो रणजीत सिंह ने इसके मूल्य के रूप में प्रसिद्ध कोहिनूर हीरे की मांग की।<br>• <b>ऐतिहासिक परिणाम:</b> 1809 में लाहौर में हुई अपनी मुलाकात के दौरान शाह शुजा ने कोहिनूर हीरा महाराजा रणजीत सिंह को सौंप दिया, जिससे यह हीरा सिख साम्राज्य के अधिकार में आ गया और बाद में 1849 में ब्रिटिश राज के पास चला गया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Zaman Shah):</b> Zaman Shah was the brother and predecessor of Shah Shuja who had briefly threatened India in the late 18th century and gifted Peshawar to Ranjit Singh in 1798, but he did not give the Koh-i-Noor.<br>• <b>Option C (Dost Mohammad):</b> Dost Mohammad Khan was a prominent Afghan Amir of the Barakzai dynasty who fought the British during the First Anglo-Afghan War, long after Ranjit Singh had already secured the diamond.<br>• <b>Option D (Sher Ali):</b> Sher Ali Khan was an Afghan Amir during the late 19th century (Second Anglo-Afghan War era) and had no historical connection to the transfer of the Koh-i-Noor diamond to Ranjit Singh.",
-      "hi": "• <b>विकल्प B (जमां शाह):</b> जमां शाह, शाह शुजा का भाई और पूर्ववर्ती था जिसने 18वीं शताब्दी के अंत में भारत पर आक्रमण का खतरा पैदा किया था और 1798 में रणजीत सिंह को पेशावर की जागीर दी थी, लेकिन उसने कोहिनूर हीरा नहीं दिया था।<br>• <b>विकल्प C (दोस्त मोहम्मद):</b> दोस्त मोहम्मद खान Barakzai वंश का एक प्रमुख अफगान अमीर था जिसने प्रथम आंग्ल-अफगान युद्ध के दौरान अंग्रेजों से लड़ाई लड़ी थी, जब रणजीत सिंह पहले ही हीरा प्राप्त कर चुके थे।<br>• <b>विकल्प D (शेर Ali):</b> शेर अली खान 19वीं शताब्दी के उत्तरार्ध (द्वितीय आंग्ल-अफगान युद्ध काल) के दौरान एक अफगान अमीर थे जिनका रणजीत सिंह को कोहिनूर हीरा मिलने से कोई ऐतिहासिक संबंध नहीं था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Koh-i-Noor Ownership Chain:</b> Nadir Shah (1739) → Ahmad Shah Abdali (1747) → Shah Shuja (c. 1803) → Maharaja Ranjit Singh (1809) → Maharaja Duleep Singh → British Crown (1849).<br>• <b>Treaty of Lahore (1849):</b> Following the Second Anglo-Sikh War, the minor Maharaja Duleep Singh was forced to formally cede the sovereignty of Punjab and the Koh-i-Noor diamond to Queen Victoria under Article III of the Treaty of Lahore.<br>• <b>Origin of the Name:</b> Meaning 'Mountain of Light' in Persian, the diamond was originally mined in the Golconda region of South India (Kakatiya dynasty mines) before entering the Mughal and Persian treasuries.<br><b>Confusion Killer:</b><br>• <b>Shah Shuja vs Zaman Shah:</b> While both were Afghan rulers from the Durrani dynasty, Shah Shuja is specifically linked to the gifting of the Koh-i-Noor to Ranjit Singh in 1809 in exchange for help, whereas Zaman Shah interacted with Ranjit Singh earlier regarding territorial administration in Punjab.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Giver vs Seizer Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse Nadir Shah (who looted it from Delhi in 1739) with Shah Shuja (who handed it to Ranjit Singh in 1809).<br><b>Reality:</b> Nadir Shah looted the diamond from the Mughal treasury in Delhi, whereas Shah Shuja—decades later as a refugee—surrendered it to Ranjit Singh.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कोहिनूर स्वामित्व श्रृंखला:</b> नादिर शाह (1739) → अहमद शाह अब्दाली (1747) → शाह शुजा (लगभग 1803) → महाराजा रणजीत सिंह (1809) → महाराजा दलीप सिंह → ब्रिटिश क्राउन (1849)।<br>• <b>लाहौर की संधि (1849):</b> द्वितीय आंग्ल-सिख युद्ध के बाद, लाहौर की संधि के अनुच्छेद III के तहत अल्पवयस्क महाराजा दलीप सिंह को पंजाब की संप्रभुता और कोहिनूर हीरा महारानी विक्टोरिया को सौंपने के लिए मजबूर किया गया था।<br>• <b>नाम की उत्पत्ति:</b> फारसी में 'प्रकाश का पर्वत' अर्थ वाला यह हीरा मूल रूप से दक्षिण भारत के गोलकुंडा क्षेत्र (काकतीय राजवंश की खानों) से निकाला गया था, जो बाद में मुगल और फारसी खजाने में पहुंचा।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शाह शुजा बनाम जमां शाह:</b> हालांकि दोनों दुरानी राजवंश के अफगान शासक थे, लेकिन शाह शुजा विशेष रूप से 1809 में मदद के बदले रणजीत सिंह को कोहिनूर हीरा देने के लिए जाने जाते हैं, जबकि जमां शाह ने पंजाब में प्रादेशिक प्रशासन के संबंध में पहले संपर्क किया था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: हीरा लूटने वाले बनाम सौंपने वाले का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर नादिर शाह (जिन्होंने 1739 में इसे दिल्ली से लूटा था) और शाह शुजा (जिन्होंने 1809 में इसे रणजीत सिंह को सौंपा था) को लेकर भ्रमित होते हैं।<br><b>सत्य:</b> नादिर शाह ने इसे दिल्ली के मुगल खजाने से लूटा था, जबकि शाह शुजा ने दशकों बाद एक शरणार्थी के रूप में इसे रणजीत सिंह को सौंपा था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Turban Exchange & Tax Holiday (1739):</b> Nadir Shah's Delhi haul was so vast that he exempted all of Persia from taxes for three years. Muhammad Shah hid the Koh-i-Noor inside his royal turban; tipped off by an insider, Nadir Shah proposed exchanging turbans as a sign of brotherhood at the farewell feast and walked away with the diamond.<br>• <b>Costlier Than the Taj Mahal:</b> Contemporary chroniclers record that the Peacock Throne cost roughly double the Taj Mahal. After Nadir Shah's assassination in 1747, the throne was dismantled during Persian turmoil and vanished, while the Koh-i-Noor moved across empires.",
-      "hi": "• <b>पगड़ी का आदान-प्रदान और कर अवकाश (1739):</b> नादिर शाह की दिल्ली की लूट इतनी विशाल थी कि उसने तीन साल के लिए पूरे फारस को करों से मुक्त कर दिया था। मोहम्मद शाह ने कोहिनूर को अपनी पगड़ी के अंदर छिपा लिया था; एक अंदरूनी सूत्र द्वारा सूचना मिलने पर, नादिर शाह ने विदाई भोज में भाईाचारे के प्रतीक के रूप में पगड़ी बदलने का प्रस्ताव रखा और हीरा अपने कब्जे में ले लिया।<br>• <b>ताजमहल से भी महंगा:</b> समकालीन इतिहासकार दर्ज करते हैं कि मयूर सिंहासन (Peacock Throne) की लागत ताजमहल से लगभग दोगुनी थी। 1747 में नादिर शाह की हत्या के बाद फारसी उथल-पुथल के दौरान सिंहासन को नष्ट कर दिया गया और वह गायब हो गया, जबकि कोहिनूर विभिन्न साम्राज्यों से होता हुआ आगे बढ़ा।"
-    },
-    "subSubject": "Modern"
-  },
-  {
     "id": "gc_history_p54_2_5",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2679,7 +3676,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p54_3_6",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2735,7 +3732,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p54_4_1",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2791,7 +3788,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p54_5_2",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2847,7 +3844,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p54_6_3",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Advent of Europeans & British Expansion",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2901,7 +3898,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p54_7_4",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2957,7 +3954,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p55_1_5",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3011,7 +4008,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p55_2_6",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3067,7 +4064,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p55_3_7",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3123,7 +4120,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p55_4_8",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3177,7 +4174,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p55_5_9",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3233,7 +4230,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p55_6_10",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3289,7 +4286,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p56_1_11",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3343,7 +4340,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p56_2_12",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3399,7 +4396,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p56_3_13",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3453,7 +4450,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p56_4_14",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3507,7 +4504,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p56_5_15",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3563,7 +4560,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p56_6_16",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3617,7 +4614,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p56_7_17",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3671,7 +4668,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p57_1_18",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3725,7 +4722,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p57_2_19",
     "subject": "History",
-    "topic": "British Foreign Policy (Lord Wellesley)",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3779,7 +4776,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p57_3_20",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3833,7 +4830,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p57_4_21",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3889,7 +4886,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p58_1_22",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -3943,7 +4940,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p58_2_23",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "Pre",
@@ -3997,7 +4994,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p58_3_24",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -4053,7 +5050,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p58_4_25",
     "subject": "History",
-    "topic": "Indian Independence (1947)",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4109,7 +5106,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p58_5_26",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4165,7 +5162,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p58_6_27",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -4219,7 +5216,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p58_7_28",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -4273,7 +5270,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p59_2_2",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4327,7 +5324,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p59_3_3",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4381,7 +5378,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p59_4_4",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4437,7 +5434,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p59_5_5",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4493,7 +5490,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p59_6_6",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4549,7 +5546,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p59_7_7",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4605,7 +5602,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p60_1_8",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4661,7 +5658,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p60_2_9",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4717,7 +5714,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p60_4_11",
     "subject": "History",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "British Economic & Land Revenue Policies",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -4773,7 +5770,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p60_5_1",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4829,7 +5826,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p60_6_2",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4885,7 +5882,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p61_1_3",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4939,7 +5936,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p61_2_4",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4995,7 +5992,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p61_3_5",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5049,7 +6046,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p61_4_6",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5106,7 +6103,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p61_5_7",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5160,7 +6157,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p61_6_8",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5214,7 +6211,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p62_1_9",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5268,7 +6265,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p62_2_10",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5322,7 +6319,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p62_3_11",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -5378,7 +6375,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p62_4_12",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -5432,7 +6429,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p62_5_13",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -5486,7 +6483,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p62_6_14",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "41th BPSC",
       "stage": "Pre",
@@ -5540,7 +6537,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p63_1_15",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5594,7 +6591,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p63_2_16",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5648,7 +6645,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p63_3_17",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5702,7 +6699,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p63_4_18",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher (11th-12th)",
@@ -5758,7 +6755,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p63_5_19",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5812,7 +6809,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p64_1_20",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "40th BPSC (Pre)",
@@ -5866,7 +6863,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p64_2_21",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "67th BPSC (Pre)",
@@ -5922,7 +6919,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p64_5_24",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "45th BPSC (Pre)",
@@ -5976,7 +6973,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p64_6_25",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "65th BPSC Re-Exam (Pre)",
@@ -6032,7 +7029,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p64_7_26",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "BPSC",
       "stage": "",
@@ -6086,7 +7083,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p65_1_26",
     "subject": "History",
-    "topic": "1857 Revolt & Bihar",
+    "topic": "Revolt of 1857",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -6140,7 +7137,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p65_2_1",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -6196,7 +7193,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p65_3_2",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "Pre",
@@ -6250,7 +7247,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p65_4_3",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -6306,7 +7303,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p65_5_4",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -6360,7 +7357,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p65_6_5",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher/Headmaster",
@@ -6416,7 +7413,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p66_1_6",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher (9th-10th)",
@@ -6472,7 +7469,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p66_2_7",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (11th-12th)",
@@ -6528,7 +7525,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p66_3_8",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -6584,7 +7581,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p66_4_9",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -6638,7 +7635,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p66_5_10",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -6692,7 +7689,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p66_6_11",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -6746,7 +7743,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p66_7_12",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -6800,7 +7797,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p66_8_13",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -6854,7 +7851,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p67_1_14",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -6910,7 +7907,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p67_2_15",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -6966,7 +7963,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p67_3_16",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -7022,7 +8019,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p67_4_17",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -7076,7 +8073,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p67_5_18",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -7132,7 +8129,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p67_6_19",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -7188,7 +8185,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p68_1_20",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "",
@@ -7244,7 +8241,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p68_2_21",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7298,7 +8295,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p68_3_22",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "",
@@ -7354,7 +8351,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p68_4_23",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7408,7 +8405,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p68_5_24",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7462,7 +8459,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p68_7_26",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -7518,7 +8515,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p68_8_27",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -7574,7 +8571,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p69_1_1",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7628,7 +8625,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p69_2_2",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7682,7 +8679,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p69_3_3",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7738,7 +8735,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p69_4_4",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Assistant",
@@ -7792,7 +8789,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p69_5_5",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -7848,7 +8845,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p70_1_6",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7902,7 +8899,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p70_2_7",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -7958,7 +8955,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p70_3_8",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8012,7 +9009,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p70_4_9",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8068,7 +9065,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p70_5_10",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher (9th-10th)",
@@ -8124,7 +9121,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p70_6_11",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -8178,7 +9175,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p70_7_12",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8232,7 +9229,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p71_1_13",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -8288,7 +9285,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p71_2_14",
     "subject": "History",
-    "topic": "Education in British India",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "48th to 52nd Pre",
@@ -8344,7 +9341,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p71_3_15",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "",
@@ -8400,7 +9397,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p71_4_1",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -8456,7 +9453,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p71_5_2",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -8512,7 +9509,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p72_1_3",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -8566,7 +9563,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p72_2_4",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -8622,7 +9619,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p72_3_5",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -8676,7 +9673,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p72_4_6",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8732,7 +9729,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p72_5_7",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8786,7 +9783,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p73_1_8",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -8842,7 +9839,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p73_2_9",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8896,7 +9893,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p73_3_10",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -8952,7 +9949,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p73_4_11",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9006,7 +10003,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p73_5_12",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9060,7 +10057,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p73_6_13",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9114,7 +10111,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p74_1_14",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -9170,7 +10167,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p74_2_15",
     "subject": "History",
-    "topic": "Indian Press & Newspapers",
+    "topic": "Education, Press & Literature in British India",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -9222,63 +10219,9 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
     "subSubject": "Modern"
   },
   {
-    "id": "gc_history_p74_3_1",
-    "subject": "History",
-    "topic": "Bhakti & Sufi Movements",
-    "source": {
-      "exam": "47th BPSC / 40th BPSC",
-      "stage": "Pre",
-      "date": "2005",
-      "shift": ""
-    },
-    "exams": [
-      "47th BPSC / 40th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2005",
-    "shift": "",
-    "q": {
-      "en": "Which section of the population was mainly attracted by the religious and social reform movements of the nineteenth century?<br>(i) Intellectuals<br>(ii) Urban upper castes<br>(iii) Poor common masses<br>(iv) Liberal princes<br>Select your answer from the codes given below:",
-      "hi": "उन्नीसवीं शताब्दी के धर्म एवं समाज सुधार आंदोलनों ने जनसंख्या के किस वर्ग को मुख्यत: आकर्षित किया?<br>(i) बुद्धिजीवी<br>(ii) नगरीय उच्च जातियां<br>(iii) निर्धन सर्वसाधारण वर्ग<br>(iv) उदार रजवाड़े<br>अपने उत्तर का चयन निम्नांकित कूटों से करें—"
-    },
-    "options": {
-      "en": [
-        "Only (i)",
-        "(i) and (ii)",
-        "(i), (ii) and (iii)",
-        "(i), (ii) and (iv)"
-      ],
-      "hi": [
-        "केवल (i)",
-        "(i) एवं (ii)",
-        "(i), (ii) एवं (iii)",
-        "(i), (ii) एवं (iv)"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Historical Cause & Urban Rise:</b> The spread of Western education, print culture, and colonial administrative jobs during the 19th century created a small but vocal English-educated class concentrated in port cities and urban centers such as Calcutta, Bombay, and Madras.<br>• <b>Main Social Base — (i), (ii) & (iv):</b> Organizations like the Brahmo Samaj, Prarthana Samaj, and early reform societies primarily drew <b>intellectuals</b> (lawyers, teachers, journalists), <b>urban upper castes</b> (who had earliest access to schooling and print), and a handful of <b>liberal princes</b> (such as Maharaja Sayajirao Gaekwad III of Baroda and Shahu Maharaj of Kolhapur) who patronized modern schooling and anti-caste reforms.<br>• <b>Historical Limitation & Turning Point:</b> The <b>poor common masses</b> remained largely outside this first wave because of widespread illiteracy, rural isolation, and debates conducted largely in English or high classical prose. Broader popular participation arrived only with later movements like the Satyashodhak Samaj, Arya Samaj, and 20th-century Gandhian mass politics.",
-      "hi": "• <b>ऐतिहासिक कारण एवं नगरीय वर्ग का उदय:</b> उन्नीसवीं सदी में पश्चिमी शिक्षा, मुद्रण संस्कृति और औपनिवेशिक प्रशासनिक नौकरियों के प्रसार ने कलकत्ता, बंबई और मद्रास जैसे नगरों में एक सीमित किंतु मुखर अंग्रेज़ी-शिक्षित वर्ग को जन्म दिया।<br>• <b>प्रमुख सामाजिक आधार — (i), (ii) एवं (iv):</b> ब्रह्म समाज, प्रार्थना समाज और प्रारंभिक सुधार आंदोलनों ने मुख्यतः <b>बुद्धिजीवियों</b> (वकील, शिक्षक, पत्रकार), <b>नगरीय उच्च जातियों</b> (जिन्हें शिक्षा व प्रेस तक सबसे पहले पहुँच मिली) तथा कुछ <b>उदार रजवाड़ों</b> (जैसे बड़ौदा के महाराजा सयाजीराव गायकवाड़ तृतीय और कोल्हापुर के शाहू महाराज) को आकर्षित किया, जिन्होंने आधुनिक शिक्षा व सुधारों को संरक्षण दिया।<br>• <b>ऐतिहासिक सीमा एवं मोड़:</b> व्यापक निरक्षरता, ग्रामीण अलगाव और अंग्रेज़ी या संस्कृतनिष्ठ भाषा में चलने वाली बहसों के कारण <b>निर्धन सर्वसाधारण वर्ग</b> इस प्रथम चरण से अधिकांशतः अछूता रहा। जन-सामान्य की बड़ी भागीदारी बाद में सत्यशोधक समाज, आर्य समाज और 20वीं सदी की गांधीवादी जन-राजनीति के साथ शुरू हुई।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Only (i)):</b> Too narrow because reform societies were not restricted solely to individual scholars; urban upper-caste families and liberal princely patrons actively sustained schools, journals, and reform campaigns.<br>• <b>Option B ((i) and (ii)):</b> Omits statement (iv) — progressive <b>liberal princes</b> (e.g., Sayajirao Gaekwad III of Baroda, Shahu Maharaj of Kolhapur) provided vital financial and legal patronage for social and educational reforms.<br>• <b>Option C ((i), (ii) and (iii)):</b> Incorrectly includes the <b>poor common masses</b>, who remained largely untouched by early 19th-century elite-led religious debates and issues centered mainly on upper-caste practices.",
-      "hi": "• <b>विकल्प A (केवल (i)):</b> यह विकल्प अधूरा है क्योंकि सुधार आंदोलन केवल मुट्ठी भर विद्वानों तक सीमित नहीं थे; नगरीय उच्च जातीय परिवारों और उदार रजवाड़ों ने भी संस्थाओं, पत्रिकाओं और अभियानों को सक्रिय समर्थन दिया था।<br>• <b>विकल्प B ((i) एवं (ii)):</b> इसमें कथन (iv) छूट जाता है — <b>उदार रजवाड़ों</b> (जैसे बड़ौदा के सयाजीराव गायकवाड़ तृतीय और कोल्हापुर के शाहू महाराज) ने समाज व शिक्षा सुधारों को महत्वपूर्ण वित्तीय एवं कानूनी संरक्षण प्रदान किया था।<br>• <b>विकल्प C ((i), (ii) एवं (iii)):</b> इसमें <b>निर्धन सर्वसाधारण वर्ग</b> को गलत रूप से शामिल किया गया है, जो मुख्यतः उच्च जातियों की प्रथाओं पर केंद्रित प्रारंभिक अभिजात्य सुधार बहसों से अधिकांशतः दूर रहा।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Social-Base Chronology Chain:</b> Elite Urban Phase (Atmiya Sabha 1815, Young Bengal 1826–31, Brahmo Samaj 1828, Prarthana Samaj 1867) → Wider Lower/Middle-Strata Phase (Satyashodhak Samaj 1873, Arya Samaj 1875, Ramakrishna Mission 1897) → Mass National Phase (Self-Respect Movement 1925, Gandhian Harijan Campaign 1930s).<br>• <b>Why Early Reforms Focused on Women & Caste:</b> Practices like Sati, child marriage, and strict bans on widow remarriage were most deeply entrenched among upper castes, shaping the immediate agenda of the urban educated reformers.<br><b>Confusion Killer:</b><br>• <b>Reformist Movements</b> (Brahmo Samaj, Prarthana Samaj, Aligarh Movement — appealed to Western rationalism and urban educated groups) vs <b>Revivalist Movements</b> (Arya Samaj, Deoband, Ramakrishna Mission — appealed to purified indigenous traditions, reaching small towns and broader communities) vs <b>Anti-Caste Movements</b> (Satyashodhak Samaj of Jyotirao Phule, 1873 — explicitly targeted rural and non-Brahmin masses).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Equating 'Social Reform' with 'Mass Movement'</b> [BPSC]<br><b>Myth:</b> Aspirants assume that because reformers fought social evils, poor peasants and labourers formed their core following.<br><b>Reality:</b> Historians emphasize the <b>narrow social base</b> of 19th-century reform movements—mainly intellectuals, urban upper castes, and liberal princes—while rural masses remained largely disconnected.<br><b>Trap 2: Uniform Practice of Sati & Widow Remarriage Bans</b> [BPSC / CDS]<br><b>Myth:</b> Students treat Sati and strict widow celibacy as equally prevalent across all castes in 19th-century India.<br><b>Reality:</b> Both practices were overwhelmingly concentrated among <b>upper-caste</b> households, which is why lower-caste poor communities saw less direct urgency in those early debates.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सामाजिक आधार कालक्रम श्रृंखला:</b> अभिजात्य नगरीय चरण (आत्मीय सभा 1815, यंग बंगाल 1826–31, ब्रह्म समाज 1828, प्रार्थना समाज 1867) → व्यापक मध्य/निम्न वर्ग चरण (सत्यशोधक समाज 1873, आर्य समाज 1875, रामकृष्ण मिशन 1897) → जन-व्यापक चरण (आत्मसम्मान आंदोलन 1925, गांधीवादी हरिजन अभियान 1930 का दशक)।<br>• <b>महिला एवं जाति सुधारों पर केंद्रित होने का कारण:</b> सती प्रथा, बाल विवाह और विधवा पुनर्विवाह पर कठोर प्रतिबंध मुख्यतः उच्च जातियों में सर्वाधिक प्रचलित थे, इसलिए प्रारंभिक नगरीय सुधारकों का एजेंडा भी उन्हीं विषयों के इर्द-गिर्द रहा।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सुधारवादी आंदोलन</b> (ब्रह्म समाज, प्रार्थना समाज, अलीगढ़ आंदोलन — पश्चिमी तर्कवाद और नगरीय शिक्षित वर्ग से जुड़े) बनाम <b>पुनरुत्थानवादी आंदोलन</b> (आर्य समाज, देवबंद, रामकृष्ण मिशन — प्राचीन मूल परंपराओं के शुद्ध रूप से जुड़कर छोटे नगरों तक पहुँचे) बनाम <b>जाति-विरोधी आंदोलन</b> (ज्योतिराव फुले का सत्यशोधक समाज, 1873 — सीधे ग्रामीण व गैर-ब्राह्मण जनसामान्य पर केंद्रित)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'समाज सुधार' को स्वतः 'जन आंदोलन' मान लेना</b> [BPSC]<br><b>भ्रम:</b> अभ्यर्थी सोचते हैं कि सामाजिक कुरीतियों के विरुद्ध होने के कारण गरीब किसान और मजदूर इन आंदोलनों के मुख्य आधार रहे होंगे।<br><b>सत्य:</b> इतिहासकार 19वीं सदी के सुधार आंदोलनों के <b>सीमित सामाजिक आधार</b> को रेखांकित करते हैं—मुख्यतः बुद्धिजीवी, नगरीय उच्च जातियाँ और उदार रजवाड़े—जबकि ग्रामीण जनसामान्य अधिकांशतः इससे दूर रहा।<br><b>ट्रैप 2: सती एवं विधवा पुनर्विवाह निषेध की सार्वभौमिकता</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सती प्रथा और विधवा विवाह निषेध को सभी जातियों में समान रूप से प्रचलित मान लेते हैं।<br><b>सत्य:</b> ये दोनों प्रथाएँ मुख्यतः <b>उच्च जातीय</b> परिवारों में केंद्रित थीं, इसलिए प्रारंभिक सुधार बहसों में निर्धन निचले वर्गों की सीधी भागीदारी कम थी।"
-    },
-    "didYouKnow": {
-      "en": "• <b>Petition Numbers Reveal the Social Divide (1856):</b> During the debate over the Hindu Widows' Remarriage Act of 1856, Ishwar Chandra Vidyasagar's reform petition gathered roughly 987 signatures, whereas orthodox opponents led by Radhakanta Deb collected over 36,000 signatures—showing how strongly conservative sentiment outnumbered the small circle of early urban reformers.<br>• <b>A Liberal Prince Who Sponsored Dr. B. R. Ambedkar:</b> Maharaja Sayajirao Gaekwad III of Baroda introduced free and compulsory primary education in Amreli division as early as 1893 (extending it state-wide in 1906) and later granted the overseas scholarship that allowed young Dr. B. R. Ambedkar to study at Columbia University in 1913.<br>• <b>Practice Beyond Preaching:</b> Following the passage of the 1856 Act, Vidyasagar personally financed the first legal widow remarriage on 7 December 1856 (between Srishchandra Vidyaratna and Kalimati Devi) and later married his own son, Narayan Chandra, to a widow in 1870.",
-      "hi": "• <b>हस्ताक्षर अभियानों में दिखता सामाजिक अंतर (1856):</b> हिंदू विधवा पुनर्विवाह अधिनियम, 1856 की बहस के दौरान ईश्वरचंद्र विद्यासागर के सुधार समर्थक प्रार्थना-पत्र पर लगभग 987 हस्ताक्षर हुए थे, जबकि राधाकांत देव के नेतृत्व वाले रूढ़िवादी विरोध-पत्र पर 36,000 से अधिक हस्ताक्षर एकत्र किए गए—जो प्रारंभिक नगरीय सुधारकों के सीमित दायरे को स्पष्ट दर्शाता है।<br>• <b>डॉ. भीमराव आंबेडकर को छात्रवृत्ति देने वाले उदार शासक:</b> बड़ौदा के महाराजा सयाजीराव गायकवाड़ तृतीय ने 1893 में ही अमरेली प्रांत में निःशुल्क एवं अनिवार्य प्राथमिक शिक्षा शुरू की (1906 में पूरे राज्य में लागू) और आगे चलकर 1913 में डॉ. भीमराव आंबेडकर को कोलंबिया विश्वविद्यालय में उच्च अध्ययन हेतु छात्रवृत्ति प्रदान की।<br>• <b>उपदेश से आगे व्यक्तिगत उदाहरण:</b> 1856 का अधिनियम पारित होने के बाद विद्यासागर ने 7 दिसंबर 1856 को पहले कानूनी विधवा पुनर्विवाह (श्रीशचंद्र विद्यारत्न और कालीमती देवी) का पूरा खर्च स्वयं उठाया और 1870 में अपने ही पुत्र नारायण चंद्र का विवाह एक विधवा से कराया।"
-    },
-    "subSubject": "Modern"
-  },
-  {
     "id": "gc_history_p74_4_2",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -9332,7 +10275,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p74_5_3",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -9388,7 +10331,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p74_6_4",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9444,7 +10387,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_1_5",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9498,7 +10441,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_2_6",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9554,7 +10497,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_3_7",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9608,7 +10551,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_4_8",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9665,7 +10608,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_5_9",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9719,7 +10662,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_6_10",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9775,7 +10718,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_7_11",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9829,7 +10772,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_8_12",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9883,7 +10826,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p75_9_13",
     "subject": "History",
-    "topic": "Bihar Modern History",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9937,7 +10880,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p76_1_14",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -9993,7 +10936,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p76_2_15",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -10047,7 +10990,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p76_3_16",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -10103,7 +11046,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p76_4_17",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -10157,7 +11100,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p76_5_18",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -10211,7 +11154,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p76_6_19",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -10267,7 +11210,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p77_2_21",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10323,7 +11266,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p77_3_22",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10378,7 +11321,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p77_4_23",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10432,7 +11375,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p77_6_25",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10488,7 +11431,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p77_7_26",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10542,7 +11485,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p78_1_26",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Peasant, Tribal & Civil Uprisings",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10596,7 +11539,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p78_2_27",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10648,63 +11591,9 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
     "subSubject": "Modern"
   },
   {
-    "id": "gc_history_p78_3_28",
-    "subject": "History",
-    "topic": "Bhakti & Sufi Movements",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2005",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2005",
-    "shift": "",
-    "q": {
-      "en": "Who was Saradamani?",
-      "hi": "शारदामणि कौन थे?"
-    },
-    "options": {
-      "en": [
-        "Wife of Raja Rammohan Roy",
-        "Wife of Ramakrishna Paramahansa",
-        "Mother of Vivekananda",
-        "Daughter of Keshab Chandra Sen"
-      ],
-      "hi": [
-        "राजा राममोहन राय की पत्नी",
-        "रामकृष्ण परमहंस की पत्नी",
-        "विवेकानंद की मां",
-        "केशवचंद्र सेन की पुत्री"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Background & Marriage (1859):</b> Saradamani Mukhopadhyay, later revered as Sarada Devi, was born in Jayrambati. In 1859, she was married to Gadadhar Chattopadhyay (Ramakrishna Paramahansa) in a traditional child marriage, a common social practice of that era.<br>• <b>Spiritual Partnership:</b> Despite the marriage, the relationship remained strictly spiritual. Ramakrishna viewed her as the embodiment of the Divine Mother (Shakti), and she eventually became his primary disciple and spiritual successor.<br>• <b>Historical Outcome:</b> Following Ramakrishna's passing in 1886, Sarada Devi played a pivotal role in guiding the nascent Ramakrishna Order, providing the moral and spiritual foundation for the movement that Swami Vivekananda later expanded globally.",
-      "hi": "• <b>पृष्ठभूमि और विवाह (1859):</b> जयरामबाटी में जन्मीं शारदामणि मुखोपाध्याय, जिन्हें बाद में शारदा देवी के रूप में पूजा गया, का विवाह 1859 में गदाधर चट्टोपाध्याय (रामकृष्ण परमहंस) से हुआ। यह उस समय की प्रचलित बाल विवाह प्रथा के अनुरूप था।<br>• <b>आध्यात्मिक साझेदारी:</b> विवाह के बावजूद, उनका संबंध पूरी तरह से आध्यात्मिक रहा। रामकृष्ण ने उन्हें 'दिव्य मातृशक्ति' का स्वरूप माना और वे अंततः उनकी प्रमुख शिष्या और आध्यात्मिक उत्तराधिकारी बनीं।<br>• <b>ऐतिहासिक परिणाम:</b> 1886 में रामकृष्ण परमहंस के महाप्रयाण के बाद, शारदा देवी ने रामकृष्ण मठ और मिशन के शुरुआती दौर में मार्गदर्शक की भूमिका निभाई और उस आंदोलन को नैतिक आधार प्रदान किया जिसे बाद में स्वामी विवेकानंद ने वैश्विक स्तर पर विस्तारित किया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Wife of Raja Rammohan Roy):</b> Raja Rammohan Roy's wife was Uma Devi. He is primarily associated with the Brahmo Samaj and the abolition of Sati, not the 19th-century Bhakti revival.<br>• <b>Option C (Mother of Vivekananda):</b> Swami Vivekananda's mother was Bhuvaneshwari Devi, a devout woman who played a significant role in shaping his early character.<br>• <b>Option D (Daughter of Keshab Chandra Sen):</b> Keshab Chandra Sen, a prominent Brahmo Samaj leader, is historically noted for the controversial marriage of his daughter, Suniti Devi, to the Maharaja of Cooch Behar, which led to a split in the Brahmo movement.",
-      "hi": "• <b>विकल्प A (राजा राममोहन राय की पत्नी):</b> राजा राममोहन राय की पत्नी उमा देवी थीं। वे मुख्य रूप से ब्रह्म समाज और सती प्रथा के उन्मूलन के लिए जाने जाते हैं, न कि 19वीं सदी के भक्ति पुनर्जागरण के लिए।<br>• <b>विकल्प C (विवेकानंद की मां):</b> स्वामी विवेकानंद की मां भुवनेश्वरी देवी थीं, जो एक अत्यंत धार्मिक महिला थीं और उन्होंने विवेकानंद के प्रारंभिक चरित्र निर्माण में महत्वपूर्ण भूमिका निभाई थी।<br>• <b>विकल्प D (केशवचंद्र सेन की पुत्री):</b> ब्रह्म समाज के प्रमुख नेता केशवचंद्र सेन अपनी पुत्री सुनीति देवी का कूचबिहार के महाराजा के साथ विवाह करने के लिए चर्चा में रहे, जिसके कारण ब्रह्म समाज में विभाजन हुआ था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Birth of Sarada Devi (1853) → Marriage to Ramakrishna (1859) → Ramakrishna's Passing (1886) → Sarada Devi's Leadership (1886–1920).<br>• <b>BPSC/Bihar Linkage:</b> The Ramakrishna Mission established several centers in Bihar (e.g., Patna, Ranchi) that continue to focus on education and rural development, reflecting the mission's core philosophy of 'Service to Man is Service to God'.<br><b>Confusion Killer:</b><br>• <b>Sarada Devi (Saradamani)</b> vs <b>Bhuvaneshwari Devi</b>: Sarada Devi was the spiritual consort of Ramakrishna Paramahansa, whereas Bhuvaneshwari Devi was the biological mother of Swami Vivekananda.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Brahmo' vs 'Ramakrishna' Association</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse the wives/daughters of Brahmo Samaj leaders (like Keshab Chandra Sen) with the figures of the Ramakrishna movement.<br><b>Reality:</b> Sarada Devi is exclusively linked to the Ramakrishna movement, while the Brahmo Samaj figures are distinct and historically separate in their social reform agendas.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> शारदा देवी का जन्म (1853) → रामकृष्ण से विवाह (1859) → रामकृष्ण का महाप्रयाण (1886) → शारदा देवी का नेतृत्व (1886–1920)।<br>• <b>BPSC/बिहार संबंध:</b> रामकृष्ण मिशन ने बिहार (जैसे पटना, रांची) में कई केंद्र स्थापित किए हैं जो शिक्षा और ग्रामीण विकास पर केंद्रित हैं, जो 'नर सेवा ही नारायण सेवा' के मूल दर्शन को दर्शाते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शारदा देवी (शारदामणि)</b> बनाम <b>भुवनेश्वरी देवी</b>: शारदा देवी रामकृष्ण परमहंस की आध्यात्मिक पत्नी थीं, जबकि भुवनेश्वरी देवी स्वामी विवेकानंद की जैविक मां थीं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'ब्रह्म' बनाम 'रामकृष्ण' जुड़ाव</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर ब्रह्म समाज के नेताओं (जैसे केशवचंद्र सेन) के परिवार के सदस्यों को रामकृष्ण आंदोलन की हस्तियों के साथ मिला देते हैं।<br><b>सत्य:</b> शारदा देवी विशेष रूप से रामकृष्ण आंदोलन से जुड़ी हैं, जबकि ब्रह्म समाज के नेता और उनके परिवार के सदस्य सामाजिक सुधार के अपने अलग एजेंडे के लिए जाने जाते हैं।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The 'Holy Mother' Title:</b> Ramakrishna Paramahansa addressed Sarada Devi as 'Mother' (Ma) throughout their lives, a practice that led her followers to revere her as the 'Holy Mother' (Sri Sri Ma), symbolizing the universal motherhood of the Divine.<br>• <b>The Jayrambati Connection:</b> Sarada Devi spent much of her later life in her native village of Jayrambati, which transformed into a major pilgrimage site. Despite her lack of formal education, she was known for her immense practical wisdom and ability to provide spiritual solace to thousands of devotees from all castes and backgrounds.",
-      "hi": "• <b>'पवित्र माँ' की उपाधि:</b> रामकृष्ण परमहंस ने जीवन भर शारदा देवी को 'माँ' कहकर संबोधित किया, जिसके कारण उनके अनुयायी उन्हें 'पवित्र माँ' (श्री श्री माँ) के रूप में पूजने लगे, जो ईश्वरीय मातृत्व का प्रतीक है।<br>• <b>जयरामबाटी का महत्व:</b> शारदा देवी ने अपने जीवन का अधिकांश उत्तरार्ध अपने पैतृक गाँव जयरामबाटी में बिताया, जो बाद में एक प्रमुख तीर्थ स्थल बन गया। औपचारिक शिक्षा के अभाव के बावजूद, वे अपनी व्यावहारिक बुद्धिमत्ता और सभी जातियों व पृष्ठभूमि के हजारों भक्तों को आध्यात्मिक सांत्वना देने की क्षमता के लिए जानी जाती थीं।"
-    },
-    "subSubject": "Modern"
-  },
-  {
     "id": "gc_history_p78_4_29",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10758,7 +11647,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p78_5_30",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -10814,7 +11703,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p78_6_31",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10870,7 +11759,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p78_7_32",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10926,7 +11815,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p79_1_33",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10980,7 +11869,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p79_2_34",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Socio-Religious Reform Movements",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -11034,7 +11923,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p79_3_1",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11090,7 +11979,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p79_4_2",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11144,7 +12033,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p79_5_3",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -11200,7 +12089,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p79_6_4",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11256,7 +12145,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p80_1_5",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11310,7 +12199,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p80_2_6",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11367,7 +12256,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p80_3_7",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -11421,7 +12310,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p80_4_1",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11475,7 +12364,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p80_5_2",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11529,7 +12418,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p80_6_3",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11583,7 +12472,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p80_7_4",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11637,7 +12526,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p80_8_5",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11693,7 +12582,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_1_6",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11747,7 +12636,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_2_7",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11801,7 +12690,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_3_8",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11855,7 +12744,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_4_9",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11911,7 +12800,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_5_10",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -11967,7 +12856,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_6_11",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12021,7 +12910,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_8_13",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12077,7 +12966,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_9_14",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12131,7 +13020,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p81_10_15",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12185,7 +13074,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p82_1_16",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12241,7 +13130,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p82_2_17",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12297,7 +13186,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p82_3_18",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12351,7 +13240,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p82_4_19",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12407,7 +13296,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p82_5_20",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Teacher",
@@ -12463,7 +13352,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p82_6_21",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12519,7 +13408,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p83_1_22",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Re-Exam (Pre)",
@@ -12575,7 +13464,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p83_2_23",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12629,7 +13518,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p83_3_24",
     "subject": "History",
-    "topic": "Home Rule Movement (1916)",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "TRE-3",
@@ -12685,7 +13574,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p83_4_25",
     "subject": "History",
-    "topic": "Constitutional Development",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -12741,7 +13630,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p83_5_26",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "Civil Disobedience & Round Table Conferences (1930-1939)",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -12797,7 +13686,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p83_6_27",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Civil Disobedience & Round Table Conferences (1930-1939)",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -12853,7 +13742,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p84_1_28",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Civil Disobedience & Round Table Conferences (1930-1939)",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -12909,7 +13798,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p84_2_29",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -12965,7 +13854,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p84_3_30",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Quit India, INA & Independence (1940-1947)",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -13019,7 +13908,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p84_4_31",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Quit India, INA & Independence (1940-1947)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -13075,7 +13964,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p84_5_32",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Quit India, INA & Independence (1940-1947)",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -13129,7 +14018,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p84_6_33",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Quit India, INA & Independence (1940-1947)",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -13183,7 +14072,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p84_7_34",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Civil Disobedience & Round Table Conferences (1930-1939)",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -13237,7 +14126,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p85_1_1",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13291,7 +14180,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p85_2_2",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13345,7 +14234,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p85_3_3",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13399,7 +14288,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p85_4_4",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13453,7 +14342,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p85_5_5",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13507,7 +14396,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p85_6_6",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13561,7 +14450,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p86_1_7",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13615,7 +14504,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p86_2_8",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13672,7 +14561,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p86_3_9",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13728,7 +14617,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p86_4_10",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13782,7 +14671,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p86_5_11",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13836,7 +14725,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p86_6_12",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13890,7 +14779,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p86_7_13",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13944,7 +14833,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p86_8_14",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13998,7 +14887,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p87_1_1",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -14055,7 +14944,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p87_2_2",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -14111,7 +15000,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p87_3_3",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14165,7 +15054,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p87_4_4",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -14219,7 +15108,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p87_5_5",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14273,7 +15162,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p87_6_6",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -14329,7 +15218,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p87_7_7",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14383,7 +15272,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p88_1_8",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14437,7 +15326,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p88_2_9",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14493,7 +15382,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p88_3_10",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14547,7 +15436,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p88_4_11",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14601,7 +15490,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p88_5_12",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14658,7 +15547,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p88_6_13",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14712,7 +15601,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p88_7_14",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "School Teacher/Headmaster",
@@ -14768,7 +15657,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p89_1_15",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14822,7 +15711,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p89_2_16",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14878,7 +15767,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p89_3_17",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14934,7 +15823,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p89_4_18",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "TRE-3",
@@ -14990,7 +15879,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p89_5_19",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15044,7 +15933,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p89_6_20",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15100,7 +15989,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p89_7_21",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15156,7 +16045,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p89_8_22",
     "subject": "History",
-    "topic": "Extremist Phase & Nationalist Quotes",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15210,7 +16099,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p90_1_1",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -15266,7 +16155,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p90_2_2",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15322,7 +16211,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p90_3_3",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (11th-12th)",
@@ -15378,7 +16267,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p90_4_4",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -15434,7 +16323,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p90_5_5",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -15490,7 +16379,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p90_6_6",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "56th to 59th Pre",
@@ -15544,7 +16433,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p91_1_7",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15600,7 +16489,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p91_2_8",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15656,7 +16545,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p91_3_9",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15712,7 +16601,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p91_4_10",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -15768,7 +16657,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p91_6_12",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15824,7 +16713,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p91_7_13",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15880,7 +16769,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p91_8_14",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Revolutionary Movements (India & Abroad)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15936,7 +16825,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p92_1_1",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -15992,7 +16881,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p92_2_2",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -16048,7 +16937,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p92_3_3",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -16104,7 +16993,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p93_1_4",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16160,7 +17049,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p93_2_5",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16216,7 +17105,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p93_3_6",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16272,7 +17161,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p93_4_7",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC TRE",
       "stage": "School Teacher",
@@ -16328,7 +17217,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p93_5_8",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16384,7 +17273,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p93_6_9",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -16440,7 +17329,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p93_7_10",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -16496,7 +17385,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p93_8_11",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16552,7 +17441,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p94_1_12",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16606,7 +17495,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p94_2_13",
     "subject": "History",
-    "topic": "Governor-Generals & Viceroys",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -16662,7 +17551,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p94_3_1",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16716,7 +17605,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p94_4_2",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16772,7 +17661,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p94_5_3",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16829,7 +17718,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p94_6_1",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16883,7 +17772,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p94_7_2",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam Pre",
@@ -16939,7 +17828,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p95_1_3",
     "subject": "History",
-    "topic": "Indian National Congress",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -16995,7 +17884,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p95_2_4",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17049,7 +17938,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p95_3_1",
     "subject": "History",
-    "topic": "Constitutional Development",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17105,7 +17994,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p95_4_1",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -17159,7 +18048,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p95_5_2",
     "subject": "History",
-    "topic": "British Commissions & Lord Curzon",
+    "topic": "Governor-Generals, Viceroys & Constitutional Acts",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17213,7 +18102,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p95_6_1",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Bihar in Freedom Struggle & State Formation",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -17269,7 +18158,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p96_1_2",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Bihar in Freedom Struggle & State Formation",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher/Headmaster",
@@ -17325,7 +18214,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p96_2_3",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher",
@@ -17381,7 +18270,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p96_3_4",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "Assistant",
@@ -17435,7 +18324,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p96_4_1",
     "subject": "History",
-    "topic": "Home Rule Movement (1916)",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17489,7 +18378,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p96_5_2",
     "subject": "History",
-    "topic": "Home Rule Movement (1916)",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17543,7 +18432,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p96_6_3",
     "subject": "History",
-    "topic": "Home Rule Movement (1916)",
+    "topic": "INC Formation, Moderates & Extremists (1885-1915)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17597,7 +18486,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p97_1_1",
     "subject": "History",
-    "topic": "Gandhian Era",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -17653,7 +18542,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p97_2_2",
     "subject": "History",
-    "topic": "Indian National Congress Sessions",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher",
@@ -17709,7 +18598,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p97_3_3",
     "subject": "History",
-    "topic": "Gandhian Era",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -17763,7 +18652,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p97_4_4",
     "subject": "History",
-    "topic": "Gandhian Era",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -17819,7 +18708,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p97_5_5",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -17875,7 +18764,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_1_6",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17931,7 +18820,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_2_7",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17987,7 +18876,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_3_8",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18043,7 +18932,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_4_9",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18099,7 +18988,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_5_10",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "Teacher (9th-10th)",
@@ -18155,7 +19044,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_6_11",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "School Teacher",
@@ -18211,7 +19100,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_7_12",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "School teacher/Headmaster",
@@ -18267,7 +19156,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_8_13",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "CDPO (Pre)",
@@ -18323,7 +19212,7 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "gc_history_p98_9_14",
     "subject": "History",
-    "topic": "Champaran Satyagraha",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18373,882 +19262,6 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
     "didYouKnow": {
       "en": "• <b>The Reluctant Follower Turned Historian:</b> Raj Kumar Shukla was initially illiterate regarding political maneuvers and was dismissed by several leaders until he persistently shadowed Gandhi across North India, prompting Gandhi to famously remark, 'Shukla ji, you have to stay with me, and you must show me Bihar.'<br>• <b>The Hidden Secret Report:</b> Following public outrage in Champaran, the British government was forced to form the <b>Champaran Agrarian Committee</b> with Gandhiji as a member, whose exhaustive findings permanently exposed the illegal exactions of planters and ended the century-old indigo monopoly.",
       "hi": "• <b>जिद्दी अनुयायी और ऐतिहासिक आमंत्रण:</b> राजकुमार शुक्ल शुरुआत में राजनीतिक चाल-चलन से अनजान एक साधारण किसान थे और कई नेताओं ने उन्हें टाल दिया था, किंतु उत्तर भारत में लगातार गांधी का पीछा करने पर मजबूर होकर गांधी ने कहा था, 'शुक्ल जी, आपको मेरे साथ रहना होगा और मुझे बिहार दिखाना होगा।'<br>• <b>गुप्त और निर्णायक जाँच रिपोर्ट:</b> चंपारण में बढ़ते जन-आक्रोश के बाद ब्रिटिश सरकार को गांधीजी को सदस्य बनाते हुए <b>चंपारण कृषि समिति</b> का गठन करना पड़ा, जिसके निष्कर्षों ने बागान मालिकों की अवैध वसूलियों को उजागर किया और सदी पुरानी नील मोनोपॉली का अंत कर दिया।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_1_15",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "65th BPSC",
-      "stage": "Pre",
-      "date": "2019",
-      "shift": ""
-    },
-    "exams": [
-      "65th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2019",
-    "shift": "",
-    "q": {
-      "en": "In which place of Bihar did Gandhiji make his first satyagraha?",
-      "hi": "बिहार के कौन-से स्थान में गांधीजी ने अपना प्रथम सत्याग्रह किया था?"
-    },
-    "options": {
-      "en": [
-        "Champaran",
-        "Chhapra",
-        "Bettiah",
-        "Patna"
-      ],
-      "hi": [
-        "चंपारण",
-        "छपरा",
-        "बेतिया",
-        "पटना"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background and Grievance:</b> European indigo planters in the Champaran district of Bihar forced Indian tenant farmers to cultivate indigo on 3/20th of their total landholdings under the oppressive <i>Tinkathia</i> system, while also imposing exorbitant rents and illegal cesses.<br>• <b>Main Event (1917):</b> Responding to persistent appeals by local leader Rajkumar Shukla, Mahatma Gandhi arrived in Champaran in <b>April 1917</b> to investigate cultivator grievances, defying local administrative orders to leave and successfully launching his maiden civil disobedience movement in India.<br>• <b>Historical Outcome and Turning Point:</b> The massive peasant mobilization compelled the British government to appoint the Champaran Agrarian Committee, which recommended abolishing the <i>Tinkathia</i> system, refunding illegally extracted money to peasants, and establishing Gandhiji as a pan-Indian mass leader.",
-      "hi": "• <b>पृष्ठभूमि और शोषण:</b> बिहार के चंपारण जिले में यूरोपीय नील बागान मालिकों ने किसानों को अपनी कुल भूमि के 3/20वें हिस्से पर जबरन नील की खेती करने के लिए बाध्य किया, जिसे <b>तीनकठिया प्रथा</b> कहा जाता था। इसके साथ ही किसानों पर भारी लगान और अवैध कर भी थोपे गए थे।<br>• <b>मुख्य घटना (1917):</b> स्थानीय नेता राजकुमार शुक्ल के लगातार आग्रह पर महात्मा गांधी <b>अप्रैल 1917</b> में चंपारण पहुँचे और किसानों की समस्याओं की जाँच की। प्रशासन के देश छोड़ने के आदेश की अवहेलना करते हुए उन्होंने भारत में अपने पहले सत्याग्रह की सफल शुरुआत की।<br>• <b>ऐतिहासिक परिणाम और मोड़:</b> किसानों के इस व्यापक जन-आंदोलन ने ब्रिटिश सरकार को झुकने पर मजबूर किया। सरकार ने 'चंपारण कृषि समिति' का गठन किया, जिसके तहत तीनकठिया प्रथा समाप्त कर दी गई, किसानों से वसूले गए अवैध धन का एक हिस्सा वापस किया गया और गांधीजी एक अखिल भारतीय जननेता के रूप में स्थापित हुए।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Chhapra):</b> Chhapra (Saran district) is a prominent urban centre in Bihar, but it was not the site of Mahatma Gandhi's first satyagraha. <b>PYQ Context:</b> Chhapra witnessed notable nationalist activities during the Non-Cooperation and Salt Satyagraha movements later on.<br>• <b>Option C (Bettiah):</b> Bettiah served as an important transit base and temporary residence for Gandhiji and his legal team (including Brajkishore Prasad and Rajendra Prasad) during the inquiry, but the actual peasant movement and satyagraha epicentre was Champaran district at large.<br>• <b>Option D (Patna):</b> Patna was Gandhiji's arrival point in Bihar from Calcutta before proceeding to Champaran, and it hosted key nationalist leaders, but no satyagraha movement was launched here in 1917.",
-      "hi": "• <b>विकल्प B (छपरा):</b> छपरा (सारण जिला) बिहार का एक प्रमुख शहरी केंद्र है, लेकिन यह महात्मा गांधी के पहले सत्याग्रह का स्थल नहीं था। <b>परीक्षा संदर्भ:</b> छपरा में बाद के वर्षों में असहयोग और सविनय अवज्ञा आंदोलनों के दौरान सक्रिय राष्ट्रवादी गतिविधियाँ देखी गईं।<br>• <b>विकल्प C (बेतिया):</b> बेतिया जाँच के दौरान गांधीजी और उनके वकीलों के दल (जिनमें ब्रजकिशोर प्रसाद और राजेंद्र प्रसाद शामिल थे) के लिए एक महत्वपूर्ण अस्थायी आश्रय स्थल था, लेकिन मुख्य सत्याग्रह और किसान आंदोलन का केंद्र संपूर्ण चंपारण जिला था।<br>• <b>विकल्प D (पटना):</b> कलकत्ता से आने के बाद पटना बिहार में गांधीजी का पहला पड़ाव था जहाँ वे चंपारण जाने से पहले रुके थे और कई राष्ट्रीय नेताओं से मिले, किंतु 1917 में यहाँ कोई सत्याग्रह आंदोलन शुरू नहीं हुआ था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Lucknow Session of INC (1916) [Rajkumar Shukla meets Gandhi] → Champaran Satyagraha (1917) [First civil disobedience] → Ahmedabad Mill Strike & Kheda Satyagraha (1918) [First hunger strike and first non-cooperation].<br>• <b>Key Supporters & Associates:</b> Prominent regional figures who joined Gandhiji in Champaran included Rajendra Prasad, Brajkishore Prasad, Anugrah Narayan Sinha, J.B. Kripalani, and Mahadev Desai.<br>• <b>Etymology of Mahatma:</b> It was during or shortly after the Champaran campaign that Nobel laureate Rabindranath Tagore respectfully bestowed the title <i>Mahatma</i> upon Gandhiji.<br><b>Confusion Killer:</b><br>• <b>Champaran Satyagraha (1917)</b> was Gandhiji's first <i>Satyagraha</i> in India (peasant issue), whereas the <b>Ahmedabad Mill Strike (March 1918)</b> was his first <i>Hunger Strike</i> (industrial workers' wage dispute), and the <b>Kheda Satyagraha (June 1918)</b> was his first full-fledged <i>Non-Cooperation</i> movement (tax remission for crop failure).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Regional Satyagraha</b> [65th BPSC / CDS]<br><b>Myth:</b> Students often confuse Champaran Satyagraha with the Rowlatt Satyagraha or Non-Cooperation Movement, assuming Champaran was a nationwide political campaign.<br><b>Reality:</b> Champaran was strictly a localized regional peasant grievance redressal campaign in Bihar, whereas the <b>Rowlatt Satyagraha (1919)</b> was Gandhiji's first nationwide mass political strike.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> कांग्रेस का लखनऊ अधिवेशन (1916) [राजकुमार शुक्ल की गांधी से भेंट] → चंपारण सत्याग्रह (1917) [पहला सविनय अवज्ञा] → अहमदाबाद मिल हड़ताल और खेड़ा सत्याग्रह (1918) [पहली भूख हड़ताल और पहला असहयोग आंदोलन]।<br>• <b>प्रमुख सहयोगी नेता:</b> चंपारण आंदोलन में गांधीजी का साथ देने वाले प्रमुख क्षेत्रीय दिग्गजों में डॉ. राजेंद्र प्रसाद, ब्रजकिशोर प्रसाद, अनुग्रह नारायण सिन्हा, जे.बी. कृपलानी और महादेव देसाई शामिल थे।<br>• <b>महात्मा की उपाधि:</b> चंपारण सत्याग्रह के दौरान या उसके तुरंत बाद नोबेल पुरस्कार विजेता रवींद्रनाथ टैगोर ने गांधीजी को आदरपूर्वक <i>महात्मा</i> की उपाधि से सम्मानित किया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण सत्याग्रह (1917)</b> भारत में गांधीजी का पहला <i>सत्याग्रह</i> (किसान समस्या) था, जबकि <b>अहमदाबाद मिल हड़ताल (मार्च 1918)</b> उनकी पहली <i>भूख हड़ताल</i> (औद्योगिक श्रमिकों के वेतन विवाद पर) थी और <b>खेड़ा सत्याग्रह (जून 1918)</b> उनका पहला पूर्ण <i>असहयोग</i> आंदोलन (फसल खराब होने पर मालगुजारी माफी के लिए) था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला अखिल भारतीय आंदोलन बनाम पहला क्षेत्रीय सत्याग्रह</b> [65वीं BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर चंपारण सत्याग्रह को रौलट सत्याग्रह या असहयोग आंदोलन समझ लेते हैं और यह मान बैठते हैं कि चंपारण एक राष्ट्रव्यापी राजनीतिक अभियान था।<br><b>सत्य:</b> चंपारण विशुद्ध रूप से बिहार में किसानों की स्थानीय समस्याओं के समाधान के लिए किया गया एक क्षेत्रीय सत्याग्रह था, जबकि <b>रौलट सत्याग्रह (1919)</b> गांधीजी का पहला राष्ट्रव्यापी जन-राजनीतिक आंदोलन था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Wooden Train Journey & Spying Plan (1917):</b> When Gandhiji arrived by train in Muzaffarpur en route to Champaran, J.B. Kripalani (then a professor at G.B.B. College) received him at midnight with a large student contingent despite heavy rain, highlighting the intense local youth backing.<br>• <b>The Secret Police Dossier:</b> British intelligence officers meticulously tracked Gandhiji's daily meals, visitors, and conversations in Champaran, noting with astonishment that thousands of peasants knelt merely to touch the dust of his feet.",
-      "hi": "• <b>लकड़ी की ट्रेन यात्रा और गुप्त योजना (1917):</b> जब गांधीजी चंपारण जाने के क्रम में मुजफ्फरपुर पहुँचे, तो भारी बारिश के बावजूद जे.बी. कृपलानी (जो उस समय जी.बी.बी. कॉलेज में प्रोफेसर थे) आधी रात को छात्रों के एक बड़े दल के साथ उनका स्वागत करने पहुँचे थे, जो स्थानीय युवाओं के भारी समर्थन को दर्शाता है।<br>• <b>गुप्त पुलिस रिपोर्ट:</b> ब्रिटिश खुफिया अधिकारियों ने चंपारण में गांधीजी के दैनिक भोजन, आगंतुकों और मुलाकातों का बेहद बारीकी से रिकॉर्ड रखा था। उन्होंने आश्चर्य के साथ दर्ज किया था कि हजारों किसान केवल उनके पैरों की धूल छूने के लिए लंबी कतारों में खड़े रहते थे।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_2_16",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "48th to 52nd BPSC",
-      "stage": "Pre",
-      "date": "2008",
-      "shift": ""
-    },
-    "exams": [
-      "48th to 52nd BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2008",
-    "shift": "",
-    "q": {
-      "en": "Who was the national leader of the Champaran Indigo Movement?",
-      "hi": "चंपारण नील आंदोलन के राष्ट्रीय नेता कौन थे?"
-    },
-    "options": {
-      "en": [
-        "Mahatma Gandhi",
-        "Birsa Munda",
-        "Baba Ramchandra",
-        "Ram Singh"
-      ],
-      "hi": [
-        "महात्मा गांधी",
-        "बिरसा मुंडा",
-        "बाबा रामचंद्र",
-        "राम सिंह"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background and Cause:</b> European indigo planters in Champaran (Bihar) forced Indian tenant farmers into the oppressive <i>Tinkathia</i> system, legally obligating them to cultivate indigo on 3/20th of their land holdings and sell it at artificially low fixed prices.<br>• <b>Main Event (1917, Champaran):</b> Responding to persistent appeals by local leader Rajkumar Shukla at the 1916 Lucknow Congress session, Mahatma Gandhi arrived in Champaran in April 1917 alongside prominent nationalists like Rajendra Prasad, J.B. Kripalani, and Mahadev Desai to investigate agrarian grievances.<br>• <b>Historical Outcome and Turning Point:</b> Facing intense non-violent pressure and public inquiry, the British government capitulated, abolished the <i>Tinkathia</i> system, and partially refunded exploited farmers. This successful mobilization marked Mahatma Gandhi's first active civil disobedience campaign and established satyagraha as a primary mass political instrument in modern Indian history.",
-      "hi": "• <b>पृष्ठभूमि और कारण:</b> चंपारण (बिहार) के यूरोपीय नील बागान मालिकों ने किसानों पर दमनकारी 'तीनकटिया' प्रणाली लाद दी थी, जिसके तहत किसानों को अपनी कुल जमीन के 3/20वें हिस्से पर अनिवार्य रूप से नील की खेती करनी होती थी और उसे तयशुदा कम दामों पर बेचना पड़ता था。<br>• <b>मुख्य घटना (1917, चंपारण):</b> वर्ष 1916 के लखनऊ कांग्रेस अधिवेशन में स्थानीय नेता राजकुमार शुक्ल के बार-बार आग्रह पर महात्मा गांधी अप्रैल 1917 में राजेंद्र प्रसाद, जे.बी. कृपलानी और महादेव देशै जैसे प्रमुख राष्ट्रीय नेताओं के साथ चंपारण पहुँचे और किसानों की दुर्दशा की जाँच शुरू की。<br>• <b>ऐतिहासिक परिणाम और टर्निंग पॉइंट:</b> तीव्र अहिंसक दबाव और आधिकारिक जाँच के आगे झुकते हुए ब्रिटिश सरकार ने 'तीनकटिया' प्रणाली को समाप्त कर दिया और किसानों को अवैध वसूली का मुआवजा लौटाया। यह सफल आंदोलन भारत में महात्मा गांधी का पहला सविनय अवज्ञा अभियान बना जिसने राष्ट्रीय स्वतंत्रता संग्राम को एक नई दिशा दी।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Birsa Munda):</b> Birsa Munda was a legendary tribal leader and freedom fighter who led the <i>Ulgulan</i> (Munda Rebellion) against British land policies and <i>dikus</i> (outsiders) in the Chotanagpur region during the late 1890s (specifically 1899–1900), long before the Champaran Satyagraha.<br>• <b>Option C (Baba Ramchandra):</b> Baba Ramchandra was a prominent trade unionist and ascetic leader who organized the 1920–1921 peasant uprising of tenant farmers against oppressive landlords and talukdars in the Awadh region of Uttar Pradesh, completely separate from the Champaran indigo struggle.<br>• <b>Option D (Ram Singh):</b> Ram Singh (often associated with Satguru Ram Singh) was the leader of the socio-religious <i>Kuka (Namdhari) Movement</i> in Punjab during the mid-19th century, which advocated religious purification, anti-British boycotts, and social reform decades prior to Gandhi's arrival in Bihar.",
-      "hi": "• <b>विकल्प B (बिरसा मुंडा):</b> बिरसा मुंडा एक महान जनजातीय नायक थे जिन्होंने 19वीं सदी के अंत (1899-1900) में छोटानागपुर क्षेत्र में ब्रिटिश भूमि नीतियों और दिकुओं के खिलाफ 'उलगुलान' (मुंडा विद्रोह) का नेतृत्व किया था, जिनका चंपारण आंदोलन से कोई संबंध नहीं है।<br>• <b>विकल्प C (बाबा रामचंद्र):</b> बाबा रामचंद्र एक प्रसिद्ध ट्रेड यूनियन नेता और साधु थे जिन्होंने वर्ष 1920-1921 में उत्तर प्रदेश के अवध क्षेत्र में किसानों और तालुकदारों के अत्याचार के खिलाफ किसान विद्रोह का नेतृत्व किया था।<br>• <b>विकल्प D (राम सिंह):</b> राम सिंह (सद्गुरु राम सिंह) 19वीं सदी के मध्य में पंजाब में धार्मिक शुद्धि और ब्रिटिश विरोधी बहिष्कार के लिए प्रसिद्ध 'कूका (नामधारी) आंदोलन' के प्रमुख नेता थे।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Champaran Satyagraha (1917) → Kheda Satyagraha (1918) → Ahmedabad Mill Strike (1918) → Rowlatt Satyagraha (1919).<br>• <b>Bihar Specific Linkage:</b> Champaran was Gandhi's maiden experimental laboratory for satyagraha in India, where prominent freedom fighters like Brajkishore Prasad, Anugrah Narayan Sinha, and Rajendra Prasad emerged as core national lieutenants.<br>• <b>Inquiry Committee:</b> Following widespread protests, the Government appointed the Champaran Agrarian Committee with Gandhi as one of its official members, leading to the enactment of the Champaran Agrarian Act (1918).<br><b>Confusion Killer:</b><br>• <b>Champaran Satyagraha (1917)</b> was led by Mahatma Gandhi for indigo tenant farmers in Bihar vs <b>Awadh Kisan Sabha (1920)</b> was organized by Baba Ramchandra for tenant rights in Uttar Pradesh vs <b>Munda Ulgulan (1899–1900)</b> was led by Birsa Munda against tribal land alienation in Chotanagpur.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Satyagraha</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse the Champaran Satyagraha with the Rowlatt Satyagraha or Non-Cooperation Movement, calling Champaran India's first nationwide mass political struggle.<br><b>Reality:</b> Champaran was Gandhi's <i>first regional satyagraha</i> in India, whereas the Rowlatt Satyagraha (1919) was his <i>first mass-scale all-India political movement</i>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> चंपारण सत्याग्रह (1917) → खेड़ा सत्याग्रह (1918) → अहमदाबाद मिल हड़ताल (1918) → रॉलेट सत्याग्रह (1919)।<br>• <b>बिहार विशिष्ट तथ्य:</b> चंपारण भारत में गांधीजी का पहला सत्याग्रह प्रयोग था, जहाँ ब्रजकिशोर प्रसाद, अनुग्रह नारायण सिंह और राजेंद्र प्रसाद जैसे दिग्गज नेता उनके मुख्य सहयोगी के रूप में उभरे।<br>• <b>कृषि समिति:</b> व्यापक जनआंदोलन के दबाव में सरकार ने चंपारण कृषि समिति का गठन किया जिसमें गांधीजी स्वयं एक सदस्य थे, जिसके परिणाम <i>चंपारण एग्रेरियन एक्ट (1918)</i> पारित हुआ।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण सत्याग्रह (1917)</b> बिहार में नील किसानों के लिए महात्मा गांधी द्वारा चलाया गया था बनाम <b>अवध किसान आंदोलन (1920)</b> उत्तर प्रदेश में बाबा रामचंद्र द्वारा संगठित किया गया था बनाम <b>मुंडा उलगुलान (1899-1900)</b> छोटानागपुर में बिरसा मुंडा के नेतृत्व में आदिवासियों का जल-जंगल-जमीन आंदोलन था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला क्षेत्रीय सत्याग्रह बनाम पहला अखिल भारतीय आंदोलन</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र चंपारण सत्याग्रह को गांधीजी का पहला अखिल भारतीय राष्ट्रीय राजनीतिक आंदोलन मान लेते हैं।<br><b>सत्य:</b> चंपारण गांधीजी का भारत में <i>पहला स्थानीय/क्षेत्रीय सत्याग्रह</i> था, जबकि <i>रॉलेट सत्याग्रह (1919)</i> उनका पहला अखिल भारतीय जन आंदोलन था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Railway Platform Encounter (1916):</b> When an unyielding Rajkumar Shukla approached Gandhi at the Lucknow Congress session to visit Champaran, Gandhi initially declined due to prior commitments. Shukla shadowed Gandhi across multiple cities—from Cawnpore to Calcutta—until an impressed Gandhi finally agreed by saying, 'Fix a date, and come to Calcutta and take me.'<br>• <b>The Honorary Title of Mahatma:</b> It was during the thick of the Champaran peasant struggle in 1917 that Nobel laureate Rabindranath Tagore reportedly bestowed the title 'Mahatma' upon Mohandas Karamchand Gandhi in recognition of his selfless moral leadership and mass connect.",
-      "hi": "• <b>रेलवे प्लेटफॉर्म की वह ऐतिहासिक जिद (1916):</b> जब लखनऊ कांग्रेस अधिवेशन में राजकुमार शुक्ल ने चंपारण आने का आग्रह किया, तो गांधीजी ने व्यस्तता के कारण मना कर दिया। शुक्ल जी कानपुर से कलकत्ता तक गांधीजी के पीछे-पीछे घूमते रहे, जिससे प्रभावित होकर गांधीजी ने कहा था, 'एक तारीख तय करो और मुझे कलकत्ता से ले चलो।'<br>• <b>'महात्मा' उपाधि का प्रसंग:</b> चंपारण के इस सफल किसान संघर्ष के दौरान ही वर्ष 1917 में नोबेल पुरस्कार विजेता रवींद्रनाथ टैगोर ने मोहनदास करमचंद गांधी को उनके जन-कल्याणकारी नेतृत्व और नैतिक साहस के सम्मान में 'महात्मा' की उपाधि से विभूषित किया था।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_3_17",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "66th BPSC",
-      "stage": "Re-Exam (Pre)",
-      "date": "2020",
-      "shift": ""
-    },
-    "exams": [
-      "66th BPSC"
-    ],
-    "stage": "Re-Exam (Pre)",
-    "difficulty": "Easy",
-    "year": "2020",
-    "shift": "",
-    "q": {
-      "en": "The Champaran movement was mainly against which of the following?",
-      "hi": "चंपारण आंदोलन मुख्यत: किसके विरोध में था?"
-    },
-    "options": {
-      "en": [
-        "Land revenue",
-        "Cash crop",
-        "Agricultural policy of British Government",
-        "Land grant",
-        "None of the above / More than one of the above"
-      ],
-      "hi": [
-        "भू-राजस्व",
-        "नकदी फसल",
-        "ब्रिटिश सरकार की कृषि नीति",
-        "भू-अनुदान",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Background & Grievance:</b> European indigo planters in Champaran, Bihar, forced Indian tenant farmers into oppressive agrarian contracts known as the <b>Tinkathia system</b>.<br>• <b>Main Event & Core Mechanism:</b> Under this exploitative system, peasants were legally bound to cultivate <b>indigo (a commercial cash crop)</b> on 3/20th (15 Katha per bigha) of their best landholdings, surrendered at abysmally low, fixed prices.<br>• <b>Turning Point & Outcome:</b> Mahatma Gandhi arrived in Champaran in April 1917 upon Rajkumar Shukla's invitation, launching India's first civil disobedience movement that forced the abolition of the Tinkathia system and partial refund of illegal exactions.",
-      "hi": "• <b>पृष्ठभूमि व समस्या:</b> बिहार के चंपारण में यूरोपीय नील बागान मालिकों ने भारतीय किसानों पर दमनकारी कृषि अनुबंध थोपे थे, जिन्हें <b>तीनकटिया प्रणाली</b> कहा जाता था।<br>• <b>मुख्य घटना व व्यवस्था:</b> इस शोषणकारी प्रणाली के तहत किसानों को अपनी सबसे उपजाऊ ज़मीन के 3/20 वें हिस्से (प्रति बीघा 15 कट्ठा) पर अनिवार्य रूप से <b>नील (एक नकदी फसल)</b> की खेती करनी पड़ती थी और बहुत कम निश्चित मूल्यों पर इसे बेचना पड़ता था।<br>• <b>ऐतिहासिक परिणाम:</b> राजकुमार शुक्ल के निमंत्रण पर महात्मा गांधी अप्रैल 1917 में चंपारण पहुँचे और भारत के पहले सविनय अवज्ञा आंदोलन की शुरुआत की, जिसके परिणामस्वरूप तीनकटिया प्रथा समाप्त हुई और अवैध वसूली का एक हिस्सा किसानों को वापस मिला।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Land revenue):</b> While British land revenue settlements like the Permanent Settlement caused severe distress in Bihar, the immediate trigger and central grievance of the Champaran movement was forced indigo cultivation rather than general land tax rates.<br>• <b>Option C (Agricultural policy of British Government):</b> Although British economic and export policies created an enabling environment for planter exploitation, the specific direct battle was waged against the coercive indigo plantation contracts, not total government agricultural policy.<br>• <b>Option D (Land grant):</b> Land grants refer to tax-free or revenue-grant assignments given to religious institutions or officials historically, which is completely unrelated to the tenant-planter disputes in colonial Champaran.<br>• <b>Option E (None of the above / More than one of the above):</b> Since Option B correctly identifies the primary opposition target (forced cash crop indigo cultivation), this composite option does not apply.",
-      "hi": "• <b>विकल्प A (भू-राजस्व):</b> हालांकि ब्रिटिश भू-राजस्व व्यवस्थाओं जैसे स्थायी बंदोबस्त ने बिहार में भारी संकट पैदा किया था, लेकिन चंपारण आंदोलन का तात्कालिक और मुख्य कारण सामान्य भू-कर दरें न होकर जबरन नील की खेती था।<br>• <b>विकल्प C (ब्रिटिश सरकार की कृषि नीति):</b> हालांकि ब्रिटिश नीतियों ने बागान मालिकों को संरक्षण दिया था, लेकिन यह आंदोलन समग्र कृषि नीति के खिलाफ नहीं बल्कि विशेष रूप से नील के अनिवार्य अनुबंधों के विरुद्ध था।<br>• <b>विकल्प D (भू-अनुदान):</b> भू-अनुदान का संबंध ऐतिहासिक रूप से धार्मिक संस्थाओं या अधिकारियों को दी जाने वाली कर-मुक्त भूमि से है, जिसका औपनिवेशिक चंपारण के किसान-बागान मालिक विवाद से कोई लेना-देना नहीं है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> चूंकि विकल्प B मुख्य विरोध के बिंदु (नकदी फसल नील) को सटीक रूप से इंगित करता है, इसलिए यह विकल्प मान्य नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Lucknow Session (1916) → Rajkumar Shukla meets Gandhi → Champaran Arrival (April 1917) → Champaran Agrarian Act (1918).<br>• <b>The Tinkathia Rule:</b> Peasants had to dedicate 3/20th of their land to indigo; when synthetic German dyes arrived in the late 19th century, planters tried extracting heavy compensation (Tawan) from desperate peasants.<br>• <b>Key Leadership Associates:</b> Gandhi was assisted by prominent nationalist lawyers including Rajendra Prasad, J.B. Kripalani, Brajkishore Prasad, and Mahadev Desai.<br><b>Confusion Killer:</b><br>• <b>Champaran Satyagraha (1917)</b> focused against <i>forced cash crop indigo cultivation</i> vs <b>Kheda Satyagraha (1918)</b> fought against <i>land revenue collection failure due to crop crop-failure/drought</i> vs <b>Bardoli Satyagraha (1928)</b> organized against <i>arbitrary 30 percent land revenue hike</i>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Satyagraha</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse Champaran with the Rowlatt Satyagraha, assuming Champaran was India's first all-India mass strike.<br><b>Reality:</b> Champaran was Gandhi's <i>first local satyagraha</i> in India, whereas the Rowlatt Satyagraha (1919) was his first mass <i>all-India</i> political movement.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> लखनऊ अधिवेशन (1916) → राजकुमार शुक्ल की गांधी से भेंट → चंपारण आगमन (अप्रैल 1917) → चंपारण कृषि अधिनियम (1918)।<br>• <b>तीनकटिया नियम:</b> किसानों को अपनी ज़मीन के 3/20 हिस्से पर नील उगाना अनिवार्य था; 19वीं सदी के अंत में जर्मन सिंथेटिक रंगों के आने पर बागान मालिकों ने किसानों से भारी मुआवज़ा (तवान) वसूलना चाहा।<br>• <b>प्रमुख सहयोगी:</b> गांधीजी के साथ राजेंद्र प्रसाद, जे.बी. कृपलानी, ब्रजकिशोर प्रसाद और महादेव देसाई जैसे प्रतिष्ठित वकील नेता जुड़े थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण सत्याग्रह (1917)</b> का विरोध <i>जबरन नकदी फसल नील की खेती</i> के खिलाफ था बनाम <b>खेड़ा सत्याग्रह (1918)</b> की लड़ाई <i>अकाल के बावजूद भू-राजस्व वसूली</i> के खिलाफ थी बनाम <b>बारडोली सत्याग्रह (1928)</b> <i>मनमाने ढंग से 30 प्रतिशत भू-राजस्व वृद्धि</i> के विरुद्ध था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला अखिल भारतीय आंदोलन बनाम पहला सत्याग्रह</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र चंपारण को रौलट सत्याग्रह से जोड़कर इसे भारत का पहला अखिल भारतीय जन-आंदोलन मान लेते हैं।<br><b>सत्य:</b> चंपारण भारत में गांधीजी का <i>पहला स्थानीय सत्याग्रह</i> था, जबकि रौलट सत्याग्रह (1919) उनका पहला अखिल भारतीय राजनीतिक आंदोलन था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Wooden-Shoe Wooden-Cart Travel:</b> To investigate planter oppression secretly, Gandhi traveled across interior Champaran villages on an elephant, in bullock carts, and sometimes on foot, dodging initial colonial surveillance.<br>• <b>The Iconic Meeting at Lucknow:</b> Poor cultivator Rajkumar Shukla continuously chased Gandhi across the 1916 Indian National Congress session in Lucknow until Gandhi finally agreed with the famous line: 'Shukla has set my date, you must come to Bihar and see for yourself.'",
-      "hi": "• <b>लकड़ी की बैलगाड़ी और हाथी की सवारी:</b> बागान मालिकों के अत्याचार की जाँच करने के लिए गांधीजी ने चंपारण के अंदरूनी गाँवों की यात्रा हाथी, बैलगाड़ी और कभी-कभी पैदल चलकर की थी, ताकि औपनिवेशिक नज़र से बचा जा सके。<br>• <b>लखनऊ में ऐतिहासिक भेंट:</b> गरीब किसान राजकुमार शुक्ल ने 1916 के लखनऊ कॉन्ग्रेस अधिवेशन में गांधीजी का लगातार पीछा किया था, जिसके बाद गांधीजी ने प्रसिद्ध रूप से कहा था: 'शुक्ला ने मेरी तारीख तय कर दी है, आपको बिहार आकर खुद देखना होगा।'"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_4_18",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "39th BPSC",
-      "stage": "Pre",
-      "date": "1994",
-      "shift": ""
-    },
-    "exams": [
-      "39th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1994",
-    "shift": "",
-    "q": {
-      "en": "Gandhiji's Champaran Satyagraha was related to:",
-      "hi": "गांधीजी का चंपारण सत्याग्रह किससे जुड़ा था?"
-    },
-    "options": {
-      "en": [
-        "Ijaredari",
-        "Tinkathia",
-        "Jenmis",
-        "None of the above"
-      ],
-      "hi": [
-        "इजारेदारी",
-        "तिनकठिया",
-        "जेनमीस",
-        "उपर्युक्त में से कोई भी नहीं"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Colonial Background & Oppressive Demand:</b> Under the European planters' pressure in Champaran (Bihar), the Tinkathia system was forced upon tenant farmers, compelling them to cultivate indigo on 3/20th of their total landholdings.<br>• <b>Main Event (Champaran Satyagraha, 1917):</b> Mahatma Gandhi arrived in Champaran in April 1917 at the invitation of Rajkumar Shukla, launching India's first civil disobedience movement against this agrarian exploitation.<br>• <b>Historical Outcome & Abolition:</b> The widespread peasant agitation forced the British government to appoint the Champaran Agrarian Committee, which officially recommended the total abolition of the Tinkathia system and refunded illegal exactions to the cultivators.",
-      "hi": "• <b>औपनिवेशिक पृष्ठभूमि और शोषणकारी माँग:</b> चंपारण (बिहार) में यूरोपीय बागान मालिकों के दबाव में किसानों पर 'तिनकठिया' व्यवस्था थोपी गई थी, जिसके तहत उन्हें अपनी कुल भूमि के 3/20वें हिस्से पर नील की खेती करना अनिवार्य था।<br>• <b>मुख्य घटना (चंपारण सत्याग्रह, 1917):</b> राजकुमार शुक्ल के आमंत्रण पर महात्मा गांधी अप्रैल 1917 में चंपारण पहुँचे और इस कृषि शोषण के विरुद्ध भारत के पहले सविनय अवज्ञा आंदोलन की शुरुआत की।<br>• <b>ऐतिहासिक परिणाम और समाप्ति:</b> इस व्यापक किसान आंदोलन ने ब्रिटिश सरकार को चंपारण कृषि समिति (Champaran Agrarian Committee) गठित करने पर विवश किया, जिसने तिनकठिया व्यवस्था को पूरी तरह समाप्त करने और किसानों से वसूले गए अवैध धन को वापस करने की सिफारिश की।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Ijaredari):</b> Ijaredari was a revenue-farming system introduced by Warren Hastings in 1772, where the right to collect land revenue was auctioned to the highest bidder, unrelated to Champaran indigo cultivation.<br>• <b>Option C (Jenmis):</b> Jenmis referred to the traditional upper-caste landowning landlords in the Malabar (Kerala) region, whose oppressive tenancy extraction triggered the Malabar (Moplah) Rebellion in 1921.<br>• <b>Option D (None of the above):</b> Incorrect because Option B (Tinkathia) is the exact historical system associated with Gandhiji's Champaran Satyagraha.",
-      "hi": "• <b>विकल्प A (इजारेदारी):</b> इजारेदारी 1772 में वारेन हेस्टिंग्स द्वारा शुरू की गई एक राजस्व-खेती प्रणाली थी, जिसमें सबसे अधिक बोली लगाने वाले को भू-राजस्व इकट्ठा करने का अधिकार दिया जाता था, जिसका चंपारण की नील खेती से कोई संबंध नहीं था।<br>• <b>विकल्प C (जेनमीस):</b> जेनमीस मालाबार (केरल) क्षेत्र के पारंपरिक उच्च जाति के भूस्वामी थे, जिनके दमनकारी काश्तकारी शोषण ने 1921 के मालाबार (मोपला) विद्रोह को जन्म दिया था।<br>• <b>विकल्प D (उपर्युक्त में से कोई भी नहीं):</b> यह गलत है क्योंकि विकल्प B (तिनकठिया) गांधीजी के चंपारण सत्याग्रह से जुड़ी हुई सटीक ऐतिहासिक व्यवस्था है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Rajkumar Shukla meets Gandhiji at Lucknow Session (1916) → Gandhiji arrives in Champaran (April 1917) → Champaran Agrarian Act passed abolishing Tinkathia (1918).<br>• <b>Key Leaders Involved:</b> Prominent nationalist lawyers including Brajkishore Prasad, Rajendra Prasad, J.B. Kripalani, and Mahadev Desai supported Gandhiji during the enquiry.<br>• <b>Title Accolade:</b> Rabindranath Tagore is widely credited with conferring the title of 'Mahatma' on Gandhi following the success of the Champaran campaign.<br><b>Confusion Killer:</b><br>• <b>Tinkathia System</b> (3/20th compulsory indigo cultivation in Champaran, Bihar) vs <b>Jenmi System</b> (landlord-tenant oppression in Malabar, Kerala) vs <b>Taluqdari System</b> (revenue settlement revived in Awadh post-1857).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Satyagraha</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse Champaran Satyagraha (India's first Satyagraha) with the Rowlatt Satyagraha or Non-Cooperation Movement.<br><b>Reality:</b> Champaran was Gandhiji's <b>first experimental Satyagraha in India</b> (local level), whereas the Rowlatt Satyagraha (1919) was his first <i>all-India mass strike</i>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> लखनऊ अधिवेशन में राजकुमार शुक्ल की गांधीजी से भेंट (1916) → गांधीजी का चंपारण आगमन (अप्रैल 1917) → तिनकठिया समाप्ति हेतु चंपारण कृषि अधिनियम पारित (1918)।<br>• <b>प्रमुख सहयोगी नेता:</b> इस जाँच के दौरान ब्रजकिशोर प्रसाद, राजेंद्र प्रसाद, जे.बी. कृपलानी और महादेव देसाई जैसे प्रमुख राष्ट्रवादी वकीलों ने गांधीजी का साथ दिया।<br>• <b>उपाधि:</b> चंपारण अभियान की सफलता के बाद रवींद्रनाथ टैगोर ने गांधीजी को 'महात्मा' की उपाधि प्रदान की थी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>तिनकठिया प्रणाली</b> (चंपारण, बिहार में 3/20वें हिस्से पर अनिवार्य नील खेती) बनाम <b>जेनमी प्रणाली</b> (मालाबार, केरल में भूस्वामी-काश्तकार शोषण) बनाम <b>तालुकदारी प्रणाली</b> (अवध में 1857 के बाद पुनर्जीवित भू-राजस्व व्यवस्था)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला अखिल भारतीय आंदोलन बनाम पहला सत्याग्रह</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र चंपारण सत्याग्रह (भारत का पहला सत्याग्रह) को रौलट सत्याग्रह या असहयोग आंदोलन से भ्रमित कर देते हैं।<br><b>सत्य:</b> चंपारण भारत में गांधीजी का <b>पहला प्रायोगिक सत्याग्रह</b> (स्थानीय स्तर पर) था, जबकि रौलट सत्याग्रह (1919) उनका पहला <i>अखिल भारतीय जन आंदोलन</i> था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Relentless Peasant Shadow (1916):</b> Rajkumar Shukla followed Mahatma Gandhi across multiple cities—from the Lucknow Congress session to Cawnpore and Calcutta—refusing to leave until Gandhiji agreed to visit Bihar and witness the plight of indigo cultivators.<br>• <b>German Synthetic Dyes & Economic Collapse:</b> The forced indigo cultivation in Champaran was already facing severe economic collapse because German chemical laboratories had successfully synthesized artificial aniline dyes, making natural indigo commercially unviable for European planters.",
-      "hi": "• <b>राजकुमार शुक्ल का दृढ़ संकल्प (1916):</b> राजकुमार शुक्ल ने लखनऊ कांग्रेस अधिवेशन से लेकर कानपुर और कलकत्ता तक कई शहरों में महात्मा गांधी का पीछा किया और तब तक नहीं हटे जब तक गांधीजी ने बिहार आकर नील किसानों की दुर्दशा देखने का वचन नहीं दे दिया।<br>• <b>जर्मन सिंथेटिक रंग और आर्थिक पतन:</b> चंपारण में जबरन नील की खेती पहले से ही गंभीर आर्थिक संकट का सामना कर रही थी क्योंकि जर्मन रासायनिक प्रयोगशालाओं ने कृत्रिम एनिलाइन रंगों का निर्माण कर लिया था, जिससे यूरोपीय बागान मालिकों के लिए प्राकृतिक नील का व्यापार घाटे का सौदा बन गया था।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_5_19",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "66th BPSC",
-      "stage": "Pre",
-      "date": "2020",
-      "shift": ""
-    },
-    "exams": [
-      "66th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2020",
-    "shift": "",
-    "q": {
-      "en": "What fraction of land was kept reserved for indigo cultivation under the Tinkathia system in Bihar?",
-      "hi": "बिहार में तिनकठिया पद्धति में नील की खेती के लिए भूमि का कितना भाग अमानत रखा जाता था?"
-    },
-    "options": {
-      "en": [
-        "01/10",
-        "01/03",
-        "03/20",
-        "03/25",
-        "None of the above / More than one of the above"
-      ],
-      "hi": [
-        "01/10",
-        "01/03",
-        "03/20",
-        "03/25",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Historical Background & Agrarian Exploitation:</b> Under the exploitative European indigo plantation regime in the Champaran district of Bihar, local peasants were subjected to oppressive lease contracts by British planters backed by the colonial administration.<br>• <b>The Main Tinkathia System (19th Century):</b> The term <i>Tinkathia</i> is derived from <i>Kathia</i>, a local unit of land measurement (where 20 kathas make one bigha). Planters legally bound tenants to cultivate indigo on exactly <b>3/20th</b> (three-twentieths, or 15%) of their total landholdings.<br>• <b>Historical Outcome & Turning Point (1917):</b> The burdened peasantry suffered economically and socially as they were forced to grow low-paying indigo on their most fertile land. Mahatma Gandhi arrived in Champaran in April 1917 at the behest of Rajkumar Shukla, leading the historic Champaran Satyagraha which ultimately forced the colonial government to abolish the Tinkathia system and refund illegal exactions.",
-      "hi": "• <b>ऐतिहासिक पृष्ठभूमि और कृषि शोषण:</b> बिहार के चंपारण जिले में यूरोपीय नील बागान मालिकों द्वारा स्थापित दमनकारी व्यवस्था के तहत स्थानीय किसानों को औपनिवेशिक प्रशासन के समर्थन से कठोर पट्टा समझौतों के लिए बाध्य किया जाता था।<br>• <b>मुख्य तिनकठिया पद्धति (19वीं शताब्दी):</b> तिनकठिया शब्द स्थानीय भूमि माप 'कठिया' से लिया गया है (जहाँ 20 कठ्ठे का एक बीघा होता है)। बागान मालिक किसानों को उनकी कुल भूमि के ठीक <b>3/20वें</b> (तीन-बीसवें, यानी 15%) हिस्से पर अनिवार्य रूप से नील की खेती करने के लिए कानूनी रूप से बाध्य करते थे।<br>• <b>ऐतिहासिक परिणाम और टर्निंग पॉइंट (1917):</b> किसानों को अपनी सबसे उपजाऊ जमीन पर कम लाभकारी नील उगाने के लिए मजबूर होना पड़ा, जिससे उन्हें भारी आर्थिक व सामाजिक संकट झेलना पड़ा। राजकुमार शुक्ल के आग्रह पर महात्मा गांधी अप्रैल 1917 में चंपारण पहुँचे और ऐतिहासिक चंपारण सत्याग्रह का नेतृत्व किया, जिसके परिणामस्वरूप औपनिवेशिक सरकार को तिनकठिया प्रथा को समाप्त करने और अवैध वसूली का एक हिस्सा लौटाने पर मजबूर होना पड़ा।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (1/10):</b> Incorrect fraction. A 1/10th ratio does not correspond to the traditional <i>Kathia</i> land measurement units used in the Champaran indigo agreements.<br>• <b>Option B (1/3):</b> Incorrect fraction. While <i>Tinkathia</i> sounds like one-third in common linguistic usage, it specifically refers to 3 kathas out of 20 kathas per bigha, which mathematically equals 3/20, not 1/3.<br>• <b>Option D (3/25):</b> Incorrect fraction. Planters strictly mandated 3/20th of the land holding, and 3/25th is an arbitrary fraction devoid of historical backing.<br>• <b>Option E (None of the above / More than one of the above):</b> Incorrect because Option C (3/20) is precisely the correct historical answer verified by official BPSC examinations.",
-      "hi": "• <b>विकल्प A (1/10):</b> गलत भिन्न। 1/10 का अनुपात चंपारण के नील समझौतों में उपयोग की जाने वाली पारंपरिक 'कठिया' भूमि माप इकाइयों से मेल नहीं खाता है।<br>• <b>विकल्प B (1/3):</b> गलत भिन्न। बोलचाल में 'तिनकठिया' का ध्वनि-विस्तार एक-तिहाई जैसा लग सकता है, लेकिन यह प्रति बीघा 20 कट्ठा में से 3 कट्ठा को दर्शाता है, जो गणितीय रूप से 3/20 होता है, न कि 1/3।<br>• <b>विकल्प D (3/25):</b> गलत भिन्न। बागान मालिकों द्वारा भूमि का 3/20वां हिस्सा अनिवार्य किया गया था, और 3/25 एक मनगढ़ंत भिन्न है जिसका कोई ऐतिहासिक आधार नहीं है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि विकल्प C (3/20) आधिकारिक BPSC परीक्षाओं द्वारा सत्यापित पूर्णतः सही ऐतिहासिक उत्तर है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology of Champaran Resistance:</b> Tinkathia System Imposed (Mid-19th Century) → Rajkumar Shukla Meets Gandhi at Lucknow Session (1916) → Gandhi Arrives in Motihari, Champaran (April 1917) → Champaran Agrarian Committee Formed → Tinkathia Abolished by Champaran Agrarian Act (1918).<br>• <b>Key Figures Involved:</b> Prominent leaders who joined Gandhi in supporting the Champaran peasantry included Brajkishore Prasad, Rajendra Prasad, J.B. Kripalani, Mahadev Desai, and Anugrah Narayan Sinha.<br><b>Confusion Killer:</b><br>• <b>Tinkathia System (3/20th share in Champaran)</b> vs <b>Dandikathu / Other regional cesses</b> vs <b>Taluqdari revenue settlements in Awadh</b>. Students often confuse <i>Tinkathia</i> with 1/3rd due to linguistic similarity, whereas <i>tin</i> refers to 3 kathas out of a total 20 kathas in a bigha.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The '1/3rd' Linguistic Trap</b> [66th BPSC / UPSC]<br><b>Myth:</b> Aspirants assume that the word <i>Tinkathia</i> literally translates to one-third (3 parts out of 9 or similar) of the total landholding.<br><b>Reality:</b> In traditional Indian land measurement systems used in Bihar, 1 bigha equals 20 kathas. Thus, 3 kathas out of 20 kathas translates strictly to the fraction <b>3/20</b>, not 1/3.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चंपारण प्रतिरोध की कालक्रम श्रृंखला:</b> तिनकठिया प्रथा का प्रवर्तन (19वीं सदी का मध्य) → राजकुमार शुक्ल की लखनऊ अधिवेशन में गांधीजी से भेंट (1916) → गांधीजी का मोतिहारी, चंपारण आगमन (अप्रैल 1917) → चंपारण कृषि समिति का गठन → चंपारण कृषि अधिनियम द्वारा तिनकठिया की समाप्ति (1918)।<br>• <b>प्रमुख सहयोगी नेता:</b> चंपारण के किसानों का समर्थन करने वाले प्रमुख नेताओं में ब्रजकिशोर प्रसाद, राजेंद्र प्रसाद, जे.बी. कृपलानी, महादेव देसाई और अनुग्रह नारायण सिन्हा शामिल थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>तिनकठिया पद्धति (चंपारण में 3/20वां हिस्सा)</b> बनाम <b>अन्य क्षेत्रीय कर प्रणालियाँ</b>। छात्र अक्सर भाषाई समानता के कारण 'तिनकठिया' को 1/3 मान लेते हैं, जबकि 'तिन' का अर्थ एक बीघा के कुल 20 कट्ठा में से 3 कट्ठा होता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'एक-तिहाई' भाषाई भ्रम</b> [66th BPSC / UPSC]<br><b>भ्रम:</b> अभ्यर्थी मान लेते हैं कि 'तिनकठिया' शब्द का शाब्दिक अर्थ कुल भूमि का एक-तिहाई हिस्सा होता है।<br><b>सत्य:</b> बिहार में प्रयुक्त पारंपरिक भूमि माप प्रणाली के अनुसार 1 बीघा में 20 कट्ठा होते हैं। इस प्रकार, 20 कट्ठा में से 3 कट्ठा का अनुपात गणितीय रूप से <b>3/20</b> होता है, न कि 1/3।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Untold Story of Rajkumar Shukla's Persistence:</b> Rajkumar Shukla followed Mahatma Gandhi relentlessly from the Lucknow Congress session in December 1916 to Kanpur, Calcutta, and Sabarmati Ashram, carrying dog-eared petition files until Gandhi finally agreed to visit Bihar with the memorable words: 'Shukla has set me free; I must see Champaran.'<br>• <b>Synthetic German Aniline Dyes:</b> The European planters' indigo trade collapsed almost immediately after World War I because German chemical laboratories successfully synthesized cheap artificial aniline dyes, making natural indigo economically unviable worldwide.",
-      "hi": "• <b>राजकुमार शुक्ल के संघर्ष की अनकही कहानी:</b> राजकुमार शुक्ल ने दिसंबर 1916 के लखनऊ कांग्रेस अधिवेशन से लेकर कानपुर, कलकत्ता और साबरमती आश्रम तक लगातार महात्मा गांधी का पीछा किया और फाईलें लेकर घूमते रहे, जब तक कि गांधीजी ने यह कहकर बिहार आने की सहमति नहीं दी: 'शुक्ला ने मुझे मुक्त कर दिया है; मुझे चंपारण देखना ही होगा।'<br>• <b>सिंथेटिक जर्मन एनिलीन रंग:</b> प्रथम विश्व युद्ध के तुरंत बाद यूरोपीय बागान मालिकों का नील व्यापार लगभग समाप्त हो गया क्योंकि जर्मन रासायनिक प्रयोगशालाओं ने सस्ते कृत्रिम एनिलीन रंगों का सफल उत्पादन कर लिया था, जिससे प्राकृतिक नील दुनिया भर में आर्थिक रूप से अव्यवहार्य हो गया।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_6_20",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "BPSC CDPO",
-      "stage": "Pre",
-      "date": "2005",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC CDPO"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2005",
-    "shift": "",
-    "q": {
-      "en": "Gandhiji entered Indian politics from:",
-      "hi": "गांधीजी ने भारतीय राजनीति में प्रवेश किया-"
-    },
-    "options": {
-      "en": [
-        "Champaran Movement",
-        "Kheda Movement",
-        "Non-Cooperation Movement",
-        "Rowlatt Act Movement"
-      ],
-      "hi": [
-        "चंपारण आंदोलन से",
-        "खेड़ा आंदोलन से",
-        "असहयोग आंदोलन से",
-        "रौलट एक्ट आंदोलन से"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background and Return to India:</b> After spending two decades successfully fighting racial discrimination in South Africa using <i>Satyagraha</i>, Mohandas Karamchand Gandhi returned to India in January 1915 on the advice of his political mentor, Gopal Krishna Gopal Krishna Gokhale.<br>• <b>Main Event (Champaran Satyagraha, 1917):</b> Approached by local indigo cultivator Rajkumar Shukla at the 1916 Lucknow Session, Gandhi travelled to Champaran in Bihar to investigate the brutal exploitation of peasants under the coercive <i>Tinkathia</i> system, where cultivators were legally forced to grow indigo on 3/20th of their land.<br>• <b>Historical Outcome & Political Entry:</b> By defying British magisterial orders, mobilizing peasants, and forcing the government to abolish the oppressive system via the Champaran Agrarian Act, Gandhi achieved his maiden mass political victory in India, effectively marking his powerful entry into active Indian national politics.",
-      "hi": "• <b>पृष्ठभूमि और भारत वापसी:</b> दक्षिण अफ्रीका में दो दशकों तक सत्याग्रह के माध्यम से नस्लीय भेदभाव के खिलाफ सफल संघर्ष करने के बाद, अपने राजनीतिक गुरु गोपाल कृष्ण गोखले की सलाह पर मोहनदास करमचंद गांधी जनवरी 1915 में भारत लौटे।<br>• <b>मुख्य घटना (चंपारण सत्याग्रह, 1917):</b> 1916 के लखनऊ अधिवेशन में स्थानीय किसान राजकुमार शुक्ल के आग्रह पर गांधीजी बिहार के चंपारण पहुँचे और 'तीनकठिया' प्रणाली (किसानों को अपनी भूमि के 3/20वें हिस्से पर नील की खेती करने के लिए बाध्य करने वाला क्रूर कानून) के खिलाफ किसानों के शोषण की जाँच की।<br>• <b>ऐतिहासिक परिणाम और राजनीतिक प्रवेश:</b> ब्रिटिश मजिस्ट्रेट के आदेशों की अवहेलना कर, किसानों को संगठित कर और सरकार को चंपारण कृषि अधिनियम के माध्यम से इस शोषणकारी व्यवस्था को समाप्त करने के लिए मजबूर करके, गांधीजी ने भारत में अपनी पहली जन-राजनीतिक जीत हासिल की, जिसने भारतीय राष्ट्रीय राजनीति में उनके सशक्त प्रवेश को चिह्नित किया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Kheda Movement):</b> Launched in 1918 in Gujarat to support peasants unable to pay land revenue due to crop failure, this was Gandhi's second major regional campaign, following Champaran.<br>• <b>Option C (Non-Cooperation Movement):</b> Initiated in 1920 following the Khilafat and Jallianwala Bagh tragedies, this was a nationwide mass movement that occurred years after Gandhi had already established himself in Indian politics.<br>• <b>Option D (Rowlatt Act Movement):</b> Launched in 1919 as the first all-India mass strike against the repressive Rowlatt Act, which took place well after his foundational grassroots leadership was proven in Champaran.",
-      "hi": "• <b>विकल्प B (खेड़ा आंदोलन):</b> फसल खराब होने के कारण भू-राजस्व चुकाने में असमर्थ किसानों का समर्थन करने के लिए 1918 में गुजरात में शुरू किया गया यह आंदोलन चंपारण के बाद गांधीजी का दूसरा बड़ा क्षेत्रीय अभियान था।<br>• <b>विकल्प C (असहयोग आंदोलन):</b> खिलाफत और जलियांवाला बाग की त्रासदियों के बाद 1920 में शुरू किया गया यह एक देशव्यापी जन आंदोलन था, जो गांधीजी के भारतीय राजनीति में स्थापित होने के वर्षों बाद हुआ था।<br>• <b>विकल्प D (रौलट एक्ट आंदोलन):</b> दमनकारी रौलट एक्ट के खिलाफ 1919 में देशव्यापी आम हड़ताल के रूप में शुरू किया गया था, जो चंपारण में उनके जमीनी नेतृत्व के साबित होने के काफी बाद हुआ।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Return from South Africa (1915) → Champaran Satyagraha (1917) → Kheda Satyagraha & Ahmedabad Mill Strike (1918) → Rowlatt Satyagraha (1919) → Non-Cooperation Movement (1920).<br>• <b>Bihar Linkage:</b> Champaran gave Mahatma Gandhi his first direct mass testing ground in India, establishing his leadership model of truth, non-violence, and direct agrarian engagement.<br>• <b>Tinkathia System:</b> Under this oppressive contract, European planters forced tenants to cultivate indigo on 3/20th of their land and buy it back at heavily depressed fixed prices.<br><b>Confusion Killer:</b><br>• <b>Champaran (1917 — Bihar)</b> was Gandhi's first <i>agrarian</i> and political satyagraha in India for indigo cultivators vs <b>Kheda (1918 — Gujarat)</b> was his first <i>revenue-remission</i> satyagraha for tax relief during crop failure.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Satyagraha</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse Champaran with the Rowlatt Satyagraha or Non-Cooperation Movement when asked about Gandhi's first all-India mass agitation.<br><b>Reality:</b> Champaran was a <i>regional/local</i> peasant grievance redressal movement. The Rowlatt Satyagraha (1919) was Gandhi's <b>first all-India mass political movement</b>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> दक्षिण अफ्रीका से वापसी (1915) → चंपारण सत्याग्रह (1917) → खेड़ा सत्याग्रह और अहमदाबाद मिल हड़ताल (1918) → रौलट सत्याग्रह (1919) → असहयोग आंदोलन (1920)।<br>• <b>बिहार संबंध:</b> चंपारण ने महात्मा गांधी को भारत में उनकी पहली प्रत्यक्ष जन-परीक्षण भूमि दी, जिससे सत्य, अहिंसा और प्रत्यक्ष कृषि जुड़ाव का उनका नेतृत्व मॉडल स्थापित हुआ।<br>• <b>तीनकठिया प्रणाली:</b> इस दमनकारी अनुबंध के तहत यूरोपीय बागान मालिक किसानों को अपनी भूमि के 3/20 हिस्से पर नील उगाने और बेहद कम तय कीमतों पर बेचने के लिए मजबूर करते थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण (1917 — बिहार)</b> नील किसानों के लिए भारत में गांधी का पहला <i>कृषि और राजनीतिक</i> सत्याग्रह था बनाम <b>खेड़ा (1918 — गुजरात)</b> फसल खराब होने पर कर राहत के लिए उनका पहला <i>राजस्व-माफ़ी</i> सत्याग्रह था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला अखिल भारतीय आंदोलन बनाम पहला सत्याग्रह</b> [BPSC / UPSC]<br><b>भ्रम:</b> जब गांधी के पहले अखिल भारतीय जन आंदोलन के बारे में पूछा जाता है, तो छात्र अक्सर चंपारण को रौलट सत्याग्रह या असहयोग आंदोलन से भ्रमित कर देते हैं।<br><b>सत्य:</b> चंपारण एक <i>क्षेत्रीय/स्थानीय</i> किसान शिकायत निवारण आंदोलन था। रौलट सत्याग्रह (1919) गांधी का <b>पहला अखिल भारतीय जन राजनीतिक आंदोलन</b> था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Secret Train Journey (1917):</b> When Mahatma Gandhi arrived in Muzaffarpur by train on April 10, 1917, he was received at midnight by J.B. Kripalani and a large crowd of students, despite the late hour, proving how rapidly word of his South African reputation had spread.<br>• <b>Rabindranath Tagore's Title:</b> It was during the Champaran struggle that popular respect translated into the widespread use of the title 'Mahatma' (Great Soul) for Gandhi, though historical records suggest the honorific was popularized around this period with Tagore's endorsement.",
-      "hi": "• <b>गुप्त ट्रेन यात्रा (1917):</b> जब महात्मा गांधी 10 अप्रैल 1917 को ट्रेन द्वारा मुजफ्फरपुर पहुँचे, तो इतनी देर रात होने के बावजूद जे.बी. कृपलानी और छात्रों की एक बड़ी भीड़ ने आधी रात को उनका स्वागत किया, जो यह साबित करता है कि दक्षिण अफ्रीका में उनकी प्रतिष्ठा की बात कितनी तेजी से फैली थी।<br>• <b>रविंद्रनाथ टैगोर की उपाधि:</b> चंपारण संघर्ष के दौरान ही जनता का सम्मान गांधी के लिए 'महात्मा' (महान आत्मा) उपाधि के व्यापक उपयोग में बदला, हालांकि ऐतिहासिक साक्ष्य बताते हैं कि इस उपाधि को टैगोर के समर्थन से इसी काल के आसपास लोकप्रिय बनाया गया था।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_7_21",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "42nd BPSC",
-      "stage": "Pre",
-      "date": "1997",
-      "shift": ""
-    },
-    "exams": [
-      "42nd BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1997",
-    "shift": "",
-    "q": {
-      "en": "In which peasant movement did Mahatma Gandhi participate for the first time?",
-      "hi": "महात्मा गांधी ने सर्वप्रथम किस किसान आंदोलन में भाग लिया?"
-    },
-    "options": {
-      "en": [
-        "Kheda",
-        "Champaran",
-        "Bardoli",
-        "Baroda"
-      ],
-      "hi": [
-        "खेड़ा",
-        "चंपारण",
-        "बारदोली",
-        "बारोडा"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Background and Cause:</b> The European planters in Champaran (North Bihar) forced local tenants into the exploitative <b>Tinkathia system</b>, compelling peasants to cultivate indigo on 3/20th of their land holdings and buying it back at artificially low, non-remunerative prices.<br>• <b>Main Event (Champaran Satyagraha, 1917):</b> Responding to persistent appeals by local leader <b>Rajkumar Shukla</b> at the 1916 Lucknow Congress, Mahatma Gandhi arrived in Motihari, Champaran, in April 1917 to investigate cultivator grievances alongside prominent lawyers like Rajendra Prasad, J.B. Kripalani, and Brajkishore Prasad.<br>• <b>Historical Outcome:</b> Faced with massive public pressure and Gandhi's meticulous inquiry, the colonial government appointed the Champaran Agrarian Committee, abolished the oppressive Tinkathia system, refunded illegal exactions to cultivators, and marked the <b>successful debut of Satyagraha</b> as a political weapon in India.",
-      "hi": "• <b>पृष्ठभूमि और कारण:</b> चंपारण (उत्तर बिहार) के यूरोपीय बागान मालिकों ने स्थानीय किसानों पर <b>तीनकठिया प्रणाली</b> थोप दी थी, जिसके तहत किसानों को अपनी कुल भूमि के 3/20वें हिस्से पर नील की खेती करना अनिवार्य था और फसल बेहद कम दामों पर खरीदनी पड़ती थी।<br>• <b>मुख्य घटना (चंपारण सत्याग्रह, 1917):</b> वर्ष 1916 के लखनऊ अधिवेशन में स्थानीय नेता <b>राजकुमार शुक्ल</b> के आग्रह पर महात्मा गांधी अप्रैल 1917 में मोतहारी (चंपारण) पहुँचे और राजेंद्र प्रसाद, जे.बी. कृपलानी तथा ब्रजकिशोर प्रसाद जैसे वकीलों के साथ किसानों की शिकायतों की जाँच की।<br>• <b>ऐतिहासिक परिणाम:</b> जनसमर्थन और गांधी की तथ्यपूर्ण जाँच के दबाव में ब्रिटिश सरकार को चंपारण कृषि समिति का गठन करना पड़ा, जिसने तीनकठिया प्रथा को समाप्त किया, अवैध रूप से वसूले गए धन का एक हिस्सा किसानों को वापस लौटाया और भारत में सत्याग्रह के सफल प्रयोग की नींव रखी।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Kheda):</b> Mahatma Gandhi led the Kheda Satyagraha in Gujarat in <b>1918</b> to support peasants demanding revenue remission due to crop failure, which occurred chronologically after Champaran.<br>• <b>Option C (Bardoli):</b> The Bardoli Satyagraha took place in Gujarat in <b>1928</b> against an arbitrary 30 percent land revenue hike and was successfully led by Vallabhbhai Patel (who earned the title 'Sardar' here), long after Gandhi's entry into Indian politics.<br>• <b>Option D (Baroda):</b> Baroda was a princely state ruled by the Gaekwads and was never the site of any major peasant movement directly launched or led by Mahatma Gandhi.",
-      "hi": "• <b>विकल्प A (खेड़ा):</b> महात्मा गांधी ने फसल खराब होने के बाद मालगुजारी माफी की माँग को लेकर गुजरात के खेड़ा में वर्ष <b>1918</b> में सत्याग्रह का नेतृत्व किया था, जो चंपारण के बाद हुआ था।<br>• <b>विकल्प C (बारदोली):</b> बारदोली सत्याग्रह गुजरात में वर्ष <b>1928</b> में बढ़ाए गए 30 प्रतिशत लगन के खिलाफ हुआ था जिसका नेतृत्व वल्लभभाई पटेल ने किया था (यहीं उन्हें 'सरदार' की उपाधि मिली), यह गांधी के शुरुआती आंदोलनों के बाद की घटना है।<br>• <b>विकल्प D (बारोडा):</b> बड़ौदा गायकवाड़ रियासत के अधीन एक प्रमुख रियासती शहर था और यह कभी भी महात्मा गांधी द्वारा संचालित किसी किसान आंदोलन का केंद्र नहीं रहा।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain of Early Gandhian Struggles:</b> Champaran Satyagraha (1917) → Ahmedabad Mill Strike (1918) → Kheda Satyagraha (1918) → Rowlatt Satyagraha (1919).<br>• <b>Role of Rajkumar Shukla:</b> A resolute indigo cultivator from Champaran who walked miles and pursued Gandhi persistently across Lucknow and Kanpur until Gandhi agreed to visit Bihar.<br>• <b>Origin of the 'Mahatma' Title:</b> Following the moral and administrative victory in Champaran, Nobel laureate Rabindranath Tagore bestowed the title 'Mahatma' upon Gandhi.<br><b>Confusion Killer:</b><br>• <b>Champaran (1917)</b> was Gandhi's first <b>peasant/agrarian</b> movement and first direct application of Satyagraha on Indian soil, whereas the <b>Ahmedabad Mill Strike (1918)</b> was his first hunger strike (involving industrial mill workers), and <b>Kheda (1918)</b> was his first full-fledged non-cooperation/no-tax campaign for farmers.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: South Africa vs India First Movement Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume Gandhi's very first Satyagraha against oppressive laws was launched in Champaran, Bihar.<br><b>Reality:</b> Gandhi first utilized Satyagraha in <b>South Africa in 1906</b> against the Transvaal Asiatic Registration Act, while <b>Champaran (1917)</b> was his *first movement on Indian soil*.<br><b>Trap 2: Tinkathia Ratio Trap</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants get confused regarding the exact land fraction reserved for indigo cultivation under the Tinkathia system.<br><b>Reality:</b> The system required <b>3/20th</b> of each bigha of land to be cultivated exclusively for indigo (three out of twenty parts).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रारंभिक गांधीवादी संघर्षों की कालक्रम श्रृंखला:</b> चंपारण सत्याग्रह (1917) → अहमदाबाद मिल हड़ताल (1918) → खेड़ा सत्याग्रह (1918) → रॉलट सत्याग्रह (1919)।<br>• <b>राजकुमार शुक्ल की भूमिका:</b> चंपारण के एक दृढ़निश्चयी नील कृषक जिन्होंने लखनऊ और कानपुर में गांधी का लगातार पीछा किया और उन्हें बिहार आने के लिए राजी किया।<br>• <b>'महात्मा' उपाधि का स्रोत:</b> चंपारण की नैतिक और प्रशासनिक सफलता के बाद नोबेल पुरस्कार विजेता रवीन्द्रनाथ टैगोर ने गांधी जी को 'महात्मा' की उपाधि से सम्मानित किया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण (1917)</b> गांधी का पहला <b>किसान/कृषि</b> आंदोलन और भारत में सत्याग्रह का प्रथम प्रयोग था, जबकि <b>अहमदाबाद मिल हड़ताल (1918)</b> उनकी पहली भूख हड़ताल (औद्योगिक श्रमिकों के लिए) थी, और <b>खेड़ा (1918)</b> उनका पहला पूर्ण असहयोग/कर-न-दें अभियान था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: दक्षिण भारत बनाम भारत में पहला आंदोलन</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि गांधी का पहला सत्याग्रह बिहार के चंपारण में ही शुरू हुआ था।<br><b>सत्य:</b> गांधी ने सबसे पहले <b>दक्षिण अफ्रीका में 1906</b> में ट्रांसवाल एशियाई पंजीकरण अधिनियम के खिलाफ सत्याग्रह का प्रयोग किया था, जबकि <b>चंपारण (1917)</b> उनकी *भारतीय धरती पर पहली लड़ाई* थी।<br><b>ट्रैप 2: तीनकठिया अनुपात का भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> अभ्यर्थी तीनकठिया प्रणाली के तहत नील की खेती के लिए आरक्षित भूमि के सटीक अंश को लेकर भ्रमित हो जाते हैं।<br><b>सत्य:</b> इस प्रथा के अंतर्गत प्रत्येक बीघा भूमि के <b>3/20वें हिस्से</b> पर अनिवार्य रूप से नील की खेती करना आवश्यक था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Secret Detective Shadow (1917):</b> During the Champaran inquiry, colonial British intelligence officers closely shadowed Mahatma Gandhi, filing daily confidential police reports on every person who visited him at his lodging.<br>• <b>Refusal of Government Co-option:</b> When the colonial administration appointed the Champaran Agrarian Committee to defuse political tension, they included Gandhi as an official member to secure consensus—marking a rare instance where a principal anti-government agitator sat inside an official colonial commission and successfully dictated terms of relief.",
-      "hi": "• <b>गुप्त जासूसी साया (1917):</b> चंपारण जाँच के दौरान ब्रिटिश औपनिवेशिक खुफिया अधिकारी महात्मा गांधी पर कड़ी नज़र रख रहे थे और उनके आवास पर आने वाले प्रत्येक व्यक्ति की दैनिक गोपनीय पुलिस रिपोर्ट दर्ज कर रहे थे।<br>• <b>सरकारी समिति में आधिकारिक सदस्यता:</b> जब औपनिवेशिक प्रशासन ने राजनीतिक तनाव कम करने के लिए चंपारण कृषि समिति का गठन किया, तो उन्होंने गांधी को एक आधिकारिक सदस्य के रूप में शामिल किया—यह एक दुर्लभ उदाहरण था जब किसी प्रमुख सरकार-विरोधी आंदोलनकारी ने औपनिवेशिक आयोग के भीतर बैठकर राहत की शर्तें तय करवाई थीं।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_8_22",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "70th BPSC",
-      "stage": "Re-Exam (Pre)",
-      "date": "2024",
-      "shift": ""
-    },
-    "exams": [
-      "70th BPSC"
-    ],
-    "stage": "Re-Exam (Pre)",
-    "difficulty": "Easy",
-    "year": "2024",
-    "shift": "",
-    "q": {
-      "en": "Who led the Champaran Satyagraha in 1917?",
-      "hi": "1917 में चंपारण सत्याग्रह का नेतृत्व किसने किया?"
-    },
-    "options": {
-      "en": [
-        "Jawaharlal Nehru",
-        "Subhash Chandra Bose",
-        "Sardar Patel",
-        "Mahatma Gandhi"
-      ],
-      "hi": [
-        "जवाहरलाल नेहरू",
-        "सुभाष चंद्र बोस",
-        "सरदार पटेल",
-        "महात्मा गांधी"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Background and Grievance:</b> European indigo planters in Champaran forced Indian peasants into the oppressive Tinkathia system, requiring them to cultivate indigo on 3/20th of their land and buy it back at arbitrary, exploitative prices.<br>• <b>Main Event (1917):</b> Responding to Rajkumar Shukla's earnest invitation at the 1916 Lucknow Congress, <b>Mahatma Gandhi</b> arrived in Motihari, Champaran, in April 1917 accompanied by leaders like Brajkishore Prasad, Rajendra Prasad, J.B. Kripalani, and Mahadev Desai.<br>• <b>Historical Outcome and Turning Point:</b> Facing intense peasant solidarity and Gandhi's peaceful civil disobedience, the British government appointed the Champaran Agrarian Enquiry Committee (with Gandhi as a member), leading to the abolition of the Tinkathia system and marking Gandhi's first successful mass movement and Satyagraha experiment in India.",
-      "hi": "• <b>पृष्ठभूमि और शोषण:</b> चंपारण के यूरोपीय नील बागान मालिकों ने किसानों पर तीनकठिया प्रणाली लाद रखी थी, जिसके तहत उन्हें अपनी ज़मीन के 3/20वें हिस्से पर नील उगाना और तयशुदा दरों पर बेचना अनिवार्य था।<br>• <b>मुख्य घटना (1917):</b> लखनऊ कांग्रेस (1916) में राजकुमार शुक्ल के निमंत्रण पर <b>महात्मा गांधी</b> अप्रैल 1917 में मोतिहारी (चंपारण) पहुँचे, जहाँ उनके साथ ब्रजकिशोर प्रसाद, राजेंद्र प्रसाद, जे.बी. कृपलानी और महादेव देसाई जैसे नेता थे।<br>• <b>ऐतिहासिक परिणाम और मोड़:</b> किसानों के भारी समर्थन और गांधीजी के अहिंसक सत्याग्रह के आगे झुकते हुए ब्रिटिश सरकार को चंपारण कृषि समिति गठित करनी पड़ी, जिसके परिणामस्वरूप तीनकठिया प्रथा समाप्त हुई और यह भारत में गांधीजी का पहला सफल जन-आंदोलन बना।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Jawaharlal Nehru):</b> Jawaharlal Nehru was deeply involved in the Home Rule movement and later the 1920s peasant struggles in Awadh, but he did not lead the 1917 Champaran Satyagraha.<br>• <b>Option B (Subhash Chandra Bose):</b> Subhash Chandra Bose entered the freedom struggle much later in the 1920s under Chittaranjan Das, founding the Forward Bloc and leading the INA in the 1940s.<br>• <b>Option C (Sardar Patel):</b> Vallabhbhai Patel successfully led the Kheda Satyagraha (1918) and Bardoli Satyagraha (1928), but he was not the leader of the 1917 Champaran Satyagraha.",
-      "hi": "• <b>विकल्प A (जवाहरलाल नेहरू):</b> जवाहरलाल नेहरू होम रूल आंदोलन और 1920 के दशक के अवध किसान संघर्ष से जुड़े थे, लेकिन 1917 के चंपारण सत्याग्रह का नेतृत्व उन्होंने नहीं किया था।<br>• <b>विकल्प B (सुभाष चंद्र बोस):</b> सुभाष चंद्र बोस ने 1920 के दशक में देशबंधु चित्तरंजन दास के मार्गदर्शन में राजनीति में प्रवेश किया था और 1940 के दशक में आज़ाद हिंद फौज का नेतृत्व किया।<br>• <b>विकल्प C (सरदार पटेल):</b> वल्लभभाई पटेल ने 1918 के खेड़ा सत्याग्रह और 1928 के बारडोली सत्याग्रह का सफल नेतृत्व किया था, परंतु 1917 के चंपारण सत्याग्रह से उनका सीधा नेतृत्व नहीं जुड़ा था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Lucknow Congress (Dec 1916) → Gandhi arrives in Champaran (April 1917) → Champaran Agrarian Act passed (1918) → Kheda Satyagraha & Ahmedabad Mill Strike (1918).<br>• <b>Bihar Leadership:</b> Local stalwarts like Rajkumar Shukla, Brajkishore Prasad, Ramnavami Prasad, and Dr. Rajendra Prasad provided crucial grassroots organizational support to Gandhi.<br>• <b>Title of Mahatma:</b> It was during or shortly after the Champaran campaign that Rabindranath Tagore is widely credited with bestowing the title 'Mahatma' upon Gandhi.<br><b>Confusion Killer:</b><br>• <b>Champaran Satyagraha (1917)</b> (First Satyagraha in India, indigo planters, Bihar) vs <b>Kheda Satyagraha (1918)</b> (First non-cooperation against revenue collection during famine, Gujarat) vs <b>Ahmedabad Mill Strike (1918)</b> (First hunger strike, industrial dispute over plague bonus, Gujarat).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Satyagraha</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse Champaran Satyagraha with the Rowlatt Satyagraha or Non-Cooperation Movement as the first all-India mass struggle.<br><b>Reality:</b> Champaran was Gandhi's <i>first local Satyagraha</i> in India, whereas the Rowlatt Satyagraha (1919) was his <i>first mass-scale all-India political strike</i>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> लखनऊ कांग्रेस (दिसंबर 1916) → गांधीजी का चंपारण आगमन (अप्रैल 1917) → चंपारण कृषि अधिनियम पारित (1918) → खेड़ा सत्याग्रह व अहमदाबाद मिल हड़ताल (1918)।<br>• <b>बिहार का नेतृत्व:</b> राजकुमार शुक्ल, ब्रजकिशोर प्रसाद, रामनवमी प्रसाद और डॉ. राजेंद्र प्रसाद जैसे स्थानीय नेताओं ने गांधीजी को ज़मीनी और संगठनात्मक सहायता प्रदान की।<br>• <b>महात्मा की उपाधि:</b> चंपारण सत्याग्रह की सफलता के बाद ही रबींद्रनाथ टैगोर द्वारा गांधीजी को 'महात्मा' की उपाधि से सम्मानित किया गया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण सत्याग्रह (1917)</b> (भारत का पहला सत्याग्रह, नील बागान, बिहार) बनाम <b>खेड़ा सत्याग्रह (1918)</b> (अकाल के दौरान भू-राजस्व के खिलाफ पहला असहयोग, गुजरात) बनाम <b>अहमदाबाद मिल हड़ताल (1918)</b> (प्लेग बोनस को लेकर पहली भूख हड़ताल, गुजरात)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला सत्याग्रह बनाम पहला अखिल भारतीय आंदोलन</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र चंपारण सत्याग्रह को रौलट सत्याग्रह या असहयोग आंदोलन की तरह पहला अखिल भारतीय राष्ट्रीय आंदोलन समझ लेते हैं।<br><b>सत्य:</b> चंपारण भारत में गांधीजी का <i>पहला क्षेत्रीय सत्याग्रह</i> था, जबकि रौलट सत्याग्रह (1919) उनका <i>पहला अखिल भारतीय जन-आंदोलन</i> था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Persistent Peasant of Satwariya:</b> Rajkumar Shukla trailed Gandhi from the Lucknow Congress to Kanpur and Calcutta for months before convincing him to visit Bihar, carrying trunk-loads of peasant grievance petitions.<br>• <b>Secret Police Surveillance:</b> British intelligence reports from 1917 documented every single meal, visitor, and conversation of Gandhi in Motihari, noting with bewilderment how ordinary peasants offered him milk and shelter despite police intimidation.",
-      "hi": "• <b>राजकुमार शुक्ल का दृढ़ संकल्प:</b> राजकुमार शुक्ल ने लखनऊ कांग्रेस से लेकर कानपुर और कलकत्ता तक महीनों गांधीजी का पीछा किया और किसानों के शोषण के दस्तावेज़ सौंपकर उन्हें चंपारण आने के लिए विवश किया।<br>• <b>गुप्त पुलिस निगरानी:</b> वर्ष 1917 की ब्रिटिश खुफिया रिपोर्टों में मोतिहारी में गांधीजी के हर भोजन, आगंतुक और बातचीत का ब्योरा दर्ज है, जिसमें पुलिस अधिकारियों ने आश्चर्य व्यक्त किया था कि कैसे डर के बावजूद ग्रामीण उन्हें दूध और शरण दे रहे थे।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_9_23",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "71st BPSC",
-      "stage": "Pre",
-      "date": "2025",
-      "shift": ""
-    },
-    "exams": [
-      "71st BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2025",
-    "shift": "",
-    "q": {
-      "en": "The appointment of Champaran Agrarian Committee resulted from an agreement between whom?",
-      "hi": "चम्पारन कृषि कमेटी की नियुक्ति में किसके बीच समझौता हुआ था?"
-    },
-    "options": {
-      "en": [
-        "Indian Government and Gandhiji",
-        "Indian Government and Rajkumar Shukla",
-        "Indian Government and Rajendra Prasad",
-        "Indian Government and Anugrah Narayan Singh"
-      ],
-      "hi": [
-        "भारतीय सरकार और गांधीजी",
-        "भारतीय सरकार और राज कुमार शुक्‍ल",
-        "भारतीय सरकार और राजेंद्र प्रसाद",
-        "भारतीय सरकार और अनुग्रह नारायण सिंह"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background & Peasant Grievances:</b> Peasants in Champaran, Bihar, were forced to cultivate indigo on 3/20th of their land under the exploitative Tinkathia system, facing severe economic distress and arbitrary abwabs (illegal cesses) by European planters.<br>• <b>Arrival & Inquiry:</b> Mahatma Gandhi arrived in Champaran in April 1917 at the insistence of Rajkumar Shukla. Gandhi's relentless on-ground fact-finding and mobilization alarmed the British administration, forcing them to constitute an official forum.<br>• <b>Agreement & Committee Formation:</b> Following intense negotiations and an agreement between Mahatma Gandhi and the colonial provincial government of Bihar and Orissa, the <b>Champaran Agrarian Committee</b> was appointed in June 1917, with Gandhi serving as one of its key members.",
-      "hi": "• <b>पृष्ठभूमि और किसानों की पीड़ा:</b> बिहार के चम्पारन में किसानों को तीनकटिया प्रणाली के तहत अपनी भूमि के 3/20वें हिस्से पर नील की खेती करने के लिए मजबूर किया जाता था, और वे यूरोपीय बागान मालिकों के अत्याचार व अवैध उपकरों से त्रस्त थे।<br>• <b>आगमन और जाँच:</b> राजकुमार शुक्ल के आग्रह पर महात्मा गांधी अप्रैल 1917 में चम्पारन पहुँचे। गांधीजी के नेतृत्व में हुए जमीनी सत्याग्रह और किसानों की गोलबंदी से ब्रिटिश प्रशासन हिल गया, जिसके बाद उन्हें एक आधिकारिक समिति का गठन करना पड़ा।<br>• <b>समझौता और समिति की स्थापना:</b> महात्मा गांधी और ब्रिटिश प्रांतीय सरकार (बिहार और उड़ीसा) के बीच हुए समझौते के परिणामस्वरूप जून 1917 में <b>चम्पारन कृषि कमेटी</b> की नियुक्ति की गई, जिसमें गांधीजी स्वयं इसके एक प्रमुख सदस्य थे।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Indian Government and Rajkumar Shukla):</b> Rajkumar Shukla was the dedicated local cultivator who persuaded Gandhi at the 1916 Lucknow Session to visit Champaran, but the official agrarian committee was negotiated and formed with Gandhi as the principal leader representing the peasantry.<br>• <b>Option C (Indian Government and Rajendra Prasad):</b> Dr. Rajendra Prasad actively assisted Gandhi during the Champaran enquiry by managing logistics and legal documentation, but he was not the primary negotiator who signed the government settlement.<br>• <b>Option D (Indian Government and Anugrah Narayan Singh):</b> Anugrah Narayan Singh was among the prominent nationalist lawyers who supported Gandhi in recording cultivator statements, but the formal committee agreement was struck directly between the colonial government and Gandhiji.",
-      "hi": "• <b>विकल्प B (भारतीय सरकार और राज कुमार शुक्ल):</b> राज कुमार शुक्ल वे समर्पित स्थानीय किसान थे जिन्होंने 1916 के लखनऊ अधिवेशन में गांधीजी को चम्पारन आने के लिए मनाया था, किंतु आधिकारिक कृषि समिति का समझौता गांधीजी के साथ हुआ था।<br>• <b>विकल्प C (भारतीय सरकार और राजेंद्र प्रसाद):</b> डॉ. राजेंद्र प्रसाद ने चम्पारन सत्याग्रह के दौरान कानूनी दस्तावेजों और प्रबंधन में गांधीजी की सक्रिय सहायता की थी, लेकिन वे सरकार के साथ समझौते के मुख्य हस्ताक्षरकर्ता नहीं थे।<br>• <b>विकल्प D (भारतीय सरकार और अनुग्रह नारायण सिंह):</b> अनुग्रह नारायण सिंह उन प्रमुख राष्ट्रवादी वकीलों में शामिल थे जिन्होंने किसानों के बयान दर्ज कराने में मदद की थी, परंतु औपचारिक समिति का समझौता सीधे औपनिवेशिक सरकार और गांधीजी के मध्य हुआ था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Lucknow Session (Dec 1916) → Gandhi arrives in Patna & Muzaffarpur (April 1917) → Entry into Champaran & Prohibitory Order Served (April 1917) → Government backs down & Champaran Agrarian Committee Appointed (June 1917) → Champaran Agrarian Act Passed (1918).<br>• <b>Abolition of Tinkathia:</b> Based on the unanimous recommendations of the Champaran Agrarian Committee, the coercive Tinkathia system was legally abolished, and planters were forced to refund a portion of the illegal extortions.<br>• <b>Significance for Gandhi:</b> Champaran marked Mahatma Gandhi's very <b>first Satyagraha experiment in India</b> and successfully established mass civil disobedience as a potent weapon against colonial rule.<br><b>Confusion Killer:</b><br>• <b>Rajkumar Shukla</b> (the peasant leader who invited Gandhi) vs <b>Brajkishore Prasad and Rajendra Prasad</b> (the local nationalist lawyers who drafted legal briefs) vs <b>Mahatma Gandhi</b> (the supreme mass strategist who negotiated directly with the colonial government and secured the committee).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Who Formed the Committee vs Who Invited Gandhi</b> [71st BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse Rajkumar Shukla's pivotal invitation role with the actual political negotiation of the official committee.<br><b>Reality:</b> While Shukla brought Gandhi to Bihar, the <b>Champaran Agrarian Committee</b> was established via a formal agreement exclusively between the provincial government and Mahatma Gandhi.<br><b>Trap 2: Outcome of the Committee</b> [BPSC / CDS]<br><b>Myth:</b> Students assume the planters refunded 100 percent of the illegally collected money immediately.<br><b>Reality:</b> The committee established that planters refund only <b>25 percent</b> of the illegally extracted money, and Gandhi accepted this compromise to prove that planters were not invincible.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम शृंखला:</b> लखनऊ अधिवेशन (दिसंबर 1916) → गांधीजी का पटना व मुजफ्फरपुर आगमन (अप्रैल 1917) → चम्पारन प्रवेश एवं निषेधाज्ञा जारी (अप्रैल 1917) → सरकार का पीछे हटना और चम्पारन कृषि कमेटी की नियुक्ति (जून 1917) → चम्पारन कृषि अधिनियम पारित (1918)।<br>• <b>तीनकटिया का अंत:</b> चम्पारन कृषि कमेटी की सिफारिशों के आधार पर तीनकटिया प्रणाली को कानूनी रूप से समाप्त कर दिया गया और बागान मालिकों को अवैध वसूली का एक हिस्सा लौटाना पड़ा।<br>• <b>गांधीजी के लिए महत्व:</b> चम्पारन सत्याग्रह भारत में महात्मा गांधी का <b>पहला सफल सत्याग्रह प्रयोग</b> था, जिसने औपनिवेशिक शासन के खिलाफ सविनय अवज्ञा को एक अचूक हथियार के रूप में स्थापित किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>राजकुमार शुक्ल</b> (वह किसान नेता जिन्होंने गांधीजी को आमंत्रित किया) बनाम <b>ब्रजकिशोर प्रसाद व राजेंद्र प्रसाद</b> (स्थानीय वकील जिन्होंने कानूनी दस्तावेज तैयार किए) बनाम <b>महात्मा गांधी</b> (सर्वोच्च रणनीतिकार जिन्होंने सरकार से सीधे समझौता कर कमेटी का गठन कराया)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कमेटी का गठन बनाम निमंत्रण देने वाला व्यक्ति</b> [71st BPSC / UPSC]<br><b>भ्रम:</b> छात्र राजकुमार शुक्ल की निमंत्रण भूमिका को सरकारी समिति के गठन के समझौते से भ्रमित कर देते हैं।<br><b>सत्य:</b> शुक्लजी गांधीजी को लाए थे, परंतु <b>चम्पारन कृषि कमेटी</b> का गठन प्रांतीय सरकार और महात्मा गांधी के बीच हुए समझौते के तहत हुआ था।<br><b>ट्रैप 2: अवैध वसूली की वापसी का प्रतिशत</b> [BPSC / CDS]<br><b>Myth:</b> छात्रों को लगता है कि बागान मालिकों ने लूटे गए धन का 100 प्रतिशत हिस्सा तुरंत वापस कर दिया था।<br><b>सत्य:</b> कमेटी ने अवैध रूप से वसूले गए धन का मात्र <b>25 प्रतिशत</b> हिस्सा वापस करने की सिफारिश की थी, जिसे गांधीजी ने यह साबित करने के लिए स्वीकार किया कि बागान मालिक कानून से ऊपर नहीं हैं।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Secret Police Surveillance:</b> Throughout the Champaran satyagraha, colonial police kept detailed confidential logs of Gandhi's daily routine, noting how thousands of peasants gathered simply to touch his feet, turning an agrarian inquiry into an unprecedented political awakening.<br>• <b>Rabindranath Tagore's Title Conferral:</b> It was during or around the heroic success of the Champaran peasant struggle that Mahatma Gandhi was widely addressed as 'Mahatma'—a title popularly attributed to Rabindranath Tagore in recognition of his moral victory against European planters.",
-      "hi": "• <b>गुप्त पुलिस निगरानी:</b> चम्पारन सत्याग्रह के दौरान औपनिवेशिक पुलिस गांधीजी की दिनचर्या का गोपनीय रिकॉर्ड रखती थी, जिसमें दर्ज होता था कि कैसे हज़ारों किसान केवल उनके दर्शन और चरण स्पर्श के लिए उमड़ पड़ते थे, जिससे एक स्थानीय कृषि जाँच राजनीतिक जन-जागरण में बदल गई।<br>• <b>रवींद्रनाथ टैगोर द्वारा उपाधि:</b> चम्पारन किसान संघर्ष की ऐतिहासिक सफलता के दौरान ही महात्मा गांधी को 'महात्मा' कहकर संबोधित किया जाने लगा—यह उपाधि यूरोपीय बागान मालिकों के विरुद्ध उनकी नैतिक विजय के सम्मान में रवींद्रनाथ टैगोर द्वारा दी गई थी।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p99_10_24",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "69th BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
-    },
-    "exams": [
-      "69th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "What step did the British Government take to resolve the issue in response to the mass Champaran movement?",
-      "hi": "चंपारण आंदोलन के जन आंदोलन की प्रतिक्रिया में ब्रिटिश सरकार ने इस मुद्दे के समाधान के लिए कौन-सा कदम उठाया?"
-    },
-    "options": {
-      "en": [
-        "Appointed Mahatma Gandhi as the Governor of Champaran",
-        "Imposed strict curfew and martial law in the region",
-        "Established the Champaran Agrarian Committee",
-        "Declared Champaran an independent state"
-      ],
-      "hi": [
-        "महात्मा गांधी को चंपारण का राज्यपाल नियुक्त किया",
-        "क्षेत्र में सख्त कर्फ्यू लागू किया और मार्शल लॉ लगाया",
-        "चंपारण कृषि समिति की स्थापना की",
-        "चंपारण को एक स्वतंत्र राज्य घोषित किया"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Background & Escalation:</b> The coercive Tinkathia system forced tenant farmers in Champaran to cultivate indigo on 3/20th of their land holdings under oppressive conditions, sparking widespread peasant unrest.<br>• <b>Main Event (June 1917):</b> Alarmed by the unstoppable mass momentum of the 1917 Champaran Satyagraha led by Mahatma Gandhi, the colonial administration capitulated and formally <b>established the Champaran Agrarian Committee</b> to investigate agrarian grievances.<br>• <b>Historical Outcome & Legislative Reform:</b> Mahatma Gandhi was included as a key member of this committee. Its subsequent findings confirmed the illegal exactions by European planters, directly paving the way for the enactment of the <b>Champaran Agrarian Act of 1918</b>, which legally abolished the Tinkathia system.",
-      "hi": "• <b>पृष्ठभूमि और तनाव:</b> चंपारण में दमनकारी तिनकठिया प्रथा के तहत किसानों को अपनी भूमि के 3/20वें हिस्से पर नील की खेती करने के लिए बाध्य किया जाता था, जिसके खिलाफ भारी किसान असंतोष फैल गया था।<br>• <b>मुख्य घटना (जून 1917):</b> महात्मा गांधी के नेतृत्व में चल रहे 1917 के चंपारण सत्याग्रह के अपूर्व जनसमर्थन और दबाव से घबराकर औपनिवेशिक प्रशासन झुका और उसने किसानों की शिकायतों की जाँच के लिए <b>चंपारण कृषि समिति (Champaran Agrarian Committee) की स्थापना</b> की।<br>• <b>ऐतिहासिक परिणाम और विधाई सुधार:</b> इस समिति में महात्मा गांधी को एक सदस्य के रूप में शामिल किया गया। इसकी रिपोर्ट ने बागवानों द्वारा की जाने वाली अवैध वसूलियों को उजागर किया, जिससे <b>चंपारण कृषि अधिनियम, 1918</b> के पारित होने का मार्ग प्रशस्त हुआ और तिनकठिया प्रथा कानूनी रूप से समाप्त कर दी गई।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Appointed Mahatma Gandhi as the Governor of Champaran):</b> The colonial government never held the authority to appoint nationalist leaders as provincial governors, nor was Gandhi ever offered such a post.<br>• <b>Option B (Imposed strict curfew and martial law in the region):</b> While initial local officials issued an expulsion notice against Gandhi under Section 144, the government ultimately yielded to mass pressure through an inquiry committee rather than imposing martial law.<br>• <b>Option D (Declared Champaran an independent state):</b> Champaran remained under direct British administrative control throughout and after the movement; no sovereign or independent status was ever declared.",
-      "hi": "• <b>विकल्प A (महात्मा गांधी को चंपारण का राज्यपाल नियुक्त किया):</b> औपनिवेशिक सरकार के पास राष्ट्रवादी नेताओं को प्रांतीय राज्यपाल नियुक्त करने का कोई अधिकार नहीं था, और न ही गांधी को कभी ऐसा कोई पद दिया गया।<br>• <b>विकल्प B (क्षेत्र में सख्त कर्फ्यू लागू किया और मार्शल लॉ लगाया):</b> हालाँकि शुरुआती अधिकारियों ने धारा 144 के तहत गांधी को क्षेत्र छोड़ने का नोटिस दिया था, लेकिन सरकार ने मार्शल लॉ लगाने के बजाय अंततः जाँच समिति का गठन कर जन-दबाव के आगे घुटने टेक दिए।<br>• <b>विकल्प D (चंपारण को एक स्वतंत्र राज्य घोषित किया):</b> चंपारण आंदोलन के दौरान और उसके बाद भी सीधे ब्रिटिश प्रशासनिक नियंत्रण में बना रहा; इसे कभी भी कोई संप्रभु या स्वतंत्र राज्य घोषित नहीं किया गया।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Arrival in Patna & Motihari (April 1917) → Mass Peasant Mobilization (May–June 1917) → Champaran Agrarian Committee Appointed (June 1917) → Champaran Agrarian Act Passed (1918).<br>• <b>Significance for Bihar & National Movement:</b> Champaran marked Mahatma Gandhi's first successful civil disobedience experiment on Indian soil, introducing the strategy of localized peasant mobilisation to the national freedom struggle.<br>• <b>Key Figures Involved:</b> Prominent local leaders who supported Gandhi included Rajendra Prasad, J.B. Kripalani, Brajkishore Prasad, and Shambhu Saran.<br><b>Confusion Killer:</b><br>• <b>Champaran Agrarian Committee</b> (official inquiry committee formed in 1917 with Gandhi as a member to investigate planter exploitation) vs <b>Indigo Commission of 1860</b> (earlier commission established after the 1859 Bengal Indigo Revolt in Lower Bengal).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Status of Gandhi on the Committee</b> [69th BPSC / UPSC]<br><b>Myth:</b> Aspirants assume Gandhi appeared before the committee solely as an external witness or adversary.<br><b>Reality:</b> Gandhi was appointed as an official <i>member</i> of the Champaran Agrarian Committee, enabling him to directly negotiate and secure sweeping concessions for the tenant farmers.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> पटना व मोतिहारी आगमन (अप्रैल 1917) → व्यापक किसान गोलबंदी (मई-जून 1917) → चंपारण कृषि समिति का गठन (जून 1917) → चंपारण कृषि अधिनियम पारित (1918)।<br>• <b>बिहार और राष्ट्रीय आंदोलन के लिए महत्व:</b> चंपारण भारतीय भूमि पर महात्मा गांधी का पहला सफल सविनय अवज्ञा प्रयोग था, जिसने राष्ट्रीय स्वतंत्रता संग्राम को स्थानीय किसान गोलबंदी की ताकत दी।<br>• <b>प्रमुख सहयोगी:</b> गांधी का साथ देने वाले स्थानीय नेताओं में राजेंद्र प्रसाद, जे.बी. कृपलानी, ब्रजकिशोर प्रसाद और शंभू शरण शामिल थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण कृषि समिति</b> (1917 में बागवानों के शोषण की जाँच के लिए गांधी को सदस्य बनाकर गठित आधिकारिक समिति) बनाम <b>नील आयोग 1860</b> (निचले बंगाल में 1859 के बंगाल नील विद्रोह के बाद गठित पिछला आयोग)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: समिति में गांधी की आधिकारिक स्थिति</b> [69वीं BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि गांधी समिति के सामने केवल एक बाहरी गवाह या विरोधी के रूप में पेश हुए थे।<br><b>सत्य:</b> गांधी को चंपारण कृषि समिति के एक आधिकारिक <i>सदस्य</i> के रूप में नियुक्त किया गया था, जिससे उन्हें सीधे तौर पर किसानों के पक्ष में रियायतें सुरक्षित करने का अवसर मिला।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Rajkumar Shukla Persistence:</b> Rajkumar Shukla relentlessly tracked Mahatma Gandhi from the 1916 Lucknow Congress session across Cawnpore, Calcutta, and Patna until Gandhi finally agreed to visit Bihar.<br>• <b>The First Primary Schools:</b> Recognizing that social upliftment was as vital as legal reform, Gandhi arranged for volunteer teachers to set up primary schools in six remote Champaran villages during late 1917.",
-      "hi": "• <b>राजकुमार शुक्ल का अथक प्रयास:</b> राजकुमार शुक्ल ने 1916 के लखनऊ कांग्रेस अधिवेशन से लेकर कानपुर, कलकत्ता और पटना तक महात्मा गांधी का लगातार पीछा किया, तब जाकर गांधी बिहार आने के लिए राज़ी हुए।<br>• <b>पहले प्राथमिक विद्यालय:</b> यह पहचानते हुए कि सामाजिक उत्थान कानूनी सुधार जितना ही महत्वपूर्ण है, गांधी ने 1917 के अंत में चंपारण के छह दूरदराज के गाँवों में स्वयंसेवक शिक्षकों के माध्यम से प्राथमिक विद्यालय स्थापित करवाए।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p100_1_25",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "BPSC CDPO",
-      "stage": "Pre",
-      "date": "2018",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC CDPO"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2018",
-    "shift": "",
-    "q": {
-      "en": "When was Mahatma Gandhi prosecuted for the Champaran Satyagraha?",
-      "hi": "महात्मा गांधी पर चंपारण सत्याग्रह के लिए कब अभियोग चलाया गया था?"
-    },
-    "options": {
-      "en": [
-        "1916",
-        "1917",
-        "1918",
-        "1919",
-        "None of the above / More than one of the above"
-      ],
-      "hi": [
-        "1916",
-        "1917",
-        "1918",
-        "1919",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Historical Background & Arrival:</b> In April 1917, Mahatma Gandhi arrived in Champaran, Bihar, responding to an earnest invitation by peasant leader Rajkumar Shukla to investigate the brutal exploitation of cultivators under the oppressive Tinkathia system.<br>• <b>Main Event (Prosecution and Trial):</b> Defying official orders to leave the district, Gandhi was summoned before the district magistrate on <b>April 18, 1917</b>, facing formal prosecution for refusing to obey executive instructions under Section 144 of the Criminal Procedure Code.<br>• <b>Historical Turning Point:</b> Facing overwhelming public support of thousands of peasants outside the Motihari court, the British government dropped the case and permitted Gandhi to conduct his inquiry, marking the triumphant beginning of his first mass satyagraha in India.",
-      "hi": "• <b>ऐतिहासिक पृष्ठभूमि और आगमन:</b> अप्रैल 1917 में, किसान नेता राजकुमार शुक्ल के अनुरोध पर महात्मा गांधी तीनकटिया प्रणाली के तहत किसानों के भीषण शोषण की जाँच करने चंपारण, बिहार पहुँचे।<br>• <b>मुख्य घटना (अभियोग और मुकदमा):</b> जिले छोड़ने के आधिकारिक आदेशों की अवहेलना करने पर, गांधीजी को <b>18 अप्रैल 1917</b> को मजिस्ट्रेट के सामने पेश होने और फौजदारी प्रक्रिया संहिता की धारा 144 के तहत आदेश न मानने पर अभियोग का सामना करना पड़ा।<br>• <b>ऐतिहासिक मोड़:</b> मोतिहारी अदालत के बाहर हजारों किसानों के भारी समर्थन को देखकर ब्रिटिश सरकार ने मुकदमा वापस ले लिया और गांधीजी को अपनी जाँच जारी रखने की अनुमति दी, जो भारत में उनके पहले जन सत्याग्रह की विजयी शुरुआत थी।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (1916):</b> Represents the year of the Lucknow Session of the Indian National Congress where Rajkumar Shukla met Mahatma Gandhi, not the year of the Champaran prosecution.<br>• <b>Option C (1918):</b> Marks the year of the Ahmedabad Mill Strike and Kheda Satyagraha, both subsequent major Gandhian campaigns following the successful Champaran movement.<br>• <b>Option D (1919):</b> Corresponds to the year of the Rowlatt Satyagraha and the Jallianwala Bagh massacre, well after the Champaran campaign.<br>• <b>Option E (None of the above / More than one of the above):</b> Incorrect because Option B (1917) provides the exact and verified historical year of Gandhi's prosecution.",
-      "hi": "• <b>विकल्प A (1916):</b> यह भारतीय राष्ट्रीय कांग्रेस के लखनऊ अधिवेशन का वर्ष है जहाँ राजकुमार शुक्ल ने महात्मा गांधी से मुलाकात की थी, न कि चंपारण अभियोग का वर्ष।<br>• <b>विकल्प C (1918):</b> यह अहमदाबाद मिल हड़ताल और खेड़ा सत्याग्रह का वर्ष है, जो सफल चंपारण आंदोलन के बाद के अभियान थे।<br>• <b>विकल्प D (1919):</b> यह रौलट सत्याग्रह और जलियांवाला बाग हत्याकांड का वर्ष है, जो चंपारण अभियान के बाद का समय है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि विकल्प B (1917) गांधीजी के अभियोग का सटीक और सत्यापित ऐतिहासिक वर्ष है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>The Tinkathia System:</b> European planters forced Indian tenants compulsorily to cultivate indigo on 3/20th of their total land holdings under highly exploitative terms.<br>• <b>Chronology Chain:</b> Lucknow Session (1916) → Gandhi arrives in Champaran & Prosecution (April 1917) → Champaran Agrarian Act passed (1918).<br>• <b>Key Associates:</b> Brajkishore Prasad, Rajendra Prasad, J.B. Kripalani, and Mahadev Desai joined Gandhi to document cultivator testimonies.<br><b>Confusion Killer:</b><br>• <b>Champaran Satyagraha (1917)</b> was Gandhi's first civil disobedience movement against indigo planters in Bihar, whereas the <b>Kheda Satyagraha (1918)</b> was his first non-cooperation movement over land revenue remission in Gujarat.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Regional Satyagraha</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants mistakenly view Champaran as India's first all-India mass movement.<br><b>Reality:</b> Champaran was strictly a <b>regional local satyagraha</b> addressing an agrarian grievance; the Rowlatt Satyagraha (1919) was India's first mass all-India political movement.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>तीनकटिया प्रणाली:</b> यूरोपीय नील बागान मालिक किसानों को उनकी कुल जमीन के 3/20वें हिस्से पर अत्यधिक शोषित शर्तों के तहत अनिवार्य रूप से नील की खेती करने के लिए बाध्य करते थे।<br>• <b>कालक्रम श्रृंखला:</b> लखनऊ अधिवेशन (1916) → गांधीजी का चंपारण आगमन और अभियोग (अप्रैल 1917) → चंपारण कृषि अधिनियम पारित (1918)।<br>• <b>प्रमुख सहयोगी:</b> ब्रजकिशोर प्रसाद, राजेंद्र प्रसाद, जे.बी. कृपलानी और महादेव देसाई ने किसानों के बयानों को दर्ज करने में गांधीजी का साथ दिया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण सत्याग्रह (1917)</b> बिहार में नील बागान मालिकों के खिलाफ गांधीजी का पहला सविनय अवज्ञा आंदोलन था, जबकि <b>खेड़ा सत्याग्रह (1918)</b> गुजरात में भू-राजस्व माफी को लेकर उनका पहला असहयोग आंदोलन था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला अखिल भारतीय आंदोलन बनाम पहला क्षेत्रीय सत्याग्रह</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र गलती से चंपारण को भारत का पहला अखिल भारतीय जन आंदोलन मान लेते हैं।<br><b>सत्य:</b> चंपारण विशुद्ध रूप से एक <b>क्षेत्रीय स्थानीय सत्याग्रह</b> था जिसमें कृषि संबंधी शिकायत का समाधान किया गया; रौलट सत्याग्रह (1919) भारत का पहला व्यापक अखिल भारतीय राजनीतिक आंदोलन था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Secret Spy and the Loyal Cook:</b> During the 1917 inquiry, British intelligence officers closely monitored Gandhi, but his cook, Batuk Mian, secretly passed vital information and warned him about covert police traps.<br>• <b>Rabindranath Tagore's Title Conferment:</b> It was during the Champaran struggle that Rabindranath Tagore is widely believed to have first addressed Gandhi as <b>Mahatma</b> (Great Soul), cementing his mass moral authority across India.",
-      "hi": "• <b>गुप्त जासूस और वफादार रसोइया:</b> 1917 की जाँच के दौरान ब्रिटिश खुफिया अधिकारियों ने गांधीजी पर कड़ी नजर रखी, लेकिन उनके रसोइया बटुक मिया ने गुप्त रूप से महत्वपूर्ण जानकारी पहुँचाई और पुलिस के गुप्त जाल के प्रति आगाह किया।<br>• <b>रवींद्रनाथ टैगोर द्वारा उपाधि प्रदान करना:</b> चंपारण संघर्ष के दौरान ही रवींद्रनाथ टैगोर ने पहली बार गांधीजी को <b>महात्मा</b> कहकर संबोधित किया था, जिससे पूरे भारत में उनके नैतिक अधिकार को मजबूती मिली।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p100_2_26",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1997",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1997",
-    "shift": "",
-    "q": {
-      "en": "Who was not associated with the Champaran movement?",
-      "hi": "चंपारण आंदोलन से कौन संबंधित नहीं था?"
-    },
-    "options": {
-      "en": [
-        "Rajendra Prasad",
-        "Anugrah Narayan Sinha",
-        "J.B. Kripalani",
-        "Jayaprakash Narayan"
-      ],
-      "hi": [
-        "राजेंद्र प्रसाद",
-        "अनुग्रह नारायण सिन्हा",
-        "जे.बी. कृपलानी",
-        "जयप्रकाश नारायण"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Context of the 1917 Champaran Movement:</b> Launched by Mahatma Gandhi in April 1917 at the persistent request of Rajkumar Shukla, the Champaran Satyagraha challenged the oppressive <i>Tinkathia</i> system under which European planters forced Bihar peasants to cultivate indigo on 3/20th of their holdings.<br>• <b>Why Jayaprakash Narayan Was Not Associated:</b> Born on 11 October 1902 in Sitabdiara (Saran district, Bihar), <b>Jayaprakash Narayan (JP)</b> was barely a 14-year-old schoolboy in 1917. He entered active national politics only after returning from the United States in 1929—rising to prominence during the Civil Disobedience Movement (1932), the founding of the Congress Socialist Party (1934), and the 1942 Quit India Movement.<br>• <b>Outcome of the Movement:</b> Backed by senior Bihar lawyers and local organizers, Gandhi compelled the British administration to appoint the Champaran Agrarian Committee, abolishing <i>Tinkathia</i> and securing a 25% refund of illegal planter exactions.",
-      "hi": "• <b>1917 के चंपारण आंदोलन का संदर्भ:</b> राजकुमार शुक्ल के निरंतर आग्रह पर महात्मा गांधी द्वारा अप्रैल 1917 में प्रारंभ किए गए चंपारण सत्याग्रह का उद्देश्य उस दमनकारी <i>तिनकठिया प्रणाली</i> को समाप्त करना था, जिसके तहत यूरोपीय नील बागान मालिक बिहार के किसानों को उनकी भूमि के 3/20वें हिस्से पर नील उगाने के लिए विवश करते थे।<br>• <b>जयप्रकाश नारायण के असंबद्ध होने का कारण:</b> 11 अक्टूबर 1902 को सिताबदियारा (सारण जिला, बिहार) में जन्मे <b>जयप्रकाश नारायण (जे.पी.)</b> 1917 में मात्र 14 वर्ष के स्कूली छात्र थे। वे 1929 में अमेरिका से लौटने के बाद सक्रिय राजनीति में आए तथा सविनय अवज्ञा आंदोलन (1932), कांग्रेस सोशलिस्ट पार्टी की स्थापना (1934) और 1942 के भारत छोड़ो आंदोलन के दौरान राष्ट्रीय स्तर पर उभरे।<br>• <b>आंदोलन का परिणाम:</b> बिहार के प्रमुख वकीलों और स्थानीय कार्यकर्ताओं के सहयोग से गांधीजी ने ब्रिटिश प्रशासन को चंपारण कृषि समिति गठित करने पर विवश किया, जिससे <i>तिनकठिया प्रथा</i> समाप्त हुई और अवैध वसूली का 25% धन किसानों को लौटाया गया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Rajendra Prasad):</b> Incorrect because Dr. Rajendra Prasad was one of Gandhi's foremost legal lieutenants in Champaran, coordinating peasant testimonies and later authoring the authoritative chronicle <i>Satyagraha in Champaran</i> (1922).<br>• <b>Option B (Anugrah Narayan Sinha):</b> Incorrect because Anugrah Narayan Sinha (later Bihar's first Deputy Chief Minister and Finance Minister, revered as <i>Bihar Vibhuti</i>) worked tirelessly alongside Gandhi in Motihari and Bettiah to document planter atrocities.<br>• <b>Option C (J.B. Kripalani):</b> Incorrect because J.B. Kripalani resigned from his Muzaffarpur college professorship after welcoming Gandhi in April 1917 and served as a key organizer throughout the Champaran Satyagraha.",
-      "hi": "• <b>विकल्प A (राजेंद्र प्रसाद):</b> गलत है, क्योंकि डॉ. राजेंद्र प्रसाद चंपारण में गांधीजी के प्रमुख कानूनी सहयोगियों में से एक थे; उन्होंने किसानों के बयान व्यवस्थित किए और बाद में <i>सत्याग्रह इन चंपारण</i> (1922) नामक प्रामाणिक पुस्तक लिखी।<br>• <b>विकल्प B (अनुग्रह नारायण सिन्हा):</b> गलत है, क्योंकि अनुग्रह नारायण सिन्हा (जो बाद में बिहार के प्रथम उपमुख्यमंत्री एवं वित्त मंत्री बने और <i>बिहार विभूति</i> कहलाए) ने मोतिहारी और बेतिया में गांधीजी के साथ मिलकर बागान मालिकों के अत्याचारों का दस्तावेजीकरण किया।<br>• <b>विकल्प C (जे.बी. कृपलानी):</b> गलत है, क्योंकि अप्रैल 1917 में मुजफ्फरपुर में गांधीजी का स्वागत करने के बाद जे.बी. कृपलानी ने कॉलेज के प्राध्यापक पद से इस्तीफा दे दिया और पूरे चंपारण सत्याग्रह में प्रमुख संगठनकर्ता की भूमिका निभाई।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology of Champaran & JP's Later Political Arc:</b> Champaran Satyagraha (1917) → Champaran Agrarian Act (1918) → JP's higher studies in the USA (1922–1929) → Congress Socialist Party founded at Patna (1934) → JP's Hazaribagh Jail escape & Azad Dasta (1942).<br>• <b>Official Committee Nuance (BPSC High-Yield):</b> Gandhi himself sat as a member on the <b>Champaran Agrarian Committee (1917)</b> chaired by Sir Frank Sly; the committee recommended abolishing <i>Tinkathia</i> and refunding 25% of illegally enhanced dues (<i>sharahbeshi/tawan</i>).<br><b>Confusion Killer:</b><br>• <b>1917 Champaran Team (Early Bihar Gandhian Guard)</b> (Rajendra Prasad, Anugrah Narayan Sinha, Brajkishore Prasad, Mazharul Haque, J.B. Kripalani) vs <b>1934–1942 Socialist Brigade</b> (Jayaprakash Narayan, Ram Manohar Lohia, Yusuf Meherally, Minoo Masani).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Linking All Modern Bihar Icons to 1917</b> [BPSC]<br><b>Myth:</b> Because Jayaprakash Narayan and Shri Krishna Sinha became towering figures in Bihar politics alongside Rajendra Prasad and A.N. Sinha, students often include them in the 1917 Champaran team.<br><b>Reality:</b> Neither <b>Jayaprakash Narayan</b> (born 1902) nor <b>Ram Manohar Lohia</b> (born 1910) participated in Champaran (1917); both belong to the post-1930 nationalist and socialist era.<br><b>Trap 2: 25% vs 100% Refund Compromise</b> [BPSC / UPPSC]<br><b>Myth:</b> Candidates assume Gandhi forced the European planters to refund 100% of the illegal exactions taken from peasants.<br><b>Reality:</b> Gandhi deliberately settled for a <b>25% refund</b>, reasoning that compelling the planters to surrender even part of the money broke their prestige and ended their unchecked dominance.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चंपारण एवं जे.पी. के परवर्ती राजनीतिक काल का क्रम:</b> चंपारण सत्याग्रह (1917) → चंपारण कृषि अधिनियम (1918) → जे.पी. का अमेरिका में उच्च अध्ययन (1922–1929) → पटना में कांग्रेस सोशलिस्ट पार्टी की स्थापना (1934) → हजारीबाग जेल से पलायन एवं आज़ाद दस्ता (1942)।<br>• <b>सरकारी समिति से जुड़े महत्वपूर्ण तथ्य:</b> सर फ्रैंक स्लाई की अध्यक्षता वाली <b>चंपारण कृषि समिति (1917)</b> में गांधीजी स्वयं एक सदस्य थे; इस समिति ने <i>तिनकठिया</i> समाप्त करने और अवैध रूप से वसूली गई राशि (<i>शरहबेशी/तावान</i>) का 25% लौटाने की सिफारिश की।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>1917 चंपारण दल (बिहार का प्रारंभिक गांधीवादी नेतृत्व)</b> (राजेंद्र प्रसाद, अनुग्रह नारायण सिन्हा, ब्रजकिशोर प्रसाद, मजहरुल हक, जे.बी. कृपलानी) बनाम <b>1934–1942 की समाजवादी पीढ़ी</b> (जयप्रकाश नारायण, राम मनोहर लोहिया, यूसुफ मेहरअली, मीनू मसानी)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: बिहार के सभी प्रमुख नेताओं को 1917 से जोड़ना</b> [BPSC]<br><b>भ्रम:</b> राजेंद्र प्रसाद और अनुग्रह नारायण सिन्हा के समकालीन मानकर छात्र जयप्रकाश नारायण जैसे बिहार के अन्य बड़े नेताओं को भी 1917 के चंपारण सत्याग्रह से जोड़ देते हैं।<br><b>सत्य:</b> <b>जयप्रकाश नारायण</b> (जन्म 1902) और <b>राम मनोहर लोहिया</b> (जन्म 1910) दोनों ही चंपारण (1917) में शामिल नहीं थे; दोनों का सक्रिय योगदान 1930 के बाद के राष्ट्रवादी और समाजवादी चरण से जुड़ा है।<br><b>ट्रैप 2: 25% बनाम 100% धन वापसी समझौता</b> [BPSC / UPPSC]<br><b>भ्रम:</b> अभ्यर्थी मान लेते हैं कि गांधीजी ने बागान मालिकों को अवैध वसूली का 100% हिस्सा वापस करने के लिए बाध्य किया था।<br><b>सत्य:</b> गांधीजी ने जानबूझकर <b>25% वापसी</b> पर समझौता स्वीकार किया, क्योंकि उनके अनुसार धन का एक अंश लौटाना भी बागान मालिकों की प्रतिष्ठा और निरंकुश दबदबे को तोड़ने के लिए पर्याप्त था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Torchlight Carriage Procession in Muzaffarpur:</b> When Gandhi alighted at Muzaffarpur near midnight on 10 April 1917, J.B. Kripalani mobilized his college students to unharness the horses and pull Gandhi's carriage themselves; when the British principal threatened disciplinary action, Kripalani resigned and walked into the Champaran struggle.<br>• <b>Self-Reliant Funding & Refusal of Outside Money:</b> During the Champaran inquiry, affluent supporters from other provinces offered substantial donations to finance the agitation. Gandhi refused every single rupee from outside, insisting that Bihar lawyers like Rajendra Prasad and Anugrah Narayan Sinha pool their own household resources so the movement remained morally self-sufficient.",
-      "hi": "• <b>मुजफ्फरपुर में मशाल जुलूस और बग्घी खींचने की घटना:</b> 10 अप्रैल 1917 की मध्यरात्रि को जब गांधीजी मुजफ्फरपुर स्टेशन पर उतरे, तब जे.बी. कृपलानी ने अपने कॉलेज के छात्रों के साथ उनकी बग्घी के घोड़े खोलकर स्वयं बग्घी खींची; जब ब्रिटिश प्राचार्य ने अनुशासनात्मक कार्रवाई की धमकी दी, तो कृपलानी ने नौकरी छोड़कर चंपारण सत्याग्रह का मार्ग चुना।<br>• <b>बाहरी चंदे से इनकार और आत्मनिर्भरता:</b> चंपारण जांच के दौरान अन्य प्रांतों के धनाढ्य समर्थकों ने आंदोलन चलाने के लिए बड़ी धनराशि देने की पेशकश की। गांधीजी ने बाहर से एक भी रुपया लेने से मना कर दिया और राजेंद्र प्रसाद तथा अनुग्रह नारायण सिन्हा जैसे स्थानीय वकीलों से अपने संसाधनों से खर्च चलाने का आग्रह किया।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p100_3_27",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2021",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2021",
-    "shift": "",
-    "q": {
-      "en": "Who is not associated with the Champaran Satyagraha of 1917?",
-      "hi": "ई. स. 1917 के चंपारण सत्याग्रह से कौन संबंधित नहीं है?"
-    },
-    "options": {
-      "en": [
-        "J.B. Kripalani",
-        "Rajkumar Shukla",
-        "Rajendra Prasad",
-        "Ram Manohar Lohia",
-        "None of the above / More than one of the above"
-      ],
-      "hi": [
-        "जे.बी. कृपलानी",
-        "राजकुमार शुक्ल",
-        "राजेंद्र प्रसाद",
-        "राम मनोहर लोहिया",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Background of the 1917 Satyagraha:</b> Under the exploitative <i>Tinkathia</i> system in Champaran (North Bihar), European indigo planters compelled peasants to grow indigo on 3/20th of their best agricultural land. Persistently persuaded by local cultivator Rajkumar Shukla at the 1916 Lucknow Congress, Mahatma Gandhi reached Champaran in April 1917 to investigate peasant grievances.<br>• <b>Why Ram Manohar Lohia Was Not Associated:</b> Born on 23 March 1910 in Akbarpur (Uttar Pradesh), <b>Ram Manohar Lohia</b> was only seven years old in 1917. He entered active Indian politics in the 1930s after completing his doctorate in Germany, co-founding the Congress Socialist Party (1934) and leading the underground Congress Radio during the 1942 Quit India Movement.<br>• <b>Historical Impact:</b> Champaran marked Gandhi's first successful Civil Disobedience experiment in India, culminating in the Champaran Agrarian Act (1918) that abolished the <i>Tinkathia</i> system.",
-      "hi": "• <b>1917 के चंपारण सत्याग्रह की पृष्ठभूमि:</b> उत्तरी बिहार के चंपारण में शोषणकारी <i>तिनकठिया प्रणाली</i> के तहत यूरोपीय नील बागान मालिक किसानों को उनकी भूमि के 3/20वें हिस्से पर जबरन नील की खेती करने के लिए बाध्य करते थे। 1916 के लखनऊ कांग्रेस अधिवेशन में स्थानीय किसान राजकुमार शुक्ल के निरंतर आग्रह पर महात्मा गांधी अप्रैल 1917 में चंपारण पहुँचे।<br>• <b>राम मनोहर लोहिया का संबंध न होने का कारण:</b> 23 मार्च 1910 को अकबरपुर (उत्तर प्रदेश) में जन्मे <b>राम मनोहर लोहिया</b> 1917 में मात्र सात वर्ष के बालक थे। उन्होंने जर्मनी से डॉक्टरेट की उपाधि के बाद 1930 के दशक में सक्रिय राजनीति में प्रवेश किया, कांग्रेस सोशलिस्ट पार्टी (1934) की सह-स्थापना की और 1942 के भारत छोड़ो आंदोलन में भूमिगत कांग्रेस रेडियो का संचालन किया।<br>• <b>ऐतिहासिक परिणाम:</b> चंपारण भारत में गांधीजी का पहला सफल सविनय अवज्ञा प्रयोग था, जिसके परिणामस्वरूप चंपारण कृषि अधिनियम (1918) पारित हुआ और <i>तिनकठिया प्रणाली</i> समाप्त हुई।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (J.B. Kripalani):</b> Incorrect because Acharya J.B. Kripalani was teaching at Greer Bhumihar Brahman College (now L.S. College) in Muzaffarpur in 1917, welcomed Gandhi at Muzaffarpur station on 10 April 1917, and joined the inquiry.<br>• <b>Option B (Rajkumar Shukla):</b> Incorrect because Rajkumar Shukla, a peasant from Murli Bharahwa village in Champaran, doggedly followed Gandhi from Lucknow (1916) to Cawnpore and Calcutta until Gandhi agreed to visit Champaran.<br>• <b>Option C (Rajendra Prasad):</b> Incorrect because Dr. Rajendra Prasad, then a young Patna High Court lawyer, worked closely with Gandhi in Motihari and Bettiah to record thousands of peasant statements alongside Brajkishore Prasad and Anugrah Narayan Sinha.<br>• <b>Option E (None of the above / More than one of the above):</b> Incorrect because Option D (Ram Manohar Lohia) is unambiguously the single leader listed who had no connection with the 1917 Champaran Satyagraha.",
-      "hi": "• <b>विकल्प A (जे.बी. कृपलानी):</b> गलत है, क्योंकि 1917 में आचार्य जे.बी. कृपलानी मुजफ्फरपुर के जी.बी.बी. कॉलेज (अब एल.एस. कॉलेज) में प्राध्यापक थे; उन्होंने 10 अप्रैल 1917 को मुजफ्फरपुर स्टेशन पर गांधीजी का स्वागत किया और जांच अभियान में सक्रिय रूप से जुड़े।<br>• <b>विकल्प B (राजकुमार शुक्ल):</b> गलत है, क्योंकि चंपारण के मुरली भरहवा गाँव के निवासी राजकुमार शुक्ल ने 1916 के लखनऊ अधिवेशन से लेकर कानपुर और कलकत्ता तक गांधीजी का पीछा कर उन्हें चंपारण आने के लिए राजी किया था।<br>• <b>विकल्प C (राजेंद्र प्रसाद):</b> गलत है, क्योंकि पटना उच्च न्यायालय के युवा अधिवक्ता डॉ. राजेंद्र प्रसाद ने मोतिहारी और बेतिया में ब्रजकिशोर प्रसाद तथा अनुग्रह नारायण सिन्हा के साथ मिलकर हजारों किसानों के बयान दर्ज किए थे।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> गलत है, क्योंकि दिए गए विकल्पों में केवल विकल्प D (राम मनोहर लोहिया) ही स्पष्ट रूप से 1917 के चंपारण सत्याग्रह से असंबंधित थे।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology of Champaran Satyagraha:</b> Rajkumar Shukla meets Gandhi at Lucknow Congress (Dec 1916) → Gandhi reaches Patna & Muzaffarpur (10 April 1917) → Motihari arrival & defiance of prohibitory order (15–18 April 1917) → Champaran Agrarian Committee appointed under F.G. Sly (June 1917) → Champaran Agrarian Act ends <i>Tinkathia</i> (1918).<br>• <b>Key Associates in Bihar:</b> Rajendra Prasad, Brajkishore Prasad, Anugrah Narayan Sinha, Mazharul Haque, J.B. Kripalani, Mahadev Desai, Narhari Parekh, Shambhu Sharan Varma, and Gorakh Prasad.<br><b>Confusion Killer:</b><br>• <b>1917 Champaran Associates</b> (Gandhian legal and grassroots team: Rajendra Prasad, Brajkishore Prasad, A.N. Sinha, J.B. Kripalani, Rajkumar Shukla) vs <b>1934–1942 Socialist Leaders</b> (Congress Socialist Party pioneers: Jayaprakash Narayan, Ram Manohar Lohia, Acharya Narendra Dev, Aruna Asaf Ali).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Civil Disobedience vs First Hunger Strike</b> [BPSC / CDS]<br><b>Myth:</b> Candidates frequently confuse the exact Gandhian methods introduced in Champaran, Ahmedabad, and Kheda (1917–1918).<br><b>Reality:</b> <b>Champaran (1917)</b> was Gandhi's first <b>Civil Disobedience</b> in India; <b>Ahmedabad Mill Strike (Feb–March 1918)</b> was his first <b>Hunger Strike</b>; and <b>Kheda (March 1918)</b> was his first <b>Non-Cooperation</b>.<br><b>Trap 2: Who Opposed Gandhi's Champaran Satyagraha?</b> [BPSC]<br><b>Myth:</b> Aspirants assume all future peasant leaders supported Gandhi's 1917 Champaran intervention.<br><b>Reality:</b> Alongside the Bihar Planters' Association, <b>N.G. Ranga</b> later criticized Gandhi's Champaran Satyagraha for focusing only on the indigo grievance rather than broader zamindari abolition.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चंपारण सत्याग्रह का कालक्रम:</b> लखनऊ अधिवेशन में राजकुमार शुक्ल की गांधीजी से भेंट (दिसंबर 1916) → गांधीजी का पटना व मुजफ्फरपुर आगमन (10 अप्रैल 1917) → मोतिहारी आगमन और निषेधाज्ञा की अवहेलना (15–18 अप्रैल 1917) → एफ.जी. स्लाई की अध्यक्षता में चंपारण कृषि समिति का गठन (जून 1917) → चंपारण कृषि अधिनियम द्वारा <i>तिनकठिया</i> की समाप्ति (1918)।<br>• <b>बिहार के प्रमुख सहयोगी:</b> राजेंद्र प्रसाद, ब्रजकिशोर प्रसाद, अनुग्रह नारायण सिन्हा, मजहरुल हक, जे.बी. कृपलानी, महादेव देसाई, नरहरि पारिख, शंभू शरण वर्मा और गोरख प्रसाद।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>1917 चंपारण के सहयोगी</b> (गांधीवादी वकील और स्थानीय संगठनकर्ता: राजेंद्र प्रसाद, ब्रजकिशोर प्रसाद, अनुग्रह नारायण सिन्हा, जे.बी. कृपलानी, राजकुमार शुक्ल) बनाम <b>1934–1942 के समाजवादी नेता</b> (कांग्रेस सोशलिस्ट पार्टी के नेता: जयप्रकाश नारायण, राम मनोहर लोहिया, आचार्य नरेंद्र देव, अरुणा आसफ अली)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रथम सविनय अवज्ञा बनाम प्रथम भूख हड़ताल</b> [BPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी चंपारण, अहमदाबाद और खेड़ा (1917–1918) में अपनाए गए विशिष्ट गांधीवादी तरीकों को आपस में मिला देते हैं।<br><b>सत्य:</b> <b>चंपारण (1917)</b> भारत में गांधीजी का पहला <b>सविनय अवज्ञा</b> प्रयोग था; <b>अहमदाबाद मिल हड़ताल (फरवरी–मार्च 1918)</b> उनकी पहली <b>भूख हड़ताल</b> थी; और <b>खेड़ा (मार्च 1918)</b> उनका पहला <b>असहयोग</b> आंदोलन था।<br><b>ट्रैप 2: चंपारण सत्याग्रह के आलोचक</b> [BPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि सभी भावी किसान नेताओं ने गांधीजी के 1917 के चंपारण हस्तक्षेप का समर्थन किया था।<br><b>सत्य:</b> बिहार प्लांटर्स एसोसिएशन के साथ-साथ किसान नेता <b>एन.जी. रंगा</b> ने भी आगे चलकर केवल नील की समस्या तक सीमित रहने के कारण गांधीजी के चंपारण सत्याग्रह का विरोध किया था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Midnight Snub at Rajendra Prasad's House:</b> When Rajkumar Shukla escorted Gandhi to Rajendra Prasad's Patna residence in April 1917, Prasad was out of station in Puri. Assuming the simply clad Gandhi was an ordinary peasant companion of Shukla, the household servants barred him from using the indoor bathroom and drawing water from the well until Mazharul Haque arrived and took him to his own home.<br>• <b>Batak Mian Ansari & the Poisoned Milk Plot:</b> In Motihari, a hostile British estate manager named Erwin coerced Gandhi's cook, <b>Batak Mian Ansari</b>, into serving Gandhi a glass of poisoned milk. Choosing conscience over fear of torture and ruin, Batak Mian broke down as he handed the tray to Rajendra Prasad and revealed the conspiracy, saving Gandhi's life.",
-      "hi": "• <b>राजेंद्र प्रसाद के घर पर हुआ प्रारंभिक व्यवहार:</b> अप्रैल 1917 में जब राजकुमार शुक्ल गांधीजी को पटना में राजेंद्र प्रसाद के आवास पर ले गए, तब प्रसाद पुरी गए हुए थे। धोती-कुर्ता पहने गांधीजी को शुक्ल का सामान्य ग्रामीण साथी समझकर घर के नौकरों ने उन्हें भीतरी शौचालय के उपयोग और कुएँ से पानी निकालने से रोक दिया; बाद में मजहरुल हक ने आकर गांधीजी को अपने घर ठहराया।<br>• <b>बतक मियाँ अंसारी और ज़हरीले दूध की साज़िश:</b> मोतिहारी में एक क्रोधित ब्रिटिश कोठी मैनेजर इरविन ने गांधीजी के रसोइये <b>बतक मियाँ अंसारी</b> को धमकाकर गांधीजी को ज़हर मिला दूध पिलाने के लिए मजबूर किया। यातना और बेदखली के भय के बावजूद बतक मियाँ ने राजेंद्र प्रसाद को ट्रे देते समय रोते हुए साज़िश का भंडाफोड़ कर दिया और गांधीजी के प्राण बचाए।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p100_4_28",
-    "subject": "History",
-    "topic": "Champaran Satyagraha",
-    "source": {
-      "exam": "BPSC CDPO",
-      "stage": "Pre",
-      "date": "2018",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC CDPO"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2018",
-    "shift": "",
-    "q": {
-      "en": "If the farmers wanted exemption from indigo cultivation, which compensation tax did they have to pay?",
-      "hi": "यदि नील की खेती करने से छूट चाहते, तो नील के किसानों को कौन-सा क्षतिपूर्ति कर देना पड़ता था?"
-    },
-    "options": {
-      "en": [
-        "Batta",
-        "Jizya",
-        "Tawan",
-        "Nazrana",
-        "None of the above / More than one of the above"
-      ],
-      "hi": [
-        "बट्टा",
-        "जजिया",
-        "तवान",
-        "नजराना",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Background & Tinkathia Burden:</b> Under the exploitative <i>Tinkathia</i> system enforced by European planters in Champaran, Bihar, Indian tenants were legally bound to cultivate indigo on 3/20th of their landholdings.<br>• <b>Imposition of Tawan:</b> When synthetic German dyes entered global markets and reduced indigo demand, European planters sought to release farmers from indigo cultivation only on the condition of extorting exorbitant compensation fees known as <b>Tawan</b> and heavy illegal enhancements (<i>abwab</i>).<br>• <b>Historical Outcome & Mahatma Gandhi's Intervention:</b> Mahatma Gandhi arrived in Champaran in April 1917, led the historic Satyagraha inquiry, and successfully compelled the colonial government to abolish the <i>Tinkathia</i> system, securing a 25 percent refund of the illegally collected Tawan taxes for the distressed peasantry.",
-      "hi": "• <b>पृष्ठभूमि और तिनकठिया प्रथा:</b> बिहार के चंपारण में यूरोपीय बागान मालिकों द्वारा थोपी गई दमघोंटू <i>तिनकठिया</i> व्यवस्था के तहत, भारतीय किसानों को अपनी जमीन के 3/20वें हिस्से पर अनिवार्य रूप से नील की खेती करनी पड़ती थी।<br>• <b>तवान कर का थोपा जाना:</b> जब जर्मन सिंथेटिक रंगों ने वैश्विक बाजार में प्रवेश किया और नील की माँग घट गई, तब यूरोपीय नील-मालिकों ने किसानों को नील की खेती से मुक्ति देने के एवज में भारी क्षतिपूर्ति शुल्क वसूला, जिसे <b>तवान</b> कहा जाता था।<br>• <b>ऐतिहासिक परिणाम और महात्मा गांधी का हस्तक्षेप:</b> महात्मा गांधी अप्रैल 1917 में चंपारण पहुँचे, ऐतिहासिक सत्याग्रह जाँच का नेतृत्व किया और औपनिवेशिक सरकार को तिनकठिया प्रथा समाप्त करने तथा अवैध रूप से वसूले गए तवान कर का 25 प्रतिशत हिस्सा किसानों को वापस करने के लिए बाध्य किया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Batta):</b> Batta historically referred to a commission or discount charged on the exchange of old or debased coins during the late Mughal and early Company rule, unrelated to indigo farming.<br>• <b>Option B (Jizya):</b> Jizya was a historical religious tax levied by Muslim rulers on non-Muslim subjects (Zimmis) within an Islamic state, abolished by Mughal Emperor Akbar and later reimposed by Aurangzeb.<br>• <b>Option D (Nazrana):</b> Nazrana was a customary ceremonial tribute or gift offered by a subordinate feudatory or tenant to a king, landlord, or superior authority upon succession or official meetings, not an indigo exemption fee.<br>• <b>Option E (None of the above / More than one of the above):</b> Incorrect because Option C (Tawan) is the exact factual compensation tax associated with indigo exemption in Champaran.",
-      "hi": "• <b>विकल्प A (बट्टा):</b> बट्टा ऐतिहासिक रूप से उत्तरवर्ती मुगल और शुरुआती कंपनी काल में पुराने या घिसे हुए सिक्कों के विनिमय पर लगने वाले कमीशन या छूट को कहा जाता था, जिसका नील की खेती से कोई संबंध नहीं है।<br>• <b>विकल्प B (जजिया):</b> जजिया एक ऐतिहासिक धार्मिक कर था जिसे मुस्लिम शासकों द्वारा अपने राज्य में गैर-मुस्लिम प्रजा (जिम्मी) पर लगाया जाता था; इसे अकबर ने समाप्त किया था और बाद में औरंगजेब ने फिर से लगाया था।<br>• <b>विकल्प D (नजराना):</b> नजराना उत्तराधिकार या आधिकारिक मुलाक़ातों के समय किसी अधीनस्थ सामंत या रैयत द्वारा राजा या जमींदार को भेंट किया जाने वाला पारंपरिक उपहार या शुल्क था, न कि नील से मुक्ति का कर।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि विकल्प C (तवान) चंपारण में नील की छूट से जुड़ा एकमात्र सटीक क्षतिपूर्ति कर है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology of Champaran Resistance:</b> Tinkathia System Exploitation → Gandhi's Arrival in Muzaffarpur and Motihari (April 1917) → Formation of Champaran Agrarian Committee → Enactment of Champaran Agrarian Act (1918) abolishing forced indigo cultivation.<br>• <b>Key Figures Associated:</b> Rajkumar Shukla (who invited Gandhi to Champaran), Brajkishore Prasad, J.B. Kripalani, Dr. Rajendra Prasad, and Mahadev Desai.<br>• <b>Significance for Indian National Movement:</b> Champaran Satyagraha marked Mahatma Gandhi's first successful civil disobedience movement on Indian soil, elevating him to national leadership.<br><b>Confusion Killer:</b><br>• <b>Tawan</b> (The heavy cash compensation extracted by European planters from peasants wanting release from indigo cultivation) vs <b>Abwab</b> (The miscellaneous illegal cesses and local levies forcibly collected by landlords over and above the regular land revenue).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusion Between Tawan and Tinkathia Ratio</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse the <i>Tinkathia</i> land proportion rule with the <i>Tawan</i> monetary compensation tax.<br><b>Reality:</b> <i>Tinkathia</i> refers strictly to cultivating indigo on 3/20th of land, whereas <i>Tawan</i> is the punitive cash penalty extorted from farmers to cancel that indigo obligation.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चंपारण आंदोलन की कालक्रम श्रृंखला:</b> तिनकठिया प्रथा का शोषण → गांधीजी का मुजफ्फरपुर और मोतिहारी आगमन (अप्रैल 1917) → चंपारण कृषि समिति का गठन → चंपारण कृषि अधिनियम (1918) द्वारा जबरन नील की खेती की समाप्ति।<br>• <b>प्रमुख हस्तियां:</b> राजकुमार शुक्ल (जिन्होंने गांधीजी को आमंत्रित किया), ब्रजकिशोर प्रसाद, जे.बी. कृपलानी, डॉ. राजेंद्र प्रसाद और महादेव देसाई।<br>• <b>राष्ट्रीय आंदोलन में महत्व:</b> चंपारण सत्याग्रह भारतीय भूमि पर महात्मा गांधी का पहला सफल सविनय अवज्ञा आंदोलन था, जिसने उन्हें राष्ट्रीय फलक पर स्थापित किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>तवान</b> (European planters द्वारा नील की खेती से मुक्ति के बदले किसानों से वसूला जाने वाला भारी नकद क्षतिपूर्ति शुल्क) बनाम <b>अवाब</b> (जमींदारों द्वारा नियमित भू-राजस्व के अलावा जबरन वसूले जाने वाले अन्य अवैध उपकर व स्थानीय कर)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: तवान और तिनकठिया अनुपात में भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र <i>तिनकठिया</i> भू-अनुपात नियम को <i>तवान</i> मौद्रिक क्षतिपूर्ति कर समझ बैठते हैं।<br><b>सत्य:</b> <i>तिनकठिया</i> का संबंध जमीन के 3/20वें हिस्से पर नील उगाने से है, जबकि <i>तवान</i> उस नील की बाध्यता को रद्द करने के लिए किसानों से वसूला गया दंडस्वरूप नकद जुर्माना था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Reluctant Invitee (1916):</b> Rajkumar Shukla relentlessly pursued Mahatma Gandhi across the 1916 Lucknow Congress session and various cities for months, eventually convincing him to visit Bihar with the famous quote: '<i>Respected Gandhi ji, please come to Champaran and see the misery of our cultivators with your own eyes.</i>'<br>• <b>Tagore's Title Conferment:</b> Following the moral triumph of the Champaran Satyagraha in 1917, Rabindranath Tagore is widely credited with addressing Gandhi as 'Mahatma' (Great Soul) in public appreciation of his selfless leadership.",
-      "hi": "• <b>राजकुमार शुक्ल की जिद (1916):</b> राजकुमार शुक्ल ने 1916 के लखनऊ अधिवेशन और विभिन्न शहरों में महीनों तक महात्मा गांधी का पीछा किया और अंततः उन्हें इस प्रसिद्ध आग्रह के साथ बिहार आने के लिए मना लिया: '<i>माननीय गांधी जी, कृपया चंपारण आइए और अपनी आँखों से हमारे किसानों की पीड़ा देखिए।</i>'<br>• <b>महात्मा की उपाधि:</b> 1917 के चंपारण सत्याग्रह की नैतिक विजय के बाद, रबींद्रनाथ Tagore ने उनके निस्वार्थ नेतृत्व की सराहना करते हुए पहली बार उन्हें सार्वजनिक रूप से 'महात्मा' कहकर संबोधित किया था।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p100_5_29",
-    "subject": "History",
-    "topic": "Gandhian Era",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1994",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1994",
-    "shift": "",
-    "q": {
-      "en": "Who participated in the Satyagraha led by Gandhiji in Ahmedabad in 1917-18?",
-      "hi": "1917-18 में अहमदाबाद में गांधीजी द्वारा चलाए गए सत्याग्रह में किसने हिस्सा लिया था?"
-    },
-    "options": {
-      "en": [
-        "Peasant class",
-        "Industrial workers",
-        "Public",
-        "Labourers"
-      ],
-      "hi": [
-        "कृषक वर्ग",
-        "औद्योगिक कर्मी",
-        "जनता",
-        "मजदूर"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Background: The Plague Bonus Dispute (1918):</b> Following the Champaran Satyagraha, Gandhiji intervened in a conflict between Ahmedabad mill owners and workers. The workers demanded a 50% wage hike to cope with the inflation caused by World War I and the plague, while owners offered only 20%.<br>• <b>Main Event: The Ahmedabad Mill Strike (1918):</b> Gandhiji advised the workers to strike and demand a 35% increase. He undertook his first hunger strike in India to pressure the mill owners, leading to a successful arbitration that granted the workers their 35% demand.<br>• <b>Historical Outcome:</b> This event established the effectiveness of the hunger strike as a tool of non-violent resistance and solidified Gandhiji's leadership among the industrial working class.",
-      "hi": "• <b>पृष्ठभूमि: प्लेग बोनस विवाद (1918):</b> चंपारण सत्याग्रह की सफलता के बाद, गांधीजी ने अहमदाबाद के मिल मालिकों और श्रमिकों के बीच विवाद में हस्तक्षेप किया। प्रथम विश्व युद्ध और प्लेग के कारण बढ़ी महंगाई से निपटने के लिए श्रमिकों ने 50% वेतन वृद्धि की मांग की, जबकि मालिक केवल 20% देने को तैयार थे।<br>• <b>मुख्य घटना: अहमदाबाद मिल हड़ताल (1918):</b> गांधीजी ने श्रमिकों को हड़ताल करने और 35% वृद्धि की मांग करने की सलाह दी। उन्होंने मिल मालिकों पर दबाव बनाने के लिए भारत में अपना पहला आमरण अनशन किया, जिसके परिणामस्वरूप मध्यस्थता सफल रही और श्रमिकों को 35% वेतन वृद्धि मिली।<br>• <b>ऐतिहासिक परिणाम:</b> इस घटना ने अहिंसक प्रतिरोध के साधन के रूप में आमरण अनशन की प्रभावशीलता को स्थापित किया और औद्योगिक श्रमिक वर्ग के बीच गांधीजी के नेतृत्व को मजबूत किया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Peasant class):</b> This refers to the Champaran Satyagraha (1917) in Bihar, where Gandhiji supported indigo farmers against the Tinkathia system.<br>• <b>Option B (Industrial workers):</b> While technically correct as a subset, 'Labourers' (Option D) is the specific term used in historical records and the official commission answer for this movement.<br>• <b>Option C (Public):</b> This is too broad; the movement was a specific industrial dispute between mill owners and their employees, not a general public protest.",
-      "hi": "• <b>विकल्प A (कृषक वर्ग):</b> यह बिहार में हुए चंपारण सत्याग्रह (1917) को संदर्भित करता है, जहाँ गांधीजी ने तिनकठिया प्रणाली के विरुद्ध नील किसानों का समर्थन किया था।<br>• <b>विकल्प B (औद्योगिक कर्मी):</b> हालांकि यह तकनीकी रूप से सही है, लेकिन 'मजदूर' (विकल्प D) वह विशिष्ट शब्द है जो ऐतिहासिक अभिलेखों और आधिकारिक आयोग के उत्तर में इस आंदोलन के लिए उपयोग किया गया है।<br>• <b>विकल्प C (जनता):</b> यह बहुत व्यापक है; यह आंदोलन मिल मालिकों और उनके कर्मचारियों के बीच एक विशिष्ट औद्योगिक विवाद था, न कि कोई सामान्य सार्वजनिक विरोध।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Champaran (1917) → Ahmedabad Mill Strike (March 1918) → Kheda Satyagraha (March 1918).<br>• <b>Gandhian Methods:</b> Ahmedabad was the first instance where Gandhiji used the 'hunger strike' (fasting) as a weapon of protest.<br>• <b>Bihar Linkage:</b> The success in Champaran (1917) gave Gandhiji the national stature required to lead the industrial workers in Ahmedabad just months later.<br><b>Confusion Killer:</b><br>• <b>Ahmedabad Mill Strike (1918) vs Kheda Satyagraha (1918):</b> Ahmedabad was an industrial dispute involving mill owners and workers over wages, whereas Kheda was an agrarian struggle involving peasants and the British government over land revenue collection during crop failure.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'First' Hunger Strike</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the first 'Satyagraha' (Champaran) with the first 'Hunger Strike' (Ahmedabad).<br><b>Reality:</b> Champaran was the first Civil Disobedience movement, while Ahmedabad was the first time he used a hunger strike as a tool.<br><b>Trap 2: Wage Percentage Trap</b> [SSC / BPSC]<br><b>Myth:</b> Students assume workers demanded 100% or that the owners gave in to the full 50% demand.<br><b>Reality:</b> The demand was 50%, the offer was 20%, and the final settlement was 35%.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> चंपारण (1917) → अहमदाबाद मिल हड़ताल (मार्च 1918) → खेड़ा सत्याग्रह (मार्च 1918)।<br>• <b>गांधीवादी तरीके:</b> अहमदाबाद पहला उदाहरण था जहाँ गांधीजी ने विरोध के हथियार के रूप में 'आमरण अनशन' (उपवास) का उपयोग किया।<br>• <b>बिहार संबंध:</b> चंपारण (1917) की सफलता ने गांधीजी को वह राष्ट्रीय कद दिया जिसकी आवश्यकता कुछ ही महीनों बाद अहमदाबाद में औद्योगिक श्रमिकों का नेतृत्व करने के लिए पड़ी थी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अहमदाबाद मिल हड़ताल (1918) बनाम खेड़ा सत्याग्रह (1918):</b> अहमदाबाद मिल मालिकों और श्रमिकों के बीच वेतन को लेकर एक औद्योगिक विवाद था, जबकि खेड़ा फसल खराब होने के दौरान किसानों और ब्रिटिश सरकार के बीच भू-राजस्व वसूली को लेकर एक कृषि संघर्ष था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'पहला' आमरण अनशन</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर पहले 'सत्याग्रह' (चंपारण) और पहले 'आमरण अनशन' (अहमदाबाद) में भ्रमित हो जाते हैं।<br><b>सत्य:</b> चंपारण पहला सविनय अवज्ञा आंदोलन था, जबकि अहमदाबाद वह पहली घटना थी जहाँ उन्होंने हथियार के रूप में आमरण अनशन का उपयोग किया।<br><b>ट्रैप 2: वेतन प्रतिशत ट्रैप</b> [SSC / BPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि श्रमिकों ने 100% की मांग की थी या मालिकों ने पूरी 50% मांग मान ली थी।<br><b>सत्य:</b> मांग 50% की थी, प्रस्ताव 20% का था, और अंतिम समझौता 35% पर हुआ था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>Anasuya Sarabhai's Role:</b> The strike was initiated with the support of Anasuya Sarabhai, a social worker and the sister of Ambalal Sarabhai, the president of the Mill Owners' Association. Her support for the workers against her own brother highlighted the moral weight of the cause.<br>• <b>The 35% Compromise:</b> The final 35% increase was suggested by the arbitrator Anandshankar Dhruva, which became the benchmark for industrial wage settlements in the region for years to come.",
-      "hi": "• <b>अनुसूया साराभाई की भूमिका:</b> यह हड़ताल अनुसूया साराभाई के समर्थन से शुरू हुई थी, जो एक समाज सेविका थीं और मिल मालिक संघ के अध्यक्ष अंबालाल साराभाई की बहन थीं। अपने ही भाई के खिलाफ श्रमिकों का समर्थन करना इस आंदोलन के नैतिक वजन को दर्शाता है।<br>• <b>35% का समझौता:</b> अंतिम 35% वृद्धि का सुझाव मध्यस्थ आनंदशंकर ध्रुव द्वारा दिया गया था, जो आने वाले वर्षों के लिए क्षेत्र में औद्योगिक वेतन समझौतों का मानक बन गया।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p100_6_30",
-    "subject": "History",
-    "topic": "Gandhian Era",
-    "source": {
-      "exam": "BPSC TRE 3.0",
-      "stage": "Teacher",
-      "date": "July 2024",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC TRE 3.0"
-    ],
-    "stage": "Teacher",
-    "difficulty": "Moderate",
-    "year": "2024",
-    "shift": "",
-    "q": {
-      "en": "Who intervened in the dispute between the mill owners and workers of Ahmedabad in 1918?",
-      "hi": "1918 में अहमदाबाद के मिल-मालिकों और मजदूरों के मध्य विवाद में किसने हस्तक्षेप किया था?"
-    },
-    "options": {
-      "en": [
-        "Mahatma Gandhi",
-        "Vallabhbhai Patel",
-        "Jamsetji Tata",
-        "More than one of the above",
-        "None of the above"
-      ],
-      "hi": [
-        "महात्मा गांधी",
-        "वल्लभभाई पटेल",
-        "जमशेदजी टाटा",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background & Conflict (1918):</b> In early 1918, a severe conflict arose between the mill owners of Ahmedabad and their workers over the withdrawal of the 'Plague Bonus' which had been given during the 1917 plague outbreak to counter soaring wartime inflation.<br>• <b>Main Event & Intervention:</b> Mahatma Gandhi intervened at the invitation of Anasuya Sarabhai, leading his <b>first successful hunger strike in India</b> to demand a 35 percent wage increase for the workers instead of the 20 percent offered by the owners.<br>• <b>Historical Outcome & Turning Point:</b> The pressure of the strike forced the mill owners to establish a tribunal, which ultimately granted the workers their full demand of a 35 percent hike, establishing Gandhi's method of Satyagraha and arbitration in industrial disputes.",
-      "hi": "• <b>पृष्ठभूमि और संघर्ष (1918):</b> वर्ष 1918 के आरंभ में अहमदाबाद के मिल-मालिकों और मजदूरों के बीच 'प्लेग बोनस' को समाप्त करने को लेकर गंभीर विवाद उत्पन्न हो गया था, जिसे 1917 के प्लेग के दौरान युद्धकालीन महँगाई से निपटने के लिए दिया गया था।<br>• <b>मुख्य घटना और हस्तक्षेप:</b> अनुसूया साराभाई के आमंत्रण पर महात्मा गांधी ने इस विवाद में हस्तक्षेप किया और मजदूरों के पक्ष में 35 प्रतिशत वेतन वृद्धि की माँग करते हुए भारत में अपना <b>पहला सफल आमरण अनशन (भूख हड़ताल)</b> किया।<br>• <b>ऐतिहासिक परिणाम और मोड़:</b> इस हड़ताल के दबाव से मिल-मालिक झुकने को विवश हुए और मामला ट्रिब्यूनल को सौंपा गया, जिसने अंततः मजदूरों की 35 प्रतिशत वेतन वृद्धि की माँग को स्वीकार कर लिया, जिससे औद्योगिक विवादों में सत्याग्रह की शक्ति सिद्ध हुई।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Vallabhbhai Patel):</b> Vallabhbhai Patel was a key associate of Gandhi during later struggles like the Kheda Satyagraha (1918) and Bardoli Satyagraha (1928), but he was not the primary mediator who led the Ahmedabad mill strike negotiations.<br>• <b>Option C (Jamsetji Tata):</b> Jamsetji Tata was a pioneering industrialist and founder of the Tata Group who laid the foundation for modern Indian industry, but he was not involved in the 1918 Ahmedabad mill dispute.<br>• <b>Option D (More than one of the above):</b> Only Mahatma Gandhi personally intervened and led the strike negotiations, making this option incorrect as the other named individuals did not lead this specific dispute.<br>• <b>Option E (None of the above):</b> Incorrect because Mahatma Gandhi correctly represents the right answer.",
-      "hi": "• <b>विकल्प B (वल्लभभाई पटेल):</b> वल्लभभाई पटेल बाद के आंदोलनों जैसे खेड़ा सत्याग्रह (1918) और बारडोली सत्याग्रह (1928) के प्रमुख नेता थे, लेकिन उन्होंने 1918 के अहमदाबाद मिल विवाद का नेतृत्व नहीं किया था।<br>• <b>विकल्प C (जमशेदजी टाटा):</b> जमशेदजी टाटा एक दूरदर्शी उद्योगपति और टाटा समूह के संस्थापक थे जिन्होंने आधुनिक भारतीय उद्योग की नींव रखी, किंतु वे 1918 के अहमदाबाद मिल विवाद में शामिल नहीं थे।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> केवल महात्मा गांधी ने व्यक्तिगत रूप से इस विवाद में हस्तक्षेप किया था, इसलिए यह विकल्प गलत है क्योंकि अन्य व्यक्ति इस घटना से संबंधित नहीं थे।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> यह गलत है क्योंकि महात्मा गांधी इस प्रश्न का पूर्णतः सटीक उत्तर हैं।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Champaran Satyagraha (1917) → Ahmedabad Mill Strike (1918) → Kheda Satyagraha (1918) → Rowlatt Satyagraha (1919).<br>• <b>Role of Anasuya Sarabhai:</b> A prominent social worker and sister of Ambalal Sarabhai (one of the wealthiest mill owners) who played a pivotal role in bringing Gandhi to Ahmedabad and organizing the workers.<br>• <b>First Hunger Strike:</b> The Ahmedabad mill strike marked the first time Mahatma Gandhi utilized the weapon of a hunger strike (fasting) to exert moral pressure during a nationalist or labor struggle in India.<br><b>Confusion Killer:</b><br>• <b>Champaran Satyagraha (1917)</b> (Indigo cultivators' Tinkathia system issue, Bihar) vs <b>Ahmedabad Mill Strike (1918)</b> (Industrial workers' plague bonus and wage dispute, Gujarat) vs <b>Kheda Satyagraha (1918)</b> (Peasants' revenue tax remission demand during crop failure, Gujarat).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Satyagraha vs First Hunger Strike</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse Gandhi's first Satyagraha in India with his first hunger strike.<br><b>Reality:</b> Gandhi's <b>first Satyagraha</b> in India was the Champaran Satyagraha (1917), whereas his <b>first hunger strike</b> was the Ahmedabad Mill Strike (1918).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> चंपारण सत्याग्रह (1917) → अहमदाबाद मिल हड़ताल (1918) → खेड़ा सत्याग्रह (1918) → रौलट सत्याग्रह (1919)।<br>• <b>अनुसूया साराभाई की भूमिका:</b> वे एक प्रमुख समाज सुधारिका और मिल-मालिकों में से एक अंबालाल साराभाई की बहन थीं, जिन्होंने गांधी जी को अहमदाबाद लाने और मजदूरों को संगठित करने में महत्वपूर्ण भूमिका निभाई थी।<br>• <b>पहला अनशन:</b> अहमदाबाद मिल हड़ताल वह पहला अवसर था जब महात्मा गांधी ने भारत में किसी राष्ट्रीय या श्रमिक संघर्ष के दौरान नैतिक दबाव बनाने के लिए भूख हड़ताल (अनशन) के हथियार का प्रयोग किया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण सत्याग्रह (1917)</b> (नील किसानों की तिनकठिया प्रथा से संबंधित, बिहार) बनाम <b>अहमदाबाद मिल हड़ताल (1918)</b> (औद्योगिक मजदूरों का प्लेग बोनस और वेतन विवाद, गुजरात) बनाम <b>खेड़ा सत्याग्रह (1918)</b> (फसल खराब होने पर किसानों द्वारा मालगुजारी माफी की माँग, गुजरात)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला सत्याग्रह बनाम पहला अनशन</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र गांधीजी के भारत में पहले सत्याग्रह और पहले अनशन को लेकर भ्रमित हो जाते हैं।<br><b>सत्य:</b> भारत में गांधीजी का <b>पहला सत्याग्रह</b> चंपारण सत्याग्रह (1917) था, जबकि उनका <b>पहला अनशन</b> अहमदाबाद मिल हड़ताल (1918) था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Sibling Rivalry Behind the Strike:</b> The strike featured a unique familial clash—Anasuya Sarabhai led the striking workers against mill owner Ambalal Sarabhai, who happened to be her own elder brother and a close friend of Mahatma Gandhi.<br>• <b>Arbitration and Foundation of Majoor Mahajan Sangh:</b> Following the peaceful settlement and arbitration of the dispute, Gandhi helped found the Ahmedabad Textile Labour Association (Majoor Mahajan Sangh) in 1920, which became a pioneer model for peaceful trade unionism based on class collaboration rather than violent confrontation.",
-      "hi": "• <b>हड़ताल के पीछे पारिवारिक द्वंद्व:</b> इस हड़ताल में एक अनूठा पारिवारिक पहलू था—एक तरफ मजदूर नेता अनुसूया साराभाई थीं और दूसरी तरफ मिल-मालिकों के प्रमुख प्रतिनिधि अंबालाल साराभाई थे, जो आपस में भाई-बहन थे और गांधीजी के घनिष्ठ मित्र भी थे।<br>• <b>मजूर महाजन संघ की स्थापना:</b> इस विवाद के शांतिपूर्ण समाधान और मध्यस्थता के बाद, गांधीजी ने 1920 में अहमदाबाद टेक्सटाइल लेबर एसोसिएशन (मजूर महाजन संघ) की स्थापना की, जो हिंसक संघर्ष के बजाय आपसी सहयोग पर आधारित श्रमिक संघ का अग्रणी मॉडल बना।"
     },
     "subSubject": "Modern"
   }

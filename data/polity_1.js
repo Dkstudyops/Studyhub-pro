@@ -1,9 +1,499 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["polity_1.js"] = [
   {
+    "id": "gc_polity_p41_5_1",
+    "subject": "Polity",
+    "topic": "Constitutional & Non-Constitutional Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "When was the Planning Commission established?",
+      "hi": "योजना आयोग की स्थापना कब हुई थी?"
+    },
+    "options": {
+      "en": [
+        "10 March, 1950",
+        "15 March, 1950",
+        "16 March, 1951",
+        "20 March, 1950"
+      ],
+      "hi": [
+        "10 मार्च, 1950",
+        "15 मार्च, 1950",
+        "16 मार्च, 1951",
+        "20 मार्च, 1950"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Planning Commission:</b> India's former central apex body tasked with assessing the nation's material, capital, and human resources and formulating <b>Five-Year Plans</b> for balanced economic and social development.<br>• <b>Establishment Date & Mode:</b> It was set up on <b>15 March, 1950</b>—just weeks after the Constitution came into force on 26 January 1950—through a simple <b>Union Cabinet Resolution</b> (an executive order), following the 1946 recommendation of the <b>Advisory Planning Board</b> chaired by <b>K.C. Neogy</b>. Prime Minister <b>Jawaharlal Nehru</b> was its first Chairperson and <b>Gulzarilal Nanda</b> its first Deputy Chairperson.<br>• <b>Current Institutional Status (NITI Aayog):</b> The Planning Commission no longer exists; it was dissolved and replaced by <b>NITI Aayog</b> (National Institution for Transforming India) on <b>1 January 2015</b> via a Cabinet resolution (announced on 15 August 2014). The final Five-Year Plan drafted before dissolution was the <b>12th Five-Year Plan (2012–2017)</b>.",
+      "hi": "• <b>योजना आयोग (Planning Commission):</b> भारत का पूर्व केंद्रीय शीर्ष निकाय था, जिसका मुख्य कार्य देश के भौतिक, पूँजीगत और मानवीय संसाधनों का आकलन कर संतुलित आर्थिक-सामाजिक विकास हेतु <b>पंचवर्षीय योजनाएँ</b> तैयार करना था।<br>• <b>स्थापना तिथि व माध्यम:</b> संविधान लागू होने (26 जनवरी 1950) के कुछ ही सप्ताह बाद, <b>K.C. नियोगी</b> की अध्यक्षता वाले <b>सलाहकार योजना बोर्ड (1946)</b> की सिफ़ारिश पर, <b>15 मार्च, 1950</b> को एक साधारण <b>केंद्रीय मंत्रिमंडल प्रस्ताव (कार्यकारी आदेश)</b> द्वारा इसकी स्थापना की गई। इसके प्रथम अध्यक्ष प्रधानमंत्री <b>जवाहरलाल नेहरू</b> और प्रथम उपाध्यक्ष <b>गुलज़ारीलाल नंदा</b> थे।<br>• <b>वर्तमान स्थिति (नीति आयोग):</b> योजना आयोग अब अस्तित्व में नहीं है; 15 अगस्त 2014 की घोषणा के बाद <b>1 जनवरी 2015</b> को इसे भंग कर मंत्रिमंडल प्रस्ताव द्वारा <b>नीति आयोग</b> (राष्ट्रीय भारत परिवर्तन संस्थान) की स्थापना की गई। अंतिम पंचवर्षीय योजना <b>12वीं योजना (2012–2017)</b> थी।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (10 March, 1950):</b> Incorrect date; no major planning body was formed on 10 March 1950 (it misses the official Cabinet resolution date by five days).<br>• <b>Option C (16 March, 1951):</b> Incorrect year and date; by 1951 the Commission was already functional, and India's <b>First Five-Year Plan (1951–56)</b> formally launched on <b>1 April 1951</b>.<br>• <b>Option D (20 March, 1950):</b> Incorrect date; five days after the actual resolution passed on 15 March 1950.",
+      "hi": "• <b>विकल्प A (10 मार्च, 1950):</b> गलत तिथि है; इस दिन किसी प्रमुख योजना संस्था की स्थापना नहीं हुई (आधिकारिक प्रस्ताव इससे पाँच दिन बाद आया था)।<br>• <b>विकल्प C (16 मार्च, 1951):</b> गलत वर्ष और तिथि है; 1951 तक आयोग सक्रिय था और भारत की <b>प्रथम पंचवर्षीय योजना (1951–56)</b> की शुरुआत <b>1 अप्रैल 1951</b> को हुई थी।<br>• <b>विकल्प D (20 मार्च, 1950):</b> गलत तिथि है; वास्तविक मंत्रिमंडल प्रस्ताव इससे पाँच दिन पहले 15 मार्च 1950 को पारित हो चुका था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Core Planning Chronology (High-Yield PYQs):</b> <b>15 March 1950</b> — Planning Commission created | <b>1 April 1951</b> — First Five-Year Plan launched (Harrod–Domar model, agriculture priority) | <b>6 August 1952</b> — National Development Council (NDC) formed to give final approval to Plans | <b>1 January 2015</b> — NITI Aayog replaced Planning Commission.<br>• <b>Leadership Fact:</b> The Prime Minister always served as the <i>ex-officio</i> Chairperson of the Planning Commission (and holds the same role in NITI Aayog). <b>Montek Singh Ahluwalia</b> was the last Deputy Chairperson of the Planning Commission.<br>• <b>Cabinet Resolution Basis:</b> Because it was created by an executive resolution rather than the Constitution or an Act of Parliament, it required no constitutional amendment to abolish and replace with NITI Aayog in 2015.<br><b>Confusion Killer:</b><br>• <b>Planning Commission (15 March 1950)</b> — formulated Five-Year Plans vs <b>First Five-Year Plan (1 April 1951)</b> — launched over a year later (1951–56) vs <b>National Development Council / NDC (6 August 1952)</b> — gave final national approval to Plans vs <b>NITI Aayog (1 January 2015)</b> — replaced the Planning Commission.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Establishment Dates of Planning Commission (1950) and NDC (1952)</b> [BPSC / UPPSC / SSC]<br><b>Myth:</b> Aspirants frequently mix up 15 March 1950, 1 April 1951, and 6 August 1952—or pick 'August 1952' when asked for the Planning Commission.<br><b>Reality:</b> Chronologically remember <b>P–F–N</b>: <b>P</b>lanning Commission (March <b>1950</b>) → <b>F</b>irst Plan (April <b>1951</b>) → <b>N</b>DC (August <b>1952</b>).<br><b>Trap 2: Mistaking the First Chairman of Planning Commission for K.C. Neogy</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Seeing K.C. Neogy linked to the origin of planning, students mark him as the first Chairman of the Planning Commission.<br><b>Reality:</b> <b>K.C. Neogy</b> chaired the <b>1946 Advisory Planning Board</b> that recommended creating the Commission (and later chaired the 1st Finance Commission). The first Chairperson of the Planning Commission was <b>PM Jawaharlal Nehru</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>योजना से जुड़ी प्रमुख तिथियाँ (PYQ अनुक्रम):</b> <b>15 मार्च 1950</b> — योजना आयोग की स्थापना | <b>1 अप्रैल 1951</b> — प्रथम पंचवर्षीय योजना की शुरुआत (हैरोड–डोमर मॉडल, कृषि प्राथमिकता) | <b>6 अगस्त 1952</b> — राष्ट्रीय विकास परिषद (NDC) का गठन (योजनाओं की अंतिम स्वीकृति) | <b>1 जनवरी 2015</b> — नीति आयोग द्वारा प्रतिस्थापन।<br>• <b>नेतृत्व तथ्य:</b> प्रधानमंत्री हमेशा योजना आयोग के <i>पदेन (ex-officio)</i> अध्यक्ष रहे (यही व्यवस्था नीति आयोग में भी है)। योजना आयोग के अंतिम उपाध्यक्ष <b>मोंटेक सिंह अहलूवालिया</b> थे।<br>• <b>सरल प्रतिस्थापन कारण:</b> चूँकि इसकी स्थापना संविधान या संसदीय अधिनियम के बिना केवल मंत्रिमंडल प्रस्ताव से हुई थी, इसलिए 2015 में इसे भंग कर नीति आयोग बनाने हेतु किसी संविधान संशोधन की आवश्यकता नहीं पड़ी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>योजना आयोग (15 मार्च 1950)</b> — योजनाएँ तैयार करने वाला निकाय बनाम <b>प्रथम पंचवर्षीय योजना (1 अप्रैल 1951)</b> — लगभग एक साल बाद शुरू (1951–56) बनाम <b>राष्ट्रीय विकास परिषद / NDC (6 अगस्त 1952)</b> — योजनाओं को अंतिम स्वीकृति देने वाला निकाय बनाम <b>नीति आयोग (1 जनवरी 2015)</b> — नया उत्तराधिकारी थिंक टैंक।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: योजना आयोग (1950) और NDC (1952) की तिथियों में उलझन</b> [BPSC / UPPSC / SSC]<br><b>भ्रम:</b> छात्र 15 मार्च 1950, 1 अप्रैल 1951 और 6 अगस्त 1952 को आपस में बदल देते हैं और योजना आयोग के लिए 'अगस्त 1952' चुन लेते हैं।<br><b>सत्य:</b> सही कालक्रम याद रखें — <b>योजना आयोग</b> (मार्च <b>1950</b>) → <b>प्रथम पंचवर्षीय योजना</b> (अप्रैल <b>1951</b>) → <b>NDC</b> (अगस्त <b>1952</b>)।<br><b>ट्रैप 2: K.C. नियोगी को योजना आयोग का प्रथम अध्यक्ष समझ लेना</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> आयोग के गठन से नाम जुड़ा देखकर कई छात्र K.C. नियोगी को ही इसका प्रथम अध्यक्ष मान लेते हैं।<br><b>सत्य:</b> <b>K.C. नियोगी</b> उस <b>सलाहकार योजना बोर्ड (1946)</b> के अध्यक्ष थे जिसने आयोग बनाने की सिफ़ारिश की थी (और वे प्रथम वित्त आयोग के भी अध्यक्ष रहे)। योजना आयोग के प्रथम अध्यक्ष <b>प्रधानमंत्री जवाहरलाल नेहरू</b> थे।"
+    },
+    "didYouKnow": {
+      "en": "Soon after the Planning Commission was created in March 1950, India's then Finance Minister <b>John Mathai</b> resigned in May 1950 in protest—arguing that a powerful extra-constitutional commission chaired by the Prime Minister would function like a <b>'Super Cabinet'</b> and undermine the Finance Ministry's authority and Cabinet responsibility. India's Five-Year Plan model itself drew early inspiration from the Soviet Union's centralised planning system (started in 1928).",
+      "hi": "मार्च 1950 में योजना आयोग की स्थापना के तुरंत बाद, मई 1950 में तत्कालीन वित्त मंत्री <b>जॉन मथाई</b> ने विरोधस्वरूप इस्तीफ़ा दे दिया था—उनका तर्क था कि प्रधानमंत्री की अध्यक्षता वाला यह गैर-संवैधानिक आयोग एक <b>'सुपर कैबिनेट'</b> की तरह काम करेगा और वित्त मंत्रालय व कैबिनेट की सामूहिक ज़िम्मेदारी को कमज़ोर करेगा। भारत की पंचवर्षीय योजनाओं की अवधारणा सोवियत संघ की केंद्रीकृत नियोजन प्रणाली (1928 में शुरू) से प्रेरित थी।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p42_4_6",
+    "subject": "Polity",
+    "topic": "Constitutional & Non-Constitutional Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The Planning Commission is a-",
+      "hi": "योजना आयोग है, एक-"
+    },
+    "options": {
+      "en": [
+        "Constitutional body",
+        "Ad-hoc body",
+        "Non-constitutional body",
+        "None of the above"
+      ],
+      "hi": [
+        "संवैधानिक निकाय",
+        "तदर्थ निकाय",
+        "गैर-संवैधानिक निकाय",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Non-Constitutional Body:</b> An organisation that is <b>not mentioned</b> in any Article or Schedule of the Constitution of India and derives neither its existence nor its powers from the Constitution (also called an <b>extra-constitutional body</b>).<br>• <b>Why Planning Commission Fits:</b> Established on <b>15 March 1950</b> by a simple Union Cabinet Resolution—without any Constitutional Article or Act of Parliament—the Planning Commission was <b>both non-constitutional and non-statutory</b> (an executive body).<br>• <b>Current Successor Status:</b> On <b>1 January 2015</b>, it was replaced by <b>NITI Aayog</b>, which shares the exact same legal classification: a <b>non-constitutional, non-statutory executive body</b> (government policy think tank).",
+      "hi": "• <b>गैर-संवैधानिक निकाय (Non-Constitutional Body):</b> ऐसी संस्था जिसका उल्लेख भारत के संविधान के किसी भी अनुच्छेद या अनुसूची में <b>नहीं</b> है और जिसे अपना अस्तित्व या शक्तियाँ संविधान से प्राप्त नहीं होतीं (इसे <b>संविधानेतर / Extra-constitutional निकाय</b> भी कहते हैं)।<br>• <b>योजना आयोग इस श्रेणी में क्यों है:</b> इसकी स्थापना <b>15 मार्च 1950</b> को बिना किसी संवैधानिक अनुच्छेद या संसदीय अधिनियम के, केवल केंद्रीय मंत्रिमंडल के एक साधारण प्रस्ताव से हुई थी। इसलिए यह <b>गैर-संवैधानिक और गैर-वैधानिक</b> दोनों तरह का (कार्यकारी) निकाय था।<br>• <b>वर्तमान उत्तराधिकारी की स्थिति:</b> <b>1 जनवरी 2015</b> को इसका स्थान लेने वाला <b>नीति आयोग</b> भी ठीक इसी श्रेणी में आता है—वह भी एक <b>गैर-संवैधानिक, गैर-वैधानिक कार्यकारी निकाय</b> (नीतिगत थिंक टैंक) है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Constitutional body):</b> Incorrect; constitutional bodies are explicitly created by Articles of the Constitution. <b>PYQ Examples:</b> Election Commission (Art. 324), Finance Commission (Art. 280), UPSC (Art. 315), CAG (Art. 148).<br>• <b>Option B (Ad-hoc body):</b> Incorrect; an ad-hoc body is set up temporarily for one specific task and dissolved once it submits its report (e.g., Sarkaria Commission, 1983, or a Joint Parliamentary Committee). The Planning Commission was a <b>permanent</b> standing body for over six decades (1950–2014).<br>• <b>Option D (None of the above):</b> Incorrect because Option C accurately defines the Commission's extra-constitutional status.",
+      "hi": "• <b>विकल्प A (संवैधानिक निकाय):</b> गलत है; संवैधानिक निकायों का निर्माण सीधे संविधान के अनुच्छेदों द्वारा होता है। <b>PYQ उदाहरण:</b> निर्वाचन आयोग (अनुच्छेद 324), वित्त आयोग (अनुच्छेद 280), UPSC (अनुच्छेद 315), CAG (अनुच्छेद 148)।<br>• <b>विकल्प B (तदर्थ / Ad-hoc निकाय):</b> गलत है; तदर्थ निकाय किसी एक विशेष कार्य या जाँच के लिए अस्थायी रूप से बनाया जाता है और रिपोर्ट सौंपने के बाद भंग हो जाता है (जैसे सरकारिया आयोग, 1983 या संयुक्त संसदीय समिति)। योजना आयोग छह दशकों (1950–2014) तक एक <b>स्थायी</b> निकाय था।<br>• <b>विकल्प D (इनमें से कोई नहीं):</b> गलत है, क्योंकि विकल्प C आयोग की संविधानेतर स्थिति को बिल्कुल सही दर्शाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Fold Classification of Indian Bodies:</b><br>1) <b>Constitutional</b> (backed by the Constitution) — e.g., Finance Commission (Art. 280), UPSC (Art. 315), NCSC/NCST/NCBC (Arts. 338, 338A, 338B), GST Council (Art. 279A).<br>2) <b>Statutory</b> (backed by an Act of Parliament/State Legislature) — e.g., <b>RBI</b> (1934 Act), <b>SEBI</b> (1992 Act), <b>NHRC</b> (1993 Act), <b>CVC</b> (2003 Act), <b>Lokpal</b> (2013 Act).<br>3) <b>Executive / Non-Statutory</b> (created by Cabinet resolution only) — e.g., Planning Commission (dissolved), <b>NITI Aayog</b>, <b>National Development Council (NDC)</b>.<br>• <b>Key Amendment Power:</b> Changing a constitutional body requires a <b>Constitutional Amendment (Art. 368)</b>; changing a statutory body needs an <b>Act of Parliament</b>; changing an executive body needs only a <b>Cabinet resolution</b>.<br><b>Confusion Killer:</b><br>• <b>Non-Constitutional</b> (broad umbrella = anything NOT in the Constitution, so it covers <i>both</i> Statutory and Executive bodies) vs <b>Non-Statutory</b> (narrower = NOT created by an Act of Parliament). Hence, NHRC & SEBI are <i>non-constitutional</i> yet <b>statutory</b>; whereas Planning Commission & NITI Aayog are <b>both</b> <i>non-constitutional AND non-statutory</i>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Clubbing Finance Commission with Planning Commission / NITI Aayog</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Because both bodies deal with public finances and allocations to States, students wrongly classify the Planning Commission/NITI Aayog as constitutional—or think the Finance Commission is statutory.<br><b>Reality:</b> The <b>Finance Commission (Article 280)</b> is a <b>constitutional, quasi-judicial body</b> reconstituted every five years (16th FC chaired by Dr. Arvind Panagariya for 2026–31), whereas Planning Commission/NITI Aayog is an <b>executive, non-constitutional body</b>.<br><b>Trap 2: Assuming 'Non-Constitutional' Means 'Unconstitutional'</b> [SSC / State PCS]<br><b>Myth:</b> Some beginners confuse the word <i>non-constitutional / extra-constitutional</i> with <i>illegal or unconstitutional</i>.<br><b>Reality:</b> 'Non-constitutional' simply means <b>not written in the Constitution</b>; executive bodies like NITI Aayog are perfectly legal and operate under the Government's executive power (<b>Article 73</b>).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारतीय निकायों का त्रि-स्तरीय वर्गीकरण:</b><br>1) <b>संवैधानिक (Constitutional):</b> संविधान में उल्लेखित — जैसे वित्त आयोग (अनु. 280), UPSC (अनु. 315), NCSC/NCST/NCBC (अनु. 338, 338A, 338B), GST परिषद (अनु. 279A)।<br>2) <b>वैधानिक / सांविधिक (Statutory):</b> संसद/विधानमंडल के कानून से निर्मित — जैसे <b>RBI</b> (1934 अधिनियम), <b>SEBI</b> (1992), <b>NHRC</b> (1993), <b>CVC</b> (2003), <b>लोकपाल</b> (2013)।<br>3) <b>कार्यकारी / गैर-वैधानिक (Executive / Non-Statutory):</b> केवल मंत्रिमंडल प्रस्ताव से निर्मित — जैसे योजना आयोग (भंग), <b>नीति आयोग</b>, <b>राष्ट्रीय विकास परिषद (NDC)</b>।<br>• <b>बदलाव की प्रक्रिया:</b> संवैधानिक निकाय बदलने हेतु <b>संविधान संशोधन (अनु. 368)</b>, वैधानिक निकाय हेतु <b>संसदीय कानून</b>, जबकि कार्यकारी निकाय हेतु केवल <b>मंत्रिमंडल प्रस्ताव</b> पर्याप्त है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>गैर-संवैधानिक (Non-Constitutional)</b> एक व्यापक शब्द है जिसमें संविधान से बाहर के <i>सभी</i> निकाय (वैधानिक व कार्यकारी दोनों) आते हैं, जबकि <b>गैर-वैधानिक (Non-Statutory)</b> का अर्थ है जो संसद के कानून से न बना हो। इसलिए NHRC व SEBI <i>गैर-संवैधानिक</i> होकर भी <b>वैधानिक</b> हैं; जबकि योजना आयोग व नीति आयोग <b>गैर-संवैधानिक और गैर-वैधानिक दोनों</b> हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वित्त आयोग और योजना आयोग/नीति आयोग को एक श्रेणी में रखना</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> दोनों के वित्तीय कार्यों में समानता देखकर छात्र योजना आयोग/नीति आयोग को संवैधानिक या वित्त आयोग को वैधानिक मान बैठते हैं।<br><b>सत्य:</b> <b>वित्त आयोग (अनुच्छेद 280)</b> हर पाँच वर्ष पर गठित होने वाला एक <b>संवैधानिक व अर्ध-न्यायिक निकाय</b> है (16वाँ वित्त आयोग: डॉ. अरविंद पनगड़िया, अवधि 2026–31), जबकि योजना आयोग/नीति आयोग <b>गैर-संवैधानिक कार्यकारी निकाय</b> है।<br><b>ट्रैप 2: 'गैर-संवैधानिक' को 'असंवैधानिक' समझ लेना</b> [SSC / राज्य PCS]<br><b>भ्रम:</b> कई नए छात्र <i>गैर-संवैधानिक / संविधानेतर</i> शब्द का अर्थ <i>गैर-कानूनी या असंवैधानिक</i> लगा लेते हैं।<br><b>सत्य:</b> 'गैर-संवैधानिक' का सीधा अर्थ केवल <b>संविधान में लिखित न होना</b> है। नीति आयोग जैसे निकाय पूरी तरह वैध हैं और कार्यपालिका की शक्ति (<b>अनुच्छेद 73</b>) के अधीन कार्य करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Planned economic thinking in India started well before independence. In <b>1934</b>, engineer-statesman <b>M. Visvesvaraya</b> published <i>Planned Economy for India</i>; in <b>1938</b>, Congress President <b>Subhas Chandra Bose</b> set up the <b>National Planning Committee</b> (chaired by Jawaharlal Nehru) at the Haripura session; and in <b>1944</b>, eight leading industrialists including J.R.D. Tata and G.D. Birla presented the famous <b>Bombay Plan</b>—followed by M.N. Roy's People's Plan (1945) and Jayaprakash Narayan's Sarvodaya Plan (January 1950).",
+      "hi": "भारत में आर्थिक नियोजन की नींव आज़ादी से बहुत पहले पड़ चुकी थी। <b>1934</b> में अभियंता-राजनेता <b>एम. विश्वेश्वरैया</b> ने <i>'प्लान्ड इकोनॉमी फ़ॉर इंडिया'</i> पुस्तक लिखी; <b>1938</b> में हरिपुरा कांग्रेस अधिवेशन में अध्यक्ष <b>सुभाषचंद्र बोस</b> ने जवाहरलाल नेहरू की अध्यक्षता में <b>राष्ट्रीय योजना समिति</b> बनाई; और <b>1944</b> में जे.आर.डी. टाटा व जी.डी. बिड़ला सहित आठ उद्योगपतियों ने प्रसिद्ध <b>बॉम्बे प्लान</b> प्रस्तुत किया—जिसके बाद एम.एन. रॉय का जन-योजना (1945) और जयप्रकाश नारायण का सर्वोदय प्लान (जनवरी 1950) आया।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p42_1_3",
+    "subject": "Polity",
+    "topic": "Constitutional & Non-Constitutional Bodies",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "India's Planning Commission is-",
+      "hi": "भारत का योजना आयोग है-"
+    },
+    "options": {
+      "en": [
+        "A statutory body",
+        "An advisory board",
+        "A constitutional body",
+        "An independent and autonomous body"
+      ],
+      "hi": [
+        "एक वैधानिक संस्था",
+        "एक सलाहकार बोर्ड",
+        "एक संवैधानिक संस्था",
+        "एक स्वतंत्र एवं स्वचालित संस्था"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Advisory Board / Body:</b> An institution that conducts research, assesses resources, and offers <b>non-binding policy recommendations</b> to the government, without possessing constitutional or statutory power to force Parliament or States to obey its directives.<br>• <b>Why Planning Commission Was Advisory:</b> Set up by a Cabinet resolution in March 1950 (not an Act or Constitutional Article), it functioned as a <b>staff/advisory agency</b> to prepare Five-Year Plans, review progress, and suggest policy priorities. Final formal approval of the Plans rested with the <b>Union Cabinet</b> and the <b>National Development Council (NDC)</b>.<br>• <b>Shift to NITI Aayog (Current Status):</b> Replaced on <b>1 January 2015</b> by <b>NITI Aayog</b>, which explicitly strengthened this pure advisory role as India's premier <b>public policy think tank</b>—while stripping away the discretionary fund-allocation powers that had made the old Planning Commission overly centralised.",
+      "hi": "• <b>सलाहकार बोर्ड / निकाय (Advisory Body):</b> ऐसी संस्था जो शोध, संसाधन-आकलन और विश्लेषण के आधार पर सरकार को <b>गैर-बाध्यकारी नीतिगत सिफ़ारिशें</b> देती है, परंतु जिसके पास संसद या राज्यों को अपने निर्देश मानने के लिए बाध्य करने की कोई संवैधानिक या वैधानिक शक्ति नहीं होती।<br>• <b>योजना आयोग सलाहकार क्यों था:</b> मार्च 1950 के मंत्रिमंडल प्रस्ताव से गठित होने के कारण यह एक <b>परामर्शदात्री (Staff/Advisory) संस्था</b> के रूप में पंचवर्षीय योजनाएँ तैयार करता, समीक्षा करता और प्राथमिकताएँ सुझाता था। योजनाओं की अंतिम औपचारिक स्वीकृति <b>केंद्रीय मंत्रिमंडल</b> और <b>राष्ट्रीय विकास परिषद (NDC)</b> के पास होती थी।<br>• <b>नीति आयोग में परिवर्तन (वर्तमान स्थिति):</b> <b>1 जनवरी 2015</b> को इसका स्थान लेने वाला <b>नीति आयोग</b> इसी विशुद्ध सलाहकार भूमिका को भारत के शीर्ष <b>थिंक टैंक</b> के रूप में निभाता है—और इसने राज्यों को विवेकाधीन अनुदान बाँटने की वह शक्ति समाप्त कर दी जिसने पुराने योजना आयोग को अत्यधिक केंद्रीकृत बना दिया था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (A statutory body):</b> Incorrect; statutory bodies are created by an Act of Parliament (e.g., <b>RBI</b>, <b>SEBI</b>, <b>NHRC</b>, <b>CVC</b>). No parliamentary law ever established the Planning Commission.<br>• <b>Option C (A constitutional body):</b> Incorrect; constitutional bodies derive authority straight from Constitutional Articles (e.g., <b>Finance Commission — Art. 280</b>, <b>ECI — Art. 324</b>, <b>UPSC — Art. 315</b>). The Planning Commission had zero mention in the Constitution.<br>• <b>Option D (An independent and autonomous body):</b> Incorrect; an autonomous/independent body (like the ECI, CAG, or Supreme Court) enjoys security of tenure and insulation from political control. The Planning Commission was chaired by the <b>serving Prime Minister</b>, included Cabinet Ministers, and worked directly under the Union executive.",
+      "hi": "• <b>विकल्प A (एक वैधानिक संस्था):</b> गलत है; वैधानिक संस्थाएँ संसद द्वारा पारित कानून से बनती हैं (जैसे <b>RBI</b>, <b>SEBI</b>, <b>NHRC</b>, <b>CVC</b>)। योजना आयोग के लिए संसद ने कभी कोई अधिनियम पारित नहीं किया।<br>• <b>विकल्प C (एक संवैधानिक संस्था):</b> गलत है; संवैधानिक संस्थाओं को शक्ति सीधे संविधान के अनुच्छेदों से मिलती है (जैसे <b>वित्त आयोग — अनु. 280</b>, <b>निर्वाचन आयोग — अनु. 324</b>, <b>UPSC — अनु. 315</b>)। संविधान में योजना आयोग का कहीं उल्लेख नहीं था।<br>• <b>विकल्प D (एक स्वतंत्र एवं स्वचालित संस्था):</b> गलत है; स्वतंत्र/स्वायत्त संस्था (जैसे निर्वाचन आयोग, CAG या सर्वोच्च न्यायालय) कार्यपालिका के नियंत्रण से मुक्त होती है और उसके पदाधिकारियों को कार्यकाल की सुरक्षा मिलती है। योजना आयोग के अध्यक्ष स्वयं <b>प्रधानमंत्री</b> होते थे और इसमें केंद्रीय मंत्री शामिल होते थे, अतः यह कार्यपालिका के अधीन था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Core Functions of the Old Planning Commission:</b> Assessing India's resource base, drafting Five-Year Plans, fixing plan priorities, recommending execution machinery, and monitoring progress across sectors.<br>• <b>Top-Down vs Bottom-Up Approach:</b> Planning Commission followed a centralised <b>'top-down' (one-size-fits-all)</b> model and allocated discretionary Plan funds to States (via the <b>Gadgil Formula</b>). By contrast, <b>NITI Aayog</b> follows a <b>'bottom-up'</b> model built on <b>Cooperative Federalism</b> with <b>zero fund-allocation power</b> (grants now handled by the Finance Ministry and Finance Commission).<br>• <b>NITI Aayog's Two Hubs & Planning Horizon:</b> Operates via the <b>Team India Hub</b> (Centre–State engagement) and <b>Knowledge & Innovation Hub</b>, replacing 5-year plans with a <b>15-year Vision, 7-year Strategy, and 3-year Action Agenda</b>.<br><b>Confusion Killer:</b><br>• <b>Planning Commission</b> (advisory on paper, <i>but</i> controlled discretionary Plan grants; top-down; PM + nominated experts; NDC approved plans) vs <b>NITI Aayog</b> (pure advisory think tank; <i>no</i> fund-allocation power; bottom-up; Governing Council includes <b>all State CMs + UT LGs</b> directly inside the body).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Thinking Only Planning Commission Gave 'Recommendatory' Advice</b> [BPSC / CDS / UPSC]<br><b>Myth:</b> Students assume that because the Finance Commission (Art. 280) is constitutional, its recommendations are legally binding on Parliament—unlike the advisory Planning Commission.<br><b>Reality:</b> Even the <b>Finance Commission's recommendations are advisory / non-binding in strict legal terms</b> (the President merely lays them before Parliament with an explanatory action-taken note), though governments normally accept them by strong constitutional convention.<br><b>Trap 2: Confusing Composition of NITI Aayog with Planning Commission</b> [BPSC / UPPSC]<br><b>Myth:</b> Aspirants assume State Chief Ministers were members of the Planning Commission itself.<br><b>Reality:</b> Chief Ministers were <b>not</b> members of the Planning Commission—they sat in a separate body, the <b>National Development Council (NDC)</b>. In <b>NITI Aayog</b>, State CMs and UT LGs sit directly on its <b>Governing Council</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पुराने योजना आयोग के मुख्य कार्य:</b> राष्ट्रीय संसाधनों का आकलन, पंचवर्षीय योजनाएँ बनाना, प्राथमिकताओं का निर्धारण, क्रियान्वयन तंत्र सुझाना और प्रगति की समीक्षा करना।<br>• <b>टॉप-डाउन बनाम बॉटम-अप मॉडल:</b> योजना आयोग <b>'टॉप-डाउन' (एक जैसा मॉडल सब राज्यों पर)</b> दृष्टिकोण अपनाता था और राज्यों को <b>गाडगिल फ़ॉर्मूले</b> के तहत विवेकाधीन योजना अनुदान देता था। इसके विपरीत, <b>नीति आयोग</b> <b>सहकारी संघवाद</b> पर आधारित <b>'बॉटम-अप'</b> मॉडल अपनाता है और इसके पास <b>धन आवंटन की शक्ति नहीं है</b> (अनुदान अब वित्त मंत्रालय व वित्त आयोग तय करते हैं)।<br>• <b>नीति आयोग के दो मुख्य स्तंभ व समय-रेखा:</b> <b>टीम इंडिया हब</b> (केंद्र-राज्य समन्वय) और <b>ज्ञान एवं नवाचार हब</b>। इसने पंचवर्षीय योजनाओं की जगह <b>15-वर्षीय विज़न, 7-वर्षीय रणनीति और 3-वर्षीय एक्शन एजेंडा</b> अपनाया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>योजना आयोग</b> (कागज़ पर सलाहकार <i>परंतु</i> अनुदान आवंटन की शक्ति थी; टॉप-डाउन; योजना स्वीकृति अलग निकाय NDC करती थी) बनाम <b>नीति आयोग</b> (विशुद्ध सलाहकार थिंक टैंक; धन आवंटन शक्ति <i>नहीं</i>; बॉटम-अप; इसकी <b>शासी परिषद / Governing Council</b> में <b>सभी राज्यों के मुख्यमंत्री व UT के उपराज्यपाल</b> सीधे शामिल हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वित्त आयोग की सिफ़ारिशों को कानूनी रूप से बाध्यकारी मान लेना</b> [BPSC / CDS / UPSC]<br><b>भ्रम:</b> संवैधानिक होने के कारण छात्र मान लेते हैं कि वित्त आयोग (अनु. 280) की सिफ़ारिशें सरकार पर कानूनी रूप से बाध्यकारी हैं और केवल योजना आयोग ही सलाहकार था।<br><b>सत्य:</b> सख्त कानूनी अर्थ में <b>वित्त आयोग की सिफ़ारिशें भी सलाहकारी (गैर-बाध्यकारी)</b> होती हैं—राष्ट्रपति उन्हें कार्यवाही टिप्पणी सहित संसद में रखते हैं; हालाँकि संवैधानिक परंपरा से सरकार उन्हें सामान्यतः स्वीकार कर लेती है।<br><b>ट्रैप 2: मुख्यमंत्रियों को योजना आयोग का सदस्य समझ लेना</b> [BPSC / UPPSC]<br><b>भ्रम:</b> नीति आयोग के पैटर्न को देखकर छात्र सोचते हैं कि राज्य मुख्यमंत्री योजना आयोग के भी सदस्य होते थे।<br><b>सत्य:</b> मुख्यमंत्री योजना आयोग के सदस्य <b>नहीं</b> थे; वे अलग निकाय <b>राष्ट्रीय विकास परिषद (NDC)</b> में बैठते थे। <b>नीति आयोग</b> में सभी मुख्यमंत्री सीधे इसकी <b>शासी परिषद (Governing Council)</b> के सदस्य होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Although created merely as an advisory board, the Planning Commission grew so dominant over state budgets that <b>K. Santhanam</b> (Chairman of the 2nd Finance Commission) famously remarked it had eclipsed the constitutional Finance Commission and acted as a <b>'Super Cabinet'</b>—often cited in BPSC Mains and UPSC Polity answers. To end this friction, when NITI Aayog replaced it in 2015, the acronym <b>NITI</b> was carefully chosen (National Institution for Transforming India), literally meaning <i>'policy'</i> in Hindi.",
+      "hi": "भले ही योजना आयोग का गठन एक सलाहकार बोर्ड के रूप में हुआ था, किंतु राज्यों के बजट पर इसका प्रभाव इतना बढ़ गया कि <b>द्वितीय वित्त आयोग के अध्यक्ष K. संथानम</b> ने प्रसिद्ध टिप्पणी की थी कि इसने संवैधानिक वित्त आयोग की भूमिका को भी सीमित कर दिया है और यह एक <b>'सुपर कैबिनेट'</b> बन गया है—यह कथन BPSC मुख्य परीक्षा व UPSC में अक्सर उद्धृत किया जाता है। इसी टकराव को समाप्त करने के लिए 2015 में जब इसे बदला गया, तो नए निकाय का संक्षिप्त नाम <b>NITI</b> (National Institution for Transforming India) रखा गया, जिसका अर्थ ही हिंदी में <i>'नीति'</i> होता है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p42_2_4",
+    "subject": "Polity",
+    "topic": "Constitutional & Non-Constitutional Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "What is the nature of the Planning Commission?",
+      "hi": "योजना आयोग का स्वरूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "Government department",
+        "Advisory body",
+        "Autonomous corporation",
+        "A ministry"
+      ],
+      "hi": [
+        "सरकारी विभाग",
+        "परामर्शदात्री संस्था",
+        "स्वायत्त निगम",
+        "एक मंत्रालय"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Advisory Body:</b> An institution that analyses national resources, advises the government on policy, and recommends priorities without exercising binding legislative, judicial, or constitutional powers.<br>• <b>Extra-Constitutional Nature of the Planning Commission:</b> Established on <b>15 March 1950</b> by a <b>Union Cabinet Resolution</b> (an executive order), the Planning Commission was neither a constitutional body (like the Finance Commission under Article 280) nor a statutory body (created by an Act of Parliament). It acted as a staff agency advising the Union Cabinet on Five-Year Plans.<br>• <b>Current Institutional Status (NITI Aayog):</b> On <b>1 January 2015</b>, the Government of India replaced the Planning Commission with <b>NITI Aayog</b> (National Institution for Transforming India) via a Cabinet Resolution. NITI Aayog also functions as a non-constitutional, non-statutory advisory think tank without powers to allocate funds to states.",
+      "hi": "• <b>परामर्शदात्री संस्था (Advisory Body):</b> ऐसी संस्था जो राष्ट्रीय संसाधनों का आकलन कर सरकार को नीतियों व प्राथमिकताओं पर सलाह देती है, पर जिसके पास बाध्यकारी विधायी, न्यायिक या संवैधानिक शक्तियाँ नहीं होतीं।<br>• <b>योजना आयोग की संवैधानिक स्थिति:</b> इसकी स्थापना <b>15 मार्च 1950</b> को <b>केंद्रीय मंत्रिमंडल के प्रस्ताव</b> (कार्यकारी आदेश) द्वारा की गई थी। यह न तो संवैधानिक निकाय था (जैसे अनुच्छेद 280 के तहत वित्त आयोग) और न ही वैधानिक/सांविधिक निकाय (संसद के अधिनियम द्वारा निर्मित)। यह पंचवर्षीय योजनाओं के लिए सरकार को सलाह देने वाली संस्था थी।<br>• <b>वर्तमान स्थिति (नीति आयोग):</b> भारत सरकार ने <b>1 जनवरी 2015</b> को एक मंत्रिमंडलीय प्रस्ताव द्वारा योजना आयोग के स्थान पर <b>नीति आयोग</b> (National Institution for Transforming India) की स्थापना की। नीति आयोग भी एक गैर-संवैधानिक और गैर-सांविधिक परामर्शदात्री थिंक टैंक है, जिसे राज्यों को धन आवंटित करने का अधिकार नहीं है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Government department):</b> A permanent administrative branch working under a specific ministry to execute laws and deliver services (e.g., Department of Revenue under the Ministry of Finance). The Planning Commission had its own secretariat but functioned outside regular ministerial departments as an executive advisory body.<br>• <b>Option C (Autonomous corporation):</b> A legally independent entity created by a specific statute with its own corporate identity and commercial or operational autonomy (e.g., Life Insurance Corporation of India, ONGC, Food Corporation of India). The Planning Commission had no statutory corporate status.<br>• <b>Option D (A ministry):</b> A formal Union portfolio headed by a Cabinet Minister under the Government of India (Allocation of Business) Rules (e.g., Ministry of Finance, Ministry of Home Affairs). The Planning Commission was chaired by the Prime Minister and was not a regular ministry.",
+      "hi": "• <b>विकल्प A (सरकारी विभाग):</b> यह किसी मंत्रालय के अधीन कार्य करने वाली स्थायी प्रशासनिक इकाई होती है जो कानूनों और सेवाओं का क्रियान्वयन करती है (जैसे वित्त मंत्रालय के अधीन राजस्व विभाग)। योजना आयोग का स्वतंत्र सचिवालय था, पर यह सामान्य विभागीय व्यवस्था से बाहर एक परामर्शदात्री निकाय था।<br>• <b>विकल्प C (स्वायत्त निगम):</b> यह किसी विशेष कानून द्वारा गठित कानूनी रूप से स्वतंत्र इकाई होती है जिसे वाणिज्यिक या परिचालन स्वायत्तता प्राप्त होती है (जैसे LIC, ONGC, भारतीय खाद्य निगम)। योजना आयोग के पास ऐसी कोई वैधानिक निगम पहचान नहीं थी।<br>• <b>विकल्प D (एक मंत्रालय):</b> यह कार्य-आवंटन नियमों के तहत एक कैबिनेट मंत्री के नेतृत्व वाला औपचारिक केंद्रीय पोर्टफोलियो होता है (जैसे वित्त मंत्रालय, गृह मंत्रालय)। योजना आयोग के पदेन अध्यक्ष प्रधानमंत्री होते थे और यह कोई सामान्य मंत्रालय नहीं था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Origin of Advisory Planning:</b> Set up following the recommendation of the <b>Advisory Planning Board (1946)</b> chaired by K.C. Neogy, the Planning Commission was tasked with formulating Five-Year Plans for balanced utilisation of material, capital, and human resources.<br>• <b>Shift to NITI Aayog (2015):</b> Replacing the centralised 'top-down' planning model of the Planning Commission, NITI Aayog promotes <b>Cooperative Federalism</b> ('bottom-up' approach) with State Chief Ministers in its Governing Council and focuses on strategic policy design rather than grant allocation.<br><b>Confusion Killer:</b><br>• <b>Constitutional Body</b> (explicitly mentioned in the Constitution; e.g., Finance Commission Art. 280, Election Commission Art. 324) vs <b>Statutory Body</b> (created by an Act of Parliament; e.g., RBI, SEBI, NHRC) vs <b>Executive / Advisory Body</b> (created by a Cabinet Resolution; e.g., erstwhile Planning Commission, NITI Aayog).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Constitutional vs Extra-Constitutional Status</b> [BPSC / SSC / CDS]<br><b>Myth:</b> Aspirants assume major national institutions like the Planning Commission or NITI Aayog derive their authority from a Constitutional Article or an Act of Parliament.<br><b>Reality:</b> Both the erstwhile Planning Commission and NITI Aayog are <b>non-constitutional (extra-constitutional) and non-statutory</b> bodies created solely through Union Cabinet Resolutions.<br><b>Trap 2: Financial Allocation Powers</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume NITI Aayog inherited the exact grant-distribution powers of the Planning Commission.<br><b>Reality:</b> The Planning Commission allocated Plan funds to ministries and states, whereas NITI Aayog has <b>no power to allocate funds</b>; financial devolution is handled by the Finance Ministry and the constitutional Finance Commission.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>परामर्शदात्री नियोजन की पृष्ठभूमि:</b> के.सी. नियोगी की अध्यक्षता वाले <b>सलाहकार योजना बोर्ड (1946)</b> की सिफ़ारिश पर गठित योजना आयोग का मुख्य कार्य देश के भौतिक, पूँजीगत और मानवीय संसाधनों के संतुलित उपयोग हेतु पंचवर्षीय योजनाएँ बनाना था।<br>• <b>नीति आयोग में परिवर्तन (2015):</b> योजना आयोग के केंद्रीकृत 'टॉप-डाउन' मॉडल के स्थान पर नीति आयोग <b>सहकारी संघवाद</b> ('बॉटम-अप' दृष्टिकोण) को बढ़ावा देता है। इसकी शासी परिषद में राज्यों के मुख्यमंत्री शामिल हैं और यह धन बाँटने के बजाय रणनीतिक नीति-निर्माण पर केंद्रित है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>संवैधानिक निकाय</b> (संविधान में स्पष्ट उल्लेख; जैसे वित्त आयोग अनुच्छेद 280, निर्वाचन आयोग अनुच्छेद 324) बनाम <b>वैधानिक/सांविधिक निकाय</b> (संसद के अधिनियम द्वारा निर्मित; जैसे RBI, SEBI, NHRC) बनाम <b>कार्यकारी/परामर्शदात्री निकाय</b> (मंत्रिमंडलीय प्रस्ताव द्वारा निर्मित; जैसे पूर्ववर्ती योजना आयोग, नीति आयोग)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: संवैधानिक बनाम गैर-संवैधानिक दर्जा</b> [BPSC / SSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी मान लेते हैं कि योजना आयोग या नीति आयोग जैसी प्रमुख राष्ट्रीय संस्थाओं का उल्लेख संविधान या किसी संसदीय अधिनियम में होगा।<br><b>सत्य:</b> पूर्ववर्ती योजना आयोग और नीति आयोग दोनों ही <b>गैर-संवैधानिक (संविधानेतर) और गैर-सांविधिक</b> निकाय हैं, जिन्हें केवल केंद्रीय मंत्रिमंडल के प्रस्ताव से बनाया गया।<br><b>ट्रैप 2: वित्तीय आवंटन की शक्ति</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र समझते हैं कि नीति आयोग को योजना आयोग जैसी ही अनुदान बाँटने की शक्ति प्राप्त है।<br><b>सत्य:</b> योजना आयोग मंत्रालयों व राज्यों को योजनागत धन आवंटित करता था, जबकि नीति आयोग के पास <b>धन आवंटित करने की कोई शक्ति नहीं</b> है; यह कार्य वित्त मंत्रालय और संवैधानिक वित्त आयोग करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Veteran politician and Chairman of the Second Finance Commission, K. Santhanam, famously described the Planning Commission as India's 'Super Cabinet' because its sweeping control over discretionary Plan grants to states often overshadowed the constitutional role of the Finance Commission itself.",
+      "hi": "वरिष्ठ नेता और दूसरे वित्त आयोग के अध्यक्ष के. संथानम ने योजना आयोग को भारत की 'सुपर कैबिनेट' कहा था, क्योंकि राज्यों को योजनागत अनुदान देने के व्यापक अधिकारों के कारण यह कई बार संवैधानिक वित्त आयोग की भूमिका से भी अधिक प्रभावशाली प्रतीत होता था।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p42_3_5",
+    "subject": "Polity",
+    "topic": "Constitutional & Non-Constitutional Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "When was the Planning Commission constituted?",
+      "hi": "योजना आयोग का गठन कब हुआ है?"
+    },
+    "options": {
+      "en": [
+        "In 1949",
+        "In 1950",
+        "In 1951",
+        "In 1952"
+      ],
+      "hi": [
+        "1949 में",
+        "1950 में",
+        "1951 में",
+        "1952 में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Planning Commission:</b> An extra-constitutional (outside the Constitution) and non-statutory advisory body set up to assess India's resources and formulate national economic plans.<br>• <b>Date of Constitution:</b> It was formally constituted on <b>15 March 1950</b> by an executive resolution of the Union Cabinet under Prime Minister Jawaharlal Nehru, acting on the recommendation of the 1946 Advisory Planning Board (K.C. Neogy Committee).<br>• <b>Current Status After 2015:</b> While this 1995 PYQ asks about the founding year of the Planning Commission, India ended the Commission in 2014 and replaced it with <b>NITI Aayog</b> on <b>1 January 2015</b>. India's Five-Year Plan era concluded with the 12th Five-Year Plan (2012–2017).",
+      "hi": "• <b>योजना आयोग:</b> यह देश के संसाधनों का आकलन करने और राष्ट्रीय आर्थिक योजनाएँ तैयार करने के लिए बनाया गया एक संविधानेतर (गैर-संवैधानिक) तथा गैर-सांविधिक परामर्शदात्री निकाय था।<br>• <b>गठन की तिथि:</b> इसका औपचारिक गठन <b>15 मार्च 1950</b> को प्रधानमंत्री जवाहरलाल नेहरू की अध्यक्षता में केंद्रीय मंत्रिमंडल के एक कार्यकारी प्रस्ताव द्वारा किया गया था। यह 1946 के सलाहकार योजना बोर्ड (के.सी. नियोगी समिति) की सिफ़ारिश पर आधारित था।<br>• <b>2015 के बाद की वर्तमान स्थिति:</b> वर्ष 1995 का यह प्रश्न योजना आयोग की स्थापना से संबंधित है, परंतु अब इसके स्थान पर <b>1 जनवरी 2015</b> को <b>नीति आयोग</b> का गठन किया जा चुका है। 12वीं पंचवर्षीय योजना (2012–2017) के साथ भारत में पंचवर्षीय योजनाओं का दौर समाप्त हो गया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (In 1949):</b> Notable for the Reserve Bank of India's nationalisation (1 January 1949) and the Constituent Assembly's adoption of the Constitution (26 November 1949); the Planning Commission had not yet been established.<br>• <b>Option C (In 1951):</b> The year India's <b>First Five-Year Plan</b> was launched (1 April 1951–56, based on the Harrod–Domar model) and the First Constitutional Amendment Act was enacted—frequently confused with the Commission's setup year.<br>• <b>Option D (In 1952):</b> The year the <b>National Development Council (NDC)</b> was created (6 August 1952) as the apex body to approve Five-Year Plans, and the Community Development Programme was launched (2 October 1952).",
+      "hi": "• <b>विकल्प A (1949 में):</b> यह वर्ष भारतीय रिज़र्व बैंक के राष्ट्रीयकरण (1 जनवरी 1949) और संविधान सभा द्वारा संविधान को अंगीकृत किए जाने (26 नवंबर 1949) के लिए प्रसिद्ध है; इस वर्ष योजना आयोग नहीं बना था।<br>• <b>विकल्प C (1951 में):</b> इस वर्ष भारत की <b>प्रथम पंचवर्षीय योजना</b> लागू हुई थी (1 अप्रैल 1951 से 1956, हैरोड–डोमर मॉडल) और पहला संविधान संशोधन अधिनियम पारित हुआ—अभ्यर्थी इसे प्रायः आयोग की स्थापना वर्ष से भ्रमित कर लेते हैं।<br>• <b>विकल्प D (1952 में):</b> इस वर्ष पंचवर्षीय योजनाओं को अंतिम मंज़ूरी देने वाली शीर्ष संस्था <b>राष्ट्रीय विकास परिषद (NDC)</b> का गठन (6 अगस्त 1952) और सामुदायिक विकास कार्यक्रम की शुरुआत (2 अक्टूबर 1952) हुई थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Founding & Operational Timeline:</b> K.C. Neogy Advisory Planning Board (1946) → Planning Commission constituted (<b>15 March 1950</b>) → First Five-Year Plan launched (<b>1 April 1951</b>) → National Development Council formed (<b>6 August 1952</b>).<br>• <b>End of Five-Year Plans:</b> Following the creation of NITI Aayog on <b>1 January 2015</b>, the 12th Five-Year Plan (2012–2017) became India's final FYP, replaced by 15-year vision, 7-year strategy, and 3-year action-agenda frameworks.<br><b>Confusion Killer:</b><br>• <b>1950 (Planning Commission formed)</b> vs <b>1951 (First Five-Year Plan started)</b> vs <b>1952 (National Development Council created)</b>—each milestone belongs to a consecutive year, making chronological accuracy vital.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Consecutive-Year Mix-Up (1950 vs 1951 vs 1952)</b> [BPSC / UP PCS / RRB]<br><b>Myth:</b> Students often mark 1951 (plan start) or 1952 (NDC) when asked for the establishment year of the Planning Commission.<br><b>Reality:</b> Memorise the exact sequence: <b>1950</b> = Commission formed (15 March), <b>1951</b> = 1st FYP began (1 April), <b>1952</b> = NDC set up (6 August).<br><b>Trap 2: Present-Tense PYQ Phrasing Trap</b> [BPSC / SSC]<br><b>Myth:</b> Old PYQs written in the present tense lead first-time learners to believe the Planning Commission still operates alongside NITI Aayog.<br><b>Reality:</b> The Planning Commission stands <b>dissolved</b>; NITI Aayog is its official successor since 1 January 2015.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>नियोजन की कालानुक्रमिक यात्रा:</b> के.सी. नियोगी सलाहकार योजना बोर्ड (1946) → योजना आयोग का गठन (<b>15 मार्च 1950</b>) → प्रथम पंचवर्षीय योजना प्रारंभ (<b>1 अप्रैल 1951</b>) → राष्ट्रीय विकास परिषद का गठन (<b>6 अगस्त 1952</b>)।<br>• <b>पंचवर्षीय योजनाओं का समापन:</b> <b>1 जनवरी 2015</b> को नीति आयोग बनने के बाद 12वीं पंचवर्षीय योजना (2012–2017) भारत की अंतिम पंचवर्षीय योजना रही। अब 15-वर्षीय विज़न, 7-वर्षीय रणनीति और 3-वर्षीय कार्य-योजना का मॉडल अपनाया गया है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>1950 (योजना आयोग का गठन)</b> बनाम <b>1951 (प्रथम पंचवर्षीय योजना की शुरुआत)</b> बनाम <b>1952 (राष्ट्रीय विकास परिषद की स्थापना)</b>—ये तीनों घटनाएँ लगातार तीन वर्षों में हुईं, इसलिए क्रम याद रखना अनिवार्य है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: लगातार वर्षों का भ्रम (1950 बनाम 1951 बनाम 1952)</b> [BPSC / UP PCS / RRB]<br><b>भ्रम:</b> छात्र योजना आयोग के गठन के वर्ष में प्रायः 1951 (योजना प्रारंभ) या 1952 (NDC) टिक कर देते हैं।<br><b>सत्य:</b> सटीक क्रम याद रखें: <b>1950</b> = योजना आयोग (15 मार्च), <b>1951</b> = प्रथम योजना (1 अप्रैल), <b>1952</b> = राष्ट्रीय विकास परिषद (6 अगस्त)।<br><b>ट्रैप 2: पुराने प्रश्नों का वर्तमान काल भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> पुराने परीक्षा प्रश्नों की भाषा देखकर नए छात्र मान लेते हैं कि योजना आयोग आज भी नीति आयोग के साथ कार्यरत है।<br><b>सत्य:</b> योजना आयोग अब <b>समाप्त</b> किया जा चुका है और 1 जनवरी 2015 से नीति आयोग उसका आधिकारिक उत्तराधिकारी है।"
+    },
+    "didYouKnow": {
+      "en": "Before the Planning Commission took shape in 1950, India debated five notable planning blueprints: M. Visvesvaraya's 1934 book <i>Planned Economy for India</i>, the Congress National Planning Committee (1938, chaired by Nehru), the Bombay Plan (1944, by leading industrialists), the Gandhian Plan (1944, S.N. Agarwal), and the People's Plan (1945, M.N. Roy)—all frequently tested in BPSC Prelims.",
+      "hi": "1950 में योजना आयोग बनने से पहले भारत में नियोजन के पाँच प्रसिद्ध प्रारूप आए थे—एम. विश्वेश्वरैया की 1934 की पुस्तक <i>प्लैन्ड इकोनॉमी फॉर इंडिया</i>, राष्ट्रीय नियोजन समिति (1938, नेहरू की अध्यक्षता में), बॉम्बे प्लान (1944, उद्योगपतियों द्वारा), गांधीवादी योजना (1944, श्रीमन नारायण अग्रवाल) और जन योजना (1945, एम.एन. रॉय)—जो सभी BPSC प्रारंभिक परीक्षा में बार-बार पूछे जाते हैं।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p42_5_7",
+    "subject": "Polity",
+    "topic": "Constitutional & Non-Constitutional Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In which year was the 'Planning Commission' established in India?",
+      "hi": "भारत में ‘योजना आयोग’ की स्थापना किस वर्ष हुई थी?"
+    },
+    "options": {
+      "en": [
+        "1950",
+        "1947",
+        "1948",
+        "1951"
+      ],
+      "hi": [
+        "1950",
+        "1947",
+        "1948",
+        "1951"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Five-Year Plan (FYP) & Planning Commission:</b> A Five-Year Plan was India's centralised five-year economic roadmap directing capital, labour, and material resources toward priority sectors. The Planning Commission was the extra-constitutional, non-statutory executive body created to draft and monitor these plans.<br>• <b>Establishment Year & Instrument:</b> It was established in <b>1950</b> (exact date: <b>15 March 1950</b>) via a <b>Cabinet Resolution</b> of the Government of India, without any constitutional amendment or Parliamentary statute.<br>• <b>Institutional Update (NITI Aayog):</b> In 2014 the government wound up the Planning Commission and established <b>NITI Aayog</b> on <b>1 January 2015</b> as its successor public-policy think tank, operating from the same Sansad Marg complex in New Delhi (erstwhile Yojana Bhawan).",
+      "hi": "• <b>पंचवर्षीय योजना और योजना आयोग:</b> पंचवर्षीय योजना देश की पूँजी, श्रम और संसाधनों को प्राथमिक क्षेत्रों में लगाने का पाँच-वर्षीय केंद्रीकृत आर्थिक रोडमैप थी। योजना आयोग इन्हें तैयार करने व निगरानी रखने हेतु बनाया गया एक गैर-संवैधानिक और गैर-सांविधिक कार्यकारी निकाय था।<br>• <b>स्थापना वर्ष व माध्यम:</b> इसकी स्थापना <b>1950</b> (सटीक तिथि: <b>15 मार्च 1950</b>) में भारत सरकार के <b>केंद्रीय मंत्रिमंडल प्रस्ताव</b> द्वारा की गई थी। इसके लिए संविधान संशोधन या संसद के किसी अधिनियम का प्रयोग नहीं किया गया।<br>• <b>संस्थागत अद्यतन (नीति आयोग):</b> 2014 में सरकार ने योजना आयोग को समाप्त कर <b>1 जनवरी 2015</b> को इसके उत्तराधिकारी के रूप में <b>नीति आयोग</b> की स्थापना की, जो नई दिल्ली के संसद मार्ग स्थित उसी पूर्ववर्ती योजना भवन परिसर से कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (1947):</b> The year India attained independence (15 August 1947) and faced immediate challenges of partition and refugee rehabilitation; Nehru formed the Congress Economic Programme Committee late that year, but no Planning Commission existed yet.<br>• <b>Option C (1948):</b> Marked by India's <b>First Industrial Policy Resolution</b> (6 April 1948), which formally introduced the mixed-economy framework, and the creation of the Damodar Valley Corporation (DVC)—not the Planning Commission.<br>• <b>Option D (1951):</b> The year independent India held its first decennial census and launched the <b>First Five-Year Plan</b> (1 April 1951–56), nearly thirteen months after the Planning Commission had already been established.",
+      "hi": "• <b>विकल्प B (1947):</b> यह भारत की स्वतंत्रता (15 अगस्त 1947) और विभाजन तथा शरणार्थी पुनर्वास जैसी तत्काल चुनौतियों का वर्ष था; उस वर्ष के अंत में आर्थिक कार्यक्रम समिति अवश्य बनी, पर योजना आयोग अस्तित्व में नहीं आया था।<br>• <b>विकल्प C (1948):</b> यह वर्ष भारत के <b>प्रथम औद्योगिक नीति प्रस्ताव</b> (6 अप्रैल 1948) के लिए जाना जाता है, जिसने मिश्रित अर्थव्यवस्था की नींव रखी, तथा दामोदर घाटी निगम (DVC) का गठन भी इसी वर्ष हुआ—योजना आयोग नहीं।<br>• <b>विकल्प D (1951):</b> इस वर्ष स्वतंत्र भारत की पहली दशकीय जनगणना हुई और <b>प्रथम पंचवर्षीय योजना</b> (1 अप्रैल 1951–56) शुरू हुई, जो योजना आयोग की स्थापना के लगभग तेरह महीने बाद लागू हुई थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Key Officeholders of the Erstwhile Commission:</b> Prime Minister <b>Jawaharlal Nehru</b> was the first ex-officio Chairman and <b>Gulzarilal Nanda</b> was the first Deputy Chairman. Its final Deputy Chairman (before dissolution in 2014) was <b>Montek Singh Ahluwalia</b>.<br>• <b>Exact Resolution vs Constitutional Basis:</b> Created directly under the executive power of the Union Cabinet on <b>15 March 1950</b>; note that its headquarters was called Yojana Bhawan in New Delhi and it was inspired by the Soviet model of centralised economic planning.<br><b>Confusion Killer:</b><br>• <b>1948 Industrial Policy Resolution</b> (broad rules dividing public & private industries for a mixed economy) vs <b>1950 Planning Commission</b> (executive body formed on 15 March 1950 to design plans) vs <b>1951 First FYP</b> (actual plan launched on 1 April 1951 focusing on agriculture and irrigation).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Republic Day Date Trap (26 January vs 15 March 1950)</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Students assume the Planning Commission came into force on 26 January 1950 alongside the Constitution of India.<br><b>Reality:</b> It was established nearly two months later on <b>15 March 1950</b> by Cabinet Resolution (whereas the 1st constitutional Finance Commission under Article 280 was constituted in November 1951).<br><b>Trap 2: First Chairman vs First Deputy Chairman</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Candidates often write Jawaharlal Nehru when asked for the first Deputy Chairman, or Gulzarilal Nanda as the first Chairman.<br><b>Reality:</b> <b>Jawaharlal Nehru</b> was the first <b>Chairman</b> (ex-officio, as PM), while <b>Gulzarilal Nanda</b> was the first <b>Deputy Chairman</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रमुख पदाधिकारी:</b> प्रधानमंत्री <b>जवाहरलाल नेहरू</b> योजना आयोग के प्रथम पदेन अध्यक्ष थे और <b>गुलज़ारीलाल नंदा</b> प्रथम उपाध्यक्ष। वर्ष 2014 में समाप्ति से पूर्व इसके अंतिम उपाध्यक्ष <b>मोंटेक सिंह अहलूवालिया</b> थे।<br>• <b>प्रस्ताव का आधार व प्रेरणा:</b> इसे <b>15 मार्च 1950</b> को केंद्रीय मंत्रिमंडल के कार्यकारी प्रस्ताव से बनाया गया। इसका मुख्यालय नई दिल्ली का योजना भवन था और यह सोवियत संघ के केंद्रीकृत आर्थिक नियोजन मॉडल से प्रेरित था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>1948 औद्योगिक नीति प्रस्ताव</b> (मिश्रित अर्थव्यवस्था में सार्वजनिक व निजी उद्योगों का विभाजन) बनाम <b>1950 योजना आयोग</b> (15 मार्च 1950 को योजना निर्माण हेतु गठित निकाय) बनाम <b>1951 प्रथम पंचवर्षीय योजना</b> (1 अप्रैल 1951 से कृषि व सिंचाई केंद्रित योजना का आरंभ)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: गणतंत्र दिवस तिथि का भ्रम (26 जनवरी बनाम 15 मार्च 1950)</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि योजना आयोग संविधान लागू होने के साथ ही 26 जनवरी 1950 को बना था।<br><b>सत्य:</b> यह लगभग दो महीने बाद <b>15 मार्च 1950</b> को मंत्रिमंडलीय प्रस्ताव से बना था (जबकि अनुच्छेद 280 के तहत प्रथम संवैधानिक वित्त आयोग नवंबर 1951 में गठित हुआ)।<br><b>ट्रैप 2: प्रथम अध्यक्ष बनाम प्रथम उपाध्यक्ष</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र प्रथम उपाध्यक्ष पूछे जाने पर जवाहरलाल नेहरू या प्रथम अध्यक्ष के रूप में गुलज़ारीलाल नंदा चुन लेते हैं।<br><b>सत्य:</b> <b>जवाहरलाल नेहरू</b> प्रथम पदेन <b>अध्यक्ष</b> थे, जबकि <b>गुलज़ारीलाल नंदा</b> प्रथम <b>उपाध्यक्ष</b> थे।"
+    },
+    "didYouKnow": {
+      "en": "Independent India's Finance Minister John Mathai actually resigned from Nehru's Cabinet in 1950 in protest against establishing the Planning Commission, warning that an extra-constitutional body of unelected experts would weaken Cabinet collective responsibility and encroach upon the Finance Ministry's mandate.",
+      "hi": "स्वतंत्र भारत के वित्त मंत्री जॉन मथाई ने 1950 में योजना आयोग की स्थापना के विरोध में नेहरू मंत्रिमंडल से इस्तीफ़ा दे दिया था। उनकी आपत्ति थी कि गैर-निर्वाचित विशेषज्ञों का यह संविधानेतर निकाय मंत्रिमंडल की सामूहिक ज़िम्मेदारी और वित्त मंत्रालय के अधिकारों को कमज़ोर करेगा।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p42_6_8",
+    "subject": "Polity",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who is the Ex-officio Chairman of the Indian Planning Commission?",
+      "hi": "भारतीय योजना आयोग के पदेन अध्यक्ष (Ex-officio Chairman) होते हैं-"
+    },
+    "options": {
+      "en": [
+        "Planning Minister",
+        "Prime Minister",
+        "President",
+        "Governor of Reserve Bank"
+      ],
+      "hi": [
+        "योजना मंत्री",
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "रिजर्व बैंक के गवर्नर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Ex-Officio Chairman:</b> 'Ex-officio' is a Latin term meaning <b>'by virtue of one's office'</b>—whoever occupies a specified post automatically holds the chairmanship without a separate election or appointment.<br>• <b>Leadership of the Planning Commission:</b> The <b>Prime Minister of India</b> served as the ex-officio Chairman of the Planning Commission (from Jawaharlal Nehru in 1950 to Narendra Modi in 2014). Day-to-day functioning was managed by a full-time <b>Deputy Chairman</b> holding the rank of a Cabinet Minister.<br>• <b>Current Position Under NITI Aayog:</b> Following the replacement of the Planning Commission on <b>1 January 2015</b>, the <b>Prime Minister of India</b> continues to serve as the ex-officio Chairperson of <b>NITI Aayog</b>, assisted by a full-time Vice-Chairperson (Cabinet Minister rank) and a Chief Executive Officer (CEO).",
+      "hi": "• <b>पदेन अध्यक्ष (Ex-Officio Chairman):</b> 'Ex-officio' एक लैटिन शब्द है जिसका अर्थ <b>'पद के कारण'</b> होता है—अर्थात् जो भी व्यक्ति किसी निर्धारित पद को धारण करता है, वह बिना किसी अलग चुनाव या नियुक्ति के स्वतः ही अध्यक्ष बन जाता है।<br>• <b>योजना आयोग का नेतृत्व:</b> <b>भारत के प्रधानमंत्री</b> योजना आयोग के पदेन अध्यक्ष होते थे (1950 में जवाहरलाल नेहरू से 2014 में नरेंद्र मोदी तक)। इसके दैनिक प्रशासनिक कार्यों का संचालन पूर्णकालिक <b>उपाध्यक्ष</b> करते थे, जिन्हें कैबिनेट मंत्री का दर्जा प्राप्त होता था।<br>• <b>नीति आयोग में वर्तमान व्यवस्था:</b> <b>1 जनवरी 2015</b> को योजना आयोग के स्थान पर <b>नीति आयोग</b> के गठन के बाद भी <b>प्रधानमंत्री</b> ही इसके पदेन अध्यक्ष होते हैं। उनके नीचे एक पूर्णकालिक उपाध्यक्ष (कैबिनेट मंत्री का दर्जा) और एक मुख्य कार्यकारी अधिकारी (CEO) कार्य करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Planning Minister):</b> Held the ministerial portfolio (often as a Minister of State) responsible for answering Parliament questions and coordinating with the Commission; historically served as an ex-officio member rather than its Chairman.<br>• <b>Option C (President):</b> The constitutional Head of State (Article 52) in whose name executive actions of the Union are formally taken. The President appoints constitutional bodies such as the Finance Commission (Article 280), but does not chair executive planning bodies.<br>• <b>Option D (Governor of Reserve Bank):</b> Heads India's central bank (RBI) and serves as the ex-officio Chairperson of the <b>Monetary Policy Committee (MPC)</b> overseeing inflation and policy interest rates—not national development planning agencies.",
+      "hi": "• <b>विकल्प A (योजना मंत्री):</b> यह संसद में योजना से संबंधित प्रश्नों का उत्तर देने और आयोग से समन्वय करने वाला मंत्री होता था (प्रायः राज्य मंत्री); यह पदेन सदस्य होता था, अध्यक्ष नहीं।<br>• <b>विकल्प C (राष्ट्रपति):</b> भारत के संवैधानिक राष्ट्राध्यक्ष (अनुच्छेद 52) जिनके नाम से संघ के औपचारिक कार्यकारी कार्य होते हैं। राष्ट्रपति वित्त आयोग (अनुच्छेद 280) जैसे संवैधानिक निकायों की नियुक्ति करते हैं, पर योजना आयोग की अध्यक्षता नहीं करते।<br>• <b>विकल्प D (रिज़र्व बैंक के गवर्नर):</b> यह भारत के केंद्रीय बैंक (RBI) के प्रमुख और मुद्रास्फीति व ब्याज दरों से संबंधित <b>मौद्रिक नीति समिति (MPC)</b> के पदेन अध्यक्ष होते हैं, राष्ट्रीय विकास योजना निकायों के नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Other Bodies Chaired Ex-Officio by the PM:</b> Besides the erstwhile Planning Commission and NITI Aayog, the Prime Minister serves as ex-officio Chairman of the <b>National Development Council (NDC)</b>, <b>Inter-State Council</b>, <b>National Integration Council</b>, and the <b>National Disaster Management Authority (NDMA)</b>.<br>• <b>Dual Leadership Structure:</b> Under NITI Aayog (since 1 January 2015), the PM chairs the <b>Governing Council</b> (comprising Chief Ministers of all States & UTs with legislatures plus LGs of other UTs), while the Vice-Chairperson functions as the de facto full-time administrative head.<br><b>Confusion Killer:</b><br>• <b>PM (ex-officio Chair):</b> Planning Commission, NITI Aayog, NDC, Inter-State Council vs <b>Vice-President (ex-officio Chair):</b> Rajya Sabha (Article 64) vs <b>RBI Governor (ex-officio Chair):</b> Monetary Policy Committee (MPC).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Chairman vs Deputy Chairman / Vice-Chairperson</b> [BPSC / SSC / CDS]<br><b>Myth:</b> Students often assume the Deputy Chairman is the formal head of the Planning Commission because they run daily operations and hold Cabinet Minister rank.<br><b>Reality:</b> The <b>Prime Minister</b> is always the ex-officio Chairman; the Deputy Chairman (Planning Commission) or Vice-Chairperson (NITI Aayog) acts as the full-time executive head.<br><b>Trap 2: Planning Commission vs Finance Commission Leadership</b> [BPSC / UPSC]<br><b>Myth:</b> Beginners assume both national economic commissions are chaired by the Prime Minister.<br><b>Reality:</b> Only the Planning Commission / NITI Aayog is chaired ex-officio by the PM; the constitutional <b>Finance Commission (Article 280)</b> is chaired by an expert appointed by the President (for instance, the 16th Finance Commission for 2026–31 is chaired by <b>Dr. Arvind Panagariya</b>).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रधानमंत्री की अध्यक्षता वाले अन्य प्रमुख निकाय:</b> पूर्ववर्ती योजना आयोग और नीति आयोग के अतिरिक्त प्रधानमंत्री <b>राष्ट्रीय विकास परिषद (NDC)</b>, <b>अंतर-राज्यीय परिषद</b>, <b>राष्ट्रीय एकता परिषद</b> और <b>राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA)</b> के भी पदेन अध्यक्ष होते हैं।<br>• <b>नीति आयोग की दोहरी नेतृत्व संरचना:</b> 1 जनवरी 2015 से प्रधानमंत्री नीति आयोग की <b>शासी परिषद</b> की अध्यक्षता करते हैं (जिसमें सभी राज्यों व विधानमंडल वाले केंद्रशासित प्रदेशों के मुख्यमंत्री और अन्य केंद्रशासित प्रदेशों के उपराज्यपाल शामिल हैं), जबकि उपाध्यक्ष पूर्णकालिक वास्तविक प्रमुख होते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रधानमंत्री (पदेन अध्यक्ष):</b> योजना आयोग, नीति आयोग, NDC, अंतर-राज्यीय परिषद बनाम <b>उपराष्ट्रपति (पदेन सभापति):</b> राज्यसभा (अनुच्छेद 64) बनाम <b>RBI गवर्नर (पदेन अध्यक्ष):</b> मौद्रिक नीति समिति (MPC)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अध्यक्ष बनाम उपाध्यक्ष</b> [BPSC / SSC / CDS]<br><b>भ्रम:</b> छात्र कैबिनेट मंत्री के दर्जे और दैनिक कार्यों के कारण उपाध्यक्ष को ही योजना आयोग का औपचारिक अध्यक्ष मान लेते हैं।<br><b>सत्य:</b> <b>प्रधानमंत्री</b> सदैव पदेन अध्यक्ष होते हैं; उपाध्यक्ष केवल पूर्णकालिक कार्यकारी प्रमुख के रूप में कार्य करते हैं।<br><b>ट्रैप 2: योजना आयोग बनाम वित्त आयोग की अध्यक्षता</b> [BPSC / UPSC]<br><b>भ्रम:</b> नए छात्र दोनों राष्ट्रीय आर्थिक आयोगों का अध्यक्ष प्रधानमंत्री को मान लेते हैं।<br><b>सत्य:</b> केवल योजना आयोग/नीति आयोग के पदेन अध्यक्ष प्रधानमंत्री होते हैं; संवैधानिक <b>वित्त आयोग (अनुच्छेद 280)</b> के अध्यक्ष की नियुक्ति राष्ट्रपति द्वारा की जाती है (जैसे 2026–31 अवधि के 16वें वित्त आयोग के अध्यक्ष <b>डॉ. अरविंद पनगढ़िया</b> हैं)।"
+    },
+    "didYouKnow": {
+      "en": "Every Prime Minister who chaired the Planning Commission automatically chaired the National Development Council (NDC) as well. Interestingly, Dr. Arvind Panagariya—who became the very first Vice-Chairperson of NITI Aayog in 2015—was later appointed Chairman of the 16th Finance Commission (2026–31), creating a rare link between India's advisory think tank and its constitutional fiscal body.",
+      "hi": "योजना आयोग की अध्यक्षता करने वाला प्रत्येक प्रधानमंत्री स्वतः ही राष्ट्रीय विकास परिषद (NDC) का भी अध्यक्ष होता था। रोचक तथ्य यह है कि डॉ. अरविंद पनगढ़िया—जो 2015 में नीति आयोग के प्रथम उपाध्यक्ष बने—बाद में 16वें वित्त आयोग (2026–31) के अध्यक्ष नियुक्त हुए, जो देश के परामर्शदात्री थिंक टैंक और संवैधानिक राजकोषीय निकाय के बीच एक दुर्लभ जुड़ाव है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p42_7_9",
+    "subject": "Polity",
+    "topic": "Constitutional & Non-Constitutional Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of NITI in the Government of India's NITI Aayog, which is a think tank for economic policy determination?",
+      "hi": "भारत सरकार के नीति (NITI) आयोग, जो आर्थिक नीति-निर्धारण का चिंतन-समूह (Think Tank) है, में NITI का पूरा स्वरूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "National Internal Trade Information",
+        "National Institution for Transforming India",
+        "National Integrated Treaty Institute",
+        "National Intellectual Training Institute",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नेशनल इंटरनल ट्रेड इंफॉर्मेशन",
+        "नेशनल इंस्टीट्यूशन फॉर ट्रांसफॉर्मिंग इंडिया",
+        "नेशनल इंटीग्रेटेड ट्रीटी इंस्टीट्यूट",
+        "नेशनल इंटीलेक्चुअल ट्रेनिंग इंस्टीट्यूट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>NITI Aayog Full Form:</b> <b>NITI</b> officially stands for <b>National Institution for Transforming India</b>. Note that the letter <i>I</i> stands for <b>Institution</b> (not Institute), reflecting a broad national framework rather than a single training centre.<br>• <b>Policy Think Tank:</b> A think tank is a specialized advisory body that conducts research and provides directional, strategic, and technical inputs to shape public policy instead of administering funds. Formed on <b>1 January 2015</b> through a Union Cabinet resolution, NITI Aayog replaced the 65-year-old <b>Planning Commission</b> (1950–2014).<br>• <b>Cooperative Federalism:</b> This principle treats the Union and State governments as equal partners in national development. Unlike the Planning Commission's top-down model, NITI Aayog promotes a bottom-up approach via its Governing Council, which brings together the Prime Minister, Chief Ministers of all States and UTs with legislatures, and Lieutenant Governors of other UTs.",
+      "hi": "• <b>नीति (NITI) आयोग का पूरा नाम:</b> <b>NITI</b> का आधिकारिक पूर्ण रूप <b>National Institution for Transforming India</b> (राष्ट्रीय भारत परिवर्तन संस्थान) है। ध्यान दें कि इसमें दूसरे <i>I</i> का अर्थ <b>Institution</b> है (Institute नहीं), जो एक व्यापक राष्ट्रीय मंच को दर्शाता है।<br>• <b>पॉलिसी थिंक टैंक (चिंतन-समूह):</b> थिंक टैंक ऐसा विशेषज्ञ सलाहकार निकाय होता है जो सीधे धन बाँटने के बजाय शोध के आधार पर नीति-निर्माण हेतु रणनीतिक और तकनीकी सुझाव देता है। <b>1 जनवरी 2015</b> को केंद्रीय मंत्रिमंडल के प्रस्ताव द्वारा गठित नीति आयोग ने 65 वर्ष पुराने <b>योजना आयोग</b> (1950–2014) का स्थान लिया।<br>• <b>सहकारी संघवाद (Cooperative Federalism):</b> इस सिद्धांत के तहत केंद्र और राज्य सरकारें राष्ट्र के विकास में समान साझेदार के रूप में काम करती हैं। योजना आयोग के ऊपर-से-नीचे (Top-Down) मॉडल के विपरीत, नीति आयोग अपनी शासी परिषद (प्रधानमंत्री, सभी राज्यों व विधानसभा वाले केंद्र शासित प्रदेशों के मुख्यमंत्री और अन्य केंद्र शासित प्रदेशों के उपराज्यपाल) के माध्यम से नीचे-से-ऊपर (Bottom-Up) दृष्टिकोण अपनाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (National Internal Trade Information):</b> Incorrect expansion. Matters related to domestic trade policy and facilitation are handled by the <b>Department for Promotion of Industry and Internal Trade (DPIIT)</b> under the Ministry of Commerce and Industry, not by NITI Aayog.<br>• <b>Option C (National Integrated Treaty Institute):</b> Incorrect expansion. No such economic policy body exists in India; negotiation and coordination of international treaties fall under the <b>Ministry of External Affairs (MEA)</b> and the relevant Union Ministries.<br>• <b>Option D (National Intellectual Training Institute):</b> Incorrect expansion. Intellectual property rights (patents, trademarks, copyrights) are administered by the <b>Office of the Controller General of Patents, Designs and Trade Marks (CGPDTM)</b>, whereas NITI Aayog fosters innovation through initiatives like the <b>Atal Innovation Mission (AIM)</b>.<br>• <b>Option E (None of the above/More than one of the above):</b> Does not apply because<br>• <b>Option B</b> gives the exact official expansion approved in the Union Cabinet resolution of 1 January 2015.",
+      "hi": "• <b>विकल्प A (नेशनल इंटरनल ट्रेड इंफॉर्मेशन):</b> यह गलत पूर्ण रूप है। आंतरिक व्यापार नीति और उसके संवर्धन का कार्य वाणिज्य एवं उद्योग मंत्रालय के अधीन <b>उद्योग संवर्धन और आंतरिक व्यापार विभाग (DPIIT)</b> द्वारा देखा जाता है, न कि नीति आयोग द्वारा।<br>• <b>विकल्प C (नेशनल इंटीग्रेटेड ट्रीटी इंस्टीट्यूट):</b> यह गलत पूर्ण रूप है। इस नाम का कोई आर्थिक नीति निकाय भारत में नहीं है; अंतरराष्ट्रीय संधियों का समन्वय <b>विदेश मंत्रालय (MEA)</b> और संबंधित केंद्रीय मंत्रालयों के अधिकार क्षेत्र में आता है।<br>• <b>विकल्प D (नेशनल इंटीलेक्चुअल ट्रेनिंग इंस्टीट्यूट):</b> यह गलत पूर्ण रूप है। बौद्धिक संपदा अधिकारों (पेटेंट, ट्रेडमार्क, कॉपीराइट) का संचालन <b>महानियंत्रक पेटेंट, डिज़ाइन और ट्रेडमार्क (CGPDTM)</b> करता है, जबकि नीति आयोग <b>अटल नवाचार मिशन (AIM)</b> के ज़रिए नवाचार को बढ़ावा देता है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> यह लागू नहीं होता क्योंकि<br>• <b>विकल्प B</b> में 1 जनवरी 2015 के केंद्रीय मंत्रिमंडल प्रस्ताव द्वारा स्वीकृत बिल्कुल सही पूर्ण रूप दिया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Status:</b> NITI Aayog is an <b>extra-constitutional (non-constitutional) and non-statutory</b> body—it is neither mentioned in the Constitution nor created by an Act of Parliament, having been established purely by an executive resolution of the Union Cabinet.<br>• <b>Core Structure:</b> The <b>Prime Minister</b> is the ex-officio Chairperson. Other key roles include a Vice-Chairperson (appointed by the PM), a Chief Executive Officer (CEO, Secretary-rank, appointed for a fixed tenure), full-time and part-time members, up to 4 ex-officio Union Minister members, and special invitees.<br>• <b>Twin Hubs & Major Indices:</b> It functions through the <b>Team India Hub</b> (Centre–State coordination) and the <b>Knowledge and Innovation Hub</b> (think-tank research). Flagship reports include the <b>SDG India Index</b>, <b>National Multidimensional Poverty Index (MPI)</b>, <b>India Innovation Index</b>, and <b>Composite Water Management Index</b>.<br><b>Confusion Killer:</b><br>• <b>NITI Aayog</b> (non-constitutional, non-statutory advisory think tank; <b>no fund-allocation power</b>) vs <b>Finance Commission</b> (constitutional body under <b>Article 280</b> recommending tax devolution and grants between Centre and States; e.g., 16th FC chaired by Dr. Arvind Panagariya for 2026–31) vs <b>Planning Commission</b> (1950–2014; drafted Five-Year Plans and directly allocated plan funds to States).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: 'Institute' vs 'Institution' Wording Swap</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Under exam pressure, candidates treat <i>Institute</i> and <i>Institution</i> as interchangeable in the NITI acronym.<br><b>Reality:</b> The official full form strictly uses <b>Institution</b>—<i>National <b>Institution</b> for Transforming India</i>—not <i>Institute</i>.<br><b>Trap 2: Assuming NITI Aayog Is Statutory or Distributes Grants</b> [BPSC / CDS / State PCS]<br><b>Myth:</b> Because NITI Aayog releases flagship development indices and sits at the apex of economic planning, aspirants mark it as a statutory body or assume it allocates funds to States like the erstwhile Planning Commission.<br><b>Reality:</b> It was formed by a <b>Cabinet resolution</b> (not an Act of Parliament) and holds <b>zero fund-allocation power</b>; grants and central transfers are handled by the <b>Ministry of Finance</b> guided by Finance Commission recommendations.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक स्थिति:</b> नीति आयोग एक <b>गैर-संवैधानिक (संविधानेतर) एवं गैर-सांविधिक</b> निकाय है—इसका उल्लेख न तो संविधान में है और न ही यह संसद के किसी अधिनियम से बना है; इसे केवल केंद्रीय मंत्रिमंडल के कार्यकारी प्रस्ताव द्वारा गठित किया गया था।<br>• <b>मुख्य संरचना:</b> <b>प्रधानमंत्री</b> इसके पदेन अध्यक्ष होते हैं। अन्य प्रमुख पदों में उपाध्यक्ष (प्रधानमंत्री द्वारा नियुक्त), मुख्य कार्यकारी अधिकारी (CEO, सचिव स्तर का अधिकारी, निश्चित कार्यकाल हेतु नियुक्त), पूर्णकालिक व अंशकालिक सदस्य, अधिकतम 4 पदेन केंद्रीय मंत्री सदस्य तथा विशेष आमंत्रित सदस्य शामिल होते हैं।<br>• <b>दो मुख्य हब व प्रमुख सूचकांक:</b> यह <b>टीम इंडिया हब</b> (केंद्र-राज्य समन्वय) और <b>ज्ञान एवं नवाचार हब</b> (थिंक-टैंक शोध) के माध्यम से कार्य करता है। इसके प्रमुख सूचकांकों में <b>SDG इंडिया इंडेक्स</b>, <b>राष्ट्रीय बहुआयामी गरीबी सूचकांक (MPI)</b>, <b>इंडिया इनोवेशन इंडेक्स</b> और <b>समग्र जल प्रबंधन सूचकांक</b> शामिल हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नीति आयोग</b> (गैर-संवैधानिक, गैर-सांविधिक सलाहकार थिंक टैंक; <b>धन आवंटन की शक्ति नहीं</b>) बनाम <b>वित्त आयोग</b> (<b>अनुच्छेद 280</b> के तहत संवैधानिक निकाय जो केंद्र-राज्य के बीच कर विभाजन व अनुदान की सिफारिश करता है; जैसे 2026–31 हेतु डॉ. अरविंद पनगढ़िया की अध्यक्षता वाला 16वाँ वित्त आयोग) बनाम <b>योजना आयोग</b> (1950–2014; पंचवर्षीय योजनाएँ बनाता था और राज्यों को योजनागत निधि आवंटित करता था)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'Institute' बनाम 'Institution' का सूक्ष्म अंतर</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> परीक्षा के दबाव में छात्र NITI के पूर्ण रूप में <i>Institute</i> और <i>Institution</i> को एक जैसा मान लेते हैं।<br><b>सत्य:</b> इसका आधिकारिक पूर्ण रूप केवल <b>Institution</b> का प्रयोग करता है—<i>National <b>Institution</b> for Transforming India</i>—न कि <i>Institute</i>।<br><b>ट्रैप 2: नीति आयोग को सांविधिक या निधि-आवंटक निकाय मान लेना</b> [BPSC / CDS / State PCS]<br><b>भ्रम:</b> इसके राष्ट्रीय स्तर के सूचकांकों और आर्थिक भूमिका को देखकर छात्र इसे संसद के कानून से बना निकाय मान लेते हैं या समझते हैं कि यह योजना आयोग की तरह राज्यों को धन बाँटता है।<br><b>सत्य:</b> यह केवल <b>कैबिनेट प्रस्ताव</b> से बना है (संसदीय अधिनियम से नहीं) और इसके पास <b>धन आवंटन की कोई शक्ति नहीं</b> है; अनुदान वितरण वित्त आयोग की सिफारिशों के अनुरूप <b>वित्त मंत्रालय</b> द्वारा किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "When naming the successor to the Planning Commission, the Government intentionally chose an acronym that spells the Sanskrit-rooted word <b>NITI</b>, meaning <i>policy, strategy, and righteous guidance</i>. The name also evokes India's classical treatises on statecraft such as Kamandaka's <i>Nitisara</i>, symbolically linking ancient Indian governance wisdom with 21st-century cooperative federalism.",
+      "hi": "योजना आयोग के उत्तराधिकारी का नाम चुनते समय सरकार ने जानबूझकर ऐसा संक्षिप्त रूप चुना जिससे संस्कृत-मूल का शब्द <b>नीति (NITI)</b> बनता है, जिसका अर्थ है <i>रणनीति, मार्गदर्शक सिद्धांत और सुशासन</i>। यह नाम कामंदक के <i>नीतिसार</i> जैसे प्राचीन भारतीय राजशास्त्र ग्रंथों की भी याद दिलाता है, जो प्राचीन शासन-दृष्टि को आधुनिक सहकारी संघवाद से जोड़ता है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p42_8_10",
+    "subject": "Polity",
+    "topic": "Constitutional & Non-Constitutional Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "When did NITI Aayog come into existence?",
+      "hi": "नीति आयोग अस्तित्व में कब आया?"
+    },
+    "options": {
+      "en": [
+        "1 January, 2014",
+        "1 June, 2014",
+        "1 January, 2015",
+        "1 June, 2015",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1 जनवरी, 2014",
+        "1 जून, 2014",
+        "1 जनवरी, 2015",
+        "1 जून, 2015",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Official Establishment Date:</b> NITI Aayog officially came into existence on <b>1 January 2015</b> through a resolution passed by the Union Cabinet. It serves as the Government of India's apex public policy think tank, focusing on sustainable economic development and cooperative federalism.<br>• <b>Transition from Planning Commission:</b> The dissolution of the erstwhile <b>Planning Commission</b> (set up on 15 March 1950) was publicly announced on <b>15 August 2014</b> during the Independence Day address. After consultations with States, the formal transition took effect on <b>1 January 2015</b>, followed by NITI Aayog's first Governing Council meeting on <b>8 February 2015</b>.<br>• <b>Executive Resolution Basis:</b> An executive (Cabinet) resolution is an administrative decision taken directly by the Union Council of Ministers without enacting a parliamentary statute. Consequently, like the Planning Commission before it, NITI Aayog is an <b>extra-constitutional and non-statutory</b> institution.",
+      "hi": "• <b>आधिकारिक स्थापना तिथि:</b> नीति आयोग आधिकारिक रूप से <b>1 जनवरी 2015</b> को केंद्रीय मंत्रिमंडल द्वारा पारित एक प्रस्ताव के माध्यम से अस्तित्व में आया। यह भारत सरकार के सर्वोच्च लोक-नीति चिंतन-समूह (Think Tank) के रूप में सतत आर्थिक विकास और सहकारी संघवाद पर केंद्रित है।<br>• <b>योजना आयोग से संक्रमण:</b> पूर्ववर्ती <b>योजना आयोग</b> (स्थापित: 15 मार्च 1950) को समाप्त करने की घोषणा <b>15 अगस्त 2014</b> को स्वतंत्रता दिवस के संबोधन में की गई थी। राज्यों से परामर्श के बाद <b>1 जनवरी 2015</b> को नया आयोग प्रभावी हुआ और इसकी शासी परिषद की पहली बैठक <b>8 फरवरी 2015</b> को हुई।<br>• <b>कार्यकारी प्रस्ताव का अर्थ:</b> कार्यकारी (कैबिनेट) प्रस्ताव का आशय संसद से कानून पास किए बिना सीधे केंद्रीय मंत्रिपरिषद द्वारा लिया गया प्रशासनिक निर्णय है। इसी कारण, पूर्ववर्ती योजना आयोग की भाँति नीति आयोग भी एक <b>गैर-संवैधानिक और गैर-सांविधिक</b> निकाय है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1 January, 2014):</b> Incorrect date. On 1 January 2014, the <b>Planning Commission</b> was still active under the <b>12th Five-Year Plan (2012–2017)</b>; the decision to replace it had not even been announced yet.<br>• <b>Option B (1 June, 2014):</b> Incorrect date. In late May 2014 the new Union Government had just taken office (26 May 2014); the announcement to create a new policy body replacing the Planning Commission came later on <b>15 August 2014</b>.<br>• <b>Option D (1 June, 2015):</b> Incorrect date. By June 2015, NITI Aayog was already operational—its formal launch had taken place five months earlier on <b>1 January 2015</b>, and its inaugural Governing Council meeting had already concluded on <b>8 February 2015</b>.<br>• <b>Option E (None of the above/More than one of the above):</b> Does not apply because<br>• <b>Option C (1 January, 2015)</b> is the exact verified establishment date of NITI Aayog.",
+      "hi": "• <b>विकल्प A (1 जनवरी, 2014):</b> यह गलत तिथि है। 1 जनवरी 2014 को <b>योजना आयोग</b> <b>12वीं पंचवर्षीय योजना (2012–2017)</b> के अंतर्गत पूरी तरह सक्रिय था और इसे बदलने की घोषणा भी नहीं हुई थी।<br>• <b>विकल्प B (1 जून, 2014):</b> यह गलत तिथि है। मई 2014 के अंत (26 मई 2014) में नई केंद्र सरकार ने कार्यभार सँभाला ही था; योजना आयोग के स्थान पर नए निकाय की सार्वजनिक घोषणा इसके बाद <b>15 अगस्त 2014</b> को की गई थी।<br>• <b>विकल्प D (1 जून, 2015):</b> यह गलत तिथि है। जून 2015 तक नीति आयोग सक्रिय रूप से कार्यरत हो चुका था—इसकी स्थापना पाँच महीने पहले <b>1 जनवरी 2015</b> को हुई थी और शासी परिषद की पहली बैठक <b>8 फरवरी 2015</b> को संपन्न हो चुकी थी।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> यह लागू नहीं होता क्योंकि<br>• <b>विकल्प C (1 जनवरी, 2015)</b> नीति आयोग की सटीक और प्रमाणित स्थापना तिथि है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Complete Timeline to Remember:</b> Planning Commission formed on <b>15 March 1950</b> → National Development Council (NDC) formed on <b>6 August 1952</b> → Dissolution announced on <b>15 August 2014</b> → NITI Aayog established on <b>1 January 2015</b> → First Governing Council meeting on <b>8 February 2015</b> → Last Five-Year Plan (12th) ended on <b>31 March 2017</b>.<br>• <b>Shift from Five-Year Plans:</b> After the 12th Five-Year Plan (2012–17), NITI Aayog moved away from rigid 5-year cycles to a three-tier strategic framework: a <b>15-year Vision</b>, a <b>7-year Strategy</b>, and a <b>3-year Action Agenda</b>.<br>• <b>7 Pillars of Effective Governance & Flagship Programme:</b> NITI Aayog emphasizes seven pillars—<i>Pro-People, Pro-Activity, Participation, Empowering, Inclusion of all, Equality, and Transparency</i>. Its flagship <b>Aspirational Districts Programme</b> (launched January 2018) closely tracks key socio-economic indicators in backward districts, including <b>13 districts in Bihar</b>.<br><b>Confusion Killer:</b><br>• <b>Planning Commission</b> (15 March 1950; drafted Five-Year Plans; had allocation powers) vs <b>National Development Council / NDC</b> (6 August 1952; approved Five-Year Plans) vs <b>NITI Aayog</b> (1 January 2015; merged the policy-advisory and Centre–State coordination roles without fund-allocation powers).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Announcement Date vs Establishment Date</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Candidates confuse <b>15 August 2014</b> (Independence Day announcement) or <b>8 February 2015</b> (first Governing Council meeting) with the date NITI Aayog officially came into existence.<br><b>Reality:</b> The announcement was made on <b>15 August 2014</b>, NITI Aayog came into existence on <b>1 January 2015</b>, and its first Governing Council met on <b>8 February 2015</b>.<br><b>Trap 2: End of Planning Commission vs End of 12th Five-Year Plan</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants assume that once NITI Aayog started on 1 January 2015, the 12th Five-Year Plan ended immediately on the same day.<br><b>Reality:</b> Even though NITI Aayog replaced the Planning Commission on <b>1 January 2015</b>, the ongoing <b>12th Five-Year Plan (2012–2017)</b> ran its full course until <b>31 March 2017</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>महत्वपूर्ण कालक्रम:</b> योजना आयोग की स्थापना <b>15 मार्च 1950</b> → राष्ट्रीय विकास परिषद (NDC) का गठन <b>6 अगस्त 1952</b> → योजना आयोग को भंग करने की घोषणा <b>15 अगस्त 2014</b> → नीति आयोग की स्थापना <b>1 जनवरी 2015</b> → शासी परिषद की पहली बैठक <b>8 फरवरी 2015</b> → अंतिम (12वीं) पंचवर्षीय योजना का समापन <b>31 मार्च 2017</b>।<br>• <b>पंचवर्षीय योजनाओं से नई व्यवस्था की ओर:</b> 12वीं पंचवर्षीय योजना (2012–17) के बाद कठोर 5-वर्षीय चक्र के स्थान पर त्रि-स्तरीय ढाँचा अपनाया गया: <b>15-वर्षीय विज़न</b>, <b>7-वर्षीय रणनीति</b> और <b>3-वर्षीय कार्य-योजना (Action Agenda)</b>।<br>• <b>प्रभावी शासन के 7 स्तंभ व प्रमुख कार्यक्रम:</b> नीति आयोग सात स्तंभों पर बल देता है—<i>जन-समर्थक (Pro-People), सक्रियता (Pro-Activity), भागीदारी (Participation), सशक्तीकरण (Empowering), सभी का समावेशन (Inclusion of all), समानता (Equality) और पारदर्शिता (Transparency)</i>। जनवरी 2018 में शुरू किया गया इसका <b>आकांक्षी ज़िला कार्यक्रम</b> पिछड़े ज़िलों में सामाजिक-आर्थिक संकेतकों की निगरानी करता है, जिसमें <b>बिहार के 13 ज़िले</b> शामिल हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>योजना आयोग</b> (15 मार्च 1950; पंचवर्षीय योजनाओं का निर्माण; धन आवंटन की शक्ति) बनाम <b>राष्ट्रीय विकास परिषद / NDC</b> (6 अगस्त 1952; पंचवर्षीय योजनाओं को अंतिम मंज़ूरी) बनाम <b>नीति आयोग</b> (1 जनवरी 2015; नीति-सलाह और केंद्र-राज्य समन्वय का एकीकृत मंच, परंतु धन आवंटन की शक्ति नहीं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: घोषणा तिथि बनाम स्थापना तिथि</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> छात्र <b>15 अगस्त 2014</b> (स्वतंत्रता दिवस की घोषणा) या <b>8 फरवरी 2015</b> (शासी परिषद की पहली बैठक) को ही नीति आयोग के अस्तित्व में आने की तिथि मान लेते हैं।<br><b>सत्य:</b> घोषणा <b>15 अगस्त 2014</b> को हुई थी, नीति आयोग आधिकारिक रूप से <b>1 जनवरी 2015</b> को अस्तित्व में आया और इसकी पहली शासी परिषद बैठक <b>8 फरवरी 2015</b> को हुई थी।<br><b>ट्रैप 2: योजना आयोग की समाप्ति बनाम 12वीं पंचवर्षीय योजना का अंत</b> [BPSC / CDS]<br><b>भ्रम:</b> कई छात्र मान लेते हैं कि 1 जनवरी 2015 को नीति आयोग बनते ही 12वीं पंचवर्षीय योजना उसी दिन समाप्त हो गई।<br><b>सत्य:</b> यद्यपि नीति आयोग <b>1 जनवरी 2015</b> को स्थापित हो गया था, फिर भी चल रही <b>12वीं पंचवर्षीय योजना (2012–2017)</b> अपने निर्धारित कार्यकाल <b>31 मार्च 2017</b> तक पूरी चली।"
+    },
+    "didYouKnow": {
+      "en": "NITI Aayog's <b>1 January 2015</b> launch ended India's 65-year era of centralised Five-Year Plans inspired by the Soviet model—starting with the <b>1st Five-Year Plan (1951–56)</b> based on the <b>Harrod–Domar model</b>. Notably, the former Planning Commission's building in New Delhi, <i>Yojana Bhawan</i>, was renamed <b>NITI Bhawan</b> to reflect India's shift toward decentralised, cooperative federalism.",
+      "hi": "<b>1 जनवरी 2015</b> को नीति आयोग की स्थापना ने सोवियत मॉडल से प्रेरित भारत के 65-वर्षीय केंद्रीकृत पंचवर्षीय योजना युग को विराम दिया—जिसकी शुरुआत <b>हैरोड-डोमर मॉडल</b> पर आधारित <b>पहली पंचवर्षीय योजना (1951–56)</b> से हुई थी। उल्लेखनीय है कि नई दिल्ली स्थित पूर्ववर्ती योजना आयोग के मुख्यालय <i>योजना भवन</i> का नाम बदलकर विकेंद्रीकृत और सहकारी संघवाद के प्रतीक रूप में <b>नीति भवन</b> कर दिया गया।"
+    },
+    "subSubject": ""
+  },
+  {
     "id": "bpsc_aso_39",
     "subject": "Polity",
-    "topic": "State Legislature",
+    "topic": "State Government (Governor, CM & Legislature)",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -57,12 +547,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The phrase 'has become subject to' in Article 192 was famously interpreted in <i>Election Commission of India v. Saka Venkata Subba Rao (1953)</i>, establishing that any disqualification already existing before election day must be challenged via an <b>election petition</b> rather than sent to the Governor. Later, in <i>Jaya Bachchan v. Union of India (2006)</i>, the Supreme Court clarified that an 'office of profit' depends on whether the office is <i>capable of yielding pecuniary gain</i>—even if the legislator voluntarily refuses to accept the salary or allowances.",
       "hi": "अनुच्छेद 192 के वाक्यांश 'अयोग्य हो गया है' (has become subject to) की प्रसिद्ध व्याख्या <i>भारत निर्वाचन आयोग बनाम साका वेंकट सुब्बा राव (1953)</i> मामले में हुई, जिसमें स्पष्ट किया गया कि चुनाव के समय पहले से मौजूद अयोग्यता को राज्यपाल को भेजने के बजाय <b>चुनाव याचिका</b> से चुनौती देनी होगी। आगे <i>जया बच्चन बनाम भारत संघ (2006)</i> में सर्वोच्च न्यायालय ने तय किया कि 'लाभ का पद' इस पर निर्भर करता है कि उस पद से <i>आर्थिक लाभ मिलने की संभावना</i> है या नहीं—भले ही सदस्य स्वेच्छा से वेतन लेने से मना कर दे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_47",
     "subject": "Polity",
-    "topic": "Governor & State Bills",
+    "topic": "State Government (Governor, CM & Legislature)",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -115,12 +606,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Governor's power to reserve a bill for the President (Article 201) is a unique feature of the Indian federal structure, ensuring that state laws do not conflict with national interests or the Constitution. This power is discretionary and cannot be challenged in court.",
       "hi": "राज्यपाल की राष्ट्रपति के लिए विधेयक आरक्षित करने की शक्ति (अनुच्छेद 201) भारतीय संघीय ढांचे की एक अनूठी विशेषता है, जो यह सुनिश्चित करती है कि राज्य के कानून राष्ट्रीय हितों या संविधान के साथ संघर्ष न करें। यह शक्ति विवेकाधीन है और इसे अदालत में चुनौती नहीं दी जा सकती।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_62",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Parliament & Legislative Procedures",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -174,12 +666,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The tradition of Question Hour in Indian parliaments is an adaptation of the British Westminster model, serving as the most effective instrument of parliamentary control over executive accountability. Interestingly, the first hour of the Indian Lok Sabha sitting has accommodated Question Hour since 1952, though Zero Hour (the time immediately following Question Hour) is an Indian innovation unique to world parliamentary procedures.",
       "hi": "भारतीय संसदों में प्रश्न काल की परंपरा ब्रिटिश वेस्टमिंस्टर मॉडल का एक रूप है, जो कार्यपालिका की जवाबदेही पर संसदीय नियंत्रण का सबसे प्रभावी साधन है। दिलचस्प बात यह है कि 1952 से भारतीय लोकसभा की बैठक का पहला घंटा प्रश्न काल के लिए तय किया गया है, जबकि शून्यकाल (प्रश्न काल के तुरंत बाद का समय) विश्व संसदीय प्रक्रियाओं में पूरी तरह से एक भारतीय नवाचार है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_75",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -233,12 +726,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In the landmark <i>Union of India v. Sankalchand Himatlal Sheth (1977)</i> and <i>S.P. Gupta (First Judges Case, 1981)</i>, the Supreme Court ruled that judicial transfers cannot be used as a weapon of punishment by the executive, establishing that every transfer must strictly serve public interest and the better administration of justice.",
       "hi": "ऐतिहासिक <i>संकालचंद सेठ वाद (1977)</i> और <i>एस.पी. गुप्ता वाद (1981)</i> में सर्वोच्च न्यायालय ने स्पष्ट व्यवस्था दी थी कि कार्यपालिका द्वारा न्यायाधीशों के स्थानांतरण का उपयोग दंडात्मक हथियार के रूप में नहीं किया जा सकता; स्थानांतरण केवल जनहित और न्याय प्रशासन की बेहतरी के लिए ही हो सकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_93",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -292,12 +786,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Originally, India's Constitution had no Fundamental Duties at all—our founding fathers believed rights and civic sense naturally coexisted, and Fundamental Duties were added 26 years later only via the Swaran Singh Committee during the Emergency. Like DPSPs, Fundamental Duties are non-justiciable (you cannot be directly sued for ignoring them), though Parliament enforces specific ones through ordinary laws such as the Prevention of Insults to National Honour Act, 1971 and the Wildlife Protection Act, 1972.",
       "hi": "मूल भारतीय संविधान में मौलिक कर्तव्य शामिल नहीं थे; इन्हें संविधान लागू होने के 26 वर्ष बाद आपातकाल के दौरान स्वर्ण सिंह समिति की सिफारिश पर जोड़ा गया। नीति-निदेशक तत्वों (DPSP) की तरह मौलिक कर्तव्य भी गैर-वादयोग्य (Non-justiciable) हैं, अर्थात् इनके उल्लंघन पर सीधे न्यायालय में मुकदमा नहीं हो सकता—फिर भी संसद साधारण कानूनों (जैसे राष्ट्रीय गौरव अपमान निवारण अधिनियम, 1971 और वन्यजीव संरक्षण अधिनियम, 1972) के माध्यम से इनमें से कई को लागू करती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_112",
     "subject": "Polity",
-    "topic": "Municipalities (74th Amendment)",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -350,12 +845,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before the 74th Amendment in 1992, state governments routinely dissolved municipal bodies arbitrarily and delayed elections for decades (for example, the Patna Municipal Corporation and Calcutta Municipal Corporation experienced long multi-year dissolutions), prompting Parliament to constitutionally mandate the strict 6-month election rule under Article 243U.",
       "hi": "1992 के 74वें संशोधन से पहले, राज्य सरकारें नगरपालिकाओं को अपनी मर्जी से भंग कर देती थीं और दशकों तक चुनाव नहीं कराती थीं (जैसे पटना नगर निगम को वर्षों तक प्रशासक के अधीन रखा गया था), इसी मनमानी को रोकने के लिए अनुच्छेद 243U में 6 महीने की सख्त बाध्यता जोड़ी गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_129",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -409,12 +905,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Under the Government of India Act 1935, residuary legislative powers were given neither to the federal legislature nor to the provincial legislatures, but were placed solely in the hands of the Governor-General of India to decide at his personal discretion.",
       "hi": "भारत सरकार अधिनियम 1935 के तहत अवशिष्ट शक्तियाँ न तो संघीय विधायिका को दी गई थीं और न ही प्रांतीय विधायिका को, बल्कि वे विशेष रूप से भारत के गवर्नर-जनरल (वायसराय) के व्यक्तिगत विवेकाधिकार में निहित थीं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_132",
     "subject": "Polity",
-    "topic": "Supreme Court Jurisdiction",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -467,12 +964,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before 1972, civil appeals to the Supreme Court under Article 133 carried a monetary threshold of ₹20,000, which excluded countless legally significant disputes involving modest property. The <b>30th Constitutional Amendment Act, 1972</b> abolished this pecuniary limit and replaced it with a pure qualitative test—whether the case involves a 'substantial question of law of general importance'—so access to the apex court depends on legal principle rather than wealth.",
       "hi": "वर्ष 1972 से पहले अनुच्छेद 133 के अंतर्गत उच्चतम न्यायालय में दीवानी अपील करने के लिए ₹20,000 की न्यूनतम धनराशि शर्त थी, जिससे कई महत्वपूर्ण कानूनी विवाद बाहर रह जाते थे। <b>30वें संविधान संशोधन अधिनियम, 1972</b> ने इस आर्थिक सीमा को हटाकर केवल 'सामान्य महत्व के विधि का सारवान प्रश्न' होने की शर्त रखी, ताकि न्याय की पहुँच संपत्ति नहीं बल्कि कानूनी सिद्धांत पर आधारित हो।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_136",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -526,12 +1024,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "India's Special Address tradition evolved from the British monarch's 'Speech from the Throne' at the State Opening of Parliament. In India, even though the Rajya Sabha cannot topple a government, it can pass amendments to the Motion of Thanks—an unusual parliamentary embarrassment that has happened multiple times in India's history whenever the ruling coalition lacked a majority in the Upper House.",
       "hi": "भारत में राष्ट्रपति के विशेष अभिभाषण की परंपरा ब्रिटिश सम्राट के 'स्पीच फ्रॉम द थ्रोन' (संसद के राजकीय उद्घाटन भाषण) से विकसित हुई है। भारत में यद्यपि राज्यसभा सरकार नहीं गिरा सकती, किंतु वह धन्यवाद प्रस्ताव में संशोधन पारित कर सकती है—इतिहास में कई बार ऐसा हुआ है जब उच्च सदन में बहुमत न होने पर सत्ताधारी दल के लिए यह असहज स्थिति बनी है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_39",
     "subject": "Polity",
-    "topic": "Bihar Polity & History",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -579,12 +1078,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. Shri Krishna Sinha spent a total of nearly 7.5 years behind bars in British prisons during various freedom movements, and despite holding supreme political power in Bihar for 15 post-independence years, he passed away in 1961 leaving behind virtually no personal wealth or property.",
       "hi": "डॉ. श्री कृष्ण सिन्हा ने विभिन्न स्वतंत्रता आंदोलनों के दौरान ब्रिटिश जेलों में कुल लगभग साढ़े सात साल बिताए और आज़ादी के बाद 1950 से 1961 तक बिहार में सर्वोच्च राजनीतिक सत्ता संभालने के बावजूद, 1961 में उनका निधन लगभग बिना किसी व्यक्तिगत संपत्ति या धन के हुआ था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_48",
     "subject": "Polity",
-    "topic": "Electoral Reforms Committees",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -632,12 +1132,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Tarkunde Committee was established unofficially by revolutionary leader Jayaprakash Narayan during the height of the Total Revolution movement, setting a historic precedent where civil society initiatives directly influenced formal parliamentary electoral reforms.",
       "hi": "तारकुंडे समिति की स्थापना क्रांतिकारी नेता जयप्रकाश नारायण द्वारा 'संपूर्ण क्रांति' आंदोलन के चरम पर अनौपचारिक रूप से की गई थी, जिसने एक ऐतिहासिक मिसाल कायम की जहाँ नागरिक समाज की पहलों ने सीधे तौर पर औपचारिक संसदीय चुनावी सुधारों को प्रभावित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_49",
     "subject": "Polity",
-    "topic": "Union and its Territory (Article 1)",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -685,12 +1186,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "During the Constituent Assembly debates in 1948, Dr. B.R. Ambedkar explicitly clarified that using the word 'Union' instead of 'Federation' was a deliberate choice to prevent any future legal claim by states that they joined the Indian dominion through a bilateral contract.",
       "hi": "1948 में संविधान सभा की बहसों के दौरान, डॉ. बी.आर. अंबेडकर ने स्पष्ट रूप से समझाया था कि 'फेडरेशन' के बजाय 'संघ' (Union) शब्द का उपयोग करना एक सचेत विकल्प था ताकि राज्यों द्वारा भविष्य में यह दावा करने का कोई कानूनी आधार न बचे कि वे द्विपक्षीय अनुबंध के माध्यम से भारतीय आधिपत्य में शामिल हुए थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_50",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -738,12 +1240,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In 1984, when Prime Minister Indira Gandhi was assassinated, President Zail Singh appointed Rajiv Gandhi as Prime Minister immediately using executive discretion before the Congress Parliamentary Party had formally elected him, setting a major precedent for continuity of governance.",
       "hi": "1984 में जब प्रधानमंत्री इंदिरा गांधी की हत्या हुई थी, तब राष्ट्रपति ज्ञानी जैल सिंह ने कांग्रेस संसदीय दल द्वारा औपचारिक नेता चुने जाने से पहले ही प्रशासनिक निरंतरता बनाए रखने के लिए राजीव गांधी को तुरंत प्रधानमंत्री नियुक्त कर दिया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_51",
     "subject": "Polity",
-    "topic": "Parliamentary & Financial Functionaries",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -791,12 +1294,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The first Union Budget of independent India was presented by Sir R.K. Chetty Shanmukham on November 26, 1947, and it was an interim budget that did not contain any new taxation proposals.",
       "hi": "स्वतंत्र भारत का पहला केंद्रीय बजट 26 नवंबर 1947 को सर आर.के. चेट्टी शणमुखम द्वारा प्रस्तुत किया गया था, और यह एक अंतरिम बजट था जिसमें कोई नया कराधान प्रस्ताव शामिल नहीं था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_52",
     "subject": "Polity",
-    "topic": "Panchayati Raj Institutions (73rd Amendment)",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -844,12 +1348,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In 2006, Bihar became the pioneering state in India to constitutionally reserve 50 percent of seats for women in Panchayati Raj Institutions, a landmark step that radically transformed grassroots political mobilization and inspired nationwide administrative reforms.",
       "hi": "वर्ष 2006 में, बिहार पंचायती राज संस्थाओं में महिलाओं के लिए 50 प्रतिशत सीटें आरक्षित करने वाला भारत का अग्रणी राज्य बन गया, जो जमीनी स्तर की राजनीतिक गतिशीलता को मौलिक रूप से बदलने और देशव्यापी प्रशासनिक सुधारों को प्रेरित करने वाला एक ऐतिहासिक कदम था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_53",
     "subject": "Polity",
-    "topic": "State Legislature (Lapsing of Bills)",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -897,12 +1402,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Unlike the Indian Parliament where a bill pending in the Rajya Sabha (upper house) does NOT lapse if the Lok Sabha dissolves, in a state legislature, any bill pending in the Legislative Council—if it originated in the Assembly or was passed by it—will lapse upon the dissolution of the Legislative Assembly.",
       "hi": "भारतीय संसद के विपरीत, जहाँ राज्यसभा (उच्च सदन) में लंबित विधेयक लोकसभा के भंग होने पर व्यपगत नहीं होता, राज्य विधानमंडल में विधान परिषद में लंबित कोई भी विधेयक—यदि वह विधानसभा में शुरू हुआ था या उसके द्वारा पारित किया गया था—विधानसभा के भंग होने पर व्यपगत हो जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_54",
     "subject": "Polity",
-    "topic": "CAG & Parliamentary Committees",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -950,12 +1456,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Comptroller and Auditor General (CAG) of India was described by Dr. B.R. Ambedkar as 'the most important officer under the Constitution of India', holding a role comparable in independence and constitutional authority to that of a judge of the Supreme Court.",
       "hi": "भारत के नियंत्रक-महालेखापरीक्षक (CAG) के बारे में डॉ. बी.आर. अंबेडकर ने कहा था कि यह 'भारतीय संविधान के तहत सबसे महत्वपूर्ण अधिकारी' हैं, जिनका पद और स्वतंत्रता सर्वोच्च न्यायालय के न्यायाधीश के समान है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_55",
     "subject": "Polity",
-    "topic": "Citizenship (Amendment) Act, 2019",
+    "topic": "Citizenship",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1003,12 +1510,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Article 11 of the Indian Constitution grants Parliament sweeping and exclusive power to make any provision with respect to the acquisition and termination of citizenship and all other matters relating to it, ensuring that citizenship legislation remains an exclusively central domain under Union List entry 17.",
       "hi": "भारतीय संविधान का अनुच्छेद 11 संसद को नागरिकता के अर्जन, समाप्ति और उससे संबंधित सभी मामलों पर कोई भी प्रावधान करने की व्यापक और अनन्य शक्ति प्रदान करता है, जिससे यह सुनिश्चित होता है कि नागरिकता कानून संघ सूची की प्रविष्टि 17 के तहत पूरी तरह से केंद्र का विषय बना रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_56",
     "subject": "Polity",
-    "topic": "Constitutional Amendments (Article 371-J)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1056,12 +1564,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In September 2019, the Karnataka Cabinet officially renamed the Hyderabad-Karnataka region to 'Kalyana-Karnataka' to eradicate historical associations with the former Nizam rule of Hyderabad.",
       "hi": "सितंबर 2019 में कर्नाटक सरकार ने हैदराबाद के पूर्व निज़ाम शासन से जुड़े ऐतिहासिक प्रभाव को समाप्त करने के लिए आधिकारिक तौर पर 'हैदराबाद-कर्नाटक' क्षेत्र का नाम बदलकर 'कल्याण-कर्नाटक' कर दिया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_57",
     "subject": "Polity",
-    "topic": "Centre-State Legislative Relations",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1109,12 +1618,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The legislative relations framework in the Indian Constitution is heavily borrowed from the Government of India Act of 1935, which introduced a similar three-fold division of powers (Federal, Provincial, and Concurrent legislative lists) to manage federal dynamics under British rule.",
       "hi": "भारतीय संविधान में विधायी संबंधों का ढांचा बड़े पैमाने पर भारत सरकार अधिनियम, 1935 से लिया गया है, जिसने ब्रिटिश शासन के तहत संघीय गतिशीलता को प्रबंधित करने के लिए शक्तियों का ऐसा ही त्रि-स्तरीय विभाजन (संघीय, प्रांतीय और समवर्ती विधायीसूचियाँ) पेश किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_11",
     "subject": "Polity",
-    "topic": "PESA Act 1996",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1162,12 +1672,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The PESA Act marked a monumental shift in Indian democracy by legally recognizing the traditional community ownership systems of indigenous tribal populations, placing natural resource management directly in the hands of the Gram Sabha rather than distant bureaucratic state machinery.",
       "hi": "PESA अधिनियम ने स्वदेशी आदिवासी आबादी की पारंपरिक सामुदायिक स्वामित्व प्रणालियों को कानूनी मान्यता देकर भारतीय लोकतंत्र में एक ऐतिहासिक बदलाव की शुरुआत की, जिससे प्राकृतिक संसाधन प्रबंधन दूरदराज की नौकरशाही राज्य मशीनरी के बजाय सीधे ग्राम सभा के हाथों में आ गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_19",
     "subject": "Polity",
-    "topic": "Fundamental Rights (Article 21)",
+    "topic": "Fundamental Rights",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1215,12 +1726,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The <i>K.S. Puttaswamy</i> judgment is often called the 'Magna Carta of the Digital Age' in India. It was triggered by a petition from a 94-year-old retired High Court judge, proving that the quest for constitutional liberty has no age limit.",
       "hi": "<i>के.एस. पुट्टास्वामी</i> फैसले को अक्सर भारत में 'डिजिटल युग का मैग्ना कार्टा' कहा जाता है। यह एक 94 वर्षीय सेवानिवृत्त उच्च न्यायालय के न्यायाधीश की याचिका से शुरू हुआ था, जो यह साबित करता है कि संवैधानिक स्वतंत्रता की खोज की कोई आयु सीमा नहीं होती।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_23",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1268,12 +1780,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term 'Aaya Ram Gaya Ram' originated in 1967 after Gaya Lal, an MLA in Haryana, changed his party three times in a single fortnight. This political instability directly led to the demand for the Anti-Defection Law, which was finally enacted in 1985.",
       "hi": "'आया राम गया राम' शब्द 1967 में हरियाणा के विधायक गया लाल द्वारा एक पखवाड़े में तीन बार पार्टी बदलने के बाद प्रचलित हुआ था। इसी राजनीतिक अस्थिरता ने दल-बदल विरोधी कानून की मांग को जन्म दिया, जिसे अंततः 1985 में लागू किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_29",
     "subject": "Polity",
-    "topic": "Parliament of India",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1321,12 +1834,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 61st Constitutional Amendment Act, 1988, was a landmark move to empower the youth of India, lowering the voting age from 21 to 18. This change significantly expanded the electorate, making the Indian democracy one of the most inclusive in the world.",
       "hi": "61वां संविधान संशोधन अधिनियम, 1988 भारत के युवाओं को सशक्त बनाने के लिए एक ऐतिहासिक कदम था, जिसने मतदान की आयु 21 से घटाकर 18 कर दी। इस बदलाव ने मतदाता आधार का काफी विस्तार किया, जिससे भारतीय लोकतंत्र दुनिया के सबसे समावेशी लोकतंत्रों में से एक बन गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_36",
     "subject": "Polity",
-    "topic": "Constitutional Bodies (Election Commission)",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1374,12 +1888,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Election Commission of India was established on 25 January 1950, which is why India celebrates 'National Voters' Day' on this date every year since 2011. This day is dedicated to encouraging more young voters to take part in the political process.",
       "hi": "भारत निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई थी, इसीलिए भारत 2011 से हर साल इस तारीख को 'राष्ट्रीय मतदाता दिवस' के रूप में मनाता है। यह दिन अधिक से अधिक युवा मतदाताओं को राजनीतिक प्रक्रिया में भाग लेने के लिए प्रोत्साहित करने हेतु समर्पित है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_41",
     "subject": "Polity",
-    "topic": "Directive Principles of State Policy",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1427,12 +1942,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before the 73rd Amendment, the organization of Panchayats was merely a 'Directive Principle' (a goal for the State), which led to inconsistent implementation across states. The 1992 amendment transformed this 'directive' into a 'constitutional mandate', ensuring that every state must have a three-tier Panchayati Raj structure.",
       "hi": "73वें संशोधन से पहले, पंचायतों का गठन केवल एक 'नीति निदेशक सिद्धांत' (राज्य के लिए एक लक्ष्य) था, जिसके कारण राज्यों में इसका कार्यान्वयन एकसमान नहीं था। 1992 के संशोधन ने इस 'निर्देश' को एक 'संवैधानिक जनादेश' में बदल दिया, जिससे यह सुनिश्चित हुआ कि प्रत्येक राज्य में त्रि-स्तरीय पंचायती राज संरचना अनिवार्य रूप से हो।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_47",
     "subject": "Polity",
-    "topic": "Fundamental Duties",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1480,12 +1996,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Swaran Singh Committee was constituted during the Internal Emergency (1975-77). Interestingly, the committee also recommended that the Parliament should be empowered to impose a penalty or punishment for any non-compliance with or refusal to observe any of the duties, though this specific recommendation was not accepted by the government.",
       "hi": "स्वर्ण सिंह समिति का गठन आंतरिक आपातकाल (1975-77) के दौरान किया गया था। दिलचस्प बात यह है कि समिति ने यह भी सिफारिश की थी कि संसद को किसी भी कर्तव्य का पालन न करने या उसे मानने से इनकार करने पर दंड या सजा देने का अधिकार दिया जाना चाहिए, हालांकि सरकार ने इस विशिष्ट सिफारिश को स्वीकार नहीं किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_57",
     "subject": "Polity",
-    "topic": "President of India (Ordinance Power)",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1533,12 +2050,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Ordinance-making power is the most important legislative power of the President and is a unique feature of the Indian Constitution, inherited from the Government of India Act, 1935. Interestingly, the President cannot issue an ordinance to amend the Constitution itself.",
       "hi": "अध्यादेश जारी करने की शक्ति राष्ट्रपति की सबसे महत्वपूर्ण विधायी शक्ति है और यह भारतीय संविधान की एक अनूठी विशेषता है, जिसे भारत सरकार अधिनियम, 1935 से लिया गया है। दिलचस्प बात यह है कि राष्ट्रपति स्वयं संविधान में संशोधन करने के लिए अध्यादेश जारी नहीं कर सकते।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_62",
     "subject": "Polity",
-    "topic": "Supreme Court & Judicial Review",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1586,12 +2104,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of 'Writs' in the Indian Constitution was borrowed from the English Law, where they were known as 'Prerogative Writs' issued by the King. In India, these are issued by the judiciary to protect the citizen against the excesses of the state.",
       "hi": "भारतीय संविधान में 'रिट' की अवधारणा अंग्रेजी कानून से ली गई है, जहाँ इन्हें राजा द्वारा जारी 'विशेषाधिकार रिट' (Prerogative Writs) कहा जाता था। भारत में, इन्हें न्यायपालिका द्वारा राज्य की ज्यादतियों के खिलाफ नागरिक की रक्षा के लिए जारी किया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_68",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1639,12 +2158,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The first Finance Commission of India was constituted in 1951 under the chairmanship of K.C. Neogy, establishing the constitutional blueprint for fiscal federalism in independent India.",
       "hi": "भारत के पहले वित्त आयोग का गठन 1951 में के. सी. नियोगी की अध्यक्षता में किया गया था, जिसने स्वतंत्र भारत में वित्तीय संघवाद की संवैधानिक नींव रखी थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_73",
     "subject": "Polity",
-    "topic": "Constitutional Amendments (GST)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1692,12 +2212,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "France was the first country in the world to implement the Goods and Services Tax (GST) back in 1954, whereas India adopted a dual GST model inspired by Canada's federal taxation structure.",
       "hi": "फ्रांस 1954 में वस्तु एवं सेवा कर (GST) लागू करने वाला दुनिया का पहला देश था, जबकि भारत ने कनाडा के संघीय कराधान ढांचे से प्रेरित होकर दोहरा (Dual) GST मॉडल अपनाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_78",
     "subject": "Polity",
-    "topic": "Emergency Provisions",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1745,12 +2266,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of Financial Emergency was borrowed from the Constitution of the United States, specifically reflecting the economic crisis experiences of the 1930s. Interestingly, even during the severe 1991 Balance of Payments crisis, India did not invoke Article 360, opting instead for structural economic reforms.",
       "hi": "वित्तीय आपातकाल की अवधारणा संयुक्त राज्य अमेरिका के संविधान से ली गई है, जो विशेष रूप से 1930 के दशक के आर्थिक संकट के अनुभवों को दर्शाती है। दिलचस्प बात यह है कि 1991 के गंभीर भुगतान संतुलन संकट के दौरान भी, भारत ने अनुच्छेद 360 का उपयोग नहीं किया, बल्कि इसके बजाय संरचनात्मक आर्थिक सुधारों का विकल्प चुना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_82",
     "subject": "Polity",
-    "topic": "Attorney General of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1798,12 +2320,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Attorney General of India is the only person who is not a member of either House of Parliament but is still entitled to participate in the proceedings of both Houses. This unique constitutional provision ensures that the government always has expert legal counsel available during legislative debates.",
       "hi": "भारत के महान्यायवादी एकमात्र ऐसे व्यक्ति हैं जो संसद के किसी भी सदन के सदस्य नहीं होते, फिर भी उन्हें दोनों सदनों की कार्यवाही में भाग लेने का अधिकार है। यह अनूठा संवैधानिक प्रावधान सुनिश्चित करता है कि विधायी बहसों के दौरान सरकार के पास हमेशा विशेषज्ञ कानूनी सलाह उपलब्ध रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_88",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1851,12 +2374,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original handwritten manuscript of the Indian Constitution's Preamble was decorated and designed by the renowned artist Beohar Rammanohar Sinha from Jabalpur, under the guidance of Nandalal Bose of Shantiniketan.",
       "hi": "भारतीय संविधान की मूल हस्तलिखित प्रस्तावना के पृष्ठों का सुंदर कलात्मक चित्रांकन जबलपुर के प्रसिद्ध कलाकार ब्योहर राममनोहर सिन्हा द्वारा शांतिनिकेतन के नंदलाल बोस के मार्गदर्शन में किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_94",
     "subject": "Polity",
-    "topic": "Money Bill (Article 110)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1904,12 +2428,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Speaker's power to certify a Money Bill is so absolute that even if a bill is wrongly certified, it cannot be challenged on the grounds of procedure in a court of law. This unique power ensures that the government's financial agenda is not stalled by the Upper House, reflecting the British Westminster tradition where the House of Commons holds the 'power of the purse'.",
       "hi": "धन विधेयक को प्रमाणित करने की अध्यक्ष की शक्ति इतनी पूर्ण है कि यदि किसी विधेयक को गलत तरीके से भी प्रमाणित किया जाता है, तो उसे अदालत में प्रक्रिया के आधार पर चुनौती नहीं दी जा सकती। यह अनूठी शक्ति सुनिश्चित करती है कि सरकार का वित्तीय एजेंडा उच्च सदन द्वारा बाधित न हो, जो ब्रिटिश वेस्टमिंस्टर परंपरा को दर्शाता है जहाँ हाउस ऑफ कॉमन्स के पास 'धन की शक्ति' (power of the purse) होती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_98",
     "subject": "Polity",
-    "topic": "Comptroller and Auditor General (CAG)",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1957,12 +2482,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The CAG is often called the 'Friend, Philosopher, and Guide' of the Public Accounts Committee (PAC) of Parliament. This is because the CAG's audit reports are examined by the PAC to ensure financial accountability of the executive to the legislature.",
       "hi": "CAG को अक्सर संसद की लोक लेखा समिति (PAC) का 'मित्र, दार्शनिक और मार्गदर्शक' कहा जाता है। ऐसा इसलिए है क्योंकि CAG की ऑडिट रिपोर्ट की जाँच PAC द्वारा की जाती है ताकि विधायिका के प्रति कार्यपालिका की वित्तीय जवाबदेही सुनिश्चित की जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_36",
     "subject": "Polity",
-    "topic": "Structure & Articles of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2010,12 +2536,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Indian Constitution is the longest written constitution in the world. Interestingly, the original document was not printed but calligraphed by Prem Behari Narain Raizada, with each page decorated by artists from Shantiniketan, including Nandalal Bose.",
       "hi": "भारतीय संविधान दुनिया का सबसे लंबा लिखित संविधान है। दिलचस्प बात यह है कि मूल दस्तावेज़ मुद्रित नहीं था, बल्कि प्रेम बिहारी नारायण रायज़ादा द्वारा सुलेख (Calligraphy) में लिखा गया था, जिसके प्रत्येक पृष्ठ को नंदलाल बोस सहित शांतिनिकेतन के कलाकारों द्वारा सजाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_37",
     "subject": "Polity",
-    "topic": "Constitutional Amendments (93rd Amendment)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2063,12 +2590,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Following the 93rd Amendment, the implementation of OBC reservations in IITs and IIMs expanded total seats across all premier institutes so that general category seat counts were not reduced.",
       "hi": "93वें संशोधन के बाद, IITs और IIMs में OBC आरक्षण लागू करते समय कुल सीटों की संख्या इस तरह बढ़ाई गई थी ताकि सामान्य वर्ग की उपलब्ध सीटों पर कोई कमी न आए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_38",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2116,12 +2644,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "While the Election Commission (Article 324) handles elections for Parliament, State Legislatures, President, and Vice-President, local body elections (Panchayats and Municipalities) are conducted by State Election Commissions under Article 243K.",
       "hi": "भारत का निर्वाचन आयोग (अनुच्छेद 324) संसद, राज्य विधानसभाओं, राष्ट्रपति व उपराष्ट्रपति के चुनाव कराता है, जबकि पंचायतों और नगर निकायों के चुनाव अनुच्छेद 243K के तहत राज्य निर्वाचन आयोग कराता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_39",
     "subject": "Polity",
-    "topic": "Political Thinkers & Books",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2169,12 +2698,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Rajni Kothari was a pioneer in moving Indian political science away from purely Western-centric models. He emphasized that Indian democracy must be understood through its unique social diversity and the 'caste-politics' interface, rather than just formal electoral procedures.",
       "hi": "रजनी कोठारी ने भारतीय राजनीति विज्ञान को पूरी तरह से पश्चिमी-केंद्रित मॉडलों से दूर ले जाने में अग्रणी भूमिका निभाई। उन्होंने जोर दिया कि भारतीय लोकतंत्र को केवल औपचारिक चुनावी प्रक्रियाओं के बजाय इसकी अनूठी सामाजिक विविधता और 'जाति-राजनीति' के अंतर्संबंधों के माध्यम से समझा जाना चाहिए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_40",
     "subject": "Polity",
-    "topic": "Constitutional Review Commissions",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2222,12 +2752,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The NCRWC is famously known as the 'Venkatachaliah Commission' after its chairman, Justice M.N. Venkatachaliah. Interestingly, the commission's report was so extensive that it suggested over 85 specific amendments to the Constitution, many of which have influenced subsequent legislative debates on electoral and judicial reforms.",
       "hi": "NCRWC को इसके अध्यक्ष न्यायमूर्ति एम.एन. वेंकटचलैया के नाम पर 'वेंकटचलैया आयोग' के रूप में जाना जाता है। दिलचस्प बात यह है कि आयोग की रिपोर्ट इतनी व्यापक थी कि इसने संविधान में 85 से अधिक विशिष्ट संशोधनों का सुझाव दिया, जिनमें से कई ने बाद में चुनावी और न्यायिक सुधारों पर विधायी बहसों को प्रभावित किया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_41",
     "subject": "Polity",
-    "topic": "Supreme Court & Article 21 (Procedure Established by Law)",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2275,12 +2806,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The landmark 1978 Maneka Gandhi case is often called the 'Magna Carta' of Indian personal liberty. It transformed Article 21 from a mere procedural safeguard into a substantive guarantee, effectively importing the American 'Due Process' doctrine into the Indian legal system.",
       "hi": "1978 का ऐतिहासिक मेनका गांधी मामला अक्सर भारतीय व्यक्तिगत स्वतंत्रता का 'मैग्ना कार्टा' कहलाता है। इसने अनुच्छेद 21 को केवल एक प्रक्रियात्मक सुरक्षा कवच से बदलकर एक ठोस गारंटी बना दिया, जिससे अमेरिकी 'उचित प्रक्रिया' सिद्धांत प्रभावी रूप से भारतीय कानूनी प्रणाली में शामिल हो गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_42",
     "subject": "Polity",
-    "topic": "Parliamentary Committees",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2328,12 +2860,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Public Accounts Committee (PAC) is the oldest parliamentary committee in India, established in 1921 under the Government of India Act 1919. It acts as the 'watchdog' of the public purse, ensuring that the money sanctioned by Parliament is spent for the intended purposes.",
       "hi": "लोक लेखा समिति (PAC) भारत की सबसे पुरानी संसदीय समिति है, जिसकी स्थापना 1921 में भारत सरकार अधिनियम 1919 के तहत हुई थी। यह सार्वजनिक धन के 'प्रहरी' के रूप में कार्य करती है, यह सुनिश्चित करते हुए कि संसद द्वारा स्वीकृत धन का उपयोग निर्धारित उद्देश्यों के लिए ही किया जाए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_43",
     "subject": "Polity",
-    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2381,12 +2914,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Indian Forest Service (IFoS) was not part of the original All-India Services at the time of independence. It was constituted in 1966 under the All-India Services Act, 1951, making it the third and latest addition to the AIS cadre.",
       "hi": "भारतीय वन सेवा (IFoS) स्वतंत्रता के समय मूल अखिल भारतीय सेवाओं का हिस्सा नहीं थी। इसे 1951 के अखिल भारतीय सेवा अधिनियम के तहत 1966 में गठित किया गया था, जो इसे AIS कैडर में तीसरा और नवीनतम जोड़ बनाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_45",
     "subject": "Polity",
-    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2434,12 +2968,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Article 243M exempts certain regions like the Scheduled Areas of Nagaland, Meghalaya, Mizoram, and the hill areas of Manipur from Part IX, which led to the enactment of PESA Act 1996 for Scheduled Areas.",
       "hi": "अनुच्छेद 243M के तहत नागालैंड, मेघालय, मिजोरम के अनुसूचित क्षेत्रों और मणिपुर के पहाड़ी क्षेत्रों को भाग IX से छूट प्राप्त है, इसी कारण अनुसूचित क्षेत्रों के लिए PESA अधिनियम 1996 लागू किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p1_1_1",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre (Re-Exam)",
@@ -2489,12 +3024,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Constituent Assembly did not rely on any printing press for its initial copies; the original Constitution of India was entirely handwritten and calligraphed in fluid, flowing italic style by Prem Behari Narain Raizada, with each page beautifully decorated by artists of Shantiniketan including Beohar Rammanohar Sinha and Nandalal Bose.",
       "hi": "संविधान सभा ने अपनी शुरुआती प्रतियों के लिए किसी प्रिंटिंग प्रेस का सहारा नहीं लिया था; मूल भारतीय संविधान को प्रेम बिहारी नारायण रायजादा ने प्रवाहमय इटैलिक शैली में पूरी तरह से अपने हाथ से लिखा था, और इसके प्रत्येक पृष्ठ को शांतिनिकेतन के कलाकारों (जिनमें ब्यौहर राममनोहर सिन्हा और नंदलाल बोस शामिल थे) द्वारा खूबसूरती से सजाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p1_2_2",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre (Re-Exam)",
@@ -2544,12 +3080,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Constituent Assembly took almost 3 years—specifically 2 years, 11 months, and 18 days—to complete its historic task, holding 11 sessions and examining constitutions from nearly 60 countries before finalizing the world's longest written constitution.",
       "hi": "संविधान सभा ने दुनिया का सबसे लंबा लिखित संविधान तैयार करने में लगभग 3 वर्ष—विशेष रूप से 2 वर्ष, 11 महीने और 18 दिन का समय लिया, जिसके तहत कुल 11 सत्र आयोजित किए गए और लगभग 60 देशों के संविधानों का अध्ययन किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p1_3_3",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -2599,12 +3136,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original copies of the Indian Constitution were not printed or typed; they were exquisitely handwritten and calligraphed in both English and Hindi by Prem Behari Narain Raizada, who charged no fee except that he wanted to sign his name on every page and his grandfather's name on the final page.",
       "hi": "भारतीय संविधान की मूल प्रतियां छापी या टंकित नहीं की गई थीं; इन्हें अंग्रेजी और हिंदी दोनों में प्रेम बिहारी नारायण रायज़ादा द्वारा सुंदर कैलिग्राफी में हाथ से लिखा गया था, जिन्होंने इसके लिए कोई फीस नहीं ली थी, बस यह शर्त रखी थी कि वे हर पन्ने पर अपना नाम और अंतिम पृष्ठ पर अपने दादा का नाम लिखेंगे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p1_4_4",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -2652,12 +3190,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original Constitution of India was neither printed nor typed; it was handwritten in flowing calligraphic style by Prem Behari Narain Raizada in English and Vasant Krishan Vaidya in Hindi, with every page beautifully decorated by artists of Santiniketan including Beohar Rammanohar Sinha and Nandalal Bose.",
       "hi": "भारत का मूल संविधान न तो प्रिंट किया गया था और न ही टाइप किया गया था; इसे अंग्रेजी में प्रेम बिहारी नारायण रायज़ादा और हिंदी में वसंत कृष्ण वैद्य द्वारा हाथ से सुंदर कैलिग्राफी में लिखा गया था, और इसके हर पृष्ठ को शांतिनिकेतन के कलाकारों जैसे व्यौहर राममनोहर सिन्हा और नंदलाल बोस द्वारा सजाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p1_5_5",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -2705,12 +3244,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Even though the Indian Constitution was meticulously handwritten and calligraphed in both English and Hindi without any printing press involved, the original bilingual manuscript documents are kept safely in special helium-filled low-temperature cases inside the Library of the Parliament of India to prevent environmental decay.",
       "hi": "भारतीय संविधान को किसी प्रिंटिंग प्रेस का उपयोग किए बिना अंग्रेजी और हिंदी दोनों भाषाओं में हाथ से सुंदर अक्षरों (कैलिग्राफी) में लिखा गया था। पर्यावरण से होने वाले क्षरण को रोकने के लिए आज भी इन मूल द्विभाषी पांडुलिपियों को संसद भवन के पुस्तकालय में विशेष हीलियम-युक्त कम तापमान वाले मामलों में सुरक्षित रखा गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p1_6_6",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC CDPO / 39th BPSC",
       "stage": "Pre",
@@ -2760,12 +3300,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original copies of the Indian Constitution were not printed or typed; they were entirely handwritten in flowing italic calligraphy by Prem Behari Narain Raizada in Delhi, with each page beautifully decorated by artists of Shantiniketan led by Beohar Rammanohar Sinha and Nandalal Bose.",
       "hi": "भारतीय संविधान की मूल कॉपियाँ प्रिंट या टाइप नहीं की गई थीं; इन्हें दिल्ली में प्रेम बिहारी नारायण रायज़ादा द्वारा सुंदर इटैलिक सुलेख में हाथ से लिखा गया था और शांतिनिकेतन के कलाकारों द्वारा सजाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p2_1_7",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Pre",
@@ -2815,12 +3356,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original Constitution of India was not typed or printed; it was meticulously handwritten and calligraphed in a flowing italic style by Prem Behari Narain Raizada in English, with every single page beautifully decorated by artists of Shantiniketan including Beohar Rammanohar Sinha and Nandalal Bose.",
       "hi": "भारत का मूल संविधान टाइप या मुद्रित नहीं किया गया था; इसे प्रेम बिहारी नारायण रायजादा द्वारा अंग्रेजी में प्रवाहित इटैलिक शैली में बेहद खूबसूरती से हस्तलिखित किया गया था, और इसके हर एक पृष्ठ को शांतिनिकेतन के कलाकारों (जिनमें बियोहर राममनोहर सिन्हा और नंदलाल बोस शामिल थे) द्वारा अलंकृत किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p2_2_1",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -2868,12 +3410,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When the Drafting Committee presented its report, fellow member <b>T.T. Krishnamachari</b> complained in the Constituent Assembly that of the seven members, one had resigned, one had died, one was busy in America, and one was occupied with state affairs—leaving the staggering burden of drafting the Constitution almost single-handedly on <b>Dr. B.R. Ambedkar</b>. This earned Ambedkar the enduring title of <b>'Chief Architect of the Indian Constitution'</b> and 'Modern Manu'.",
       "hi": "संविधान सभा में बहस के दौरान प्रारूप समिति के सदस्य <b>टी.टी. कृष्णामाचारी</b> ने बताया था कि सात सदस्यों में से एक ने इस्तीफा दे दिया, एक का निधन हो गया, एक अमेरिका चले गए और एक-दो अन्य कार्यों में व्यस्त रहे—परिणामस्वरूप संविधान निर्माण का पूरा भारी बोझ लगभग अकेले <b>डॉ. बी.आर. अंबेडकर</b> के कंधों पर आ पड़ा। इसी असाधारण योगदान के लिए उन्हें <b>'भारतीय संविधान का जनक'</b> और 'आधुनिक मनु' कहा जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p2_3_2",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -2921,12 +3464,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "K.M. Munshi was a remarkable polymath—constitutional lawyer, novelist, freedom fighter, Drafting Committee member, and founder of the Bharatiya Vidya Bhavan (1938). He famously called the Preamble the 'horoscope of our sovereign democratic republic'—a direct recurring PYQ quote—and as India's Food and Agriculture Minister in 1950, he also launched the nationwide tree-planting festival <i>Van Mahotsav</i>.",
       "hi": "के.एम. मुंशी एक बहुमुखी प्रतिभा के धनी थे—वे संविधान विशेषज्ञ, प्रसिद्ध उपन्यासकार, स्वतंत्रता सेनानी, प्रारूप समिति के सदस्य और भारतीय विद्या भवन (1938) के संस्थापक थे। उन्होंने भारतीय संविधान की प्रस्तावना को 'हमारे संप्रभु लोकतांत्रिक गणराज्य की जन्मकुंडली (Horoscope)' कहा था—जो परीक्षाओं में बार-बार पूछा जाने वाला कथन है—और 1950 में देश के खाद्य एवं कृषि मंत्री के रूप में उन्होंने <i>वन महोत्सव</i> की शुरुआत भी की थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p2_4_1",
     "subject": "Polity",
-    "topic": "Sources of the Indian Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -2976,12 +3520,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "A.V. Dicey's Rule of Law has three pillars, but only two apply in India: supremacy of law (absence of arbitrary power) and equality before the law. The third—that individual rights create the constitution through court judgments—does not apply in India because the written Indian Constitution is itself the supreme source of citizens' rights. Crucially, the Supreme Court has ruled that the 'Rule of Law' under Article 14 is part of the Constitution's 'Basic Structure' and cannot be destroyed even by a constitutional amendment.",
       "hi": "ए.वी. डायसी के विधि के शासन में तीन स्तंभ होते हैं, लेकिन भारत में उनमें से केवल दो लागू होते हैं—विधि की सर्वोच्चता (मनमानी शक्ति का अभाव) और कानून के समक्ष समानता। तीसरा स्तंभ (कि न्यायालयों के निर्णयों द्वारा तय अधिकार ही संविधान का निर्माण करते हैं) भारत में लागू नहीं होता, क्योंकि यहाँ लिखित संविधान ही अधिकारों का सर्वोच्च स्रोत है। सर्वोच्च न्यायालय ने स्पष्ट किया है कि अनुच्छेद 14 में निहित 'विधि का शासन' संविधान के <b>मूल ढाँचे (Basic Structure)</b> का भाग है और इसे संशोधन द्वारा भी नष्ट नहीं किया जा सकता।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p2_5_2",
     "subject": "Polity",
-    "topic": "Sources of the Indian Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3031,12 +3576,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The French Revolution's Declaration of the Rights of Man and of the Citizen (1789) laid the foundation for modern global human rights charters, and France continues to celebrate Bastille Day every 14 July. Notably, in the Indian Constitution, Liberty is not an absolute license—it is qualified by reasonable restrictions, which the Supreme Court frequently links to balancing Fraternity with individual rights.",
       "hi": "फ्रांसीसी क्रांति के 'मनुष्य और नागरिक के अधिकारों की घोषणापत्र (1789)' ने आधुनिक वैश्विक मानवाधिकार चार्टरों की नींव रखी थी और फ्रांस आज भी हर 14 जुलाई को बैस्टिल दिवस मनाता है। भारतीय संविधान में स्वतंत्रता कोई असीमित छूट नहीं है—इस पर युक्तियुक्त प्रतिबंध लागू होते हैं और सर्वोच्च न्यायालय व्यक्तिगत अधिकारों को भ्रातृत्व के साथ संतुलित करने पर जोर देता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p2_6_3",
     "subject": "Polity",
-    "topic": "Sources of the Indian Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -3084,12 +3630,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. B.R. Ambedkar described DPSPs as a 'novel feature' of the Indian Constitution, noting that they closely resembled the 'Instrument of Instructions' issued to the Governor-General and Governors under the Government of India Act, 1935. Constitutional expert Granville Austin later called both Fundamental Rights and DPSPs together the 'Conscience of the Constitution'—a favorite quote asked in PCS and CDS exams.",
       "hi": "डॉ. बी.आर. आंबेडकर ने राज्य के नीति निदेशक सिद्धांतों को भारतीय संविधान की एक 'अनोखी विशेषता' बताया था और कहा था कि ये भारत सरकार अधिनियम, 1935 के तहत गवर्नर-जनरल व गवर्नरों को जारी किए जाने वाले 'अनुदेश प्रपत्र (Instrument of Instructions)' के समान हैं। संविधान विशेषज्ञ ग्रेनविल ऑस्टिन ने मौलिक अधिकारों और DPSP दोनों को मिलाकर 'संविधान की अंतरात्मा (Conscience of the Constitution)' कहा था—जो PCS व CDS में बार-बार पूछा जाने वाला तथ्य है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p3_1_4",
     "subject": "Polity",
-    "topic": "Sources of the Indian Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -3137,12 +3684,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Interestingly, the original 1787 US Constitution had <i>no</i> Bill of Rights; it was added only in 1791 via the first ten Amendments drafted by James Madison to win ratification across states. In India, the formal nationalist demand for entrenched Fundamental Rights began decades before 1950—first outlined in the <b>Nehru Report (1928)</b> and formally endorsed at the <b>Karachi Session of the Indian National Congress (1931)</b>, chaired by Sardar Vallabhbhai Patel.",
       "hi": "रोचक तथ्य यह है कि 1787 के मूल अमेरिकी संविधान में 'बिल ऑफ राइट्स' शामिल <i>नहीं</i> था; इसे राज्यों की सहमति पाने के लिए जेम्स मैडिसन के प्रयास से 1791 में प्रथम दस संशोधनों के रूप में जोड़ा गया था। भारत में भी 1950 से दशकों पहले मौलिक अधिकारों की माँग उठ चुकी थी—सबसे पहले <b>नेहरू रिपोर्ट (1928)</b> में इसका प्रस्ताव रखा गया और फिर सरदार वल्लभभाई पटेल की अध्यक्षता वाले <b>कांग्रेस के कराची अधिवेशन (1931)</b> में इसे औपचारिक रूप से पारित किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p3_2_5",
     "subject": "Polity",
-    "topic": "Sources of the Indian Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3190,12 +3738,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Criticizing the non-justiciable nature of DPSPs in the Constituent Assembly, Professor K.T. Shah famously called them <b>'a cheque payable at the convenience of the bank.'</b> Dr. B.R. Ambedkar defended them as a <b>'novel feature,'</b> arguing that although courts cannot punish a government for ignoring them, voters definitely will at the ballot box—a concept shaped by Constitutional Advisor B.N. Rau's adaptation of Ireland's 1937 Constitution.",
       "hi": "संविधान सभा में DPSP की अवाद-योग्य प्रकृति की आलोचना करते हुए प्रो. के.टी. शाह ने इन्हें <b>'एक ऐसा चेक बताया जिसका भुगतान बैंक की सुविधा पर निर्भर करता है।'</b> डॉ. बी.आर. आंबेडकर ने इसे संविधान की <b>'अनोखी विशेषता'</b> कहकर बचाव किया और कहा कि भले ही अदालत इन्हें लागू करने के लिए सरकार को बाध्य न कर सके, पर मतदाता चुनाव में उससे अवश्य जवाब माँगेंगे—इस विभाजन का सुझाव संवैधानिक सलाहकार बी.एन. राव ने आयरलैंड के 1937 के संविधान से प्रेरित होकर दिया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p3_3_6",
     "subject": "Polity",
-    "topic": "Sources of the Indian Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3243,12 +3792,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When critics accused the Constituent Assembly of producing a 'borrowed bag' or 'cut-and-paste' constitution, Dr. B.R. Ambedkar famously responded that nobody holds a patent right over the fundamental principles of a constitution and that India's borrowing deliberately removed defects from other charters to fit Indian realities. Over half of the administrative provisions, however, actually came directly from the domestic <b>Government of India Act, 1935</b>.",
       "hi": "जब आलोचकों ने भारतीय संविधान को 'उधार का थैला' कहा, तो डॉ. बी.आर. आंबेडकर ने तर्क दिया कि संविधान के मूल सिद्धांतों पर किसी एक देश का पेटेंट नहीं होता और भारत ने अन्य संविधानों की कमियाँ हटाकर उन्हें अपनी परिस्थितियों के अनुरूप ढाला है। फिर भी, संविधान के आधे से अधिक प्रशासनिक प्रावधान सीधे <b>भारत शासन अधिनियम, 1935</b> से ही अपनाए गए थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p3_4_7",
     "subject": "Polity",
-    "topic": "Sources of the Indian Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3296,12 +3846,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before Partition in 1947, the Cabinet Mission Plan had proposed a weak Centre controlling only defence, foreign affairs, and communications. After Partition, the Constituent Assembly pivoted sharply toward Canada's strong-Centre model to prevent further disintegration—leading constitutional expert K.C. Wheare to call India <b>'quasi-federal'</b> and Granville Austin to describe it as <b>'cooperative federalism.'</b>",
       "hi": "1947 में विभाजन से पहले कैबिनेट मिशन योजना ने केवल रक्षा, विदेश मामलों और संचार तक सीमित एक कमजोर केंद्र का प्रस्ताव दिया था। विभाजन की त्रासदी के बाद संविधान सभा ने देश की एकता बचाने के लिए कनाडा के सशक्त-केंद्र मॉडल को अपनाया—इसी विशेषता के कारण के.सी. व्हीयर ने भारत को <b>'अर्ध-संघीय' (Quasi-federal)</b> और ग्रेनविल ऑस्टिन ने इसे <b>'सहकारी संघवाद' (Cooperative Federalism)</b> कहा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p4_1_1",
     "subject": "Polity",
-    "topic": "Structure & Articles of the Indian Constitution",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3349,12 +3900,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original Constitution of India was not typeset or printed; it was completely handwritten in flowing italic style by Prem Behari Narain Raizada in English and Vasant Krishnan Vaidya in Hindi, with each page beautifully decorated by artists from Shantiniketan including Beohar Rammanohar Sinha and Nandalal Bose.",
       "hi": "भारत का मूल संविधान टाइप या मुद्रित नहीं किया गया था; इसे अंग्रेजी में प्रेम बिहारी नारायण रायजादा और हिंदी में वसंत कृष्ण वैद्य द्वारा प्रवाहित इतालवी शैली में पूरी तरह से हस्तलिखित किया गया था, जिसके प्रत्येक पृष्ठ को शांतिनिकेतन के कलाकारों द्वारा सजाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p4_2_2",
     "subject": "Polity",
-    "topic": "Structure & Articles of the Indian Constitution",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -3402,12 +3954,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original calligraphy of the Indian Constitution was handcrafted and beautifully decorated on parchment sheets by Prem Behari Narain Raizada in a flowing italic style, with each page adorned by artists from Shantiniketan led by Beohar Rammanohar Sinha and Nandalal Bose without charging a single rupee.",
       "hi": "भारतीय संविधान की मूल प्रति को प्रेम बिहारी नारायण रायजादा ने अपने हाथों से प्रवाहित इटैलिक शैली में चर्मपत्र (Parchment) शीट पर सजाकर लिखा था, जिसके प्रत्येक पृष्ठ को शांतिनिकेतन के कलाकारों (नंदलाल बोस और व्योहर राममनोहर सिन्हा के नेतृत्व में) ने बिना एक भी रुपया लिए अलंकृत किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p4_3_3",
     "subject": "Polity",
-    "topic": "Structure & Articles of the Indian Constitution",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3457,12 +4010,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Even the <b>term 'Article'</b> vs <b>'Section'</b> carries an exam-worthy distinction: the Constitution of India uses <b>Articles</b> (<i>Anuchchhed</i>) for its core provisions, whereas ordinary statutes like the BNS/IPC, CrPC, or Government of India Act, 1935 use <b>Sections</b> (<i>Dhaara</i>)—notice how Hindi exam translations sometimes loosely say 'धाराएँ' for Articles, as happened in this 2005 paper. Also, <b>15 Articles</b> (including citizenship, elections, and provisional Parliament) actually came into force early on <b>26 November 1949</b> itself, two months before full Republic Day on 26 January 1950.",
       "hi": "संविधान के लिए हिंदी प्रश्नों में कभी-कभी अनौपचारिक रूप से 'धाराएँ' शब्द छप जाता है (जैसे इस 2005 के प्रश्न में), किंतु विधिक रूप से भारत के संविधान के प्रावधानों को <b>अनुच्छेद (Article)</b> कहा जाता है, जबकि सामान्य कानूनों (जैसे BNS/IPC या 1935 का अधिनियम) के प्रावधान <b>धारा (Section)</b> कहलाते हैं। एक और महत्वपूर्ण परीक्षा तथ्य यह है कि संविधान के <b>15 प्रमुख अनुच्छेद</b> (नागरिकता, निर्वाचन, अंतरिम संसद आदि से जुड़े) 26 जनवरी 1950 से दो माह पूर्व ही <b>26 नवंबर 1949</b> को लागू हो गए थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p4_4_4",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Fundamental Rights",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -3510,12 +4064,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The abolition of untouchability was a core demand of the Indian freedom struggle, championed by Mahatma Gandhi, who famously called the untouchables 'Harijans' (Children of God). This constitutional provision was a direct response to centuries of social stratification and is considered one of the most significant 'social engineering' tools in the Indian Constitution.",
       "hi": "अस्पृश्यता का उन्मूलन भारतीय स्वतंत्रता संग्राम की एक मुख्य मांग थी, जिसका नेतृत्व महात्मा गांधी ने किया था, जिन्होंने अस्पृश्य लोगों को 'हरिजन' (ईश्वर के बच्चे) कहा था। यह संवैधानिक प्रावधान सदियों से चली आ रही सामाजिक स्तरीकरण के प्रति एक सीधी प्रतिक्रिया थी और इसे भारतीय संविधान में सबसे महत्वपूर्ण 'सामाजिक इंजीनियरिंग' उपकरणों में से एक माना जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p4_5_5",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Fundamental Rights",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -3563,12 +4118,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Article 13 is the reason why the Indian judiciary is considered one of the most powerful in the world. It ensures that the 'Rule of Law' prevails over the 'Rule of Parliament', preventing the legislature from becoming supreme in a way that could destroy the democratic character of the nation.",
       "hi": "अनुच्छेद 13 ही वह कारण है कि भारतीय न्यायपालिका को दुनिया की सबसे शक्तिशाली न्यायपालिकाओं में से एक माना जाता है। यह सुनिश्चित करता है कि 'संसद के शासन' पर 'कानून का शासन' हावी रहे, जिससे विधायिका को ऐसी सर्वोच्चता प्राप्त करने से रोका जा सके जो राष्ट्र के लोकतांत्रिक चरित्र को नष्ट कर सकती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p4_6_6",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -3618,12 +4174,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The legal basis for the state's liability in India is rooted in the pre-constitutional 'East India Company' era. The landmark case of 'Kasturilal Ralia Ram Jain v. State of U.P.' (1965) clarified that the state is not liable for damages caused by its officers while performing sovereign functions, a principle derived from the interpretation of Article 300.",
       "hi": "भारत में राज्य के दायित्व का कानूनी आधार पूर्व-संवैधानिक 'ईस्ट इंडिया कंपनी' युग में निहित है। 'कस्तूरीलाल रलिया राम जैन बनाम उत्तर प्रदेश राज्य' (1965) के ऐतिहासिक मामले ने स्पष्ट किया कि राज्य अपने अधिकारियों द्वारा संप्रभु कार्यों के दौरान किए गए नुकसान के लिए उत्तरदायी नहीं है, जो अनुच्छेद 300 की व्याख्या से निकला एक सिद्धांत है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p4_7_7",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -3671,12 +4228,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The provision for mother tongue in Parliament reflects India's commitment to 'Unity in Diversity'. Interestingly, the Official Languages Act of 1963 was a direct response to the anti-Hindi agitation in South India, ensuring that English remains a link language in parliamentary proceedings alongside Hindi.",
       "hi": "संसद में मातृभाषा का प्रावधान 'विविधता में एकता' के प्रति भारत की प्रतिबद्धता को दर्शाता है। दिलचस्प बात यह है कि 1963 का राजभाषा अधिनियम दक्षिण भारत में हिंदी-विरोधी आंदोलन की सीधी प्रतिक्रिया थी, जिसने यह सुनिश्चित किया कि अंग्रेजी हिंदी के साथ-साथ संसदीय कार्यवाही में एक संपर्क भाषा बनी रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p5_1_1",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3726,12 +4284,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Seventh Schedule is inspired by the Government of India Act, 1935, which also provided for three lists: Federal, Provincial, and Concurrent. However, the 1935 Act gave 'Residuary Powers' to the Governor-General, whereas the Indian Constitution vests them in the Parliament.",
       "hi": "सातवीं अनुसूची भारत सरकार अधिनियम, 1935 से प्रेरित है, जिसमें भी तीन सूचियों का प्रावधान था: संघीय, प्रांतीय और समवर्ती। हालांकि, 1935 के अधिनियम ने 'अवशिष्ट शक्तियां' गवर्नर-जनरल को दी थीं, जबकि भारतीय संविधान इन्हें संसद में निहित करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p5_2_2",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -3779,12 +4338,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Even before the Constitution was enacted, India's industrialists laid out a 15-year blueprint for economic planning in the famous 'Bombay Plan' of 1944 (signed by leaders like J.R.D. Tata and G.D. Birla). Crucially, the Government of India Act, 1935 had placed residuary powers in the hands of the Governor-General, whereas Independent India deliberately placed them with Parliament—following the Canadian federal model to ensure national unity.",
       "hi": "संविधान लागू होने से पहले ही 1944 में भारत के प्रमुख उद्योगपतियों (जे.आर.डी. टाटा, जी.डी. बिड़ला आदि) ने प्रसिद्ध 'बॉम्बे प्लान' के रूप में 15-वर्षीय आर्थिक नियोजन की रूपरेखा तैयार की थी। एक रोचक तथ्य यह भी है कि भारत शासन अधिनियम, 1935 में अवशिष्ट शक्तियाँ गवर्नर-जनरल को दी गई थीं, किंतु स्वतंत्र भारत के संविधान ने राष्ट्रीय एकता को मजबूत करने हेतु कनाडाई संघीय मॉडल अपनाते हुए इन्हें संसद को सौंपा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p5_3_3",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -3832,12 +4392,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 1st Constitutional Amendment Act (1951) was the first time the Constitution was amended, specifically to validate land reform laws that were being struck down by courts for violating the Right to Property. This amendment introduced the Ninth Schedule, creating a 'safe harbor' for agrarian reforms.",
       "hi": "प्रथम संवैधानिक संशोधन अधिनियम (1951) पहली बार था जब संविधान में संशोधन किया गया था, विशेष रूप से उन भूमि सुधार कानूनों को मान्य करने के लिए जिन्हें अदालतें संपत्ति के अधिकार का उल्लंघन करने के आधार पर रद्द कर रही थीं। इस संशोधन ने नौवीं अनुसूची पेश की, जिसने कृषि सुधारों के लिए एक 'सुरक्षित आश्रय' बनाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p5_4_4",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3885,12 +4446,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The oath of the Comptroller and Auditor General (CAG) is unique because it specifically includes a pledge to uphold the Constitution and the laws of India, reflecting the CAG's role as the 'Guardian of the Public Purse'. This oath is mandated under the Third Schedule to ensure the independence of the office from executive pressure.",
       "hi": "नियंत्रक एवं महालेखा परीक्षक (CAG) की शपथ अद्वितीय है क्योंकि इसमें विशेष रूप से भारत के संविधान और कानूनों को बनाए रखने की प्रतिज्ञा शामिल है, जो 'सार्वजनिक धन के संरक्षक' के रूप में CAG की भूमिका को दर्शाती है। यह शपथ तीसरी अनुसूची के तहत अनिवार्य है ताकि कार्यकारी दबाव से कार्यालय की स्वतंत्रता सुनिश्चित की जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p5_5_5",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -3938,12 +4500,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When Parliament enacted the landmark Wildlife (Protection) Act in 1972, wildlife was still a State List subject! To pass a single national law, Parliament had to invoke Article 252 after 11 States passed enabling resolutions requesting it—and four years later, the 42nd Amendment (1976) permanently shifted wildlife protection to the Concurrent List so Parliament would never need state resolutions again.",
       "hi": "जब संसद ने ऐतिहासिक वन्यजीव (संरक्षण) अधिनियम, 1972 पारित किया था, तब वन्यजीव राज्य सूची का विषय था! राष्ट्रव्यापी कानून बनाने के लिए संसद को 11 राज्यों के अनुरोध प्रस्ताव के बाद अनुच्छेद 252 का सहारा लेना पड़ा था—और चार वर्ष बाद 42वें संशोधन (1976) द्वारा इसे स्थायी रूप से समवर्ती सूची में शामिल कर दिया गया ताकि भविष्य में राज्यों की पूर्व सहमति आवश्यक न रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p5_6_6",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -3991,12 +4554,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Seventh Schedule is inspired by the Government of India Act, 1935, which also provided for a three-fold distribution of legislative powers. Interestingly, the 'Residuary Powers' in the 1935 Act were given to the Governor-General, whereas in the Indian Constitution, they are vested in the Parliament, reflecting the shift from colonial rule to parliamentary democracy.",
       "hi": "सातवीं अनुसूची भारत सरकार अधिनियम, 1935 से प्रेरित है, जिसमें विधायी शक्तियों के तीन-स्तरीय वितरण का प्रावधान था। दिलचस्प बात यह है कि 1935 के अधिनियम में 'अवशिष्ट शक्तियाँ' गवर्नर-जनरल को दी गई थीं, जबकि भारतीय संविधान में ये संसद में निहित हैं, जो औपनिवेशिक शासन से संसदीय लोकतंत्र की ओर बदलाव को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p6_1_7",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -4046,12 +4610,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 73rd Amendment and the Eleventh Schedule do not automatically apply to Fifth Schedule tribal areas (Article 243M). Acting on the Bhuria Committee's recommendations, Parliament enacted the PESA Act, 1996 (Panchayats Extension to Scheduled Areas Act) to safeguard tribal self-rule and ownership over minor forest produce across 10 Fifth Schedule states—a frequent UPSC and State PCS question.",
       "hi": "73वाँ संशोधन और ग्यारहवीं अनुसूची पांचवीं अनुसूची के जनजातीय क्षेत्रों पर स्वतः लागू नहीं होते (अनुच्छेद 243M)। भूरिया समिति की सिफारिशों पर संसद ने 10 पांचवीं अनुसूची राज्यों में जनजातीय स्वशासन और लघु वन उपज पर ग्राम सभा के अधिकारों की रक्षा के लिए पेसा (PESA) अधिनियम, 1996 पारित किया था—जो UPSC और State PCS में लगातार पूछा जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p6_2_8",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4099,12 +4664,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 73rd Amendment was a landmark step in 'Democratic Decentralization', aiming to take democracy to the grassroots level. Interestingly, the 11th Schedule was added to ensure that Panchayats do not just remain bodies for holding elections, but become effective institutions of self-governance.",
       "hi": "73वां संशोधन 'लोकतांत्रिक विकेंद्रीकरण' की दिशा में एक ऐतिहासिक कदम था, जिसका उद्देश्य लोकतंत्र को जमीनी स्तर तक ले जाना था। दिलचस्प बात यह है कि 11वीं अनुसूची को यह सुनिश्चित करने के लिए जोड़ा गया था कि पंचायतें केवल चुनाव कराने वाली संस्थाएं न बनी रहें, बल्कि स्व-शासन की प्रभावी संस्थाएं बनें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p6_3_9",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre (Re-Exam)",
@@ -4154,12 +4720,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 'Prevention of Cruelty to Animals Act, 1960' was enacted based on the advocacy of Rukmini Devi Arundale, a renowned animal welfare activist and the first woman to be nominated to the Rajya Sabha. This act is the legal bedrock for protecting animals from unnecessary pain and suffering in India.",
       "hi": "'पशु क्रूरता निवारण अधिनियम, 1960' को प्रसिद्ध पशु कल्याण कार्यकर्ता और राज्यसभा के लिए नामित होने वाली पहली महिला, रुक्मिणी देवी अरुंडेल की वकालत के आधार पर अधिनियमित किया गया था। यह अधिनियम भारत में जानवरों को अनावश्यक दर्द और पीड़ा से बचाने के लिए कानूनी आधार प्रदान करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p6_5_11",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "",
@@ -4207,12 +4774,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Rajya Sabha was originally known as the 'Council of States' and was constituted in 1952. Unlike the Lok Sabha, which is subject to dissolution, the Rajya Sabha is a permanent house where one-third of its members retire every two years, ensuring continuity in the legislative process.",
       "hi": "राज्यसभा को मूल रूप से 'राज्यों की परिषद' (Council of States) के रूप में जाना जाता था और इसका गठन 1952 में हुआ था। लोकसभा के विपरीत, जो भंग हो सकती है, राज्यसभा एक स्थायी सदन है जहाँ हर दो साल में एक-तिहाई सदस्य सेवानिवृत्त होते हैं, जिससे विधायी प्रक्रिया में निरंतरता बनी रहती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p6_6_12",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -4260,12 +4828,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Fifth Schedule is often called a 'Constitution within the Constitution' for tribal areas because it grants the Governor extraordinary legislative powers that override standard parliamentary procedures. This mechanism was designed to protect the unique socio-cultural identity of tribes from being diluted by mainstream legal frameworks.",
       "hi": "पांचवीं अनुसूची को अक्सर जनजातीय क्षेत्रों के लिए 'संविधान के भीतर संविधान' कहा जाता है क्योंकि यह राज्यपाल को असाधारण विधायी शक्तियाँ प्रदान करती है जो मानक संसदीय प्रक्रियाओं को दरकिनार कर सकती हैं। यह तंत्र जनजातियों की अनूठी सामाजिक-सांस्कृतिक पहचान को मुख्यधारा के कानूनी ढांचे द्वारा कमजोर होने से बचाने के लिए बनाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p6_7_13",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre (Re-Exam)",
@@ -4313,12 +4882,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The famous catchphrase 'Aaya Ram, Gaya Ram' was coined in 1967 after Haryana MLA Gaya Lal switched political parties three times in a single day, fueling demand for the Anti-Defection Law of 1985. Interestingly, the Tenth Schedule had briefly existed once before—inserted by the 35th Amendment Act, 1974 to give Sikkim 'associate state' status, and repealed a year later by the 36th Amendment (1975) when Sikkim became a full state of India.",
       "hi": "प्रसिद्ध राजनीतिक मुहावरा 'आया राम, गया राम' 1967 में तब प्रचलित हुआ जब हरियाणा के विधायक गया लाल ने एक ही दिन में तीन बार दल बदला—जिसने 1985 के दल-बदल विरोधी कानून की नींव रखी। एक कम ज्ञात तथ्य यह भी है कि दसवीं अनुसूची 1985 से पहले भी एक बार संविधान में रही थी: 35वें संशोधन (1974) द्वारा सिक्किम को 'सहबद्ध राज्य' का दर्जा देने हेतु इसे जोड़ा गया था और एक वर्ष बाद 36वें संशोधन (1975) से सिक्किम के पूर्ण राज्य बनने पर इसे हटा दिया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p7_2_15",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -4366,12 +4936,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term 'Aaya Ram Gaya Ram' originated in 1967 when Gaya Lal, an MLA in Haryana, switched his political allegiance three times within a single fortnight. This political instability directly triggered the eventual drafting of the Anti-Defection Law in 1985.",
       "hi": "'आया राम गया राम' मुहावरा 1967 में तब प्रचलित हुआ जब हरियाणा के विधायक गया लाल ने एक पखवाड़े (15 दिन) के भीतर तीन बार अपनी पार्टी बदली थी। इसी राजनीतिक अस्थिरता ने अंततः 1985 में दल-बदल विरोधी कानून के निर्माण की नींव रखी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p7_3_1",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -4419,12 +4990,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Preamble is based on the 'Objectives Resolution' drafted and moved by Jawaharlal Nehru on December 13, 1946, and adopted by the Constituent Assembly on January 22, 1947. It is often called the 'Identity Card of the Constitution' by constitutional expert N.A. Palkhivala.",
       "hi": "प्रस्तावना 13 दिसंबर, 1946 को जवाहरलाल नेहरू द्वारा तैयार और प्रस्तुत किए गए 'उद्देश्य प्रस्ताव' पर आधारित है, जिसे संविधान सभा ने 22 जनवरी, 1947 को अपनाया था। संवैधानिक विशेषज्ञ एन.ए. पालकीवाला ने इसे 'संविधान का परिचय पत्र' कहा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p7_4_2",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4472,12 +5044,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Preamble is based on the 'Objectives Resolution' drafted and moved by Jawaharlal Nehru on December 13, 1946, and adopted by the Constituent Assembly on January 22, 1947. It serves as the 'Identity Card' of the Constitution, a term coined by constitutional expert N.A. Palkhivala.",
       "hi": "प्रस्तावना 13 दिसंबर 1946 को जवाहरलाल नेहरू द्वारा तैयार और प्रस्तुत किए गए 'उद्देश्य प्रस्ताव' पर आधारित है, जिसे संविधान सभा ने 22 जनवरी 1947 को अपनाया था। यह संविधान के 'पहचान पत्र' (Identity Card) के रूप में कार्य करती है, यह शब्द संवैधानिक विशेषज्ञ एन.ए. पालकीवाला द्वारा दिया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p7_5_3",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4527,12 +5100,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Preamble is based on the 'Objectives Resolution' moved by Jawaharlal Nehru on December 13, 1946, and adopted by the Constituent Assembly on January 22, 1947. Interestingly, the Preamble was enacted after the entire Constitution was already enacted to ensure it aligned with the philosophy of the completed document.",
       "hi": "प्रस्तावना जवाहरलाल नेहरू द्वारा 13 दिसंबर 1946 को पेश किए गए 'उद्देश्य प्रस्ताव' (Objectives Resolution) पर आधारित है, जिसे संविधान सभा ने 22 जनवरी 1947 को अपनाया था। दिलचस्प बात यह है कि प्रस्तावना को पूरे संविधान के लागू होने के बाद अधिनियमित किया गया था ताकि यह सुनिश्चित हो सके कि यह पूर्ण दस्तावेज़ के दर्शन के अनुरूप है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p7_6_4",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4580,12 +5154,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Preamble is based on the 'Objectives Resolution' drafted and moved by Jawaharlal Nehru on December 13, 1946, and adopted by the Constituent Assembly on January 22, 1947. It serves as the 'Identity Card' of the Constitution, a term coined by constitutional expert N.A. Palkhivala.",
       "hi": "प्रस्तावना 13 दिसंबर, 1946 को जवाहरलाल नेहरू द्वारा तैयार और प्रस्तुत 'उद्देश्य प्रस्ताव' (Objectives Resolution) पर आधारित है, जिसे संविधान सभा ने 22 जनवरी, 1947 को अपनाया था। यह संविधान का 'परिचय पत्र' (Identity Card) है, यह शब्द संवैधानिक विशेषज्ञ एन.ए. पालकीवाला द्वारा दिया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p7_7_5",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -4633,12 +5208,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Preamble is based on the 'Objectives Resolution' moved by Jawaharlal Nehru in the Constituent Assembly on December 13, 1946. It serves as the 'Identity Card' of the Constitution, as described by constitutional expert N.A. Palkhivala.",
       "hi": "प्रस्तावना 13 दिसंबर 1946 को संविधान सभा में जवाहरलाल नेहरू द्वारा पेश किए गए 'उद्देश्य प्रस्ताव' पर आधारित है। इसे संवैधानिक विशेषज्ञ एन.ए. पालकीवाला द्वारा संविधान का 'परिचय पत्र' (Identity Card) कहा गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p7_8_6",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -4686,12 +5262,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Preamble is based on the 'Objectives Resolution' drafted and moved by Jawaharlal Nehru on December 13, 1946, and adopted by the Constituent Assembly on January 22, 1947. It serves as the guiding light for the interpretation of the Constitution.",
       "hi": "प्रस्तावना 13 दिसंबर, 1946 को जवाहरलाल नेहरू द्वारा तैयार और प्रस्तुत किए गए 'उद्देश्य प्रस्ताव' पर आधारित है, जिसे संविधान सभा ने 22 जनवरी, 1947 को अपनाया था। यह संविधान की व्याख्या के लिए मार्गदर्शक के रूप में कार्य करती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p8_1_7",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -4739,12 +5316,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The opening words 'We, the people of India' were inspired by the Preamble of the United States Constitution, which begins with 'We the People'. This reflects the global democratic trend of the 20th century where constitutions shifted from being 'granted' by monarchs to being 'enacted' by the citizens.",
       "hi": "शुरुआती शब्द 'हम भारत के लोग' संयुक्त राज्य अमेरिका के संविधान की प्रस्तावना से प्रेरित थे, जो 'वी द पीपल' (We the People) से शुरू होती है। यह 20वीं सदी के वैश्विक लोकतांत्रिक रुझान को दर्शाता है जहाँ संविधान राजाओं द्वारा 'प्रदान' किए जाने के बजाय नागरिकों द्वारा 'अधिनियमित' किए जाने लगे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p8_2_8",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -4792,12 +5370,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original Preamble of the Indian Constitution was handwritten in flowing calligraphy by Prem Behari Narain Raizada and adorned with artistic borders by Beohar Rammanohar Sinha of Santiniketan (under Nandalal Bose). Interestingly, the official Hindi text uses the word <i>पंथनिरपेक्ष</i> (neutral toward sects/paths) rather than <i>धर्मनिरपेक्ष</i>, though competitive exams frequently print <i>धर्मनिरपेक्ष</i> in Hindi translations.",
       "hi": "भारतीय संविधान की मूल प्रस्तावना को प्रेम बिहारी नारायण रायज़ादा ने अपने सुंदर हस्तलेखन से लिखा था और शांतिनिकेतन के कलाकार ब्योहर राममनोहर सिन्हा (नंदलाल बोस के मार्गदर्शन में) ने इसे चित्रों से सजाया था। रोचक तथ्य यह है कि संविधान के आधिकारिक हिंदी पाठ में 'Secular' के लिए <i>धर्मनिरपेक्ष</i> की जगह <i>पंथनिरपेक्ष</i> (सभी पंथों के प्रति तटस्थ) शब्द का उपयोग किया गया है, यद्यपि परीक्षाओं में प्रायः <i>धर्मनिरपेक्ष</i> शब्द भी दिया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p8_3_9",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4847,12 +5426,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Preamble is based on the 'Objectives Resolution' moved by Jawaharlal Nehru on December 13, 1946, and adopted by the Constituent Assembly on January 22, 1947. While the Preamble was enacted after the rest of the Constitution, it is placed at the beginning to serve as the guiding light for interpreting the entire document.",
       "hi": "प्रस्तावना 13 दिसंबर, 1946 को जवाहरलाल नेहरू द्वारा पेश किए गए 'उद्देश्य प्रस्ताव' पर आधारित है, जिसे संविधान सभा ने 22 जनवरी, 1947 को अपनाया था। हालांकि प्रस्तावना को बाकी संविधान के बाद अधिनियमित किया गया था, लेकिन इसे पूरे दस्तावेज़ की व्याख्या करने के लिए मार्गदर्शक के रूप में सबसे पहले रखा गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p8_4_10",
     "subject": "Polity",
-    "topic": "Preamble of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4900,12 +5480,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Preamble is based on the 'Objectives Resolution' drafted and moved by Pandit Jawaharlal Nehru on December 13, 1946, and adopted by the Constituent Assembly on January 22, 1947. It serves as a guiding light for the entire constitutional framework.",
       "hi": "प्रस्तावना पंडित जवाहरलाल नेहरू द्वारा 13 दिसंबर, 1946 को तैयार और प्रस्तुत किए गए 'उद्देश्य प्रस्ताव' पर आधारित है, जिसे संविधान सभा ने 22 जनवरी, 1947 को अपनाया था। यह पूरे संवैधानिक ढांचे के लिए एक मार्गदर्शक प्रकाश के रूप में कार्य करती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p8_5_11",
     "subject": "Polity",
-    "topic": "Supreme Court & Judicial Review",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4953,12 +5534,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Kesavananda Bharati, the head seer of the Edneer Mutt in Kerala, originally went to court to challenge Kerala's land reform laws affecting his monastery's property. Ironically, he lost his individual relief on the land laws—yet the landmark judgment delivered in his name saved India's democratic Constitution from unlimited amendments, earning him the popular title 'Saviour of the Indian Constitution'.",
       "hi": "केरल के एडनीर मठ के मठाधीश केशवानंद भारती ने मूल रूप से अपने मठ की संपत्ति को प्रभावित करने वाले केरल भूमि सुधार कानूनों को चुनौती दी थी। विडंबना यह रही कि वे अपने व्यक्तिगत भूमि सुधार मामले में राहत नहीं पा सके, किंतु उनके नाम से आए इस ऐतिहासिक फैसले ने भारतीय संविधान के लोकतांत्रिक स्वरूप को असीमित संशोधनों से हमेशा के लिए बचा लिया—इसीलिए उन्हें 'भारतीय संविधान का रक्षक' भी कहा जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p8_6_12",
     "subject": "Polity",
-    "topic": "Supreme Court & Judicial Review",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -5006,12 +5588,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Just one day after the Kesavananda Bharati verdict (on April 25, 1973), the Central Government superseded three senior-most judges who had supported the Basic Structure doctrine — Justices J.M. Shelat, K.S. Hegde, and A.N. Grover — to appoint the fourth-senior judge, Justice A.N. Ray, as Chief Justice of India. All three superseded judges resigned in protest, sparking one of the fiercest debates on judicial independence in India.",
       "hi": "केशवानंद भारती का ऐतिहासिक फैसला आने के ठीक अगले ही दिन (25 अप्रैल 1973 को) केंद्र सरकार ने मूल ढांचे के पक्ष में निर्णय देने वाले तीन वरिष्ठतम न्यायाधीशों — न्यायमूर्ति जे.एम. शेलट, के.एस. हेगड़े और ए.एन. ग्रोवर — की वरिष्ठता को लाँघते हुए चौथे क्रम के न्यायमूर्ति ए.एन. रे को भारत का मुख्य न्यायाधीश नियुक्त कर दिया। विरोधस्वरूप तीनों वरिष्ठ न्यायाधीशों ने त्यागपत्र दे दिया, जिससे भारत में न्यायिक स्वतंत्रता पर सबसे बड़ी बहसों में से एक छिड़ गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p8_7_1",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -5061,12 +5644,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. B.R. Ambedkar explicitly clarified in the Constituent Assembly debates that the Indian Constitution avoided the strict 'tight mold of federalism' so that it could function both as a federal system during normal times and as a unitary system during times of war or national emergency.",
       "hi": "डॉ. बी.आर. अंबेडकर ने संविधान सभा की बहसों में स्पष्ट किया था कि भारतीय संविधान ने 'संघवाद के कड़े सांचे' से जानबूझकर परहेज किया है ताकि यह सामान्य समय में संघीय और युद्ध या राष्ट्रीय आपातकाल के दौरान एकात्मक प्रणाली के रूप में कार्य कर सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p9_1_2",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -5114,12 +5698,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Constituent Assembly took almost 3 years (precisely 2 years, 11 months, and 18 days) to draft the Indian Constitution, making it the longest written constitution in the world, which brilliantly bridges the gap between strong national unity and a robust federal structure.",
       "hi": "संविधान सभा को भारतीय संविधान का मसौदा तैयार करने में लगभग 3 वर्ष (ठीक 2 वर्ष, 11 महीने और 18 दिन) का समय लगा, जिससे यह दुनिया का सबसे लंबा लिखित संविधान बन गया, जो मजबूत राष्ट्रीय एकता और एक मजबूत संघीय ढांचे के बीच शानदार ढंग से सेतु का काम करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p9_2_3",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -5169,12 +5754,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Because the Cabinet forms the real executive core, political scientist Ivor Jennings called the parliamentary system the <b>'Cabinet System'</b>, while Richard Crossman called it <b>'Prime Ministerial Government'</b>. In the Constituent Assembly, Prof. K.T. Shah advocated the American Presidential model for stability, whereas Dr. B.R. Ambedkar defended the Parliamentary model because India needed <b>more responsibility (continuous accountability)</b> even at the cost of some stability.",
       "hi": "मंत्रिमंडल के केंद्रीय महत्व के कारण राजनीति विज्ञानी आइवर जेनिंग्स ने संसदीय व्यवस्था को <b>'कैबिनेट व्यवस्था (Cabinet System)'</b> और रिचर्ड क्रॉसमैन ने <b>'प्रधानमंत्रीय सरकार'</b> कहा है। संविधान सभा में प्रो. के.टी. शाह ने अधिक स्थिरता के लिए अमेरिकी अध्यक्षीय प्रणाली की वकालत की थी, किंतु डॉ. बी.आर. अंबेडकर ने संसदीय प्रणाली का समर्थन करते हुए तर्क दिया कि भारत को अधिक स्थिरता की तुलना में <b>अधिक उत्तरदायित्व (निरंतर जवाबदेही)</b> की आवश्यकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p9_3_4",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -5222,12 +5808,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When India introduced universal adult suffrage in 1950 under Article 326, it was a massive revolutionary gamble given that the vast majority of the population was poor and illiterate—defying cynical predictions by Western political analysts who claimed democracy would fail in developing nations.",
       "hi": "जब भारत ने 1950 में अनुच्छेद 326 के तहत सार्वभौमिक वयस्क मताधिकार लागू किया, तो यह एक बहुत बड़ा क्रांतिकारी जुआ था क्योंकि अधिकांश आबादी गरीब और अशिक्षित थी - पश्चिमी राजनीतिक विश्लेषकों की उन भविष्यवाणियों को खारिज करते हुए जिन्होंने दावा किया था कि विकासशील देशों में लोकतंत्र विफल हो जाएगा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p9_4_5",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -5277,12 +5864,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The foundational DNA of the Rule of Law traces back to the historic <b>Magna Carta of 1215</b>, forced upon King John of England by rebellious barons, which for the first time established that no monarch—not even the crown—stood above the law of the land, serving as the direct ideological ancestor to Article 14 of the Indian Constitution.",
       "hi": "विधि के शासन का मूल डीएनए ऐतिहासिक <b>1215 के मैग्ना कार्टा</b> से जुड़ा है, जिसे इंग्लैंड के राजा जॉन पर बागी बैरोनों द्वारा मजबूर किया गया था। इसने पहली बार यह स्थापित किया कि कोई भी सम्राट—यहाँ तक कि मुकुट भी—देश के कानून से ऊपर नहीं है, जो भारतीय संविधान के अनुच्छेद 14 का सीधा वैचारिक पूर्वज बना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p9_5_6",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -5332,12 +5920,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Secretariat-Directorate split model was originally institutionalized during the British Raj to insulate top-level policy formulators from the messy pressures of field execution, establishing a bureaucratic tradition that India retained virtually unchanged post-independence.",
       "hi": "सचिवालय-निदेशालय विभाजन मॉडल मूल रूप से ब्रिटिश राज के दौरान शीर्ष स्तर के नीति निर्माताओं को क्षेत्रीय निष्पादन के दबावों से बचाने के लिए संस्थागत बनाया गया था, जिसने एक ऐसी नौकरशाही परंपरा स्थापित की जिसे भारत ने स्वतंत्रता के बाद भी व्यावहारिक रूप से अपरिवर्तित रखा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p9_6_7",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -5387,12 +5976,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The United Kingdom, the mother of modern parliamentary democracy, operates as a Unitary State without a single codified constitution. The British Parliament holds supreme legislative sovereignty, meaning it can create or repeal any law with a simple majority.",
       "hi": "संसदीय लोकतंत्र की जननी माना जाने वाला यूनाइटेड किंगडम (UK) बिना किसी लिखित संविधान के एक एकात्मक राज्य (Unitary State) के रूप में कार्य करता है। ब्रिटिश संसद के पास सर्वोच्च विधायी संप्रभुता है, जिससे वह साधारण बहुमत से कोई भी कानून बना या बदल सकती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p10_1_8",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "38th BPSC",
       "stage": "Prelims",
@@ -5440,12 +6030,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The United States Constitution of 1787 is the world's shortest and oldest written national constitution still in operation, containing just 7 original Articles. In stark contrast, the Indian Constitution is the world's longest written constitution with 395 original Articles.",
       "hi": "1787 का अमेरिकी संविधान दुनिया का सबसे छोटा और सबसे पुराना लिखित राष्ट्रीय संविधान है, जिसमें केवल 7 मूल अनुच्छेद हैं। इसके विपरीत, भारत का संविधान 395 मूल अनुच्छेदों वाला दुनिया का सबसे लंबा लिखित संविधान है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p10_2_1",
     "subject": "Polity",
-    "topic": "Union and its Territory",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Prelims",
@@ -5493,12 +6084,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before achieving its current status as the NCT with a legislative assembly in 1991, Delhi had transitioned from a Chief Commissioner's Province under British rule into a Part C State in 1950, and then into a basic Union Territory via the States Reorganisation Act of 1956.",
       "hi": "1991 में विधानसभा वाला राष्ट्रीय राजधानी क्षेत्र बनने से पहले दिल्ली ब्रिटिश काल में मुख्य आयुक्त प्रांत था, जो 1950 में भाग-C (Part C) राज्य और 1956 के राज्य पुनर्गठन अधिनियम द्वारा एक साधारण केंद्रशासित प्रदेश बना था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p10_3_2",
     "subject": "Polity",
-    "topic": "Union and its Territory",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "38th BPSC",
       "stage": "Prelims",
@@ -5546,12 +6138,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Kingdom of Sikkim was ruled by the Chogyal monarchs of the Namgyal dynasty from 1642 until 1975. In a historic special referendum held in April 1975, over 97.5% of voters overwhelmingly chose to abolish the monarchy and join the Indian Union as its 22nd state.",
       "hi": "सिक्किम पर 1642 से 1975 तक नामग्याल राजवंश के चोग्याल राजाओं का शासन था। अप्रैल 1975 में आयोजित एक ऐतिहासिक विशेष जनमत संग्रह में 97.5% से अधिक जनता ने राजशाही को समाप्त कर भारतीय संघ में 22वें राज्य के रूप में शामिल होने के पक्ष में मतदान किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p10_4_3",
     "subject": "Polity",
-    "topic": "Union and its Territory",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "69th BPSC",
       "stage": "Prelims",
@@ -5599,12 +6192,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Sikkim is the only state in India that was created by creating a brand-new constitutional category ('Associate State') in 1974, which had to be deleted just one year later when it became a full state in 1975!",
       "hi": "सिक्किम भारत का एकमात्र ऐसा राज्य है जिसके लिए 1974 में 'सह-राज्य' (Associate State) की एक पूरी तरह से नई संवैधानिक श्रेणी बनाई गई थी, जिसे मात्र एक वर्ष बाद 1975 में पूर्ण राज्य बनने पर समाप्त करना पड़ा!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p10_5_4",
     "subject": "Polity",
-    "topic": "Union and its Territory",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Prelims",
@@ -5652,12 +6246,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before Jharkhand state was officially named, the Bharatiya Janata Party (BJP) proposed calling the region 'Vananchal' (forest realm), which is why earlier political debates and 1990s exam questions referred to it as the 'Vananchal State'.",
       "hi": "झारखंड राज्य का नाम तय होने से पहले भारतीय जनता पार्टी (भाजपा) ने इस वनाच्छादित क्षेत्र का नाम 'वनांचल' रखने का प्रस्ताव दिया था, इसी कारण 1990 के दशक के राजनीतिक विवादों और BPSC प्रश्नों में इसे 'वनांचल राज्य' कहा गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p10_6_5",
     "subject": "Polity",
-    "topic": "Union and its Territory",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam Prelims",
@@ -5707,12 +6302,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Manipur was the first part of India to hold an election based on adult franchise in June 1948, adopting a constitutional monarchy under Maharaja Bodhchandra Singh before its full merger with India in October 1949.",
       "hi": "जून 1948 में वयस्क मताधिकार के आधार पर चुनाव कराने वाला मणिपुर भारत का पहला भाग था, जहाँ महाराजा बोधचंद्र सिंह के तहत संवैधानिक राजतंत्र अपनाया गया था, जिसके बाद अक्टूबर 1949 में इसका भारत में विलय हुआ।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p10_7_6",
     "subject": "Polity",
-    "topic": "Union and its Territory",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -5760,12 +6356,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The demand for a separate Jharkhand state was first raised officially in 1928 by the Chota Nagpur Unnati Samaj before the Simon Commission, making it a 72-year-long struggle before statehood was finally granted in 2000.",
       "hi": "पृथक झारखंड राज्य की मांग सबसे पहले 1928 में छोटानागपुर उन्नति समाज द्वारा साइमन कमीशन के समक्ष रखी गई थी, जिसके 72 वर्षों के लंबे संघर्ष के बाद 2000 में झारखंड राज्य का गठन संभव हुआ।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p10_8_7",
     "subject": "Polity",
-    "topic": "Union and its Territory",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "64th BPSC",
       "stage": "Prelims",
@@ -5815,12 +6412,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The <b>1st November 1956</b> reorganisation date is still celebrated every year as the official Foundation Day (<i>Rajyotsava</i> / Formation Day) of several major Indian states—including Andhra Pradesh, Karnataka (then Mysore), Kerala, Madhya Pradesh, and later Haryana (1 Nov 1966) and Chhattisgarh (1 Nov 2000). Additionally, <b>Bihar</b> celebrates its own formation day on <b>22 March</b> (Bihar Diwas), marking its separation from the Bengal Presidency in 1912.",
       "hi": "<b>1 नवंबर, 1956</b> की पुनर्गठन तिथि आज भी कई प्रमुख राज्यों—जैसे आंध्र प्रदेश, कर्नाटक (तब मैसूर), केरल, मध्य प्रदेश—तथा बाद में बने हरियाणा (1 नवंबर, 1966) और छत्तीसगढ़ (1 नवंबर, 2000) के आधिकारिक स्थापना दिवस के रूप में मनाई जाती है। इसके विपरीत, <b>बिहार</b> अपना स्थापना दिवस <b>22 मार्च</b> (बिहार दिवस) को मनाता है, जो 1912 में बंगाल प्रेसीडेंसी से अलग होने की स्मृति है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p11_1_8",
     "subject": "Polity",
-    "topic": "Union and its Territory",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -5870,7 +6468,8 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "BPSC aspirants should remember a remarkable Bihar connection: SRC Chairman <b>Justice Fazl Ali</b> had previously served as the Chief Justice of the <b>Patna High Court</b> (1943–1947). Interestingly, inside the SRC report itself, member K.M. Panikkar wrote a dissenting note favouring the bifurcation of Uttar Pradesh, while Chairman Fazl Ali dissented against merging Himachal Pradesh into Punjab.",
       "hi": "BPSC अभ्यर्थियों के लिए यह रोचक बिहार तथ्य याद रखने योग्य है कि SRC के अध्यक्ष <b>न्यायमूर्ति फजल अली</b> इससे पूर्व <b>पटना उच्च न्यायालय</b> के मुख्य न्यायाधीश (1943–1947) रह चुके थे। साथ ही, SRC रिपोर्ट के भीतर सदस्य के.एम. पणिक्कर ने उत्तर प्रदेश के विभाजन के पक्ष में असहमति टिप्पणी (Note of Dissent) लिखी थी, जबकि अध्यक्ष फजल अली ने हिमाचल प्रदेश को पंजाब में विलय करने का विरोध किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p11_2_1",
@@ -5928,7 +6527,7 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
   {
     "id": "gc_polity_p11_3_2",
     "subject": "Polity",
-    "topic": "Citizenship (Amendment) Act, 2019",
+    "topic": "Citizenship",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -5978,12 +6577,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Citizenship Act, 1955 has been amended six times before and up to 2019—in 1986, 1992, 2003, 2005, 2015, and 2019. Notably, the <b>2003 Amendment</b> created the framework for the National Register of Citizens (NRC) and Overseas Citizenship of India (OCI), while the <b>2015 Amendment</b> merged the old Person of Indian Origin (PIO) card scheme directly into the OCI scheme.",
       "hi": "नागरिकता अधिनियम, 1955 में 2019 तक छह बार—1986, 1992, 2003, 2005, 2015 और 2019 में—संशोधन हो चुका है। विशेष रूप से, <b>2003 के संशोधन</b> ने राष्ट्रीय नागरिक रजिस्टर (NRC) और प्रवासी भारतीय नागरिक (OCI) का आधार तैयार किया, जबकि <b>2015 के संशोधन</b> ने पुरानी PIO (भारतीय मूल के व्यक्ति) कार्ड योजना को OCI योजना में विलय कर दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p11_4_3",
     "subject": "Polity",
-    "topic": "Citizenship (Amendment) Act, 2019",
+    "topic": "Citizenship",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -6033,7 +6633,8 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Citizenship (Amendment) Act, 2019 received Presidential assent on <b>12 December 2019</b>, came into force on <b>10 January 2020</b>, and its operational Rules were officially notified in <b>March 2024</b>. Contrast its cut-off date (<b>31 December 2014</b>) with <b>Section 6A</b> of the same 1955 Act—inserted after the Assam Accord of 1985—which specifically fixed <b>25 March 1971</b> as the cut-off date for citizenship regularization in Assam.",
       "hi": "नागरिकता (संशोधन) अधिनियम, 2019 को <b>12 दिसंबर 2019</b> को राष्ट्रपति की स्वीकृति मिली, यह <b>10 जनवरी 2020</b> को लागू हुआ और इसके क्रियान्वयन संबंधी नियम आधिकारिक रूप से <b>मार्च 2024</b> में अधिसूचित किए गए। इसकी कट-ऑफ तिथि (<b>31 दिसंबर 2014</b>) की तुलना 1955 के ही अधिनियम की <b>धारा 6A</b> से की जाती है—जो 1985 के असम समझौते के बाद जोड़ी गई थी और असम में नागरिकता के लिए <b>25 मार्च 1971</b> की कट-ऑफ तिथि तय करती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p11_5_1",
@@ -6951,7 +7552,7 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
   {
     "id": "gc_polity_p14_6_1",
     "subject": "Polity",
-    "topic": "Directive Principles of State Policy",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -6999,12 +7600,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. B.R. Ambedkar famously described the Directive Principles of State Provisions as 'novel features' of the Indian Constitution, emphasizing that while they do not carry immediate legal teeth, any future government ignoring them would face severe political accountability from the electorate during elections.",
       "hi": "डॉ. बी.आर. अंबेडकर ने नीति निदेशक तत्वों को भारतीय संविधान की 'नवीन विशेषताएं' (Novel features) के रूप में वर्णित किया था, यह जोर देते हुए कि हालांकि इनमें तत्काल कानूनी बल नहीं होता है, लेकिन चुनावों के दौरान इन्हें नजरअंदाज करने वाली किसी भी सरकार को मतदाताओं से गंभीर राजनीतिक जवाबदेही का सामना करना पड़ेगा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p15_1_2",
     "subject": "Polity",
-    "topic": "Directive Principles of State Policy",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -7052,12 +7654,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. B.R. Ambedkar described the Directive Principles as 'Novel Features' of the Indian Constitution. They serve as a 'Manifesto' for the government, ensuring that regardless of which party is in power, the core objective of socio-economic welfare remains the guiding light of governance.",
       "hi": "डॉ. बी.आर. अंबेडकर ने नीति निदेशक तत्वों को भारतीय संविधान की 'अनोखी विशेषता' (Novel Features) कहा था। ये सरकार के लिए एक 'घोषणापत्र' के रूप में कार्य करते हैं, यह सुनिश्चित करते हुए कि चाहे कोई भी पार्टी सत्ता में हो, सामाजिक-आर्थिक कल्याण का मुख्य उद्देश्य शासन का मार्गदर्शक बना रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p15_2_3",
     "subject": "Polity",
-    "topic": "Directive Principles of State Policy",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7105,12 +7708,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The classification of DPSP into three categories is not explicitly mentioned in the Constitution but is a scholarly interpretation used to understand the diverse ideologies of the founding fathers. Interestingly, the Gandhian principles were added to the DPSP to fulfill the dream of 'Gram Swaraj' (Village Self-Rule), which was the cornerstone of Mahatma Gandhi's vision for independent India.",
       "hi": "DPSP का तीन श्रेणियों में वर्गीकरण संविधान में स्पष्ट रूप से नहीं दिया गया है, बल्कि यह संस्थापकों की विविध विचारधाराओं को समझने के लिए विद्वानों द्वारा किया गया विश्लेषण है। दिलचस्प बात यह है कि गांधीवादी सिद्धांतों को 'ग्राम स्वराज' के सपने को पूरा करने के लिए DPSP में जोड़ा गया था, जो स्वतंत्र भारत के लिए महात्मा गांधी के दृष्टिकोण की आधारशिला थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p15_3_4",
     "subject": "Polity",
-    "topic": "Directive Principles of State Policy",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Pre",
@@ -7160,12 +7764,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "During the drafting of the Indian Constitution, the inclusion of the Uniform Civil Code (Article 44) sparked one of the most intense debates in the Constituent Assembly, with leaders like Dr. B.R. Ambedkar strongly advocating for it as a tool for national unity, while acknowledging the socio-religious sensitivities of the newly independent nation by placing it under non-justiciable Directive Principles rather than enforceable Fundamental Rights.",
       "hi": "भारतीय संविधान के निर्माण के दौरान, समान नागरिक संहिता (अनुच्छेद 44) को शामिल करने से संविधान सभा में सबसे तीव्र बहसों में से एक छिड़ गई थी, जिसमें डॉ. बी.आर. अंबेडकर जैसे नेताओं ने राष्ट्रीय एकता के एक उपकरण के रूप में इसका पुरजोर समर्थन किया था, साथ ही इसे लागू करने योग्य मौलिक अधिकारों के बजाय गैर-वाद योग्य नीति निदेशक तत्वों के तहत रखकर नव-स्वतंत्र राष्ट्र की सामाजिक-धार्मिक संवेदनाओं को स्वीकार किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p15_4_5",
     "subject": "Polity",
-    "topic": "Directive Principles of State Policy",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -7213,12 +7818,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "During the drafting of the Indian Constitution, Sir B.N. Rau, the Constitutional Advisor, suggested dividing rights into two categories: those that can be enforced immediately in courts (Fundamental Rights) and those that depend on the financial capacity of the state and serve as moral guidelines (Directive Principles)—a brilliant foresight that directly shaped Parts III and IV of our Constitution.",
       "hi": "भारतीय संविधान के निर्माण के दौरान, संवैधानिक सलाहकार बी.एन. राऊ ने अधिकारों को दो श्रेणियों में विभाजित करने का सुझाव दिया था: वे जिन्हें अदालतों में तुरंत लागू किया जा सकता है (मौलिक अधिकार) और वे जो राज्य की वित्तीय क्षमता पर निर्भर करते हैं और नैतिक दिशानिर्देश के रूप में कार्य करते हैं (नीति निदेशक सिद्धांत) — यह एक दूरदर्शी सुझाव था जिसने हमारे संविधान के भाग III और IV को आकार दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p15_7_8",
     "subject": "Polity",
-    "topic": "Directive Principles of State Policy",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -7268,12 +7874,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Mahatma Gandhi strongly advocated that the true independence of India must begin from the bottom, stating that every village should be a republic or panchayat empowered to manage its own affairs. This foundational Gandhian vision was institutionalized nationwide on October 2, 1959, when Nagaur district in Rajasthan became the very first place to implement the Panchayati Raj system.",
       "hi": "महात्मा गांधी ने पुरजोर वकालत की थी कि भारत की सच्ची स्वतंत्रता का प्रारंभ नीचे से होना चाहिए, यह कहते हुए कि प्रत्येक गाँव को एक गणराज्य या पंचायत होना चाहिए जो अपने मामलों को खुद प्रबंधित करने में सक्षम हो। इस बुनियादी गांधीवादी दृष्टिकोण को 2 अक्टूबर 1959 को देश भर में संस्थागत रूप दिया गया, जब राजस्थान का नागौर जिला पंचायती राज प्रणाली लागू करने वाला देश का पहला स्थान बना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p15_6_7",
     "subject": "Polity",
-    "topic": "Directive Principles of State Policy",
+    "topic": "Directive Principles (DPSP) & Fundamental Duties",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -7321,12 +7928,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Panchayati Raj was first inaugurated on October 2, 1959 (Mahatma Gandhi's birth anniversary) in Nagaur district, Rajasthan, by Prime Minister Jawaharlal Nehru, following the Balwant Rai Mehta Committee recommendations of 1957!",
       "hi": "बलवंत राय मेहता समिति (1957) की सिफारिशों पर, प्रधानमंत्री जवाहरलाल नेहरू द्वारा 2 अक्टूबर 1959 (गांधी जयंती) को राजस्थान के नागौर जिले में पहली बार त्रिस्तरीय पंचायती राज का उद्घाटन किया गया था!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p17_1_1",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -7374,12 +7982,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Cabinet Secretary of India is the senior-most civil servant in the Table of Precedence (Rank 11), holding administrative command over the Cabinet Secretariat and serving as ex-officio Chairman of the Civil Services Board!",
       "hi": "भारत का कैबिनेट सचिव वरीयता अनुक्रम (Table of Precedence - रैंक 11) में सर्वोच्च सिविल सेवक होता है, जो कैबिनेट सचिवालय का प्रशासनिक प्रमुख और सिविल सेवा बोर्ड का पदेन अध्यक्ष होता है!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p17_2_2",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -7429,12 +8038,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. B.R. Ambedkar explicitly clarified in the Constituent Assembly that the Indian President holds a position analogous to the British Crown: he represents the nation but does not rule it!",
       "hi": "डॉ. बी.आर. अंबेडकर ने संविधान सभा में स्पष्ट किया था कि भारत के राष्ट्रपति की स्थिति ब्रिटिश सम्राट के समान है: वे राष्ट्र का प्रतिनिधित्व करते हैं, किंतु उस पर शासन नहीं करते!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p17_3_3",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -7482,12 +8092,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The wording of Article 53 of the Indian Constitution is heavily influenced by Article II, Section 1 of the United States Constitution, which vests the executive power of the US in the President, though India's parliamentary framework adapts this vesting to a ceremonial head guided strictly by cabinet advice.",
       "hi": "भारतीय संविधान के अनुच्छेद 53 की शब्दावली संयुक्त राज्य अमेरिका के संविधान के अनुच्छेद II, खंड 1 से अत्यधिक प्रभावित है, जो अमेरिका की कार्यकारी शक्ति राष्ट्रपति में निहित करती है, हालांकि भारत का संसदीय ढांचा इस निहित शक्ति को मंत्रिमंडल की सलाह से संचालित एक औपचारिक प्रमुख के रूप में ढालता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p17_4_4",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -7537,12 +8148,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Indian Constitution borrowed the Parliamentary structure from Britain, where the Monarch is part of Parliament. However, while the British King/Queen acts on hereditary basis, the Indian President is an elected Republic head under Article 54.",
       "hi": "भारतीय संविधान ने संसदीय व्यवस्था ब्रिटेन से ली है, जहाँ क्राउन (ब्रिटिश सम्राट) संसद का हिस्सा होता है। हालाँकि, ब्रिटिश सम्राट का पद वंशानुगत है, जबकि भारत के राष्ट्रपति अनुच्छेद 54 के तहत निर्वाचित गणतांत्रिक प्रमुख होते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p17_5_5",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7592,12 +8204,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Indian Armed Forces maintain a President's Bodyguard (PBG), the oldest surviving unit of the Indian Army founded in 1773, which serves as the personal ceremonial guard to the Supreme Commander.",
       "hi": "भारतीय सशस्त्र बलों के पास 'प्रेसिडेंट्स बॉडीगार्ड' (PBG) नामक दस्ता है, जो 1773 में गठित भारतीय सेना की सबसे पुरानी जीवित रेजिमेंट है और सुप्रीम कमांडर (राष्ट्रपति) के व्यक्तिगत अंगरक्षक के रूप में कार्य करती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p17_6_6",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Pre",
@@ -7647,12 +8260,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In the landmark <i>Samsher Singh v. State of Punjab (1974)</i> case, a 7-judge Supreme Court bench affirmed that whenever the Constitution requires the satisfaction of the President, it means the satisfaction of the Council of Ministers, not his personal satisfaction.",
       "hi": "ऐतिहासिक <i>शमशेर सिंह बनाम पंजाब राज्य (1974)</i> मामले में 7 जजों की सुप्रीम कोर्ट पीठ ने यह फैसला दिया था कि जहां भी संविधान में 'राष्ट्रपति के संतोष' की आवश्यकता है, उसका अर्थ राष्ट्रपति का व्यक्तिगत संतोष नहीं बल्कि 'मंत्रिपरिषद का संतोष' होता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p17_7_7",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -7702,12 +8316,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. Rajendra Prasad was elected as President three times: first by the Constituent Assembly in 1950, and then through formal electoral colleges in 1952 and 1957. Since his retirement in 1962, no other Indian President has sought or held a second term.",
       "hi": "डॉ. राजेंद्र प्रसाद तीन बार राष्ट्रपति पद के लिए चुने गए थे: पहली बार 1950 में संविधान सभा द्वारा, और फिर 1952 तथा 1957 में औपचारिक निर्वाचक मंडल द्वारा। 1962 में उनके सेवानिवृत्त होने के बाद से किसी भी भारतीय राष्ट्रपति ने दूसरा कार्यकाल नहीं लिया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p18_1_8",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Preliminary",
@@ -7757,12 +8372,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Neelam Sanjiva Reddy is the only person in Indian history to be elected President of India unopposed (in 1977), after all other 36 nomination papers were either rejected during scrutiny or withdrawn!",
       "hi": "नीलम संजीव रेड्डी भारतीय इतिहास में निर्विरोध राष्ट्रपति चुने जाने वाले एकमात्र व्यक्ति हैं (1977 में), क्योंकि अन्य सभी 36 उम्मीदवारों के नामांकन पत्र जांच के दौरान खारिज कर दिए गए या वापस ले लिए गए थे!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p18_3_10",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Preliminary",
@@ -7812,12 +8428,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "V. V. Giri is the only President of India elected as an independent candidate (in 1969) and the only one to win through the counting of second-preference votes after no candidate secured the required quota in the first round!",
       "hi": "वी. वी. गिरि भारतीय इतिहास में स्वतंत्र उम्मीदवार के रूप में जीते (1969 में) और प्रथम वरीयता में कोटा न मिलने के बाद द्वितीय वरीयता के मतों की गिनती से निर्वाचित हुए!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p18_4_11",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "38th BPSC",
       "stage": "Preliminary",
@@ -7865,12 +8482,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In 1974, when the Gujarat Legislative Assembly was dissolved, the Supreme Court delivered a historic advisory opinion ruling that the Presidential election must be held on time despite vacancies, as Article 62 strictly mandates completing the election before the outgoing President's term expires.",
       "hi": "1974 में जब गुजरात विधानसभा भंग थी, तब सर्वोच्च न्यायालय ने ऐतिहासिक सलाहकारी निर्णय दिया कि विधानसभा भंग होने के बावजूद राष्ट्रपति चुनाव समय पर होना चाहिए, क्योंकि अनुच्छेद 62 वर्तमान राष्ट्रपति का कार्यकाल समाप्त होने से पहले चुनाव कराने का स्पष्ट निर्देश देता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p18_5_12",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Preliminary",
@@ -7918,12 +8536,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. B.R. Ambedkar explicitly clarified in the Constituent Assembly that states were included in electing the President to make him the true representative of the Union, but state assemblies were excluded from impeachment to prevent multi-state delays in a quasi-judicial trial.",
       "hi": "डॉ. बी.आर. अंबेडकर ने संविधान सभा में स्पष्ट किया था कि राष्ट्रपति को संपूर्ण संघ का प्रतिनिधि बनाने के लिए चुनाव में राज्यों को शामिल किया गया था, लेकिन महाभियोग प्रक्रिया को शीघ्र और केंद्रित रखने के लिए राज्य विधानसभाओं को इससे बाहर रखा गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p18_6_13",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "Preliminary",
@@ -7971,12 +8590,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Under Article 56(1)(c), notwithstanding the expiration of his term of five years, the President continues to hold office until his successor enters upon his office, ensuring there is never a single second of constitutional vacuum in the executive headship of India.",
       "hi": "अनुच्छेद 56(1)(c) के तहत, 5 वर्ष का कार्यकाल पूरा होने के बावजूद राष्ट्रपति तब तक अपने पद पर बने रहते हैं जब तक कि उनका उत्तराधिकारी पद ग्रहण न कर ले। यह सुनिश्चित करता है कि भारत के कार्यकारी प्रमुख के पद पर एक सेकंड का भी संवैधानिक शून्य (vacuum) न रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p19_1_14",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8024,12 +8644,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When Justice M. Hidayatullah took oath as Acting President in 1969, he resigned as Chief Justice of India before taking oath, ensuring strict adherence to the doctrine of separation of powers between the judiciary and executive.",
       "hi": "1969 में जब न्यायमूर्ति एम. हिदायतुल्लाह ने कार्यवाहक राष्ट्रपति के रूप में शपथ ली थी, तब उन्होंने न्यायपालिका और कार्यपालिका के बीच शक्तियों के पृथक्करण के सिद्धांत का पालन करते हुए भारत के मुख्य न्यायाधीश पद से त्यागपत्र दे दिया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p19_2_15",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8077,12 +8698,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Justice M. Hidayatullah holds the unique distinction in Indian constitutional history of serving in all three top positions: Chief Justice of India, Acting President of India (1969), and Vice-President of India (1979–1984).",
       "hi": "न्यायमूर्ति एम. हिदायतुल्लाह के नाम भारतीय संवैधानिक इतिहास में तीनों शीर्ष पदों पर कार्य करने का अनूठा रिकॉर्ड दर्ज है: भारत के मुख्य न्यायाधीश, भारत के कार्यवाहक राष्ट्रपति (1969), और भारत के उपराष्ट्रपति (1979-1984)।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p19_3_16",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8130,12 +8752,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "No President of India has ever been impeached in the history of independent India. Additionally, while the President can resign by writing under his hand addressed to the Vice-President, the Vice-President must forthwith communicate this resignation to the Speaker of the Lok Sabha under Article 56(2).",
       "hi": "स्वतंत्र भारत के इतिहास में आज तक किसी भी राष्ट्रपति पर महाभियोग नहीं चलाया गया है। इसके अलावा, जब राष्ट्रपति उपराष्ट्रपति को अपना त्यागपत्र सौंपते हैं, तो अनुच्छेद 56(2) के अनुसार उपराष्ट्रपति इसकी सूचना तुरंत लोक सभा अध्यक्ष (Speaker) को देने के लिए बाध्य होते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p19_4_17",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8183,12 +8806,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Although state Governors appoint state Chief Ministers under Article 164, the Governor himself or herself is appointed directly by the President of India under Article 155 and holds office during the pleasure of the President (Article 156).",
       "hi": "हालांकि अनुच्छेद 164 के तहत राज्य के राज्यपाल मुख्यमंत्री की नियुक्ति करते हैं, लेकिन राज्यपाल की नियुक्ति स्वयं अनुच्छेद 155 के तहत भारत के राष्ट्रपति द्वारा की जाती है और वे राष्ट्रपति के प्रसादपर्यंत ही पद धारण करते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p19_5_18",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8236,12 +8860,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "No Supreme Court judge in Indian constitutional history has ever been successfully impeached and removed. Justice V. Ramaswami in 1993 was the first judge to face removal proceedings in Lok Sabha, but the motion failed due to lack of votes when the ruling party abstained.",
       "hi": "भारतीय संवैधानिक इतिहास में सर्वोच्च न्यायालय के किसी भी न्यायाधीश को कभी भी महाभियोग द्वारा हटाया नहीं गया है। 1993 में न्यायमूर्ति वी. रामास्वामी लोकसभा में पदच्युति की कार्यवाही का सामना करने वाले पहले न्यायाधीश थे, लेकिन सत्तारूढ़ दल के अनुपस्थित रहने से प्रस्ताव गिर गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p19_6_19",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8289,12 +8914,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before becoming the 12th President of India, Smt. Pratibha Patil served as the 24th Governor of Rajasthan (2004–2007), making her also the first woman Governor of Rajasthan.",
       "hi": "भारत की 12वीं राष्ट्रपति बनने से पहले, श्रीमती प्रतिभा पाटिल राजस्थान की 24वीं राज्यपाल (2004-2007) के रूप में कार्यरत थीं, जिससे वे राजस्थान की भी पहली महिला राज्यपाल बनीं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p19_7_20",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam Pre",
@@ -8344,12 +8970,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Upon stepping down from the presidency in May 1962, Dr. Rajendra Prasad refused luxury, returned to Bihar, and lived out his final months in a modest room at Sadaqat Ashram in Patna.",
       "hi": "मई 1962 में राष्ट्रपति पद छोड़ने के बाद, डॉ. राजेंद्र प्रसाद ने विलासिता को त्याग दिया, बिहार लौट आए और पटना के सदाकत आश्रम में एक साधारण कमरे में अपने अंतिम दिन बिताए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p20_1_21",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Prelims",
@@ -8397,12 +9024,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Mahatma Gandhi gave Dr. Rajendra Prasad the title of 'Desh Ratna' (Jewel of the Nation) for his selfless service during the 1934 Bihar earthquake relief operations and the Champaran Satyagraha.",
       "hi": "1934 के बिहार भूकंप राहत कार्यों और चंपारण सत्याग्रह के दौरान डॉ. राजेंद्र प्रसाद की निःस्वार्थ सेवा से प्रभावित होकर महात्मा गांधी ने उन्हें 'देशरत्न' की उपाधि दी थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p20_2_22",
     "subject": "Polity",
-    "topic": "President of India",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Prelims",
@@ -8450,12 +9078,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "President Giani Zail Singh famously used the 'Pocket Veto' in 1986 on the Indian Post Office (Amendment) Bill by taking no action on it, preventing it from ever becoming an Act.",
       "hi": "राष्ट्रपति ज्ञानी जैल सिंह ने 1986 में भारतीय डाकघर (संशोधन) विधेयक पर प्रसिद्ध 'पॉकेट वीटो' का प्रयोग किया था और उस पर कोई कार्रवाई नहीं की थी, जिससे वह विधेयक कभी अधिनियम नहीं बन सका।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p20_3_1",
     "subject": "Polity",
-    "topic": "Vice-President of India",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Prelims",
@@ -8503,12 +9132,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Although the Vice-President is not a member of Rajya Sabha, they sign all bills passed by Rajya Sabha before sending them to Lok Sabha or the President, and they possess full authority to punish members for unparliamentary conduct under Rajya Sabha rules.",
       "hi": "यद्यपि उपराष्ट्रपति राज्यसभा के सदस्य नहीं होते, फिर भी वे राज्यसभा द्वारा पारित सभी विधेयकों को प्रमाणित करते हैं और राज्यसभा के नियमों के तहत असंसदीय आचरण के लिए सदस्यों को दंडित करने का पूर्ण अधिकार रखते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p20_4_2",
     "subject": "Polity",
-    "topic": "Vice-President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Prelims",
@@ -8558,12 +9188,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. S. Radhakrishnan was the first Vice-President of India and served two consecutive terms (1952–1962) as the ex-officio Chairman of the Rajya Sabha before becoming the second President of India in 1962.",
       "hi": "डॉ. सर्वपल्ली राधाकृष्णन भारत के पहले उपराष्ट्रपति थे और उन्होंने 1952 से 1962 तक लगातार दो कार्यकालों के लिए राज्यसभा के पदेन सभापति के रूप में सेवा की, जिसके बाद 1962 में वे भारत के दूसरे राष्ट्रपति बने।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p20_5_3",
     "subject": "Polity",
-    "topic": "Vice-President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Prelims",
@@ -8611,12 +9242,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In 1952, when India's first Parliament convened, Dr. Sarvepalli Radhakrishnan became the first Chairman of the Rajya Sabha, while S. V. Krishnamoorthy Rao was elected its first Deputy Chairman. Notably, the first Woman to preside over Rajya Sabha proceedings as Deputy Chairman was <b>Violet Alva</b> (1962–1969), whereas India is yet to have a woman Vice-President (ex-officio Chairman).",
       "hi": "1952 में भारत की पहली संसद के गठन पर डॉ. सर्वपल्ली राधाकृष्णन राज्य सभा के प्रथम सभापति बने, जबकि एस. वी. कृष्णमूर्ति राव प्रथम उपसभापति निर्वाचित हुए। उल्लेखनीय है कि उपसभापति के रूप में राज्य सभा की अध्यक्षता करने वाली पहली महिला <b>वायलेट अल्वा</b> (1962–1969) थीं, जबकि भारत को अभी तक कोई महिला उपराष्ट्रपति (पदेन सभापति) नहीं मिली है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p20_6_4",
     "subject": "Polity",
-    "topic": "Vice-President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Prelims",
@@ -8664,12 +9296,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The office of the Vice-President of India acting as ex-officio Chairman of the Upper House was borrowed directly from the <b>Constitution of the United States</b>, where the US Vice-President serves as President of the US Senate. However, unlike the US Vice-President—who succeeds to the Presidency for the entire remainder of the term upon a vacancy—the Indian Vice-President acts as President for a maximum of <b>6 months</b> until a new President is elected under Article 62.",
       "hi": "भारत में उपराष्ट्रपति को उच्च सदन (राज्य सभा) का पदेन सभापति बनाने का प्रावधान सीधे <b>संयुक्त राज्य अमेरिका के संविधान</b> से लिया गया है, जहाँ अमेरिकी उपराष्ट्रपति सीनेट के अध्यक्ष होते हैं। किंतु एक बड़ा अंतर यह है कि राष्ट्रपति पद रिक्त होने पर अमेरिकी उपराष्ट्रपति शेष पूरे कार्यकाल के लिए राष्ट्रपति बन जाते हैं, जबकि भारत में उपराष्ट्रपति अनुच्छेद 62 के तहत नए चुनाव होने तक अधिकतम <b>6 माह</b> के लिए ही कार्यवाहक राष्ट्रपति रहते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p20_8_6",
     "subject": "Polity",
-    "topic": "Vice-President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam Prelims",
@@ -8719,12 +9352,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In the 2022 Vice-Presidential election, even though the full electoral college strength was 788, only 780 MPs were actually eligible to vote because 8 Rajya Sabha seats were vacant at that moment. Jagdeep Dhankhar won 528 votes (74.37% of valid votes polled) against Margaret Alva's 182 votes, marking the highest victory margin since 1992.",
       "hi": "2022 के 16वें उपराष्ट्रपति चुनाव में निर्वाचक मंडल की कुल निर्धारित संख्या 788 होने के बावजूद वास्तव में 780 सांसद ही मतदान के पात्र थे, क्योंकि उस समय राज्य सभा की 8 सीटें रिक्त थीं। जगदीप धनखड़ ने मार्गरेट अल्वा के 182 मतों के मुकाबले 528 मत (वैध मतों का 74.37%) प्राप्त कर 1992 के बाद सबसे बड़े अंतर से जीत दर्ज की।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p20_9_7",
     "subject": "Polity",
-    "topic": "Vice-President of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Prelims",
@@ -8772,12 +9406,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before entering politics, Mohammad Hamid Ansari served as a career Indian Foreign Service (IFS) diplomat, India's Permanent Representative to the UN, Vice-Chancellor of Aligarh Muslim University, and Chairperson of the National Commission for Minorities. Just like Dr. Radhakrishnan—who was a philosopher-diplomat—Ansari completed two full five-year terms, though unlike Radhakrishnan, he never went on to become President.",
       "hi": "राजनीति में आने से पहले मोहम्मद हामिद अंसारी भारतीय विदेश सेवा (IFS) के राजनयिक, संयुक्त राष्ट्र में भारत के स्थायी प्रतिनिधि, अलीगढ़ मुस्लिम विश्वविद्यालय के कुलपति और राष्ट्रीय अल्पसंख्यक आयोग के अध्यक्ष रहे। दार्शनिक-राजनयिक डॉ. राधाकृष्णन की तरह उन्होंने भी उपराष्ट्रपति के दो पूर्ण कार्यकाल पूरे किए, यद्यपि राधाकृष्णन के विपरीत वे आगे चलकर राष्ट्रपति नहीं बने।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p21_1_1",
     "subject": "Polity",
-    "topic": "Parliament of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -8825,12 +9460,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Though the Constitution of India outlines the detailed powers of the President, Cabinet, and Parliament, the term 'Cabinet' itself was not part of the original text enacted in 1950 and was inserted into Article 352 only later by the 44th Constitutional Amendment Act of 1978.",
       "hi": "यद्यपि भारत के संविधान में राष्ट्रपति, मंत्रिमंडल और संसद की विस्तृत शक्तियों का उल्लेख है, तथापि 'कैबिनेट' (मंत्रिमंडल) शब्द 1950 में लागू मूल पाठ का हिस्सा नहीं था और इसे बाद में 1978 के 44वें संविधान संशोधन अधिनियम द्वारा अनुच्छेद 352 में जोड़ा गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p21_2_2",
     "subject": "Polity",
-    "topic": "Parliament of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -8878,12 +9514,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In 1996, H.D. Deve Gowda became the Prime Minister of India without being a member of either House of Parliament at the time of his oath-taking, and later entered Parliament by getting elected to the Rajya Sabha from Karnataka.",
       "hi": "वर्ष 1996 में एच.डी. देवेगौड़ा शपथ ग्रहण के समय संसद के किसी भी सदन के सदस्य न होने के बावजूद भारत के प्रधानमंत्री बने थे, और बाद में कर्नाटक से राज्य सभा के लिए निर्वाचित होकर संसद पहुँचे थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p21_3_3",
     "subject": "Polity",
-    "topic": "Parliament of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -8933,12 +9570,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In the history of independent India, multiple Prime Ministers—including Indira Gandhi (1966), H.D. Deve Gowda (1996), and Dr. Manmohan Singh (2004 and 2009)—served while being members of the Rajya Sabha rather than the Lok Sabha, yet their constitutional executive accountability remained anchored exclusively to the Lok Sabha under Article 75(3).",
       "hi": "स्वतंत्र भारत के इतिहास में कई प्रधानमंत्रियों—जिनमें इंदिरा गांधी (1966), एच.डी. देवेगौड़ा (1996), और डॉ. मनमोहन सिंह (2004 और 2009) शामिल हैं—ने लोकसभा की जगह राज्यसभा के सदस्य रहते हुए कार्य किया, फिर भी उनकी संवैधानिक कार्यकारी जवाबदेही अनुच्छेद 75(3) के तहत केवल लोकसभा के प्रति ही रही।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p21_4_4",
     "subject": "Polity",
-    "topic": "Parliament of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -8986,12 +9624,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The doctrine of collective responsibility ensures that even if a policy decision is formulated by a single ministry or minister, the entire cabinet—including those who privately disagreed—must defend it publicly in Parliament or resign, embodying the English political adage that 'ministers hang together or they hang separately.'",
       "hi": "सामूहिक उत्तरदायित्व का सिद्धांत यह सुनिश्चित करता है कि भले ही कोई नीतिगत निर्णय किसी एक विभाग द्वारा लिया गया हो, पूरी मंत्रिपरिषद (यहाँ तक कि वे मंत्री भी जो आंतरिक बैठक में असहमत थे) संसद में उसका संयुक्त रूप से बचाव करेगी, जो ब्रिटिश राजनीतिक कहावत 'या तो सभी मंत्री साथ तैरेंगे या साथ डूबेंगे' का जीवंत उदाहरण है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p21_5_5",
     "subject": "Polity",
-    "topic": "Parliament of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -9039,12 +9678,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Government of India (Allocation of Business) Rules were framed way back in 1961 under the authority of Article 77(3) of the Constitution, and any major structural split or creation of a new ministry—such as the creation of the Ministry of Jal Shakti or Ministry of Cooperation—requires a formal amendment to these rules signed by the President.",
       "hi": "भारत सरकार (कार्यांटन) नियम संविधान के अनुच्छेद 77(3) के अधिकार के तहत 1961 में बनाए गए थे, और किसी भी नए मंत्रालय के निर्माण या बड़े संरचनात्मक विभाजन — जैसे जल शक्ति मंत्रालय या सहकारिता मंत्रालय का गठन — के लिए राष्ट्रपति द्वारा हस्ताक्षरित इन नियमों में औपचारिक संशोधन की आवश्यकता होती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p21_6_6",
     "subject": "Polity",
-    "topic": "Parliament of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -9092,12 +9732,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of collective cabinet responsibility was not explicitly detailed in early British constitutional statutes but evolved as a convention in 18th-century Britain under King George I and Robert Walpole, later being formally codified into written democratic constitutions like India's Article 75(3).",
       "hi": "सामूहिक कैबिनेट उत्तरदायित्व की अवधारणा प्रारंभिक ब्रिटिश संवैधानिक कानूनों में स्पष्ट रूप से विस्तृत नहीं थी, बल्कि 18वीं शताब्दी में ब्रिटेन में राजा जॉर्ज प्रथम और रॉबर्ट वालपोल के अधीन एक परंपरा के रूप में विकसित हुई, जिसे बाद में भारत के अनुच्छेद 75(3) जैसे लिखित लोकतांत्रिक संविधानों में औपचारिक रूप से संहिताबद्ध किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p21_7_7",
     "subject": "Polity",
-    "topic": "Parliament of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -9145,12 +9786,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Indian parliamentary framework was heavily debated in the Constituent Assembly, where makers specifically chose the British parliamentary model over the American presidential model because it ensured greater daily accountability of the government to elected representatives, preventing executive despotism.",
       "hi": "संविधान सभा में भारतीय संसदीय ढांचे पर भारी बहस हुई थी, जहाँ निर्माताओं ने अमेरिकी राष्ट्रपति मॉडल के बजाय ब्रिटिश संसदीय मॉडल को इसलिए चुना क्योंकि यह चुने हुए प्रतिनिधियों के प्रति सरकार की दैनिक जवाबदेही सुनिश्चित करता है और कार्यपालिका की तानाशाही को रोकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p22_1_8",
     "subject": "Polity",
-    "topic": "Constitutional Amendments (93rd Amendment)",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9200,12 +9842,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before the 91st Amendment, coalition instability in India spawned bloated <i>jumbo cabinets</i>—with Uttar Pradesh infamously swelling past 90 ministers in the late 1990s. To curb this drain on public funds, the <b>National Commission to Review the Working of the Constitution (Venkatachaliah Commission, 2002)</b> had recommended capping ministerial size at just <b>10%</b>, though Parliament ultimately enacted <b>15%</b>.",
       "hi": "91वें संशोधन से पहले अस्थिर गठबंधन सरकारों के कारण भारत में विशालकाय <i>जंबो मंत्रिमंडल</i> बनाए जाते थे—1990 के दशक के अंत में उत्तर प्रदेश में मंत्रियों की संख्या 90 से भी पार चली गई थी। सरकारी खजाने पर इस बोझ को रोकने हेतु <b>वेंकटचलैया आयोग (NCRWC, 2002)</b> ने मंत्रिपरिषद को केवल <b>10%</b> तक सीमित करने की सिफारिश की थी, किंतु संसद ने अंततः <b>15%</b> की सीमा लागू की।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p22_2_9",
     "subject": "Polity",
-    "topic": "Parliamentary & Financial Functionaries",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -9255,12 +9898,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The post of Cabinet Secretary was created in 1950 immediately after India became a Republic, replacing the older colonial 'Secretary to the Executive Council'. It is the ultimate career pinnacle for an Indian Administrative Service (IAS) officer in the Union Government.",
       "hi": "कैबिनेट सचिव का पद 1950 में भारत के गणतंत्र बनने के तुरंत बाद बनाया गया था, जिसने पुराने औपनिवेशिक 'कार्यकारी परिषद के सचिव' (Secretary to the Executive Council) का स्थान लिया। यह केंद्र सरकार में भारतीय प्रशासनिक सेवा (IAS) के अधिकारी के लिए करियर का सर्वोच्च शिखर है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p22_3_1",
     "subject": "Polity",
-    "topic": "Attorney General of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -9310,12 +9954,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The first Attorney General of India was M. C. Setalvad, who served for over 13 years (from 1950 to 1963), making his tenure the longest in the history of independent India's highest law office.",
       "hi": "भारत के पहले महान्यायवादी एम. सी. सेतलवाड़ थे, जिन्होंने 13 वर्षों से अधिक समय (1950 से 1963 तक) तक सेवा की, जो स्वतंत्र भारत के इस सर्वोच्च विधि कार्यालय के इतिहास में सबसे लंबा कार्यकाल है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p22_4_2",
     "subject": "Polity",
-    "topic": "Attorney General of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -9365,12 +10010,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The first Attorney General of India was M. C. Setalvad, who served for an impressive 13 years (1950–1963)—the longest tenure in Indian history. Uniquely, the Indian Constitution does not set any minimum or maximum age limit for holding this esteemed office.",
       "hi": "भारत के पहले महान्यायवादी एम. सी. सेतलवाड़ थे, जिन्होंने 13 वर्षों (1950–1963) तक सबसे लंबी अवधि तक सेवा दी। खास बात यह है कि भारतीय संविधान इस प्रतिष्ठित पद के लिए कोई न्यूनतम या अधिकतम आयु सीमा निर्धारित नहीं करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p22_5_3",
     "subject": "Polity",
-    "topic": "Attorney General of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -9420,12 +10066,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Attorney General of India does not receive a fixed salary specified in the Constitution; instead, their remuneration is determined entirely by the President, making them unique among top constitutional posts like the CAG or Chief Election Commissioner whose salaries are charged upon the Consolidated Fund of India by law.",
       "hi": "भारत के महान्यायवादी को संविधान में निर्धारित कोई निश्चित वेतन नहीं मिलता है; बल्कि उनका पारिश्रमिक पूरी तरह से राष्ट्रपति द्वारा तय किया जाता है, जो उन्हें सीएजी (CAG) या मुख्य चुनाव आयुक्त जैसे शीर्ष संवैधानिक पदों से अलग बनाता है जिनका वेतन भारत की संचित निधि पर भारित होता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p22_6_4",
     "subject": "Polity",
-    "topic": "Attorney General of India",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9475,12 +10122,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The office of the Attorney General of India is inspired by the British system, where the Attorney General for England and Wales historically acted as the chief legal adviser of the Crown. In India, Article 76 grants the AG the unique distinction of having audience in all courts within the territory of India.",
       "hi": "भारत के महान्यायवादी (Attorney General) का पद ब्रिटिश प्रणाली से प्रेरित है, जहाँ इंग्लैंड और वेल्स के अटॉर्नी जनरल ऐतिहासिक रूप से ब्रिटिश ताज के मुख्य कानूनी सलाहकार हुआ करते थे। भारत में, अनुच्छेद 76 अटॉर्नी जनरल को भारत के राज्यक्षेत्र के भीतर सभी न्यायालयों में सुनवाई का विशिष्ट अधिकार प्रदान करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p23_1_1",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9530,12 +10178,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Independent India's first Attorney General, <b>M.C. Setalvad (1950–1963)</b>, holds the record as the longest-serving AG (13 years) and also chaired the first Law Commission of India. Remarkably, under Article 76(4), the Constitution mentions no fixed tenure or removal procedure for the Attorney General—meaning he serves strictly at the pleasure of the President and customarily resigns when the Council of Ministers changes.",
       "hi": "स्वतंत्र भारत के प्रथम महान्यायवादी <b>एम.सी. सीतलवाड़ (1950–1963)</b> सबसे लंबे समय (13 वर्ष) तक इस पद पर रहने का रिकॉर्ड रखते हैं और प्रथम विधि आयोग के अध्यक्ष भी थे। उल्लेखनीय है कि अनुच्छेद 76(4) में महान्यायवादी के लिए कोई निश्चित कार्यकाल या हटाने की प्रक्रिया निर्धारित नहीं है—वे राष्ट्रपति के प्रसादपर्यन्त कार्य करते हैं और परंपरागत रूप से मंत्रिपरिषद बदलने पर त्यागपत्र दे देते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p23_2_1",
     "subject": "Polity",
-    "topic": "Parliamentary & Financial Functionaries",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9585,12 +10234,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Table of Precedence is not a law passed by Parliament but is maintained by the President's Secretariat under the Ministry of Home Affairs. It was first issued in 1950 and has been updated periodically to reflect the changing constitutional landscape of India.",
       "hi": "वरीयता-क्रम (Table of Precedence) संसद द्वारा पारित कोई कानून नहीं है, बल्कि इसे गृह मंत्रालय के तहत राष्ट्रपति सचिवालय द्वारा बनाए रखा जाता है। इसे पहली बार 1950 में जारी किया गया था और भारत के बदलते संवैधानिक परिदृश्य को दर्शाने के लिए इसे समय-समय पर अपडेट किया जाता रहा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p23_3_2",
     "subject": "Polity",
-    "topic": "Parliamentary & Financial Functionaries",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9640,12 +10290,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Table of Precedence was first formulated in 1950 and has been amended several times to include new constitutional posts. It is strictly for ceremonial purposes and does not confer any executive or legislative power on the individuals based on their rank.",
       "hi": "वरीयता अनुक्रम (Table of Precedence) पहली बार 1950 में तैयार किया गया था और नए संवैधानिक पदों को शामिल करने के लिए इसमें कई बार संशोधन किया गया है। यह पूरी तरह से औपचारिक उद्देश्यों के लिए है और यह रैंक के आधार पर व्यक्तियों को कोई कार्यकारी या विधायी शक्ति प्रदान नहीं करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p23_4_1",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9693,12 +10344,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 61st Constitutional Amendment Act of 1988 is a landmark in Indian democracy, as it lowered the voting age from 21 to 18 years, empowering the youth to participate in the electoral process. This change was implemented in 1989, reflecting the government's trust in the political awareness of the younger generation.",
       "hi": "1988 का 61वां संविधान संशोधन अधिनियम भारतीय लोकतंत्र में एक मील का पत्थर है, क्योंकि इसने मतदान की आयु 21 से घटाकर 18 वर्ष कर दी, जिससे युवाओं को चुनावी प्रक्रिया में भाग लेने का अधिकार मिला। यह बदलाव 1989 में लागू किया गया था, जो युवा पीढ़ी की राजनीतिक जागरूकता में सरकार के भरोसे को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p23_5_2",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9748,12 +10400,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The minimum age for voting was reduced from 21 to 18 years by the 61st Constitutional Amendment Act, 1988, which came into effect in 1989. This change was aimed at empowering the youth of India to participate in the democratic process, reflecting the changing demographics of the nation.",
       "hi": "मतदान की न्यूनतम आयु 61वें संविधान संशोधन अधिनियम, 1988 द्वारा 21 से घटाकर 18 वर्ष की गई थी, जो 1989 में प्रभावी हुआ। इस बदलाव का उद्देश्य भारत के युवाओं को लोकतांत्रिक प्रक्रिया में भाग लेने के लिए सशक्त बनाना था, जो देश की बदलती जनसांख्यिकी को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p23_6_3",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9801,12 +10454,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The age limit for the President (35 years) is the same as that for the Vice-President and the Governor of a state. This ensures that individuals holding the highest executive offices in the country possess significant life and administrative experience.",
       "hi": "राष्ट्रपति (35 वर्ष) के लिए आयु सीमा वही है जो उपराष्ट्रपति और राज्य के राज्यपाल के लिए है। यह सुनिश्चित करता है कि देश के सर्वोच्च कार्यकारी पदों पर आसीन व्यक्तियों के पास पर्याप्त जीवन और प्रशासनिक अनुभव हो।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p23_7_4",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9856,12 +10510,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The age limit for voting was reduced from 21 to 18 years by the 61st Constitutional Amendment Act of 1988, which came into effect in 1989. This change was aimed at empowering the youth to participate in the democratic process of the world's largest democracy.",
       "hi": "मतदान की आयु सीमा को 1988 के 61वें संवैधानिक संशोधन अधिनियम द्वारा 21 से घटाकर 18 वर्ष कर दिया गया था, जो 1989 में प्रभावी हुआ। इस बदलाव का उद्देश्य युवाओं को दुनिया के सबसे बड़े लोकतंत्र की लोकतांत्रिक प्रक्रिया में भाग लेने के लिए सशक्त बनाना था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p24_1_5",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9909,12 +10564,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The seat freeze policy was enacted to ensure states like Kerala and Tamil Nadu, which successfully controlled population growth, were not penalized with reduced political representation compared to states with higher population growth.",
       "hi": "सीट स्थगन नीति इसलिए लागू की गई थी ताकि केरल और तमिलनाडु जैसे राज्य, जिन्होंने जनसंख्या नियंत्रण को सफलतापूर्वक लागू किया, उन्हें उच्च जनसंख्या वृद्धि वाले राज्यों की तुलना में संसद में कम प्रतिनिधित्व का नुकसान न उठाना पड़े।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p24_2_6",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9964,12 +10620,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Delimitation Commission is often called a 'Boundary Commission'. Interestingly, the first delimitation exercise in India was carried out in 1952 under the Delimitation Commission Act of 1952, following the first general elections.",
       "hi": "परिसीमन आयोग को अक्सर 'सीमा आयोग' कहा जाता है। दिलचस्प बात यह है कि भारत में पहला परिसीमन अभ्यास 1952 में पहले आम चुनावों के बाद परिसीमन आयोग अधिनियम, 1952 के तहत किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p24_3_7",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10017,12 +10674,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 1971 Census was chosen as the base because it was the last census before the national push for family planning became aggressive in the mid-1970s. By freezing seats to 1971, the government ensured that states like Kerala or Tamil Nadu, which successfully reduced birth rates, were not penalized with fewer MPs compared to states with higher population growth.",
       "hi": "1971 की जनगणना को आधार के रूप में इसलिए चुना गया क्योंकि यह 1970 के दशक के मध्य में परिवार नियोजन के लिए राष्ट्रीय स्तर पर आक्रामक अभियान शुरू होने से पहले की अंतिम जनगणना थी। 1971 पर सीटों को स्थिर करके, सरकार ने यह सुनिश्चित किया कि केरल या तमिलनाडु जैसे राज्य, जिन्होंने जन्म दर को सफलतापूर्वक कम किया, उन्हें उच्च जनसंख्या वृद्धि वाले राज्यों की तुलना में कम सांसद मिलने का दंड न मिले।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p24_4_8",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10070,12 +10728,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Anglo-Indian community is defined under Article 366(2) of the Constitution as a person whose father or any of whose other male progenitors in the male line is or was of European descent. This unique constitutional definition was essential for identifying the beneficiaries of the now-discontinued reservation policy.",
       "hi": "आंग्ल-भारतीय समुदाय को संविधान के अनुच्छेद 366(2) के तहत ऐसे व्यक्ति के रूप में परिभाषित किया गया है जिसके पिता या पुरुष वंश में कोई अन्य पुरुष पूर्वज यूरोपीय मूल के हैं या थे। यह अनूठी संवैधानिक परिभाषा अब समाप्त हो चुकी आरक्षण नीति के लाभार्थियों की पहचान करने के लिए आवश्यक थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p24_5_9",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10123,12 +10782,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Anglo-Indian community is defined under Article 366(2) of the Constitution as a person whose father or any of whose male progenitors in the male line is or was of European descent. This unique definition was crucial for their special representation before the 104th Amendment.",
       "hi": "आंग्ल-भारतीय समुदाय को संविधान के अनुच्छेद 366(2) के तहत एक ऐसे व्यक्ति के रूप में परिभाषित किया गया है जिसके पिता या पुरुष वंशक्रम में कोई भी पुरुष पूर्वज यूरोपीय मूल का हो या था। यह अनूठी परिभाषा 104वें संशोधन से पहले उनके विशेष प्रतिनिधित्व के लिए महत्वपूर्ण थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p24_6_10",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10176,12 +10836,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Anglo-Indian community is uniquely defined in Article 366(2) of the Constitution as a person whose father or any of whose male progenitors in the male line is or was of European descent. They are the only community in India that historically had specific seats guaranteed in Parliament and state legislatures by constitutional text.",
       "hi": "संविधान के अनुच्छेद 366(2) में एंग्लो-इंडियन समुदाय को विशिष्ट रूप से ऐसे व्यक्ति के रूप में परिभाषित किया गया है जिसके पिता या पुरुष वंशजों में से कोई भी यूरोपीय वंश का है या था। वे भारत में एकमात्र ऐसे समुदाय थे जिनके लिए ऐतिहासिक रूप से संविधान पाठ द्वारा संसद और राज्य विधानसभाओं में विशिष्ट सीटें गारंटीकृत थीं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p24_7_11",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10229,12 +10890,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In 1970, Prime Minister Indira Gandhi famously advised President V.V. Giri to dissolve the Lok Sabha prematurely a full year ahead of schedule to secure a fresh mandate—a landmark political move that was constitutionally upheld and later detailed in historic Indian constitutional jurisprudence.",
       "hi": "वर्ष 1970 में, प्रधानमंत्री इंदिरा गांधी ने तत्कालीन राष्ट्रपति वी.वी. गिरी को अपने कार्यकाल के निर्धारित समय से एक वर्ष पूर्व ही नया जनमत प्राप्त करने के लिए लोक सभा भंग करने की सलाह दी थी—यह एक ऐतिहासिक राजनीतिक कदम था जिसे संवैधानिक रूप से वैध माना गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p24_8_12",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10282,12 +10944,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The longest tenure of a Lok Sabha in Indian history was the 5th Lok Sabha (1971–1977), whose term was extended beyond 5 years up to nearly 6 years during the Emergency via the 42nd Constitutional Amendment Act, making it the only Lok Sabha to function for more than five years.",
       "hi": "भारतीय इतिहास में लोकसभा का सबसे लंबा कार्यकाल 5वीं लोकसभा (1971-1977) का था, जिसका कार्यकाल आपातकाल के दौरान 42वें संविधान संशोधन अधिनियम के माध्यम से 5 वर्ष से बढ़ाकर लगभग 6 वर्ष कर दिया गया था, जिससे यह पांच वर्ष से अधिक समय तक कार्य करने वाली एकमात्र लोकसभा बन गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p25_1_13",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -10337,12 +11000,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Although the Constitution of India does not explicitly mention the names 'Budget Session', 'Monsoon Session', or 'Winter Session', these terms have been borrowed directly from British parliamentary traditions and have become permanent fixtures of the Indian legislative calendar.",
       "hi": "यद्यपि भारत का संविधान स्पष्ट रूप से 'बजट सत्र', 'मानसून सत्र' या 'शीतकालीन सत्र' नामों का उल्लेख नहीं करता है, फिर भी ये शब्द ब्रिटिश संसदीय परंपराओं से सीधे लिए गए हैं और भारतीय विधायी कैलेंडर का स्थायी हिस्सा बन चुके हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p25_2_14",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10390,12 +11054,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Framers of the Indian Constitution borrowed the provision of the maximum six-month gap between parliamentary sessions directly from the Government of India Act 1935, ensuring that the executive remains continuously accountable to the legislature.",
       "hi": "भारतीय संविधान निर्माताओं ने संसद के सत्रों के बीच अधिकतम छह महीने के अंतराल के इस प्रावधान को सीधे तौर पर भारत सरकार अधिनियम 1935 से लिया था, ताकि यह सुनिश्चित किया जा सके कि कार्यपालिका लगातार विधायिका के प्रति जवाबदेह बनी रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p25_3_15",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10443,12 +11108,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Indian Parliament does not have a fixed calendar set by law; instead, the dates for summoning Parliament are decided by the Cabinet Committee on Parliamentary Affairs, a powerful extra-constitutional body, and formally issued by the President under Article 85.",
       "hi": "भारतीय संसद का कोई कानून द्वारा निर्धारित निश्चित कैलेंडर नहीं है; इसके बजाय, संसद को बुलाने की तिथियाँ संसदीय मामलों की कैबिनेट समिति (एक शक्तिशाली अतिरिक्त-संवैधानिक निकाय) द्वारा तय की जाती हैं और अनुच्छेद 85 के तहत औपचारिक रूप से राष्ट्रपति द्वारा जारी की जाती हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p25_4_16",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10496,12 +11162,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The maximum seating capacity of the newly constructed Lok Sabha chamber in the modern Parliament building is 888 seats, designed keeping in mind the potential future delimitation and increase in total parliamentary constituencies after the 2026 freeze is lifted.",
       "hi": "आधुनिक संसद भवन में नव-निर्मित लोक सभा कक्ष की अधिकतम बैठने की क्षमता 888 सीटों की है, जिसे 2026 के बाद फ्रीज हटने पर भविष्य के परिसीमन और कुल संसदीय निर्वाचन क्षेत्रों में वृद्धि की संभावना को ध्यान में रखकर डिजाइन किया गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p25_5_17",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10549,12 +11216,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The delimitation of parliamentary constituencies in India is carried out by a high-powered Delimitation Commission under Article 82, whose orders have the force of law and cannot be questioned in any court whatsoever—making political boundary changes legally absolute.",
       "hi": "भारत में संसदीय निर्वाचन क्षेत्रों का परिसीमन अनुच्छेद 82 के तहत एक उच्चाधिकार प्राप्त परिसीमन आयोग द्वारा किया जाता है, जिसके आदेशों को कानून का बल प्राप्त होता है और किसी भी अदालत में सवाल नहीं उठाया जा सकता—जो राजनीतिक सीमा परिवर्तनों को कानूनी रूप से पूर्ण बनाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p25_6_18",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10602,12 +11270,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The provision of security deposits in Indian elections was originally introduced to deter frivolous and non-serious candidates from clogging the electoral machinery, leading to massive ballot papers. In the 1996 Narnaul Lok Sabha constituency in Haryana, a record 610 candidates contested, forcing the Election Commission to redesign voting procedures and eventually hike deposit amounts.",
       "hi": "भारतीय चुनावों में जमानत राशि का प्रावधान मूल रूप से गैर-गंभीर और सनकी उम्मीदवारों को चुनाव मैदान में उतरने से रोकने के लिए लाया गया था ताकि मतदान पत्र अत्यधिक लंबे न हों। वर्ष 1996 के हरियाणा के नारनौल लोकसभा निर्वाचन क्षेत्र में रिकॉर्ड 610 उम्मीदवार खड़े हुए थे, जिसके बाद चुनाव आयोग को मतदान प्रक्रिया में बदलाव करने और जमानत राशि बढ़ाने के लिए मजबूर होना पड़ा था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p25_7_19",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10655,12 +11324,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "During the historic 1952 general elections, because the vast majority of India's population was illiterate, the Election Commission assigned separate symbol boxes for each political party and independent candidate, allowing voters to drop their ballots into the box corresponding to their chosen candidate's animal or object symbol without needing to read names.",
       "hi": "ऐतिहासिक 1952 के आम चुनाव के दौरान, चूंकि भारत की अधिकांश आबादी अनपढ़ थी, इसलिए चुनाव आयोग ने प्रत्येक राजनीतिक दल और निर्दलीय उम्मीदवार के लिए अलग-अलग प्रतीक बक्से आवंटित किए, जिससे मतदाताओं को नाम पढ़े बिना अपने चुने हुए उम्मीदवार के पशु या वस्तु प्रतीक वाले बक्से में अपना वोट डालने की अनुमति मिली।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p25_8_20",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10708,12 +11378,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Ninth Lok Sabha era was a period of intense political instability in India, marked by consecutive minority governments led by V.P. Singh and Chandra Shekhar, neither of which survived for even two full years before fresh mandates had to be called.",
       "hi": "नौवीं लोकसभा का दौर भारत में तीव्र राजनीतिक अस्थिरता का काल था, जो वी.पी. सिंह और चंद्रशेखर के नेतृत्व वाली लगातार अल्पमत सरकारों द्वारा चिह्नित था, जिनमें से कोई भी सरकार नए जनादेश की आवश्यकता पड़ने से पहले पूरे दो साल भी नहीं टिक पाई थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p26_1_21",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10761,12 +11432,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 12th Lok Sabha is often cited in constitutional history because the Vajpayee government lost the confidence motion by just one vote (269 against 270). This event remains the closest margin in the history of Indian no-confidence motions.",
       "hi": "12वीं लोकसभा का उल्लेख अक्सर संवैधानिक इतिहास में किया जाता है क्योंकि वाजपेयी सरकार केवल एक वोट (269 के मुकाबले 270) से अविश्वास प्रस्ताव हार गई थी। यह घटना भारतीय अविश्वास प्रस्तावों के इतिहास में सबसे कम अंतर वाली हार है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p26_2_22",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10814,12 +11486,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term 'Leader of the House' is not explicitly defined in the Constitution of India but is a well-established parliamentary convention derived from the British Westminster system. Interestingly, even if the Prime Minister is not a member of either house, they still hold the ultimate authority to appoint the Leader of the House in both chambers.",
       "hi": "'सदन का नेता' शब्द भारतीय संविधान में स्पष्ट रूप से परिभाषित नहीं है, लेकिन यह ब्रिटिश वेस्टमिंस्टर प्रणाली से ली गई एक सुस्थापित संसदीय परंपरा है। दिलचस्प बात यह है कि यदि प्रधानमंत्री किसी भी सदन के सदस्य नहीं हैं, तब भी उनके पास दोनों सदनों में 'सदन का नेता' नियुक्त करने का अंतिम अधिकार होता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p26_3_23",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10867,12 +11540,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The office of the Speaker in India is derived from the British House of Commons, where the Speaker is expected to resign from their political party to remain strictly neutral. In India, however, the Speaker usually retains their party membership, though they are expected to act impartially.",
       "hi": "भारत में अध्यक्ष का पद ब्रिटिश हाउस ऑफ कॉमन्स से लिया गया है, जहाँ अध्यक्ष से अपेक्षा की जाती है कि वह पूरी तरह तटस्थ रहने के लिए अपनी राजनीतिक पार्टी से इस्तीफा दे दे। हालाँकि, भारत में अध्यक्ष आमतौर पर अपनी पार्टी की सदस्यता बनाए रखता है, फिर भी उनसे निष्पक्ष रूप से कार्य करने की अपेक्षा की जाती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p26_4_24",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10922,12 +11596,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before 1929, the staff of India's Central Legislative Assembly operated under the Government's Legislative Department, meaning the British executive controlled Assembly records. Vithalbhai Patel, the first elected Indian President of the Central Legislative Assembly, fought successfully to create an independent Legislative Assembly Department on 10 January 1929—a milestone that inspired Article 98 of the Indian Constitution.",
       "hi": "वर्ष 1929 से पहले भारत की केंद्रीय विधान सभा का स्टाफ सरकार के विधायी विभाग के अधीन काम करता था, जिससे कार्यपालिका का विधायिका पर सीधा नियंत्रण रहता था। केंद्रीय विधान सभा के पहले निर्वाचित भारतीय अध्यक्ष विट्ठलभाई पटेल के संघर्ष के बाद 10 जनवरी 1929 को एक स्वतंत्र विधान सभा विभाग बना, जिसने आगे चलकर संविधान के अनुच्छेद 98 की नींव रखी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p26_5_25",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10975,12 +11650,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The first Deputy Speaker of the Lok Sabha was M. Ananthasayanam Ayyangar. Interestingly, the office of the Deputy Speaker remained vacant for long periods in recent Lok Sabhas, highlighting that while the post is essential for parliamentary procedure, it is not strictly mandatory to be filled at all times under the Constitution.",
       "hi": "लोक सभा के पहले उपाध्यक्ष एम. अनंतशयनम आयंगर थे। दिलचस्प बात यह है कि हाल की लोक सभाओं में उपाध्यक्ष का पद लंबे समय तक रिक्त रहा है, जो यह दर्शाता है कि हालांकि यह पद संसदीय प्रक्रिया के लिए आवश्यक है, लेकिन संविधान के तहत इसे हर समय भरा जाना अनिवार्य नहीं है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p26_6_26",
     "subject": "Polity",
-    "topic": "Money Bill (Article 110)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11030,12 +11706,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Although Article 110(3) declares that the Lok Sabha Speaker's decision on whether a bill is a Money Bill 'shall be final', this question reached the Supreme Court in the landmark <i>K.S. Puttaswamy (Aadhaar)</i> judgment (2018) and later <i>Rojer Mathew</i> (2019), where the Court examined whether bypassing the Rajya Sabha through Money Bill certification is subject to judicial review in cases of constitutional fraud.",
       "hi": "यद्यपि अनुच्छेद 110(3) कहता है कि किसी विधेयक के धन विधेयक होने पर लोक सभा अध्यक्ष का निर्णय 'अंतिम' होगा, फिर भी प्रसिद्ध <i>के.एस. पुट्टास्वामी (आधार)</i> मामले (2018) और <i>रोजर मैथ्यू</i> मामले (2019) में सर्वोच्च न्यायालय ने इस प्रश्न पर विचार किया कि क्या राज्य सभा को दरकिनार करने वाले प्रमाणन की न्यायिक समीक्षा (Judicial Review) हो सकती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p26_7_27",
     "subject": "Polity",
-    "topic": "Money Bill (Article 110)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -11085,12 +11762,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Contingency Fund of India under Article 267 was established in 1950 with a modest corpus of ₹15 crore to meet urgent unforeseen expenses without waiting for a parliamentary vote. Over the decades it was raised to ₹50 crore, then ₹500 crore (2005), and via the Finance Act, 2021 was expanded 60-fold to ₹30,000 crore, operated by the Finance Secretary on behalf of the President.",
       "hi": "अनुच्छेद 267 के तहत भारत की आकस्मिकता निधि की स्थापना 1950 में मात्र ₹15 करोड़ से हुई थी ताकि आपात स्थितियों में संसद के मतदान की प्रतीक्षा किए बिना खर्च किया जा सके। समय के साथ इसे ₹50 करोड़, फिर ₹500 करोड़ (2005) और वित्त अधिनियम 2021 द्वारा 60 गुना बढ़ाकर ₹30,000 करोड़ कर दिया गया, जिसका संचालन राष्ट्रपति की ओर से वित्त सचिव करते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p27_1_28",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC Re-Exam",
       "stage": "Pre",
@@ -11138,12 +11816,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The first budget of independent India was presented by R.K. Shanmukham Chetty on November 26, 1947. Interestingly, the tradition of presenting the budget at 5 PM was changed to 11 AM in 1999 by Yashwant Sinha to allow for better parliamentary scrutiny during daylight hours.",
       "hi": "स्वतंत्र भारत का पहला बजट 26 नवंबर 1947 को आर.के. षणमुखम चेट्टी द्वारा प्रस्तुत किया गया था। दिलचस्प बात यह है कि बजट शाम 5 बजे पेश करने की परंपरा को 1999 में यशवंत सिन्हा द्वारा बदलकर सुबह 11 बजे कर दिया गया था, ताकि दिन के उजाले में संसदीय जाँच बेहतर ढंग से हो सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p27_2_29",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11193,12 +11872,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of 'Charged Expenditure' is a constitutional safeguard designed to ensure that the judiciary and key constitutional offices (like the CAG and Election Commission) remain independent of the executive's political whims. By removing their salaries from the annual vote, the Constitution prevents the government from using financial pressure to influence these critical pillars of democracy.",
       "hi": "'भारित व्यय' (Charged Expenditure) की अवधारणा एक संवैधानिक सुरक्षा कवच है जिसे यह सुनिश्चित करने के लिए डिज़ाइन किया गया है कि न्यायपालिका और प्रमुख संवैधानिक कार्यालय (जैसे CAG और चुनाव आयोग) कार्यपालिका की राजनीतिक इच्छाओं से स्वतंत्र रहें। उनके वेतन को वार्षिक मतदान से हटाकर, संविधान सरकार को लोकतंत्र के इन महत्वपूर्ण स्तंभों को प्रभावित करने के लिए वित्तीय दबाव का उपयोग करने से रोकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p27_3_30",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC Re-Exam",
       "stage": "Pre",
@@ -11248,12 +11928,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Since the inception of the Indian Constitution, a joint sitting of Parliament has been convened only three times: for the Dowry Prohibition Act (1961), the Banking Service Commission (Repeal) Act (1978), and the Prevention of Terrorism Act (POTA) (2002). This highlights that joint sittings are a rare 'last resort' mechanism in Indian parliamentary democracy.",
       "hi": "भारतीय संविधान के लागू होने के बाद से, संसद की संयुक्त बैठक केवल तीन बार बुलाई गई है: दहेज निषेध अधिनियम (1961), बैंकिंग सेवा आयोग (निरसन) अधिनियम (1978), और आतंकवाद निरोधक अधिनियम (POTA) (2002) के लिए। यह दर्शाता है कि संयुक्त बैठकें भारतीय संसदीय लोकतंत्र में एक दुर्लभ 'अंतिम उपाय' तंत्र हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p27_4_31",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11301,12 +11982,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of the 'Cut Motion' is a hallmark of the Westminster parliamentary system, ensuring executive accountability. Interestingly, in the history of independent India, a cut motion has never been successfully passed to topple a government, as the ruling party usually maintains a majority to defeat such motions.",
       "hi": "कटौती प्रस्ताव की अवधारणा वेस्टमिंस्टर संसदीय प्रणाली की एक पहचान है, जो कार्यपालिका की जवाबदेही सुनिश्चित करती है। दिलचस्प बात यह है कि स्वतंत्र भारत के इतिहास में, सरकार को गिराने के लिए कभी भी कटौती प्रस्ताव सफलतापूर्वक पारित नहीं हुआ है, क्योंकि सत्तारूढ़ दल आमतौर पर ऐसे प्रस्तावों को हराने के लिए बहुमत बनाए रखता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p27_5_32",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11356,12 +12038,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The rule regarding the 60-day absence is a vital check against 'absenteeism' in the legislature, ensuring that elected representatives perform their duties. Interestingly, this rule is strictly enforced by the Speaker of the Lok Sabha or the Chairman of the Rajya Sabha, who maintains the attendance records of their respective Houses.",
       "hi": "60 दिनों की अनुपस्थिति के संबंध में नियम विधायिका में 'अनुपस्थिति' के खिलाफ एक महत्वपूर्ण जांच है, जो यह सुनिश्चित करता है कि निर्वाचित प्रतिनिधि अपने कर्तव्यों का पालन करें। दिलचस्प बात यह है कि इस नियम को लोकसभा अध्यक्ष या राज्यसभा के सभापति द्वारा सख्ती से लागू किया जाता है, जो अपने संबंधित सदनों के उपस्थिति रिकॉर्ड को बनाए रखते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p27_6_33",
     "subject": "Polity",
-    "topic": "Parliamentary & Financial Functionaries",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC Re-Exam",
       "stage": "Pre",
@@ -11409,12 +12092,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Speaker's casting vote is a convention derived from the British House of Commons, where the Speaker is expected to be strictly non-partisan. Interestingly, if the Speaker's casting vote is required, they usually vote in a way that keeps the status quo or allows for further discussion, rather than forcing a final decision.",
       "hi": "अध्यक्ष का निर्णायक मत ब्रिटिश हाउस ऑफ कॉमन्स से ली गई एक परंपरा है, जहाँ अध्यक्ष से पूरी तरह से गैर-पक्षपाती होने की अपेक्षा की जाती है। दिलचस्प बात यह है कि यदि अध्यक्ष के निर्णायक मत की आवश्यकता होती है, तो वे आमतौर पर इस तरह से मतदान करते हैं कि यथास्थिति बनी रहे या आगे चर्चा की गुंजाइश रहे, न कि अंतिम निर्णय को जबरन थोपा जाए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p28_1_34",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -11464,12 +12148,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of 'Office of Profit' is derived from the British parliamentary tradition, designed to ensure that the legislature remains independent of the executive branch. It prevents the government from 'buying' the loyalty of MPs by offering them lucrative positions in state-run enterprises or boards.",
       "hi": "'लाभ का पद' की अवधारणा ब्रिटिश संसदीय परंपरा से ली गई है, जिसे यह सुनिश्चित करने के लिए डिज़ाइन किया गया है कि विधायिका कार्यपालिका से स्वतंत्र रहे। यह सरकार को राज्य द्वारा संचालित उद्यमों या बोर्डों में आकर्षक पद देकर सांसदों की निष्ठा 'खरीदने' से रोकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p28_2_1",
     "subject": "Polity",
-    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -11517,12 +12202,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Rajya Sabha was formerly known as the 'Council of States' (Council of States). It was officially renamed 'Rajya Sabha' in Hindi on August 23, 1954, to reflect its role as a representative body of the states within the federal structure of India.",
       "hi": "राज्य सभा को पहले 'काउंसिल ऑफ स्टेट्स' (राज्यों की परिषद) के नाम से जाना जाता था। इसे आधिकारिक तौर पर 23 अगस्त 1954 को हिंदी में 'राज्य सभा' नाम दिया गया, ताकि यह भारत के संघीय ढांचे के भीतर राज्यों के प्रतिनिधि निकाय के रूप में अपनी भूमिका को दर्शा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p28_3_2",
     "subject": "Polity",
-    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -11572,12 +12258,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Unlike the United States Senate where every state—from populous California to tiny Wyoming—gets an equal 2 seats, India's Rajya Sabha allocates seats under the Fourth Schedule roughly in proportion to population: Uttar Pradesh sends 31 members and Bihar sends 16, whereas smaller states like Goa, Sikkim, and Nagaland send 1 member each.",
       "hi": "अमेरिकी सीनेट के विपरीत—जहाँ विशाल कैलिफोर्निया से लेकर छोटे व्योमिंग तक हर राज्य को बराबर 2 सीटें मिलती हैं—भारत की राज्य सभा में चौथी अनुसूची के तहत सीटों का बँटवारा जनसंख्या के अनुपात में होता है: उत्तर प्रदेश को 31 और बिहार को 16 सीटें प्राप्त हैं, जबकि गोवा, सिक्किम और नगालैंड जैसे छोटे राज्यों को 1-1 सीट दी गई है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p28_4_3",
     "subject": "Polity",
-    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -11625,12 +12312,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Rajya Sabha was first constituted on April 3, 1952, and held its first sitting on May 13, 1952. Unlike the Lok Sabha, where the term is counted from the date of the first meeting after a general election, the Rajya Sabha's continuity is a unique feature of the Indian federal structure.",
       "hi": "राज्य सभा का गठन पहली बार 3 अप्रैल 1952 को हुआ था और इसकी पहली बैठक 13 मई 1952 को हुई थी। लोक सभा के विपरीत, जहाँ कार्यकाल आम चुनाव के बाद पहली बैठक की तारीख से गिना जाता है, राज्य सभा की निरंतरता भारतीय संघीय ढांचे की एक अनूठी विशेषता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p28_5_4",
     "subject": "Polity",
-    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -11678,12 +12366,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Rajya Sabha was formerly known as the 'Council of States' (Council of States) until 1954, when it adopted the Hindi name 'Rajya Sabha'. Unlike the Lok Sabha, where members are directly elected by the people, Rajya Sabha members are elected by the elected members of State Legislative Assemblies using the system of proportional representation by means of a single transferable vote.",
       "hi": "राज्य सभा को 1954 तक 'काउंसिल ऑफ स्टेट्स' के नाम से जाना जाता था, जिसके बाद इसने हिंदी नाम 'राज्य सभा' अपनाया। लोकसभा के विपरीत, जहाँ सदस्य सीधे जनता द्वारा चुने जाते हैं, राज्य सभा के सदस्य राज्य विधानसभाओं के निर्वाचित सदस्यों द्वारा 'एकल संक्रमणीय मत' (Single Transferable Vote) प्रणाली के माध्यम से चुने जाते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p28_6_5",
     "subject": "Polity",
-    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -11731,12 +12420,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Rajya Sabha was first constituted on April 3, 1952. Unlike the Lok Sabha, which represents the people directly, the Rajya Sabha represents the interests of the States and Union Territories, acting as a federal chamber to ensure the stability of the Indian legislative process.",
       "hi": "राज्य सभा का गठन पहली बार 3 अप्रैल 1952 को हुआ था। लोक सभा के विपरीत, जो सीधे जनता का प्रतिनिधित्व करती है, राज्य सभा राज्यों और केंद्र शासित प्रदेशों के हितों का प्रतिनिधित्व करती है, जो भारतीय विधायी प्रक्रिया की स्थिरता सुनिश्चित करने के लिए एक संघीय सदन के रूप में कार्य करती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p28_7_6",
     "subject": "Polity",
-    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -11784,12 +12474,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Rajya Sabha was first constituted on April 3, 1952. It serves as a vital check on the Lok Sabha, ensuring that hasty legislation is reviewed by a house that represents the federal structure of India rather than just the popular mandate.",
       "hi": "राज्य सभा का गठन पहली बार 3 अप्रैल 1952 को हुआ था। यह लोक सभा पर एक महत्वपूर्ण जाँच के रूप में कार्य करती है, यह सुनिश्चित करती है कि जल्दबाजी में बनाए गए कानूनों की समीक्षा एक ऐसे सदन द्वारा की जाए जो केवल लोकप्रिय जनादेश के बजाय भारत के संघीय ढांचे का प्रतिनिधित्व करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p29_1_7",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11837,12 +12528,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "India's 14-day Rajya Sabha deadline and Lok Sabha supremacy over Money Bills were directly inspired by Britain's <b>Parliament Act of 1911</b>, which curbed the unelected House of Lords' power over Money Bills (giving them a 1-month limit) after the Lords rejected the 1909 'People's Budget'. In India's Constituent Assembly, Dr. B.R. Ambedkar even shortened that limit to 14 days to prevent delays in urgent financial governance.",
       "hi": "भारत में धन विधेयक पर राज्य सभा की 14 दिनों की समय-सीमा और लोक सभा की सर्वोच्चता की प्रेरणा ब्रिटेन के <b>संसद अधिनियम 1911 (Parliament Act, 1911)</b> से ली गई थी, जहाँ हाउस ऑफ लॉर्ड्स द्वारा 1909 के 'पीपुल्स बजट' को ठुकराने के बाद मनी बिल पर उनकी शक्ति सीमित कर दी गई थी। भारतीय संविधान सभा में डॉ. बी.आर. आंबेडकर ने वित्तीय प्रशासन में देरी रोकने के लिए यह अवधि घटाकर 14 दिन तय की।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p29_2_8",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11890,12 +12582,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 44th Amendment Act of 1978 was a landmark legislative response to the 1975-77 Emergency. By inserting the word 'Cabinet' into Article 352, the Parliament ensured that no single individual, including the Prime Minister, could unilaterally advise the President to impose an emergency without the collective, written consent of the senior-most ministers.",
       "hi": "1978 का 44वां संविधान संशोधन अधिनियम 1975-77 के आपातकाल के बाद एक ऐतिहासिक विधायी प्रतिक्रिया थी। अनुच्छेद 352 में 'मंत्रिमंडल' शब्द को शामिल करके, संसद ने यह सुनिश्चित किया कि प्रधानमंत्री सहित कोई भी व्यक्ति, वरिष्ठतम मंत्रियों की सामूहिक और लिखित सहमति के बिना राष्ट्रपति को आपातकाल लगाने की सलाह नहीं दे सकता।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p29_3_9",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11943,12 +12636,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In the Constituent Assembly, when some members proposed US-style equal representation for every Indian state in the Rajya Sabha, N. Gopalaswami Ayyangar and Dr. B.R. Ambedkar rejected it because India was not formed by a compact among sovereign equal states—giving tiny states equal votes with massive provinces would have enabled a minority of India's population to block national legislation.",
       "hi": "संविधान सभा में जब कुछ सदस्यों ने अमेरिकी सीनेट की तरह भारत के हर राज्य को बराबर सीटें देने का प्रस्ताव रखा, तो एन. गोपालस्वामी आयंगार और डॉ. आंबेडकर ने इसे खारिज कर दिया। उनका तर्क था कि भारत संप्रभु राज्यों के समझौते से नहीं बना है और छोटे व बड़े राज्यों को बराबर सीटें देने से अल्पसंख्यक आबादी को राष्ट्रीय कानून रोकने का वीटो मिल जाएगा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p29_4_10",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11998,12 +12692,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term <b>'Zero Hour'</b> was never invented by constitutional framers or parliamentary officials—it was coined by <b>Indian parliamentary journalists around 1962</b> because this uncharted, unscheduled clash over urgent national issues began right at 12:00 noon ('zero' on the clock) between Question Hour and listed business. Remarkably, India's Zero Hour and Calling Attention Motion (1954) are among the few parliamentary practices originally created in India without borrowing from the British Westminster system.",
       "hi": "<b>'शून्यकाल' (Zero Hour)</b> शब्द न तो संविधान निर्माताओं ने गढ़ा और न ही संसद के अधिकारियों ने—इसे <b>1962 के आसपास भारतीय संसदीय पत्रकारों</b> ने प्रचलित किया, क्योंकि प्रश्नकाल और नियमित कार्य सूची के बीच यह अनिर्धारित समय ठीक दोपहर 12:00 बजे (घड़ी के शून्य बिंदु) से शुरू होता था। उल्लेखनीय है कि शून्यकाल और ध्यानाकर्षण प्रस्ताव (1954) वे विशिष्ट संसदीय परंपराएँ हैं जो ब्रिटिश वेस्टमिंस्टर प्रणाली से उधार न लेकर भारत में ही विकसित हुईं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p29_5_11",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12053,12 +12748,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Although India traditionally holds three parliamentary sessions each year—<b>Budget Session</b> (longest: Jan/Feb–May), <b>Monsoon Session</b> (July–Aug), and <b>Winter Session</b> (shortest: Nov–Dec)—neither the Constitution nor the Rules of Procedure ever mention the names 'Budget', 'Monsoon', or 'Winter' session; Article 85(1) simply requires that the gap between any two sessions never exceed six months, meaning Parliament must meet at least twice a year.",
       "hi": "यद्यपि भारत में परंपरागत रूप से प्रतिवर्ष तीन संसदीय सत्र—<b>बजट सत्र</b> (सबसे लंबा: जनवरी/फरवरी–मई), <b>मानसून सत्र</b> (जुलाई–अगस्त) और <b>शीतकालीन सत्र</b> (सबसे छोटा: नवंबर–दिसंबर)—आयोजित होते हैं, लेकिन न तो संविधान में और न ही प्रक्रिया नियमों में इनके नामों का उल्लेख है; अनुच्छेद 85(1) केवल यह अनिवार्य करता है कि दो सत्रों के बीच छह माह से अधिक का अंतराल न हो, अर्थात् वर्ष में कम से कम दो सत्र अवश्य हों।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p30_1_12",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -12106,12 +12802,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Originally, Article 66(1) of the Constitution actually required a <b>joint meeting of both Houses</b> to elect the Vice-President! It was the <b>11th Constitutional Amendment Act, 1961</b> that abolished this requirement and replaced it with an electoral college of members of both Houses. Also, during the 2002 POTA joint sitting, Deputy Speaker P.M. Sayeed presided because Speaker G.M.C. Balayogi had recently passed away.",
       "hi": "मूल संविधान के अनुच्छेद 66(1) में वास्तव में उपराष्ट्रपति के निर्वाचन के लिए <b>दोनों सदनों की संयुक्त बैठक</b> का ही प्रावधान था! इसे <b>11वें संविधान संशोधन अधिनियम, 1961</b> द्वारा समाप्त कर दोनों सदनों के सदस्यों के निर्वाचक मंडल से प्रतिस्थापित किया गया। साथ ही, 2002 की पोटा (POTA) संयुक्त बैठक की अध्यक्षता लोकसभा उपाध्यक्ष पी.एम. सईद ने की थी क्योंकि अध्यक्ष जी.एम.सी. बालयोगी का हाल ही में निधन हो गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p30_2_13",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12159,12 +12856,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The nomination of 12 members to the Rajya Sabha was inspired by the Irish Constitution, which also allows for the nomination of members to the Seanad Éireann (Irish Senate) based on special expertise. This system ensures that voices from academia and civil society, who might avoid the rigors of direct elections, are heard in the legislature.",
       "hi": "राज्य सभा में 12 सदस्यों के नामांकन की प्रेरणा आयरिश संविधान से ली गई थी, जो विशेष विशेषज्ञता के आधार पर सीनैड एरेन (आयरिश सीनेट) में सदस्यों के नामांकन की अनुमति देता है। यह प्रणाली सुनिश्चित करती है कि शिक्षाविदों और नागरिक समाज की आवाज़ें, जो सीधे चुनावों की कठिनाइयों से बच सकते हैं, विधायिका में सुनी जाएँ।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p30_3_14",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -12212,12 +12910,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The nomination process in the Rajya Sabha is inspired by the Irish Constitution, which also allows for the nomination of members to the Seanad Éireann (the Irish Senate) based on their expertise in specific fields. This practice ensures that the Upper House functions as a 'House of Elders' or a chamber of experts rather than just a political arena.",
       "hi": "राज्य सभा में नामांकन की प्रक्रिया आयरिश संविधान से प्रेरित है, जो विशिष्ट क्षेत्रों में विशेषज्ञता के आधार पर सीनेट (आयरिश सीनेट) में सदस्यों के नामांकन की अनुमति देता है। यह प्रथा सुनिश्चित करती है कि उच्च सदन केवल एक राजनीतिक अखाड़ा न बनकर 'बुजुर्गों का सदन' या विशेषज्ञों की सभा के रूप में कार्य करे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p30_4_15",
     "subject": "Polity",
-    "topic": "President of India (Ordinance Power)",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12265,12 +12964,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The landmark Supreme Court judgement against 'Ordinance Raj'—<i>D.C. Wadhwa v. State of Bihar (1987)</i>—originated right in Bihar! Research showed that between 1967 and 1981, the Bihar Governor promulgated <b>256 ordinances</b>, repeatedly re-issuing many of them (one remained alive for nearly 14 years) without ever placing them before the Bihar Legislature; the Supreme Court struck down this practice as a subversion of democracy.",
       "hi": "'अध्यादेश राज' के विरुद्ध सर्वोच्च न्यायालय का ऐतिहासिक निर्णय—<i>डी.सी. वाधवा बनाम बिहार राज्य (1987)</i>—सीधे बिहार से ही जुड़ा था! शोध में पाया गया कि 1967 से 1981 के बीच बिहार में राज्यपाल ने <b>256 अध्यादेश</b> जारी किए और कई को बार-बार पुनः प्रख्यापित किया (एक अध्यादेश लगभग 14 वर्षों तक जीवित रहा) बिना विधानसभा से पारित कराए; न्यायालय ने इस प्रथा को लोकतंत्र के विपरीत और असंवैधानिक ठहराया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p30_5_1",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -12318,12 +13018,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "While a No-Confidence Motion has been admitted 28 times in Lok Sabha history (the first against Jawaharlal Nehru in August 1963 moved by Acharya J.B. Kripalani), it has only ever directly toppled one government—<b>V.P. Singh's</b>? Wait: Morarji Desai resigned in 1979 <i>before</i> the vote on his No-Confidence Motion! In fact, governments like V.P. Singh (1990), H.D. Deve Gowda (1997), and Atal Bihari Vajpayee (1999, by 1 vote) fell after losing a <b>Confidence Motion</b> moved by themselves, not a No-Confidence Motion.",
       "hi": "लोकसभा के इतिहास में पहला अविश्वास प्रस्ताव अगस्त 1963 में आचार्य जे.बी. कृपलानी ने जवाहरलाल नेहरू के विरुद्ध लाया था। रोचक बात यह है कि वी.पी. सिंह (1990), एच.डी. देवेगौड़ा (1997) और अटल बिहारी वाजपेयी (1999, मात्र 1 मत से) की सरकारें विपक्ष के अविश्वास प्रस्ताव से नहीं, बल्कि सरकार द्वारा स्वयं लाए गए <b>विश्वास प्रस्ताव (Confidence Motion)</b> के गिर जाने से गिरी थीं, जबकि मोरारजी देसाई ने 1979 में अविश्वास प्रस्ताव पर मतदान से पहले ही इस्तीफा दे दिया था!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p31_1_2",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12373,12 +13074,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term 'Vote on Account' is not explicitly defined in the Constitution as a 'Budget' but is a procedural necessity under Article 116. It ensures that the government does not face a 'shutdown' of essential services if the complex parliamentary debate on the Finance Bill and Appropriation Bill takes longer than expected.",
       "hi": "'लेखानुदान' शब्द को संविधान में स्पष्ट रूप से 'बजट' के रूप में परिभाषित नहीं किया गया है, बल्कि यह अनुच्छेद 116 के तहत एक प्रक्रियात्मक आवश्यकता है। यह सुनिश्चित करता है कि यदि वित्त विधेयक और विनियोग विधेयक पर जटिल संसदीय बहस में उम्मीद से अधिक समय लगता है, तो सरकार को आवश्यक सेवाओं के 'शटडाउन' का सामना न करना पड़े।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p31_2_3",
     "subject": "Polity",
-    "topic": "CAG & Parliamentary Committees",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12428,12 +13130,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Public Accounts Committee is the oldest parliamentary committee in India, first established in 1921 under the provisions of the Government of India Act 1919. Since 1967, the convention has been that the Chairman of the PAC is selected from the Opposition party, ensuring impartial scrutiny of government spending.",
       "hi": "लोक लेखा समिति भारत की सबसे पुरानी संसदीय समिति है, जिसे पहली बार 1921 में भारत सरकार अधिनियम 1919 के प्रावधानों के तहत स्थापित किया गया था। 1967 से यह परंपरा रही है कि PAC का अध्यक्ष विपक्षी दल से चुना जाता है, ताकि सरकारी खर्चों की निष्पक्ष जाँच सुनिश्चित हो सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p31_3_4",
     "subject": "Polity",
-    "topic": "Parliamentary Committees",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12483,12 +13186,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The constitutional boundary of delegated legislation in India was drawn by a historic 7-judge Supreme Court bench in the <b><i>In re Delhi Laws Act</i> (1951)</b> advisory opinion under Article 143—the Court ruled that Parliament <b>cannot abdicate or delegate its 'essential legislative function'</b> (determining core policy). Whenever a ministry quietly tries to sneak tax-like charges or harsh penalties into a rule, it is the Committee on Subordinate Legislation that acts as Parliament's watchdog and catches it.",
       "hi": "भारत में प्रत्यायोजित विधान की संवैधानिक सीमा अनुच्छेद 143 के तहत सर्वोच्च न्यायालय की 7-न्यायाधीशों की पीठ ने ऐतिहासिक <b><i>इन री दिल्ली लॉज़ एक्ट</i> (1951)</b> परामर्शी वाद में तय की थी—न्यायालय ने कहा कि संसद अपना <b>'अनिवार्य विधायी कार्य'</b> (मुख्य नीति निर्धारण) कार्यपालिका को नहीं सौंप सकती। जब भी कोई मंत्रालय किसी नियम की आड़ में नए शुल्क या कठोर दंड जोड़ने का प्रयास करता है, तो अधीनस्थ विधान पर समिति ही संसद के प्रहरी के रूप में उसे पकड़ती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p31_4_1",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12538,12 +13242,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 5-judge Constitution Bench in the <i>Shayara Bano</i> (2017) case was deliberately hailed by legal scholars as a uniquely pluralistic 'rainbow bench' because its five judges belonged to <b>five different faiths</b>—Sikh, Christian, Parsi, Hindu, and Muslim—reflecting India's constitutional secularism. Notably, in that very split verdict (3:2), it was a Sikh CJI (J.S. Khehar) and a Muslim judge (S. Abdul Nazeer) who formed the minority dissent asking Parliament to legislate on the issue.",
       "hi": "<i>शायरा बानो (2017)</i> मामले की 5-न्यायाधीशों की संविधान पीठ को संविधान विशेषज्ञों ने 'इंद्रधनुषी पीठ' कहा था क्योंकि इसके पाँचों न्यायाधीश भारत के <b>पाँच विभिन्न धर्मों</b>—सिख, ईसाई, पारसी, हिंदू और मुस्लिम—से संबंधित थे। रोचक तथ्य यह है कि 3:2 के इस विभाजित निर्णय में सिख मुख्य न्यायाधीश (जे.एस. खेहर) और मुस्लिम न्यायाधीश (एस. अब्दुल नज़ीर) ने अल्पमत में रहकर इस विषय पर संसद द्वारा कानून बनाए जाने का सुझाव दिया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p31_5_2",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12593,12 +13298,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "India celebrates <b>National Consumer Day on 24 December</b> every year because the Consumer Protection Act, 1986 received Presidential assent on 24 December 1986. By contrast, <b>World Consumer Rights Day is observed on 15 March</b>, commemorating U.S. President John F. Kennedy's landmark 1962 address to the U.S. Congress outlining four basic consumer rights—a frequently paired date-trap in BPSC, SSC, and RRB exams.",
       "hi": "भारत में प्रतिवर्ष <b>24 दिसंबर को राष्ट्रीय उपभोक्ता दिवस</b> मनाया जाता है, क्योंकि इसी दिन 1986 में उपभोक्ता संरक्षण अधिनियम को राष्ट्रपति की स्वीकृति मिली थी। इसके विपरीत <b>विश्व उपभोक्ता अधिकार दिवस 15 मार्च</b> को मनाया जाता है, जो 1962 में अमेरिकी राष्ट्रपति जॉन एफ. कैनेडी द्वारा चार मूल उपभोक्ता अधिकारों की घोषणा की स्मृति में है—BPSC, SSC और RRB में इन दोनों तारीखों की तुलना अक्सर पूछी जाती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p32_1_1",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -12648,12 +13354,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Supreme Court of India was inaugurated on January 28, 1950, two days after India became a Republic. It replaced the Federal Court of India, which was established under the Government of India Act, 1935, marking the transition from a colonial judicial structure to a sovereign constitutional one.",
       "hi": "भारत के सर्वोच्च न्यायालय का उद्घाटन 28 जनवरी 1950 को हुआ था, जो भारत के गणतंत्र बनने के दो दिन बाद था। इसने भारत सरकार अधिनियम, 1935 के तहत स्थापित 'फेडरल कोर्ट ऑफ इंडिया' का स्थान लिया, जो औपनिवेशिक न्यायिक ढांचे से एक संप्रभु संवैधानिक ढांचे में परिवर्तन का प्रतीक था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p32_2_2",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -12701,12 +13408,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Supreme Court of India replaced both the Federal Court of India and the Judicial Committee of the Privy Council, which was the highest court of appeal for British India. This marked the end of the colonial judicial system and the establishment of a fully sovereign Indian judiciary.",
       "hi": "भारत के सर्वोच्च न्यायालय ने 'फेडरल कोर्ट ऑफ इंडिया' और 'प्रिवी काउंसिल की न्यायिक समिति' (जो ब्रिटिश भारत के लिए अपील की सर्वोच्च अदालत थी) दोनों का स्थान लिया। इसने औपनिवेशिक न्यायिक प्रणाली के अंत और एक पूर्णतः संप्रभु भारतीय न्यायपालिका की स्थापना को चिह्नित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p32_3_3",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12754,12 +13462,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When the Supreme Court of India was inaugurated on 28 January 1950, it did not sit in its present grand dome on Tilak Marg—it functioned for over eight years inside the <b>Chamber of Princes in the old Parliament House</b>, shifting to its current building only in August 1958. Its very first Chief Justice was <b>Justice Harilal Jekisundas (H.J.) Kania</b>, who had previously served as Chief Justice of the Federal Court of India.",
       "hi": "28 जनवरी 1950 को उद्घाटन के समय भारत का सर्वोच्च न्यायालय तिलक मार्ग स्थित अपने वर्तमान भव्य भवन में नहीं था—यह आठ वर्षों से अधिक समय तक पुराने संसद भवन के <b>'चेंबर ऑफ प्रिंसेस' (नरेश मंडल कक्ष)</b> में चलता रहा और अगस्त 1958 में अपने वर्तमान भवन में स्थानांतरित हुआ। इसके प्रथम मुख्य न्यायाधीश <b>न्यायमूर्ति हरिलाल जेकिसुनदास (एच.जे.) कानिया</b> थे, जो इससे पहले फेडरल कोर्ट ऑफ इंडिया के मुख्य न्यायाधीश रह चुके थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p32_4_4",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -12809,12 +13518,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Constitution has no provision for a 'Chief Justice of India' as a separate appointment bar, and by convention the senior-most Supreme Court judge becomes CJI. When the Court reached 26 judges in the late 1980s, history was made in October 1989 with the appointment of <b>Justice M. Fathima Beevi</b> as the first woman judge of the Supreme Court of India—a landmark fact frequently asked in BPSC, SSC, and CDS exams.",
       "hi": "जब 1986 के संशोधन के बाद सर्वोच्च न्यायालय की क्षमता 26 न्यायाधीशों तक पहुँची, तो उसी दशक में अक्टूबर 1989 में <b>न्यायमूर्ति एम. फातिमा बीबी</b> की नियुक्ति के साथ इतिहास रचा गया—वे भारत के सर्वोच्च न्यायालय की पहली महिला न्यायाधीश बनीं। BPSC, SSC और CDS परीक्षाओं में यह तथ्य बार-बार पूछा जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p32_5_5",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Pre",
@@ -12864,12 +13574,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When India's Supreme Court was inaugurated on 28 January 1950 in the Chamber of Princes in Parliament House, all 8 judges sat together as a full bench for every case, unlike today where cases are heard by benches of 2, 3, or 5+ judges.",
       "hi": "28 जनवरी 1950 को जब भारत के उच्चतम न्यायालय का उद्घाटन संसद भवन के चेंबर ऑफ प्रिंसेस में हुआ था, तब सभी 8 न्यायाधीश हर मामले की सुनवाई एक साथ पूरी पीठ (Full Bench) के रूप में करते थे, जबकि आज 2, 3 या 5+ जजों की पीठें सुनवाई करती हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p33_1_6",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -12919,12 +13630,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Collegium system is unique to India and is not explicitly mentioned in the original text of the Constitution. It was established through the 'Three Judges Cases' (1981, 1993, and 1998) to protect the judiciary from political influence, ensuring that the executive does not have the final say in judicial appointments.",
       "hi": "कॉलेजियम प्रणाली भारत के लिए अद्वितीय है और इसका उल्लेख संविधान के मूल पाठ में नहीं है। इसे 'थ्री जजेस केस' (1981, 1993 और 1998) के माध्यम से स्थापित किया गया था ताकि न्यायपालिका को राजनीतिक प्रभाव से बचाया जा सके और यह सुनिश्चित किया जा सके कि न्यायिक नियुक्तियों में कार्यपालिका का अंतिम निर्णय न हो।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p33_2_7",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -12974,12 +13686,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The removal process of a Supreme Court judge is so rigorous that no judge in the history of independent India has ever been successfully removed through the parliamentary impeachment process. While motions have been introduced against judges like Justice V. Ramaswami (1991), they failed to pass the required majority in Parliament.",
       "hi": "सर्वोच्च न्यायालय के न्यायाधीश को हटाने की प्रक्रिया इतनी कठिन है कि स्वतंत्र भारत के इतिहास में आज तक कोई भी न्यायाधीश संसदीय महाभियोग प्रक्रिया के माध्यम से सफलतापूर्वक नहीं हटाया गया है। हालांकि न्यायमूर्ति वी. रामास्वामी (1991) जैसे न्यायाधीशों के खिलाफ प्रस्ताव लाए गए थे, लेकिन वे संसद में आवश्यक बहुमत प्राप्त करने में विफल रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p33_3_8",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -13029,12 +13742,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The retirement age for Supreme Court judges was originally set at 65 years in the Constitution of 1950 and has remained unchanged since then. Interestingly, while the retirement age for High Court judges was increased from 60 to 62 in 1963, there have been several legislative proposals over the decades to increase the Supreme Court retirement age to 70, but none have been enacted.",
       "hi": "सर्वोच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु मूल रूप से 1950 के संविधान में 65 वर्ष निर्धारित की गई थी और तब से यह अपरिवर्तित है। दिलचस्प बात यह है कि जहां 1963 में उच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु 60 से बढ़ाकर 62 कर दी गई थी, वहीं दशकों से सर्वोच्च न्यायालय की सेवानिवृत्ति आयु को 70 वर्ष करने के कई विधायी प्रस्ताव आए हैं, लेकिन कोई भी अधिनियमित नहीं हुआ है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p33_4_9",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -13084,12 +13798,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Unlike the US Constitution where the Supreme Court's size can theoretically be expanded by Congress (\"court packing\"), India's Parliament has systematically increased judges from 8 to 38 primarily to handle increasing appellate and constitutional caseloads.",
       "hi": "अमेरिका के विपरीत जहाँ सुप्रीम कोर्ट के जजों की संख्या राजनीतिक कारणों से घटाई-बढ़ाई जा सकती है, भारत में संसद ने मामलों के बढ़ते बोझ और संवैधानिक पीठों की आवश्यकता को देखते हुए न्यायाधीशों की संख्या 8 से बढ़ाकर 38 की है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p33_5_10",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -13139,12 +13854,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Third Judges Case (1998) wasn't even a regular lawsuit—it was a rare <b>Presidential Reference under Article 143</b> sent by President <b>K.R. Narayanan</b> seeking clarity on what 'consultation with the CJI' actually meant after disagreements arose over judicial appointments. Likewise, in 2015, the 99th Constitutional Amendment (NJAC) became one of the very few constitutional amendments in Indian history to be struck down in its entirety for violating the <b>Basic Structure</b> (independence of the judiciary).",
       "hi": "1998 का तृतीय न्यायाधीश मामला कोई सामान्य मुकदमा नहीं था—बल्कि वह राष्ट्रपति <b>के.आर. नारायणन</b> द्वारा <b>अनुच्छेद 143</b> के अंतर्गत भेजा गया एक विशेष <b>राष्ट्रपति संदर्भ (Presidential Reference)</b> था, जिसमें 'CJI से परामर्श' की प्रक्रिया पर स्पष्टीकरण माँगा गया था। इसी तरह 2015 में 99वाँ संविधान संशोधन (NJAC) भारतीय इतिहास के उन गिने-चुने संशोधनों में से एक बन गया, जिसे <b>मूल ढाँचे</b> (न्यायपालिका की स्वतंत्रता) के उल्लंघन के आधार पर सर्वोच्च न्यायालय ने पूरी तरह निरस्त कर दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p34_7_18",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13194,12 +13910,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Supreme Court of India was inaugurated on January 28, 1950, two days after India became a Republic. It replaced the Federal Court of India, which was established under the Government of India Act 1935.",
       "hi": "भारत के सर्वोच्च न्यायालय का उद्घाटन 28 जनवरी 1950 को हुआ था, जो भारत के गणतंत्र बनने के दो दिन बाद था। इसने भारत के संघीय न्यायालय (Federal Court of India) का स्थान लिया, जिसे भारत सरकार अधिनियम 1935 के तहत स्थापित किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p34_1_12",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13247,12 +13964,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The doctrine of judicial review entered world constitutional history through the US Supreme Court's ruling in <i>Marbury v. Madison (1803)</i>, authored by Chief Justice John Marshall. In India, this very power drove the historic constitutional tug-of-war between Parliament and the judiciary across <i>Shankari Prasad (1951)</i>, <i>Golaknath (1967)</i>, and finally <i>Kesavananda Bharati (1973)</i>, which created the Basic Structure doctrine.",
       "hi": "विश्व संवैधानिक इतिहास में न्यायिक पुनर्विलोकन की शुरुआत अमेरिकी सुप्रीम कोर्ट के प्रसिद्ध <i>मार्बरी बनाम मैडिसन (1803)</i> फैसले से हुई, जिसे मुख्य न्यायाधीश जॉन मार्शल ने लिखा था। भारत में इसी शक्ति ने <i>शंकरी प्रसाद (1951)</i>, <i>गोलकनाथ (1967)</i> और अंततः <i>केशवानंद भारती (1973)</i> वादों के ज़रिए संसद और न्यायपालिका के बीच ऐतिहासिक संघर्ष को जन्म दिया, जिससे 'मूल ढाँचे के सिद्धांत' का उदय हुआ।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p34_2_13",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13302,12 +14020,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Indian judicial system is the world's largest, inheriting the 'Common Law' tradition from the British, which relies heavily on 'Stare Decisis'—the legal principle of determining points in litigation according to precedent. This ensures consistency and predictability in legal rulings across the country.",
       "hi": "भारतीय न्यायिक प्रणाली दुनिया की सबसे बड़ी प्रणाली है, जिसने अंग्रेजों से 'कॉमन लॉ' परंपरा विरासत में ली है। यह 'स्टेयर डेसिस' (Stare Decisis) के सिद्धांत पर निर्भर करती है, जिसका अर्थ है कि अदालती फैसलों में पुरानी मिसालों (precedents) का पालन करना, ताकि कानूनी निर्णयों में निरंतरता बनी रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p34_3_14",
     "subject": "Polity",
-    "topic": "Parliamentary & Financial Functionaries",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13357,12 +14076,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Justice A.S. Anand was the first Chief Justice of India to have served as the Chief Justice of the High Courts of both Jammu & Kashmir and Madras. His judicial career is often cited for his strong stance on the 'Right to Life' under Article 21.",
       "hi": "न्यायमूर्ति ए.एस. आनंद भारत के पहले ऐसे मुख्य न्यायाधीश थे जिन्होंने जम्मू-कश्मीर और मद्रास दोनों उच्च न्यायालयों के मुख्य न्यायाधीश के रूप में कार्य किया था। उनके न्यायिक करियर को अक्सर अनुच्छेद 21 के तहत 'जीवन के अधिकार' पर उनके कड़े रुख के लिए उद्धृत किया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p34_4_15",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13410,12 +14130,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Supreme Court's original jurisdiction under Article 131 is a hallmark of a federal constitution. It ensures that the Union and the States do not resort to extra-legal means to settle disputes, thereby upholding the rule of law as envisioned by the framers of the Indian Constitution.",
       "hi": "अनुच्छेद 131 के तहत सर्वोच्च न्यायालय का मूल अधिकार क्षेत्र एक संघीय संविधान की पहचान है। यह सुनिश्चित करता है कि केंद्र और राज्य विवादों को सुलझाने के लिए गैर-कानूनी साधनों का सहारा न लें, जिससे भारतीय संविधान के निर्माताओं द्वारा परिकल्पित कानून के शासन को बनाए रखा जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p34_5_16",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13463,12 +14184,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Supreme Court's original jurisdiction is a hallmark of a federal constitution. Interestingly, the Indian Supreme Court's original jurisdiction is narrower than that of the US Supreme Court, as the US Supreme Court also has original jurisdiction over cases involving ambassadors and public ministers.",
       "hi": "सर्वोच्च न्यायालय का प्रारंभिक क्षेत्राधिकार एक संघीय संविधान की पहचान है। दिलचस्प बात यह है कि भारतीय सर्वोच्च न्यायालय का प्रारंभिक क्षेत्राधिकार अमेरिकी सर्वोच्च न्यायालय की तुलना में संकीर्ण है, क्योंकि अमेरिकी सर्वोच्च न्यायालय के पास राजदूतों और सार्वजनिक मंत्रियों से जुड़े मामलों पर भी प्रारंभिक क्षेत्राधिकार होता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p34_6_17",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13518,12 +14240,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "During the drafting of India's Constitution in 1947, Constitutional Advisor <b>B.N. Rau</b> travelled to Washington to consult US Supreme Court Justice Felix Frankfurter. Frankfurter warned that keeping 'Due process of law' had flooded American courts with policy disputes and burdened judges—persuading India's Constituent Assembly to adopt Japan's phrasing, 'Procedure established by law', instead.",
       "hi": "1947 में संविधान निर्माण के दौरान संवैधानिक सलाहकार <b>बी.एन. राव</b> ने अमेरिकी सुप्रीम कोर्ट के न्यायाधीश फेलिक्स फ्रैंकफर्टर से परामर्श किया था। फ्रैंकफर्टर ने चेतावनी दी कि 'कानून की उचित प्रक्रिया' (Due process of law) रखने से अमेरिकी न्यायालय नीतिगत विवादों के बोझ से दब गए थे—इसी सलाह के बाद भारत की संविधान सभा ने जापान की शब्दावली 'कानून द्वारा स्थापित प्रक्रिया' को चुना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p35_1_1",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13571,12 +14294,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Governor's office is modeled after the British colonial 'Provincial Governor' system, but with a crucial difference: in independent India, the Governor acts as a bridge between the Union and the State, ensuring the state government functions within the framework of the Constitution. Interestingly, a Governor can be appointed for two or more states simultaneously under the 7th Constitutional Amendment Act, 1956.",
       "hi": "राज्यपाल का पद ब्रिटिश औपनिवेशिक 'प्रांतीय गवर्नर' प्रणाली पर आधारित है, लेकिन एक महत्वपूर्ण अंतर के साथ: स्वतंत्र भारत में, राज्यपाल केंद्र और राज्य के बीच एक सेतु के रूप में कार्य करता है, यह सुनिश्चित करते हुए कि राज्य सरकार संविधान के दायरे में काम करे। दिलचस्प बात यह है कि 7वें संवैधानिक संशोधन अधिनियम, 1956 के तहत एक ही व्यक्ति को दो या दो से अधिक राज्यों के लिए राज्यपाल नियुक्त किया जा सकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p35_2_2",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13626,12 +14350,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 7th Constitutional Amendment Act (1956) introduced a significant change allowing the same person to be appointed as the Governor of two or more states. This ensures administrative flexibility in the federal structure.",
       "hi": "7वें संवैधानिक संशोधन अधिनियम (1956) ने एक महत्वपूर्ण बदलाव किया, जिसके तहत एक ही व्यक्ति को दो या दो से अधिक राज्यों का राज्यपाल नियुक्त किया जा सकता है। यह संघीय ढांचे में प्रशासनिक लचीलापन सुनिश्चित करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p35_3_3",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13679,12 +14404,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Karan Singh, son of Maharaja Hari Singh, was the only person who served as the Prime Minister of J&K (briefly), the elected Sadar-i-Riyasat of J&K (1952–1965), and subsequently the first Governor of J&K appointed by the President of India in 1965.",
       "hi": "महाराजा हरि सिंह के पुत्र डॉ. करण सिंह एकमात्र ऐसे व्यक्ति हैं जिन्होंने जम्मू-कश्मीर के सदर-ए-रियासत (1952–1965) के रूप में कार्य किया और बाद में 1965 में राष्ट्रपति द्वारा नियुक्त जम्मू-कश्मीर के पहले राज्यपाल बने।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p35_4_4",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13734,12 +14460,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When the 7th Constitutional Amendment Act (1956) allowed one Governor to oversee two or more states, it also stipulated that the Governor's emoluments and allowances would be allocated among those states in a proportion fixed by the President. Separately, <b>Satyapal Malik</b> (mentioned in pair 3) holds the historic distinction of being the <b>last Governor of the erstwhile state of Jammu & Kashmir</b> before its reorganisation into two Union Territories in 2019, while <b>Sarojini Naidu</b> was independent India's first woman Governor (United Provinces/UP, 1947).",
       "hi": "7वें संविधान संशोधन अधिनियम (1956) में जब एक ही राज्यपाल को दो या अधिक राज्यों का प्रभार देने की अनुमति दी गई, तो यह भी तय हुआ कि उसका वेतन व भत्ते राष्ट्रपति द्वारा निर्धारित अनुपात में संबंधित राज्यों के बीच बाँटे जाएँगे। इसी प्रश्न में उल्लिखित <b>सत्यपाल मलिक</b> के नाम यह ऐतिहासिक तथ्य है कि वे 2019 में केंद्र शासित प्रदेशों में पुनर्गठन से पहले <b>जम्मू-कश्मीर राज्य के अंतिम राज्यपाल</b> थे, जबकि <b>सरोजिनी नायडू</b> स्वतंत्र भारत की पहली महिला राज्यपाल (संयुक्त प्रांत/उत्तर प्रदेश, 1947) थीं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p35_5_5",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13789,12 +14516,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In the landmark <i>Nabam Rebia v. Deputy Speaker (2016)</i> judgment (arising from the Arunachal Pradesh political crisis), a five-judge Constitution Bench of the Supreme Court settled a fierce debate over Article 174: a Governor <b>cannot act independently</b> to summon, prorogue, or dissolve the State Legislative Assembly, and is strictly bound by the aid and advice of the Chief Minister and Council of Ministers so long as the government enjoys majority support.",
       "hi": "अरुणाचल प्रदेश के राजनीतिक संकट से उपजे ऐतिहासिक <i>नबाम रेबिया बनाम डिप्टी स्पीकर (2016)</i> वाद में सर्वोच्च न्यायालय की पाँच-न्यायाधीशों की संविधान पीठ ने अनुच्छेद 174 पर बड़ा फैसला सुनाया: राज्यपाल विधानसभा का सत्र बुलाने, सत्रावसान करने या उसे भंग करने का निर्णय <b>स्वविवेक से नहीं</b> ले सकता, बल्कि जब तक सरकार को बहुमत प्राप्त है, तब तक वह मुख्यमंत्री व मंत्रिपरिषद की सलाह से बँधा होता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p36_1_6",
     "subject": "Polity",
-    "topic": "Governor & State Bills",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -13844,12 +14572,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In the Draft Constitution of 1948, the clause corresponding to Article 200 originally proposed a strict <b>six-week time limit</b> for the Governor to return a bill. On 30 July 1949, Dr. B.R. Ambedkar moved an amendment in the Constituent Assembly replacing 'six weeks' with <b>'as soon as possible'</b>—specifically hoping Governors would act even faster than six weeks, though the wording later sparked major constitutional disputes between Governors and elected state governments.",
       "hi": "1948 के संविधान प्रारूप में अनुच्छेद 200 के समतुल्य प्रावधान में राज्यपाल द्वारा विधेयक लौटाने के लिए <b>6 सप्ताह की निश्चित समय-सीमा</b> प्रस्तावित थी। 30 जुलाई 1949 को डॉ. भीमराव आंबेडकर ने संविधान सभा में संशोधन रखकर '6 सप्ताह' को हटाकर <b>'यथाशीघ्र' (as soon as possible)</b> शब्द जुड़वाया—उनकी मंशा थी कि राज्यपाल 6 सप्ताह से भी कम समय में निर्णय लें, किंतु आगे चलकर यही शब्द राज्यों और राज्यपालों के बीच बड़े संवैधानिक विवादों का केंद्र बन गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p36_2_1",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -13897,12 +14626,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When the Constitution came into force in 1950, India's legislative landscape looked very different—states like <b>West Bengal</b>, <b>Punjab</b>, and <b>Madras (Tamil Nadu)</b> all had Legislative Councils, while states like Andhra Pradesh and Telangana did not exist in their present form. Because Article 169 makes creating or abolishing a Council much easier than a full Constitutional Amendment, West Bengal (1969), Punjab (1970), and Tamil Nadu (1986) abolished their Councils—leaving Parliament's flexibility directly visible in India's bicameral map.",
       "hi": "1950 में संविधान लागू होने के समय <b>पश्चिम बंगाल</b>, <b>पंजाब</b> और <b>मद्रास (तमिलनाडु)</b> जैसे राज्यों में विधान परिषद अस्तित्व में थी। चूँकि अनुच्छेद 169 विधान परिषद के सृजन व समाप्ति की प्रक्रिया को सामान्य संविधान संशोधन से सरल बनाता है, इसलिए आगे चलकर पश्चिम बंगाल (1969), पंजाब (1970) और तमिलनाडु (1986) ने अपनी विधान परिषदें समाप्त कर दीं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p36_3_2",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -13950,12 +14680,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Legislative Council is often called a 'House of Elders' because it provides a platform for experts, teachers, and graduates to contribute to law-making without the pressures of direct electoral politics. Interestingly, the total number of members in a Legislative Council cannot exceed one-third of the total number of members in the Legislative Assembly of that state, but it must have at least 40 members.",
       "hi": "विधान परिषद को अक्सर 'बुजुर्गों का सदन' कहा जाता है क्योंकि यह विशेषज्ञों, शिक्षकों और स्नातकों को प्रत्यक्ष चुनावी राजनीति के दबाव के बिना कानून बनाने में योगदान देने का मंच प्रदान करता है। दिलचस्प बात यह है कि विधान परिषद में सदस्यों की कुल संख्या उस राज्य की विधानसभा के सदस्यों की कुल संख्या के एक-तिहाई से अधिक नहीं हो सकती, लेकिन इसमें कम से कम 40 सदस्य होने अनिवार्य हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p36_4_3",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -14005,12 +14736,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 84th Constitutional Amendment Act, 2001, extended the freeze on the total number of seats in the Lok Sabha and State Legislative Assemblies based on the 1971 census until the first census after 2026. This was done to prevent states from being penalized for successfully implementing family planning programs.",
       "hi": "84वें संवैधानिक संशोधन अधिनियम, 2001 ने लोकसभा और राज्य विधानसभाओं में सीटों की कुल संख्या पर 1971 की जनगणना के आधार पर लगी रोक को 2026 के बाद की पहली जनगणना तक बढ़ा दिया। यह इसलिए किया गया ताकि परिवार नियोजन कार्यक्रमों को सफलतापूर्वक लागू करने वाले राज्यों को सीटों की संख्या कम होने का दंड न मिले।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p36_5_4",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -14060,12 +14792,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of a bicameral legislature in Indian provinces originated with the Government of India Act of 1935, which established provincial upper houses for the first time in major provinces like Madras, Bombay, Bengal, United Provinces, Bihar, and Assam, heavily mirroring British parliamentary traditions.",
       "hi": "भारतीय प्रांतों में द्विसदनीय विधायिका की अवधारणा भारत सरकार अधिनियम, 1935 (Government of India Act 1935) से शुरू हुई थी, जिसने मद्रास, बॉम्बे, बंगाल, संयुक्त प्रांत, बिहार और असम जैसे प्रमुख प्रांतों में पहली बार प्रांतीय उच्च सदनों की स्थापना की थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p36_6_5",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -14113,12 +14846,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The largest Legislative Assembly in India is in Uttar Pradesh with 403 elected members, reflecting its massive population weight, whereas Sikkim has the smallest assembly with only 32 members, highlighting how the Constitution balances representation across vastly different states.",
       "hi": "भारत में सबसे बड़ी विधानसभा उत्तर प्रदेश में है जिसमें 403 निर्वाचित सदस्य हैं, जो इसके भारी जनसँख्या भार को दर्शाती है, जबकि सिक्किम में केवल 32 सदस्यों के साथ सबसे छोटी विधानसभा है, जो यह उजागर करती है कि संविधान कैसे अत्यधिक भिन्न राज्यों में प्रतिनिधित्व को संतुलित करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p37_1_6",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -14166,12 +14900,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The universal adult suffrage embedded in Article 170 transformed Indian democracy at independence by granting voting rights to millions of citizens simultaneously, regardless of gender, property, or education—making India's first general elections the largest democratic exercise in human history.",
       "hi": "अनुच्छेद 170 में निहित सार्वभौमिक वयस्क मताधिकार ने स्वतंत्रता के समय भारत में करोड़ों नागरिकों को लिंग, संपत्ति या शिक्षा के भेदभाव के बिना मतदान का अधिकार देकर भारतीय लोकतंत्र को बदल दिया—जिससे भारत के पहले आम चुनाव मानव इतिहास का सबसे बड़ा लोकतांत्रिक अभ्यास बन गए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p37_2_7",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -14219,12 +14954,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Bihar has a bicameral legislature with a 75-seat Legislative Council (Vidhan Parishad), which acts as a permanent revising chamber that cannot be dissolved, unlike the 243-seat Legislative Assembly.",
       "hi": "बिहार में द्विसदनीय विधायिका है जिसमें 75 सीटों वाली विधान परिषद है, जो एक स्थायी सदन है जिसे भंग नहीं किया जा सकता, जबकि 243 सीटों वाली विधानसभा भंग हो सकती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p37_3_8",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -14272,12 +15008,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The <b>Bihar Legislative Council (Bihar Vidhan Parishad)</b> is older than independent India itself! Following the separation of Bihar and Orissa from Bengal Presidency, its very first sitting was held on <b>20 January 1913</b> at Bankipore (Patna), giving Bihar more than a century of continuous bicameral heritage—and its 75 seats break down neatly as 27 elected by MLAs, 24 by Local Authorities, 6 by Graduates, 6 by Teachers, and 12 nominated by the Governor.",
       "hi": "<b>बिहार विधान परिषद</b> आज़ाद भारत से भी पुरानी ऐतिहासिक संस्था है! बंगाल प्रेसीडेंसी से बिहार व उड़ीसा के अलग होने के बाद इसकी पहली बैठक <b>20 जनवरी 1913</b> को बाँकीपुर (पटना) में हुई थी। आज इसकी 75 सीटों का विभाजन इस प्रकार है—27 विधानसभा सदस्यों द्वारा, 24 स्थानीय निकायों द्वारा, 6 स्नातकों द्वारा, 6 शिक्षकों द्वारा निर्वाचित तथा 12 राज्यपाल द्वारा मनोनीत।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p37_4_9",
     "subject": "Polity",
-    "topic": "Parliamentary & Financial Functionaries",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -14325,12 +15062,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The office of the Speaker in India is modeled directly on the British 'Speaker of the House of Commons', where convention dictates absolute political impartiality—meaning upon election, a British Speaker traditionally severs all formal ties with their political party, a noble convention partially mirrored in Indian parliamentary democracy.",
       "hi": "भारत में स्पीकर के पद को सीधे ब्रिटिश 'हाउस ऑफ़ कॉमन्स के स्पीकर' की तर्ज पर तैयार किया गया है, जहाँ परंपरा पूर्ण राजनीतिक निष्पक्षता तय करती है—यानी चुने जाने पर ब्रिटिश स्पीकर पारंपरिक रूप से अपने राजनीतिक दल से सभी औपचारिक संबंध तोड़ लेते हैं, जो भारतीय संसदीय लोकतंत्र में भी आंशिक रूप से झलकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p37_5_10",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -14380,12 +15118,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of collective cabinet responsibility originated in 18th-century Britain during the reign of King George I, when the King stopped attending cabinet meetings and ministers began acting as a unified team led by the Prime Minister to face Parliament.",
       "hi": "सामूहिक कैबिनेट उत्तरदायित्व की अवधारणा 18वीं शताब्दी में ब्रिटेन में किंग जॉर्ज प्रथम के शासनकाल के दौरान शुरू हुई थी, जब राजा ने कैबिनेट बैठकों में जाना बंद कर दिया और मंत्रियों ने संसद का सामना करने के लिए प्रधानमंत्री के नेतृत्व में एक एकजुट टीम के रूप में काम करना शुरू किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p37_6_11",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -14435,12 +15174,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Unlike State Chief Ministers who submit their resignation letters to the Governor, the Chief Minister of Delhi or Puducherry submits their resignation directly to the President of India!",
       "hi": "राज्य के मुख्यमंत्रियों के विपरीत (जो अपना त्यागपत्र राज्यपाल को सौंपते हैं), दिल्ली या पुडुचेरी के मुख्यमंत्री अपना त्यागपत्र सीधे भारत के राष्ट्रपति को सौंपते हैं!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p37_7_12",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -14488,12 +15228,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Indian Constitution hides a remarkable numerical pattern between Union and State Legislature procedures: simply adding <b>+90</b> turns Parliament's Language (<b>120</b>), Judicial Conduct Bar (<b>121</b>), and Courts Bar (<b>122</b>) into State Legislature articles <b>210, 211, and 212</b>—while adding <b>+89</b> turns the Attorney General's floor rights (<b>88</b>) into the Advocate General's floor rights (<b>177</b>). Remembering that one rule instantly locks 8 favourite BPSC Prelims articles.",
       "hi": "भारतीय संविधान में संघ और राज्य विधायिका के अनुच्छेदों के बीच एक अद्भुत गणितीय पैटर्न छिपा है: संसद के भाषा (<b>120</b>), न्यायाधीश आचरण रोक (<b>121</b>) और न्यायालय हस्तक्षेप रोक (<b>122</b>) के अनुच्छेदों में सीधे <b>+90</b> जोड़ते ही राज्य विधानमंडल के अनुच्छेद <b>210, 211 और 212</b> मिल जाते हैं—वहीं महान्यायवादी के अधिकार (<b>88</b>) में <b>+89</b> जोड़ते ही महाधिवक्ता का अनुच्छेद <b>177</b> प्राप्त होता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p38_1_1",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -14541,12 +15282,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 114th Constitutional Amendment Bill was introduced to raise the retirement age of High Court judges from 62 to 65 years to match the Supreme Court, but it lapsed without being passed by Parliament!",
       "hi": "उच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु 62 से बढ़ाकर 65 वर्ष करने के लिए 114वां संविधान संशोधन विधेयक लाया गया था, परंतु संसद में पारित न होने के कारण यह व्यपगत (lapse) हो गया!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p38_2_2",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -14594,12 +15336,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Did you know that the retirement age of High Court judges was originally 60 years under the original 1950 Constitution, but it was raised to 62 years in 1963 by the 15th Constitutional Amendment? Interestingly, there is a long-standing political and legal debate in India advocating to raise the High Court retirement age to 65 to match Supreme Court judges and reduce massive judicial backlog.",
       "hi": "क्या आप जानते हैं कि मूल 1950 के संविधान के तहत उच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति की आयु मूल रूप से 60 वर्ष थी, जिसे 1963 में 15वें संविधान संशोधन द्वारा बढ़ाकर 62 वर्ष कर दिया गया था? दिलचस्प बात यह है कि भारत में उच्च न्यायालय की सेवानिवृत्ति की आयु को सर्वोच्च न्यायालय के न्यायाधीशों के बराबर 62 से बढ़ाकर 65 करने की वकालत करने वाली एक लंबी राजनीतिक और कानूनी बहस चली आ रही है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p38_3_3",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -14647,12 +15390,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of judicial review empowers Indian High Courts under Article 226 and the Supreme Court under Article 32 to act as guardians of the Constitution, ensuring that even traditional religious personal laws must withstand the acid test of fundamental rights and gender equality.",
       "hi": "न्यायिक समीक्षा की अवधारणा भारतीय उच्च न्यायालयों को अनुच्छेद 226 के तहत और सर्वोच्च न्यायालय को अनुच्छेद 32 के तहत संविधान के संरक्षक के रूप में कार्य करने का अधिकार देती है, जिससे यह सुनिश्चित होता है कि पारंपरिक धार्मिक व्यक्तिगत कानून भी मौलिक अधिकारों और लैंगिक समानता की अग्निपरीक्षा पर खरे उतरें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p38_4_4",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -14702,12 +15446,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "<b>Patna High Court</b> was inaugurated on <b>3 February 1916</b> — nearly four years after Bihar and Orissa were separated from Bengal Presidency in 1912 — and its foundation stone was laid by <b>Viceroy Lord Hardinge</b> in 1913. Interestingly, before 1950, the territory of Bihar was briefly served by both Patna HC and the newly carved Orissa HC (created in 1948), while <b>Calcutta High Court</b> still handles cases from the Andaman and Nicobar Islands via a permanent circuit bench at <b>Sri Vijaya Puram (Port Blair)</b>.",
       "hi": "<b>पटना उच्च न्यायालय</b> की स्थापना <b>3 फरवरी 1916</b> को हुई थी — 1912 में बंगाल प्रेसीडेंसी से बिहार एवं उड़ीसा के अलग होने के लगभग चार वर्ष बाद — और 1913 में इसकी आधारशिला <b>वायसराय लॉर्ड हार्डिंग</b> ने रखी थी। 1948 में ओडिशा उच्च न्यायालय के गठन से पहले तक ओडिशा भी पटना HC के क्षेत्राधिकार में था, जबकि <b>कलकत्ता उच्च न्यायालय</b> आज भी अंडमान एवं निकोबार द्वीप समूह के मामले <b>श्री विजय पुरम (पोर्ट ब्लेयर)</b> स्थित अपनी सर्किट बेंच से सुनता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p38_5_5",
     "subject": "Polity",
-    "topic": "High Court",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -14755,12 +15500,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The legal battle over the Ram Janmabhoomi-Babri Masjid site is one of the longest-running property disputes in modern Indian judicial history, originating with civil suits filed in the late 19th century (such as the suit by Mahant Raghubar Das in 1885) before culminating in the historic Supreme Court judgment in November 2019.",
       "hi": "राम जन्मभूमि-बाबरी मस्जिद स्थल को लेकर कानूनी लड़ाई आधुनिक भारतीय न्यायिक इतिहास में सबसे लंबे समय तक चलने वाले संपत्ति विवादों में से एक है, जिसकी शुरुआत 19वीं सदी के अंत में दायर दीवानी मुकदमों (जैसे 1885 में महंत रघुबर दास द्वारा दायर मुकदमा) से हुई थी और जिसका समापन नवंबर 2019 में ऐतिहासिक उच्चतम न्यायालय के फैसले के साथ हुआ।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p38_6_1",
     "subject": "Polity",
-    "topic": "Centre-State Legislative Relations",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -14810,12 +15556,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Sarkaria Commission's massive 1,600-page report famously warned that Article 356 (President's Rule) should be used 'very sparingly, in extreme cases, as a measure of last resort'—a warning that fundamentally shaped modern Indian federal jurisprudence and judicial review.",
       "hi": "सरकारिया आयोग की 1,600 पृष्ठों की भारी-भरकम रिपोर्ट में प्रसिद्ध रूप से चेतावनी दी गई थी कि अनुच्छेद 356 (राष्ट्रपति शासन) का उपयोग 'बहुत कम, अत्यधिक मामलों में, अंतिम उपाय के रूप में' किया जाना चाहिए—यह चेतावनी जिसने आधुनिक भारतीय संघीय न्यायशास्त्र और न्यायिक समीक्षा को मौलिक रूप से आकार दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p39_1_2",
     "subject": "Polity",
-    "topic": "Centre-State Legislative Relations",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -14863,12 +15610,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Article 253 ensures that India can uphold its international obligations under Vienna Conventions and global treaties seamlessly without being stalled by domestic federal gridlocks or individual state objections—embodying the principle that international treaties signed by the Union are binding on the entire nation.",
       "hi": "अनुच्छेद 253 यह सुनिश्चित करता है कि भारत वियना सम्मेलनों और वैश्विक संधियों के तहत अपने अंतरराष्ट्रीय दायित्वों को घरेलू संघीय गतिरोधों या व्यक्तिगत राज्यों की आपत्तियों से बाधित हुए बिना निर्बाध रूप से निभा सके—जो इस सिद्धांत का प्रतीक है कि संघ द्वारा हस्ताक्षरित अंतरराष्ट्रीय संधियाँ पूरे राष्ट्र पर बाध्यकारी हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p39_2_1",
     "subject": "Polity",
-    "topic": "Emergency Provisions",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -14916,12 +15664,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 1975 National Emergency was the only one declared on the grounds of 'internal disturbance'. Following its controversial implementation, the 44th Amendment was enacted to ensure that such a drastic step could never again be taken without strict parliamentary oversight and written cabinet approval.",
       "hi": "1975 का राष्ट्रीय आपातकाल एकमात्र ऐसा आपातकाल था जिसे 'आंतरिक अशांति' के आधार पर घोषित किया गया था। इसके विवादास्पद कार्यान्वयन के बाद, 44वां संशोधन अधिनियमित किया गया ताकि यह सुनिश्चित किया जा सके कि भविष्य में कभी भी संसद की सख्त निगरानी और कैबिनेट की लिखित मंजूरी के बिना ऐसा कठोर कदम न उठाया जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p39_3_2",
     "subject": "Polity",
-    "topic": "Emergency Provisions",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -14969,12 +15718,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 1975 National Emergency was the only one declared on the ground of 'internal disturbance'. Following its controversial implementation, the 44th Amendment was introduced to ensure that such drastic measures could never again be taken without the collective, written consent of the Union Cabinet.",
       "hi": "1975 का राष्ट्रीय आपातकाल एकमात्र ऐसा आपातकाल था जिसे 'आंतरिक अशांति' के आधार पर घोषित किया गया था। इसके विवादास्पद कार्यान्वयन के बाद, 44वां संशोधन लाया गया ताकि यह सुनिश्चित किया जा सके कि केंद्रीय मंत्रिमंडल की सामूहिक, लिखित सहमति के बिना ऐसे कठोर कदम दोबारा कभी न उठाए जा सकें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p39_4_3",
     "subject": "Polity",
-    "topic": "Emergency Provisions",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -15024,12 +15774,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "National Emergency under Article 352 has been proclaimed <b>three times</b> in independent India: <b>1962</b> (Chinese aggression), <b>1971</b> (Indo-Pak war), and <b>1975</b> (internal disturbance). In June 1975, President <b>Fakhruddin Ali Ahmed</b> signed the proclamation before the Union Cabinet even met — the exact episode that prompted the <b>44th Amendment (1978)</b> to make written Cabinet advice mandatory. Meanwhile, India has faced <b>zero</b> Financial Emergencies (Art. 360) even during the 1991 balance-of-payments crisis.",
       "hi": "स्वतंत्र भारत में अनुच्छेद 352 के तहत राष्ट्रीय आपातकाल <b>तीन बार</b> लागू हुआ है: <b>1962</b> (चीन आक्रमण), <b>1971</b> (भारत-पाक युद्ध), और <b>1975</b> (आंतरिक अशांति)। जून 1975 में राष्ट्रपति <b>फखरुद्दीन अली अहमद</b> ने मंत्रिमंडल की बैठक से पहले ही उद्घोषणा पर हस्ताक्षर कर दिए थे — इसी घटना के कारण <b>44वें संशोधन (1978)</b> द्वारा मंत्रिमंडल की लिखित सलाह अनिवार्य की गई। वहीं, 1991 के गंभीर आर्थिक संकट के बावजूद भारत में <b>वित्तीय आपातकाल (अनुच्छेद 360)</b> कभी नहीं लगाया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p39_5_4",
     "subject": "Polity",
-    "topic": "Chief Minister & Governor",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -15077,12 +15828,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The first instance of President's Rule in India was imposed in the Punjab state in 1951. Interestingly, the 'otherwise' clause was heavily debated in the Constituent Assembly, with Dr. B.R. Ambedkar defending it as a 'dead letter' that would only be used as a last resort to protect the federal structure.",
       "hi": "भारत में पहली बार राष्ट्रपति शासन 1951 में पंजाब राज्य में लागू किया गया था। दिलचस्प बात यह है कि संविधान सभा में 'अन्यथा' खंड पर भारी बहस हुई थी, जिसमें डॉ. बी.आर. अंबेडकर ने इसे 'मृत पत्र' (dead letter) के रूप में बचाव करते हुए कहा था कि इसका उपयोग केवल संघीय ढांचे की रक्षा के लिए अंतिम उपाय के रूप में किया जाएगा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p40_1_6",
     "subject": "Polity",
-    "topic": "Emergency Provisions",
+    "topic": "Centre-State Relations & Emergency Provisions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -15132,12 +15884,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 44th Constitutional Amendment Act (1978) introduced the 'special majority' requirement and the 1-month approval window to prevent the misuse of emergency powers, as seen during the 1975-77 National Emergency. Before this, the executive had much wider latitude in maintaining emergency declarations.",
       "hi": "44वें संवैधानिक संशोधन अधिनियम (1978) ने 'विशेष बहुमत' की आवश्यकता और 1 महीने की अनुमोदन समय-सीमा पेश की ताकि आपातकालीन शक्तियों के दुरुपयोग को रोका जा सके, जैसा कि 1975-77 के राष्ट्रीय आपातकाल के दौरान देखा गया था। इससे पहले, कार्यपालिका के पास आपातकालीन घोषणाओं को बनाए रखने में बहुत अधिक छूट थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p40_2_1",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -15187,12 +15940,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Originally designed as the <b>'balancing wheel of Indian fiscal federalism'</b>, the Finance Commission lost considerable clout for decades when the extra-constitutional <b>Planning Commission</b> began routing massive discretionary grants directly to States. With the Planning Commission abolished and replaced by <b>NITI Aayog (1 January 2015)</b> — which holds no grant-allocating power — the Article 280 Finance Commission has regained its pre-eminent constitutional role over Centre–State revenue transfers.",
       "hi": "संविधान निर्माताओं ने वित्त आयोग को <b>'भारतीय राजकोषीय संघवाद का संतुलन चक्र'</b> बनाया था, किंतु दशकों तक गैर-संवैधानिक <b>योजना आयोग</b> द्वारा राज्यों को सीधे विवेकाधीन अनुदान बाँटने से इसकी भूमिका सीमित रही। <b>1 जनवरी 2015</b> को योजना आयोग की जगह <b>नीति आयोग</b> बनने (जिसके पास अनुदान बाँटने की शक्ति नहीं है) के बाद अनुच्छेद 280 वाले वित्त आयोग को केंद्र-राज्य राजस्व हस्तांतरण में पुनः शीर्ष संवैधानिक महत्व प्राप्त हो गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p40_3_2",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -15242,12 +15996,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 1st Finance Commission was established in 1951 under the chairmanship of K.C. Neogy, laying down the foundational fiscal architecture that still governs federal revenue sharing in India today!",
       "hi": "प्रथम वित्त आयोग की स्थापना 1951 में के.सी. नियोगी की अध्यक्षता में की गई थी, जिसने भारत में संघीय राजस्व बंटवारे के मूलभूत ढाँचे की नींव रखी थी!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p40_4_3",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -15295,12 +16050,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In the 15th Finance Commission's horizontal formula, <b>Income Distance carries the single highest weight (45%)</b> — measuring how far a State's per capita income lags behind the richest benchmark State (Haryana). Because of this equity principle, populous lower-income States like <b>Uttar Pradesh and Bihar</b> receive the largest absolute shares of central tax devolution to bridge regional infrastructure gaps. Notably, 15th FC Chairman <b>N.K. Singh</b> himself served as a Rajya Sabha MP from Bihar.",
       "hi": "15वें वित्त आयोग के क्षैतिज सूत्र में <b>आय अंतर (Income Distance) का सर्वाधिक भारांक (45%)</b> रखा गया है — जो मापता है कि किसी राज्य की प्रति व्यक्ति आय शीर्ष मानक राज्य (हरियाणा) से कितनी कम है। इसी समता सिद्धांत के कारण <b>उत्तर प्रदेश और बिहार</b> जैसे अधिक आबादी व कम प्रति व्यक्ति आय वाले राज्यों को केंद्रीय कर हस्तांतरण का सर्वाधिक हिस्सा मिलता है ताकि क्षेत्रीय असमानता घटाई जा सके। उल्लेखनीय है कि 15वें वित्त आयोग के अध्यक्ष <b>एन.के. सिंह</b> स्वयं बिहार से राज्यसभा सांसद रह चुके हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p41_1_4",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15348,12 +16104,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Unlike members of the UPSC or CAG who are constitutionally barred from further employment after tenure, members of the Finance Commission are eligible for re-appointment under the 1951 Act!",
       "hi": "UPSC के सदस्यों या CAG के विपरीत (जो कार्यकाल के बाद पुनर्नियुक्ति के लिए पात्र नहीं होते), वित्त आयोग के सदस्य 1951 के अधिनियम के तहत पुनर्नियुक्ति के लिए पात्र होते हैं!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p41_2_5",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15401,12 +16158,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 1st Finance Commission was established in 1951 under the chairmanship of K.C. Neogy. Historically, it is one of India's few constitutional bodies whose recommendations have been accepted nearly 100% in practice by successive Central governments despite being formally advisory.",
       "hi": "प्रथम वित्त आयोग का गठन 1951 में के. सी. नियोगी की अध्यक्षता में किया गया था। भारत के संवैधानिक इतिहास में वित्त आयोग एक ऐसा निकाय है जिसकी सलाहकारी प्रकृति के बावजूद इसकी सिफारिशों को केंद्र सरकारों द्वारा लगभग 100% स्वीकार किया जाता रहा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p41_3_6",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15454,12 +16212,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Dr. C. Rangarajan served as the 19th Governor of the Reserve Bank of India (1992–1997) during India's crucial post-1991 economic liberalization phase, before being selected to head the 12th Finance Commission.",
       "hi": "डॉ. सी. रंगराजन ने 12वें वित्त आयोग का अध्यक्ष बनने से पहले 1992 से 1997 तक भारतीय रिजर्व बैंक (RBI) के 19वें गवर्नर के रूप में कार्य किया था और 1991 के आर्थिक उदारीकरण सुधारों को लागू करने में अहम भूमिका निभाई थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p41_4_7",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15509,12 +16268,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Shaktikanta Das was originally appointed as a full-time member of the 15th Finance Commission in November 2017, but resigned in December 2018 to take over as the 25th Governor of the Reserve Bank of India — opening the slot filled by Ajay Narayan Jha. Also, because of the COVID-19 disruption and the reorganization of Jammu & Kashmir, the 15th Finance Commission became unique in Indian history for presenting two reports covering a six-year period (2020–21 and 2021–26) instead of the usual five.",
       "hi": "शक्तिकांत दास को नवंबर 2017 में मूल रूप से 15वें वित्त आयोग का पूर्णकालिक सदस्य नियुक्त किया गया था, लेकिन दिसंबर 2018 में भारतीय रिज़र्व बैंक के 25वें गवर्नर का पद संभालने हेतु उन्होंने इस्तीफा दे दिया — और उनके स्थान पर अजय नारायण झा को नियुक्त किया गया। साथ ही, कोविड-19 महामारी और जम्मू-कश्मीर के पुनर्गठन के कारण 15वाँ वित्त आयोग भारतीय इतिहास में पाँच के बजाय छह वर्षों (2020–21 तथा 2021–26) हेतु दो रिपोर्ट प्रस्तुत करने वाला अनूठा आयोग बना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p42_9_1",
     "subject": "Polity",
-    "topic": "Constitutional Bodies (Election Commission)",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15564,12 +16324,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Election Commission of India was established on 25th January 1950, a day before India became a Republic. To commemorate this, 25th January is celebrated annually as 'National Voters' Day' to encourage more young voters to take part in the political process.",
       "hi": "भारतीय निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई थी, जो भारत के गणतंत्र बनने से एक दिन पहले का दिन है। इसी उपलक्ष्य में, हर साल 25 जनवरी को 'राष्ट्रीय मतदाता दिवस' के रूप में मनाया जाता है ताकि अधिक से अधिक युवाओं को राजनीतिक प्रक्रिया में भाग लेने के लिए प्रोत्साहित किया जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p42_10_2",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15619,12 +16380,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term 'By-election' is derived from the idea of an election held 'by the side' of the main general election process. Interestingly, in some countries, if a vacancy occurs very close to the end of a term, the seat remains vacant until the next general election to save public expenditure.",
       "hi": "'उप-चुनाव' (By-election) शब्द का अर्थ मुख्य आम चुनाव प्रक्रिया के 'अतिरिक्त' या 'साइड' में होने वाले चुनाव से है। दिलचस्प बात यह है कि कुछ देशों में, यदि कार्यकाल समाप्त होने के बहुत करीब रिक्ति होती है, तो सार्वजनिक व्यय बचाने के लिए उस सीट को अगले आम चुनाव तक खाली छोड़ दिया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p43_1_3",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15672,12 +16434,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before the 61st Amendment, the voting age was 21 years, a standard set by the original Constitution. The reduction to 18 years was a response to the growing political awareness among the youth, effectively adding millions of new voters to the electoral rolls, which significantly impacted the 1989 General Elections.",
       "hi": "61वें संशोधन से पहले, मतदान की आयु 21 वर्ष थी, जो मूल संविधान द्वारा निर्धारित एक मानक था। 18 वर्ष तक की कमी युवाओं के बीच बढ़ती राजनीतिक जागरूकता का परिणाम थी, जिसने प्रभावी रूप से लाखों नए मतदाताओं को मतदाता सूची में जोड़ा, जिसका 1989 के आम चुनावों पर गहरा प्रभाव पड़ा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p43_2_4",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15725,12 +16488,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The reduction of the voting age to 18 was a major step in making India's democracy more inclusive. It added millions of young voters to the electoral rolls, significantly increasing the youth's influence in shaping the country's political landscape.",
       "hi": "मतदान की आयु को 18 वर्ष करना भारत के लोकतंत्र को अधिक समावेशी बनाने की दिशा में एक बड़ा कदम था। इसने मतदाता सूची में लाखों युवा मतदाताओं को जोड़ा, जिससे देश के राजनीतिक परिदृश्य को आकार देने में युवाओं का प्रभाव काफी बढ़ गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p43_3_5",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15780,12 +16544,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Simultaneous elections are not new to India — the first four General Elections in 1951–52, 1957, 1962, and 1967 were all held together for the Lok Sabha and State Legislative Assemblies. The cycle first broke in 1968–69 due to premature dissolutions of some Assemblies and accelerated with the early dissolution of the Lok Sabha in December 1970; even today, four states — Andhra Pradesh, Odisha, Arunachal Pradesh, and Sikkim — hold their Assembly polls alongside the Lok Sabha election.",
       "hi": "भारत में एक साथ चुनाव कोई नया विचार नहीं है — 1951–52, 1957, 1962 और 1967 के प्रथम चार आम चुनाव लोकसभा और राज्य विधानसभाओं के लिए एक साथ ही कराए गए थे। यह चक्र पहली बार 1968–69 में कुछ विधानसभाओं के समयपूर्व भंग होने से टूटा और दिसंबर 1970 में लोकसभा के समयपूर्व विघटन से पूरी तरह अलग हो गया; आज भी चार राज्य — आंध्र प्रदेश, ओडिशा, अरुणाचल प्रदेश और सिक्किम — अपने विधानसभा चुनाव लोकसभा के साथ ही कराते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p43_4_6",
     "subject": "Polity",
-    "topic": "Constitutional Bodies (Election Commission)",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15833,12 +16598,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Election Commission of India was established on January 25, 1950, a day before India became a Republic. To commemorate this, January 25 is celebrated as 'National Voters' Day' across the country to encourage young voters to participate in the democratic process.",
       "hi": "भारत के चुनाव आयोग की स्थापना 25 जनवरी 1950 को हुई थी, जो भारत के गणतंत्र बनने से एक दिन पहले का दिन है। इसी उपलक्ष्य में, युवाओं को लोकतांत्रिक प्रक्रिया में भाग लेने के लिए प्रोत्साहित करने हेतु हर साल 25 जनवरी को पूरे देश में 'राष्ट्रीय मतदाता दिवस' मनाया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p43_5_7",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15888,12 +16654,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The VVPAT system was introduced following a Supreme Court directive in the case of Subramanian Swamy v. Election Commission of India (2013), which emphasized that a paper trail is an indispensable requirement for free and fair elections. This ensures that the voter's intent is accurately captured and verifiable.",
       "hi": "VVPAT प्रणाली को सुब्रमण्यम स्वामी बनाम भारत निर्वाचन आयोग (2013) मामले में सर्वोच्च न्यायालय के निर्देश के बाद पेश किया गया था, जिसमें इस बात पर जोर दिया गया था कि स्वतंत्र और निष्पक्ष चुनावों के लिए पेपर ट्रेल एक अनिवार्य आवश्यकता है। यह सुनिश्चित करता है कि मतदाता का इरादा सटीक रूप से दर्ज और सत्यापन योग्य हो।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p44_1_1",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -15943,12 +16710,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "In 2016, the Election Commission amended Paragraph 6C of the Symbols Order so that a recognized party's status is reviewed after every <b>two consecutive general elections (10 years)</b> instead of just one — a safeguard that briefly protected parties like BSP, CPI, and NCP after the 2019 polls before the April 2023 review. Also, the <b>National People's Party (NPP)</b>, founded by former Lok Sabha Speaker P. A. Sangma with the 'Book' symbol, became the first political party from <b>North-East India</b> to earn National Party status (in 2019).",
       "hi": "वर्ष 2016 में निर्वाचन आयोग ने प्रतीक आदेश के पैरा 6C में संशोधन कर यह प्रावधान किया कि किसी मान्यता-प्राप्त दल के दर्जे की समीक्षा एक के बजाय प्रत्येक <b>दो लगातार आम चुनावों (10 वर्ष)</b> के बाद की जाएगी — इसी सुरक्षा ने अप्रैल 2023 की समीक्षा से पूर्व 2019 में BSP, CPI और NCP का दर्जा कुछ समय तक बचाए रखा। साथ ही, पूर्व लोकसभा अध्यक्ष पी. ए. संगमा द्वारा स्थापित <b>नेशनल पीपुल्स पार्टी (NPP)</b> ('पुस्तक' चिह्न) वर्ष 2019 में राष्ट्रीय दल का दर्जा पाने वाली <b>पूर्वोत्तर भारत</b> की पहली राजनीतिक पार्टी बनी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p44_2_2",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -15998,12 +16766,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Election Commission of India was established on January 25, 1950, which is now celebrated as National Voters' Day. Interestingly, the ECI has the power to derecognize a party if it fails to meet the criteria for two consecutive election cycles, ensuring that the 'National' tag remains a reflection of current public support.",
       "hi": "भारत निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई थी, जिसे अब 'राष्ट्रीय मतदाता दिवस' के रूप में मनाया जाता है। दिलचस्प बात यह है कि ECI के पास किसी पार्टी को मान्यता रद्द करने की शक्ति है यदि वह लगातार दो चुनावी चक्रों में मानदंडों को पूरा करने में विफल रहती है, जिससे यह सुनिश्चित होता है कि 'राष्ट्रीय' टैग वर्तमान जनसमर्थन का प्रतिबिंब बना रहे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p44_3_3",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -16051,12 +16820,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "At just 46 years old in March 1998, G.M.C. Balayogi became both the <b>youngest Speaker</b> and the <b>first Dalit Speaker</b> in the history of the Lok Sabha. He was also the second sitting Speaker to die in office (after G.V. Mavalankar in 1956); in his memory, the auditorium inside the Parliament Library Building in New Delhi is named the <b>G.M.C. Balayogi Auditorium</b>.",
       "hi": "मार्च 1998 में मात्र 46 वर्ष की आयु में जी.एम.सी. बालयोगी लोकसभा के इतिहास के <b>सबसे युवा अध्यक्ष</b> और <b>प्रथम दलित अध्यक्ष</b> बने थे। वे पद पर रहते हुए दिवंगत होने वाले दूसरे अध्यक्ष भी थे (1956 में जी.वी. मावलंकर के बाद); उनकी स्मृति में नई दिल्ली स्थित संसद पुस्तकालय भवन के सभागार का नाम <b>जी.एम.सी. बालयोगी सभागार</b> रखा गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p44_4_4",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -16106,12 +16876,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The original Constitution of India did not even contain the phrase <i>\"political party.\"</i> It entered the constitutional text for the first time in 1985 via the <b>52nd Constitutional Amendment Act</b> (adding the <b>10th Schedule</b> / Anti-Defection Law)—meaning for nearly four decades, India's multiparty democracy ran solely on the Election Commission's administrative Symbols Order.",
       "hi": "भारत के मूल संविधान में <i>\"राजनीतिक दल\"</i> शब्द का कहीं उल्लेख तक नहीं था। यह शब्द पहली बार 1985 में <b>52वें संविधान संशोधन अधिनियम</b> (<b>10वीं अनुसूची</b> / दल-बदल विरोधी कानून) के माध्यम से संविधान में शामिल हुआ—अर्थात् लगभग चार दशकों तक भारत का बहुदलीय लोकतंत्र निर्वाचन आयोग के चुनाव चिह्न आदेश के सहारे चला।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p45_1_5",
     "subject": "Polity",
-    "topic": "Indian Polity & Elections",
+    "topic": "Elections, Political Parties & Anti-Defection",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -16159,12 +16930,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When India held its first general election in 1951–52, <b>14 national parties</b> initially contested the polls before the Election Commission tightened recognition rules and trimmed the list to just 4 (INC, PSP, CPI, and BJS). Notice also that NPP (2013) holds the distinction of becoming the first political party from North-East India to earn national party status (in 2019).",
       "hi": "भारत के पहले आम चुनाव (1951–52) में प्रारंभ में <b>14 राष्ट्रीय दलों</b> ने हिस्सा लिया था, जिसके बाद निर्वाचन आयोग ने मान्यता नियम कड़े करके सूची को घटाकर 4 (INC, PSP, CPI और BJS) कर दिया। यह भी उल्लेखनीय है कि NPP (2013) राष्ट्रीय दल का दर्जा (2019 में) पाने वाली पूर्वोत्तर भारत की पहली पार्टी बनी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p45_2_1",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -16214,12 +16986,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 42nd Amendment Act (1976) is known as the 'Mini-Constitution' because it made the most extensive changes to the document. It was so controversial that many of its provisions were later reversed by the 44th Amendment Act (1978).",
       "hi": "42वां संविधान संशोधन अधिनियम (1976) 'मिनी-संविधान' के रूप में जाना जाता है क्योंकि इसने दस्तावेज़ में सबसे व्यापक बदलाव किए थे। यह इतना विवादास्पद था कि इसके कई प्रावधानों को बाद में 44वें संविधान संशोधन अधिनियम (1978) द्वारा उलट दिया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p45_3_2",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Pre",
@@ -16269,12 +17042,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "When Andhra Pradesh was being reorganized to create Telangana in 2014, the Andhra Pradesh Legislative Assembly rejected the Reorganisation Bill. However, Parliament proceeded and passed the bill anyway, demonstrating Parliament's absolute supremacy under Article 3 in changing India's political map.",
       "hi": "वर्ष 2014 में तेलंगाना के निर्माण के समय आंध्र प्रदेश विधानसभा ने पुनर्गठन विधेयक को निरस्त कर दिया था। इसके बावजूद संसद ने इसे साधारण बहुमत से पारित कर दिया, जो दर्शाता है कि अनुच्छेद 3 के तहत देश का राजनीतिक मानचित्र बदलने का एकाधिकार केवल संसद के पास है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p45_4_3",
     "subject": "Polity",
-    "topic": "Constitutional Amendments (Article 371-J)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -16322,12 +17096,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 70-member Delhi Legislative Assembly was created by the 69th Amendment in 1991, but the very first elections to this newly formed assembly took place two years later in 1993, with Madan Lal Khurana being sworn in as the first Chief Minister of the NCT of Delhi.",
       "hi": "69वें संशोधन द्वारा 1991 में दिल्ली की 70 सदस्यीय विधानसभा का प्रावधान किया गया था, लेकिन इसके पहले चुनाव 1993 में हुए थे और मदन लाल खुराना राष्ट्रीय राजधानी क्षेत्र (NCT) दिल्ली के पहले मुख्यमंत्री बने थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p45_5_4",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Parliament & Legislative Procedures",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -16375,12 +17150,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 24th Constitutional Amendment Act (1971) was a direct response to the Supreme Court's judgment in the Golaknath case (1967). It explicitly empowered Parliament to amend any part of the Constitution, including Fundamental Rights, and made it mandatory for the President to sign such bills.",
       "hi": "24वां संविधान संशोधन अधिनियम (1971) गोलकनाथ मामले (1967) में सर्वोच्च न्यायालय के निर्णय की सीधी प्रतिक्रिया थी। इसने संसद को मौलिक अधिकारों सहित संविधान के किसी भी हिस्से में संशोधन करने के लिए स्पष्ट रूप से सशक्त बनाया और राष्ट्रपति के लिए ऐसे विधेयकों पर हस्ताक्षर करना अनिवार्य कर दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p46_1_5",
     "subject": "Polity",
-    "topic": "Constitutional Amendments",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -16428,12 +17204,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Prime Minister Jawaharlal Nehru introduced the First Constitutional Amendment Bill on May 10, 1951, even before India held its first general elections, making the Constituent Assembly-turned-Provisional Parliament the body that enacted it.",
       "hi": "प्रधानमंत्री जवाहरलाल नेहरू ने 10 मई 1951 को भारत के पहले आम चुनाव होने से भी पहले प्रथम संविधान संशोधन विधेयक पेश किया था, यानी इसे अंतरिम संसद (पूर्व संविधान सभा) ने पारित किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p46_2_6",
     "subject": "Polity",
-    "topic": "Constitutional Amendments",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -16481,12 +17258,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 42nd Amendment Act of 1976 amended the Preamble of the Constitution of India for the first and only time in Indian history, adding the words 'Socialist', 'Secular', and 'Integrity'.",
       "hi": "42वें संविधान संशोधन अधिनियम, 1976 ने भारतीय इतिहास में पहली और एकमात्र बार भारत के संविधान की प्रस्तावना में संशोधन किया, जिसके तहत 'समाजवादी', 'धर्मनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p46_3_7",
     "subject": "Polity",
-    "topic": "Constitutional Amendments",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -16534,12 +17312,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Sardar Swaran Singh Committee also recommended imposing penalties or punishment for non-compliance with Fundamental Duties and making duty to pay taxes a Fundamental Duty, but Prime Minister Indira Gandhi's government rejected both recommendations when enacting the 42nd Amendment.",
       "hi": "सरदार स्वर्ण सिंह समिति ने मौलिक कर्तव्यों का पालन न करने पर दंड/सज़ा देने और कर (Tax) चुकाने को भी मौलिक कर्तव्य बनाने की सिफारिश की थी, परंतु इंदिरा गांधी सरकार ने 42वां संशोधन पारित करते समय इन दोनों सुझावों को खारिज कर दिया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p46_4_8",
     "subject": "Polity",
-    "topic": "Constitutional Amendments",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -16587,12 +17366,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before the 91st Amendment in 2003, coalition governments in Indian states often created giant cabinets with 60 to 80 ministers (sometimes making almost every coalition MLA a minister or minister of state) to prevent government collapse.",
       "hi": "वर्ष 2003 के 91वें संशोधन से पहले भारत के राज्यों में गठबंधन सरकारों को गिरने से बचाने के लिए 60 से 80 मंत्रियों वाले विशालकाय 'जंबो मंत्रिमंडल' बनाए जाते थे, जिसमें लगभग हर विधायक को मंत्री पद बांट दिया जाता था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p46_5_9",
     "subject": "Polity",
-    "topic": "Constitutional Amendments",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -16640,12 +17420,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Before the 91st Amendment in 2003, Coalition governments in India frequently created huge cabinets (sometimes with over 90 to 100 ministers) solely to appease dissatisfied alliance partners and defecting MLAs/MPs—a political phenomenon known as jumbo cabinets.",
       "hi": "2003 में 91वें संशोधन से पहले भारत में गठबंधन सरकारें असंतुष्ट विधायकों और सांसदों को खुश रखने के लिए 90-100 से अधिक मंत्रियों वाले 'जंबो मंत्रिमंडल' बना लिया करती थीं, जिसे रोकने के लिए यह संवैधानिक सीमा लगाई गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p46_6_1",
     "subject": "Polity",
-    "topic": "Constitutional Articles",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -16695,12 +17476,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The choice of Hindi as the official language was a result of the 'Munshi-Ayyangar formula', a compromise reached in the Constituent Assembly to balance the linguistic diversity of India. Interestingly, the Constitution was originally drafted in English, and the Hindi version was only given constitutional authority later through the 58th Amendment Act, 1987.",
       "hi": "हिंदी को राजभाषा के रूप में चुनना 'मुंशी-अयंगर फॉर्मूला' का परिणाम था, जो भारत की भाषाई विविधता को संतुलित करने के लिए संविधान सभा में हुआ एक समझौता था। दिलचस्प बात यह है कि संविधान मूल रूप से अंग्रेजी में तैयार किया गया था, और हिंदी संस्करण को बाद में 58वें संविधान संशोधन अधिनियम, 1987 के माध्यम से संवैधानिक अधिकार दिया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p47_1_2",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16750,12 +17532,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Maithili, spoken prominently in the Mithila region of Bihar and Nepal, was added to the Eighth Schedule by the 92nd Constitutional Amendment Act of 2003, making it the only language originating from Bihar to achieve constitutional status under the Schedule.",
       "hi": "बिहार के मिथिला क्षेत्र और नेपाल में बोली जाने वाली मैथिली भाषा को 2003 के 92वें संविधान संशोधन अधिनियम द्वारा आठवीं अनुसूची में शामिल किया गया था, जो इस अनुसूची में संवैधानिक दर्जा पाने वाली बिहार की एकमात्र क्षेत्रीय भाषा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p47_2_1",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16805,12 +17588,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Community Development Programme was heavily influenced by the 'Etawah Pilot Project' led by Albert Mayer, an American architect. This project demonstrated that rural development could be successful if the government provided technical support while villagers provided the labor and initiative.",
       "hi": "सामुदायिक विकास कार्यक्रम अमेरिकी वास्तुकार अल्बर्ट मेयर के नेतृत्व वाली 'इटावा पायलट परियोजना' से अत्यधिक प्रभावित था। इस परियोजना ने दिखाया कि ग्रामीण विकास सफल हो सकता है यदि सरकार तकनीकी सहायता प्रदान करे और ग्रामीण श्रम और पहल करें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p47_3_2",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16860,12 +17644,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The State Election Commissioner can only be removed from office in the same manner and on the same grounds as a Judge of a High Court, ensuring their independence from the State Government. This provision was added to prevent political interference in local democratic processes.",
       "hi": "राज्य निर्वाचन आयुक्त को केवल उच्च न्यायालय के न्यायाधीश के समान तरीके और आधारों पर ही पद से हटाया जा सकता है, जो राज्य सरकार से उनकी स्वतंत्रता सुनिश्चित करता है। यह प्रावधान स्थानीय लोकतांत्रिक प्रक्रियाओं में राजनीतिक हस्तक्षेप को रोकने के लिए जोड़ा गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p47_4_3",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16915,12 +17700,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of 'Local Self-Government' in India is often associated with Lord Ripon, who is known as the 'Father of Local Self-Government in India' for his 1882 resolution. This historical foundation laid the groundwork for the eventual constitutionalization of Panchayati Raj in 1992.",
       "hi": "भारत में 'स्थानीय स्वशासन' की अवधारणा अक्सर लॉर्ड रिपन से जुड़ी है, जिन्हें उनके 1882 के प्रस्ताव के लिए 'भारत में स्थानीय स्वशासन का जनक' कहा जाता है। इस ऐतिहासिक नींव ने 1992 में पंचायती राज के अंतिम संवैधानिकरण का मार्ग प्रशस्त किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p47_5_4",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16968,12 +17754,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of Panchayati Raj is rooted in the Gandhian vision of 'Gram Swaraj' (Village Self-rule). Interestingly, while the 73rd Amendment made it mandatory, some states like Bihar were pioneers in implementing reservation for women in Panchayats even before the national mandate.",
       "hi": "पंचायती राज की अवधारणा गांधीजी के 'ग्राम स्वराज' के दृष्टिकोण में निहित है। दिलचस्प बात यह है कि हालांकि 73वें संशोधन ने इसे अनिवार्य बना दिया, लेकिन बिहार जैसे कुछ राज्य राष्ट्रीय जनादेश से पहले ही पंचायतों में महिलाओं के लिए आरक्षण लागू करने में अग्रणी थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p47_6_5",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17021,12 +17808,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 73rd Constitutional Amendment Act (1992) was a watershed moment that gave constitutional status to Panchayats. Before this, Panchayat elections were held irregularly at the discretion of state governments, leading to long delays in democratic representation at the grassroots level.",
       "hi": "73वां संविधान संशोधन अधिनियम (1992) एक ऐतिहासिक मोड़ था जिसने पंचायतों को संवैधानिक दर्जा दिया। इससे पहले, पंचायत चुनाव राज्य सरकारों के विवेक पर अनियमित रूप से होते थे, जिससे जमीनी स्तर पर लोकतांत्रिक प्रतिनिधित्व में लंबी देरी होती थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p47_7_6",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17074,12 +17862,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Pt. Jawaharlal Nehru inaugurated India's first Panchayati Raj system on Mahatma Gandhi's birth anniversary, 2nd October 1959, in Nagaur district of Rajasthan. Andhra Pradesh became the second state to adopt it in the same month in 1959.",
       "hi": "पंडित जवाहरलाल नेहरू ने महात्मा गांधी की जयंती पर 2 अक्टूबर 1959 को राजस्थान के नागौर जिले में भारत की पहली पंचायती राज व्यवस्था का उद्घाटन किया था। आंध्र प्रदेश अक्टूबर 1959 में ही इसे लागू करने वाला दूसरा राज्य बना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p47_8_7",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17127,12 +17916,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Balwant Rai Mehta Committee is often called the 'Architect of Panchayati Raj' in India. Interestingly, the committee's report was so influential that it led to the creation of the 73rd Constitutional Amendment Act, 1992, which finally gave constitutional status to these local bodies after decades of debate.",
       "hi": "बलवंत राय मेहता समिति को अक्सर भारत में 'पंचायती राज का वास्तुकार' कहा जाता है। दिलचस्प बात यह है कि समिति की रिपोर्ट इतनी प्रभावशाली थी कि इसने 73वें संविधान संशोधन अधिनियम, 1992 के निर्माण का मार्ग प्रशस्त किया, जिसने दशकों की बहस के बाद अंततः इन स्थानीय निकायों को संवैधानिक दर्जा दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p48_1_8",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17180,12 +17970,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Balwant Rai Mehta Committee report was so influential that it was accepted by the National Development Council in 1958. It effectively shifted the focus of rural development from a bureaucratic approach to a people-centric, participatory democratic approach.",
       "hi": "बलवंत राय मेहता समिति की रिपोर्ट इतनी प्रभावशाली थी कि इसे 1958 में राष्ट्रीय विकास परिषद द्वारा स्वीकार कर लिया गया। इसने ग्रामीण विकास के केंद्र को नौकरशाही दृष्टिकोण से हटाकर जन-केंद्रित, सहभागी लोकतांत्रिक दृष्टिकोण की ओर स्थानांतरित कर दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p48_2_9",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17233,12 +18024,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Balwant Rai Mehta Committee report was so influential that it led to the adoption of the term 'Panchayati Raj' in India, which was coined by Jawaharlal Nehru. It shifted the focus from mere 'Community Development' to 'Democratic Decentralization', empowering local self-governance.",
       "hi": "बलवंत राय मेहता समिति की रिपोर्ट इतनी प्रभावशाली थी कि इसने भारत में 'पंचायती राज' शब्द को अपनाने का मार्ग प्रशस्त किया, जिसे जवाहरलाल नेहरू ने गढ़ा था। इसने ध्यान को केवल 'सामुदायिक विकास' से हटाकर 'लोकतांत्रिक विकेंद्रीकरण' की ओर स्थानांतरित किया, जिससे स्थानीय स्वशासन को सशक्त बनाया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p48_3_10",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17286,12 +18078,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term 'Panchayati Raj' was coined by Jawaharlal Nehru. The system draws inspiration from the ancient Indian concept of 'Gram Swaraj' (Village Self-rule), which was a core vision of Mahatma Gandhi for India's rural development.",
       "hi": "'पंचायती राज' शब्द जवाहरलाल नेहरू द्वारा दिया गया था। यह प्रणाली प्राचीन भारतीय अवधारणा 'ग्राम स्वराज' से प्रेरणा लेती है, जो भारत के ग्रामीण विकास के लिए महात्मा गांधी का मुख्य दृष्टिकोण था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p48_4_11",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17341,12 +18134,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of Nyaya Panchayats dates back to ancient India, where 'Gram Nyayalayas' were common. The 1977 Ashok Mehta Committee's push for these was a modern attempt to revive this traditional system to ensure that rural justice is not just accessible but also culturally aligned with local customs.",
       "hi": "न्याय पंचायतों की अवधारणा प्राचीन भारत से चली आ रही है, जहाँ 'ग्राम न्यायालय' आम थे। 1977 की अशोक मेहता समिति द्वारा इनका समर्थन इस पारंपरिक प्रणाली को पुनर्जीवित करने का एक आधुनिक प्रयास था, ताकि यह सुनिश्चित किया जा सके कि ग्रामीण न्याय न केवल सुलभ हो, बल्कि स्थानीय रीति-रिवाजों के अनुरूप भी हो।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p48_5_12",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17394,12 +18188,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Ashok Mehta Committee was the first to suggest that political parties should participate in Panchayati Raj elections on an official basis, a radical departure from the Gandhian view that village elections should be non-partisan. This recommendation remains highly debated in Indian political discourse even today.",
       "hi": "अशोक मेहता समिति पहली ऐसी समिति थी जिसने सुझाव दिया कि राजनीतिक दलों को आधिकारिक तौर पर पंचायती राज चुनावों में भाग लेना चाहिए। यह गांधीवादी दृष्टिकोण से एक बड़ा बदलाव था, जो मानता था कि ग्राम चुनाव दलीय राजनीति से मुक्त होने चाहिए। यह सिफारिश आज भी भारतीय राजनीतिक विमर्श में अत्यधिक बहस का विषय है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p48_6_13",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17447,12 +18242,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term 'Democratic Decentralization' was coined by the Balwant Rai Mehta Committee in 1957. This committee's recommendation to establish a three-tier structure is the reason why Rajasthan became the first state to implement Panchayati Raj in Nagaur district on October 2, 1959.",
       "hi": "'लोकतांत्रिक विकेंद्रीकरण' शब्द 1957 में बलवंत राय मेहता समिति द्वारा गढ़ा गया था। इसी समिति की त्रि-स्तरीय संरचना की सिफारिश के कारण राजस्थान 2 अक्टूबर 1959 को नागौर जिले में पंचायती राज लागू करने वाला पहला राज्य बना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p48_7_14",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17500,12 +18296,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of Panchayati Raj is rooted in the ancient Indian 'Sabha' and 'Samiti' systems. Mahatma Gandhi strongly advocated for 'Gram Swaraj', believing that India's true independence would be realized only when the power to govern is vested in the hands of the villagers themselves.",
       "hi": "पंचायती राज की अवधारणा प्राचीन भारतीय 'सभा' और 'समिति' प्रणालियों में निहित है। महात्मा गांधी ने 'ग्राम स्वराज' की पुरजोर वकालत की थी, उनका मानना था कि भारत की सच्ची स्वतंत्रता तभी साकार होगी जब शासन करने की शक्ति स्वयं ग्रामीणों के हाथों में होगी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p48_8_15",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17553,12 +18350,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Panchayati Raj system traces its roots to the Balwant Rai Mehta Committee (1957), which first recommended the 'democratic decentralization' of power. This led to the first-ever implementation of the system in Nagaur, Rajasthan, on October 2, 1959, by Prime Minister Jawaharlal Nehru.",
       "hi": "पंचायती राज प्रणाली की जड़ें बलवंत राय मेहता समिति (1957) में हैं, जिसने पहली बार सत्ता के 'लोकतांत्रिक विकेंद्रीकरण' की सिफारिश की थी। इसके परिणामस्वरूप 2 अक्टूबर 1959 को प्रधानमंत्री जवाहरलाल नेहरू द्वारा नागौर, राजस्थान में इस प्रणाली का पहली बार कार्यान्वयन किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p49_1_16",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17606,12 +18404,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Rajasthan was the first state to establish the Panchayati Raj system on October 2, 1959, in Nagaur district, following the recommendations of the Balwant Rai Mehta Committee. This historic move marked the beginning of the 'Democratic Decentralization' era in independent India.",
       "hi": "राजस्थान बलवंत राय मेहता समिति की सिफारिशों के बाद 2 अक्टूबर 1959 को नागौर जिले में पंचायती राज प्रणाली स्थापित करने वाला पहला राज्य था। इस ऐतिहासिक कदम ने स्वतंत्र भारत में 'लोकतांत्रिक विकेंद्रीकरण' के युग की शुरुआत की।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p49_2_17",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17659,12 +18458,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Balwant Rai Mehta Committee (1957) was the first to recommend the establishment of the 'Panchayat Samiti' as the executive body at the block level, which became the blueprint for the 73rd Constitutional Amendment Act. This structure ensures that the democratic decentralization process reaches the grassroots level effectively.",
       "hi": "बलवंत राय मेहता समिति (1957) ने पहली बार ब्लॉक स्तर पर 'पंचायत समिति' को कार्यकारी निकाय के रूप में स्थापित करने की सिफारिश की थी, जो 73वें संविधान संशोधन अधिनियम का आधार बनी। यह संरचना सुनिश्चित करती है कि लोकतांत्रिक विकेंद्रीकरण की प्रक्रिया जमीनी स्तर तक प्रभावी ढंग से पहुँचे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p49_3_18",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17714,12 +18514,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Panchayat Samiti is often called the 'pivot' of the Panchayati Raj system because it bridges the gap between the village-level Gram Panchayat and the district-level Zila Parishad. This structure ensures that development funds from the state and central governments reach the grassroots level efficiently.",
       "hi": "पंचायत समिति को अक्सर पंचायती राज व्यवस्था की 'धुरी' कहा जाता है क्योंकि यह ग्राम पंचायत और जिला परिषद के बीच की खाई को पाटती है। यह संरचना सुनिश्चित करती है कि राज्य और केंद्र सरकारों से विकास निधि कुशलतापूर्वक जमीनी स्तर तक पहुँचे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p49_4_19",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17769,12 +18570,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 73rd Amendment is often called the 'Magna Carta' of local self-government in India. It institutionalized the Panchayati Raj system, ensuring regular elections, reservation for SC/STs, and the mandatory creation of State Election Commissions and State Finance Commissions.",
       "hi": "73वें संशोधन को अक्सर भारत में स्थानीय स्वशासन का 'मैग्ना कार्टा' कहा जाता है। इसने पंचायती राज व्यवस्था को संस्थागत रूप दिया, जिससे नियमित चुनाव, SC/ST के लिए आरक्षण और राज्य चुनाव आयोगों तथा राज्य वित्त आयोगों का अनिवार्य गठन सुनिश्चित हुआ।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p49_5_20",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17824,12 +18626,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "Panchayati Raj was first inaugurated by Prime Minister Jawaharlal Nehru on 2 October 1959 at Nagaur, Rajasthan (based on the Balwant Rai Mehta Committee report of 1957), 33 years before it gained constitutional status under the 73rd Amendment!",
       "hi": "73वें संविधान संशोधन द्वारा संवैधानिक दर्जा मिलने से 33 वर्ष पूर्व ही, 2 अक्टूबर 1959 को प्रधानमंत्री जवाहरलाल नेहरू ने राजस्थान के नागौर जिले में (बलवंत राय मेहता समिति 1957 की सिफारिशों पर) भारत में पहली बार पंचायती राज का उद्घाटन किया था!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p49_6_21",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17877,12 +18680,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 73rd Amendment was the culmination of decades of effort, starting with the Balwant Rai Mehta Committee (1957), which first recommended the 'Democratic Decentralization' model. Interestingly, the 73rd Amendment was passed during the tenure of P.V. Narasimha Rao, who is often credited with ushering in this landmark shift in Indian grassroots governance.",
       "hi": "73वां संशोधन दशकों के प्रयासों का परिणाम था, जिसकी शुरुआत बलवंत राय मेहता समिति (1957) से हुई थी, जिसने पहली बार 'लोकतांत्रिक विकेंद्रीकरण' मॉडल की सिफारिश की थी। दिलचस्प बात यह है कि 73वां संशोधन पी.वी. नरसिम्हा राव के कार्यकाल के दौरान पारित किया गया था, जिन्हें भारतीय जमीनी स्तर के शासन में इस ऐतिहासिक बदलाव का श्रेय दिया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p49_7_22",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17930,12 +18734,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 73rd Constitutional Amendment Act, 1992, is often called the 'Magna Carta' of local self-government in India. It added Part IX and the 11th Schedule to the Constitution, which contains 29 functional items for Panchayats to ensure they function as institutions of self-governance.",
       "hi": "73वें संविधान संशोधन अधिनियम, 1992 को अक्सर भारत में स्थानीय स्वशासन का 'मैग्ना कार्टा' कहा जाता है। इसने संविधान में भाग IX और 11वीं अनुसूची जोड़ी, जिसमें पंचायतों के लिए 29 कार्यात्मक विषय शामिल हैं ताकि यह सुनिश्चित किया जा सके कि वे स्वशासन की संस्थाओं के रूप में कार्य करें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p50_1_23",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -17985,12 +18790,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The Panchayati Raj system is rooted in the Gandhian vision of 'Gram Swaraj' (Village Self-rule), where the village is the basic unit of administration. This was finally given constitutional teeth in 1992, fulfilling the Directive Principle under Article 40, which directs the State to organize village panchayats.",
       "hi": "पंचायती राज व्यवस्था 'ग्राम स्वराज' के गांधीवादी दृष्टिकोण में निहित है, जहाँ गाँव प्रशासन की मूल इकाई है। इसे अंततः 1992 में संवैधानिक शक्ति दी गई, जिसने अनुच्छेद 40 के तहत राज्य के नीति निदेशक सिद्धांत को पूरा किया, जो राज्य को ग्राम पंचायतों को व्यवस्थित करने का निर्देश देता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p50_2_24",
     "subject": "Polity",
-    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -18040,12 +18846,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 61st Constitutional Amendment Act of 1988 reduced the voting age from 21 to 18 years under Article 326, expanding the electorate by tens of millions of young voters just four years before the 73rd Amendment created a 21-year minimum age for youth to contest local elections.",
       "hi": "1988 के 61वें संविधान संशोधन अधिनियम ने अनुच्छेद 326 के तहत मतदान की आयु 21 से घटाकर 18 वर्ष की थी, जिसके चार वर्ष बाद 73वें संशोधन ने युवाओं को 21 वर्ष की आयु में ही स्थानीय निकायों का चुनाव लड़ने का अधिकार प्रदान किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p50_3_25",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -18093,12 +18900,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The concept of Panchayati Raj is rooted in the Gandhian vision of 'Gram Swaraj' (Village Self-rule), where every village is a self-sufficient republic. This vision was formally realized through the 73rd Constitutional Amendment, which made the Gram Sabha the supreme body of local governance.",
       "hi": "पंचायती राज की अवधारणा गांधीवादी 'ग्राम स्वराज' के दृष्टिकोण में निहित है, जहाँ प्रत्येक गाँव एक आत्मनिर्भर गणराज्य है। इस दृष्टिकोण को 73वें संविधान संशोधन के माध्यम से औपचारिक रूप से साकार किया गया, जिसने ग्राम सभा को स्थानीय शासन का सर्वोच्च निकाय बना दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p50_4_26",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -18146,12 +18954,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The term 'Panchayati Raj' was coined by Jawaharlal Nehru, who envisioned it as a way to empower the rural masses. It is often referred to as the 'Third Tier' of government in India, following the Union and State governments.",
       "hi": "'पंचायती राज' शब्द जवाहरलाल नेहरू द्वारा गढ़ा गया था, जिन्होंने इसे ग्रामीण जनता को सशक्त बनाने के एक तरीके के रूप में देखा था। इसे अक्सर केंद्र और राज्य सरकारों के बाद भारत में सरकार का 'तीसरा स्तर' कहा जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p50_5_27",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -18199,12 +19008,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 73rd Amendment was enacted during the tenure of P.V. Narasimha Rao, and it came into force on April 24, 1993, which is now celebrated annually as 'National Panchayati Raj Day' in India.",
       "hi": "73वां संशोधन पी.वी. नरसिम्हा राव के कार्यकाल के दौरान अधिनियमित किया गया था, और यह 24 अप्रैल 1993 को लागू हुआ, जिसे अब भारत में प्रतिवर्ष 'राष्ट्रीय पंचायती राज दिवस' के रूप में मनाया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p50_6_28",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -18254,12 +19064,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "On October 2, 1959, Prime Minister Jawaharlal Nehru inaugurated India's first modern Panchayati Raj system in Nagaur district of Rajasthan, calling democratic decentralization the true foundation of participatory nation-building.",
       "hi": "2 अक्टूबर 1959 को प्रधानमंत्री जवाहरलाल नेहरू ने राजस्थान के नागौर जिले में भारत की पहली आधुनिक पंचायती राज व्यवस्था का उद्घाटन किया था और इसे सच्चे जन-स्वराज की नींव बताया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p50_7_29",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -18307,12 +19118,13 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The 73rd Constitutional Amendment Act, 1992, came into effect on April 24, 1993, which is why April 24 is celebrated as 'National Panchayati Raj Day' in India every year. This day highlights the importance of local self-governance in strengthening the democratic fabric of the nation.",
       "hi": "73वां संविधान संशोधन अधिनियम, 1992, 24 अप्रैल 1993 को लागू हुआ था, इसीलिए हर साल 24 अप्रैल को भारत में 'राष्ट्रीय पंचायती राज दिवस' के रूप में मनाया जाता है। यह दिन राष्ट्र के लोकतांत्रिक ढांचे को मजबूत करने में स्थानीय स्वशासन के महत्व को उजागर करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p51_1_30",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18360,495 +19172,7 @@ window.STUDYHUB_SHARDS["polity_1.js"] = [
     "didYouKnow": {
       "en": "The choice of Nagaur, Rajasthan, for the inauguration was symbolic, as it represented the heart of the rural belt. Interestingly, while Rajasthan was the first to implement it, the system was not uniform across India until the 73rd Amendment made it mandatory for all states to establish a three-tier structure.",
       "hi": "उद्घाटन के लिए राजस्थान के नागौर का चयन प्रतीकात्मक था, क्योंकि यह ग्रामीण क्षेत्र के केंद्र का प्रतिनिधित्व करता था। दिलचस्प बात यह है कि हालांकि राजस्थान इसे लागू करने वाला पहला राज्य था, लेकिन 73वें संशोधन द्वारा सभी राज्यों के लिए त्रि-स्तरीय संरचना अनिवार्य करने तक यह प्रणाली पूरे भारत में एक समान नहीं थी।"
-    }
-  },
-  {
-    "id": "gc_polity_p51_2_31",
-    "subject": "Polity",
-    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
     },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Hard",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "Consider the following statements:<br>Decentralization was done after the 73rd Amendment:<br>1. Of decision-making powers<br>2. Of the entire system<br>3. Of judicial powers<br>4. Of administrative powers<br>Which of the above statements is/are correct?",
-      "hi": "निम्नलिखित कथनों पर विचार कीजिए:<br>73वें संशोधन के बाद विकेंद्रीकरण किया गया:<br>1. निर्णय लेने की शक्तियों का<br>2. पूर्ण व्यवस्था का<br>3. न्यायिक शक्तियों का<br>4. प्रशासनिक शक्तियों का<br>उपर्युक्त में से कौन-से कथन सही हैं?"
-    },
-    "options": {
-      "en": [
-        "Only 2, 3 and 4",
-        "Only 1, 2 and 3",
-        "Only 1, 2 and 4",
-        "More than one of the above",
-        "None of the above"
-      ],
-      "hi": [
-        "केवल 2, 3 और 4",
-        "केवल 1, 2 और 3",
-        "केवल 1, 2 और 4",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Democratic Decentralization:</b> The process of transferring decision-making authority, administrative control, and systemic governance responsibility from central and state authorities to elected local self-governing bodies.<br>• <b>Scope under the 73rd Amendment:</b> The 73rd Constitutional Amendment Act, 1992 inserted Part IX (Articles 243 to 243O) and the 11th Schedule (29 functional subjects), decentralizing decision-making powers, local administrative execution, and overall local self-governance.<br>• <b>Exclusion of Judicial Powers:</b> India operates under a single integrated judicial hierarchy (Supreme Court to High Courts and Subordinate Courts). Constitutional judicial powers were not decentralized to Panchayats under Part IX (bodies like Nyaya Panchayats are statutory entities created by state-specific legislation, not constitutional judicial organs). Thus, statements 1, 2, and 4 are correct.",
-      "hi": "• <b>लोकतांत्रिक विकेंद्रीकरण:</b> केंद्रीय और राज्य अधिकारियों से निर्णय लेने के अधिकार, प्रशासनिक नियंत्रण और संपूर्ण शासन व्यवस्था की जिम्मेदारी को स्थानीय स्वशासी निकायों को सौंपने की प्रक्रिया को विकेंद्रीकरण कहते हैं।<br>• <b>73वें संशोधन के तहत दायरा:</b> 73वें संविधान संशोधन अधिनियम, 1992 ने संविधान में भाग IX (अनुच्छेद 243 से 243O) और 11वीं अनुसूची (29 कार्यात्मक विषय) जोड़कर निर्णय लेने की शक्तियों, प्रशासनिक शक्तियों और पूर्ण स्थानीय व्यवस्था का विकेंद्रीकरण किया।<br>• <b>न्यायिक शक्तियों का अपवाद:</b> भारत में एकल एकीकृत न्यायपालिका की व्यवस्था है। भाग IX के तहत पंचायतों को संवैधानिक न्यायिक शक्तियाँ हस्तांतरित नहीं की गईं (न्याय पंचायतें राज्यों के अलग कानूनों या ग्राम न्यायालय अधिनियम 2008 से बनती हैं, न कि 73वें संशोधन द्वारा)। इसलिए कथन 1, 2 और 4 सही हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Only 2, 3 and 4):</b> Incorrect because statement 3 (judicial powers) is wrong, while statement 1 (decision-making powers) is omitted.<br>• <b>Option B (Only 1, 2 and 3):</b> Incorrect because statement 3 (judicial powers) is wrong, while statement 4 (administrative powers devolved under Article 243G) is omitted.<br>• <b>Option D (More than one of the above):</b> Incorrect because Option C (Only 1, 2 and 4) is the single precise combination of correct statements.<br>• <b>Option E (None of the above):</b> Incorrect because Option C correctly identifies statements 1, 2, and 4.",
-      "hi": "• <b>विकल्प A (केवल 2, 3 और 4):</b> गलत है क्योंकि कथन 3 (न्यायिक शक्तियाँ) गलत है और कथन 1 (निर्णय लेने की शक्तियों) को छोड़ दिया गया है।<br>• <b>विकल्प B (केवल 1, 2 और 3):</b> गलत है क्योंकि कथन 3 (न्यायिक शक्तियाँ) गलत है और कथन 4 (अनुच्छेद 243G के तहत प्रशासनिक शक्तियाँ) छोड़ दिया गया है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि विकल्प C (केवल 1, 2 और 4) सही कथनों का एकमात्र सटीक संयोजन है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि विकल्प C में कथन 1, 2 और 4 की पहचान सही की गई है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 243G & 11th Schedule:</b> Empowers State Legislatures to endow Panchayats with powers and authority to execute 29 subjects ranging from agriculture to social welfare.<br>• <b>Three-Tier Structure:</b> Mandates Gram Panchayat at the village level, Panchayat Samiti at the intermediate/block level, and Zilla Parishad at the district level.<br><b>Confusion Killer:</b><br>• <b>Administrative & Political Devolution</b> (73rd Amendment - Part IX constitutional mandate over 29 subjects) vs <b>Judicial Devolution</b> (Non-existent under Part IX; judicial power remains strictly within India's unified court system).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Judicial Powers Devolved to Panchayats</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants assume Panchayats received constitutional judicial powers along with administrative responsibilities.<br><b>Reality:</b> Article 243G devolves powers to prepare plans for economic development and social justice, but judicial functions remain under the unified judiciary.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 243G और 11वीं अनुसूची:</b> राज्य विधानमंडलों को पंचायतों को कृषि से लेकर समाज कल्याण तक 29 विषयों को लागू करने की शक्तियां देने का अधिकार देता है।<br>• <b>त्रि-स्तरीय संरचना:</b> ग्राम स्तर पर ग्राम पंचायत, मध्यवर्ती (ब्लॉक) स्तर पर पंचायत समिति और जिला स्तर पर जिला परिषद अनिवार्य करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रशासनिक व राजनीतिक विकेंद्रीकरण</b> (73वां संशोधन - 29 विषयों पर भाग IX का संवैधानिक जनादेश) बनाम <b>न्यायिक विकेंद्रीकरण</b> (भाग IX में शून्य; न्यायिक शक्तियाँ भारत की एकीकृत अदालत प्रणाली के पास ही हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पंचायतों को न्यायिक शक्तियां मिलने का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मानते हैं कि पंचायतों को प्रशासनिक दायित्वों के साथ-साथ संवैधानिक न्यायिक शक्तियाँ भी दी गईं।<br><b>सत्य:</b> अनुच्छेद 243G आर्थिक विकास और सामाजिक न्याय की योजनाएँ बनाने की शक्ति देता है, परंतु न्यायिक कार्य एकीकृत न्यायपालिका के अंतर्गत ही रहते हैं।"
-    },
-    "didYouKnow": {
-      "en": "While some states have statutory 'Nyaya Panchayats' for minor civil and petty criminal matters, these operate under separate state laws or the Gram Nyayalayas Act, 2008, completely outside Part IX of the Constitution.",
-      "hi": "हालांकि कुछ राज्यों में छोटे दीवानी और आपराधिक मामलों के लिए 'न्याय पंचायतें' मौजूद हैं, लेकिन वे 2008 के ग्राम न्यायालय अधिनियम या राज्य कानूनों के तहत काम करती हैं, जो संविधान के भाग IX से पूरी तरह अलग हैं।"
-    }
-  },
-  {
-    "id": "gc_polity_p51_3_32",
-    "subject": "Polity",
-    "topic": "Panchayati Raj",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2022",
-      "shift": "Re-Exam"
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2022",
-    "shift": "Re-Exam",
-    "q": {
-      "en": "In which state is there no Panchayat system?",
-      "hi": "किस राज्य में पंचायत व्यवस्था नहीं है?"
-    },
-    "options": {
-      "en": [
-        "Nagaland",
-        "Mizoram",
-        "Meghalaya",
-        "Kerala",
-        "More than one of the above"
-      ],
-      "hi": [
-        "नगालैंड",
-        "मिजोरम",
-        "मेघालय",
-        "केरल",
-        "उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 4,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Under <b>Article 243M</b> of the Constitution of India, the provisions of Part IX (The Panchayats) do not apply to certain northeastern states and tribal tracts, which instead preserve their traditional tribal village councils or autonomous governance systems.<br>• <b>Mechanism / Key Facts:</b> Part IX is expressly inapplicable to the entire states of <b>Nagaland, Meghalaya, and Mizoram</b>, as well as the hill areas of Manipur (where district councils exist) and the scheduled areas under the Fifth Schedule (unless extended via PESA Act, 1996). In Nagaland, traditional Village Councils function under the Nagaland Village and Area Councils Act, 1978; Meghalaya relies on traditional Durbar Shnongs and Sixth Schedule Autonomous District Councils; and Mizoram operates under Village Councils established under regional autonomous frameworks.<br>• <b>Exam Application:</b> Because three states in the options (Nagaland, Mizoram, and Meghalaya) do not have the standard Part IX Panchayati Raj system, multiple options are correct, making <b>More than one of the above</b> the locked, indisputable BPSC answer.",
-      "hi": "• <b>अवधारणा:</b> भारतीय संविधान के <b>अनुच्छेद 243M</b> के तहत, भाग IX (पंचायतें) के प्रावधान कुछ पूर्वोत्तर राज्यों और जनजातीय क्षेत्रों पर लागू नहीं होते हैं, ताकि उनकी पारंपरिक जनजातीय ग्राम परिषदों और स्वशासन प्रणालियों की रक्षा की जा सके।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भाग IX पूर्ण रूप से <b>नगालैंड, मेघालय और मिजोरम</b> राज्यों में लागू नहीं है। इसके अतिरिक्त, यह मणिपुर के उन पहाड़ी क्षेत्रों में जहां जिला परिषदें हैं तथा पश्चिम बंगाल के दार्जिलिंग गोरखा हिल काउंसिल क्षेत्र में भी लागू नहीं होता। नगालैंड में पारंपरिक ग्राम परिषदें (Village Councils) काम करती हैं, मेघालय में पारंपरिक 'दरबार श्नोंग' व छठी अनुसूची की स्वायत्त परिषदें हैं, और मिजोरम में ग्राम परिषदें संचालित होती हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> चूंकि दिए गए विकल्पों में से तीन राज्य (नगालैंड, मिजोरम और मेघालय) पंचायती राज व्यवस्था (भाग IX) से बाहर हैं, इसलिए एक से अधिक विकल्प सही होने के कारण <b>उपर्युक्त में से एक से अधिक</b> BPSC की आधिकारिक कुंजी के अनुसार पूर्णतः सही उत्तर है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Nagaland):</b> Incorrect as a standalone choice because while Nagaland lacks Part IX Panchayats and functions through traditional Village Councils, Meghalaya and Mizoram also share this exact exemption.<br>• <b>Option B (Mizoram):</b> Incorrect as a standalone choice because Mizoram also has no Part IX Panchayati Raj structure (governed by local Village Councils under Sixth Schedule influence), making it one of three such states listed.<br>• <b>Option C (Meghalaya):</b> Incorrect as a standalone choice because Meghalaya similarly lacks Part IX Panchayats and relies on traditional grassroots Durbars alongside Autonomous District Councils.<br>• <b>Option D (Kerala):</b> Factually incorrect because Kerala possesses a vibrant, constitutional three-tier Panchayati Raj system (Grama, Block, and District Panchayats) renowned nationwide for high fiscal decentralization under the People's Plan Campaign.",
-      "hi": "• <b>विकल्प A (नगालैंड):</b> एकल विकल्प के रूप में गलत है क्योंकि नगालैंड में भाग IX वाली पंचायतें नहीं हैं, लेकिन यह छूट मेघालय और मिजोरम पर भी समान रूप से लागू होती है।<br>• <b>विकल्प B (मिजोरम):</b> एकल विकल्प के रूप में गलत है क्योंकि मिजोरम में भी अनुच्छेद 243M के तहत सामान्य त्रिस्तरीय पंचायत व्यवस्था नहीं है, बल्कि पारंपरिक ग्राम परिषदें हैं।<br>• <b>विकल्प C (मेघालय):</b> एकल विकल्प के रूप में गलत है क्योंकि मेघालय में भी 73वें संशोधन वाली पंचायतें नहीं हैं और वहाँ खासी, जयंतिया व गारो हिल्स स्वायत्त जिला परिषदें कार्य करती हैं।<br>• <b>विकल्प D (केरल):</b> तथ्यात्मक रूप से गलत है क्योंकि केरल में त्रिस्तरीय पंचायती राज प्रणाली (ग्राम, ब्लॉक और जिला पंचायत) अत्यंत सक्रिय और वित्तीय रूप से सबसे अधिक विकेंद्रीकृत प्रणालियों में से एक है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 243M Exceptions:</b> Part IX does not apply to Nagaland, Meghalaya, Mizoram, the hill areas of Manipur with District Councils, and the Darjeeling Gorkha Hill Council area of West Bengal.<br>• <b>PESA Act, 1992 Extension:</b> The Provisions of the Panchayats (Extension to Scheduled Areas) Act, 1996 extends modified Part IX provisions to Fifth Schedule tribal areas across 10 states (Andhra Pradesh, Telangana, Jharkhand, Gujarat, Himachal Pradesh, Maharashtra, MP, Chhattisgarh, Odisha, Rajasthan).<br>• <b>Special Exemption for J&K:</b> Historically exempted under Article 370; post-2019 reorganization, the Jammu and Kashmir Panchayati Raj Act, 1989 aligns with the constitutional framework.<br><b>Confusion Killer:</b><br>• <b>States with NO Panchayati Raj at all:</b> Nagaland, Meghalaya, Mizoram (3 states) + Union Territory of Delhi (only UT without Panchayats).<br>• <b>States with Two-Tier Panchayats:</b> States having a population not exceeding 20 lakhs (e.g., Goa, Sikkim) are exempted by Article 243B(2) from constituting the intermediate (Panchayat Samiti) level.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Fifth Schedule States with Non-Panchayat States</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants often think states like Jharkhand or Odisha have no Panchayati Raj institutions because they have large tribal populations.<br><b>Reality:</b> Fifth Schedule areas do have Panchayati Raj, governed via the <b>PESA Act, 1996</b>, where Gram Sabhas hold supreme natural resource powers. Only <b>Nagaland, Meghalaya, and Mizoram</b> are completely exempt from Part IX under Article 243M.<br><b>Trap 2: The Delhi Union Territory Pitfall</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students assume all Union Territories follow the standard Panchayat system.<br><b>Reality:</b> The <b>National Capital Territory of Delhi</b> is the only Union Territory in India that has no Panchayati Raj system, having abolished rural panchayats under the Delhi Panchayat Raj Act provisions as urbanization expanded.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 243M के अपवाद:</b> संविधान का भाग IX नगालैंड, मेघालय, मिजोरम, मणिपुर के पहाड़ी क्षेत्रों (जहाँ जिला परिषदें हैं) और पश्चिम बंगाल के दार्जिलिंग क्षेत्र पर लागू नहीं होता है।<br>• <b>पेसा अधिनियम (PESA Act, 1996):</b> 1996 का यह अधिनियम भाग IX के प्रावधानों को 10 राज्यों के 5वीं अनुसूची वाले जनजातीय क्षेत्रों में ग्राम सभाओं को विशेष अधिकार देकर विस्तारित करता है।<br>• <b>एकमात्र केंद्र शासित प्रदेश:</b> राष्ट्रीय राजधानी क्षेत्र दिल्ली भारत का एकमात्र ऐसा केंद्र शासित प्रदेश है जहाँ कोई पंचायती राज व्यवस्था अस्तित्व में नहीं है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पंचायत विहीन राज्य:</b> नगालैंड, मेघालय, मिजोरम (3 राज्य) तथा केंद्र शासित प्रदेशों में दिल्ली।<br>• <b>द्विस्तरीय पंचायत छूट:</b> अनुच्छेद 243B(2) के अनुसार 20 लाख से कम जनसंख्या वाले राज्यों (जैसे गोवा, सिक्किम) को मध्यवर्ती (प्रखंड/ब्लॉक) स्तर पर पंचायत न बनाने की छूट प्राप्त है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 5वीं अनुसूची के राज्यों और 243M छूट वाले राज्यों में भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि झारखंड, ओडिशा या छत्तीसगढ़ में जनजातीय आबादी होने के कारण पंचायत व्यवस्था नहीं है।<br><b>सत्य:</b> 5वीं अनुसूची वाले 10 राज्यों में पंचायतें लागू हैं, जिन्हें <b>पेसा कानून (PESA Act, 1996)</b> द्वारा संचालित किया जाता है। केवल <b>नगालैंड, मेघालय और मिजोरम</b> ही अनुच्छेद 243M के तहत भाग IX से पूरी तरह बाहर हैं।<br><b>ट्रैप 2: दिल्ली केंद्र शासित प्रदेश का जाल</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि सभी केंद्र शासित प्रदेशों में ग्राम पंचायतें होती हैं।<br><b>सत्य:</b> <b>दिल्ली (NCT of Delhi)</b> देश का एकमात्र ऐसा केंद्र शासित प्रदेश है जहाँ पूर्ण शहरीकरण के कारण कोई पंचायती राज व्यवस्था नहीं है।"
-    },
-    "didYouKnow": {
-      "en": "In Nagaland, local democracy is governed by traditional village bodies recognized under Article 371A of the Constitution, which bars Parliament from legislating on Naga customary laws and religious or social practices without the State Assembly's explicit concurrence.",
-      "hi": "नगालैंड में स्थानीय स्वशासन संविधान के अनुच्छेद 371A के तहत संरक्षित है, जो संसद को नगा पारंपरिक कानूनों, धार्मिक प्रथाओं और भूमि अधिकारों में राज्य विधानसभा की सहमति के बिना हस्तक्षेप करने से पूरी तरह रोकता है।"
-    }
-  },
-  {
-    "id": "gc_polity_p51_4_33",
-    "subject": "Polity",
-    "topic": "Panchayati Raj",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2020",
-      "shift": "Re-Exam"
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2020",
-    "shift": "Re-Exam",
-    "q": {
-      "en": "In which political institution in India are seats reserved for women?",
-      "hi": "भारत में महिलाओं के लिए किस राजनीतिक संस्था में स्थान आरक्षित है?"
-    },
-    "options": {
-      "en": [
-        "Panchayati Raj",
-        "State Legislative Assembly",
-        "Rajya Sabha",
-        "Lok Sabha",
-        "More than one of the above"
-      ],
-      "hi": [
-        "पंचायती राज",
-        "राज्य विधानसभा",
-        "राज्य सभा",
-        "लोक सभा",
-        "उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Concept (73rd Amendment):</b> The 73rd Constitutional Amendment Act, 1992, introduced Article 243D, which mandates a minimum of one-third (33%) reservation for women in Panchayati Raj institutions (PRIs) at all three levels: Gram Panchayat, Panchayat Samiti, and Zila Parishad.<br>• <b>Mechanism / Key Facts:</b> This reservation applies to both the total number of seats to be filled by direct election and the offices of Chairpersons at all levels. The reservation is also extended to SCs and STs in proportion to their population.<br>• <b>Exam Application:</b> While the Constitution mandates 33%, many Indian states (including Bihar, which was the first to do so) have legislated to increase this reservation to 50% for women in PRIs, making it a high-yield fact for BPSC.",
-      "hi": "• <b>अवधारणा (73वां संशोधन):</b> 73वें संवैधानिक संशोधन अधिनियम, 1992 ने अनुच्छेद 243D पेश किया, जो पंचायती राज संस्थाओं (PRIs) के तीनों स्तरों—ग्राम पंचायत, पंचायत समिति और जिला परिषद—पर महिलाओं के लिए न्यूनतम एक-तिहाई (33%) आरक्षण अनिवार्य करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह आरक्षण प्रत्यक्ष चुनाव द्वारा भरी जाने वाली कुल सीटों और सभी स्तरों पर अध्यक्षों के कार्यालयों दोनों पर लागू होता है। यह आरक्षण अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के लिए उनकी जनसंख्या के अनुपात में भी विस्तारित है।<br>• <b>परीक्षा अनुप्रयोग:</b> हालांकि संविधान 33% अनिवार्य करता है, लेकिन भारत के कई राज्यों (बिहार सहित, जिसने ऐसा करने वाला पहला राज्य होने का गौरव प्राप्त किया) ने PRIs में महिलाओं के लिए इस आरक्षण को बढ़ाकर 50% कर दिया है, जो BPSC के लिए एक अत्यंत महत्वपूर्ण तथ्य है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (State Legislative Assembly):</b> Currently, there is no constitutional reservation for women in State Legislative Assemblies. The Women's Reservation Bill (Nari Shakti Vandan Adhiniyam) has been passed to provide 33% reservation in Lok Sabha and State Assemblies, but it is yet to be fully implemented.<br>• <b>Option C (Rajya Sabha):</b> There is no reservation for women in the Rajya Sabha. Seats are allocated based on the population of states, and members are elected by the elected members of State Legislative Assemblies.<br>• <b>Option D (Lok Sabha):</b> Similar to State Assemblies, there is no existing constitutional reservation for women in the Lok Sabha. The recent constitutional amendment for 33% reservation is pending implementation based on the delimitation process.<br>• <b>Option E (More than one of the above):</b> This is incorrect because, as of the date of the exam, reservation for women was only constitutionally mandated for Panchayati Raj institutions.",
-      "hi": "• <b>विकल्प B (राज्य विधानसभा):</b> वर्तमान में, राज्य विधानसभाओं में महिलाओं के लिए कोई संवैधानिक आरक्षण नहीं है। लोकसभा और राज्य विधानसभाओं में 33% आरक्षण प्रदान करने के लिए 'नारी शक्ति वंदन अधिनियम' पारित किया गया है, लेकिन इसे अभी पूरी तरह से लागू किया जाना बाकी है।<br>• <b>विकल्प C (राज्य सभा):</b> राज्य सभा में महिलाओं के लिए कोई आरक्षण नहीं है। सीटें राज्यों की जनसंख्या के आधार पर आवंटित की जाती हैं और सदस्य राज्य विधानसभाओं के निर्वाचित सदस्यों द्वारा चुने जाते हैं।<br>• <b>विकल्प D (लोक सभा):</b> राज्य विधानसभाओं की तरह, लोकसभा में भी महिलाओं के लिए कोई मौजूदा संवैधानिक आरक्षण नहीं है। 33% आरक्षण के लिए हालिया संवैधानिक संशोधन परिसीमन प्रक्रिया के आधार पर कार्यान्वयन के लिए लंबित है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि परीक्षा की तिथि तक, महिलाओं के लिए आरक्षण केवल पंचायती राज संस्थाओं के लिए ही संवैधानिक रूप से अनिवार्य था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Mandate:</b> Article 243D ensures women's representation in PRIs, while Article 243T ensures similar reservation in Urban Local Bodies (Municipalities).<br>• <b>Bihar's Leadership:</b> Bihar was the first state in India to provide 50% reservation for women in Panchayati Raj institutions, setting a precedent for other states.<br>• <b>Rotation Policy:</b> Seats reserved for women are rotated among different constituencies in the Panchayat, ensuring that the same seat is not reserved for women in every election cycle.<br><b>Confusion Killer:</b><br>• <b>Panchayati Raj (Mandatory) vs Lok Sabha/Assembly (Proposed):</b> Reservation in PRIs is a constitutional reality under the 73rd Amendment (1992). Reservation in Lok Sabha and State Assemblies is a recent legislative development (128th Amendment Bill) that requires delimitation and census data to become operational.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusion with 128th Amendment Bill</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume that because the Women's Reservation Bill is passed, it is already active in the Lok Sabha.<br><b>Reality:</b> The Nari Shakti Vandan Adhiniyam (128th Amendment) will only come into effect after the next Census and the subsequent delimitation exercise.<br><b>Trap 2: 33% vs 50% Reservation</b> [BPSC / SSC]<br><b>Myth:</b> Students think the Constitution mandates 50% reservation for women.<br><b>Reality:</b> The Constitution mandates a minimum of 33% (1/3rd); 50% is a state-level policy decision adopted by states like Bihar, Kerala, and Madhya Pradesh.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक जनादेश:</b> अनुच्छेद 243D PRIs में महिलाओं का प्रतिनिधित्व सुनिश्चित करता है, जबकि अनुच्छेद 243T शहरी स्थानीय निकायों (नगर पालिकाओं) में समान आरक्षण सुनिश्चित करता है।<br>• <b>बिहार का नेतृत्व:</b> बिहार भारत का पहला राज्य था जिसने पंचायती राज संस्थाओं में महिलाओं के लिए 50% आरक्षण प्रदान किया, जिसने अन्य राज्यों के लिए एक मिसाल कायम की।<br>• <b>रोटेशन नीति:</b> महिलाओं के लिए आरक्षित सीटें पंचायत के विभिन्न निर्वाचन क्षेत्रों के बीच रोटेट (बारी-बारी से) की जाती हैं, यह सुनिश्चित करते हुए कि प्रत्येक चुनाव चक्र में एक ही सीट आरक्षित न रहे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पंचायती राज (अनिवार्य) बनाम लोकसभा/विधानसभा (प्रस्तावित):</b> PRIs में आरक्षण 73वें संशोधन (1992) के तहत एक संवैधानिक वास्तविकता है। लोकसभा और राज्य विधानसभाओं में आरक्षण एक हालिया विधायी विकास (128वां संशोधन विधेयक) है जिसे लागू होने के लिए परिसीमन और जनगणना डेटा की आवश्यकता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 128वें संशोधन विधेयक के साथ भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि महिला आरक्षण विधेयक पारित हो गया है, इसलिए यह लोकसभा में पहले से ही सक्रिय है।<br><b>सत्य:</b> नारी शक्ति वंदन अधिनियम (128वां संशोधन) अगली जनगणना और उसके बाद के परिसीमन अभ्यास के बाद ही प्रभावी होगा।<br><b>ट्रैप 2: 33% बनाम 50% आरक्षण</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि संविधान महिलाओं के लिए 50% आरक्षण अनिवार्य करता है।<br><b>सत्य:</b> संविधान न्यूनतम 33% (एक-तिहाई) अनिवार्य करता है; 50% राज्य-स्तरीय नीतिगत निर्णय है जिसे बिहार, केरल और मध्य प्रदेश जैसे राज्यों ने अपनाया है।"
-    },
-    "didYouKnow": {
-      "en": "The 73rd Amendment is often called a 'silent revolution' because it brought over 1 million women into the political process at the grassroots level. This massive inclusion of women in local governance has been credited with improving the delivery of public services like water, sanitation, and primary education in rural India.",
-      "hi": "73वें संशोधन को अक्सर 'मूक क्रांति' कहा जाता है क्योंकि इसने जमीनी स्तर पर 10 लाख से अधिक महिलाओं को राजनीतिक प्रक्रिया में शामिल किया। स्थानीय शासन में महिलाओं के इस व्यापक समावेश को ग्रामीण भारत में पानी, स्वच्छता और प्राथमिक शिक्षा जैसी सार्वजनिक सेवाओं के वितरण में सुधार का श्रेय दिया जाता है।"
-    }
-  },
-  {
-    "id": "gc_polity_p51_5_34",
-    "subject": "Polity",
-    "topic": "Panchayati Raj",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2017",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2017",
-    "shift": "",
-    "q": {
-      "en": "Which state/states have legalized 50% reservation for women in Panchayati Raj institutions?<br>I. Bihar<br>II. Uttarakhand<br>III. Madhya Pradesh<br>IV. Himachal Pradesh",
-      "hi": "किस राज्य/किन राज्यों ने पंचायती राज संस्थाओं में स्त्रियों के 50% आरक्षण को वैध किया है?<br>I. बिहार<br>II. उत्तराखंड<br>III. मध्य प्रदेश<br>IV. हिमाचल प्रदेश"
-    },
-    "options": {
-      "en": [
-        "Only III",
-        "Only II and III",
-        "II, III and IV",
-        "I, II, III and IV",
-        "None of the above/More than one of the above"
-      ],
-      "hi": [
-        "केवल III",
-        "केवल II व III",
-        "II, III व IV",
-        "I, II, III व IV",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The 73rd Constitutional Amendment Act mandates a minimum of 33% (one-third) reservation for women in Panchayati Raj Institutions (PRIs). However, states are empowered to increase this quota beyond 33% through state-level legislation.<br>• <b>Mechanism / Key Facts:</b> Bihar was the first state in India to provide 50% reservation for women in PRIs in 2006. Following this, several other states including Uttarakhand, Madhya Pradesh, and Himachal Pradesh also enacted laws to provide 50% reservation to ensure greater gender representation at the grassroots level.<br>• <b>Exam Application:</b> This question tests the knowledge of state-specific legislative initiatives that exceed the constitutional minimum. As of the current status, all four states listed (Bihar, Uttarakhand, Madhya Pradesh, and Himachal Pradesh) have implemented 50% reservation for women in their respective Panchayati Raj systems.",
-      "hi": "• <b>अवधारणा:</b> 73वां संविधान संशोधन अधिनियम पंचायती राज संस्थाओं (PRIs) में महिलाओं के लिए न्यूनतम 33% (एक-तिहाई) आरक्षण अनिवार्य करता है। हालाँकि, राज्यों को राज्य-स्तरीय कानून के माध्यम से इस कोटे को 33% से अधिक बढ़ाने का अधिकार है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> बिहार 2006 में पंचायती राज में महिलाओं को 50% आरक्षण देने वाला भारत का पहला राज्य बना। इसके बाद, उत्तराखंड, मध्य प्रदेश और हिमाचल प्रदेश सहित कई अन्य राज्यों ने भी जमीनी स्तर पर बेहतर लैंगिक प्रतिनिधित्व सुनिश्चित करने के लिए 50% आरक्षण का कानून लागू किया।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्रश्न उन राज्य-विशिष्ट विधायी पहलों के ज्ञान का परीक्षण करता है जो संवैधानिक न्यूनतम से अधिक हैं। वर्तमान स्थिति के अनुसार, सूचीबद्ध चारों राज्यों (बिहार, उत्तराखंड, मध्य प्रदेश और हिमाचल प्रदेश) ने अपनी पंचायती राज प्रणालियों में महिलाओं के लिए 50% आरक्षण लागू किया है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Only III):</b> Incorrect because it ignores Bihar, Uttarakhand, and Himachal Pradesh, which also implemented the 50% reservation policy.<br>• <b>Option B (Only II and III):</b> Incorrect because it excludes Bihar and Himachal Pradesh, both of which are pioneers in this policy implementation.<br>• <b>Option C (II, III and IV):</b> Incorrect because it misses Bihar, which was the first state to introduce this 50% reservation in 2006.<br>• <b>Option E (None/More than one):</b> Incorrect because option D correctly encompasses all states that have adopted the 50% reservation policy.",
-      "hi": "• <b>विकल्प A (केवल III):</b> गलत है क्योंकि यह बिहार, उत्तराखंड और हिमाचल प्रदेश की अनदेखी करता है, जिन्होंने भी 50% आरक्षण नीति लागू की है।<br>• <b>विकल्प B (केवल II व III):</b> गलत है क्योंकि यह बिहार और हिमाचल प्रदेश को छोड़ देता है, जो दोनों ही इस नीति के कार्यान्वयन में अग्रणी हैं।<br>• <b>विकल्प C (II, III व IV):</b> गलत है क्योंकि यह बिहार को छोड़ देता है, जो 2006 में यह 50% आरक्षण लागू करने वाला पहला राज्य था।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/एक से अधिक):</b> गलत है क्योंकि विकल्प D उन सभी राज्यों को सही ढंग से शामिल करता है जिन्होंने 50% आरक्षण नीति अपनाई है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Mandate:</b> Article 243D mandates that not less than one-third of the total number of seats to be filled by direct election in every Panchayat shall be reserved for women.<br>• <b>State Discretion:</b> The Constitution provides a floor (33%), not a ceiling; thus, states like Bihar, Kerala, and others have raised this to 50% to promote inclusive governance.<br>• <b>Impact:</b> Increased women's participation in PRIs has been linked to better focus on public goods like water, sanitation, and education at the village level.<br><b>Confusion Killer:</b><br>• <b>33% vs 50%:</b> 33% is the mandatory national minimum under the 73rd Amendment, while 50% is a state-specific policy choice adopted by several states to empower women further.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'First State' Myth</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the 50% reservation with the 33% mandate.<br><b>Reality:</b> Bihar was the first state to implement 50% reservation (2006), not the first to implement the 33% mandate (which is a constitutional requirement for all states).<br><b>Trap 2: Reservation in Parliament vs Panchayats</b> [CDS / SSC]<br><b>Myth:</b> Assuming 50% reservation applies to Lok Sabha/Vidhan Sabha.<br><b>Reality:</b> 50% reservation is currently specific to local bodies (PRIs/ULBs) in certain states; it does not apply to Parliament or State Assemblies (where the Women's Reservation Act, 2023, provides 33% reservation).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक जनादेश:</b> अनुच्छेद 243D यह अनिवार्य करता है कि प्रत्येक पंचायत में प्रत्यक्ष चुनाव द्वारा भरी जाने वाली कुल सीटों में से कम से कम एक-तिहाई सीटें महिलाओं के लिए आरक्षित होंगी।<br>• <b>राज्य का विवेक:</b> संविधान एक न्यूनतम सीमा (33%) प्रदान करता है, न कि अधिकतम सीमा; इसलिए बिहार, केरल आदि राज्यों ने इसे बढ़ाकर 50% कर दिया है ताकि समावेशी शासन को बढ़ावा मिल सके।<br>• <b>प्रभाव:</b> PRIs में महिलाओं की बढ़ती भागीदारी को ग्रामीण स्तर पर पानी, स्वच्छता और शिक्षा जैसी सार्वजनिक सुविधाओं पर बेहतर ध्यान देने से जोड़ा गया है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>33% बनाम 50%:</b> 33% 73वें संशोधन के तहत अनिवार्य राष्ट्रीय न्यूनतम है, जबकि 50% कई राज्यों द्वारा महिलाओं को और अधिक सशक्त बनाने के लिए अपनाया गया एक राज्य-विशिष्ट नीतिगत विकल्प है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'पहला राज्य' का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर 50% आरक्षण को 33% जनादेश के साथ मिला देते हैं।<br><b>सत्य:</b> बिहार 50% आरक्षण लागू करने वाला पहला राज्य था (2006), न कि 33% जनादेश लागू करने वाला (जो सभी राज्यों के लिए एक संवैधानिक आवश्यकता है)।<br><b>ट्रैप 2: संसद बनाम पंचायत में आरक्षण</b> [CDS / SSC]<br><b>भ्रम:</b> यह मान लेना कि 50% आरक्षण लोकसभा/विधानसभा पर लागू होता है।<br><b>सत्य:</b> 50% आरक्षण वर्तमान में कुछ राज्यों में स्थानीय निकायों (PRIs/ULBs) के लिए विशिष्ट है; यह संसद या राज्य विधानसभाओं पर लागू नहीं होता है (जहाँ महिला आरक्षण अधिनियम, 2023, 33% आरक्षण प्रदान करता है)।"
-    },
-    "didYouKnow": {
-      "en": "The 73rd Constitutional Amendment Act of 1992 is a landmark in Indian democracy, as it gave constitutional status to Panchayati Raj Institutions. This move was inspired by the Gandhian vision of 'Gram Swaraj', aiming to decentralize power to the lowest administrative unit.",
-      "hi": "1992 का 73वां संविधान संशोधन अधिनियम भारतीय लोकतंत्र में एक मील का पत्थर है, क्योंकि इसने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया। यह कदम 'ग्राम स्वराज' के गांधीवादी दृष्टिकोण से प्रेरित था, जिसका उद्देश्य शक्ति को सबसे निचली प्रशासनिक इकाई तक विकेंद्रीकृत करना था।"
-    }
-  },
-  {
-    "id": "gc_polity_p51_6_35",
-    "subject": "Polity",
-    "topic": "Panchayati Raj",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2011",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2011",
-    "shift": "",
-    "q": {
-      "en": "Which state governments had increased the reservation for women in local bodies to 50 percent by 2010?",
-      "hi": "किन राज्य सरकारों ने 2010 तक स्थानीय निकायों में महिलाओं का आरक्षण 50 प्रतिशत कर दिया है?"
-    },
-    "options": {
-      "en": [
-        "Bihar, Uttar Pradesh, Rajasthan",
-        "Bihar, Madhya Pradesh, Himachal Pradesh",
-        "Bihar, Madhya Pradesh, Kerala",
-        "Bihar, Himachal Pradesh, Uttar Pradesh"
-      ],
-      "hi": [
-        "बिहार, उत्तर प्रदेश, राजस्थान",
-        "बिहार, मध्य प्रदेश, हिमाचल प्रदेश",
-        "बिहार, मध्य प्रदेश, केरल",
-        "बिहार, हिमाचल प्रदेश, उत्तर प्रदेश"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The 73rd Constitutional Amendment Act (1992) mandated a minimum of 33% (one-third) reservation for women in Panchayati Raj Institutions (PRIs). However, states have the legislative power to increase this quota beyond the minimum requirement.<br>• <b>Mechanism / Key Facts:</b> By 2010, Bihar (under the Bihar Panchayat Raj Act, 2006) became the first state to implement 50% reservation for women in local bodies. Madhya Pradesh and Himachal Pradesh followed suit shortly after to ensure greater gender representation in grassroots democracy.<br>• <b>Exam Application:</b> This question is a classic BPSC factual query. While the 73rd Amendment sets the floor at 33%, the 50% threshold is a state-specific policy decision that has since been adopted by many other states (e.g., Uttarakhand, Chhattisgarh, and Maharashtra).",
-      "hi": "• <b>अवधारणा:</b> 73वें संविधान संशोधन अधिनियम (1992) ने पंचायती राज संस्थाओं (PRIs) में महिलाओं के लिए न्यूनतम 33% (एक-तिहाई) आरक्षण अनिवार्य किया। हालाँकि, राज्यों के पास इस कोटे को न्यूनतम आवश्यकता से अधिक बढ़ाने की विधायी शक्ति है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> 2010 तक, बिहार (बिहार पंचायत राज अधिनियम, 2006 के तहत) स्थानीय निकायों में महिलाओं के लिए 50% आरक्षण लागू करने वाला पहला राज्य बन गया। मध्य प्रदेश और हिमाचल प्रदेश ने भी जमीनी स्तर पर लोकतंत्र में अधिक लैंगिक प्रतिनिधित्व सुनिश्चित करने के लिए इसका अनुसरण किया।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्रश्न एक क्लासिक BPSC तथ्यात्मक प्रश्न है। जहाँ 73वां संशोधन 33% की न्यूनतम सीमा तय करता है, वहीं 50% का आंकड़ा राज्य-विशिष्ट नीतिगत निर्णय है जिसे बाद में उत्तराखंड, छत्तीसगढ़ और महाराष्ट्र जैसे कई अन्य राज्यों ने भी अपनाया है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Bihar, UP, Rajasthan):</b> While Bihar implemented 50%, Uttar Pradesh and Rajasthan did not reach the 50% mark for local body reservation by 2010.<br>• <b>Option C (Bihar, MP, Kerala):</b> Kerala is known for high literacy and decentralization, but it did not adopt the 50% reservation policy for women in local bodies by the 2010 cutoff.<br>• <b>Option D (Bihar, HP, UP):</b> Uttar Pradesh is incorrectly included here; while Bihar and Himachal Pradesh were early adopters, UP maintained the statutory 33% minimum during that period.",
-      "hi": "• <b>विकल्प A (बिहार, उत्तर प्रदेश, राजस्थान):</b> बिहार ने 50% लागू किया, लेकिन उत्तर प्रदेश और राजस्थान ने 2010 तक स्थानीय निकाय आरक्षण के लिए 50% का आंकड़ा नहीं छुआ था।<br>• <b>विकल्प C (बिहार, मध्य प्रदेश, केरल):</b> केरल उच्च साक्षरता और विकेंद्रीकरण के लिए जाना जाता है, लेकिन इसने 2010 की समय सीमा तक स्थानीय निकायों में महिलाओं के लिए 50% आरक्षण नीति नहीं अपनाई थी।<br>• <b>विकल्प D (बिहार, हिमाचल प्रदेश, उत्तर प्रदेश):</b> उत्तर प्रदेश को यहाँ गलत तरीके से शामिल किया गया है; जबकि बिहार और हिमाचल प्रदेश शुरुआती अपनाने वाले राज्य थे, उत्तर प्रदेश ने उस अवधि के दौरान वैधानिक 33% न्यूनतम सीमा ही बनाए रखी थी।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Mandate:</b> Article 243D of the Constitution mandates that not less than one-third of the total number of seats to be filled by direct election in every Panchayat shall be reserved for women.<br>• <b>State Discretion:</b> The Constitution provides a 'floor' (minimum) of 33%, but states are constitutionally permitted to provide a 'ceiling' higher than 33% through state-level legislation.<br>• <b>Evolution of Representation:</b> Increasing reservation to 50% is a policy tool to address the 'Sarpanch-Pati' syndrome and ensure women have a decisive voice in local planning and resource allocation.<br><b>Confusion Killer:</b><br>• <b>33% vs 50%:</b> 33% is the mandatory national minimum under the 73rd Amendment Act, whereas 50% is a progressive state-level policy adoption. Do not confuse the constitutional minimum with the state-specific maximum.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Mandatory vs Optional Reservation</b> [BPSC / UPSC]<br><b>Myth:</b> Students often think 50% reservation is a central law applicable to all states.<br><b>Reality:</b> 50% is NOT a central mandate; it is a state-specific legislative choice. The central law only mandates 33%.<br><b>Trap 2: Reservation in Parliament/Assembly</b> [CDS / SSC]<br><b>Myth:</b> Students confuse local body reservation with reservation in Parliament or State Assemblies.<br><b>Reality:</b> The 73rd/74th Amendments only mandate reservation for women in <b>Panchayats and Municipalities</b> (Local Bodies). Reservation for women in Lok Sabha and State Assemblies is governed by the Nari Shakti Vandan Adhiniyam (106th Amendment Act, 2023).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक जनादेश:</b> संविधान का अनुच्छेद 243D यह अनिवार्य करता है कि प्रत्येक पंचायत में प्रत्यक्ष चुनाव द्वारा भरी जाने वाली कुल सीटों का कम से कम एक-तिहाई महिलाओं के लिए आरक्षित होगा।<br>• <b>राज्य का विवेक:</b> संविधान 33% की 'न्यूनतम सीमा' (floor) प्रदान करता है, लेकिन राज्यों को राज्य-स्तरीय कानून के माध्यम से 33% से अधिक आरक्षण देने की संवैधानिक अनुमति है।<br>• <b>प्रतिनिधित्व का विकास:</b> आरक्षण को 50% तक बढ़ाना 'सरपंच-पति' सिंड्रोम को संबोधित करने और यह सुनिश्चित करने के लिए एक नीतिगत उपकरण है कि स्थानीय योजना और संसाधन आवंटन में महिलाओं की निर्णायक आवाज हो।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>33% बनाम 50%:</b> 33% 73वें संशोधन अधिनियम के तहत अनिवार्य राष्ट्रीय न्यूनतम है, जबकि 50% एक प्रगतिशील राज्य-स्तरीय नीति है। संवैधानिक न्यूनतम और राज्य-विशिष्ट अधिकतम के बीच भ्रमित न हों।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अनिवार्य बनाम वैकल्पिक आरक्षण</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि 50% आरक्षण सभी राज्यों पर लागू होने वाला एक केंद्रीय कानून है।<br><b>सत्य:</b> 50% कोई केंद्रीय जनादेश नहीं है; यह राज्य-विशिष्ट विधायी विकल्प है। केंद्रीय कानून केवल 33% अनिवार्य करता है।<br><b>ट्रैप 2: संसद/विधानसभा में आरक्षण</b> [CDS / SSC]<br><b>भ्रम:</b> छात्र स्थानीय निकाय आरक्षण को संसद या राज्य विधानसभाओं में आरक्षण के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> 73वें/74वें संशोधन केवल <b>पंचायतों और नगर पालिकाओं</b> (स्थानीय निकायों) में महिलाओं के लिए आरक्षण अनिवार्य करते हैं। लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए आरक्षण 'नारी शक्ति वंदन अधिनियम' (106वां संशोधन अधिनियम, 2023) द्वारा शासित है।"
-    },
-    "didYouKnow": {
-      "en": "Bihar was the first state in India to reserve 50% of seats for women in Panchayati Raj institutions through the Bihar Panchayat Raj Act, 2006. This bold move significantly altered the political landscape, leading to a surge in women's participation in rural governance and local decision-making processes.",
-      "hi": "बिहार भारत का पहला राज्य था जिसने बिहार पंचायत राज अधिनियम, 2006 के माध्यम से पंचायती राज संस्थाओं में महिलाओं के लिए 50% सीटें आरक्षित कीं। इस साहसिक कदम ने राजनीतिक परिदृश्य को काफी बदल दिया, जिससे ग्रामीण शासन और स्थानीय निर्णय लेने की प्रक्रियाओं में महिलाओं की भागीदारी में भारी वृद्धि हुई।"
-    }
-  },
-  {
-    "id": "gc_polity_p52_1_36",
-    "subject": "Polity",
-    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
-    "source": {
-      "exam": "66th BPSC",
-      "stage": "Pre",
-      "date": "2020",
-      "shift": ""
-    },
-    "exams": [
-      "66th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2020",
-    "shift": "",
-    "q": {
-      "en": "The statutory initiation of the 73rd Constitutional Amendment Act was started by which Constitutional Amendment Bill?",
-      "hi": "73वें संविधान संशोधन कानून की वैधानिक शुरुआत किस संविधान संशोधन बिल से हुई?"
-    },
-    "options": {
-      "en": [
-        "61st Constitutional Amendment Bill",
-        "62nd Constitutional Amendment Bill",
-        "63rd Constitutional Amendment Bill",
-        "64th Constitutional Amendment Bill",
-        "None of the above/More than one of the above"
-      ],
-      "hi": [
-        "61वां संविधान संशोधन बिल",
-        "62वां संविधान संशोधन बिल",
-        "63वां संविधान संशोधन बिल",
-        "64वां संविधान संशोधन बिल",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Statutory Initiation:</b> Refers to the first formal introduction of a Constitutional Amendment Bill in Parliament designed to give constitutional status and protection to Panchayati Raj institutions.<br>• <b>The 64th Amendment Bill (1989):</b> Prime Minister Rajiv Gandhi's government introduced the Constitution (64th Amendment) Bill in the Lok Sabha in July 1989, based on the recommendations of the L.M. Singhvi Committee (1986) and P.K. Thungon Committee (1988).<br>• <b>Legislative Journey:</b> Although passed by the Lok Sabha in August 1989, it failed to obtain the required two-thirds majority in the Rajya Sabha in October 1989 (falling short by 5 votes). This bill laid the statutory groundwork that eventually led to the enactment of the 73rd Amendment Act, 1992 under the P.V. Narasimha Rao government.",
-      "hi": "• <b>वैधानिक शुरुआत (Statutory Initiation):</b> पंचायती राज संस्थाओं को संवैधानिक दर्जा और संरक्षण देने के उद्देश्य से संसद में पेश किए गए पहले औपचारिक संविधान संशोधन विधेयक को वैधानिक शुरुआत कहा जाता है।<br>• <b>64वां संविधान संशोधन विधेयक (1989):</b> एल.एम. सिंघवी समिति (1986) और पी.के. थुंगन समिति (1988) की सिफारिशों पर राजीव गांधी सरकार ने जुलाई 1989 में लोकसभा में 64वां संविधान संशोधन विधेयक पेश किया था।<br>• <b>विधायी यात्रा:</b> अगस्त 1989 में लोकसभा द्वारा पारित होने के बावजूद, अक्टूबर 1989 में यह विधेयक राज्यसभा में आवश्यक दो-तिहाई बहुमत प्राप्त करने में असफल रहा (5 वोटों से चूक गया)। इसी विधेयक ने आगे चलकर पी.वी. नरसिम्हा राव सरकार के दौरान 73वें संशोधन अधिनियम, 1992 का आधार तैयार किया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (61st Constitutional Amendment Bill):</b> Enacted as the 61st Amendment Act, 1988, which lowered the voting age from 21 to 18 years for Lok Sabha and Assembly elections (Article 326).<br>• <b>Option B (62nd Constitutional Amendment Bill):</b> Enacted as the 62nd Amendment Act, 1989, which extended reservations for SCs/STs and Anglo-Indians in Parliament and Assemblies for another 10 years.<br>• <b>Option C (63rd Constitutional Amendment Bill):</b> Enacted as the 63rd Amendment Act, 1989, which repealed the 59th Amendment concerning emergency provisions in Punjab.<br>• <b>Option E (None of the above/More than one of the above):</b> Incorrect because Option D (64th Constitutional Amendment Bill) is the correct historical bill that started the statutory process.",
-      "hi": "• <b>विकल्प A (61वां संविधान संशोधन बिल):</b> यह 61वें संशोधन अधिनियम, 1988 के रूप में लागू हुआ, जिसने मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष की (अनुच्छेद 326)।<br>• <b>विकल्प B (62वां संविधान संशोधन बिल):</b> यह 62वें संशोधन अधिनियम, 1989 के रूप में पारित हुआ, जिसने SC/ST आरक्षण को अगले 10 वर्षों के लिए बढ़ाया।<br>• <b>विकल्प C (63वां संविधान संशोधन बिल):</b> यह 63वें संशोधन अधिनियम, 1989 के रूप में पारित हुआ, जिसने पंजाब में आपातकालीन प्रावधानों से जुड़े 59वें संशोधन को निरस्त किया।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि विकल्प D (64वां संविधान संशोधन बिल) ही वह ऐतिहासिक विधेयक है जिससे वैधानिक प्रक्रिया शुरू हुई।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Evolution Timeline:</b> 64th Bill (1989, Rajiv Gandhi - failed in RS) → 74th Bill (1990, V.P. Singh - lapsed due to LS dissolution) → 72nd Bill (1991, P.V. Narasimha Rao - passed as 73rd Amendment Act, 1992).<br>• <b>Effective Date:</b> The 73rd Amendment Act came into force on April 24, 1993, celebrated nationwide as National Panchayati Raj Day.<br><b>Confusion Killer:</b><br>• <b>Initial Attempt Bill</b> (64th Amendment Bill, 1989) vs <b>Enacting Bill Number</b> (72nd Amendment Bill, 1991) vs <b>Final Constitutional Act Title</b> (73rd Constitutional Amendment Act, 1992).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Bill Number vs Enacted Act Number</b> [66th BPSC / SSC]<br><b>Myth:</b> Aspirants assume the 73rd Amendment Act was introduced as the 73rd Constitutional Amendment Bill.<br><b>Reality:</b> The statutory initiation started with the 64th Bill (1989), while the bill that actually passed was the 72nd Constitutional Amendment Bill, which became the 73rd Amendment Act upon ratification.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विकास का घटनाक्रम:</b> 64वां बिल (1989, राजीव गांधी - राज्यसभा में विफल) → 74वां बिल (1990, वी.पी. सिंह - लोकसभा भंग होने से व्यपगत) → 72वां बिल (1991, नरसिम्हा राव - 73वें संशोधन अधिनियम 1992 के रूप में पारित)।<br>• <b>लागू होने की तिथि:</b> 73वां संशोधन अधिनियम 24 अप्रैल 1993 को लागू हुआ, जिसे प्रतिवर्ष 'राष्ट्रीय पंचायती राज दिवस' के रूप में मनाया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शुरुआती प्रयास वाला विधेयक</b> (64वां संशोधन बिल, 1989) बनाम <b>अधिनियमित करने वाला विधेयक</b> (72वां संशोधन बिल, 1991) बनाम <b>अंतिम संशोधन अधिनियम शीर्षक</b> (73वां संविधान संशोधन अधिनियम, 1992)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विधेयक संख्या और पारित अधिनियम संख्या में भ्रम</b> [66th BPSC / SSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि 73वां संशोधन अधिनियम 73वें विधेयक के रूप में ही पेश हुआ था।<br><b>सत्य:</b> वैधानिक शुरुआत 64वें बिल (1989) से हुई थी, जबकि जो बिल पारित हुआ वह 72वां संविधान संशोधन बिल था, जो राष्ट्रपति की सहमति के बाद 73वां संशोधन अधिनियम बना।"
-    },
-    "didYouKnow": {
-      "en": "The 64th Amendment Bill in 1989 fell short in the Rajya Sabha by just 5 votes because opposition parties argued it bypassed state governments by establishing direct Union-to-Panchayat links.",
-      "hi": "1989 में 64वां संशोधन विधेयक राज्यसभा में केवल 5 वोटों से गिर गया था क्योंकि विपक्षी दलों का तर्क था कि यह राज्यों को दरकिनार कर केंद्र और पंचायतों के बीच सीधा संबंध बना रहा है।"
-    }
-  },
-  {
-    "id": "gc_polity_p52_2_37",
-    "subject": "Polity",
-    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
-    "source": {
-      "exam": "44th BPSC",
-      "stage": "Pre",
-      "date": "2000",
-      "shift": ""
-    },
-    "exams": [
-      "44th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2000",
-    "shift": "",
-    "q": {
-      "en": "Through which constitutional amendment did Panchayati Raj institutions receive constitutional status?",
-      "hi": "किस संवैधानिक संशोधन के द्वारा पंचायती राज संस्थाओं को संवैधानिक स्तर प्राप्त हुआ?"
-    },
-    "options": {
-      "en": [
-        "73rd Amendment",
-        "71st Amendment",
-        "74th Amendment",
-        "None of the above"
-      ],
-      "hi": [
-        "73वां संशोधन",
-        "71वां संशोधन",
-        "74वां संशोधन",
-        "इनमें से कोई नहीं"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Constitutional Status:</b> Granting an institution explicit protection under the Constitution ensures that its structural framework, regular elections, powers, and tenure do not depend on executive discretion or arbitrary state laws.<br>• <b>73rd Constitutional Amendment Act, 1992:</b> Passed by Parliament in December 1992 and enforced on April 24, 1993, this landmark legislation accorded constitutional status to Panchayati Raj Institutions (PRIs).<br>• <b>Constitutional Insertions:</b> It inserted <b>Part IX</b> (Articles 243 to 243O) titled 'The Panchayats' and added the <b>11th Schedule</b> listing 29 functional items transferred to rural local bodies.",
-      "hi": "• <b>संवैधानिक दर्जा (Constitutional Status):</b> किसी संस्था को संविधान के तहत प्रत्यक्ष दर्जा मिलने से उसकी संरचना, नियमित चुनाव और शक्तियाँ राज्यों की इच्छा या साधारण कानूनों पर निर्भर नहीं रहतीं।<br>• <b>73वां संविधान संशोधन अधिनियम, 1992:</b> दिसंबर 1992 में संसद द्वारा पारित और 24 अप्रैल 1993 को लागू इस ऐतिहासिक अधिनियम ने पंचायती राज संस्थाओं (PRIs) को संवैधानिक दर्जा प्रदान किया।<br>• <b>संवैधानिक बदलाव:</b> इसके तहत संविधान में <b>भाग IX</b> (अनुच्छेद 243 से 243O) जोड़ा गया जिसका शीर्षक 'पंचायतें' है, और 29 कार्यात्मक विषयों वाली <b>11वीं अनुसूची</b> जोड़ी गई।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (71st Amendment):</b> Passed in 1992, it included Konkani, Manipuri, and Nepali in the Eighth Schedule of the Constitution, raising the number of scheduled languages to 18.<br>• <b>Option C (74th Amendment):</b> Granted constitutional status to Urban Local Bodies (Municipalities) by inserting Part IX-A and the 12th Schedule (18 subjects), not rural Panchayati Raj.<br>• <b>Option D (None of the above):</b> Incorrect because Option A (73rd Amendment) is the exact factual answer.",
-      "hi": "• <b>विकल्प B (71वां संशोधन):</b> 1992 में पारित, इसने 8वीं अनुसूची में कोंकणी, मणिपुरी और नेपाली को शामिल किया, जिससे भाषाओं की संख्या 18 हो गई थी।<br>• <b>विकल्प C (74वां संशोधन):</b> इसने शहरी स्थानीय निकायों (नगरपालिकाओं) को संवैधानिक दर्जा दिया (भाग IX-A और 12वीं अनुसूची - 18 विषय), न कि ग्रामीण पंचायती राज को।<br>• <b>विकल्प D (इनमें से कोई नहीं):</b> गलत है क्योंकि विकल्प A (73वां संशोधन) सही उत्तर है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Mandate Highlights:</b> 5-year tenure (Art 243E), elections within 6 months of dissolution, State Election Commission (Art 243K), and State Finance Commission every 5 years (Art 243I).<br>• <b>Women Reservation:</b> Article 243D(3) mandates not less than 1/3rd (33.3%) seats reserved for women (Bihar raised this to 50% in 2006).<br><b>Confusion Killer:</b><br>• <b>73rd Amendment</b> (Rural Local Self-Government / Panchayats / Part IX / 11th Schedule / 29 subjects) vs <b>74th Amendment</b> (Urban Local Self-Government / Municipalities / Part IX-A / 12th Schedule / 18 subjects).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Mandatory vs Discretionary Provisions</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants believe all 29 subjects under the 11th Schedule are automatically and uniformly transferred to Panchayats across India.<br><b>Reality:</b> Article 243G leaves the extent of devolution of powers and functional subjects to the statutory discretion of individual State Legislatures.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मुख्य प्रावधान:</b> 5 वर्ष का निश्चित कार्यकाल (अनुच्छेद 243E), भंग होने पर 6 महीने में चुनाव, राज्य निर्वाचन आयोग (अनुच्छेद 243K), और हर 5 साल में राज्य वित्त आयोग (अनुच्छेद 243I)।<br>• <b>महिला आरक्षण:</b> अनुच्छेद 243D(3) कम से कम 1/3 (33.3%) सीटें महिलाओं के लिए आरक्षित करता है (बिहार ने 2006 में इसे 50% किया)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>73वां संशोधन</b> (ग्रामीण स्थानीय स्वशासन / पंचायतें / भाग IX / 11वीं अनुसूची / 29 विषय) बनाम <b>74वां संशोधन</b> (शहरी स्थानीय स्वशासन / नगरपालिकाएं / भाग IX-A / 12वीं अनुसूची / 18 विषय)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अनिवार्य बनाम ऐच्छिक प्रावधानों का अंतर</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र मानते हैं कि 11वीं अनुसूची के सभी 29 विषय स्वतः ही पूरे भारत की पंचायतों को दे दिए गए हैं।<br><b>सत्य:</b> अनुच्छेद 243G के तहत इन 29 विषयों और शक्तियों का वास्तविक हस्तांतरण संबंधित राज्य विधानमंडलों के कानून बनाने के विवेक पर निर्भर करता है।"
-    },
-    "didYouKnow": {
-      "en": "In 2006, under the Bihar Panchayat Raj Act, 2006, Bihar became the first Indian state to grant 50% reservation for women in Panchayati Raj Institutions, paving the way for states like Madhya Pradesh and Himachal Pradesh.",
-      "hi": "बिहार पंचायत राज अधिनियम, 2006 के तहत बिहार 2006 में पंचायती राज संस्थाओं में महिलाओं को 50% आरक्षण देने वाला भारत का पहला राज्य बना था।"
-    }
-  },
-  {
-    "id": "gc_polity_p52_3_38",
-    "subject": "Polity",
-    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
-    "source": {
-      "exam": "45th BPSC",
-      "stage": "Pre",
-      "date": "2001",
-      "shift": ""
-    },
-    "exams": [
-      "45th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2001",
-    "shift": "",
-    "q": {
-      "en": "The 73rd Amendment of the Constitution is related to -",
-      "hi": "संविधान का 73वां संशोधन संबंधित है -"
-    },
-    "options": {
-      "en": [
-        "Impeachment of the President",
-        "Appointment of the Election Commission",
-        "Reservation of seats in educational institutions",
-        "Panchayati Raj system"
-      ],
-      "hi": [
-        "राष्ट्रपति पर महाभियोग से",
-        "चुनाव आयोग की नियुक्ति से",
-        "शैक्षणिक संस्थाओं में सीटों के आरक्षण से",
-        "पंचायती राज प्रणाली से"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Panchayati Raj System:</b> A system of rural local self-government in India established to ensure democratic decentralization and citizen participation in village-level governance.<br>• <b>Direct Relationship:</b> The 73rd Constitutional Amendment Act, 1992 is directly related to the Panchayati Raj system.<br>• <b>Constitutional Framework:</b> It added Part IX (Articles 243 to 243O) and the 11th Schedule containing 29 subjects to provide a uniform constitutional basis for rural local bodies across all Indian states.",
-      "hi": "• <b>पंचायती राज प्रणाली:</b> भारत में ग्रामीण स्थानीय स्वशासन की एक प्रणाली, जिसे लोकतांत्रिक विकेंद्रीकरण और गाँव के स्तर पर जनभागीदारी सुनिश्चित करने के लिए स्थापित किया गया है।<br>• <b>सीधा संबंध:</b> 73वां संविधान संशोधन अधिनियम, 1992 सीधे पंचायती राज प्रणाली से संबंधित है।<br>• <b>संवैधानिक ढांचा:</b> इसने संविधान में भाग IX (अनुच्छेद 243 से 243O) और 29 विषयों वाली 11वीं अनुसूची जोड़कर भारत के सभी राज्यों में ग्रामीण निकायों को एक समान संवैधानिक आधार प्रदान किया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Impeachment of the President):</b> Governed by Article 61 of the Constitution for violation of the Constitution; completely unrelated to the 73rd Amendment.<br>• <b>Option B (Appointment of the Election Commission):</b> Governed by Article 324 of the Constitution (and the CEC & ECs Act, 2023); unrelated to local self-governance.<br>• <b>Option C (Reservation of seats in educational institutions):</b> Governed by Articles 15(4), 15(5) [93rd Amendment Act, 2005], and 15(6) [103rd Amendment Act, 2019 for EWS], not the 73rd Amendment.",
-      "hi": "• <b>विकल्प A (राष्ट्रपति पर महाभियोग से):</b> संविधान के उल्लंघन पर महाभियोग की प्रक्रिया अनुच्छेद 61 के तहत चलाई जाती है; इसका 73वें संशोधन से कोई संबंध नहीं है।<br>• <b>विकल्प B (चुनाव आयोग की नियुक्ति से):</b> निर्वाचन आयोग का गठन अनुच्छेद 324 के तहत होता है; इसका स्थानीय स्वशासन से संबंध नहीं है।<br>• <b>विकल्प C (शैक्षणिक संस्थाओं में सीटों के आरक्षण से):</b> शैक्षणिक संस्थानों में आरक्षण अनुच्छेद 15(4), 15(5) [93वां संशोधन] और 15(6) [103वां संशोधन] से संबंधित है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Anchor:</b> Article 40 in DPSP directed the State to organize Village Panchayats; the 73rd Amendment turned this non-justiciable directive into an enforceable constitutional duty.<br>• <b>Key Committees:</b> Balwant Rai Mehta (1957 - 3-tier recommendation), Ashok Mehta (1977 - 2-tier recommendation), G.V.K. Rao (1985), and L.M. Singhvi (1986 - constitutional status recommendation).<br><b>Confusion Killer:</b><br>• <b>Article 40 (DPSP)</b> (Directive to organize village panchayats) vs <b>73rd Amendment Act, 1992</b> (Part IX mandate establishing a 3-tier constitutional structure).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: 3-Tier System Mandate Exception</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants believe every state in India without exception must constitute all three tiers of Panchayati Raj.<br><b>Reality:</b> Under Article 243B(2), states having a population not exceeding 20 lakh (2 million) are exempt from establishing the intermediate (block) tier.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक आधार:</b> नीति निर्देशक तत्व के अनुच्छेद 40 में पंचायतों के गठन का निर्देश था; 73वें संशोधन ने इसे कानूनी रूप से बाध्यकारी संवैधानिक ढांचा दिया।<br>• <b>प्रमुख समितियां:</b> बलवंत राय मेहता (1957 - त्रि-स्तरीय प्रणाली), अशोक मेहता (1977 - द्वि-स्तरीय प्रणाली), जी.वी.के. राव (1985) और एल.एम. सिंघवी (1986 - संवैधानिक दर्जे की सिफारिश)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 40 (DPSP)</b> (ग्राम पंचायतों के गठन का केवल निर्देश) बनाम <b>73वां संशोधन अधिनियम, 1992</b> (भाग IX के तहत 3-स्तरीय संवैधानिक ढांचा लागू करना)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: त्रि-स्तरीय प्रणाली का अपवाद</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि भारत के प्रत्येक राज्य में तीनों स्तर की पंचायतें बनाना अनिवार्य है।<br><b>सत्य:</b> अनुच्छेद 243B(2) के अनुसार, जिन राज्यों की जनसंख्या 20 लाख से कम है, वे मध्यवर्ती (ब्लॉक) स्तर का गठन न करने के लिए स्वतंत्र हैं।"
-    },
-    "didYouKnow": {
-      "en": "Although Rajasthan (Nagaur district, Oct 2, 1959) was the first state to launch Panchayati Raj under the Balwant Rai Mehta framework, Madhya Pradesh was the first state to hold elections under the 73rd Constitutional Amendment Act in 1994.",
-      "hi": "हालांकि राजस्थान (नागौर, 2 अक्टूबर 1959) बलवंत राय मेहता मॉडल पर पंचायती राज शुरू करने वाला पहला राज्य था, लेकिन 73वें संशोधन के तहत चुनाव कराने वाला पहला राज्य 1994 में मध्य प्रदेश था।"
-    }
-  },
-  {
-    "id": "gc_polity_p52_4_39",
-    "subject": "Polity",
-    "topic": "Panchayati Raj",
-    "source": {
-      "exam": "68th BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
-    },
-    "exams": [
-      "68th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "At which level does a Panchayat Samiti operate a Panchayati Raj structure?",
-      "hi": "एक पंचायत समिति किस स्तर पर एक पंचायती राज संरचना का संचालन करती है?"
-    },
-    "options": {
-      "en": [
-        "Block-level body",
-        "District level",
-        "Gram Panchayat level",
-        "More than one of the above",
-        "None of the above"
-      ],
-      "hi": [
-        "ब्लॉक-स्तरीय निकाय",
-        "जिला स्तर",
-        "ग्राम पंचायत स्तर",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The Panchayat Samiti serves as the intermediate tier of the three-tier Panchayati Raj system established by the 73rd Constitutional Amendment Act, 1992.<br>• <b>Mechanism / Key Facts:</b> Under the Bihar Panchayati Raj Act, 2006, the structure is hierarchical: Gram Panchayat (Village level), Panchayat Samiti (Block/Intermediate level), and Zila Parishad (District level). The Panchayat Samiti acts as the vital link between the Gram Panchayat and the Zila Parishad.<br>• <b>Exam Application:</b> In BPSC exams, questions frequently test the hierarchy of local self-government. The Panchayat Samiti is responsible for implementing development schemes at the block level and supervising the Gram Panchayats within its jurisdiction.",
-      "hi": "• <b>अवधारणा:</b> पंचायत समिति 73वें संविधान संशोधन अधिनियम, 1992 द्वारा स्थापित त्रि-स्तरीय पंचायती राज व्यवस्था का मध्यवर्ती स्तर है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> बिहार पंचायती राज अधिनियम, 2006 के तहत, संरचना पदानुक्रमित है: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक/मध्यवर्ती स्तर), और जिला परिषद (जिला स्तर)। पंचायत समिति ग्राम पंचायत और जिला परिषद के बीच एक महत्वपूर्ण कड़ी के रूप में कार्य करती है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC परीक्षाओं में अक्सर स्थानीय स्वशासन के पदानुक्रम से प्रश्न पूछे जाते हैं। पंचायत समिति ब्लॉक स्तर पर विकास योजनाओं को लागू करने और अपने अधिकार क्षेत्र में आने वाली ग्राम पंचायतों की निगरानी के लिए जिम्मेदार है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (District level):</b> This corresponds to the Zila Parishad, which is the apex body of the Panchayati Raj system at the district level, not the Panchayat Samiti.<br>• <b>Option C (Gram Panchayat level):</b> This is the grassroots level of the Panchayati Raj system, headed by a Mukhiya, which is distinct from the block-level Panchayat Samiti.<br>• <b>Option D (More than one of the above):</b> Incorrect because the Panchayat Samiti is strictly defined as a block-level body under the Bihar Panchayati Raj Act, 2006.<br>• <b>Option E (None of the above):</b> Incorrect as the correct answer is clearly defined as the block-level body.",
-      "hi": "• <b>विकल्प B (जिला स्तर):</b> यह जिला परिषद के लिए है, जो जिला स्तर पर पंचायती राज प्रणाली की शीर्ष संस्था है, न कि पंचायत समिति।<br>• <b>विकल्प C (ग्राम पंचायत स्तर):</b> यह पंचायती राज प्रणाली का जमीनी स्तर है, जिसका नेतृत्व मुखिया करता है, जो ब्लॉक-स्तरीय पंचायत समिति से भिन्न है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि बिहार पंचायती राज अधिनियम, 2006 के तहत पंचायत समिति को स्पष्ट रूप से ब्लॉक-स्तरीय निकाय के रूप में परिभाषित किया गया है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि सही उत्तर स्पष्ट रूप से ब्लॉक-स्तरीय निकाय के रूप में परिभाषित है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Tier Structure:</b> The Balwant Rai Mehta Committee (1957) first recommended the three-tier structure: Gram Panchayat (Village), Panchayat Samiti (Block), and Zila Parishad (District).<br>• <b>Bihar Specifics:</b> The Bihar Panchayati Raj Act, 2006, mandates direct elections for the members of the Panchayat Samiti and the Pramukh is elected by the members of the Samiti.<br>• <b>Functions:</b> The Panchayat Samiti coordinates the activities of Gram Panchayats and acts as a conduit for funds from the State/Central government to the village level.<br><b>Confusion Killer:</b><br>• <b>Panchayat Samiti vs Zila Parishad:</b> Panchayat Samiti operates at the Block level (Intermediate), whereas Zila Parishad operates at the District level (Apex). The Zila Parishad coordinates the activities of all Panchayat Samitis in the district.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Block Development Officer (BDO) Role</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse the elected head (Pramukh) with the administrative head (BDO).<br><b>Reality:</b> The Pramukh is the elected representative (political head), while the BDO is the government-appointed executive officer who implements the decisions of the Panchayat Samiti.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>त्रि-स्तरीय संरचना:</b> बलवंत राय मेहता समिति (1957) ने सबसे पहले त्रि-स्तरीय संरचना की सिफारिश की थी: ग्राम पंचायत (गाँव), पंचायत समिति (ब्लॉक), और जिला परिषद (जिला)।<br>• <b>बिहार विशेष:</b> बिहार पंचायती राज अधिनियम, 2006 के तहत पंचायत समिति के सदस्यों का प्रत्यक्ष चुनाव होता है और प्रमुख का चुनाव समिति के सदस्यों द्वारा किया जाता है।<br>• <b>कार्य:</b> पंचायत समिति ग्राम पंचायतों की गतिविधियों का समन्वय करती है और राज्य/केंद्र सरकार से गाँव स्तर तक धन पहुँचाने का माध्यम बनती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पंचायत समिति बनाम जिला परिषद:</b> पंचायत समिति ब्लॉक स्तर (मध्यवर्ती) पर कार्य करती है, जबकि जिला परिषद जिला स्तर (शीर्ष) पर कार्य करती है। जिला परिषद जिले की सभी पंचायत समितियों की गतिविधियों का समन्वय करती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रखंड विकास पदाधिकारी (BDO) की भूमिका</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर निर्वाचित प्रमुख (राजनीतिक प्रमुख) और प्रशासनिक प्रमुख (BDO) के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> प्रमुख निर्वाचित प्रतिनिधि होता है, जबकि BDO सरकार द्वारा नियुक्त कार्यकारी अधिकारी होता है जो पंचायत समिति के निर्णयों को लागू करता है।"
-    },
-    "didYouKnow": {
-      "en": "The term 'Panchayat' historically refers to a council of five elders. The 73rd Constitutional Amendment Act gave these bodies constitutional status, making the three-tier system mandatory across India, except in states with a population below 20 lakhs.",
-      "hi": "'पंचायत' शब्द ऐतिहासिक रूप से पाँच बुजुर्गों की परिषद को संदर्भित करता है। 73वें संविधान संशोधन अधिनियम ने इन निकायों को संवैधानिक दर्जा दिया, जिससे 20 लाख से कम आबादी वाले राज्यों को छोड़कर पूरे भारत में त्रि-स्तरीय प्रणाली अनिवार्य हो गई।"
-    }
+    "subSubject": ""
   }
 ];

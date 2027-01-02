@@ -1,10 +1,560 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_1_6",
+    "subject": "Science",
+    "topic": "Information Technology, Computers & AI",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of GPT in the recently seen 'Chat-GPT'?",
+      "hi": "हाल ही में समाचारों में देखी गई 'चैट-जी.पी.टी.' में, जी.पी.टी. का पूर्ण रूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "Generative Pre-trained Transformer",
+        "Glutamic Pyruvic Transaminase",
+        "GUID Partition Table",
+        "Grubbed Pegboard Test"
+      ],
+      "hi": [
+        "जेनरेटिव प्री-ट्रेंड ट्रांसफॉर्मर",
+        "ग्लूटामिक पाइरुविक ट्रांसएमिनेज़",
+        "जी.यू. आई.डी. पार्टिशन टेबल",
+        "ग्रूब्ड पेगबोर्ड टेस्ट"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Generative Pre-trained Transformer (GPT):</b> A family of neural network architectures designed for natural language processing that leverages deep learning to generate coherent human-like conversational responses.<br>• <b>Component Breakdown:</b> <i>Generative</i> denotes its capability to synthesize novel text; <i>Pre-trained</i> signifies training on vast corpora of unstructured data before task fine-tuning; and <i>Transformer</i> refers to the attention-based deep learning architecture introduced by Vaswani et al. in 2017.<br>• <b>Commercial Origin:</b> ChatGPT was developed by the American artificial intelligence research laboratory OpenAI and publicly launched in November 2022, initially utilizing the GPT-3.5 architecture.",
+      "hi": "• <b>जेनरेटिव प्री-ट्रेंड ट्रांसफॉर्मर (GPT):</b> न्यूरल नेटवर्क और डीप लर्निंग पर आधारित एक भाषा मॉडल (LLM), जो मानव भाषा को समझकर प्रासंगिक और सुसंगत टेक्स्ट उत्पन्न करने में सक्षम है।<br>• <b>नाम का विभाजन व अर्थ:</b> <i>Generative</i> का अर्थ है नया टेक्स्ट उत्पन्न करने की क्षमता; <i>Pre-trained</i> का अर्थ है इसे उपयोग से पहले विशाल डेटासेट पर प्रशिक्षित किया गया है; और <i>Transformer</i> उस विशेष डीप-लर्निंग आर्किटेक्चर को दर्शाता है जिसे 2017 में वासवानी आदि ने प्रस्तुत किया था।<br>• <b>प्रक्षेपण:</b> ChatGPT को अमेरिकी AI शोध संस्थान OpenAI द्वारा नवंबर 2022 में GPT-3.5 मॉडल के साथ सार्वजनिक रूप से लॉन्च किया गया था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Glutamic Pyruvic Transaminase):</b> Incorrect; this refers to Alanine Aminotransferase (ALT/GPT), a liver enzyme measured in clinical biochemistry blood tests, bearing no link to AI language models.<br>• <b>Option C (GUID Partition Table):</b> Incorrect; GPT in computer storage hardware stands for GUID Partition Table (a modern standard for partitioning physical hard disks replacing MBR), not conversational chatbot algorithms.<br>• <b>Option D (Grubbed Pegboard Test):</b> Incorrect; the Grooved Pegboard Test is a clinical neuropsychological assessment evaluating visual-motor coordination and manual dexterity.",
+      "hi": "• <b>विकल्प B (ग्लूटामिक पाइरुविक ट्रांसएमिनेज़):</b> गलत; यह ALT/GPT नामक एक लिवर एंजाइम है जिसका उपयोग चिकित्सा विज्ञान में रक्त जाँच (लिवर फंक्शन टेस्ट) में किया जाता है, इसका AI से कोई संबंध नहीं है।<br>• <b>विकल्प C (जी.यू.आई.डी. पार्टिशन टेबल):</b> गलत; कंप्यूटर हार्डवेयर और स्टोरेज में GPT का अर्थ 'GUID Partition Table' होता है (जो हार्ड डिस्क पार्टीशन की MBR तकनीक का आधुनिक विकल्प है), न कि AI चैटबॉट।<br>• <b>विकल्प D (ग्रूब्ड पेगबोर्ड टेस्ट):</b> गलत; ग्रूव्ड पेगबोर्ड टेस्ट तंत्रिका विज्ञान (Neuropsychology) में उंगलियों के समन्वय और मोटर कौशल की जाँच के लिए एक परीक्षण है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Self-Attention Mechanism:</b> Unlike older Recurrent Neural Networks (RNNs) that processed text sequentially word-by-word, Transformers analyze entire paragraphs concurrently and assign differential weights ('attention') to contextual relationships across distant tokens.<br>• <b>Training Methodology:</b> GPT models undergo unsupervised pre-training on broad Internet text datasets, followed by Reinforcement Learning from Human Feedback (RLHF) to align model outputs with human intent, safety guidelines, and factual helpfulness.<br><b>Confusion Killer:</b><br>• <b>GPT (OpenAI)</b> (Autoregressive language model optimized for conversational generation) vs <b>BERT (Google)</b> (Bidirectional Encoder Representations from Transformers, optimized for search ranking and text classification) vs <b>Claude (Anthropic)</b> vs <b>Gemini (Google)</b>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: GUID Partition Table vs Generative Pre-trained Transformer</b> [BPSC / SSC CGL / RRB]<br><b>Myth:</b> Computer engineering students frequently confuse storage partition acronyms (GUID Partition Table) with AI language model acronyms.<br><b>Reality:</b> In the context of ChatGPT and artificial intelligence, GPT universally stands for <b>Generative Pre-trained Transformer</b>.<br><b>Trap 2: Generative vs General AI Trap</b> [State PCS]<br><b>Myth:</b> Candidates often misread 'Generative' as 'General' (assuming it refers to Artificial General Intelligence - AGI).<br><b>Reality:</b> ChatGPT represents <i>Narrow AI</i> built on a <b>Generative</b> architecture, not Artificial General Intelligence.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सेल्फ-अटेंशन मैकेनिज्म:</b> पुराने RNN मॉडल के विपरीत जो एक-एक शब्द क्रमिक रूप से पढ़ते थे, 'ट्रांसफॉर्मर' पूरे वाक्य या पैराग्राफ का एक साथ विश्लेषण करता है और संदर्भ के अनुसार शब्दों के आपसी संबंधों पर ध्यान (Attention) केंद्रित करता है।<br>• <b>RLHF तकनीक:</b> GPT मॉडलों को पहले इंटरनेट के विशाल डेटा पर प्री-ट्रेन किया जाता है, फिर मानव फीडबैक से सुदृढ़ीकरण (RLHF - Reinforcement Learning from Human Feedback) द्वारा सुरक्षित और सटीक बनाया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>GPT (OpenAI)</b> (टेक्स्ट निर्माण और संवाद के लिए अनुकूलित ऑटोरेग्रेसिव मॉडल) बनाम <b>BERT (Google)</b> (द्विदिशीय/द्विआयामी ट्रांसफॉर्मर, जो सर्च और वर्गीकरण के लिए प्रयुक्त होता है) बनाम <b>Gemini (Google)</b> / <b>Claude (Anthropic)</b>।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कंप्यूटर स्टोरेज GPT बनाम AI GPT</b> [BPSC / SSC CGL / RRB]<br><b>भ्रम:</b> कंप्यूटर विज्ञान के छात्र हार्ड डिस्क के 'GUID Partition Table' को चैटबॉट का संक्षिप्त रूप मान बैठते हैं।<br><b>सत्य:</b> ChatGPT और कृत्रिम बुद्धिमत्ता (AI) के संदर्भ में GPT का एकमात्र सही पूर्ण रूप <b>Generative Pre-trained Transformer</b> है।<br><b>ट्रैप 2: Generative बनाम General का भ्रम</b> [State PCS]<br><b>भ्रम:</b> छात्र 'Generative' को AGI (Artificial General Intelligence) से जोड़कर 'General' विकल्प चुन लेते हैं।<br><b>सत्य:</b> यह नैरो AI है और यहाँ 'G' का अर्थ <b>Generative</b> (सृजनात्मक सामग्री तैयार करने वाला) है।"
+    },
+    "didYouKnow": {
+      "en": "The foundational 'Transformer' architecture underlying ChatGPT was originally unveiled by Google researchers in a landmark 2017 scientific research paper famously titled <i>'Attention Is All You Need'</i>.",
+      "hi": "ChatGPT की आधारशिला रखने वाले 'ट्रांसफॉर्मर' आर्किटेक्चर की खोज सबसे पहले 2017 में गूगल के शोधकर्ताओं ने की थी, जिसका प्रसिद्ध शोध पत्र <i>'Attention Is All You Need'</i> शीर्षक से प्रकाशित हुआ था।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_3_1",
+    "subject": "Science",
+    "topic": "Indian Space Programme (ISRO Missions & Launch Vehicles)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "29 January 2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "What is true about ISRO's GSLV-F15 mission?",
+      "hi": "इसरो के GSLV-F15 मिशन के बारे में क्या सत्य है?"
+    },
+    "options": {
+      "en": [
+        "It carried the NVS-02 satellite",
+        "It was ISRO's 101st launch from Sriharikota",
+        "It was ISRO's 100th launch from Sriharikota",
+        "More than one of the above"
+      ],
+      "hi": [
+        "इससे NVS-02 उपग्रह को ले जाया गया",
+        "यह श्रीहरिकोटा से इसरो का 101वां प्रक्षेपण था",
+        "यह श्रीहरिकोटा से इसरो का 100वां प्रक्षेपण था",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Geosynchronous Satellite Launch Vehicle (GSLV):</b> ISRO's three-stage heavy launch vehicle equipped with an indigenous Cryogenic Upper Stage (CUS) designed to place satellites into Geosynchronous Transfer Orbit (GTO).<br>• <b>Payload (NVS-02):</b> On January 29, 2025, GSLV-F15 successfully launched the <b>NVS-02</b> satellite, the second spacecraft in India's second-generation NavIC (Navigation with Indian Constellation) series equipped with an indigenous atomic clock.<br>• <b>Historic Milestone:</b> GSLV-F15 marked the monumental <b>100th launch</b> from India's spaceport, Satish Dhawan Space Centre (SDSC SHAR), Sriharikota, making both statements (carrying NVS-02 and being the 100th Sriharikota launch) factually correct.",
+      "hi": "• <b>जियोसिंक्रोनस सैटेलाइट लॉन्च व्हीकल (GSLV):</b> इसरो का तीन चरणों वाला प्रक्षेपण यान, जो उपग्रहों को जियोसिंक्रोनस ट्रांसफर ऑर्बिट (GTO) में स्थापित करने के लिए स्वदेशी क्रायोजेनिक अपर स्टेज (CUS) का उपयोग करता है।<br>• <b>पेलोड (NVS-02):</b> 29 जनवरी 2025 को GSLV-F15 ने भारत की दूसरी पीढ़ी की नाविक (NavIC) शृंखला के <b>NVS-02</b> नेविगेशन उपग्रह को सफलतापूर्वक उसकी कक्षा में स्थापित किया।<br>• <b>ऐतिहासिक उपलब्धि:</b> GSLV-F15 सतीश धवन अंतरिक्ष केंद्र (SDSC SHAR), श्रीहरिकोटा से भारत का <b>100वां प्रक्षेपण</b> था। इस प्रकार कथन 1 और कथन 3 दोनों सत्य होने के कारण 'उपर्युक्त में से एक से अधिक' सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (It carried the NVS-02 satellite):</b> Factually correct in isolation, but selecting only Option A is incomplete because Option C is simultaneously true.<br>• <b>Option B (It was ISRO's 101st launch from Sriharikota):</b> Factually incorrect; GSLV-F15 was precisely the centennial 100th mission from Sriharikota, not the 101st launch.<br>• <b>Option C (It was ISRO's 100th launch from Sriharikota):</b> Factually correct in isolation, but selecting only Option C ignores Option A, triggering the multi-correct option.",
+      "hi": "• <b>विकल्प A (इससे NVS-02 उपग्रह को ले जाया गया):</b> यह तथ्य पूरी तरह सही है, किंतु केवल इसे चुनना अधूरा है क्योंकि विकल्प C भी सत्य है।<br>• <b>विकल्प B (यह श्रीहरिकोटा से इसरो का 101वां प्रक्षेपण था):</b> गलत; GSLV-F15 श्रीहरिकोटा से ऐतिहासिक 100वां प्रक्षेपण था, 101वां नहीं।<br>• <b>विकल्प C (यह श्रीहरिकोटा से इसरो का 100वां प्रक्षेपण था):</b> यह तथ्य सही है, किंतु केवल इसे चुनना अधूरा है क्योंकि विकल्प A भी सत्य है, जिससे विकल्प D लागू होता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>GSLV-F15 Architecture:</b> This mission represented the 17th flight of the GSLV configuration and the 11th flight utilizing the indigenous Cryogenic Upper Stage (CUS), cementing the operational reliability of India's cryogenic rocket technology.<br>• <b>NavIC Second Generation (NVS Series):</b> NVS satellites introduce the civil L1 band alongside traditional L5 and S bands and feature an indigenously developed Rubidium Atomic Frequency Standard (atomic clock), replacing foreign-supplied atomic clocks.<br><b>Confusion Killer:</b><br>• <b>GSLV (Mk II)</b> (Three-stage vehicle using solid, liquid, and cryogenic stages capable of placing ~2,250 kg into GTO) vs <b>LVM3 (GSLV Mk III)</b> (Heavy-lift vehicle with twin S200 solid boosters, core L110 liquid stage, and C25 cryogenic stage capable of placing ~4,000 kg into GTO).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sriharikota Launches vs Total ISRO Vehicle Launches</b> [BPSC / UPSC CDS]<br><b>Myth:</b> Aspirants confuse Sriharikota spaceport launches with overall ISRO launches.<br><b>Reality:</b> Sriharikota's launch tally includes missions from both First and Second Launch Pads starting with SLV-3 in 1979; earlier sounding rocket launches took place from TERLS (Thumba, Kerala), which are not counted in the 100 Sriharikota launches.<br><b>Trap 2: Single-Truth Option Trap in Multi-Option Format</b> [BPSC 5-Option Pattern]<br><b>Myth:</b> Candidates stop reading after noticing statement A ('It carried NVS-02') and bubble it immediately.<br><b>Reality:</b> In BPSC exams, whenever two statements are factually sound, 'More than one of the above' must strictly be marked.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>GSLV-F15 की रूपरेखा:</b> यह GSLV की 17वीं उड़ान और स्वदेशी क्रायोजेनिक अपर स्टेज (CUS) के साथ 11वीं सफल उड़ान थी, जिसने भारत के क्रायोजेनिक इंजन की विश्वसनीयता को सिद्ध किया।<br>• <b>दूसरी पीढ़ी का NavIC (NVS शृंखला):</b> NVS उपग्रह नागरिक उपयोग के लिए L1 बैंड (L5 और S बैंड के अलावा) प्रदान करते हैं और इनमें स्वदेशी रूबिडियम परमाणु घड़ी (Atomic Clock) लगाई गई है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>GSLV Mk II</b> (तीन चरणों वाला रॉकेट — ठोस, विकास लिक्विड, और स्वदेशी क्रायोजेनिक; क्षमता ~2,250 किग्रा GTO) बनाम <b>LVM3 / GSLV Mk III</b> (इसरो का सबसे शक्तिशाली हेवी-लिफ्टर; दो S200 बूस्टर, L110 कोर और C25 क्रायोजेनिक स्टेज; क्षमता ~4,000 किग्रा GTO)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: श्रीहरिकोटा प्रक्षेपण बनाम इसरो के कुल प्रक्षेपण</b> [BPSC / UPSC CDS]<br><b>भ्रम:</b> छात्र श्रीहरिकोटा से हुए 100 प्रक्षेपणों को भारत का कुल प्रक्षेपण मान लेते हैं।<br><b>सत्य:</b> 100 प्रक्षेपणों की यह ऐतिहासिक संख्या विशेष रूप से SDSC SHAR (श्रीहरिकोटा) से प्रक्षेपित उपग्रह यानों की है (शुरुआत 1979 में SLV-3 से हुई); भारत के शुरुआती साउंडिंग रॉकेट थुम्बा (TERLS, केरल) से छोड़े गए थे।<br><b>ट्रैप 2: बहु-विकल्प प्रारूप में जल्दबाजी</b> [BPSC]<br><b>भ्रम:</b> छात्र पहले विकल्प (NVS-02) को सही देखकर तुरंत टिक कर देते हैं और अन्य विकल्पों की अनदेखी करते हैं।<br><b>सत्य:</b> जब कथन A और C दोनों सही हैं, तो BPSC में अनिवार्य रूप से 'उपर्युक्त में से एक से अधिक' का चयन किया जाना चाहिए।"
+    },
+    "didYouKnow": {
+      "en": "Sriharikota was selected as India's satellite launch centre in 1969 by Dr. Vikram Sarabhai due to its proximity to the equator (providing an Earth-rotation velocity boost to eastward-launched rockets) and its vast uninhabited coastline opening directly toward the Bay of Bengal for safe booster drop zones.",
+      "hi": "डॉ. विक्रम साराभाई ने 1969 में श्रीहरिकोटा को प्रक्षेपण स्थल के रूप में इसलिए चुना था क्योंकि यह भूमध्य रेखा के करीब है (जिससे पूर्व की ओर प्रक्षेपण में पृथ्वी के घूर्णन का प्राकृतिक वेग लाभ मिलता है) और बंगाल की खाड़ी की ओर खुला विशाल समुद्र रॉकेट के चरणों के सुरक्षित गिरने के लिए उपयुक्त है।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_4_2",
+    "subject": "Science",
+    "topic": "Indian Space Programme (ISRO Missions & Launch Vehicles)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "22 July 2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What is the name of the lander part of the Chandrayaan-2 spacecraft recently launched by India?",
+      "hi": "भारत द्वारा हाल ही में प्रक्षेपित किए गए अंतरिक्षयान चंद्रयान-2 के एक भाग लैंडर का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Vikram",
+        "Pragyan",
+        "Rover",
+        "Satish",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विक्रम",
+        "प्रज्ञान",
+        "रोवर",
+        "सतीश",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Lunar Lander Module:</b> A spacecraft designed specifically to decelerate from orbit and achieve a controlled soft landing on the surface of the Moon.<br>• <b>Chandrayaan-2 Architecture:</b> Launched on July 22, 2019, by GSLV Mk III-M1, Chandrayaan-2 was India's second lunar exploration mission, featuring a composite three-part module: an Orbiter, the <b>Vikram</b> lander, and the <b>Pragyan</b> rover.<br>• <b>Homage to Dr. Vikram Sarabhai:</b> The lander was officially named 'Vikram' to commemorate the birth centenary of Dr. Vikram Ambalal Sarabhai, widely revered as the father of the Indian space programme.",
+      "hi": "• <b>लूनर लैंडर मॉड्यूल:</b> एक अंतरिक्ष यान जो चंद्रमा की कक्षा से गति कम करके चंद्र सतह पर नियंत्रित सॉफ्ट-लैंडिंग करने के लिए डिज़ाइन किया जाता है।<br>• <b>चंद्रयान-2 की संरचना:</b> 22 जुलाई 2019 को GSLV Mk III-M1 द्वारा प्रक्षेपित चंद्रयान-2 भारत का दूसरा चंद्र अन्वेषण मिशन था, जिसमें तीन प्रमुख भाग थे: ऑर्बिटर, <b>विक्रम</b> लैंडर और <b>प्रज्ञान</b> रोवर।<br>• <b>डॉ. विक्रम साराभाई को श्रद्धांजलि:</b> लैंडर का नाम भारतीय अंतरिक्ष कार्यक्रम के जनक डॉ. विक्रम अंबालाल साराभाई की जन्मशताब्दी के उपलक्ष्य में 'विक्रम' रखा गया था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Pragyan):</b> Incorrect; Pragyan (meaning 'Wisdom' in Sanskrit) was the 6-wheeled robotic <b>rover</b> housed inside Vikram, not the lander itself.<br>• <b>Option C (Rover):</b> Incorrect; 'Rover' designates the general category of surface robotic exploration vehicles rather than the specific proper name of the lander module.<br>• <b>Option D (Satish):</b> Incorrect; named in memory of former ISRO Chairman Prof. Satish Dhawan, this name identifies the spaceport Sriharikota (Satish Dhawan Space Centre - SDSC SHAR), not the lunar lander.<br>• <b>Option E (None of the above/More than one of the above):</b> Incorrect;<br>• Option A is the single unambiguously correct factual answer.",
+      "hi": "• <b>विकल्प B (प्रज्ञान):</b> गलत; प्रज्ञान (संस्कृत में अर्थ 'बुद्धिमत्ता') विक्रम लैंडर के अंदर स्थित 6 पहियों वाला रोबोटिक <b>रोवर</b> था, न कि लैंडर।<br>• <b>विकल्प C (रोवर):</b> गलत; 'रोवर' सतह पर चलने वाले रोबोटिक अन्वेषण वाहन का सामान्य वर्ग है, यह लैंडर का आधिकारिक नाम नहीं है।<br>• <b>विकल्प D (सतीश):</b> गलत; पूर्व इसरो अध्यक्ष प्रो. सतीश धवन के नाम पर भारत का प्रक्षेपण केंद्र 'सतीश धवन अंतरिक्ष केंद्र' (SDSC SHAR, श्रीहरिकोटा) है, चंद्र लैंडर नहीं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक):</b> गलत; क्योंकि विकल्प A पूर्णतः सही और सटीक उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chandrayaan-2 Payloads:</b> The Vikram lander carried three core scientific instruments (ChASTE, RAMBHA-LP, and ILSA) plus a passive Laser Retroreflector Array supplied by NASA, designed for an operational life of 1 lunar day (~14 Earth days).<br>• <b>Chandrayaan-3 Evolution (2023):</b> Learning from Vikram's 2019 hard landing due to braking thruster anomalies, Chandrayaan-3 deployed an upgraded Vikram lander with reinforced legs, hazard detection cameras, and expanded landing footprint margins, successfully soft-landing near the lunar South Pole on August 23, 2023 (now celebrated as National Space Day).<br><b>Confusion Killer:</b><br>• <b>Vikram</b> (Lander module — stays stationary at the touchdown point) vs <b>Pragyan</b> (Rover module — 26 kg, 6-wheeled mobile explorer deployed by the lander) vs <b>Chandrayaan Orbiter/Propulsion Module</b> (stays in orbit providing relay communications).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Rover vs Lander Identity Confusions</b> [BPSC / SSC CGL / CDS]<br><b>Myth:</b> Aspirants often mark 'Pragyan' as the lander and 'Vikram' as the rover under exam pressure.<br><b>Reality:</b> <b>Vikram</b> is always the Lander (named after Vikram Sarabhai); <b>Pragyan</b> is the mobile Rover deployed out of the lander.<br><b>Trap 2: Chandrayaan-2 vs Chandrayaan-3 Modular Composition</b> [BPSC]<br><b>Myth:</b> Both missions had identical 3-part modules (Orbiter + Lander + Rover).<br><b>Reality:</b> Chandrayaan-2 had a dedicated science Orbiter (still operational in 2026), whereas Chandrayaan-3 replaced the heavy science Orbiter with a lightweight <b>Propulsion Module</b> carrying only the SHAPE payload.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चंद्रयान-2 के पेलोड:</b> विक्रम लैंडर में तीन प्रमुख वैज्ञानिक उपकरण (ChASTE, RAMBHA-LP, और ILSA) तथा नासा का लेज़र रेट्रोरिफ्लेक्टर लगा था, जिसकी मिशन अवधि 1 चंद्र दिवस (~14 पृथ्वी दिवस) थी।<br>• <b>चंद्रयान-3 का अपग्रेड (2023):</b> 2019 में विक्रम की हार्ड-लैंडिंग से सीख लेते हुए, चंद्रयान-3 में मजबूत पैरों और उन्नत कैमरों से लैस विक्रम लैंडर भेजा गया, जिसने 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के पास सफल सॉफ्ट-लैंडिंग की (इस दिन को 'राष्ट्रीय अंतरिक्ष दिवस' घोषित किया गया)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>विक्रम</b> (लैंडर — सतह पर स्थिर रहने वाला मुख्य प्लेटफॉर्म) बनाम <b>प्रज्ञान</b> (रोवर — 26 किग्रा वजनी, 6 पहियों वाला चल रोबोट) बनाम <b>प्रणोदन मॉड्यूल/ऑर्बिटर</b> (कक्षा में चक्कर लगाने वाला संचार रिले)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: लैंडर और रोवर के नाम में भ्रम</b> [BPSC / SSC CGL / CDS]<br><b>भ्रम:</b> परीक्षा के तनाव में छात्र प्रज्ञान को लैंडर और विक्रम को रोवर समझकर गलत विकल्प चुन लेते हैं।<br><b>सत्य:</b> <b>विक्रम</b> हमेशा लैंडर था (डॉ. विक्रम साराभाई के नाम पर), और <b>प्रज्ञान</b> रोवर था जो लैंडर के रैंप से बाहर निकला था।<br><b>ट्रैप 2: चंद्रयान-2 बनाम चंद्रयान-3 की संरचना</b> [BPSC]<br><b>भ्रम:</b> दोनों अभियानों में बिल्कुल समान तीन घटक (ऑर्बिटर + लैंडर + रोवर) शामिल थे।<br><b>सत्य:</b> चंद्रयान-2 में विस्तृत वैज्ञानिक उपकरणों वाला पूर्ण 'ऑर्बिटर' था, जबकि चंद्रयान-3 में ऑर्बिटर की जगह एक हल्का <b>प्रणोदन मॉड्यूल (Propulsion Module)</b> भेजा गया जिसमें केवल SHAPE पेलोड था।"
+    },
+    "didYouKnow": {
+      "en": "The landing site of Chandrayaan-2's hard landing was officially named 'Tiranga Point', while the historic successful touchdown site of Chandrayaan-3's Vikram lander near the lunar south pole was designated as 'Shiv Shakti Point' by the Government of India.",
+      "hi": "चंद्रयान-2 के लैंडर के दुर्घटनाग्रस्त स्थल को आधिकारिक तौर पर 'तिरंगा पॉइंट' नाम दिया गया था, जबकि चंद्रयान-3 के विक्रम लैंडर के सफल ऐतिहासिक लैंडिंग स्थल को भारत सरकार द्वारा 'शिव शक्ति पॉइंट' नाम दिया गया।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_8_1",
+    "subject": "Science",
+    "topic": "Emerging Tech & Scientific Institutions",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was not a result of the Science, Technology and Innovation Policy 2020?",
+      "hi": "निम्नलिखित में से क्या विज्ञान, प्रौद्योगिकी और नवाचार नीति 2020 का परिणाम नहीं था?"
+    },
+    "options": {
+      "en": [
+        "One Nation One Subscription",
+        "Research and Innovation Excellence Framework (RIEF)",
+        "Atal Innovation Mission",
+        "More than one of the above"
+      ],
+      "hi": [
+        "एक राष्ट्र एक सदस्यता",
+        "अनुसंधान और नवाचार उत्कृष्टता फ्रेमवर्क (आरआईईएफ)",
+        "अटल इनोवेशन मिशन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Science, Technology and Innovation Policy (STIP) 2020:</b> India's 5th national STI policy drafted by the Department of Science and Technology (DST) and the Office of the Principal Scientific Adviser to democratize scientific access and boost domestic R&D.<br>• <b>Pre-existing Timeline of Atal Innovation Mission:</b> The <b>Atal Innovation Mission (AIM)</b> was launched in <b>2016</b> by <b>NITI Aayog</b> to promote a nationwide culture of innovation through Atal Tinkering Labs (ATLs) and Atal Incubation Centres (AICs).<br>• <b>Chronological Mismatch:</b> Because AIM was established four years before the formulation of STIP 2020, it was not an outcome of STIP 2020; in contrast, initiatives like 'One Nation One Subscription' (ONOS) and the 'Research and Innovation Excellence Framework' (RIEF) were direct outcomes of STIP 2020.",
+      "hi": "• <b>विज्ञान, प्रौद्योगिकी और नवाचार नीति (STIP) 2020:</b> विज्ञान और प्रौद्योगिकी विभाग (DST) तथा प्रधान वैज्ञानिक सलाहकार कार्यालय द्वारा तैयार की गई भारत की 5वीं राष्ट्रीय विज्ञान नीति, जिसका उद्देश्य अनुसंधान को बढ़ावा देना और ज्ञान तक खुली पहुंच बनाना है।<br>• <b>अटल इनोवेशन मिशन की पूर्ववर्ती तिथि:</b> <b>अटल इनोवेशन मिशन (AIM)</b> की शुरुआत <b>नीति आयोग</b> द्वारा वर्ष <b>2016</b> में स्कूलों में अटल टिंकरिंग लैब्स और विश्वविद्यालयों में इनक्यूबेशन सेंटर बनाने के लिए की गई थी।<br>• <b>कालानुक्रमिक स्पष्टता:</b> चूंकि AIM की स्थापना STIP 2020 से चार वर्ष पूर्व 2016 में ही हो चुकी थी, इसलिए यह 2020 की नीति का परिणाम नहीं हो सकता; जबकि 'वन नेशन वन सब्सक्रिप्शन' (ONOS) और 'RIEF' दोनों STIP 2020 के प्रत्यक्ष प्रस्ताव हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (One Nation One Subscription):</b> A core recommendation of STIP 2020 designed to provide unified, centrally funded institutional access to premium global research journals across Indian universities (officially approved by the Union Cabinet in November 2024 with a ₹6,000 crore outlay for 2025–2027).<br>• <b>Option B (Research and Innovation Excellence Framework - RIEF):</b> A standardized institutional framework formulated directly under STIP 2020 to evaluate, benchmark, and enhance the quality and commercial output of research in Indian laboratories.<br>• <b>Option D (More than one of the above):</b> Incorrect because only Option C (Atal Innovation Mission) predates STIP 2020 and is not its outcome.",
+      "hi": "• <b>विकल्प A (एक राष्ट्र एक सदस्यता / ONOS):</b> यह STIP 2020 का प्रमुख परिणाम है, जिसके तहत भारतीय विश्वविद्यालयों और शोधकर्ताओं को अंतरराष्ट्रीय शोध पत्रिकाओं की केंद्रीय सदस्यता प्रदान की गई (नवंबर 2024 में केंद्रीय मंत्रिमंडल द्वारा 2025-2027 के लिए ₹6,000 करोड़ के साथ स्वीकृत)।<br>• <b>विकल्प B (अनुसंधान और नवाचार उत्कृष्टता फ्रेमवर्क / RIEF):</b> यह STIP 2020 के तहत प्रस्तावित एक मानक ढांचा है जो भारतीय उच्च शिक्षण संस्थानों में शोध और नवाचार की गुणवत्ता को मापता है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है, क्योंकि केवल विकल्प C (अटल इनोवेशन मिशन) 2016 की पूर्ववर्ती योजना है जो STIP 2020 का परिणाम नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Evolution of India's Science Policies:</b> Scientific Policy Resolution 1958 (SPR 1958) → Technology Policy Statement 1983 (TPS 1983) → Science and Technology Policy 2003 (STP 2003) → Science, Technology and Innovation Policy 2013 (STIP 2013) → Draft STIP 2020 (5th policy).<br>• <b>One Nation One Subscription (ONOS):</b> Implemented via the INFLIBNET Centre under the Ministry of Education, covering over 6,300 government higher educational institutions and central R&D labs.<br>• <b>Anusandhan National Research Foundation (ANRF) Act, 2023:</b> Established to seed, grow, and facilitate scientific research across India with a 5-year budget of ₹50,000 crore, subsuming the Science and Engineering Research Board (SERB).<br><b>Confusion Killer:</b><br>• <b>Atal Innovation Mission</b> (NITI Aayog, 2016 — Tinkering labs and startup incubators) vs <b>STIP 2020 Policies</b> (DST/PSA — ONOS journal access and RIEF framework) vs <b>ANRF</b> (Statutory R&D apex funding body established by Act of Parliament in 2023).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The Chronology of India's National Science Policies</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants assume India only had two science policies: Nehru's 1958 resolution and the recent STIP 2020.<br><b>Reality:</b> India has formulated five distinct science policies across decades: <b>1958</b> (basic research), <b>1983</b> (technological self-reliance), <b>2003</b> (R&D investment), <b>2013</b> (innovation ecosystem), and <b>2020</b> (decentralized, open science).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारत की राष्ट्रीय विज्ञान नीतियों का विकास:</b> वैज्ञानिक नीति संकल्प 1958 (SPR) → प्रौद्योगिकी नीति वक्तव्य 1983 (TPS) → विज्ञान और प्रौद्योगिकी नीति 2003 (STP) → विज्ञान, प्रौद्योगिकी और नवाचार नीति 2013 (STIP) → STIP 2020 (5वीं राष्ट्रीय नीति)।<br>• <b>वन नेशन वन सब्सक्रिप्शन (ONOS):</b> शिक्षा मंत्रालय के इन्फ्लिबनेट (INFLIBNET) केंद्र के माध्यम से संचालित, जिसके तहत देश के 6,300 से अधिक सरकारी संस्थानों को वैश्विक जर्नल्स की पहुंच दी गई है।<br>• <b>अनुसंधान नेशनल रिसर्च फाउंडेशन (ANRF) अधिनियम, 2023:</b> ₹50,000 करोड़ के बजट के साथ भारत में उच्च स्तरीय वैज्ञानिक अनुसंधान को गति देने के लिए स्थापित शीर्ष वैधानिक निकाय, जिसने SERB का स्थान लिया है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अटल इनोवेशन मिशन</b> (नीति आयोग, 2016 — टिंकरिंग लैब्स और इनक्यूबेशन) बनाम <b>STIP 2020 नीतियां</b> (DST — वन नेशन वन सब्सक्रिप्शन और RIEF) बनाम <b>ANRF अधिनियम</b> (संसद द्वारा 2023 में पारित शीर्ष अनुसंधान निकाय)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राष्ट्रीय विज्ञान नीतियों का कालानुक्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि भारत में केवल 1958 और 2020 की दो विज्ञान नीतियां ही बनी हैं।<br><b>सत्य:</b> भारत में कुल 5 विज्ञान नीतियां लाई गई हैं: <b>1958</b> (बुनियादी शोध), <b>1983</b> (तकनीकी आत्मनिर्भरता), <b>2003</b> (अनुसंधान निवेश), <b>2013</b> (नवाचार-संचालित विकास), और <b>2020</b> (ओपन साइंस और विकेंद्रीकृत नवाचार)।"
+    },
+    "didYouKnow": {
+      "en": "India's first landmark science document, the Scientific Policy Resolution (SPR 1958), was drafted under the guidance of Prime Minister Jawaharlal Nehru and nuclear pioneer Dr. Homi J. Bhabha, making India one of the first developing post-colonial democracies to place parliamentary faith in pure science for nation-building.",
+      "hi": "भारत का पहला 'वैज्ञानिक नीति संकल्प' (SPR 1958) प्रधानमंत्री जवाहरलाल नेहरू और डॉ. होमी जहांगीर भाभा के मार्गदर्शन में तैयार किया गया था, जिससे भारत संसद में विज्ञान को राष्ट्र-निर्माण का मुख्य आधार घोषित करने वाले विश्व के शुरुआती विकासशील देशों में शामिल हुआ।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_4_18",
+    "subject": "Science",
+    "topic": "Defence Technology & DRDO Missiles",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The tank manufactured in India is named as-",
+      "hi": "भारत में निर्मित टैंक का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Indra",
+        "Arjun",
+        "Mahabali",
+        "Kailash"
+      ],
+      "hi": [
+        "इंद्र",
+        "अर्जुन",
+        "महाबलि",
+        "कैलाश"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Main Battle Tank (MBT):</b> A primary tracked, heavily armored combat vehicle engineered to deliver direct fire, ballistic protection, and cross-country maneuverability in armored warfare.<br>• <b>The Arjun MBT:</b> First approved for development in 1974, the <b>Arjun</b> is India's first indigenously designed Main Battle Tank, developed by the Combat Vehicles Research and Development Establishment (CVRDE) under the Defence Research and Development Organisation (DRDO) and produced at the Heavy Vehicles Factory (HVF) in Avadi, Chennai.<br>• <b>Technical Features & Modernization:</b> Arjun Mk-1 formally entered service with the Indian Army in 2004, featuring a 120 mm rifled gun, integrated computerized fire control, and indigenous 'Kanchan' composite armor, followed by the upgraded Arjun Mk-1A with over 70 indigenous enhancements.",
+      "hi": "• <b>मेन बैटल टैंक (MBT):</b> थल सेना का मुख्य बख्तरबंद ट्रैक-युक्त लड़ाकू वाहन, जो युद्ध के मैदान में सीधी मारक क्षमता, भारी सुरक्षा और दुर्गम इलाकों में गतिशीलता प्रदान करता है।<br>• <b>'अर्जुन' टैंक का विकास:</b> वर्ष 1974 में स्वीकृत <b>'अर्जुन'</b> भारत का पहला स्वदेशी रूप से विकसित मेन बैटल टैंक है। इसे रक्षा अनुसंधान एवं विकास संगठन (DRDO) की प्रयोगशाला CVRDE द्वारा डिजाइन किया गया और हैवी व्हीकल्स फैक्ट्री (HVF), आवड़ी (चेन्नई) में निर्मित किया गया।<br>• <b>तकनीकी विशेषताएं:</b> 2004 में सेना में शामिल किए गए अर्जुन टैंक में 120 मिमी की राइफल्ड तोप, कम्प्यूटरीकृत फायर कंट्रोल सिस्टम और स्वदेशी 'कंचन' कम्पोजिट आर्मर शामिल है, जिसे बाद में 70 से अधिक सुधारों के साथ 'अर्जुन Mk-1A' में उन्नत किया गया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Indra):</b> INDRA (Indian Doppler Radar) is a series of mobile 2D and 3D surveillance radars developed by DRDO and Bharat Electronics Limited (BEL) for detecting low-flying aircraft, not an armored battle tank.<br>• <b>Option C (Mahabali):</b> Not a tank; 'Mahabali' is the name of a 25-tonne Bollard Pull Tug vessel built for and inducted by the Indian Navy in 2024 to assist berthing of warships.<br>• <b>Option D (Kailash):</b> Not an Indian armored tank model; India's earliest domestically assembled battle tank produced at Avadi in 1965 under British license was named <b>Vijayanta</b>, not Kailash.",
+      "hi": "• <b>विकल्प A (इंद्र):</b> 'INDRA' (इंडियन डॉपलर रडार) DRDO और भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) द्वारा विकसित 2D और 3D निगरानी रडार की एक श्रृंखला है, टैंक नहीं।<br>• <b>विकल्प C (महाबलि):</b> यह टैंक नहीं है; 'महाबलि' 2024 में भारतीय नौसेना में शामिल किया गया 25-टन बोलार्ड पुल टगबोट (जहाज) है।<br>• <b>विकल्प D (कैलाश):</b> यह किसी भारतीय टैंक का नाम नहीं है; 1965 में आवड़ी में ब्रिटिश लाइसेंस के तहत असेंबल किया गया भारत का पहला टैंक <b>'विजयांत'</b> (Vijayanta) था, कैलाश नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Vijayanta:</b> India's first assembled tank (1965), built at HVF Avadi under licensed design from Vickers (UK).<br>• <b>Arjun Mk-1 / Mk-1A:</b> India's premier indigenous 3rd-generation MBT featuring a 120 mm rifled barrel.<br>• <b>T-90 Bhishma & T-72 Ajeya:</b> Russian-origin MBTs built under license at HVF Avadi that constitute the quantitative backbone of the Indian Army's armored corps.<br>• <b>Zorawar Light Tank:</b> Indigenously developed 25-tonne light tank designed by DRDO and Larsen & Toubro specifically for high-altitude mountain warfare in eastern Ladakh.<br><b>Confusion Killer:</b><br>• <b>Arjun MBT</b> (Indigenous, 68 tonnes, heavy main battle tank) vs <b>T-90 Bhishma</b> (Russian-origin licensed MBT, 46 tonnes) vs <b>Zorawar</b> (Indigenous, 25 tonnes, light tank for mountain combat).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Assembled Tank vs First Indigenous Tank</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants assume Arjun was India's first assembled tank, or confuse Vijayanta as an indigenously developed tank.<br><b>Reality:</b> <b>Vijayanta (1965)</b> was the first tank <i>assembled</i> in India (under British Vickers license), whereas <b>Arjun</b> is India's first <i>indigenously designed and developed</i> tank by DRDO.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विजयांत:</b> भारत में असेंबल किया गया पहला टैंक (1965), जिसे ब्रिटिश कंपनी विकर्स के लाइसेंस के तहत आवड़ी में बनाया गया था।<br>• <b>अर्जुन Mk-1 / Mk-1A:</b> भारत का पहला स्वदेशी तीसरी पीढ़ी का मेन बैटल टैंक जिसमें 120 मिमी राइफल्ड गन लगी है।<br>• <b>T-90 'भीष्म' व T-72 'अजेय':</b> रूसी मूल के टैंक, जिन्हें आवड़ी में लाइसेंस के तहत निर्मित किया गया और ये भारतीय बख्तरबंद सेना की रीढ़ हैं।<br>• <b>'जोरावर' लाइट टैंक:</b> लद्दाख जैसे अत्यधिक ऊंचाई वाले पहाड़ी युद्ध क्षेत्रों के लिए DRDO और L&T द्वारा विकसित 25-टन का स्वदेशी हल्का टैंक।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अर्जुन MBT</b> (स्वदेशी भारी टैंक, वजन ~68 टन) बनाम <b>T-90 भीष्म</b> (रूसी मूल का टैंक, ~46 टन) बनाम <b>जोरावर</b> (स्वदेशी हल्का टैंक, ~25 टन, पर्वतीय युद्ध हेतु)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला असेंबल टैंक बनाम पहला स्वदेशी टैंक</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र 'अर्जुन' और 'विजयांत' के ऐतिहासिक संदर्भ में भ्रमित हो जाते हैं।<br><b>सत्य:</b> भारत में असेंबल किया गया पहला टैंक <b>विजयांत (1965)</b> था (ब्रिटिश लाइसेंस पर), जबकि DRDO द्वारा पूरी तरह भारत में डिजाइन और विकसित किया गया पहला <i>स्वदेशी</i> टैंक <b>अर्जुन</b> है।"
+    },
+    "didYouKnow": {
+      "en": "The Arjun tank is protected by 'Kanchan' composite armor, developed by the Defence Metallurgical Research Laboratory (DMRL) in Hyderabad; it sandwiches specialized ceramic tiles between rolled homogeneous steel plates to defeat modern anti-tank kinetic energy projectiles.",
+      "hi": "अर्जुन टैंक की सुरक्षा के लिए हैदराबाद स्थित DRDO की प्रयोगशाला DMRL द्वारा 'कंचन' कम्पोजिट आर्मर विकसित किया गया था; इसमें स्टील प्लेटों के बीच विशेष सिरेमिक टाइलें लगाई गई हैं जो आधुनिक टैंक-रोधी गोलों के गतिज प्रभाव को पूरी तरह सोख लेती हैं।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_69",
+    "subject": "Science",
+    "subSubject": "Space & Tech",
+    "topic": "Emerging Tech & Scientific Institutions",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "CRISPR is a technology of:",
+      "hi": "CRISPR निम्नलिखित में से किसकी एक तकनीक है?"
+    },
+    "options": {
+      "en": [
+        "Gene editing",
+        "Laser binding",
+        "Colour mixing",
+        "Road safety"
+      ],
+      "hi": [
+        "जीन संपादन (Gene editing)",
+        "लेज़र बाइंडिंग",
+        "रंग मिश्रण",
+        "सड़क सुरक्षा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept (CRISPR-Cas9):</b> CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) is a revolutionary gene-editing technology that functions as 'molecular scissors' to precisely cut and modify DNA sequences within a living organism.<br>• <b>Mechanism:</b> The system uses a guide RNA (gRNA) to navigate to a specific target sequence in the genome, where the Cas9 nuclease enzyme creates a double-strand break, allowing scientists to delete, replace, or insert genetic material with high accuracy.<br>• <b>Exam Application:</b> Originally discovered as a bacterial immune defense mechanism against bacteriophage viruses, it is now the gold standard in biotechnology for treating genetic disorders, improving crop resilience, and conducting advanced genomic research.",
+      "hi": "• <b>अवधारणा (CRISPR-Cas9):</b> CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) एक क्रांतिकारी जीन-संपादन तकनीक है जो जीवित जीवों के भीतर DNA अनुक्रमों को सटीक रूप से काटने और संशोधित करने के लिए 'आणविक कैंची' (molecular scissors) के रूप में कार्य करती है।<br>• <b>प्रक्रिया:</b> यह प्रणाली एक गाइड RNA (gRNA) का उपयोग करती है जो जीनोम में एक विशिष्ट लक्ष्य अनुक्रम तक पहुँचती है, जहाँ Cas9 न्यूक्लिएज एंजाइम DNA के दोनों स्ट्रैंड्स को काटता है, जिससे वैज्ञानिक उच्च सटीकता के साथ आनुवंशिक सामग्री को हटाने, बदलने या सम्मिलित करने में सक्षम होते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> मूल रूप से बैक्टीरिया द्वारा बैक्टीरियोफेज वायरस के खिलाफ एक प्रतिरक्षा रक्षा तंत्र के रूप में खोजी गई, यह तकनीक अब आनुवंशिक विकारों के उपचार, फसलों की उत्पादकता बढ़ाने और उन्नत जीनोमिक अनुसंधान के लिए जैव प्रौद्योगिकी में स्वर्ण मानक है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Laser binding):</b> This is a non-biological physical process related to optics or material science, having no connection to genetic engineering or DNA manipulation.<br>• <b>Option C (Colour mixing):</b> This refers to additive or subtractive color theory in physics or art, which is entirely unrelated to the molecular biology of gene editing.<br>• <b>Option D (Road safety):</b> This pertains to traffic engineering and public safety regulations, which is a completely different field from biotechnology and molecular genetics.",
+      "hi": "• <b>विकल्प B (लेज़र बाइंडिंग):</b> यह प्रकाशिकी (optics) या सामग्री विज्ञान से संबंधित एक गैर-जैविक भौतिक प्रक्रिया है, जिसका आनुवंशिक इंजीनियरिंग या DNA हेरफेर से कोई संबंध नहीं है।<br>• <b>विकल्प C (रंग मिश्रण):</b> यह भौतिकी या कला में योगात्मक या घटाव रंग सिद्धांत को संदर्भित करता है, जो जीन संपादन के आणविक जीव विज्ञान से पूरी तरह से असंबंधित है।<br>• <b>विकल्प D (सड़क सुरक्षा):</b> यह यातायात इंजीनियरिंग और सार्वजनिक सुरक्षा नियमों से संबंधित है, जो जैव प्रौद्योगिकी और आणविक आनुवंशिकी से पूरी तरह अलग क्षेत्र है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>CRISPR Components:</b> It consists of two main parts: the Cas9 enzyme (the cutter) and the guide RNA (the GPS that tells Cas9 where to cut).<br>• <b>Bacterial Origin:</b> Bacteria use CRISPR to store snippets of viral DNA, allowing them to recognize and destroy the same virus if it attacks again—a natural 'memory' system.<br>• <b>Nobel Recognition:</b> Emmanuelle Charpentier and Jennifer Doudna were awarded the 2020 Nobel Prize in Chemistry for developing this method.<br><b>Confusion Killer:</b><br>• <b>CRISPR vs. Traditional GMO:</b> Traditional GMOs often involve inserting foreign DNA randomly into a genome (transgenic), whereas CRISPR allows for precise, targeted editing of the organism's own existing DNA without necessarily adding foreign genes.<br><b>Examiner's Trap Zone:</b><br>• <b>Trap 1: CRISPR as a 'Cure' vs 'Tool'</b> [BPSC / UPSC]<br><b>Myth:</b> Students often think CRISPR is a medicine itself.<br><b>Reality:</b> CRISPR is a <i>tool</i> or <i>platform</i> used to edit genes; it is not a drug, but a technology that enables gene therapy.<br>• <b>Trap 2: Cas9 is the only enzyme</b> [CDS / NDA]<br><b>Myth:</b> Assuming Cas9 is the only enzyme used in CRISPR.<br><b>Reality:</b> While Cas9 is the most common, other nucleases like Cas12 and Cas13 are also used for different types of DNA/RNA targeting.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>CRISPR के घटक:</b> इसमें दो मुख्य भाग होते हैं: Cas9 एंजाइम (काटने वाला) और गाइड RNA (GPS जो Cas9 को बताता है कि कहाँ काटना है)।<br>• <b>बैक्टीरियल उत्पत्ति:</b> बैक्टीरिया वायरस के DNA के टुकड़ों को स्टोर करने के लिए CRISPR का उपयोग करते हैं, जिससे वे उसी वायरस को पहचानने और नष्ट करने में सक्षम होते हैं—यह एक प्राकृतिक 'मेमोरी' सिस्टम है।<br>• <b>नोबेल सम्मान:</b> इमैनुएल चार्पेंटियर और जेनिफर डौडना को इस पद्धति को विकसित करने के लिए 2020 का रसायन विज्ञान का नोबेल पुरस्कार मिला।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>CRISPR बनाम पारंपरिक GMO:</b> पारंपरिक GMO में अक्सर जीनोम में विदेशी DNA को यादृच्छिक रूप से डाला जाता है (ट्रांसजेनिक), जबकि CRISPR जीव के अपने मौजूदा DNA को सटीक रूप से संपादित करने की अनुमति देता है, बिना विदेशी जीन डाले।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br>• <b>ट्रैप 1: CRISPR एक 'इलाज' बनाम 'उपकरण'</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि CRISPR स्वयं एक दवा है।<br><b>सत्य:</b> CRISPR जीन को संपादित करने के लिए उपयोग किया जाने वाला एक <i>उपकरण</i> या <i>प्लेटफ़ॉर्म</i> है; यह कोई दवा नहीं है, बल्कि एक तकनीक है जो जीन थेरेपी को सक्षम बनाती है।<br>• <b>ट्रैप 2: Cas9 ही एकमात्र एंजाइम है</b> [CDS / NDA]<br><b>भ्रम:</b> यह मान लेना कि CRISPR में केवल Cas9 एंजाइम का उपयोग होता है।<br><b>सत्य:</b> हालाँकि Cas9 सबसे आम है, लेकिन Cas12 और Cas13 जैसे अन्य न्यूक्लिएज का उपयोग भी विभिन्न प्रकार के DNA/RNA लक्ष्यीकरण के लिए किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The CRISPR system was inspired by the adaptive immune system of bacteria. When a bacterium survives a viral attack, it saves a piece of the virus's DNA in its own genome to 'remember' the enemy, effectively creating a biological vaccination record.",
+      "hi": "CRISPR प्रणाली बैक्टीरिया की अनुकूली प्रतिरक्षा प्रणाली (adaptive immune system) से प्रेरित थी। जब कोई बैक्टीरिया वायरल हमले से बच जाता है, तो वह दुश्मन को 'याद' रखने के लिए वायरस के DNA का एक टुकड़ा अपने जीनोम में सहेज लेता है, जो प्रभावी रूप से एक जैविक टीकाकरण रिकॉर्ड बनाता है।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_7_4",
+    "subject": "Science",
+    "topic": "Nuclear & Energy Technology",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "D2O is used in nuclear reactors as-",
+      "hi": "नाभिकीय रिएक्टरों में D2O का उपयोग होता है-"
+    },
+    "options": {
+      "en": [
+        "As an engine",
+        "As a source of deuterons",
+        "As a moderator",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इंजन के रूप में",
+        "ड्यूटेरॉनों के स्रोत के रूप में",
+        "मंदक के रूप में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Heavy Water Moderator):</b> D₂O stands for Deuterium Oxide, commonly known as heavy water, where hydrogen is replaced by its heavier isotope deuterium (²H). In nuclear fission reactors, fast-moving neutrons are produced; to sustain a chain reaction using natural uranium, these neutrons must be slowed down without being absorbed.<br>• <b>Mechanism / Key Facts:</b> Heavy water acts as an exceptional <b>neutron moderator (मंदक)</b> because the mass of deuterium is very close to the mass of a neutron, facilitating maximum kinetic energy transfer during elastic collisions. Furthermore, deuterium has a very low neutron capture cross-section compared to ordinary water (H₂O), meaning it slows neutrons effectively without wasting them.<br>• <b>Exam Application:</b> BPSC and other state PCS exams frequently test the dual role of moderators in nuclear reactors—primarily heavy water and pure graphite (carbon blocks)—along with control rods (cadmium or boron) which perform the opposite function of absorbing excess neutrons to regulate power.",
+      "hi": "• <b>अवधारणा (भारी जल मंदक):</b> D₂O का मतलब ड्यूटेरियम ऑक्साइड है, जिसे सामान्यतः भारी जल कहा जाता है, जिसमें हाइड्रोजन के स्थान पर इसके भारी समस्थानिक ड्यूटेरियम (²H) का उपयोग होता है। नाभिकीय विखंडन रिएक्टरों में तेज़ गति वाले न्यूट्रॉन उत्पन्न होते हैं; प्राकृतिक यूरेनियम का उपयोग करके श्रृंखला अभिक्रिया को जारी रखने के लिए, इन न्यूट्रॉनों को बिना अवशोषित किए धीमा करना आवश्यक होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारी जल एक उत्कृष्ट <b>न्यूट्रॉन मंदक (Moderator)</b> के रूप में कार्य करता है क्योंकि ड्यूटेरियम का द्रव्यमान न्यूट्रॉन के द्रव्यमान के बहुत करीब होता है, जिससे प्रत्यास्थ संघट्टन के दौरान अधिकतम गति ऊर्जा का स्थानांतरण होता है। इसके अलावा, साधारण जल (H₂O) की तुलना में ड्यूटेरियम का न्यूट्रॉन ग्रहण परिच्छेद (Neutron Capture Cross-section) बहुत कम होता है, यानी यह न्यूट्रॉनों को बिना नष्ट किए प्रभावी ढंग से धीما करता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और अन्य राज्य लोक सेवा आयोग की परीक्षाओं में नाभिकीय रिएक्टरों में मंदकों की दोहरी भूमिका—मुख्य रूप से भारी जल और शुद्ध ग्रेफाइट ब्लॉक—तथा नियंत्रण छड़ों (कैडमियम या बोरॉन) के साथ बार-बार प्रश्न पूछे जाते हैं, जो अतिरिक्त न्यूट्रॉनों को अवशोषित कर शक्ति को नियंत्रित करने का विपरीत कार्य करती हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (As an engine / इंजन के रूप में):</b> An engine is a mechanical or thermodynamic machine that converts energy into mechanical work (e.g., steam or diesel engines). Nuclear reactors generate thermal energy via fission, but heavy water itself is a liquid chemical moderator, not a mechanical engine.<br>• <b>Option B (As a source of deuterons / ड्यूटेरॉनों के स्रोत के रूप में):</b> While D₂O contains deuterium atoms, its primary and crucial macroscopic function in standard nuclear reactors (like CANDU reactors) is physical neutron moderation, not acting as an active source or particle accelerator beam target for free deuteron extraction.<br>• <b>Option D (More than one of the above / उपर्युक्त में से एक से अधिक):</b> Only one single primary option correctly classifies the core function of D₂O in a standard nuclear reactor, making this BPSC-style omnibus option incorrect.<br>• <b>Option E (None of the above / उपर्युक्त में से कोई नहीं):</b> Option C accurately and fully identifies D₂O as a moderator, rendering this choice invalid.",
+      "hi": "• <b>विकल्प A (इंजन के रूप में):</b> इंजन एक यांत्रिक या ऊष्मागतिक मशीन है जो ऊर्जा को यांत्रिक कार्य में बदलती है (जैसे भाप या डीजल इंजन)। नाभिकीय रिएक्टर विखंडन के माध्यम से तापीय ऊर्जा उत्पन्न करते हैं, लेकिन भारी जल स्वयं एक तरल रासायनिक मंदक है, कोई यांत्रिक इंजन नहीं।<br>• <b>विकल्प B (ड्यूटेरॉनों के स्रोत के रूप में):</b> हालांकि D₂O में ड्यूटेरियम परमाणु होते हैं, मानक नाभिकीय रिएक्टरों (जैसे CANDU रिएक्टर) में इसकी मुख्य और महत्वपूर्ण स्थूल भूमिका भौतिक न्यूट्रॉन मंदन है, न कि मुक्त ड्यूटेरॉन निष्कर्षण के लिए एक सक्रिय स्रोत या कण त्वरक बीम लक्ष्य के रूप में कार्य करना।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> केवल एक ही प्राथमिक विकल्प मानक नाभिकीय रिएक्टर में D₂O के मुख्य कार्य को सही ढंग से वर्गीकृत करता है, जिससे यह BPSC-शैली का विकल्प गलत हो जाता है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> विकल्प C सही और पूर्ण रूप से D₂O को एक मंदक के रूप में पहचानता है, जिससे यह विकल्प अमान्य हो जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Heavy Water Production:</b> D₂O is naturally present in ordinary water in a very low ratio (about 1 part in 41,000 parts of water) and is commercially produced via industrial processes such as the Girdler sulfide process or fractional distillation of water.<br>• <b>Graphite Alternative:</b> Besides heavy water (used notably in CANDU reactors), ultra-pure <b>graphite</b> is widely used as a neutron moderator in graphite-moderated reactors (such as RBMK reactors).<br>• <b>Control Rods vs Moderators:</b> Do not confuse moderators (which slow down neutrons using light nuclei like deuterium or carbon) with control rods made of <b>Cadmium or Boron</b> (which absorb neutrons to halt or control the reaction rate).<br><b>Confusion Killer:</b><br>• <b>Moderator (D₂O / Graphite)</b> (Slows down fast fission neutrons to thermal speeds to maintain chain reaction, low atomic mass elements) vs <b>Control Rods (Cadmium / Boron)</b> (Completely absorb neutrons to stop or regulate the nuclear reaction, high neutron capture cross-section) vs <b>Coolant (Ordinary Water / Liquid Sodium)</b> (Transfers heat generated in the core to steam generators to produce electricity).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Heavy Water vs Ordinary Water as Moderator</b> [BPSC / CDS / RRB]<br><b>Myth:</b> Students assume ordinary water (H₂O) can be used interchangeably as a moderator in all types of nuclear reactors.<br><b>Reality:</b> Ordinary water absorbs neutrons too readily due to the presence of regular hydrogen (protium), which captures neutrons to form deuterium; hence, reactors using natural (unenriched) uranium strictly require <b>heavy water (D₂O)</b> or graphite, whereas pressurized water reactors (PWRs) using enriched uranium can use ordinary light water.<br><b>Trap 2: Isotope Terminology Trap</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants confuse heavy water with 'hard water' containing calcium and magnesium salts.<br><b>Reality:</b> Hard water causes scaling in boilers and contains dissolved minerals (Ca²⁺, Mg²⁺), whereas heavy water (D₂O) is chemically pure water where hydrogen is substituted by the heavy isotope deuterium, possessing a higher boiling point (101.4 °C) than normal water.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारी जल का उत्पादन:</b> D₂O सामान्य पानी में बहुत कम अनुपात में (लगभग 41,000 भागों में 1 भाग) प्राकृतिक रूप से मौजूद होता है और इसे गिरडलर सल्फाइड प्रक्रिया या पानी के आंशिक आसवन जैसी औद्योगिक प्रक्रियाओं द्वारा व्यावसायिक रूप से उत्पादित किया जाता है।<br>• <b>ग्रेफाइट विकल्प:</b> भारी जल (विशेषकर CANDU रिएक्टरों में प्रयुक्त) के अलावा, अति-शुद्ध <b>ग्रेफाइट</b> का उपयोग भी ग्रेफाइट-मंदित रिएक्टरों (जैसे RBMK रिएक्टर) में न्यूट्रॉन मंदक के रूप में व्यापक रूप से किया जाता है।<br>• <b>नियंत्रण छड़ें बनाम मंदक:</b> मंदकों (जो ड्यूटेरियम या कार्बन जैसे हल्के नाभिकों का उपयोग करके न्यूट्रॉनों को धीमा करते हैं) को <b>कैडमियम या बोरॉन</b> से बनी नियंत्रण छड़ों से न confund करें (जो प्रतिक्रिया दर को रोकने या नियंत्रित करने के लिए न्यूट्रॉनों को अवशोषित करती हैं)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मंदक (D₂O / ग्रेफाइट)</b> (शृंखला अभिक्रिया को बनाए रखने के लिए तेज़ विखंडन न्यूट्रॉनों को तापीय गति तक धीमा करता है, कम परमाणु द्रव्यमान वाले तत्व) बनाम <b>नियंत्रण छड़ें (कैडमियम / बोरॉन)</b> (नाभिकीय प्रतिक्रिया को रोकने या विनियमित करने के लिए न्यूट्रॉनों को पूरी तरह अवशोषित करती हैं, उच्च न्यूट्रॉन कैप्चर क्रॉस-सेक्शन) बनाम <b>शीतलक (साधारण जल / तरल सोडियम)</b> (बिजली पैदा करने के लिए कोर में उत्पन्न गर्मी को भाप जनरेटर में स्थानांतरित करता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मंदक के रूप में भारी जल बनाम साधारण जल</b> [BPSC / CDS / RRB]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि साधारण जल (H₂O) का उपयोग सभी प्रकार के नाभिकीय रिएक्टरों में मंदक के रूप में interchangeably किया जा सकता है।<br><b>सत्य:</b> साधारण जल नियमित हाइड्रोजन (प्रोटियम) की उपस्थिति के कारण न्यूट्रॉनों को बहुत आसानी से अवशोषित कर लेता है, जो ड्यूटेरियम बनाने के लिए न्यूट्रॉन को पकड़ लेता है; इसलिए, प्राकृतिक (असमृद्ध) यूरेनियम का उपयोग करने वाले रिएक्टरों को सख्ती से <b>भारी जल (D₂O)</b> या ग्रेफाइट की आवश्यकता होती है, जबकि संवर्धित यूरेनियम का उपयोग करने वाले दबावयुक्त जल रिएक्टर (PWRs) साधारण हल्के पानी का उपयोग कर सकते हैं।<br><b>ट्रैप 2: समस्थानिक शब्दावली का भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> अभ्यर्थी भारी जल को कैल्शियम और मैग्नीशियम लवणों वाले 'कठोर जल' (Hard Water) से भ्रमित कर देते हैं।<br><b>सत्य:</b> कठोर जल बॉयलरों में पपड़ी जमा करता है और इसमें घुले हुए खनिज (Ca²⁺, Mg²⁺) होते हैं, जबकि भारी जल (D₂O) रासायनिक रूप से शुद्ध जल है जिसमें हाइड्रोजन को भारी समस्थानिक ड्यूटेरियम द्वारा प्रतिस्थापित किया जाता है, जिसका क्वथनांक सामान्य जल (101.4 °C) से अधिक होता है।"
+    },
+    "didYouKnow": {
+      "en": "Heavy water (D₂O) was first isolated in 1933 by American chemist Harold Urey, who won the Nobel Prize in Chemistry largely for discovering deuterium. During World War II, the legendary 'Norwegian Heavy Water Sabotage' mission successfully destroyed the Vemork hydroelectric plant in Telemark to deny Nazi Germany the heavy water needed for their clandestine nuclear weapons program.",
+      "hi": "भारी जल (D₂O) को सबसे पहले 1933 में अमेरिकी रसायनज्ञ हेरोल्ड यूरे द्वारा अलग किया गया था, जिन्होंने ड्यूटेरियम की खोज के लिए मुख्य रूप से रसायन विज्ञान में नोबेल पुरस्कार जीता था। द्वितीय विश्व युद्ध के दौरान, प्रसिद्ध 'नॉर्वेजियन भारी जल तोड़फोड़' (Norwegian Heavy Water Sabotage) मिशन ने नाज़ी जर्मनी को उनके गुप्त परमाणु हथियार कार्यक्रम के लिए आवश्यक भारी जल से वंचित करने के लिए टेलीमार्क में वेमोरक हाइड्रोइलेक्ट्रिक प्लांट को सफलतापूर्वक नष्ट कर दिया था।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_aso_83",
+    "subject": "Science",
+    "topic": "Defence Technology & DRDO Missiles",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which of the following is used in rocket propellants?",
+      "hi": "निम्नलिखित में से कौन रॉकेट प्रणोदकों में उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Liquid O₂",
+        "Liquid H₂",
+        "Hydrazine (N₂H₄)",
+        "All of the above"
+      ],
+      "hi": [
+        "द्रव O₂",
+        "द्रव H₂",
+        "हाइड्राज़ीन (N₂H₄)",
+        "उपरोक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Liquid O2, Liquid H2, and Hydrazine are all used in rocket propellants.",
+      "hi": "ये सभी रॉकेट प्रणोदकों में उपयोग किए जाते हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A rocket propellant consists of both a combustible <b>fuel</b> and an <b>oxidizer</b>, because rockets operate in the vacuum of space where atmospheric oxygen is absent and must generate thrust via Newton's Third Law. Since Liquid O₂, Liquid H₂, and Hydrazine (N₂H₄) are all standard propellants, <b>All of the above</b> is correct.<br>• <b>Mechanism / Key Facts:</b> <b>Liquid Hydrogen (LH₂)</b> stored at -253 °C acts as a high-energy cryogenic fuel, while <b>Liquid Oxygen (LOX)</b> stored at -183 °C acts as the cryogenic oxidizer—together forming the cleanest propellant pair whose exhaust is pure water vapour (H₂O). Meanwhile, <b>Hydrazine (N₂H₄)</b> is a storable hypergolic fuel/monopropellant that ignites spontaneously on contact with oxidizers like Nitrogen Tetroxide (N₂O₄).<br>• <b>Exam Application:</b> ISRO uses the <b>LH₂ + LOX</b> cryogenic pair in its CE-20 engine (LVM3 / GSLV Mk-III upper stage), whereas <b>Hydrazine derivatives</b> (such as UH25, a blend of UDMH and Hydrazine hydrate) power the liquid Vikas engines of PSLV and satellite orbital thrusters.",
+      "hi": "• <b>अवधारणा:</b> रॉकेट प्रणोदक (Propellant) में <b>ईंधन (Fuel)</b> और <b>ऑक्सीकारक (Oxidizer)</b> दोनों होते हैं, क्योंकि अंतरिक्ष के निर्वात में वायुमंडलीय ऑक्सीजन नहीं होती और रॉकेट न्यूटन के तीसरे नियम से प्रणोद उत्पन्न करता है। चूँकि द्रव O₂, द्रव H₂ और हाइड्राज़ीन (N₂H₄) तीनों मानक प्रणोदक हैं, इसलिए <b>उपरोक्त सभी</b> सही उत्तर है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> -253 °C पर संग्रहीत <b>द्रव हाइड्रोजन (LH₂)</b> उच्च-ऊर्जा क्रायोजेनिक ईंधन है और -183 °C पर संग्रहीत <b>द्रव ऑक्सीजन (LOX)</b> क्रायोजेनिक ऑक्सीकारक है—दोनों मिलकर सबसे स्वच्छ प्रणोदक युग्म बनाते हैं जिससे केवल जलवाष्प (H₂O) निकलती है। वहीं <b>हाइड्राज़ीन (N₂H₄)</b> एक हाइपरगोलिक तरल ईंधन/मोनोप्रोपेलेंट है जो नाइट्रोजन टेट्राऑक्साइड (N₂O₄) के संपर्क में आते ही बिना चिंगारी के स्वतः प्रज्वलित हो जाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> इसरो अपने LVM3 (GSLV Mk-III) के CE-20 क्रायोजेनिक इंजन में <b>LH₂ + LOX</b> का उपयोग करता है, जबकि PSLV के 'विकास' इंजन और उपग्रह थ्रस्टर्स में <b>हाइड्राज़ीन व्युत्पन्न</b> (UH25: UDMH + हाइड्राज़ीन हाइड्रेट) का प्रयोग होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Liquid O₂):</b> Incomplete as a standalone choice because Liquid Oxygen (LOX) acts only as an <b>oxidizer</b> and cannot burn without a fuel. <b>PYQ Fact:</b> In cryogenic rocket stages, LOX is stored at -183 °C to support combustion in space.<br>• <b>Option B (Liquid H₂):</b> Incomplete as a standalone choice because Liquid Hydrogen (LH₂) is solely the <b>fuel</b> and requires an oxidizer like LOX to combust. <b>PYQ Fact:</b> Stored at -253 °C, LH₂ offers the highest specific impulse among chemical rocket fuels.<br>• <b>Option C (Hydrazine (N₂H₄)):</b> Incomplete as a standalone choice because Hydrazine represents only storable liquid/monopropellant systems, excluding cryogenic LH₂ and LOX. <b>PYQ Fact:</b> Hydrazine and its derivative UDMH react hypergolically with N₂O₄ without needing an igniter.",
+      "hi": "• <b>विकल्प A (द्रव O₂):</b> अकेला अधूरा विकल्प है क्योंकि द्रव ऑक्सीजन (LOX) केवल एक <b>ऑक्सीकारक</b> है जो बिना ईंधन के स्वयं नहीं जल सकता। <b>PYQ तथ्य:</b> क्रायोजेनिक इंजनों में दहन के लिए LOX को -183 °C पर संग्रहीत किया जाता है।<br>• <b>विकल्प B (द्रव H₂):</b> अकेला अधूरा विकल्प है क्योंकि द्रव हाइड्रोजन (LH₂) केवल <b>ईंधन</b> है जिसे जलने हेतु LOX जैसे ऑक्सीकारक की आवश्यकता होती है। <b>PYQ तथ्य:</b> -253 °C पर संग्रहीत LH₂ रासायनिक रॉकेट ईंधनों में सर्वाधिक विशिष्ट आवेग (Specific Impulse) देता है।<br>• <b>विकल्प C (हाइड्राज़ीन (N₂H₄)):</b> अकेला अधूरा विकल्प है क्योंकि हाइड्राज़ीन केवल भंडारण योग्य हाइपरगोलिक ईंधन है और इसमें क्रायोजेनिक LH₂ व LOX शामिल नहीं होते। <b>PYQ तथ्य:</b> हाइड्राज़ीन और UDMH, N₂O₄ के संपर्क में आते ही बिना इग्नाइटर के तुरंत जल उठते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three Major Chemical Rocket Stages:</b> <b>Solid stage</b> (e.g., PSLV S139 booster) uses HTPB fuel + Ammonium Perchlorate (NH₄ClO₄) oxidizer + Aluminium powder; <b>Hypergolic liquid stage</b> (Vikas engine) uses UH25 (UDMH + Hydrazine) + N₂O₄; <b>Cryogenic stage</b> (CE-20) uses LH₂ (-253 °C) + LOX (-183 °C).<br>• <b>Semi-Cryogenic Propulsion:</b> Combines a cryogenic oxidizer (<b>Liquid Oxygen</b>) with a room-temperature refined hydrocarbon fuel (<b>RP-1 / Isrosene kerosene</b>), avoiding the ultra-cold storage complexity of Liquid Hydrogen.<br><b>Confusion Killer:</b><br>• <b>Cryogenic Fuel (LH₂ at -253 °C)</b> vs <b>Cryogenic Oxidizer (LOX at -183 °C)</b> vs <b>Hypergolic Fuel (Hydrazine N₂H₄ / UDMH with N₂O₄ oxidizer)</b> vs <b>Solid Oxidizer (Ammonium Perchlorate, NH₄ClO₄)</b>. Never confuse <b>Hydrazine (N₂H₄)</b> rocket fuel with <b>Ammonia (NH₃)</b> fertilizer/refrigerant.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Liquid Oxygen Is the Oxidizer, NOT the Fuel</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Many aspirants tick Liquid Oxygen (LOX) when asked to identify the 'cryogenic fuel' in a rocket engine.<br><b>Reality:</b> Oxygen does not burn on its own; it only supports combustion. In a cryogenic rocket, <b>Liquid Hydrogen (LH₂)</b> is the fuel and <b>Liquid Oxygen (LOX)</b> is the oxidizer.<br><b>Trap 2: Liquid Nitrogen Is NOT a Combustion Rocket Propellant</b> [BPSC / RRB]<br><b>Myth:</b> Because 'cryogenic' means ultra-cold, students often pick Liquid Nitrogen (LN₂) among propellant options.<br><b>Reality:</b> Nitrogen is chemically inert at standard engine conditions; <b>Liquid Nitrogen (-196 °C)</b> is used for cooling and purging tanks, never as a combustion fuel or oxidizer.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रमुख रासायनिक रॉकेट चरण:</b> <b>ठोस चरण</b> (जैसे PSLV का S139 बूस्टर) में HTPB ईंधन + अमोनियम परक्लोरेट (NH₄ClO₄) ऑक्सीकारक + एल्युमीनियम पाउडर होता है; <b>हाइपरगोलिक तरल चरण</b> (विकास इंजन) में UH25 (UDMH + हाइड्राज़ीन) + N₂O₄ होता है; <b>क्रायोजेनिक चरण</b> (CE-20) में LH₂ (-253 °C) + LOX (-183 °C) होता है।<br>• <b>सेमी-क्रायोजेनिक प्रणोदन:</b> इसमें क्रायोजेनिक ऑक्सीकारक (<b>द्रव ऑक्सीजन</b>) के साथ सामान्य तापमान वाले परिष्कृत केरोसीन ईंधन (<b>RP-1 / इसरोसीन</b>) का उपयोग होता है, जिससे LH₂ के अति-निम्न तापमान भंडारण की जटिलता बच जाती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>क्रायोजेनिक ईंधन (LH₂, -253 °C)</b> बनाम <b>क्रायोजेनिक ऑक्सीकारक (LOX, -183 °C)</b> बनाम <b>हाइपरगोलिक ईंधन (हाइड्राज़ीन N₂H₄ / UDMH + N₂O₄ ऑक्सीकारक)</b> बनाम <b>ठोस ऑक्सीकारक (अमोनियम परक्लोरेट NH₄ClO₄)</b>। रॉकेट ईंधन <b>हाइड्राज़ीन (N₂H₄)</b> को उर्वरक/प्रशीतक <b>अमोनिया (NH₃)</b> से भ्रमित न करें।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: द्रव ऑक्सीजन ऑक्सीकारक है, ईंधन नहीं</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> 'क्रायोजेनिक ईंधन' पूछे जाने पर कई छात्र द्रव ऑक्सीजन (LOX) को सही मान लेते हैं।<br><b>सत्य:</b> ऑक्सीजन स्वयं नहीं जलती बल्कि दहन में सहायता करती है। क्रायोजेनिक रॉकेट में <b>द्रव हाइड्रोजन (LH₂)</b> ईंधन और <b>द्रव ऑक्सीजन (LOX)</b> ऑक्सीकारक होता है।<br><b>ट्रैप 2: द्रव नाइट्रोजन (LN₂) दहन प्रणोदक नहीं है</b> [BPSC / RRB]<br><b>भ्रम:</b> 'क्रायोजेनिक' का अर्थ अति-ठंडा समझकर छात्र विकल्पों में द्रव नाइट्रोजन (LN₂) को रॉकेट ईंधन चुन लेते हैं।<br><b>सत्य:</b> नाइट्रोजन अक्रिय गैस है; <b>द्रव नाइट्रोजन (-196 °C)</b> का उपयोग केवल टैंकों की कूलिंग व सफाई (पर्जिंग) में होता है, दहन प्रणोदक के रूप में नहीं।"
+    },
+    "didYouKnow": {
+      "en": "The Apollo Saturn V moon rocket's upper stages burned Liquid Hydrogen and Liquid Oxygen—producing an exhaust plume of pure superheated water vapour (steam) rather than toxic smoke. With the successful flight of GSLV-D5 in January 2014 powered by the indigenous CE-7.5 engine, India joined an elite group of six spacefaring powers possessing cryogenic rocket technology.",
+      "hi": "अपोलो सैटर्न-V चंद्र रॉकेट के ऊपरी चरणों में द्रव हाइड्रोजन और द्रव ऑक्सीजन के दहन से विषैले धुएँ के बजाय केवल अति-तप्त जलवाष्प (भाप) निकलती थी। जनवरी 2014 में स्वदेशी CE-7.5 क्रायोजेनिक इंजन युक्त GSLV-D5 की सफल उड़ान के साथ भारत क्रायोजेनिक रॉकेट तकनीक रखने वाले विश्व के चुनिंदा छह देशों/एजेंसियों के समूह में शामिल हो गया।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_2_16",
+    "subject": "Science",
+    "topic": "Emerging Tech & Scientific Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The father of the Indian program in atomic energy is-",
+      "hi": "परमाणु ऊर्जा में भारतीय कार्यक्रम के जनक हैं-"
+    },
+    "options": {
+      "en": [
+        "S. A. Bose",
+        "H. J. Bhabha",
+        "S. Chandrasekhar",
+        "S. S. Bhatnagar"
+      ],
+      "hi": [
+        "एस. ए. बोस",
+        "एच. जे. भाभा",
+        "एस. चंद्रशेखर",
+        "एस. एस. भटनागर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dr. Homi Jehangir Bhabha is universally recognized as the founding father of India's nuclear energy program, having conceptualized and architected the nation's ambitious three-stage nuclear power strategy.<br>• <b>Mechanism / Key Facts:</b> He served as the founding Chairman of the Atomic Energy Commission (AEC), established on August 10, 1948, and was the primary driving force behind the establishment of the Tata Institute of Fundamental Research (TIFR) in 1945 and the Atomic Energy Establishment, Trombay (AEET), which was later renamed the Bhabha Atomic Research Centre (BARC) in his honor.<br>• <b>Exam Application:</b> This is a foundational static GK question frequently repeated across BPSC and State PCS exams. BPSC aspirants must note that Bhabha's visionary three-stage nuclear program aimed to utilize India's vast domestic thorium reserves (stage three) by leveraging natural uranium and plutonium in the initial stages.",
+      "hi": "• <b>अवधारणा:</b> डॉ. होमी जहांगीर भाभा को भारत के परमाणु ऊर्जा कार्यक्रम का संस्थापक जनक माना जाता है, जिन्होंने देश की महत्वाकांक्षी त्रि-स्तरीय परमाणु ऊर्जा रणनीति की रूपरेखा तैयार की थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> उन्होंने 10 अगस्त 1948 को स्थापित परमाणु ऊर्जा आयोग (AEC) के संस्थापक अध्यक्ष के रूप में कार्य किया, और 1945 में टाटा इंस्टीट्यूट ऑफ फंडामेंटल रिसर्च (TIFR) तथा ट्रॉम्बे स्थित परमाणु ऊर्जा स्थापना (जिसे बाद में उनके सम्मान में भाभा परमाणु अनुसंधान केंद्र - BARC नाम दिया गया) की स्थापना में मुख्य भूमिका निभाई।<br>• <b>परीक्षा अनुप्रयोग:</b> यह एक बुनियादी स्टेटिक GK प्रश्न है जो BPSC और राज्य PCS परीक्षाओं में बार-बार पूछा जाता है। BPSC अभ्यर्थियों को यह ध्यान रखना चाहिए कि भाभा के त्रि-स्तरीय परमाणु कार्यक्रम का उद्देश्य प्रारंभिक चरणों में प्राकृतिक यूरेनियम और प्लूटो़नियम का उपयोग करके भारत के विशाल घरेलू थोरियम भंडार (तीसरे चरण) का दोहन करना था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (S. A. Bose):</b> Satyendra Nath Bose was a legendary physicist renowned for his ground-breaking work in quantum mechanics, specifically collaborating with Albert Einstein to formulate Bose-Einstein Statistics and predicting Bosons. <b>PYQ Example:</b> Frequently asked in BPSC and SSC regarding the discovery of the God Particle (Higgs Boson) and Bose-Einstein condensate.<br>• <b>Option C (S. Chandrasekhar):</b> Subrahmanyan Chandrasekhar was an astrophysicist renowned for his mathematical theory on the evolution and structure of stars, calculating the maximum mass limit for a white dwarf star known as the Chandrasekhar Limit (approx. 1.44 times the solar mass), for which he won the 1983 Nobel Prize in Physics. <b>PYQ Example:</b> Regularly featured in CDS and NDA physics/astronomy sections.<br>• <b>Option D (S. S. Bhatnagar):</b> Dr. Shanti Swaroop Bhatnagar was an eminent chemist and the principal founder of India's Council of Scientific and Industrial Research (CSIR) laboratories, serving as its first Director-General. <b>PYQ Example:</b> Standard question in Indian scientific history and science-tech governance exams.",
+      "hi": "• <b>विकल्प A (एस. ए. बोस):</b> सत्येंद्र नाथ बोस क्वांटम मैकेनिक्स के महान भौतिक विज्ञानी थे, जिन्होंने अल्बर्ट आइंस्टीन के साथ मिलकर बोस-आइंस्टीन सांख्यिकी (Statistics) तैयार की और बोसॉन कणों की भविष्यवाणी की। <b>PYQ उदाहरण:</b> BPSC और SSC में 'हिग्स बोसॉन' (गॉड पार्टिकल) और बोस-आइंस्टीन संघनन के संदर्भ में अक्सर पूछा जाता है।<br>• <b>विकल्प C (एस. चंद्रशेखर):</b> सुब्रह्मण्यन चंद्रशेखर एक खगोलीय भौतिक विज्ञानी थे जो श्वेत वामन (White Dwarf) तारों की सीमा और उनके विकास पर गणितीय सिद्धांत के लिए जाने जाते हैं। उन्होंने 'चंद्रशेखर सीमा' (लगभग 1.44 सौर द्रव्यमान) की खोज की जिसके लिए उन्हें 1983 में भौतिकी का नोबेल पुरस्कार मिला। <b>PYQ उदाहरण:</b> CDS और NDA की भौतिकी/खगोल विज्ञान परीक्षा में नियमित रूप से आता है।<br>• <b>विकल्प D (एस. एस. भटनागर):</b> डॉ. शांति स्वरूप भटनागर एक प्रसिद्ध रसायनज्ञ थे और भारत की वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद (CSIR) प्रयोगशालाओं के प्रमुख संस्थापक और इसके पहले महानिदेशक थे। <b>PYQ उदाहरण:</b> भारतीय वैज्ञानिक इतिहास और विज्ञान-प्रौद्योगिकी प्रशासन की परीक्षाओं का एक मानक प्रश्न।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Stage Nuclear Power Program:</b> Formulated by H. J. Bhabha, it comprises: Stage 1 (Pressurized Heavy Water Reactors using natural uranium), Stage 2 (Fast Breeder Reactors using plutonium-239), and Stage 3 (Thorium-Uranium-233 reactors).<br>• <b>Establishment Milestones:</b> Atomic Energy Commission (AEC) was formed in August 1948 under the Department of Scientific Research; later, the Department of Atomic Energy (DAE) was established in August 1954 directly under the Prime Minister's Office.<br>• <b>BARC Re-naming:</b> AEET (Atomic Energy Establishment, Trombay) was renamed as Bhabha Atomic Research Centre (BARC) on January 12, 1967, following Dr. Bhabha's tragic death in a plane crash in 1966.<br><b>Confusion Killer:</b><br>• <b>H. J. Bhabha</b> (Father of Indian Nuclear Energy Program, AEC Chairman, BARC founder) vs <b>Dr. Vikram Sarabhai</b> (Father of Indian Space Program, ISRO founder, physical research pioneer) vs <b>Dr. A.P.J. Abdul Kalam</b> (Architect of India's Integrated Guided Missile Development Program - IGMDP).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Nuclear Energy vs Space Program Founder</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants confuse Homi J. Bhabha with Vikram Sarabhai, incorrectly attributing the atomic energy program to Sarabhai or vice-versa.<br><b>Reality:</b> Bhabha spearheaded nuclear energy (AEC/BARC), while Sarabhai pioneered the space program (ISRO/INCOSPAR).<br><b>Trap 2: First Nuclear Reactor vs First Atomic Program Founder</b> [BPSC / RRB]<br><b>Myth:</b> Students often mix up Dr. H. J. Bhabha with the scientists who built 'Apsara', India's first nuclear research reactor.<br><b>Reality:</b> While Bhabha was the institutional father of the program, 'Apsara' (commissioned in 1956 at Trombay) was designed and built with assistance from the UK, though entirely under Bhabha's vision.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>त्रि-स्तरीय परमाणु ऊर्जा कार्यक्रम:</b> एच. जे. भाभा द्वारा तैयार इस कार्यक्रम में शामिल हैं: चरण 1 (प्राकृतिक यूरेनियम का उपयोग करने वाले PHWR), चरण 2 (प्लूटोनियम-239 का उपयोग करने वाले फास्ट ब्रीडर रिएक्टर), और चरण 3 (थोरियम आधारित यूरेनियम-233 रिएक्टर)।<br>• <b>स्थापना के मील के पत्थर:</b> परमाणु ऊर्जा आयोग (AEC) की स्थापना अगस्त 1948 में वैज्ञानिक अनुसंधान विभाग के तहत हुई थी; बाद में अगस्त 1954 में सीधे प्रधानमंत्री कार्यालय के अधीन परमाणु ऊर्जा विभाग (DAE) बनाया गया।<br>• <b>BARC का नामकरण:</b> 1966 में एक विमान दुर्घटना में डॉ. भाभा की असामयिक मृत्यु के बाद 12 जनवरी 1967 को ट्रॉम्बे स्थित परमाणु ऊर्जा स्थापना (AEET) का नाम बदलकर भाभा परमाणु अनुसंधान केंद्र (BARC) कर दिया गया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>एच. जे. भाभा</b> (भारतीय परमाणु ऊर्जा कार्यक्रम के जनक, AEC अध्यक्ष, BARC संस्थापक) बनाम <b>डॉ. विक्रम साराभाई</b> (भारतीय अंतरिक्ष कार्यक्रम के जनक, ISRO संस्थापक) बनाम <b>डॉ. ए.पी.जे. अब्दुल कलाम</b> (भारत के एकीकृत निर्देशित मिसाइल विकास कार्यक्रम - IGMDP के वास्तुकार)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: परमाणु ऊर्जा बनाम अंतरिक्ष कार्यक्रम के जनक</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी होमी जे. भाभा को विक्रम साराभाई के साथ भ्रमित कर देते हैं और परमाणु कार्यक्रम का श्रेय गलती से साराभाई को दे देते हैं।<br><b>सत्य:</b> भाभा ने परमाणु ऊर्जा (AEC/BARC) का नेतृत्व किया, जबकि साराभाई ने अंतरिक्ष कार्यक्रम (ISRO/INCOSPAR) की शुरुआत की।<br><b>ट्रैप 2: प्रथम परमाणु रिएक्टर बनाम परमाणु कार्यक्रम के जनक</b> [BPSC / RRB]<br><b>भ्रम:</b> छात्र डॉ. एच. जे. भाभा को 'अप्सरा' (भारत के पहले परमाणु अनुसंधान रिएक्टर) को डिजाइन करने वाले वैज्ञानिकों से मिला देते हैं।<br><b>सत्य:</b> हालांकि भाभा इस कार्यक्रम के संस्थागत जनक थे, लेकिन 'अप्सरा' (जिसे 1956 में ट्रॉम्बे में चालू किया गया था) को ब्रिटेन के सहयोग से डिजाइन और निर्मित किया गया था, पर इसकी पूरी परिकल्पना भाभा की ही थी।"
+    },
+    "didYouKnow": {
+      "en": "Dr. Homi J. Bhabha was not only a brilliant nuclear physicist who studied at Cambridge but also an accomplished classical music connoisseur, a fine painter, and a key patron of the arts who personally curated the exquisite collection of contemporary Indian art at TIFR.",
+      "hi": "डॉ. होमी जे. भाभा कैंब्रिज से अध्ययन करने वाले एक मेधावी परमाणु भौतिक विज्ञानी तो थे ही, साथ ही वे एक कुशल शास्त्रीय संगीत प्रेमी, उत्कृष्ट चित्रकार और कला के बड़े संरक्षक भी थे, जिन्होंने TIFR में समकालीन भारतीय कला के बेहतरीन संग्रह को खुद संजोया था।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_3_17",
+    "subject": "Science",
+    "topic": "Nuclear & Energy Technology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "In using atomic power for peaceful purposes, India is far ahead of which country?",
+      "hi": "शांति उद्देश्यों हेतु परमाणु शक्ति का उपयोग करने में भारत किस देश से बहुत ही ज्यादा आगे है?"
+    },
+    "options": {
+      "en": [
+        "China",
+        "Pakistan",
+        "France",
+        "England"
+      ],
+      "hi": [
+        "चीन",
+        "पाकिस्तान",
+        "फ्रांस",
+        "इंग्लैंड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> India's nuclear energy program was systematically initiated with the establishment of the Atomic Energy Commission (AEC) in August 1948 under the visionary leadership of Homi J. Bhabha, explicitly prioritizing peaceful nation-building over weaponization.<br>• <b>Mechanism / Key Facts:</b> India established operational nuclear reactors decades ahead of regional peers, commissioning Asia's first nuclear reactor, Apsara, in 1956 at Trombay, followed by advanced research facilities like CIRUS (1960) and Dhruva (1985), whereas Pakistan's nuclear program began much later with the Karachi Nuclear Power Plant (KANUPP) in 1972.<br>• <b>Exam Application:</b> In historical and geopolitical objective questions asked in state commissions like BPSC, India's technological, infrastructural, and medical isotope production capacity in atomic energy has consistently placed it far ahead of Pakistan in peaceful applications.",
+      "hi": "• <b>अवधारणा:</b> भारत के परमाणु ऊर्जा कार्यक्रम की शुरुआत होमी जे. भाबा के दूरदर्शी नेतृत्व में अगस्त 1948 में परमाणु ऊर्जा आयोग (AEC) की स्थापना के साथ हुई थी, जिसमें हथियारों के बजाय शांतिपूर्ण राष्ट्र-निर्माण को प्राथमिकता दी गई थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारत ने क्षेत्रीय पड़ोसियों से दशकों पहले परमाणु रिएक्टर चालू किए, जिसमें 1956 में ट्रॉम्बे में एशिया का पहला परमाणु रिएक्टर 'अप्सरा' शामिल था, जिसके बाद CIRUS (1960) और ध्रुवा (1985) जैसे उन्नत अनुसंधान केंद्र बने, जबकि पाकिस्तान का परमाणु कार्यक्रम 1972 में कराची परमाणु ऊर्जा संयंत्र (KANUPP) के साथ काफी बाद में शुरू हुआ।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC जैसे राज्य आयोगों में पूछे जाने वाले ऐतिहासिक और भू-राजनीतिक वस्तुनिष्ठ प्रश्नों में, शांतिपूर्ण अनुप्रयोगों में परमाणु ऊर्जा के क्षेत्र में भारत की तकनीकी, ढांचागत और चिकित्सा समस्थानिक उत्पादन क्षमता इसे पाकिस्तान से काफी आगे रखती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (China):</b> China developed its nuclear program earlier than India, detonating its first nuclear device (Test 596) in October 1964, and possesses a vast, advanced nuclear infrastructure that places it ahead of India in overall scale, making it incorrect here.<br>• <b>Option C (France):</b> France is a global pioneer in nuclear energy, generating over 70% of its domestic electricity from nuclear power plants and exporting advanced civil reactor technology worldwide, meaning India is not ahead of France.<br>• <b>Option D (England):</b> The United Kingdom opened the world's first commercial nuclear power station (Calder Hall) in 1956 and has an advanced nuclear legacy, so India is not historically ahead of England in peaceful atomic power utilization.",
+      "hi": "• <b>विकल्प A (चीन):</b> चीन ने भारत से पहले अपना परमाणु कार्यक्रम विकसित किया, अक्टूबर 1964 में अपना पहला परमाणु उपकरण (टेस्ट 596) विस्फोटित किया, और उसके पास एक विशाल और उन्नत परमाणु बुनियादी ढांचा है जो कुल पैमाने पर उसे भारत से आगे रखता है, इसलिए यह गलत है।<br>• <b>विकल्प C (फ्रांस):</b> फ्रांस परमाणु ऊर्जा के क्षेत्र में एक वैश्विक अग्रणी देश है, जो अपने घरेलू बिजली का 70% से अधिक परमाणु ऊर्जा संयंत्रों से पैदा करता है और दुनिया भर में उन्नत नागरिक रिएक्टर तकनीक निर्यात करता है, यानी भारत फ्रांस से आगे नहीं है।<br>• <b>विकल्प D (इंग्लैंड):</b> यूनाइटेड किंगडम ने 1956 में दुनिया का पहला व्यावसायिक परमाणु ऊर्जा स्टेशन (काल्डर हॉल) खोला था और उसकी एक उन्नत परमाणु विरासत है, इसलिए भारत शांतिपूर्ण परमाणु ऊर्जा उपयोग में इंग्लैंड से ऐतिहासिक रूप से आगे नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Stage Nuclear Power Programme:</b> Conceived by Homi Bhabha to secure India's energy independence, utilizing Thorium reserves through Pressurized Heavy Water Reactors (PHWRs), Fast Breeder Reactors (FBRs), and Advanced Heavy Water Reactors (AHWRs).<br>• <b>Key Nuclear Research Facilities:</b> Bhabha Atomic Research Centre (BARC) in Mumbai is the premier multidisciplinary research center, while Indira Gandhi Centre for Atomic Research (IGCAR) in Kalpakkam focuses on fast breeder technology.<br>• <b>Civilian Nuclear Agreement:</b> The landmark India-US Civil Nuclear Agreement (2008) and subsequent waivers from the Nuclear Suppliers Group (NSG) integrated India into international atomic commerce for peaceful energy.<br><b>Confusion Killer:</b><br>• <b>Peaceful Nuclear Technology vs Weaponization Capacity:</b> While questions from older exams highlight India's historical lead over Pakistan in peaceful uses (isotopes for cancer therapy, agricultural irradiation, and power), both nations achieved overt military nuclear weapon capabilities by May 1998 (Pokhran-II vs Chagai-I).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Regional Comparison with Global Leaders</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume India is lagging behind all neighboring nations in nuclear technology due to geopolitical headlines.<br><b>Reality:</b> While China is far ahead globally, India has historically maintained a robust lead over Pakistan in civil nuclear research, radioisotope production, and power generation capacity.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>त्रि-चरणीय परमाणु ऊर्जा कार्यक्रम:</b> होमी भाबा द्वारा भारत की ऊर्जा स्वतंत्रता सुनिश्चित करने के लिए परिकल्पित, जिसमें दबावयुक्त भारी पानी रिएक्टर (PHWR), फास्ट ब्रीडर रिएक्टर (FBR), और उन्नत भारी पानी रिएक्टर (AHWR) के माध्यम से थोरियम भंडार का उपयोग किया जाता है।<br>• <b>प्रमुख परमाणु अनुसंधान केंद्र:</b> मुंबई में भाभा परमाणु अनुसंधान केंद्र (BARC) प्रमुख बहु-विषयक अनुसंधान केंद्र है, जबकि कल्पक्कम में इंदिरा गांधी परमाणु अनुसंधान केंद्र (IGCAR) फास्ट ब्रीडर तकनीक पर केंद्रित है।<br>• <b>नागरिक परमाणु समझौता:</b> ऐतिहासिक भारत-अमेरिका नागरिक परमाणु समझौता (2008) और परमाणु आपूर्तिकर्ता समूह (NSG) से छूट ने शांतिपूर्ण ऊर्जा के लिए भारत को अंतरराष्ट्रीय परमाणु व्यापार में एकीकृत किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शांतिपूर्ण परमाणु तकनीक बनाम हथियार क्षमता:</b> जबकि पुरानी परीक्षाओं के प्रश्न शांतिपूर्ण उपयोग (कैंसर के इलाज के लिए समस्थानिक, कृषि विकिरण और बिजली) में पाकिस्तान पर भारत की ऐतिहासिक बढ़त को उजागर करते हैं, दोनों देशों ने मई 1998 तक स्पष्ट सैन्य परमाणु हथियार क्षमता हासिल कर ली थी (पोखरण-II बनाम चगाई-I)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्षेत्रीय तुलना को वैश्विक नेताओं के साथ मिलाना</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र भू-राजनीतिक सुर्खियों के कारण यह मान लेते हैं कि भारत परमाणु तकनीक में अपने सभी पड़ोसी देशों से पीछे है।<br><b>सत्य:</b> जबकि चीन वैश्विक स्तर पर बहुत आगे है, भारत ने ऐतिहासिक रूप से नागरिक परमाणु अनुसंधान, रेडियो आइसोटोप उत्पादन और बिजली उत्पादन क्षमता में पाकिस्तान पर मजबूत बढ़त बनाए रखी है।"
+    },
+    "didYouKnow": {
+      "en": "India's first nuclear reactor, Apsara, achieved criticality on August 4, 1956, and was entirely designed and built with Indian expertise alongside British assistance, marking a major milestone that positioned India as a pioneer of nuclear science in the developing world.",
+      "hi": "भारत का पहला परमाणु रिएक्टर, अप्सरा, 4 अगस्त 1956 को क्रियाशील हुआ था और इसे ब्रिटिश सहायता के साथ पूरी तरह से भारतीय विशेषज्ञता द्वारा डिजाइन और निर्मित किया गया था, जो एक बड़ा मील का पत्थर था जिसने विकासशील दुनिया में भारत को परमाणु विज्ञान के अग्रदूत के रूप में स्थापित किया।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
     "id": "bpsc_aedo_p3_2026_85",
     "subject": "Science",
     "subSubject": "Space & Tech",
-    "topic": "ISRO Launch Vehicles Evolution",
+    "topic": "Indian Space Programme (ISRO Missions & Launch Vehicles)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -57,7 +607,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_5_1",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Information Technology, Computers & AI",
     "source": {
       "exam": "BPSC",
       "stage": "53rd to 55th BPSC (Pre)",
@@ -111,7 +661,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_6_2",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Information Technology, Computers & AI",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 2.0",
@@ -167,7 +717,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_7_3",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Information Technology, Computers & AI",
     "source": {
       "exam": "BPSC",
       "stage": "69th BPSC (Pre)",
@@ -221,7 +771,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_8_4",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Information Technology, Computers & AI",
     "source": {
       "exam": "BPSC",
       "stage": "41st BPSC (Pre)",
@@ -275,7 +825,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_9_5",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Information Technology, Computers & AI",
     "source": {
       "exam": "BPSC",
       "stage": "69th BPSC (Pre)",
@@ -329,7 +879,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p24_2_7",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Information Technology, Computers & AI",
     "source": {
       "exam": "BPSC TRE 4.0",
       "stage": "Pre",
@@ -383,7 +933,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p24_5_3",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Indian Space Programme (ISRO Missions & Launch Vehicles)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -439,7 +989,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p24_6_4",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Indian Space Programme (ISRO Missions & Launch Vehicles)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -493,7 +1043,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p26_2_3",
     "subject": "Science",
-    "topic": "Defence & International",
+    "topic": "Defence Technology & DRDO Missiles",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -549,7 +1099,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p28_1_15",
     "subject": "Science",
-    "topic": "Space Technology",
+    "topic": "Emerging Tech & Scientific Institutions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -603,7 +1153,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p28_5_19",
     "subject": "Science",
-    "topic": "Space Technology",
+    "topic": "Indian Space Programme (ISRO Missions & Launch Vehicles)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -657,7 +1207,7 @@ window.STUDYHUB_SHARDS["science_tech.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p28_6_20",
     "subject": "Science",
-    "topic": "Space Technology",
+    "topic": "Emerging Tech & Scientific Institutions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",

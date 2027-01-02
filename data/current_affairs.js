@@ -3,7 +3,7 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
   {
     "id": "bpsc_aso_3",
     "subject": "Current Affairs",
-    "topic": "International Relations",
+    "topic": "International Affairs, Summits & Organizations",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -56,12 +56,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The Major Non-NATO Ally concept was first enacted by the U.S. Congress in 1987 under the Nunn Amendment to strengthen defense ties with key non-aligned partners, with Australia, Egypt, Israel, Japan, and South Korea becoming the inaugural members.",
       "hi": "अमेरिकी संसद ने 1987 में नन संशोधन (Nunn Amendment) के तहत पहली बार MNNA की अवधारणा पेश की थी, और ऑस्ट्रेलिया, मिस्र, इज़राइल, जापान तथा दक्षिण कोरिया इसके पहले आधिकारिक सदस्य बने थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_22",
     "subject": "Current Affairs",
-    "topic": "Banking & AI",
+    "topic": "National Affairs & Government Schemes",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -115,12 +116,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "In modern cyber financial fraud rings, illegal funds are layered across 5 to 10 mule bank accounts within just 15 minutes of being stolen; MuleHunter.ai uses predictive behavioral graphing algorithms to flag these accounts before cash can be withdrawn at ATMs.",
       "hi": "साइबर वित्तीय अपराधों में चोरी किया गया पैसा 15 मिनट के भीतर 5 से 10 अलग-अलग म्यूल खातों में स्थानांतरित कर दिया जाता है; MuleHunter.ai ऐसे खातों को एटीएम से निकासी से पहले ही एआई एल्गोरिदम की मदद से फ्रीज़ कर देता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_55",
     "subject": "Current Affairs",
-    "topic": "Defence & International",
+    "topic": "International Affairs, Summits & Organizations",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -173,12 +175,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "In response to geopolitical frictions in the South Caucasus, India established an air corridor to Armenia to deliver the indigenously designed Pinaka Multi-Barrel Rocket Rocket Launcher (MBRL) system, marking India's first-ever major combat rocket artillery export to a foreign nation.",
       "hi": "काकेशस क्षेत्र में भू-राजनीतिक परिवर्तनों के जवाब में भारत ने आर्मेनिया को स्वदेशी पिनाका मल्टी-बैरल रॉकेट लॉन्चर सिस्टम की आपूर्ति के लिए एक विशेष एयर कॉरिडोर बनाया, जो भारत द्वारा किसी विदेशी देश को किया गया पहला बड़ा रॉकेट आर्टिलरी निर्यात था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_60",
     "subject": "Current Affairs",
-    "topic": "Global Indices",
+    "topic": "Reports, Indices & Rankings",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -231,12 +234,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Before 1990, world nations were ranked almost exclusively by GDP growth; Pakistani economist Mahbub ul Haq famously teamed up with Amartya Sen to launch the HDI specifically to prove to global leaders that human capabilities matter far more than mere industrial wealth.",
       "hi": "1990 से पहले देशों की प्रगति केवल जीडीपी वृद्धि से मापी जाती थी; पाकिस्तानी अर्थशास्त्री महबूब उल हक और अमर्त्य सेन ने दुनिया को यह समझाने के लिए HDI बनाया कि किसी देश की वास्तविक पूंजी उसकी औद्योगिक संपदा नहीं, बल्कि उसके लोगों का स्वास्थ्य और शिक्षा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_68",
     "subject": "Current Affairs",
-    "topic": "Summits & Chairmanship",
+    "topic": "International Affairs, Summits & Organizations",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -289,12 +293,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Following the devastating 2004 Indian Ocean Tsunami, India set up one of the world's most advanced Early Warning Systems at INCOIS, Hyderabad, which delivers tsunami advisories to Indian Ocean rim countries within 10 minutes of an undersea earthquake.",
       "hi": "2004 की भीषण सुनामी के बाद भारत ने INCOIS, हैदराबाद में विश्व के सबसे उन्नत प्रारंभिक चेतावनी केंद्रों में से एक की स्थापना की, जो समुद्र में भूकंप आने के मात्र 10 मिनट के भीतर हिंद महासागर के तटीय देशों को सुनामी चेतावनी जारी कर देता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_70",
     "subject": "Current Affairs",
-    "topic": "National Boards & HQ",
+    "topic": "National Affairs & Government Schemes",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -348,12 +353,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "In 1995, the US Patent and Trademark Office granted a patent on the wound-healing properties of turmeric to two American researchers. The Council of Scientific and Industrial Research (CSIR) fought back with ancient Sanskrit texts and classical Ayurveda documents, forcing the US PTO to revoke the patent in 1997 in a historic victory against biopiracy.",
       "hi": "1995 में अमेरिका में हल्दी के घाव भरने वाले गुणों पर पेटेंट दे दिया गया था। भारत की CSIR ने प्राचीन संस्कृत वेदों और चरक संहिता के प्रमाण प्रस्तुत कर ऐतिहासिक कानूनी लड़ाई लड़ी और 1997 में अमेरिका को पेटेंट रद्द करने पर मजबूर किया, जो जैव-चोरी (Biopiracy) के विरुद्ध भारत की पहली बड़ी जीत थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_82",
     "subject": "Current Affairs",
-    "topic": "Government Schemes",
+    "topic": "National Affairs & Government Schemes",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -407,12 +413,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Every ton of agricultural paddy stubble converted into 2G ethanol yields roughly 150 to 200 litres of bio-fuel, simultaneously preventing the emission of particulate matter (PM 2.5 and PM 10) that chokes the National Capital Region every winter.",
       "hi": "लगभग एक टन पराली से 150 से 200 लीटर 2G बायो-एथेनॉल तैयार किया जा सकता है, जिससे पराली जलाने से दिल्ली-एनसीआर में फैलने वाले घातक PM 2.5 और PM 10 कणों के उत्सर्जन पर प्रभावी रोक लगती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_91",
     "subject": "Current Affairs",
-    "topic": "BRICS Summit",
+    "topic": "International Affairs, Summits & Organizations",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -466,12 +473,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "With the entry of oil giants like Iran and the UAE into BRICS+, the expanded bloc controls over 40% of global crude oil production and nearly half of the world's population, significantly accelerating trade settlements in local currencies rather than the US dollar.",
       "hi": "ईरान और यूएई जैसे तेल उत्पादक देशों के शामिल होने के बाद ब्रिक्स+ समूह अब वैश्विक कच्चे तेल उत्पादन के 40% से अधिक और दुनिया की लगभग आधी आबादी का प्रतिनिधित्व करता है, जिससे अमेरिकी डॉलर के बजाय स्थानीय मुद्राओं में व्यापार को बड़ा बढ़ावा मिला है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_104",
     "subject": "Current Affairs",
-    "topic": "Science & Tech",
+    "topic": "Science, Defence, Books & Important Days",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -525,12 +533,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Alan Turing, widely regarded as the father of modern computer science and artificial intelligence, worked at Bletchley Park to break the Enigma machine—saving an estimated 14 million lives during World War II.",
       "hi": "आधुनिक कंप्यूटर विज्ञान और कृत्रिम बुद्धिमत्ता के जनक माने जाने वाले एलन ट्यूरिंग ने द्वितीय विश्व युद्ध के दौरान जर्मन एनिग्मा कोड को तोड़ने के लिए ब्लेचली पार्क में काम किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_116",
     "subject": "Current Affairs",
-    "topic": "Bilateral Dialogues",
+    "topic": "International Affairs, Summits & Organizations",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -583,12 +592,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "France is an Indian Ocean littoral state by virtue of its overseas departments, including Réunion Island and Mayotte, making it a natural strategic partner for India in the Western Indian Ocean.",
       "hi": "रियूनियन द्वीप और मायोट जैसे विदेशी क्षेत्रों के कारण फ्रांस स्वयं हिंद महासागर का एक तटीय देश है, जो इसे पश्चिमी हिंद महासागर में भारत का प्राकृतिक रणनीतिक साझेदार बनाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_126",
     "subject": "Current Affairs",
-    "topic": "Awards & Honours",
+    "topic": "Awards, Honours & Appointments",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -642,12 +652,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Other famous international recipients of Russia's Order of St. Andrew include Xi Jinping (China, 2017) and Nursultan Nazarbayev (Kazakhstan, 1998).",
       "hi": "रूस के 'ऑर्डर ऑफ सेंट एंड्रयू' पुरस्कार से सम्मानित अन्य प्रमुख वैश्विक नेताओं में शी जिनपिंग (चीन, 2017) और नूरसुलतान नजरबायेव (कजाकिस्तान, 1998) शामिल हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_141",
     "subject": "Current Affairs",
-    "topic": "Ministries & Schemes",
+    "topic": "National Affairs & Government Schemes",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -700,12 +711,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "India identified 30 critical minerals in 2023 crucial for national security and economic growth, including Lithium ('White Gold') discovered in Jammu & Kashmir's Reasi district and Chhattisgarh's Katghora block.",
       "hi": "भारत ने 2023 में राष्ट्रीय सुरक्षा और आर्थिक वृद्धि के लिए महत्वपूर्ण 30 खनिजों की पहचान की, जिसमें जम्मू-कश्मीर के रियासी और छत्तीसगढ़ के कटघोरा में खोजा गया लिथियम ('सफेद सोना') शामिल है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_149",
     "subject": "Current Affairs",
-    "topic": "State Welfare Schemes",
+    "topic": "Bihar Current Affairs & State Schemes",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -758,12 +770,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Under the BOCW Welfare Cess Act 1996, every construction project in India with a cost exceeding ₹10 lakh is required by law to pay a 1% labor welfare cess. This accumulated state pool directly funds compensation schemes like Chhattisgarh's death and disability assistance.",
       "hi": "BOCW उपकर अधिनियम 1996 के तहत भारत में ₹10 लाख से अधिक लागत वाली प्रत्येक निर्माण परियोजना से 1% श्रम कल्याण उपकर वसूलना अनिवार्य है। यही एकत्र राशि छत्तीसगढ़ की इस सहायता योजना जैसी योजनाओं का वित्तीय आधार बनती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_9",
     "subject": "Current Affairs",
-    "topic": "Nobel Prize & Science",
+    "topic": "Awards, Honours & Appointments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -811,12 +824,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Svante Pääbo's father, Sune Bergström, also won the Nobel Prize in Physiology or Medicine in 1982 for his breakthrough research on prostaglandins—making them one of the very rare father-son pairs in scientific history to win Nobel Prizes in the exact same field!",
       "hi": "स्वांते पाबो के पिता, सूने बर्गस्ट्रॉम भी नोबेल विजेता थे, जिन्हें 1982 में प्रोस्टाग्लैंडिन्स पर शोध के लिए चिकित्सा का नोबेल पुरस्कार मिला था—यह विज्ञान के इतिहास में पिता-पुत्र दोनों के एक ही श्रेणी में नोबेल जीतने का अत्यंत दुर्लभ उदाहरण है!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_20",
     "subject": "Current Affairs",
-    "topic": "Environment & Climate Initiatives",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -864,12 +878,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "At the UN Climate Change Conference (COP26) in Glasgow in 2021, India introduced 'LiFE' alongside its 'Panchamrit' goals, making India the first major economy to place individual citizen behavior at the absolute center of its national climate change policy.",
       "hi": "वर्ष 2021 में ग्लासगो के COP26 सम्मेलन में भारत ने अपने 'पंचामृत' लक्ष्यों के साथ-साथ 'LiFE' की अवधारणा पेश की थी, जिससे भारत केवल औद्योगिक नियमों के बजाय आम नागरिकों के व्यवहार को जलवायु नीति का केंद्र बनाने वाला पहला प्रमुख देश बना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_62",
     "subject": "Current Affairs",
-    "topic": "Global Indices & Rankings",
+    "topic": "Reports, Indices & Rankings",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -917,12 +932,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "India holds the distinction of being an 'innovation overperformer' for 14 consecutive years in WIPO's Global Innovation Index, meaning India produces significantly higher innovation outputs relative to its level of economic development!",
       "hi": "भारत WIPO के वैश्विक नवाचार सूचकांक में लगातार 14 वर्षों से 'इनोवेशन ओवरपरफॉर्मर' का रिकॉर्ड बनाए हुए है, जिसका अर्थ है कि भारत अपने आर्थिक विकास के स्तर की तुलना में बहुत अधिक नवाचार आउटपुट उत्पन्न करता है!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_63",
     "subject": "Current Affairs",
-    "topic": "National Missions & Viksit Bharat 2047",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -970,12 +986,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Lithium is sometimes called 'white gold' because it is the lightest solid metal on Earth and powers rechargeable EV batteries; in 2023, the Geological Survey of India (GSI) established inferred lithium resources for the first time in Salal-Haimana (Reasi, Jammu & Kashmir), sparking India's push toward domestic battery-mineral self-reliance.",
       "hi": "लिथियम को अक्सर 'सफेद सोना' (White Gold) कहा जाता है क्योंकि यह पृथ्वी की सबसे हल्की ठोस धातु है और इलेक्ट्रिक वाहनों की बैटरी का आधार है; 2023 में भारतीय भूवैज्ञानिक सर्वेक्षण (GSI) ने पहली बार जम्मू-कश्मीर के रियासी (सलाल-हैमाना) में लिथियम के अनुमानित भंडार की पहचान की थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_69",
     "subject": "Current Affairs",
-    "topic": "ISRO & Space Missions",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1023,12 +1040,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Before launching INSAT-3DS smoothly on February 17, 2024, ISRO's GSLV-Mk II rocket carried the playful nickname 'Naughty Boy' due to early developmental failures; its back-to-back successes with NVS-01 and INSAT-3DS earned it the new title 'Disciplined Boy' among ISRO scientists.",
       "hi": "17 फरवरी 2024 को INSAT-3DS के सफल प्रक्षेपण से पहले शुरुआती तकनीकी चुनौतियों के कारण इसरो के GSLV Mk-II को मज़ाक में 'नॉटी बॉय' (Naughty Boy) कहा जाता था; NVS-01 और INSAT-3DS की लगातार सफलताओं के बाद वैज्ञानिकों ने इसे 'डिसिप्लिन्ड बॉय' नाम दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_70",
     "subject": "Current Affairs",
-    "topic": "International Summits (SCO)",
+    "topic": "International Affairs, Summits & Organizations",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1076,12 +1094,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Despite having 'Shanghai' in its name, the Shanghai Cooperation Organization's headquarters is not in Shanghai—its Secretariat sits in Beijing, while India and Pakistan were jointly admitted as full members at the 2017 Astana Summit in Kazakhstan.",
       "hi": "नाम में 'शंघाई' होने के बावजूद SCO का मुख्यालय शंघाई में नहीं बल्कि बीजिंग में स्थित है; भारत और पाकिस्तान दोनों को एक साथ वर्ष 2017 के अस्ताना (कज़ाखस्तान) शिखर सम्मेलन में इसका पूर्ण सदस्य बनाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_71",
     "subject": "Current Affairs",
-    "topic": "Indian Railways",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1129,12 +1148,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "At 4.5 km long, Rudrastra stretches longer than 40 full-sized football fields lined up end-to-end—which is why Indian Railways uses distributed power with 7 locomotives placed across the formation so the couplers do not snap under extreme pulling tension.",
       "hi": "लगभग 4.5 किलोमीटर लंबी 'रुद्रास्त्र' एक कतार में रखे 40 से अधिक फुटबॉल मैदानों से भी लंबी है; इतनी विशाल लंबाई में कपलिंग टूटने से बचाने के लिए रेलवे ने पूरी ट्रेन में अलग-अलग स्थानों पर कुल 7 इंजनों की वितरित शक्ति (Distributed Power) का उपयोग किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_72",
     "subject": "Current Affairs",
-    "topic": "National Film Awards & Honours",
+    "topic": "Awards, Honours & Appointments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1182,12 +1202,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Mohanlal holds the rare distinction of being awarded the honorary rank of Lieutenant Colonel in the Territorial Army of India (122 Infantry Battalion, Madras Regiment) in 2009, becoming the first-ever Indian actor to receive this military honor.",
       "hi": "मोहनलाल को वर्ष 2009 में प्रादेशिक सेना (टेरिटोरियल आर्मी - 122 इन्फैंट्री बटालियन, मद्रास रेजिमेंट) में मानद लेफ्टिनेंट कर्नल की रैंक दी गई थी, और वे यह सैन्य सम्मान पाने वाले भारत के पहले अभिनेता हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_73",
     "subject": "Current Affairs",
-    "topic": "Space Governance & Security",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1235,12 +1256,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Space debris travels at orbital speeds of roughly 7 to 8 km per second (nearly 28,000 km/h); at this velocity, even a tiny 1-centimeter paint fleck carries the destructive kinetic impact equivalent to an exploding hand grenade.",
       "hi": "अंतरिक्ष मलबा लगभग 7 से 8 किमी प्रति सेकंड (28,000 किमी/घंटा) की अत्यधिक गति से चक्कर लगाता है; इस गति पर केवल 1 सेमी का धातु या पेंट का टुकड़ा भी एक फटने वाले हथगोले के बराबर विनाशकारी ऊर्जा उत्पन्न कर सकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_74",
     "subject": "Current Affairs",
-    "topic": "Environment & Climate Change",
+    "topic": "International Affairs, Summits & Organizations",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1288,12 +1310,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The United Nations General Assembly adopted a resolution declaring 2025 as the 'International Year of Glaciers' Preservation' and designated March 21 of every year, starting in 2025, as World Day for Glaciers to combat rapid cryosphere loss.",
       "hi": "संयुक्त राष्ट्र महासभा ने वर्ष 2025 को 'अंतरराष्ट्रीय हिमनद संरक्षण वर्ष' घोषित किया है और क्रायोस्फीयर के संरक्षण के लिए 2025 से प्रतिवर्ष 21 मार्च को 'विश्व हिमनद दिवस' के रूप में मनाने का संकल्प लिया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_75",
     "subject": "Current Affairs",
-    "topic": "Books & Authors (2025)",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1341,12 +1364,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Justice D.Y. Chandrachud delivered landmark judgments overturning two historic rulings authored by his own father, former CJI Y.V. Chandrachud: the right to privacy ruling (overruling the ADM Jabalpur habeas corpus case) and the decriminalization of adultery (overruling the Sowmithri Vishnu case).",
       "hi": "न्यायमूर्ति डी. वाई. चंद्रचूड़ ने अपने ही पिता पूर्व सीजेआई वाई. वी. चंद्रचूड़ के दो ऐतिहासिक फैसलों को पलटा था: निजता के अधिकार मामले में (एडीएम जबलपुर केस को पलटते हुए) और व्यभिचार को अपराध से मुक्त करने वाले मामले में (सौमित्र विष्णु केस को पलटते हुए)।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_79",
     "subject": "Current Affairs",
-    "topic": "Vice President of India (2025)",
+    "topic": "Awards, Honours & Appointments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1394,12 +1418,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Dr. Sarvepalli Radhakrishnan was India's first Vice President (1952–1962), serving two full consecutive terms before becoming the second President of India in 1962.",
       "hi": "डॉ. सर्वपल्ली राधाकृष्णन भारत के पहले उप-राष्ट्रपति (1952-1962) थे, जिन्होंने 1962 में भारत का दूसरा राष्ट्रपति बनने से पहले लगातार दो पूर्ण कार्यकाल पूरे किए थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_80",
     "subject": "Current Affairs",
-    "topic": "National Conferences (2025)",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1447,12 +1472,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The landmark 106th Constitutional Amendment Act, 2023 was the very first piece of legislation passed in the newly inaugurated Parliament House building (Samvidhan Sadan).",
       "hi": "ऐतिहासिक 106वाँ संविधान संशोधन अधिनियम, 2023 संसद के नए भवन (संविधान सदन) में पारित होने वाला सबसे पहला कानून था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_81",
     "subject": "Current Affairs",
-    "topic": "Linguistic Diversity of India",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1500,12 +1526,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "India has no single designated 'National Language' (Rashtrabhasha) in its Constitution; Article 343 designates Hindi in Devanagari script as the Official Language of the Union.",
       "hi": "भारतीय संविधान में किसी भी भाषा को 'राष्ट्रभाषा' (National Language) का दर्जा नहीं दिया गया है; अनुच्छेद 343 देवनागरी लिपि में हिंदी को संघ की 'राजभाषा' (Official Language) घोषित करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_82",
     "subject": "Current Affairs",
-    "topic": "Renewable Energy (Geothermal Policy 2025)",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1553,12 +1580,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Iceland generates over 65% of its total primary energy from geothermal heat, utilizing underground thermal water to warm homes, greenhouses, and city roads in winter!",
       "hi": "आइसलैंड अपनी कुल प्राथमिक ऊर्जा का 65% से अधिक हिस्सा भूतापीय ऊष्मा से उत्पन्न करता है, और सर्दियों में घरों, ग्रीनहाउसों तथा सड़कों को गर्म रखने के लिए भूमिगत तापीय जल का उपयोग करता है!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_7",
     "subject": "Current Affairs",
-    "topic": "Space Technology",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1606,12 +1634,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The world's very first space docking occurred on March 16, 1966, during NASA's Gemini 8 mission, piloted by Neil Armstrong and David Scott, who successfully docked with an unmanned Agena Target Vehicle. Moments after docking, a stuck thruster sent the docked spacecraft spinning uncontrollably at nearly one revolution per second, forcing Armstrong to manually decouple and execute an emergency reentry.",
       "hi": "विश्व की पहली अंतरिक्ष डॉकिंग 16 मार्च 1966 को नासा के जेमिनी 8 (Gemini 8) मिशन में हुई थी, जिसका संचालन नील आर्मस्ट्रांग और डेविड स्कॉट ने किया था। उन्होंने मानव रहित एजिना टार्गेट व्हीकल के साथ डॉकिंग की थी। डॉकिंग के तुरंत बाद एक थ्रस्टर जाम होने से यान प्रति सेकंड एक चक्कर की ख़तरनाक गति से घूमने लगा था, जिसके बाद आर्मस्ट्रांग ने आपातकालीन प्रक्रिया अपनाकर सुरक्षित वापसी की थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_12",
     "subject": "Current Affairs",
-    "topic": "Military Exercises",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1659,12 +1688,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The inaugural edition of Exercise Cyclone in 2023 coincided with Egyptian President Abdel Fattah el-Sisi being invited as the Chief Guest at India's 74th Republic Day parade, elevating India-Egypt diplomatic ties to a formal Strategic Partnership.",
       "hi": "वर्ष 2023 में 'एक्सरसाइज साइक्लोन' के पहले संस्करण के दौरान ही मिस्र के राष्ट्रपति अब्देल फतह अल-सीसी भारत के 74वें गणतंत्र दिवस समारोह के मुख्य अतिथि बने थे, जिसके तहत दोनों देशों के संबंधों को औपचारिक रणनीतिक साझेदारी में बदला गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_33",
     "subject": "Current Affairs",
-    "topic": "Sports & Awards",
+    "topic": "Sports & Tournaments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1712,12 +1742,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Kho-Kho traces its historic roots to the ancient Indian chariot combat drills known as <i>Rathera</i> in Maharashtra; in 1914, the Deccan Gymkhana club in Pune formalized the first unified written rulebook, transforming it from an open-field folk pastime into an internationally codified sport.",
       "hi": "खो-खो की ऐतिहासिक उत्पत्ति प्राचीन भारत में महाराष्ट्र की रथ-लड़ाई तकनीकों से मानी जाती है जिसे <i>'रथेरा'</i> कहा जाता था; वर्ष 1914 में पुणे के डेक्कन जिमखाना क्लब ने पहली बार इसके औपचारिक लिखित नियम बनाए, जिससे यह एक आधुनिक प्रतिस्पर्धी खेल बना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_45",
     "subject": "Current Affairs",
-    "topic": "Environment & Climate Governance",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1765,12 +1796,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The landmark 2003 United Nations Convention against Corruption (UNCAC) is the only legally binding universal anti-corruption instrument, requiring its 190 state parties to criminalize bribery, embezzlement, and money laundering—vital safeguards to prevent the theft of billions of dollars channeled into global climate funds.",
       "hi": "वर्ष 2003 का 'संयुक्त राष्ट्र भ्रष्टाचार विरोधी सम्मेलन' (UNCAC) दुनिया का एकमात्र कानूनी रूप से बाध्यकारी सार्वभौमिक भ्रष्टाचार-विरोधी समझौता है, जिसके 190 सदस्य देश रिश्वतखोरी और मनी लॉन्ड्रिंग को अपराध घोषित करने के लिए बाध्य हैं, ताकि वैश्विक जलवायु कोषों के धन की चोरी रोकी जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_53",
     "subject": "Current Affairs",
-    "topic": "International Organizations & UNGA",
+    "topic": "International Affairs, Summits & Organizations",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1818,12 +1850,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The United Nations General Assembly Hall in New York features no seats with national flags or permanent alphabetical privileges; every year before the General Debate, the UN Secretary-General draws the name of one member country from a lottery box, and that country takes the very first seat on the far left, with all other 192 nations seated alphabetically behind it.",
       "hi": "न्यूयॉर्क स्थित संयुक्त राष्ट्र महासभा हॉल में किसी भी देश की सीट स्थायी नहीं होती; प्रत्येक वर्ष आम बहस से पहले संयुक्त राष्ट्र महासचिव एक लॉटरी बॉक्स से किसी एक सदस्य देश का नाम निकालते हैं, और वह देश सबसे आगे बाईं ओर पहली सीट पर बैठता है, जिसके बाद बाकी 192 देश वर्णमाला क्रम (Alphabetical Order) में बैठते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_60",
     "subject": "Current Affairs",
-    "topic": "International Appointments",
+    "topic": "International Affairs, Summits & Organizations",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1871,12 +1904,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Kash Patel is the first Indian-American to lead the Federal Bureau of Investigation (FBI) since its establishment in 1908, while Dr. Jay Bhattacharya oversees the NIH's annual biomedical research budget of over 45 billion.",
       "hi": "वर्ष 1908 में स्थापित फ़ेडरल ब्यूरो ऑफ़ इन्वेस्टिगेशन (FBI) का नेतृत्व करने वाले काश पटेल पहले भारतीय-अमेरिकी हैं, जबकि डॉ. जय भट्टाचार्य के अधीन NIH संस्था 45 अरब डॉलर से अधिक का वार्षिक जैव-चिकित्सा अनुसंधान बजट संचालित करती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_99",
     "subject": "Current Affairs",
-    "topic": "Indian Polity & Elections",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1924,12 +1958,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Sushma Swaraj became Delhi's first female Chief Minister in October 1998, serving for 52 days before Sheila Dikshit took office in December 1998 and went on to become the longest-serving Chief Minister of Delhi (15 consecutive years).",
       "hi": "अक्टूबर 1998 में सुषमा स्वराज दिल्ली की पहली महिला मुख्यमंत्री बनी थीं, जिन्होंने 52 दिनों तक पद संभाला; इसके बाद दिसंबर 1998 में पद संभालने वाली शीला दीक्षित दिल्ली की सबसे लंबे समय तक (लगातार 15 वर्ष) रहने वाली मुख्यमंत्री बनीं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_tre3_11_12_gs_2024_47",
     "subject": "Current Affairs",
-    "topic": "Indian Polity & CAA Rules 2024",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1980,12 +2015,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Under Section 6B of the amended Citizenship Act, applicants approved for citizenship are immune from legal proceedings regarding undocumented entry or overstaying under the Foreigners Act, 1946, and the Passports (Entry into India) Act, 1920, with citizenship granted retrospectively from their date of entry prior to 31 December 2014.",
       "hi": "संशोधित नागरिकता अधिनियम की धारा 6B के तहत नागरिकता पाने वाले व्यक्तियों पर पासपोर्ट (भारत में प्रवेश) अधिनियम 1920 तथा विदेशी विषयक अधिनियम 1946 के तहत अवैध प्रवेश के मुक़दमे स्वतः समाप्त हो जाते हैं और उन्हें भारत में प्रवेश की वास्तविक तिथि से ही नागरिक माना जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_tre3_11_12_gs_2024_48",
     "subject": "Current Affairs",
-    "topic": "Digital Payments & UPI Global",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -2036,12 +2072,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "On 12 February 2024, Mauritius became the first country outside Asia where both UPI and RuPay card settlement mechanisms were rolled out concurrently, enabling Indian tourists to pay via UPI while Mauritian Co-branded RuPay cards operate on India's National Financial Switch (NFS).",
       "hi": "12 फ़रवरी 2024 को मॉरीशस एशिया के बाहर पहला ऐसा देश बना जहाँ UPI और RuPay कार्ड दोनों प्रणालियों को एक साथ चालू किया गया, जिससे मॉरीशस के बैंक भारत के नेशनल फ़ाइनेंशियल स्विच (NFS) से जुड़कर RuPay कार्ड जारी करने में सक्षम हुए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_tre3_11_12_gs_2024_49",
     "subject": "Current Affairs",
-    "topic": "ISRO & Space Missions",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -2092,12 +2129,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "ISRO's onboard robot <b>Vyommitra</b>—meaning <i>'space friend'</i> in Sanskrit—is engineered to speak both <b>English and Hindi</b>, operate control panel switches, and simulate human crew interactions during uncrewed test flights. Meanwhile, India's earliest human spaceflight milestone occurred on <b>3 April 1984</b>, when Wing Commander (later Squadron Leader at the time of flight) <b>Rakesh Sharma</b> flew aboard Soviet spacecraft <b>Soyuz T-11</b>; asked by Prime Minister Indira Gandhi how India looked from orbit, he quoted Muhammad Iqbal's famous line, <i>'Saare Jahan Se Accha.'</i>",
       "hi": "ISRO की रोबोट <b>व्योममित्र</b>—जिसका संस्कृत अर्थ <i>'अंतरिक्ष मित्र'</i> है—मानवरहित परीक्षण उड़ानों के दौरान <b>हिंदी और अंग्रेज़ी</b> दोनों में संवाद करने, कंट्रोल पैनल स्विच संचालित करने और मानवीय गतिविधियों की नकल करने में सक्षम है। भारत के मानव अंतरिक्ष इतिहास का पहला ऐतिहासिक क्षण <b>3 अप्रैल 1984</b> को आया था, जब स्क्वाड्रन लीडर <b>राकेश शर्मा</b> सोवियत यान <b>सोयुज़ T-11</b> से अंतरिक्ष पहुँचे; प्रधानमंत्री इंदिरा गांधी द्वारा अंतरिक्ष से भारत के दिखने का प्रश्न पूछे जाने पर उन्होंने अल्लामा इक़बाल की प्रसिद्ध पंक्ति—<i>'सारे जहाँ से अच्छा'</i>—कही थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_tre3_11_12_gs_2024_50",
     "subject": "Current Affairs",
-    "topic": "International Groupings (G7)",
+    "topic": "International Affairs, Summits & Organizations",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -2148,12 +2186,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The G7 began as an informal, secret meeting inside the <b>White House Library</b> in <b>March 1973</b>—nicknamed the <i>'Library Group'</i>—when US Treasury Secretary George Shultz invited finance ministers from France, West Germany, and Britain to respond to the collapse of the <b>Bretton Woods</b> fixed exchange-rate system and the 1973 oil shock. Japan joined shortly thereafter, paving the way for French President Valéry Giscard d'Estaing to convene the first leaders' summit in a quiet château at Rambouillet in 1975.",
       "hi": "G7 की शुरुआत <b>मार्च 1973</b> में <b>व्हाइट हाउस लाइब्रेरी</b> के अंदर हुई एक अनौपचारिक और गोपनीय बैठक से हुई थी—जिसे <i>'लाइब्रेरी ग्रुप'</i> कहा गया। इसमें अमेरिकी वित्त मंत्री जॉर्ज शुल्त्ज़ ने <b>ब्रेटन वुड्स</b> स्थिर विनिमय दर प्रणाली के पतन और 1973 के तेल संकट से निपटने के लिए फ्रांस, पश्चिम जर्मनी और ब्रिटेन के वित्त मंत्रियों को बुलाया था। शीघ्र ही जापान भी इसमें शामिल हुआ और 1975 में फ्रांस के राष्ट्रपति वेलेरी गिस्कार्ड डी'एस्टेंग ने रामबौइलेट में प्रथम शिखर सम्मेलन आयोजित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_tre3_11_12_gs_2024_52",
     "subject": "Current Affairs",
-    "topic": "Emerging Technology (AI & Deepfake)",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -2204,12 +2243,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The word <b>'deepfake'</b> entered global vocabulary in late <b>2017</b> as a portmanteau combining <i>deep learning</i> and <i>fake</i> after synthetic face-swapping videos went viral online. Grief tech captured widespread public attention in <b>2020</b> through South Korea's VR documentary <i>Meeting You</i>, in which a grieving mother interacted with a digital reconstruction of her deceased seven-year-old daughter—accelerating global ethical research on emotional dependency and consent in digital afterlife tools.",
       "hi": "<b>'डीपफेक (Deepfake)'</b> शब्द <b>2017</b> के अंत में <i>डीप लर्निंग (Deep Learning)</i> और <i>फेक (Fake)</i> को मिलाकर चर्चा में आया, जब AI द्वारा चेहरे बदलने वाले वीडियो ऑनलाइन वायरल हुए थे। ग्रीफ़ टेक ने <b>2020</b> में दक्षिण कोरियाई VR डॉक्यूमेंट्री <i>मीटिंग यू (Meeting You)</i> से वैश्विक ध्यान आकर्षित किया, जिसमें एक माँ ने अपनी दिवंगत सात वर्षीय बेटी के डिजिटल अवतार से बातचीत की थी—इसके बाद डिजिटल आफ़्टरलाइफ़ से जुड़ी भावनात्मक निर्भरता और सहमति पर वैश्विक नैतिक चर्चा तेज़ हो गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_tre3_11_12_gs_2024_53",
     "subject": "Current Affairs",
-    "topic": "Global Indices (Cost of Living 2024)",
+    "topic": "Reports, Indices & Rankings",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -2260,12 +2300,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "In economics, comparing real affordability across borders requires more than market exchange rates, which inspired <i>The Economist</i> magazine to launch the lighthearted <b>Big Mac Index</b> in <b>1986</b> as an informal gauge of <b>Purchasing Power Parity (PPP)</b>—comparing the price of an identical McDonald's burger worldwide. On formal cost-of-living tables, small island territories and high-wage hubs like <b>Switzerland, Bermuda, and the Cayman Islands</b> routinely appear among the world's costliest places because of heavy import reliance and steep local wage structures.",
       "hi": "अर्थशास्त्र में विभिन्न देशों के बीच वास्तविक किफ़ायत की तुलना केवल बाज़ार विनिमय दर से नहीं हो सकती। इसी सिद्धांत को सरल रूप में समझाने के लिए <i>द इकोनॉमिस्ट (The Economist)</i> पत्रिका ने <b>1986</b> में <b>बिग मैक इंडेक्स (Big Mac Index)</b> शुरू किया था, जो <b>क्रय शक्ति समता (PPP)</b> का एक अनौपचारिक पैमाना है। औपचारिक लागत तालिकाओं में <b>स्विट्ज़रलैंड, बरमूडा और केमैन द्वीप</b> जैसे देश और द्वीपीय क्षेत्र उच्च वेतन तथा आयात निर्भरता के कारण लगातार दुनिया के सबसे महँगे स्थानों में शामिल रहते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_57",
     "subject": "Current Affairs",
-    "topic": "Science & Palaeontology Discoveries (2025)",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2313,12 +2354,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "In scientific binomial nomenclature, palaeontologists often encode the discovery rock layer directly inside a species’ name: the epithet <i>helsbypetrae</i> literally pays tribute to the <b>Helsby Sandstone Formation</b> (<i>petra</i> meaning rock/stone) in England where the 242-million-year-old fossil lay preserved. Lead researcher Dan Marke noted that this tiny Middle Triassic predator “lacked almost everything” scientists expected to see in an early ancestor of lizards and tuataras—demonstrating how a single well-preserved fossil can overturn long-standing evolutionary predictions.",
       "hi": "वैज्ञानिक द्विपद नामकरण में जीवाश्म विज्ञानी प्रायः उस चट्टान परत का नाम ही प्रजाति के नाम में जोड़ देते हैं जहाँ जीवाश्म मिलता है—<i>helsbypetrae</i> विशेषण इंग्लैंड के <b>हेल्सबी सैंडस्टोन फॉर्मेशन</b> (<i>petra</i> अर्थात् चट्टान) को सम्मान देता है, जहाँ यह 24.2 करोड़ वर्ष पुराना जीवाश्म संरक्षित था। प्रमुख शोधकर्ता डैन मार्क के अनुसार इस छोटे मध्य ट्राइएसिक शिकारी में वे लगभग सभी लक्षण अनुपस्थित थे जिनकी वैज्ञानिकों को छिपकलियों और ट्यूटारा के प्रारंभिक पूर्वज में अपेक्षा थी—जो दर्शाता है कि एक संरक्षित जीवाश्म भी पुरानी विकासात्मक मान्यताओं को बदल सकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_58",
     "subject": "Current Affairs",
-    "topic": "Books & Authors (2025)",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2366,12 +2408,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The publishing term “domestic noir” was coined in 2013 by author Julia Crouch to label suspense stories unfolding behind closed domestic doors rather than in police stations or spy agencies—the exact niche where Irish author Andrea Mara built her bestselling career. In international publishing, the same novel also carries staggered regional release dates across territories (for instance, <i>It Should Have Been You</i> appears with a December 16, 2025 release listing under Doubleday Canada).",
       "hi": "प्रकाशन जगत में प्रयुक्त शब्द “डोमेस्टिक नोयर (Domestic Noir)” लेखिका जूलिया क्राउच द्वारा 2013 में दिया गया था, ताकि उन सस्पेंस कहानियों को चिह्नित किया जा सके जो थानों या जासूसी एजेंसियों के बजाय घरेलू जीवन के बंद दरवाज़ों के भीतर घटती हैं—यही वह क्षेत्र है जिसमें आयरिश लेखिका एंड्रिया मारा ने अपनी पहचान बनाई। अंतरराष्ट्रीय प्रकाशन में एक ही उपन्यास के अलग-अलग देशों में पृथक संस्करण एवं प्रकाशन तिथियाँ होती हैं (जैसे <i>It Should Have Been You</i> की Doubleday Canada सूची में प्रकाशन तिथि 16 दिसंबर 2025 दर्ज है)।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_60",
     "subject": "Current Affairs",
-    "topic": "Nobel Prize 2025 (Physiology or Medicine)",
+    "topic": "Awards, Honours & Appointments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2419,12 +2462,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "When Shimon Sakaguchi first reported regulatory T cells carrying the CD4 and CD25 surface markers in 1995, much of the global immunology community met the finding with scepticism because prevailing textbook theory assumed immune tolerance occurred almost solely inside the thymus. Subsequent work eventually validated his model, placing Sakaguchi alongside prominent Japanese Medicine laureates such as Shinya Yamanaka (2012), Yoshinori Ohsumi (2016), and Tasuku Honjo (2018).",
       "hi": "जब शिमोन साकागुची ने 1995 में पहली बार CD4 और CD25 मार्कर वाली नियामक टी-कोशिकाओं की पहचान की, तो उस समय प्रतिरक्षाविज्ञान के अधिकांश विशेषज्ञों ने इस निष्कर्ष पर संदेह जताया था, क्योंकि प्रचलित मान्यता थी कि प्रतिरक्षा सहिष्णुता लगभग पूरी तरह थाइमस के भीतर ही होती है। बाद के शोधों ने उनके मॉडल को प्रमाणित किया और साकागुची का नाम शिन्या यामानाका (2012), योशिनोरी ओहसुमी (2016) और तासुकु होंजो (2018) जैसे प्रमुख जापानी चिकित्सा नोबेल विजेताओं की श्रेणी में जुड़ गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_61",
     "subject": "Current Affairs",
-    "topic": "National Events & Aviation (2025)",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2472,12 +2516,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The Boeing 787-8 Dreamliner entered commercial service in 2011 and was engineered extensively with lightweight carbon-fibre composite materials to cut fuel consumption. Flight AI171’s crash on June 12, 2025 marked the first fatal accident and hull loss of a Boeing 787 Dreamliner worldwide since its debut. Under international aviation standards (ICAO Annex 13), India’s AAIB follows a structured multi-stage reporting protocol—issuing a preliminary report soon after the crash followed by a comprehensive final safety report.",
       "hi": "बोइंग 787-8 ड्रीमलाइनर ने वर्ष 2011 में वाणिज्यिक सेवा शुरू की थी और ईंधन की खपत कम करने के लिए इसके निर्माण में हल्के कार्बन-फाइबर कम्पोज़िट पदार्थों का व्यापक उपयोग किया गया था। 12 जून 2025 को AI171 की दुर्घटना विश्व स्तर पर सेवा में आने के बाद किसी बोइंग 787 ड्रीमलाइनर की पहली घातक दुर्घटना (Hull Loss) थी। अंतरराष्ट्रीय नागरिक उड्डयन संगठन (ICAO Annex 13) के मानकों के अंतर्गत भारत का AAIB प्रारंभिक रिपोर्ट जारी करने के बाद विस्तृत अंतिम सुरक्षा रिपोर्ट प्रस्तुत करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_62",
     "subject": "Current Affairs",
-    "topic": "Sports — Kho-Kho World Cup 2025",
+    "topic": "Sports & Tournaments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2525,12 +2570,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The name <i>Kho-Kho</i> derives from the Sanskrit root <i>Syu</i> (meaning 'get up and go'), and historical records suggest an early chariot-based form called <i>Rathera</i> existed in ancient India. In 1936, Kho-Kho received its first international showcase as a demonstration sport at the Berlin Olympic Games, and nearly nine decades later its 2025 World Cup brought teams from six continents—including traditional non-South Asian nations like England, Germany, Brazil, Australia, and Kenya—onto Indian indoor mats.",
       "hi": "<i>खो-खो</i> शब्द की व्युत्पत्ति संस्कृत मूल <i>स्यु</i> (अर्थ: 'उठो और जाओ') से मानी जाती है, और ऐतिहासिक संदर्भ बताते हैं कि प्राचीन भारत में रथों पर आधारित इसका प्रारंभिक रूप <i>रथेरा</i> प्रचलित था। वर्ष 1936 के बर्लिन ओलंपिक खेलों में खो-खो को एक प्रदर्शनी खेल के रूप में पहली अंतरराष्ट्रीय पहचान मिली थी, और लगभग नौ दशकों बाद 2025 के विश्व कप ने इंग्लैंड, जर्मनी, ब्राज़ील, ऑस्ट्रेलिया और केन्या सहित 6 महाद्वीपों की टीमों को भारत के इनडोर मैट पर एकत्रित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_63",
     "subject": "Current Affairs",
-    "topic": "Sports — ICC Awards 2024",
+    "topic": "Sports & Tournaments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2578,12 +2624,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The ICC's premier individual honour is named the <b>Sir Garfield Sobers Trophy</b> after the legendary West Indies all-rounder, while the Umpire of the Year honour carries the name of England's iconic umpire <b>David Shepherd</b> (famous for hopping on one foot whenever a team's score hit the superstitious 'Nelson' of 111 or its multiples). On the women's side, the top trophy honours <b>Rachael Heyhoe Flint</b>, the pioneering England captain who drove the organisation of the very first Women's Cricket World Cup in 1973—two years before the first Men's World Cup in 1975.",
       "hi": "ICC का सर्वोच्च पुरुष पुरस्कार महान वेस्टइंडीज़ ऑलराउंडर के नाम पर <b>सर गारफ़ील्ड सोबर्स ट्रॉफी</b> कहलाता है, जबकि अंपायर ऑफ द ईयर पुरस्कार इंग्लैंड के प्रसिद्ध अंपायर <b>डेविड शेफर्ड</b> के नाम पर दिया जाता है (जो किसी टीम का स्कोर 111 या उसके गुणज 'नेल्सन' पर पहुँचते ही एक पैर पर खड़े होने के लिए मशहूर थे)। महिला वर्ग की शीर्ष ट्रॉफी इंग्लैंड की पूर्व कप्तान <b>राचेल हेहो फ़्लिंट</b> के नाम पर है, जिनके प्रयासों से 1973 में पहला महिला क्रिकेट विश्व कप आयोजित हुआ—यानी पहले पुरुष विश्व कप (1975) से भी दो वर्ष पहले।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_64",
     "subject": "Current Affairs",
-    "topic": "National Events & Commemorative Coins (2025)",
+    "topic": "National Affairs & Government Schemes",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2631,12 +2678,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The ₹100 RSS centenary coin joins a distinct Indian tradition of commemorative coinage that began in 1964 with the ₹1 and 50 paise coins honouring Jawaharlal Nehru after his passing. Under Indian minting norms, commemorative coins are commonly sold in proof or uncirculated (UNC) collector sets by SPMCIL at prices much higher than their face value—for instance, the coin's metallic composition (typically a quaternary alloy of silver, copper, nickel, and zinc) often gives it far greater collectible value than ₹100.",
       "hi": "भारत में स्मारक सिक्के जारी करने की परंपरा वर्ष 1964 में प्रथम प्रधानमंत्री जवाहरलाल नेहरू के सम्मान में जारी ₹1 और 50 पैसे के सिक्कों से शुरू हुई थी। भारतीय टकसाल मानकों के अनुसार, ऐसे उच्च मूल्यवर्ग के स्मारक सिक्के प्रायः SPMCIL द्वारा प्रूफ़ या अनसर्कुलेटेड (UNC) संग्रहणीय सेट के रूप में उनके अंकित मूल्य से कहीं अधिक कीमत पर उपलब्ध कराए जाते हैं, क्योंकि उनकी धातु संरचना (सामान्यतः चाँदी, ताँबा, निकल और जस्ते की चतुर्थातु मिश्र धातु) व सीमित उत्पादन संख्या उन्हें ₹100 से कहीं अधिक मूल्यवान बनाती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_65",
     "subject": "Current Affairs",
-    "topic": "Sports — Asia Cup 2025 & Cricket Governance",
+    "topic": "Sports & Tournaments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2684,12 +2732,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The Asia Cup began in 1984 as a diplomatic goodwill gesture aimed at strengthening ties among South Asian nations, with all three editions' early matches rotating to neutral venues like Sharjah in the UAE. Interestingly, the ICC also relocated its global headquarters from Lord's (London) to Dubai in 2005 largely because of favourable tax regulations and Dubai's strategic time-zone position linking South Asia, Europe, and Oceania—making the same city home to both global and Asian cricket governance.",
       "hi": "एशिया कप की शुरुआत 1984 में दक्षिण एशियाई देशों के बीच सद्भावना और आपसी सहयोग बढ़ाने के उद्देश्य से हुई थी, और इसके प्रारंभिक संस्करणों के कई मुकाबले तटस्थ स्थल शारजाह (UAE) में खेले गए। उल्लेखनीय है कि ICC ने भी वर्ष 2005 में अपना वैश्विक मुख्यालय लॉर्ड्स (लंदन) से दुबई स्थानांतरित कर लिया था, जिसका मुख्य कारण अनुकूल कर व्यवस्था और दक्षिण एशिया, यूरोप व ऑस्ट्रेलिया को जोड़ने वाली दुबई की रणनीतिक भौगोलिक स्थिति थी—इसी से दुबई वैश्विक और एशियाई दोनों क्रिकेट निकायों का केंद्र बन गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_67",
     "subject": "Current Affairs",
-    "topic": "Books & Authors (2025)",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2737,12 +2786,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "Arundhati Roy's memoir <i>Mother Mary Comes to Me</i> centres on her real-life mother, <b>Mary Roy</b>, the Kerala educator who won the landmark Supreme Court verdict in <i>Mary Roy v. State of Kerala</i> (1986). That judgment struck down discriminatory provisions of the Travancore Christian Succession Act, securing equal inheritance rights for Syrian Christian women—making it a classic Indian Polity case study linked to Article 14 (Right to Equality). Meanwhile, Ashwin Sanghi's thriller <i>The Chola Tigers</i> blends medieval Chola naval heritage with the historical backdrop of early 11th-century India.",
       "hi": "अरुंधति रॉय का संस्मरण <i>मदर मैरी कम्स टू मी</i> उनकी माँ <b>मैरी रॉय</b> के जीवन पर केंद्रित है, जिन्होंने सर्वोच्च न्यायालय का ऐतिहासिक मुकदमा <i>मैरी रॉय बनाम केरल राज्य</i> (1986) जीता था। उस फैसले ने त्रावणकोर ईसाई उत्तराधिकार अधिनियम के भेदभावपूर्ण प्रावधानों को निरस्त कर सीरियाई ईसाई महिलाओं को पैतृक संपत्ति में समान अधिकार दिलाया—जिसे भारतीय राजव्यवस्था में अनुच्छेद 14 (समानता के अधिकार) से जोड़कर पढ़ा जाता है। वहीं अश्विन सांघी का थ्रिलर <i>द चोला टाइगर्स</i> मध्यकालीन चोल वंश की पृष्ठभूमि को रोमांचक कथा से जोड़ता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_68",
     "subject": "Current Affairs",
-    "topic": "71st National Film Awards (2025)",
+    "topic": "Awards, Honours & Appointments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2790,12 +2840,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "The National Film Awards debuted in <b>1954</b> (originally termed the State Awards for Films), when the Marathi classic <i>Shyamchi Aai</i> (1953) won the very first President's Gold Medal for Best Feature Film. Dedicated Best Actor and Best Actress categories were introduced later at the 15th edition (for 1967 films), with Uttam Kumar receiving the inaugural Bharat Award (Best Actor) and Nargis Dutt receiving the inaugural Urvashi Award (Best Actress).",
       "hi": "राष्ट्रीय फिल्म पुरस्कारों की शुरुआत <b>1954</b> में (मूल नाम: स्टेट अवॉर्ड्स फॉर फिल्म्स) हुई थी, जब मराठी फिल्म <i>श्यामची आई</i> (1953) ने सर्वश्रेष्ठ फीचर फिल्म का पहला राष्ट्रपति स्वर्ण पदक जीता था। सर्वश्रेष्ठ अभिनेता और सर्वश्रेष्ठ अभिनेत्री की अलग श्रेणियाँ बाद में 15वें संस्करण (1967 की फिल्मों हेतु) में जोड़ी गईं, जिनमें उत्तम कुमार को पहला भारत पुरस्कार (सर्वश्रेष्ठ अभिनेता) और नरगिस दत्त को पहला उर्वशी पुरस्कार (सर्वश्रेष्ठ अभिनेत्री) प्राप्त हुआ था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_70",
     "subject": "Current Affairs",
-    "topic": "Nobel Prize 2025 (Chemistry)",
+    "topic": "Awards, Honours & Appointments",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2843,12 +2894,13 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "A single gram of a high-porosity Metal–Organic Framework (MOF) can hold an internal surface area comparable to an entire football pitch because of its microscopic honeycomb cavities—enabling prototype solar harvesters developed by Omar Yaghi's team to extract drinkable water overnight from arid desert air. Notably, the very first Nobel Prize in Chemistry (1901) was awarded to Dutch scientist Jacobus Henricus van 't Hoff for discovering the laws of chemical dynamics and osmotic pressure in solutions.",
       "hi": "अधिक छिद्रयुक्त मेटल–ऑर्गेनिक फ्रेमवर्क (MOF) के मात्र एक ग्राम पदार्थ का आंतरिक सतही क्षेत्रफल एक पूरे फुटबॉल मैदान के बराबर हो सकता है। इसी विशेषता के कारण उमर याघी की टीम ने ऐसे सौर उपकरणों का प्रोटोटाइप बनाया जो शुष्क रेगिस्तानी हवा से भी रात भर में पीने योग्य पानी खींच लेते हैं। उल्लेखनीय है कि रसायन विज्ञान का पहला नोबेल पुरस्कार (1901) डच वैज्ञानिक जैकोबस हेनरिकस वैन 'ट हॉफ को रासायनिक गतिकी व विलयनों में परासरण दाब के नियमों के लिए मिला था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_82",
     "subject": "Current Affairs",
-    "topic": "Space Missions & Indian Astronauts (2025)",
+    "topic": "Science, Defence, Books & Important Days",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2896,488 +2948,7 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     "didYouKnow": {
       "en": "When asked by Prime Minister Indira Gandhi in 1984 how India looked from space, Wing Commander Rakesh Sharma famously quoted poet Allama Iqbal: <i>'Saare jahan se achha, Hindustan hamara'</i> (Better than the entire world is our India).",
       "hi": "वर्ष 1984 में अंतरिक्ष से जब तत्कालीन प्रधानमंत्री इंदिरा गांधी ने विंग कमांडर राकेश शर्मा से पूछा था कि ऊपर से भारत कैसा दिखता है, तो उन्होंने अल्लामा इक़बाल की पंक्ति दोहराते हुए कहा था: <i>'सारे जहाँ से अच्छा, हिन्दोस्ताँ हमारा'</i>।"
-    }
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p24_1_6",
-    "subject": "Current Affairs",
-    "topic": "Emerging Technology (AI & Deepfake)",
-    "source": {
-      "exam": "69th BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
     },
-    "exams": [
-      "69th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "What is the full form of GPT in the recently seen 'Chat-GPT'?",
-      "hi": "हाल ही में समाचारों में देखी गई 'चैट-जी.पी.टी.' में, जी.पी.टी. का पूर्ण रूप क्या है?"
-    },
-    "options": {
-      "en": [
-        "Generative Pre-trained Transformer",
-        "Glutamic Pyruvic Transaminase",
-        "GUID Partition Table",
-        "Grubbed Pegboard Test"
-      ],
-      "hi": [
-        "जेनरेटिव प्री-ट्रेंड ट्रांसफॉर्मर",
-        "ग्लूटामिक पाइरुविक ट्रांसएमिनेज़",
-        "जी.यू. आई.डी. पार्टिशन टेबल",
-        "ग्रूब्ड पेगबोर्ड टेस्ट"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Generative Pre-trained Transformer (GPT):</b> A family of neural network architectures designed for natural language processing that leverages deep learning to generate coherent human-like conversational responses.<br>• <b>Component Breakdown:</b> <i>Generative</i> denotes its capability to synthesize novel text; <i>Pre-trained</i> signifies training on vast corpora of unstructured data before task fine-tuning; and <i>Transformer</i> refers to the attention-based deep learning architecture introduced by Vaswani et al. in 2017.<br>• <b>Commercial Origin:</b> ChatGPT was developed by the American artificial intelligence research laboratory OpenAI and publicly launched in November 2022, initially utilizing the GPT-3.5 architecture.",
-      "hi": "• <b>जेनरेटिव प्री-ट्रेंड ट्रांसफॉर्मर (GPT):</b> न्यूरल नेटवर्क और डीप लर्निंग पर आधारित एक भाषा मॉडल (LLM), जो मानव भाषा को समझकर प्रासंगिक और सुसंगत टेक्स्ट उत्पन्न करने में सक्षम है।<br>• <b>नाम का विभाजन व अर्थ:</b> <i>Generative</i> का अर्थ है नया टेक्स्ट उत्पन्न करने की क्षमता; <i>Pre-trained</i> का अर्थ है इसे उपयोग से पहले विशाल डेटासेट पर प्रशिक्षित किया गया है; और <i>Transformer</i> उस विशेष डीप-लर्निंग आर्किटेक्चर को दर्शाता है जिसे 2017 में वासवानी आदि ने प्रस्तुत किया था।<br>• <b>प्रक्षेपण:</b> ChatGPT को अमेरिकी AI शोध संस्थान OpenAI द्वारा नवंबर 2022 में GPT-3.5 मॉडल के साथ सार्वजनिक रूप से लॉन्च किया गया था।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Glutamic Pyruvic Transaminase):</b> Incorrect; this refers to Alanine Aminotransferase (ALT/GPT), a liver enzyme measured in clinical biochemistry blood tests, bearing no link to AI language models.<br>• <b>Option C (GUID Partition Table):</b> Incorrect; GPT in computer storage hardware stands for GUID Partition Table (a modern standard for partitioning physical hard disks replacing MBR), not conversational chatbot algorithms.<br>• <b>Option D (Grubbed Pegboard Test):</b> Incorrect; the Grooved Pegboard Test is a clinical neuropsychological assessment evaluating visual-motor coordination and manual dexterity.",
-      "hi": "• <b>विकल्प B (ग्लूटामिक पाइरुविक ट्रांसएमिनेज़):</b> गलत; यह ALT/GPT नामक एक लिवर एंजाइम है जिसका उपयोग चिकित्सा विज्ञान में रक्त जाँच (लिवर फंक्शन टेस्ट) में किया जाता है, इसका AI से कोई संबंध नहीं है।<br>• <b>विकल्प C (जी.यू.आई.डी. पार्टिशन टेबल):</b> गलत; कंप्यूटर हार्डवेयर और स्टोरेज में GPT का अर्थ 'GUID Partition Table' होता है (जो हार्ड डिस्क पार्टीशन की MBR तकनीक का आधुनिक विकल्प है), न कि AI चैटबॉट।<br>• <b>विकल्प D (ग्रूब्ड पेगबोर्ड टेस्ट):</b> गलत; ग्रूव्ड पेगबोर्ड टेस्ट तंत्रिका विज्ञान (Neuropsychology) में उंगलियों के समन्वय और मोटर कौशल की जाँच के लिए एक परीक्षण है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Self-Attention Mechanism:</b> Unlike older Recurrent Neural Networks (RNNs) that processed text sequentially word-by-word, Transformers analyze entire paragraphs concurrently and assign differential weights ('attention') to contextual relationships across distant tokens.<br>• <b>Training Methodology:</b> GPT models undergo unsupervised pre-training on broad Internet text datasets, followed by Reinforcement Learning from Human Feedback (RLHF) to align model outputs with human intent, safety guidelines, and factual helpfulness.<br><b>Confusion Killer:</b><br>• <b>GPT (OpenAI)</b> (Autoregressive language model optimized for conversational generation) vs <b>BERT (Google)</b> (Bidirectional Encoder Representations from Transformers, optimized for search ranking and text classification) vs <b>Claude (Anthropic)</b> vs <b>Gemini (Google)</b>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: GUID Partition Table vs Generative Pre-trained Transformer</b> [BPSC / SSC CGL / RRB]<br><b>Myth:</b> Computer engineering students frequently confuse storage partition acronyms (GUID Partition Table) with AI language model acronyms.<br><b>Reality:</b> In the context of ChatGPT and artificial intelligence, GPT universally stands for <b>Generative Pre-trained Transformer</b>.<br><b>Trap 2: Generative vs General AI Trap</b> [State PCS]<br><b>Myth:</b> Candidates often misread 'Generative' as 'General' (assuming it refers to Artificial General Intelligence - AGI).<br><b>Reality:</b> ChatGPT represents <i>Narrow AI</i> built on a <b>Generative</b> architecture, not Artificial General Intelligence.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सेल्फ-अटेंशन मैकेनिज्म:</b> पुराने RNN मॉडल के विपरीत जो एक-एक शब्द क्रमिक रूप से पढ़ते थे, 'ट्रांसफॉर्मर' पूरे वाक्य या पैराग्राफ का एक साथ विश्लेषण करता है और संदर्भ के अनुसार शब्दों के आपसी संबंधों पर ध्यान (Attention) केंद्रित करता है।<br>• <b>RLHF तकनीक:</b> GPT मॉडलों को पहले इंटरनेट के विशाल डेटा पर प्री-ट्रेन किया जाता है, फिर मानव फीडबैक से सुदृढ़ीकरण (RLHF - Reinforcement Learning from Human Feedback) द्वारा सुरक्षित और सटीक बनाया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>GPT (OpenAI)</b> (टेक्स्ट निर्माण और संवाद के लिए अनुकूलित ऑटोरेग्रेसिव मॉडल) बनाम <b>BERT (Google)</b> (द्विदिशीय/द्विआयामी ट्रांसफॉर्मर, जो सर्च और वर्गीकरण के लिए प्रयुक्त होता है) बनाम <b>Gemini (Google)</b> / <b>Claude (Anthropic)</b>।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कंप्यूटर स्टोरेज GPT बनाम AI GPT</b> [BPSC / SSC CGL / RRB]<br><b>भ्रम:</b> कंप्यूटर विज्ञान के छात्र हार्ड डिस्क के 'GUID Partition Table' को चैटबॉट का संक्षिप्त रूप मान बैठते हैं।<br><b>सत्य:</b> ChatGPT और कृत्रिम बुद्धिमत्ता (AI) के संदर्भ में GPT का एकमात्र सही पूर्ण रूप <b>Generative Pre-trained Transformer</b> है।<br><b>ट्रैप 2: Generative बनाम General का भ्रम</b> [State PCS]<br><b>भ्रम:</b> छात्र 'Generative' को AGI (Artificial General Intelligence) से जोड़कर 'General' विकल्प चुन लेते हैं।<br><b>सत्य:</b> यह नैरो AI है और यहाँ 'G' का अर्थ <b>Generative</b> (सृजनात्मक सामग्री तैयार करने वाला) है।"
-    },
-    "didYouKnow": {
-      "en": "The foundational 'Transformer' architecture underlying ChatGPT was originally unveiled by Google researchers in a landmark 2017 scientific research paper famously titled <i>'Attention Is All You Need'</i>.",
-      "hi": "ChatGPT की आधारशिला रखने वाले 'ट्रांसफॉर्मर' आर्किटेक्चर की खोज सबसे पहले 2017 में गूगल के शोधकर्ताओं ने की थी, जिसका प्रसिद्ध शोध पत्र <i>'Attention Is All You Need'</i> शीर्षक से प्रकाशित हुआ था।"
-    }
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p24_3_1",
-    "subject": "Current Affairs",
-    "topic": "ISRO & Space Missions",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "29 January 2025",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Hard",
-    "year": "2025",
-    "shift": "",
-    "q": {
-      "en": "What is true about ISRO's GSLV-F15 mission?",
-      "hi": "इसरो के GSLV-F15 मिशन के बारे में क्या सत्य है?"
-    },
-    "options": {
-      "en": [
-        "It carried the NVS-02 satellite",
-        "It was ISRO's 101st launch from Sriharikota",
-        "It was ISRO's 100th launch from Sriharikota",
-        "More than one of the above"
-      ],
-      "hi": [
-        "इससे NVS-02 उपग्रह को ले जाया गया",
-        "यह श्रीहरिकोटा से इसरो का 101वां प्रक्षेपण था",
-        "यह श्रीहरिकोटा से इसरो का 100वां प्रक्षेपण था",
-        "उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Geosynchronous Satellite Launch Vehicle (GSLV):</b> ISRO's three-stage heavy launch vehicle equipped with an indigenous Cryogenic Upper Stage (CUS) designed to place satellites into Geosynchronous Transfer Orbit (GTO).<br>• <b>Payload (NVS-02):</b> On January 29, 2025, GSLV-F15 successfully launched the <b>NVS-02</b> satellite, the second spacecraft in India's second-generation NavIC (Navigation with Indian Constellation) series equipped with an indigenous atomic clock.<br>• <b>Historic Milestone:</b> GSLV-F15 marked the monumental <b>100th launch</b> from India's spaceport, Satish Dhawan Space Centre (SDSC SHAR), Sriharikota, making both statements (carrying NVS-02 and being the 100th Sriharikota launch) factually correct.",
-      "hi": "• <b>जियोसिंक्रोनस सैटेलाइट लॉन्च व्हीकल (GSLV):</b> इसरो का तीन चरणों वाला प्रक्षेपण यान, जो उपग्रहों को जियोसिंक्रोनस ट्रांसफर ऑर्बिट (GTO) में स्थापित करने के लिए स्वदेशी क्रायोजेनिक अपर स्टेज (CUS) का उपयोग करता है।<br>• <b>पेलोड (NVS-02):</b> 29 जनवरी 2025 को GSLV-F15 ने भारत की दूसरी पीढ़ी की नाविक (NavIC) शृंखला के <b>NVS-02</b> नेविगेशन उपग्रह को सफलतापूर्वक उसकी कक्षा में स्थापित किया।<br>• <b>ऐतिहासिक उपलब्धि:</b> GSLV-F15 सतीश धवन अंतरिक्ष केंद्र (SDSC SHAR), श्रीहरिकोटा से भारत का <b>100वां प्रक्षेपण</b> था। इस प्रकार कथन 1 और कथन 3 दोनों सत्य होने के कारण 'उपर्युक्त में से एक से अधिक' सही उत्तर है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (It carried the NVS-02 satellite):</b> Factually correct in isolation, but selecting only Option A is incomplete because Option C is simultaneously true.<br>• <b>Option B (It was ISRO's 101st launch from Sriharikota):</b> Factually incorrect; GSLV-F15 was precisely the centennial 100th mission from Sriharikota, not the 101st launch.<br>• <b>Option C (It was ISRO's 100th launch from Sriharikota):</b> Factually correct in isolation, but selecting only Option C ignores Option A, triggering the multi-correct option.",
-      "hi": "• <b>विकल्प A (इससे NVS-02 उपग्रह को ले जाया गया):</b> यह तथ्य पूरी तरह सही है, किंतु केवल इसे चुनना अधूरा है क्योंकि विकल्प C भी सत्य है।<br>• <b>विकल्प B (यह श्रीहरिकोटा से इसरो का 101वां प्रक्षेपण था):</b> गलत; GSLV-F15 श्रीहरिकोटा से ऐतिहासिक 100वां प्रक्षेपण था, 101वां नहीं।<br>• <b>विकल्प C (यह श्रीहरिकोटा से इसरो का 100वां प्रक्षेपण था):</b> यह तथ्य सही है, किंतु केवल इसे चुनना अधूरा है क्योंकि विकल्प A भी सत्य है, जिससे विकल्प D लागू होता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>GSLV-F15 Architecture:</b> This mission represented the 17th flight of the GSLV configuration and the 11th flight utilizing the indigenous Cryogenic Upper Stage (CUS), cementing the operational reliability of India's cryogenic rocket technology.<br>• <b>NavIC Second Generation (NVS Series):</b> NVS satellites introduce the civil L1 band alongside traditional L5 and S bands and feature an indigenously developed Rubidium Atomic Frequency Standard (atomic clock), replacing foreign-supplied atomic clocks.<br><b>Confusion Killer:</b><br>• <b>GSLV (Mk II)</b> (Three-stage vehicle using solid, liquid, and cryogenic stages capable of placing ~2,250 kg into GTO) vs <b>LVM3 (GSLV Mk III)</b> (Heavy-lift vehicle with twin S200 solid boosters, core L110 liquid stage, and C25 cryogenic stage capable of placing ~4,000 kg into GTO).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sriharikota Launches vs Total ISRO Vehicle Launches</b> [BPSC / UPSC CDS]<br><b>Myth:</b> Aspirants confuse Sriharikota spaceport launches with overall ISRO launches.<br><b>Reality:</b> Sriharikota's launch tally includes missions from both First and Second Launch Pads starting with SLV-3 in 1979; earlier sounding rocket launches took place from TERLS (Thumba, Kerala), which are not counted in the 100 Sriharikota launches.<br><b>Trap 2: Single-Truth Option Trap in Multi-Option Format</b> [BPSC 5-Option Pattern]<br><b>Myth:</b> Candidates stop reading after noticing statement A ('It carried NVS-02') and bubble it immediately.<br><b>Reality:</b> In BPSC exams, whenever two statements are factually sound, 'More than one of the above' must strictly be marked.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>GSLV-F15 की रूपरेखा:</b> यह GSLV की 17वीं उड़ान और स्वदेशी क्रायोजेनिक अपर स्टेज (CUS) के साथ 11वीं सफल उड़ान थी, जिसने भारत के क्रायोजेनिक इंजन की विश्वसनीयता को सिद्ध किया।<br>• <b>दूसरी पीढ़ी का NavIC (NVS शृंखला):</b> NVS उपग्रह नागरिक उपयोग के लिए L1 बैंड (L5 और S बैंड के अलावा) प्रदान करते हैं और इनमें स्वदेशी रूबिडियम परमाणु घड़ी (Atomic Clock) लगाई गई है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>GSLV Mk II</b> (तीन चरणों वाला रॉकेट — ठोस, विकास लिक्विड, और स्वदेशी क्रायोजेनिक; क्षमता ~2,250 किग्रा GTO) बनाम <b>LVM3 / GSLV Mk III</b> (इसरो का सबसे शक्तिशाली हेवी-लिफ्टर; दो S200 बूस्टर, L110 कोर और C25 क्रायोजेनिक स्टेज; क्षमता ~4,000 किग्रा GTO)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: श्रीहरिकोटा प्रक्षेपण बनाम इसरो के कुल प्रक्षेपण</b> [BPSC / UPSC CDS]<br><b>भ्रम:</b> छात्र श्रीहरिकोटा से हुए 100 प्रक्षेपणों को भारत का कुल प्रक्षेपण मान लेते हैं।<br><b>सत्य:</b> 100 प्रक्षेपणों की यह ऐतिहासिक संख्या विशेष रूप से SDSC SHAR (श्रीहरिकोटा) से प्रक्षेपित उपग्रह यानों की है (शुरुआत 1979 में SLV-3 से हुई); भारत के शुरुआती साउंडिंग रॉकेट थुम्बा (TERLS, केरल) से छोड़े गए थे।<br><b>ट्रैप 2: बहु-विकल्प प्रारूप में जल्दबाजी</b> [BPSC]<br><b>भ्रम:</b> छात्र पहले विकल्प (NVS-02) को सही देखकर तुरंत टिक कर देते हैं और अन्य विकल्पों की अनदेखी करते हैं।<br><b>सत्य:</b> जब कथन A और C दोनों सही हैं, तो BPSC में अनिवार्य रूप से 'उपर्युक्त में से एक से अधिक' का चयन किया जाना चाहिए।"
-    },
-    "didYouKnow": {
-      "en": "Sriharikota was selected as India's satellite launch centre in 1969 by Dr. Vikram Sarabhai due to its proximity to the equator (providing an Earth-rotation velocity boost to eastward-launched rockets) and its vast uninhabited coastline opening directly toward the Bay of Bengal for safe booster drop zones.",
-      "hi": "डॉ. विक्रम साराभाई ने 1969 में श्रीहरिकोटा को प्रक्षेपण स्थल के रूप में इसलिए चुना था क्योंकि यह भूमध्य रेखा के करीब है (जिससे पूर्व की ओर प्रक्षेपण में पृथ्वी के घूर्णन का प्राकृतिक वेग लाभ मिलता है) और बंगाल की खाड़ी की ओर खुला विशाल समुद्र रॉकेट के चरणों के सुरक्षित गिरने के लिए उपयुक्त है।"
-    }
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p24_4_2",
-    "subject": "Current Affairs",
-    "topic": "ISRO & Space Missions",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "22 July 2019",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2020",
-    "shift": "",
-    "q": {
-      "en": "What is the name of the lander part of the Chandrayaan-2 spacecraft recently launched by India?",
-      "hi": "भारत द्वारा हाल ही में प्रक्षेपित किए गए अंतरिक्षयान चंद्रयान-2 के एक भाग लैंडर का नाम है-"
-    },
-    "options": {
-      "en": [
-        "Vikram",
-        "Pragyan",
-        "Rover",
-        "Satish",
-        "None of the above/More than one of the above"
-      ],
-      "hi": [
-        "विक्रम",
-        "प्रज्ञान",
-        "रोवर",
-        "सतीश",
-        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Lunar Lander Module:</b> A spacecraft designed specifically to decelerate from orbit and achieve a controlled soft landing on the surface of the Moon.<br>• <b>Chandrayaan-2 Architecture:</b> Launched on July 22, 2019, by GSLV Mk III-M1, Chandrayaan-2 was India's second lunar exploration mission, featuring a composite three-part module: an Orbiter, the <b>Vikram</b> lander, and the <b>Pragyan</b> rover.<br>• <b>Homage to Dr. Vikram Sarabhai:</b> The lander was officially named 'Vikram' to commemorate the birth centenary of Dr. Vikram Ambalal Sarabhai, widely revered as the father of the Indian space programme.",
-      "hi": "• <b>लूनर लैंडर मॉड्यूल:</b> एक अंतरिक्ष यान जो चंद्रमा की कक्षा से गति कम करके चंद्र सतह पर नियंत्रित सॉफ्ट-लैंडिंग करने के लिए डिज़ाइन किया जाता है।<br>• <b>चंद्रयान-2 की संरचना:</b> 22 जुलाई 2019 को GSLV Mk III-M1 द्वारा प्रक्षेपित चंद्रयान-2 भारत का दूसरा चंद्र अन्वेषण मिशन था, जिसमें तीन प्रमुख भाग थे: ऑर्बिटर, <b>विक्रम</b> लैंडर और <b>प्रज्ञान</b> रोवर।<br>• <b>डॉ. विक्रम साराभाई को श्रद्धांजलि:</b> लैंडर का नाम भारतीय अंतरिक्ष कार्यक्रम के जनक डॉ. विक्रम अंबालाल साराभाई की जन्मशताब्दी के उपलक्ष्य में 'विक्रम' रखा गया था।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Pragyan):</b> Incorrect; Pragyan (meaning 'Wisdom' in Sanskrit) was the 6-wheeled robotic <b>rover</b> housed inside Vikram, not the lander itself.<br>• <b>Option C (Rover):</b> Incorrect; 'Rover' designates the general category of surface robotic exploration vehicles rather than the specific proper name of the lander module.<br>• <b>Option D (Satish):</b> Incorrect; named in memory of former ISRO Chairman Prof. Satish Dhawan, this name identifies the spaceport Sriharikota (Satish Dhawan Space Centre - SDSC SHAR), not the lunar lander.<br>• <b>Option E (None of the above/More than one of the above):</b> Incorrect;<br>• Option A is the single unambiguously correct factual answer.",
-      "hi": "• <b>विकल्प B (प्रज्ञान):</b> गलत; प्रज्ञान (संस्कृत में अर्थ 'बुद्धिमत्ता') विक्रम लैंडर के अंदर स्थित 6 पहियों वाला रोबोटिक <b>रोवर</b> था, न कि लैंडर।<br>• <b>विकल्प C (रोवर):</b> गलत; 'रोवर' सतह पर चलने वाले रोबोटिक अन्वेषण वाहन का सामान्य वर्ग है, यह लैंडर का आधिकारिक नाम नहीं है।<br>• <b>विकल्प D (सतीश):</b> गलत; पूर्व इसरो अध्यक्ष प्रो. सतीश धवन के नाम पर भारत का प्रक्षेपण केंद्र 'सतीश धवन अंतरिक्ष केंद्र' (SDSC SHAR, श्रीहरिकोटा) है, चंद्र लैंडर नहीं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक):</b> गलत; क्योंकि विकल्प A पूर्णतः सही और सटीक उत्तर है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chandrayaan-2 Payloads:</b> The Vikram lander carried three core scientific instruments (ChASTE, RAMBHA-LP, and ILSA) plus a passive Laser Retroreflector Array supplied by NASA, designed for an operational life of 1 lunar day (~14 Earth days).<br>• <b>Chandrayaan-3 Evolution (2023):</b> Learning from Vikram's 2019 hard landing due to braking thruster anomalies, Chandrayaan-3 deployed an upgraded Vikram lander with reinforced legs, hazard detection cameras, and expanded landing footprint margins, successfully soft-landing near the lunar South Pole on August 23, 2023 (now celebrated as National Space Day).<br><b>Confusion Killer:</b><br>• <b>Vikram</b> (Lander module — stays stationary at the touchdown point) vs <b>Pragyan</b> (Rover module — 26 kg, 6-wheeled mobile explorer deployed by the lander) vs <b>Chandrayaan Orbiter/Propulsion Module</b> (stays in orbit providing relay communications).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Rover vs Lander Identity Confusions</b> [BPSC / SSC CGL / CDS]<br><b>Myth:</b> Aspirants often mark 'Pragyan' as the lander and 'Vikram' as the rover under exam pressure.<br><b>Reality:</b> <b>Vikram</b> is always the Lander (named after Vikram Sarabhai); <b>Pragyan</b> is the mobile Rover deployed out of the lander.<br><b>Trap 2: Chandrayaan-2 vs Chandrayaan-3 Modular Composition</b> [BPSC]<br><b>Myth:</b> Both missions had identical 3-part modules (Orbiter + Lander + Rover).<br><b>Reality:</b> Chandrayaan-2 had a dedicated science Orbiter (still operational in 2026), whereas Chandrayaan-3 replaced the heavy science Orbiter with a lightweight <b>Propulsion Module</b> carrying only the SHAPE payload.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चंद्रयान-2 के पेलोड:</b> विक्रम लैंडर में तीन प्रमुख वैज्ञानिक उपकरण (ChASTE, RAMBHA-LP, और ILSA) तथा नासा का लेज़र रेट्रोरिफ्लेक्टर लगा था, जिसकी मिशन अवधि 1 चंद्र दिवस (~14 पृथ्वी दिवस) थी।<br>• <b>चंद्रयान-3 का अपग्रेड (2023):</b> 2019 में विक्रम की हार्ड-लैंडिंग से सीख लेते हुए, चंद्रयान-3 में मजबूत पैरों और उन्नत कैमरों से लैस विक्रम लैंडर भेजा गया, जिसने 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के पास सफल सॉफ्ट-लैंडिंग की (इस दिन को 'राष्ट्रीय अंतरिक्ष दिवस' घोषित किया गया)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>विक्रम</b> (लैंडर — सतह पर स्थिर रहने वाला मुख्य प्लेटफॉर्म) बनाम <b>प्रज्ञान</b> (रोवर — 26 किग्रा वजनी, 6 पहियों वाला चल रोबोट) बनाम <b>प्रणोदन मॉड्यूल/ऑर्बिटर</b> (कक्षा में चक्कर लगाने वाला संचार रिले)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: लैंडर और रोवर के नाम में भ्रम</b> [BPSC / SSC CGL / CDS]<br><b>भ्रम:</b> परीक्षा के तनाव में छात्र प्रज्ञान को लैंडर और विक्रम को रोवर समझकर गलत विकल्प चुन लेते हैं।<br><b>सत्य:</b> <b>विक्रम</b> हमेशा लैंडर था (डॉ. विक्रम साराभाई के नाम पर), और <b>प्रज्ञान</b> रोवर था जो लैंडर के रैंप से बाहर निकला था।<br><b>ट्रैप 2: चंद्रयान-2 बनाम चंद्रयान-3 की संरचना</b> [BPSC]<br><b>भ्रम:</b> दोनों अभियानों में बिल्कुल समान तीन घटक (ऑर्बिटर + लैंडर + रोवर) शामिल थे।<br><b>सत्य:</b> चंद्रयान-2 में विस्तृत वैज्ञानिक उपकरणों वाला पूर्ण 'ऑर्बिटर' था, जबकि चंद्रयान-3 में ऑर्बिटर की जगह एक हल्का <b>प्रणोदन मॉड्यूल (Propulsion Module)</b> भेजा गया जिसमें केवल SHAPE पेलोड था।"
-    },
-    "didYouKnow": {
-      "en": "The landing site of Chandrayaan-2's hard landing was officially named 'Tiranga Point', while the historic successful touchdown site of Chandrayaan-3's Vikram lander near the lunar south pole was designated as 'Shiv Shakti Point' by the Government of India.",
-      "hi": "चंद्रयान-2 के लैंडर के दुर्घटनाग्रस्त स्थल को आधिकारिक तौर पर 'तिरंगा पॉइंट' नाम दिया गया था, जबकि चंद्रयान-3 के विक्रम लैंडर के सफल ऐतिहासिक लैंडिंग स्थल को भारत सरकार द्वारा 'शिव शक्ति पॉइंट' नाम दिया गया।"
-    }
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p25_8_1",
-    "subject": "Current Affairs",
-    "topic": "Science & Tech",
-    "source": {
-      "exam": "71st BPSC",
-      "stage": "Pre",
-      "date": "2025",
-      "shift": ""
-    },
-    "exams": [
-      "71st BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2025",
-    "shift": "",
-    "q": {
-      "en": "Which of the following was not a result of the Science, Technology and Innovation Policy 2020?",
-      "hi": "निम्नलिखित में से क्या विज्ञान, प्रौद्योगिकी और नवाचार नीति 2020 का परिणाम नहीं था?"
-    },
-    "options": {
-      "en": [
-        "One Nation One Subscription",
-        "Research and Innovation Excellence Framework (RIEF)",
-        "Atal Innovation Mission",
-        "More than one of the above"
-      ],
-      "hi": [
-        "एक राष्ट्र एक सदस्यता",
-        "अनुसंधान और नवाचार उत्कृष्टता फ्रेमवर्क (आरआईईएफ)",
-        "अटल इनोवेशन मिशन",
-        "उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Science, Technology and Innovation Policy (STIP) 2020:</b> India's 5th national STI policy drafted by the Department of Science and Technology (DST) and the Office of the Principal Scientific Adviser to democratize scientific access and boost domestic R&D.<br>• <b>Pre-existing Timeline of Atal Innovation Mission:</b> The <b>Atal Innovation Mission (AIM)</b> was launched in <b>2016</b> by <b>NITI Aayog</b> to promote a nationwide culture of innovation through Atal Tinkering Labs (ATLs) and Atal Incubation Centres (AICs).<br>• <b>Chronological Mismatch:</b> Because AIM was established four years before the formulation of STIP 2020, it was not an outcome of STIP 2020; in contrast, initiatives like 'One Nation One Subscription' (ONOS) and the 'Research and Innovation Excellence Framework' (RIEF) were direct outcomes of STIP 2020.",
-      "hi": "• <b>विज्ञान, प्रौद्योगिकी और नवाचार नीति (STIP) 2020:</b> विज्ञान और प्रौद्योगिकी विभाग (DST) तथा प्रधान वैज्ञानिक सलाहकार कार्यालय द्वारा तैयार की गई भारत की 5वीं राष्ट्रीय विज्ञान नीति, जिसका उद्देश्य अनुसंधान को बढ़ावा देना और ज्ञान तक खुली पहुंच बनाना है।<br>• <b>अटल इनोवेशन मिशन की पूर्ववर्ती तिथि:</b> <b>अटल इनोवेशन मिशन (AIM)</b> की शुरुआत <b>नीति आयोग</b> द्वारा वर्ष <b>2016</b> में स्कूलों में अटल टिंकरिंग लैब्स और विश्वविद्यालयों में इनक्यूबेशन सेंटर बनाने के लिए की गई थी।<br>• <b>कालानुक्रमिक स्पष्टता:</b> चूंकि AIM की स्थापना STIP 2020 से चार वर्ष पूर्व 2016 में ही हो चुकी थी, इसलिए यह 2020 की नीति का परिणाम नहीं हो सकता; जबकि 'वन नेशन वन सब्सक्रिप्शन' (ONOS) और 'RIEF' दोनों STIP 2020 के प्रत्यक्ष प्रस्ताव हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (One Nation One Subscription):</b> A core recommendation of STIP 2020 designed to provide unified, centrally funded institutional access to premium global research journals across Indian universities (officially approved by the Union Cabinet in November 2024 with a ₹6,000 crore outlay for 2025–2027).<br>• <b>Option B (Research and Innovation Excellence Framework - RIEF):</b> A standardized institutional framework formulated directly under STIP 2020 to evaluate, benchmark, and enhance the quality and commercial output of research in Indian laboratories.<br>• <b>Option D (More than one of the above):</b> Incorrect because only Option C (Atal Innovation Mission) predates STIP 2020 and is not its outcome.",
-      "hi": "• <b>विकल्प A (एक राष्ट्र एक सदस्यता / ONOS):</b> यह STIP 2020 का प्रमुख परिणाम है, जिसके तहत भारतीय विश्वविद्यालयों और शोधकर्ताओं को अंतरराष्ट्रीय शोध पत्रिकाओं की केंद्रीय सदस्यता प्रदान की गई (नवंबर 2024 में केंद्रीय मंत्रिमंडल द्वारा 2025-2027 के लिए ₹6,000 करोड़ के साथ स्वीकृत)।<br>• <b>विकल्प B (अनुसंधान और नवाचार उत्कृष्टता फ्रेमवर्क / RIEF):</b> यह STIP 2020 के तहत प्रस्तावित एक मानक ढांचा है जो भारतीय उच्च शिक्षण संस्थानों में शोध और नवाचार की गुणवत्ता को मापता है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है, क्योंकि केवल विकल्प C (अटल इनोवेशन मिशन) 2016 की पूर्ववर्ती योजना है जो STIP 2020 का परिणाम नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Evolution of India's Science Policies:</b> Scientific Policy Resolution 1958 (SPR 1958) → Technology Policy Statement 1983 (TPS 1983) → Science and Technology Policy 2003 (STP 2003) → Science, Technology and Innovation Policy 2013 (STIP 2013) → Draft STIP 2020 (5th policy).<br>• <b>One Nation One Subscription (ONOS):</b> Implemented via the INFLIBNET Centre under the Ministry of Education, covering over 6,300 government higher educational institutions and central R&D labs.<br>• <b>Anusandhan National Research Foundation (ANRF) Act, 2023:</b> Established to seed, grow, and facilitate scientific research across India with a 5-year budget of ₹50,000 crore, subsuming the Science and Engineering Research Board (SERB).<br><b>Confusion Killer:</b><br>• <b>Atal Innovation Mission</b> (NITI Aayog, 2016 — Tinkering labs and startup incubators) vs <b>STIP 2020 Policies</b> (DST/PSA — ONOS journal access and RIEF framework) vs <b>ANRF</b> (Statutory R&D apex funding body established by Act of Parliament in 2023).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The Chronology of India's National Science Policies</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants assume India only had two science policies: Nehru's 1958 resolution and the recent STIP 2020.<br><b>Reality:</b> India has formulated five distinct science policies across decades: <b>1958</b> (basic research), <b>1983</b> (technological self-reliance), <b>2003</b> (R&D investment), <b>2013</b> (innovation ecosystem), and <b>2020</b> (decentralized, open science).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारत की राष्ट्रीय विज्ञान नीतियों का विकास:</b> वैज्ञानिक नीति संकल्प 1958 (SPR) → प्रौद्योगिकी नीति वक्तव्य 1983 (TPS) → विज्ञान और प्रौद्योगिकी नीति 2003 (STP) → विज्ञान, प्रौद्योगिकी और नवाचार नीति 2013 (STIP) → STIP 2020 (5वीं राष्ट्रीय नीति)।<br>• <b>वन नेशन वन सब्सक्रिप्शन (ONOS):</b> शिक्षा मंत्रालय के इन्फ्लिबनेट (INFLIBNET) केंद्र के माध्यम से संचालित, जिसके तहत देश के 6,300 से अधिक सरकारी संस्थानों को वैश्विक जर्नल्स की पहुंच दी गई है।<br>• <b>अनुसंधान नेशनल रिसर्च फाउंडेशन (ANRF) अधिनियम, 2023:</b> ₹50,000 करोड़ के बजट के साथ भारत में उच्च स्तरीय वैज्ञानिक अनुसंधान को गति देने के लिए स्थापित शीर्ष वैधानिक निकाय, जिसने SERB का स्थान लिया है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अटल इनोवेशन मिशन</b> (नीति आयोग, 2016 — टिंकरिंग लैब्स और इनक्यूबेशन) बनाम <b>STIP 2020 नीतियां</b> (DST — वन नेशन वन सब्सक्रिप्शन और RIEF) बनाम <b>ANRF अधिनियम</b> (संसद द्वारा 2023 में पारित शीर्ष अनुसंधान निकाय)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राष्ट्रीय विज्ञान नीतियों का कालानुक्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि भारत में केवल 1958 और 2020 की दो विज्ञान नीतियां ही बनी हैं।<br><b>सत्य:</b> भारत में कुल 5 विज्ञान नीतियां लाई गई हैं: <b>1958</b> (बुनियादी शोध), <b>1983</b> (तकनीकी आत्मनिर्भरता), <b>2003</b> (अनुसंधान निवेश), <b>2013</b> (नवाचार-संचालित विकास), और <b>2020</b> (ओपन साइंस और विकेंद्रीकृत नवाचार)।"
-    },
-    "didYouKnow": {
-      "en": "India's first landmark science document, the Scientific Policy Resolution (SPR 1958), was drafted under the guidance of Prime Minister Jawaharlal Nehru and nuclear pioneer Dr. Homi J. Bhabha, making India one of the first developing post-colonial democracies to place parliamentary faith in pure science for nation-building.",
-      "hi": "भारत का पहला 'वैज्ञानिक नीति संकल्प' (SPR 1958) प्रधानमंत्री जवाहरलाल नेहरू और डॉ. होमी जहांगीर भाभा के मार्गदर्शन में तैयार किया गया था, जिससे भारत संसद में विज्ञान को राष्ट्र-निर्माण का मुख्य आधार घोषित करने वाले विश्व के शुरुआती विकासशील देशों में शामिल हुआ।"
-    }
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p28_4_18",
-    "subject": "Current Affairs",
-    "topic": "Defence & International",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1992",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1992",
-    "shift": "",
-    "q": {
-      "en": "The tank manufactured in India is named as-",
-      "hi": "भारत में निर्मित टैंक का नाम है-"
-    },
-    "options": {
-      "en": [
-        "Indra",
-        "Arjun",
-        "Mahabali",
-        "Kailash"
-      ],
-      "hi": [
-        "इंद्र",
-        "अर्जुन",
-        "महाबलि",
-        "कैलाश"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Main Battle Tank (MBT):</b> A primary tracked, heavily armored combat vehicle engineered to deliver direct fire, ballistic protection, and cross-country maneuverability in armored warfare.<br>• <b>The Arjun MBT:</b> First approved for development in 1974, the <b>Arjun</b> is India's first indigenously designed Main Battle Tank, developed by the Combat Vehicles Research and Development Establishment (CVRDE) under the Defence Research and Development Organisation (DRDO) and produced at the Heavy Vehicles Factory (HVF) in Avadi, Chennai.<br>• <b>Technical Features & Modernization:</b> Arjun Mk-1 formally entered service with the Indian Army in 2004, featuring a 120 mm rifled gun, integrated computerized fire control, and indigenous 'Kanchan' composite armor, followed by the upgraded Arjun Mk-1A with over 70 indigenous enhancements.",
-      "hi": "• <b>मेन बैटल टैंक (MBT):</b> थल सेना का मुख्य बख्तरबंद ट्रैक-युक्त लड़ाकू वाहन, जो युद्ध के मैदान में सीधी मारक क्षमता, भारी सुरक्षा और दुर्गम इलाकों में गतिशीलता प्रदान करता है।<br>• <b>'अर्जुन' टैंक का विकास:</b> वर्ष 1974 में स्वीकृत <b>'अर्जुन'</b> भारत का पहला स्वदेशी रूप से विकसित मेन बैटल टैंक है। इसे रक्षा अनुसंधान एवं विकास संगठन (DRDO) की प्रयोगशाला CVRDE द्वारा डिजाइन किया गया और हैवी व्हीकल्स फैक्ट्री (HVF), आवड़ी (चेन्नई) में निर्मित किया गया।<br>• <b>तकनीकी विशेषताएं:</b> 2004 में सेना में शामिल किए गए अर्जुन टैंक में 120 मिमी की राइफल्ड तोप, कम्प्यूटरीकृत फायर कंट्रोल सिस्टम और स्वदेशी 'कंचन' कम्पोजिट आर्मर शामिल है, जिसे बाद में 70 से अधिक सुधारों के साथ 'अर्जुन Mk-1A' में उन्नत किया गया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Indra):</b> INDRA (Indian Doppler Radar) is a series of mobile 2D and 3D surveillance radars developed by DRDO and Bharat Electronics Limited (BEL) for detecting low-flying aircraft, not an armored battle tank.<br>• <b>Option C (Mahabali):</b> Not a tank; 'Mahabali' is the name of a 25-tonne Bollard Pull Tug vessel built for and inducted by the Indian Navy in 2024 to assist berthing of warships.<br>• <b>Option D (Kailash):</b> Not an Indian armored tank model; India's earliest domestically assembled battle tank produced at Avadi in 1965 under British license was named <b>Vijayanta</b>, not Kailash.",
-      "hi": "• <b>विकल्प A (इंद्र):</b> 'INDRA' (इंडियन डॉपलर रडार) DRDO और भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) द्वारा विकसित 2D और 3D निगरानी रडार की एक श्रृंखला है, टैंक नहीं।<br>• <b>विकल्प C (महाबलि):</b> यह टैंक नहीं है; 'महाबलि' 2024 में भारतीय नौसेना में शामिल किया गया 25-टन बोलार्ड पुल टगबोट (जहाज) है।<br>• <b>विकल्प D (कैलाश):</b> यह किसी भारतीय टैंक का नाम नहीं है; 1965 में आवड़ी में ब्रिटिश लाइसेंस के तहत असेंबल किया गया भारत का पहला टैंक <b>'विजयांत'</b> (Vijayanta) था, कैलाश नहीं।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Vijayanta:</b> India's first assembled tank (1965), built at HVF Avadi under licensed design from Vickers (UK).<br>• <b>Arjun Mk-1 / Mk-1A:</b> India's premier indigenous 3rd-generation MBT featuring a 120 mm rifled barrel.<br>• <b>T-90 Bhishma & T-72 Ajeya:</b> Russian-origin MBTs built under license at HVF Avadi that constitute the quantitative backbone of the Indian Army's armored corps.<br>• <b>Zorawar Light Tank:</b> Indigenously developed 25-tonne light tank designed by DRDO and Larsen & Toubro specifically for high-altitude mountain warfare in eastern Ladakh.<br><b>Confusion Killer:</b><br>• <b>Arjun MBT</b> (Indigenous, 68 tonnes, heavy main battle tank) vs <b>T-90 Bhishma</b> (Russian-origin licensed MBT, 46 tonnes) vs <b>Zorawar</b> (Indigenous, 25 tonnes, light tank for mountain combat).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Assembled Tank vs First Indigenous Tank</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants assume Arjun was India's first assembled tank, or confuse Vijayanta as an indigenously developed tank.<br><b>Reality:</b> <b>Vijayanta (1965)</b> was the first tank <i>assembled</i> in India (under British Vickers license), whereas <b>Arjun</b> is India's first <i>indigenously designed and developed</i> tank by DRDO.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विजयांत:</b> भारत में असेंबल किया गया पहला टैंक (1965), जिसे ब्रिटिश कंपनी विकर्स के लाइसेंस के तहत आवड़ी में बनाया गया था।<br>• <b>अर्जुन Mk-1 / Mk-1A:</b> भारत का पहला स्वदेशी तीसरी पीढ़ी का मेन बैटल टैंक जिसमें 120 मिमी राइफल्ड गन लगी है।<br>• <b>T-90 'भीष्म' व T-72 'अजेय':</b> रूसी मूल के टैंक, जिन्हें आवड़ी में लाइसेंस के तहत निर्मित किया गया और ये भारतीय बख्तरबंद सेना की रीढ़ हैं।<br>• <b>'जोरावर' लाइट टैंक:</b> लद्दाख जैसे अत्यधिक ऊंचाई वाले पहाड़ी युद्ध क्षेत्रों के लिए DRDO और L&T द्वारा विकसित 25-टन का स्वदेशी हल्का टैंक।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अर्जुन MBT</b> (स्वदेशी भारी टैंक, वजन ~68 टन) बनाम <b>T-90 भीष्म</b> (रूसी मूल का टैंक, ~46 टन) बनाम <b>जोरावर</b> (स्वदेशी हल्का टैंक, ~25 टन, पर्वतीय युद्ध हेतु)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहला असेंबल टैंक बनाम पहला स्वदेशी टैंक</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र 'अर्जुन' और 'विजयांत' के ऐतिहासिक संदर्भ में भ्रमित हो जाते हैं।<br><b>सत्य:</b> भारत में असेंबल किया गया पहला टैंक <b>विजयांत (1965)</b> था (ब्रिटिश लाइसेंस पर), जबकि DRDO द्वारा पूरी तरह भारत में डिजाइन और विकसित किया गया पहला <i>स्वदेशी</i> टैंक <b>अर्जुन</b> है।"
-    },
-    "didYouKnow": {
-      "en": "The Arjun tank is protected by 'Kanchan' composite armor, developed by the Defence Metallurgical Research Laboratory (DMRL) in Hyderabad; it sandwiches specialized ceramic tiles between rolled homogeneous steel plates to defeat modern anti-tank kinetic energy projectiles.",
-      "hi": "अर्जुन टैंक की सुरक्षा के लिए हैदराबाद स्थित DRDO की प्रयोगशाला DMRL द्वारा 'कंचन' कम्पोजिट आर्मर विकसित किया गया था; इसमें स्टील प्लेटों के बीच विशेष सिरेमिक टाइलें लगाई गई हैं जो आधुनिक टैंक-रोधी गोलों के गतिज प्रभाव को पूरी तरह सोख लेती हैं।"
-    }
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p92_6_14",
-    "subject": "Current Affairs",
-    "topic": "Government Schemes",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2011",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2011",
-    "shift": "",
-    "q": {
-      "en": "The 'AVAHAN' program established by the Bill and Melinda Gates Foundation in India is working for the prevention of which of the following?",
-      "hi": "‘बिल तथा मेलिंडा गेट्‌स फाउंडेशन’ द्वारा स्थापित भारत के लिए कार्यक्रम 'AVAHAN' किसके प्रतिरोध के लिए कार्यरत है?"
-    },
-    "options": {
-      "en": [
-        "Dengue",
-        "Polio",
-        "HIV/AIDS",
-        "Filariasis"
-      ],
-      "hi": [
-        "डेंगू",
-        "पोलियो",
-        "एच.आई.वी./एड्स",
-        "फाइलेरिया"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Targeted Health Intervention:</b> A structured public health program focused on high-risk transmission networks to prevent the community-wide spread of infectious diseases.<br>• <b>The Avahan Program:</b> Launched in <b>2003</b> by the <b>Bill & Melinda Gates Foundation</b> with an initial commitment of over 338 million, <b>Project Avahan</b> (meaning 'A Call to Action') was an initiative specifically dedicated to the prevention of <b>HIV/AIDS</b> in India.<br>• <b>Core Coverage & Transition:</b> The initiative operated across six high-prevalence states—Andhra Pradesh, Karnataka, Maharashtra, Tamil Nadu, Manipur, and Nagaland—saturating prevention services among vulnerable populations (female sex workers, high-risk men, and injecting drug users) before being phased into India's National AIDS Control Organisation (NACO) by 2014.",
-      "hi": "• <b>लक्षित स्वास्थ्य हस्तक्षेप (Targeted Intervention):</b> संक्रामक रोगों के व्यापक प्रसार को रोकने के लिए उच्च जोखिम वाले संवेदनशील समूहों पर केंद्रित एक सुनियोजित जन-स्वास्थ्य कार्यक्रम।<br>• <b>'आवाहन' (Avahan) परियोजना:</b> वर्ष <b>2003</b> में बिल एंड मेलिंडा गेट्स फाउंडेशन द्वारा लगभग 338 मिलियन डॉलर के वित्तपोषण से शुरू की गई 'आवाहन' परियोजना भारत में विशेष रूप से <b>एच.आई.वी./एड्स (HIV/AIDS)</b> की रोकथाम के लिए समर्पित थी।<br>• <b>कार्यक्षेत्र और हस्तांतरण:</b> इस कार्यक्रम ने छह उच्च-प्रसार वाले राज्यों (आंध्र प्रदेश, कर्नाटक, महाराष्ट्र, तमिलनाडु, मणिपुर और नागालैंड) में उच्च जोखिम वाले समूहों पर ध्यान केंद्रित किया और वर्ष 2014 तक इसे पूरी तरह भारत सरकार के राष्ट्रीय एड्स नियंत्रण संगठन (NACO) को सौंप दिया गया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Dengue):</b> An acute mosquito-borne arboviral infection transmitted primarily by <i>Aedes aegypti</i>; its prevention is managed directly under India's National Center for Vector Borne Diseases Control (NCVBDC), not Avahan.<br>• <b>Option B (Polio):</b> An infectious enteroviral disease attacking the central nervous system; targeted by the Government of India's Pulse Polio Programme launched in 1995, leading to WHO certification of India as polio-free in March 2014.<br>• <b>Option D (Filariasis):</b> Lymphatic filariasis (elephantiasis) is caused by the nematode worm <i>Wuchereria bancrofti</i> and transmitted by <i>Culex</i> mosquitoes, tackled nationwide through Mass Drug Administration (DEC and albendazole) under the NCVBDC.",
-      "hi": "• <b>विकल्प A (डेंगू):</b> यह <i>Aedes aegypti</i> मच्छर द्वारा फैलने वाला एक वायरल रोग है, जिसका प्रबंधन भारत सरकार के राष्ट्रीय वेक्टर जनित रोग नियंत्रण केंद्र (NCVBDC) द्वारा किया जाता है, न कि 'आवाहन' द्वारा।<br>• <b>विकल्प B (पोलियो):</b> यह पोलियो वायरस जनित रोग है जो तंत्रिका तंत्र को प्रभावित करता है; इसे 1995 में शुरू किए गए 'पल्स पोलियो कार्यक्रम' द्वारा समाप्त किया गया और भारत को मार्च 2014 में पोलियो-मुक्त प्रमाणित किया गया।<br>• <b>विकल्प D (फाइलेरिया):</b> यह <i>Culex</i> मच्छर द्वारा संचरित <i>Wuchereria bancrofti</i> परजीवी कृमि के कारण होता है, जिसे NCVBDC के तहत डाई-एथिलकार्बामैज़ीन (DEC) और एल्बेंडाजोल की सामूहिक खुराक से नियंत्रित किया जाता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>NACO Establishment:</b> The National AIDS Control Organisation (NACO) was set up in 1992 under the Ministry of Health and Family Welfare to lead the National AIDS Control Programme (NACP).<br>• <b>Diagnostic Testing:</b> The standard preliminary screening test for HIV antibodies is <b>ELISA</b> (Enzyme-Linked Immunosorbent Assay); confirmatory testing is traditionally performed using the <b>Western Blot test</b> (or nucleic acid RT-PCR testing).<br>• <b>Target CD4 Cells:</b> HIV specifically infects and destroys CD4⁺ T-helper lymphocytes, crippling cell-mediated immunity.<br><b>Confusion Killer:</b><br>• <b>Project Avahan</b> (BMGF-funded HIV/AIDS intervention in 6 states) vs <b>Pulse Polio</b> (Government-led oral polio immunization) vs <b>Mission Indradhanush</b> (Universal immunization drive against 12 vaccine-preventable diseases).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: HIV Diagnostic Test vs Disease Identification</b> [BPSC / State PCS / SSC CGL]<br><b>Myth:</b> Aspirants confuse diagnostic tests across infectious diseases, associating the Widal test or Mantoux test with HIV.<br><b>Reality:</b> <b>ELISA and Western Blot</b> are specific to <b>HIV</b>; the <b>Widal test</b> is for <b>Typhoid</b> (<i>Salmonella typhi</i>), and the <b>Mantoux tuberculin skin test</b> is for <b>Tuberculosis</b> (<i>Mycobacterium tuberculosis</i>).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>NACO की स्थापना:</b> राष्ट्रीय एड्स नियंत्रण संगठन (NACO) की स्थापना 1992 में स्वास्थ्य एवं परिवार कल्याण मंत्रालय के तहत राष्ट्रीय एड्स नियंत्रण कार्यक्रम (NACP) चलाने के लिए की गई थी।<br>• <b>नैदानिक परीक्षण:</b> एच.आई.वी. की प्राथमिक जांच के लिए <b>एलिसा (ELISA)</b> टेस्ट किया जाता है, जबकि इसकी पुष्टि के लिए <b>वेस्टर्न ब्लॉट (Western Blot)</b> टेस्ट किया जाता है।<br>• <b>CD4 कोशिकाएं:</b> एच.आई.वी. वायरस मुख्य रूप से प्रतिरक्षा प्रणाली की CD4⁺ टी-सहायक (T-helper) कोशिकाओं को नष्ट करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रोजेक्ट 'आवाहन'</b> (गेट्स फाउंडेशन द्वारा 6 राज्यों में HIV/AIDS रोकथाम) बनाम <b>पल्स पोलियो</b> (सरकारी पोलियो उन्मूलन अभियान) बनाम <b>मिशन इंद्रधनुष</b> (12 टीका-निवारणीय रोगों के लिए सार्वभौमिक टीकाकरण)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: रोग और संबंधित नैदानिक परीक्षण</b> [BPSC / State PCS / SSC CGL]<br><b>भ्रम:</b> छात्र विडाल टेस्ट या मंटौक्स टेस्ट को एच.आई.वी. से जोड़कर भ्रमित हो जाते हैं।<br><b>सत्य:</b> <b>एलिसा (ELISA) और वेस्टर्न ब्लॉट</b> <b>एच.आई.वी.</b> के लिए हैं; <b>विडाल टेस्ट</b> <b>टाइफाइड</b> के लिए है और <b>मंटौक्स टेस्ट</b> <b>तपेदिक (टीबी)</b> की जांच के लिए है।"
-    },
-    "didYouKnow": {
-      "en": "Epidemiological studies published in <i>The Lancet</i> revealed that Project Avahan averted an estimated 600,000 new HIV infections across India, serving as a textbook global case study in transitioning a philanthropic venture entirely into national public health infrastructure.",
-      "hi": "प्रसिद्ध चिकित्सा पत्रिका <i>द लैंसेट</i> के अनुसार, 'आवाहन' परियोजना के हस्तक्षेप से भारत में लगभग 6 लाख नए एच.आई.वी. संक्रमणों को रोका गया, जो किसी वैश्विक परोपकारी स्वास्थ्य परियोजना के राष्ट्रीय स्वास्थ्य तंत्र में सफल विलय का विश्व प्रसिद्ध उदाहरण बना।"
-    }
-  },
-  {
-    "id": "gc_geography_p71_3_17",
-    "subject": "Current Affairs",
-    "topic": "Defence & International",
-    "source": {
-      "exam": "40th BPSC",
-      "stage": "Pre",
-      "date": "1995",
-      "shift": ""
-    },
-    "exams": [
-      "40th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1995",
-    "shift": "",
-    "q": {
-      "en": "Which of the following countries is the largest buyer of American arms?<br>(a) Israel<br>(b) Saudi Arabia<br>(c) Taiwan<br>(d) Pakistan",
-      "hi": "निम्नलिखित देशों में कौन अमेरिकी शस्त्रों का सबसे बड़ा खरीददार है?<br>(a) इस्राइल<br>(b) सऊदी अरब<br>(c) ताइवान<br>(d) पाकिस्तान"
-    },
-    "options": {
-      "en": [
-        "Israel",
-        "Saudi Arabia",
-        "Taiwan",
-        "Pakistan"
-      ],
-      "hi": [
-        "इस्राइल",
-        "सऊदी अरब",
-        "ताइवान",
-        "पाकिस्तान"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Arms Transfers:</b> The sovereign cross-border purchase, grant, or transfer of defense equipment, heavy weaponry, and military aerospace systems.<br>• <b>Saudi Arabia's Leading Position:</b> In the historical context of the 1995 examination and across multi-decade global arms trade benchmarks, <b>Saudi Arabia</b> has consistently stood as the single largest foreign purchaser of American military hardware, procuring major air and missile platforms including F-15 Strike Eagles, Patriot air defense batteries, and Abrams main battle tanks.<br>• <b>Verified SIPRI Benchmark:</b> Reports from the Stockholm International Peace Research Institute (SIPRI) confirm that during the 2019–2023 cycle, Saudi Arabia accounted for 15% of all United States arms exports, maintaining its rank as the leading national destination for American defense sales worldwide.",
-      "hi": "• <b>हथियार व्यापार (Arms Transfers):</b> संप्रभु देशों के बीच रक्षा उपकरणों, उन्नत लड़ाकू प्रणालियों और हथियारों का आधिकारिक वाणिज्यिक या रणनीतिक हस्तांतरण।<br>• <b>सऊदी अरब की शीर्ष स्थिति:</b> वर्ष 1995 की परीक्षा और उसके बाद के दशकों में अंतरराष्ट्रीय रक्षा व्यापार के आंकड़ों के अनुसार, <b>सऊदी अरब</b> अमेरिकी सैन्य साजो-सामान का सबसे बड़ा विदेशी खरीदार रहा है, जिसने F-15 लड़ाकू विमान, पैट्रियट मिसाइल रक्षा प्रणाली और अब्राम्स टैंक जैसे प्रमुख प्लेटफॉर्म खरीदे।<br>• <b>सिपरी (SIPRI) का आधिकारिक डेटा:</b> स्टॉकहोम इंटरनेशनल पीस रिसर्च इंस्टीट्यूट (SIPRI) के 2019–2023 के आंकड़ों के अनुसार, अमेरिका के कुल रक्षा निर्यात का लगभग 15% हिस्सा अकेले सऊदी अरब को भेजा गया, जिससे यह अमेरिकी हथियारों का शीर्ष आयातक बना रहा।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Israel):</b> Israel is the largest cumulative recipient of United States Foreign Military Financing (FMF grant aid under 10-year Memorandums of Understanding at approximately 3.8 billion annually), but its direct commercial arms purchases are substantially smaller in total dollar value than Saudi Arabia's purchases.<br>• <b>Option C (Taiwan):</b> Taiwan receives substantial defensive military packages authorized under the US Taiwan Relations Act of 1979, but its aggregate procurement volume ranks well behind Gulf procurement totals.<br>• <b>Option D (Pakistan):</b> Pakistan historically received major American systems such as F-16 fighters under Cold War pacts (CENTO/SEATO) and post-2001 counter-insurgency funding, but its overall import budget never matched Saudi spending, and direct US security assistance was largely suspended after 2018.",
-      "hi": "• <b>विकल्प A (इस्राइल):</b> इस्राइल 10-वर्षीय द्विपक्षीय समझौतों के तहत अमेरिकी प्रत्यक्ष सैन्य अनुदान (FMF — प्रति वर्ष लगभग 3.8 बिलियन) का सबसे बड़ा प्राप्तकर्ता है, लेकिन कुल वाणिज्यिक खरीद मूल्य में यह सऊदी अरब से काफी पीछे है।<br>• <b>विकल्प C (ताइवान):</b> ताइवान को 'ताइवान संबंध अधिनियम 1979' के तहत रक्षात्मक हथियार दिए जाते हैं, लेकिन इसका कुल आयात बजट सऊदी अरब की तुलना में काफी कम है।<br>• <b>विकल्प D (पाकिस्तान):</b> पाकिस्तान को शीत युद्ध और 2001 के बाद सहायता के रूप में F-16 जैसे हथियार मिले, लेकिन इसका कुल खरीद बजट कभी भी सऊदी अरब के समकक्ष नहीं रहा और 2018 के बाद अधिकांश अमेरिकी सहायता रोक दी गई।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Top Arms Exporters (SIPRI Benchmark):</b> The United States remains the world's largest defense exporter (accounting for roughly 42% of global arms exports), followed by France (which surpassed Russia to take 2nd place) and Russia (3rd).<br>• <b>Top Arms Importers:</b> India and Saudi Arabia frequently trade the top two spots globally for overall arms imports from all suppliers combined, with India being the largest overall importer globally.<br>• <b>SIPRI Headquarters:</b> The Stockholm International Peace Research Institute is an independent international institute based in Solna, Stockholm (Sweden), founded in 1966.<br><b>Confusion Killer:</b><br>• <b>Largest Buyer of US Arms specifically</b> (Saudi Arabia) vs <b>Largest Cumulative Recipient of US Military Grant Aid</b> (Israel) vs <b>Largest Importer of Total Arms Globally from All Sources</b> (India).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Military Aid Recipient vs Commercial Arms Purchaser</b> [BPSC / CDS / CAPF]<br><b>Myth:</b> Aspirants pick Israel because news headlines constantly highlight massive multi-billion-dollar US military aid packages.<br><b>Reality:</b> US assistance to Israel is largely <b>Foreign Military Financing (grants funded by US taxpayers)</b>, whereas Saudi Arabia purchases weapons commercially via <b>Foreign Military Sales (FMS) using its own state treasury</b>, making Saudi Arabia the far larger arms buyer in monetary terms.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>शीर्ष हथियार निर्यातक (SIPRI डेटा):</b> अमेरिका विश्व का सबसे बड़ा हथियार निर्यातक है (वैश्विक निर्यात का लगभग 42%), इसके बाद फ़्रांस (दूसरे स्थान पर) और रूस (तीसरे स्थान पर) आते हैं।<br>• <b>शीर्ष हथियार आयातक:</b> सभी देशों से कुल आयात के मामले में भारत विश्व का सबसे बड़ा आयातक है, जबकि सऊदी अरब दूसरे स्थान पर आता है।<br>• <b>सिपरी (SIPRI):</b> स्टॉकहोम इंटरनेशनल पीस रिसर्च इंस्टीट्यूट की स्थापना 1966 में स्वीडन में हुई थी, जो वैश्विक हथियारों और निरस्त्रीकरण पर आधिकारिक आंकड़े जारी करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अमेरिकी हथियारों का सबसे बड़ा खरीदार</b> (सऊदी अरब) बनाम <b>अमेरिकी प्रत्यक्ष सैन्य अनुदान प्राप्तकर्ता</b> (इस्राइल) बनाम <b>विश्व में सभी स्रोतों से कुल हथियारों का सबसे बड़ा आयातक</b> (भारत)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सैन्य अनुदान बनाम वाणिज्यिक हथियार खरीदार</b> [BPSC / CDS / CAPF]<br><b>भ्रम:</b> छात्र खबरों में अमेरिकी सहायता देखकर 'इस्राइल' को सबसे बड़ा खरीदार चुन लेते हैं।<br><b>सत्य:</b> इस्राइल को अमेरिकी सहायता <b>विदेशी सैन्य अनुदान (FMF - अमेरिकी करदाताओं द्वारा वित्तपोषित)</b> के रूप में मिलती है, जबकि सऊदी अरब अपनी राजकोषीय पूंजी से वाणिज्यिक तौर पर हथियार खरीदता है, जिससे वह सबसे बड़ा खरीदार बनता है।"
-    },
-    "didYouKnow": {
-      "en": "SIPRI calculates military equipment deliveries using a standardized unit called the 'Trend Indicator Value' (TIV) based on actual production costs rather than contract currency values, preventing currency fluctuations and inflation from distorting true volumes of conventional arms transferred.",
-      "hi": "सिपरी (SIPRI) रक्षा सौदों की बदलती मुद्रा दरों के प्रभाव से बचने के लिए हथियारों के हस्तांतरण को डॉलर के बजाय 'ट्रेंड इंडिकेटर वैल्यू' (TIV) नामक एक मानकीकृत इकाई के आधार पर मापता है, जो उपकरणों की वास्तविक उत्पादन लागत पर आधारित होती है।"
-    }
-  },
-  {
-    "id": "gc_history_p145_5_7",
-    "subject": "Current Affairs",
-    "topic": "International Relations",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "In which country is the three-day Thadingyut Festival celebrated?",
-      "hi": "थार्डिग्युट महोत्सव का तीन-दिवसीय उत्सव किस देश में मनाया जाता है?"
-    },
-    "options": {
-      "en": [
-        "Chile",
-        "Nepal",
-        "Germany",
-        "Myanmar"
-      ],
-      "hi": [
-        "चिली",
-        "नेपाल",
-        "germany",
-        "म्यांमार"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Thadingyut Festival:</b> The Festival of Lights celebrated across <b>Myanmar</b> on the full moon day of the lunar month of Thadingyut (around October), lasting for three official national public holiday days.<br>• <b>Religious Significance:</b> It marks the conclusion of <b>Vassa (Buddhist Lent)</b>, a three-month rainy-season retreat observed by Theravada Buddhist monks.<br>• <b>Tradition and Observance:</b> Commemorating Lord Buddha's descent from the <i>Tavatimsa</i> heavenly realm back to earth, people light up homes, pagodas, and streets with lanterns, candles, and electric bulbs, while paying respect to parents, elders, and teachers through the act of <i>Gadaw</i>.",
-      "hi": "• <b>थार्डिग्युट महोत्सव:</b> यह <b>म्यांमार</b> में थार्डिग्युट चंद्र माह (अक्टूबर) की पूर्णिमा को मनाया जाने वाला तीन दिवसीय भव्य दीपोत्सव (Festival of Lights) है, जो वहाँ राष्ट्रीय सार्वजनिक अवकाश होता है।<br>• <b>धार्मिक महत्व:</b> यह उत्सव थेरवाद बौद्ध भिक्षुओं के तीन महीने के वर्षाकालीन आध्यात्मिक प्रवास यानी <b>वास्सा (बौद्ध लेंट)</b> की समाप्ति का प्रतीक है।<br>• <b>परंपरा व मान्यता:</b> यह भगवान बुद्ध के <i>तावतिंसा</i> स्वर्ग से पृथ्वी पर पुनः अवतरण की स्मृति में मनाया जाता है; इस दौरान लोग घरों, बौद्ध पैगोडा और सड़कों को दीयों व लालटेनों से सजाते हैं तथा बुजुर्गों व शिक्षकों के प्रति सम्मान (गदाव) व्यक्त करते हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Chile):</b> South American nation known for festivals like <i>Fiestas Patrias</i> and the <i>Fiesta de La Tirana</i>, unrelated to Theravada Buddhist traditions.<br>• <b>Option B (Nepal):</b> Celebrates <i>Tihar</i> (Deepawali) and <i>Buddha Jayanti</i>, but the specific three-day Thadingyut festival is native to Myanmar.<br>• <b>Option C (Germany):</b> European country renowned for cultural events such as <i>Oktoberfest</i>, having no cultural connection to Buddhist Lent celebrations.",
-      "hi": "• <b>विकल्प A (चिली):</b> दक्षिण अमेरिकी देश जहाँ <i>फिएस्टास पैट्रियास</i> और <i>ला तिराना</i> मनाए जाते हैं; इसका बौद्ध परंपराओं से कोई संबंध नहीं है।<br>• <b>विकल्प B (नेपाल):</b> नेपाल में <i>तिहार</i> (दीपावली) और <i>बुद्ध जयंती</i> मनाई जाती है, लेकिन थार्डिग्युट विशेष रूप से म्यांमार का राष्ट्रीय पर्व है।<br>• <b>विकल्प C (जर्मनी):</b> यूरोपीय देश जो <i>ओकतोबरफेस्ट</i> (Oktoberfest) के लिए प्रसिद्ध है; इसका बौद्ध लेंट की परंपरा से कोई संबंध नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Major Myanmar Festivals:</b> <i>Thingyan</i> (Water Festival marking Burmese New Year in April), <i>Thadingyut</i> (Festival of Lights marking end of Lent in October), and <i>Tazaungdaing</i> (Hot-air balloon and light festival in November).<br>• <b>Buddhist Calendar Cycle:</b> <i>Wasodaw</i> begins Buddhist Lent (around July), during which monks remain within their monasteries, and <i>Thadingyut</i> concludes it.<br><b>Confusion Killer:</b><br>• <b>Thadingyut</b> (Myanmar Light Festival marking end of Lent in October) vs <b>Loy Krathong</b> (Thailand's festival of floating lantern baskets in November) vs <b>Tihar</b> (Nepal's 5-day festival of lights and animals during Diwali).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Southeast Asian Buddhist Light Festivals</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants equate all Southeast Asian lantern/light festivals with Thailand or Sri Lanka.<br><b>Reality:</b> <b>Thadingyut</b> is exclusively the festival of Myanmar, whereas <b>Loy Krathong</b> and <b>Yi Peng</b> belong to Thailand, and <b>Esala Perahera</b> belongs to Kandy, Sri Lanka.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>म्यांमार के प्रमुख सांस्कृतिक उत्सव:</b> <i>थिंग्यान</i> (अप्रैल में बर्मी नववर्ष पर जल महोत्सव), <i>थार्डिग्युट</i> (अक्टूबर में बौद्ध लेंट की समाप्ति पर दीपोत्सव), और <i>ताज़ाउंगदाइंग</i> (नवंबर में हॉट-एयर बैलून दीपोत्सव)।<br>• <b>बौद्ध कैलेंडर चक्र:</b> <i>वासो</i> के साथ बौद्ध लेंट की शुरुआत (जुलाई) होती है जिसमें भिक्षु विहारों में साधना करते हैं, और <i>थार्डिग्युट</i> के साथ इसका समापन होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>थार्डिग्युट</b> (म्यांमार का दीपोत्सव, अक्टूबर में लेंट समाप्ति) बनाम <b>लोई क्राथोंग</b> (थाईलैंड का तैरती टोकरी और दीपों का उत्सव, नवंबर) बनाम <b>तिहार</b> (नेपाल का 5-दिवसीय दीपोत्सव)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: दक्षिण-पूर्व एशिया के दीपोत्सवों में भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सभी बौद्ध लालटेन/दीपोत्सवों को थाईलैंड या श्रीलंका का त्योहार मान लेते हैं।<br><b>सत्य:</b> <b>थार्डिग्युट</b> म्यांमार का विशिष्ट राष्ट्रीय पर्व है, जबकि <b>लोई क्राथोंग</b> थाईलैंड का तथा <b>एसाला पेराहेरा</b> श्रीलंका (कैंडी) का प्रसिद्ध उत्सव है।"
-    },
-    "didYouKnow": {
-      "en": "During Thadingyut, the traditional custom of <i>Gadaw</i> requires younger generations to kneel and bow three times to their elders, parents, and teachers to seek forgiveness for any wrongdoing committed during the year, in return receiving blessings and pocket money.",
-      "hi": "थार्डिग्युट के दौरान <i>गदाव</i> (Gadaw) की पारंपरिक रस्म निभाई जाती है, जिसमें युवा अपने माता-पिता, बुजुर्गों और शिक्षकों के सामने तीन बार झुककर पूरे वर्ष में हुई गलतियों की क्षमा मांगते हैं और बदले में उन्हें आशीर्वाद तथा उपहार मिलता है।"
-    }
-  },
-  {
-    "id": "gc_economics_p45_7_3",
-    "subject": "Current Affairs",
-    "topic": "International Relations",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2020",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2020",
-    "shift": "",
-    "q": {
-      "en": "As of December 2018, which of the following countries has the largest Indian population?",
-      "hi": "दिसंबर, 2018 तक के अनुसार, विश्व के निम्न देशों में से किस देश में सबसे अधिक भारतीय आबादी है?"
-    },
-    "options": {
-      "en": [
-        "United Arab Emirates",
-        "Malaysia",
-        "United Kingdom",
-        "United States of America",
-        "None of the above/More than one of the above"
-      ],
-      "hi": [
-        "संयुक्त अरब अमीरात",
-        "मलेशिया",
-        "यूनाइटेड किंगडम",
-        "संयुक्त राज्य अमेरिका",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Indian Diaspora / Overseas Indians Defined:</b> Overseas Indians comprise two official categories tracked by the Ministry of External Affairs (MEA)—<b>Non-Resident Indians (NRIs)</b>, who are Indian passport-holding citizens residing abroad, and <b>Persons of Indian Origin / Overseas Citizens of India (PIOs/OCIs)</b>, who are foreign nationals of Indian ancestry.<br>• <b>December 2018 Position & BPSC Commission Dispute:</b> In the MEA December 2018 dataset, the <b>United Arab Emirates (UAE)</b> hosted the largest number of <b>NRIs (Indian citizens abroad)</b> globally (followed by Saudi Arabia and the USA), making Option A accurate for Indian citizens living overseas. However, the <b>United States of America (USA)</b> ranked first in <b>total Overseas Indian population (NRIs + PIOs combined)</b>, which is why the BPSC official answer key accepted Option D.<br>• <b>Latest Official Status (2025–2026):</b> According to the latest MEA Overseas Indians statistics, the <b>UAE</b> continues to hold the largest concentration of <b>NRIs</b> globally, whereas the <b>USA</b> hosts the largest <b>total Indian diaspora (NRIs + PIOs combined)</b>. Separately, per UN DESA World Population Prospects (2024 revision / 2026 estimates), <b>India</b> leads the world as the most populous country with approximately <b>1.44 billion</b> people, ahead of China's <b>1.41 billion</b>.",
-      "hi": "• <b>भारतीय प्रवासी समुदाय (Overseas Indians) की परिभाषा:</b> विदेश मंत्रालय (MEA) द्वारा प्रवासी भारतीयों को दो श्रेणियों में रखा जाता है—<b>अनिवासी भारतीय (NRI)</b>, जो विदेश में रहने वाले भारतीय पासपोर्ट धारक नागरिक हैं, तथा <b>भारतीय मूल के व्यक्ति / ओवरसीज सिटिज़न ऑफ़ इंडिया (PIO/OCI)</b>, जो भारतीय मूल के विदेशी नागरिक हैं।<br>• <b>दिसंबर 2018 की स्थिति एवं BPSC आयोग विवाद:</b> दिसंबर 2018 के MEA आँकड़ों के अनुसार, वैश्विक स्तर पर सर्वाधिक <b>NRI (विदेश में रहने वाले भारतीय नागरिक)</b> <b>संयुक्त अरब अमीरात (UAE)</b> में रहते थे (इसके बाद सऊदी अरब और अमेरिका का स्थान था), जिससे विकल्प A NRI आबादी के संदर्भ में सही है। वहीं <b>कुल प्रवासी भारतीय आबादी (NRI + PIO मिलाकर)</b> में <b>संयुक्त राज्य अमेरिका (USA)</b> प्रथम स्थान पर था, जिसे आधार मानकर BPSC की आधिकारिक उत्तर कुंजी ने विकल्प D स्वीकार किया था।<br>• <b>ताज़ा आधिकारिक स्थिति (2025–2026):</b> विदेश मंत्रालय के नवीनतम आँकड़ों के अनुसार, सर्वाधिक <b>NRI</b> आबादी वाला देश अभी भी <b>UAE</b> है, जबकि <b>कुल भारतीय प्रवासी (NRI + PIO)</b> आबादी में <b>USA</b> शीर्ष पर बना हुआ है। इसके अतिरिक्त, UN DESA के विश्व जनसंख्या अनुमान (2024 संशोधन / 2026 अनुमान) के अनुसार <b>भारत</b> लगभग <b>1.44 अरब</b> जनसंख्या के साथ विश्व का सबसे अधिक आबादी वाला देश है (चीन: <b>1.41 अरब</b>)।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Malaysia):</b> Hosts a large historic Tamil-descended PIO community (over 2 million total overseas Indians, predominantly PIOs), placing it well behind the UAE and the USA.<br>• <b>Option C (United Kingdom):</b> Houses a prominent Indian diaspora (around 1.8–1.9 million total overseas Indians), ranking highest in Europe but far below Gulf NRI hubs and the USA.<br>• <b>Option D (United States of America):</b> Leads globally in <i>combined</i> Overseas Indian population (NRIs + PIOs due to large naturalized Indian-American citizens), though it trails the UAE specifically in NRI (Indian passport holder) count.<br>• <b>Option E (None of the above/More than one of the above):</b> Incorrect because the UAE clearly led the NRI category while the USA led total overseas Indians—each fitting a specific single option rather than invalidating the list.",
-      "hi": "• <b>विकल्प B (मलेशिया):</b> यहाँ भारतीय मूल (विशेषकर तमिल वंश) के PIO लोगों की बड़ी आबादी है, किंतु कुल प्रवासी भारतीय संख्या के मामले में यह UAE और USA से काफी पीछे है।<br>• <b>विकल्प C (यूनाइटेड किंगडम):</b> यूरोप में सबसे बड़ा भारतीय प्रवासी समुदाय यहीं है, फिर भी इसकी कुल संख्या खाड़ी देशों और अमेरिका की तुलना में बहुत कम है।<br>• <b>विकल्प D (संयुक्त राज्य अमेरिका):</b> नागरिकता प्राप्त भारतीय-अमेरिकियों (PIO/OCI) के कारण यह <i>कुल</i> प्रवासी भारतीय आबादी (NRI + PIO) में प्रथम है, परंतु केवल भारतीय नागरिकों (NRI) की संख्या में UAE से पीछे है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि NRI श्रेणी में UAE और कुल प्रवासी श्रेणी में USA स्पष्ट रूप से शीर्ष पर थे।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Pravasi Bharatiya Divas (PBD):</b> Observed on <b>9 January</b> to commemorate Mahatma Gandhi's return from South Africa to Mumbai in <b>1915</b>; instituted in <b>2003</b> on the recommendation of the <b>L.M. Singhvi Committee (2000)</b>.<br>• <b>PIO–OCI Merger (2015):</b> The Citizenship (Amendment) Act, 2015 merged the PIO card scheme into the <b>OCI (Overseas Citizen of India)</b> card scheme, granting lifelong multiple-entry visa privileges.<br>• <b>Global Remittances Leader:</b> Supported heavily by Gulf NRIs (UAE, Saudi Arabia) and US professionals, India consistently ranks as the world's largest recipient of international remittances.<br><b>Confusion Killer:</b><br>• <b>NRI (Non-Resident Indian)</b> holds an Indian passport, lives abroad (>182 days in a financial year under FEMA/Income Tax rules), and retains Indian voting rights vs <b>OCI (Overseas Citizen of India)</b> holds a foreign passport, enjoys lifelong visa-free entry and economic parity (except agricultural land purchase), but holds NO Indian citizenship or voting rights.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: NRI Count vs Total Diaspora Count</b> [BPSC]<br><b>Myth:</b> Aspirants treat NRIs and the total Indian diaspora as identical metrics when reading MEA tables.<br><b>Reality:</b> Gulf nations like the <b>UAE</b> and <b>Saudi Arabia</b> grant almost no naturalization, so nearly all Indians there remain <b>NRIs</b>; Western nations like the <b>USA</b> and <b>UK</b> grant citizenship, making their totals predominantly <b>PIOs/OCIs</b>.<br><b>Trap 2: OCI Status Misinterpreted as Dual Citizenship</b> [BPSC / CDS]<br><b>Myth:</b> The phrase 'Overseas Citizen of India' implies dual citizenship.<br><b>Reality:</b> Under Part II (Articles 5–11) of the Constitution and the Citizenship Act, 1955 (Article 9), India strictly enforces <b>single citizenship</b>; OCI is only a lifelong visa and residency privilege.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रवासी भारतीय दिवस (PBD):</b> <b>9 जनवरी</b> को महात्मा गांधी के <b>1915</b> में दक्षिण अफ्रीका से भारत लौटने की स्मृति में मनाया जाता है; <b>एल.एम. सिंघवी समिति (2000)</b> की सिफारिश पर <b>2003</b> में इसकी शुरुआत हुई।<br>• <b>PIO और OCI का विलय (2015):</b> नागरिकता (संशोधन) अधिनियम, 2015 द्वारा PIO कार्ड योजना को <b>OCI (ओवरसीज सिटिज़न ऑफ़ इंडिया)</b> में विलय कर दिया गया, जिससे आजीवन बहु-प्रवेश वीज़ा सुविधा मिलती है।<br>• <b>वैश्विक प्रेषण (Remittances) में शीर्ष स्थान:</b> खाड़ी देशों के NRIs और पश्चिमी देशों के प्रवासियों के योगदान से भारत विश्व में सर्वाधिक विदेशी धन प्रेषण (Remittances) प्राप्त करने वाला देश है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>NRI (अनिवासी भारतीय)</b> भारतीय पासपोर्ट धारक होता है और उसे भारत में मतदान का अधिकार प्राप्त रहता है, जबकि <b>OCI कार्डधारक</b> विदेशी नागरिक होता है जिसे आजीवन भारत आने-जाने और आर्थिक अधिकार (कृषि भूमि खरीद को छोड़कर) मिलते हैं, किंतु भारतीय नागरिकता या मताधिकार नहीं मिलता।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: NRI संख्या बनाम कुल प्रवासी (Diaspora) संख्या</b> [BPSC]<br><b>भ्रम:</b> छात्र MEA की रिपोर्ट में NRI और कुल प्रवासी भारतीयों को एक ही मान लेते हैं।<br><b>सत्य:</b> <b>UAE</b> और <b>सऊदी अरब</b> जैसे खाड़ी देश नागरिकता नहीं देते, इसलिए वहाँ लगभग सभी भारतीय <b>NRI</b> हैं; जबकि <b>USA</b> और <b>UK</b> में बड़ी संख्या नागरिकता प्राप्त <b>PIO/OCI</b> लोगों की है।<br><b>ट्रैप 2: OCI को दोहरी नागरिकता समझना</b> [BPSC / CDS]<br><b>भ्रम:</b> 'ओवरसीज सिटिज़न ऑफ़ इंडिया' नाम देखकर छात्र इसे दोहरी नागरिकता मान लेते हैं।<br><b>सत्य:</b> संविधान के भाग II (अनुच्छेद 5–11, विशेषकर अनुच्छेद 9) के तहत भारत में केवल <b>एकल नागरिकता</b> है; OCI केवल एक विशेष आजीवन वीज़ा दर्जा है।"
-    },
-    "didYouKnow": {
-      "en": "• <b>Why India Merged PIO into OCI (2015):</b> Earlier, PIO cardholders faced a 15-year validity limit and mandatory police registration in India for stays exceeding 180 days, whereas OCI cards offered lifelong validity without police reporting—prompting the 2015 unification into a single OCI framework.<br>• <b>World's Earliest Girmitiya Migration:</b> Alongside modern Gulf and US migration, historic 19th-century indentured labour migration (1834–1917) created permanent Indian-origin majorities or large minorities in nations such as Mauritius, Fiji, Guyana, Suriname, and Trinidad & Tobago.",
-      "hi": "• <b>PIO को OCI में विलय करने का कारण (2015):</b> पूर्व में PIO कार्ड केवल 15 वर्षों के लिए मान्य था और 180 दिनों से अधिक रुकने पर पुलिस पंजीकरण अनिवार्य था, जबकि OCI में आजीवन वैधता और पुलिस रिपोर्टिंग से छूट थी—इसी असमानता को समाप्त करने हेतु 2015 में दोनों को एकीकृत कर दिया गया।<br>• <b>गिरमिटिया प्रवासन की ऐतिहासिक जड़ें:</b> आधुनिक खाड़ी और अमेरिकी प्रवासन से पूर्व, 19वीं सदी (1834–1917) के अनुबंधित (गिरमिटिया) श्रमिक प्रवासन ने मॉरीशस, फिजी, गुयाना, सूरीनाम और त्रिनिदाद एवं टोबैगो जैसे देशों में स्थायी भारतीय मूल की आबादी को जन्म दिया।"
-    },
-    "isStarred": true
+    "subSubject": ""
   }
 ];

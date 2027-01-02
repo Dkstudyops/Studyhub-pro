@@ -1,9 +1,174 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
+    "id": "gc_history_p145_5_7",
+    "subject": "History",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which country is the three-day Thadingyut Festival celebrated?",
+      "hi": "थार्डिग्युट महोत्सव का तीन-दिवसीय उत्सव किस देश में मनाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Chile",
+        "Nepal",
+        "Germany",
+        "Myanmar"
+      ],
+      "hi": [
+        "चिली",
+        "नेपाल",
+        "germany",
+        "म्यांमार"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Thadingyut Festival:</b> The Festival of Lights celebrated across <b>Myanmar</b> on the full moon day of the lunar month of Thadingyut (around October), lasting for three official national public holiday days.<br>• <b>Religious Significance:</b> It marks the conclusion of <b>Vassa (Buddhist Lent)</b>, a three-month rainy-season retreat observed by Theravada Buddhist monks.<br>• <b>Tradition and Observance:</b> Commemorating Lord Buddha's descent from the <i>Tavatimsa</i> heavenly realm back to earth, people light up homes, pagodas, and streets with lanterns, candles, and electric bulbs, while paying respect to parents, elders, and teachers through the act of <i>Gadaw</i>.",
+      "hi": "• <b>थार्डिग्युट महोत्सव:</b> यह <b>म्यांमार</b> में थार्डिग्युट चंद्र माह (अक्टूबर) की पूर्णिमा को मनाया जाने वाला तीन दिवसीय भव्य दीपोत्सव (Festival of Lights) है, जो वहाँ राष्ट्रीय सार्वजनिक अवकाश होता है।<br>• <b>धार्मिक महत्व:</b> यह उत्सव थेरवाद बौद्ध भिक्षुओं के तीन महीने के वर्षाकालीन आध्यात्मिक प्रवास यानी <b>वास्सा (बौद्ध लेंट)</b> की समाप्ति का प्रतीक है।<br>• <b>परंपरा व मान्यता:</b> यह भगवान बुद्ध के <i>तावतिंसा</i> स्वर्ग से पृथ्वी पर पुनः अवतरण की स्मृति में मनाया जाता है; इस दौरान लोग घरों, बौद्ध पैगोडा और सड़कों को दीयों व लालटेनों से सजाते हैं तथा बुजुर्गों व शिक्षकों के प्रति सम्मान (गदाव) व्यक्त करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Chile):</b> South American nation known for festivals like <i>Fiestas Patrias</i> and the <i>Fiesta de La Tirana</i>, unrelated to Theravada Buddhist traditions.<br>• <b>Option B (Nepal):</b> Celebrates <i>Tihar</i> (Deepawali) and <i>Buddha Jayanti</i>, but the specific three-day Thadingyut festival is native to Myanmar.<br>• <b>Option C (Germany):</b> European country renowned for cultural events such as <i>Oktoberfest</i>, having no cultural connection to Buddhist Lent celebrations.",
+      "hi": "• <b>विकल्प A (चिली):</b> दक्षिण अमेरिकी देश जहाँ <i>फिएस्टास पैट्रियास</i> और <i>ला तिराना</i> मनाए जाते हैं; इसका बौद्ध परंपराओं से कोई संबंध नहीं है।<br>• <b>विकल्प B (नेपाल):</b> नेपाल में <i>तिहार</i> (दीपावली) और <i>बुद्ध जयंती</i> मनाई जाती है, लेकिन थार्डिग्युट विशेष रूप से म्यांमार का राष्ट्रीय पर्व है।<br>• <b>विकल्प C (जर्मनी):</b> यूरोपीय देश जो <i>ओकतोबरफेस्ट</i> (Oktoberfest) के लिए प्रसिद्ध है; इसका बौद्ध लेंट की परंपरा से कोई संबंध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Major Myanmar Festivals:</b> <i>Thingyan</i> (Water Festival marking Burmese New Year in April), <i>Thadingyut</i> (Festival of Lights marking end of Lent in October), and <i>Tazaungdaing</i> (Hot-air balloon and light festival in November).<br>• <b>Buddhist Calendar Cycle:</b> <i>Wasodaw</i> begins Buddhist Lent (around July), during which monks remain within their monasteries, and <i>Thadingyut</i> concludes it.<br><b>Confusion Killer:</b><br>• <b>Thadingyut</b> (Myanmar Light Festival marking end of Lent in October) vs <b>Loy Krathong</b> (Thailand's festival of floating lantern baskets in November) vs <b>Tihar</b> (Nepal's 5-day festival of lights and animals during Diwali).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Southeast Asian Buddhist Light Festivals</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants equate all Southeast Asian lantern/light festivals with Thailand or Sri Lanka.<br><b>Reality:</b> <b>Thadingyut</b> is exclusively the festival of Myanmar, whereas <b>Loy Krathong</b> and <b>Yi Peng</b> belong to Thailand, and <b>Esala Perahera</b> belongs to Kandy, Sri Lanka.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>म्यांमार के प्रमुख सांस्कृतिक उत्सव:</b> <i>थिंग्यान</i> (अप्रैल में बर्मी नववर्ष पर जल महोत्सव), <i>थार्डिग्युट</i> (अक्टूबर में बौद्ध लेंट की समाप्ति पर दीपोत्सव), और <i>ताज़ाउंगदाइंग</i> (नवंबर में हॉट-एयर बैलून दीपोत्सव)।<br>• <b>बौद्ध कैलेंडर चक्र:</b> <i>वासो</i> के साथ बौद्ध लेंट की शुरुआत (जुलाई) होती है जिसमें भिक्षु विहारों में साधना करते हैं, और <i>थार्डिग्युट</i> के साथ इसका समापन होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>थार्डिग्युट</b> (म्यांमार का दीपोत्सव, अक्टूबर में लेंट समाप्ति) बनाम <b>लोई क्राथोंग</b> (थाईलैंड का तैरती टोकरी और दीपों का उत्सव, नवंबर) बनाम <b>तिहार</b> (नेपाल का 5-दिवसीय दीपोत्सव)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: दक्षिण-पूर्व एशिया के दीपोत्सवों में भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सभी बौद्ध लालटेन/दीपोत्सवों को थाईलैंड या श्रीलंका का त्योहार मान लेते हैं।<br><b>सत्य:</b> <b>थार्डिग्युट</b> म्यांमार का विशिष्ट राष्ट्रीय पर्व है, जबकि <b>लोई क्राथोंग</b> थाईलैंड का तथा <b>एसाला पेराहेरा</b> श्रीलंका (कैंडी) का प्रसिद्ध उत्सव है।"
+    },
+    "didYouKnow": {
+      "en": "During Thadingyut, the traditional custom of <i>Gadaw</i> requires younger generations to kneel and bow three times to their elders, parents, and teachers to seek forgiveness for any wrongdoing committed during the year, in return receiving blessings and pocket money.",
+      "hi": "थार्डिग्युट के दौरान <i>गदाव</i> (Gadaw) की पारंपरिक रस्म निभाई जाती है, जिसमें युवा अपने माता-पिता, बुजुर्गों और शिक्षकों के सामने तीन बार झुककर पूरे वर्ष में हुई गलतियों की क्षमा मांगते हैं और बदले में उन्हें आशीर्वाद तथा उपहार मिलता है।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p145_4_6",
+    "subject": "History",
+    "topic": "Ancient Art, Architecture & Inscriptions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Match the following states with their popular dances:<br>A. Andhra Pradesh - 1. Bihu<br>B. Assam -<br>2. Burra<br>C. Himachal Pradesh -<br>3. Ghoomar<br>D. Rajasthan -<br>4. Nati<br>Select the correct match:",
+      "hi": "विभिन्न राज्य और उनके लोकप्रिय नृत्य इस प्रकार दिए गए हैं-<br>A. आंध्र प्रदेश - 1. बिहू<br>B. असम -<br>2. बुर्रा<br>C. हिमाचल प्रदेश -<br>3. घूमर<br>D. राजस्थान -<br>4. नटी<br>राज्य और नृत्य का शुद्ध मिलान क्या है?"
+    },
+    "options": {
+      "en": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-3, D-1"
+      ],
+      "hi": [
+        "(a) 1 2 3 4",
+        "(b) 2 1 3 4",
+        "(c) 2 1 4 3",
+        "(d) 2 4 3 1"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Burra Katha (Andhra Pradesh - A-2):</b> An oral storytelling and folk theatre tradition of Andhra Pradesh and Telangana, performed with a tambura and brass bells.<br>• <b>Bihu (Assam - B-1):</b> The quintessential folk dance and cultural harvest celebration of Assam, celebrated three times a year (Rongali/Bohag, Kongali/Kati, and Bhogali/Magh Bihu).<br>• <b>Nati (Himachal Pradesh - C-4):</b> The traditional folk dance of Kullu, Shimla, and Sirmaur districts in Himachal Pradesh, certified by Guinness World Records for the largest folk dance congregation.<br>• <b>Ghoomar (Rajasthan - D-3):</b> The iconic traditional folk dance of Rajasthan, originally developed by the Bhil tribe and later embraced by Rajasthani royalty, performed by women in twirling flared ghaghras.",
+      "hi": "• <b>बुर्रा कथा (आंध्र प्रदेश - A-2):</b> आंध्र प्रदेश और तेलंगाना की पारंपरिक लोक गाथा और नृत्य-नाट्य शैली है, जिसमें तंबूरा और पीतल की घंटियों के साथ कथा सुनाई जाती है।<br>• <b>बिहू (असम - B-1):</b> असम का सबसे प्रसिद्ध लोक नृत्य और फसली उत्सव है, जो वर्ष में तीन बार (रोंगाली/बोहाग, कंगाली/काती, और भोगाली/माघ बिहू) मनाया जाता है।<br>• <b>नटी (हिमाचल प्रदेश - C-4):</b> हिमाचल प्रदेश (विशेषकर कुल्लू, शिमला और सिरमौर) का पारंपरिक लोक नृत्य है, जो विश्व रिकॉर्ड में सबसे बड़े लोक नृत्य समूह के रूप में दर्ज है।<br>• <b>घूमर (राजस्थान - D-3):</b> राजस्थान का ऐतिहासिक लोक नृत्य है, जिसकी शुरुआत भील जनजाति ने की थी और बाद में यह राजपूत घरानों में लोकप्रिय हुआ; इसमें महिलाएँ घूमती हुई घाघरे के साथ नृत्य करती हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (A-1, B-2, C-3, D-4):</b> Erroneously assigns Bihu to Andhra Pradesh (it belongs to Assam) and Ghoomar to Himachal Pradesh (it belongs to Rajasthan).<br>• <b>Option B (A-2, B-1, C-3, D-4):</b> Correctly links Andhra Pradesh and Assam, but inverts Himachal Pradesh (Nati) and Rajasthan (Ghoomar).<br>• <b>Option D (A-2, B-4, C-3, D-1):</b> Inaccurately pairs Assam with Nati (Himachal Pradesh) and Rajasthan with Bihu (Assam).",
+      "hi": "• <b>विकल्प A (A-1, B-2, C-3, D-4):</b> बिहू को आंध्र प्रदेश (यह असम का है) और घूमर को हिमाचल प्रदेश (यह राजस्थान का है) से गलत सुमेलित करता है।<br>• <b>विकल्प B (A-2, B-1, C-3, D-4):</b> आंध्र प्रदेश और असम को सही जोड़ता है, लेकिन हिमाचल प्रदेश (नटी) और राजस्थान (घूमर) को आपस में बदल देता है।<br>• <b>विकल्प D (A-2, B-4, C-3, D-1):</b> असम को नटी (हिमाचल) तथा राजस्थान को बिहू (असम) से जोड़कर गलत क्रम बनाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Classical vs Folk Dances:</b> Sangeet Natak Akademi recognizes 8 classical dances (Kathak, Bharatanatyam, Kathakali, Mohiniyattam, Kuchipudi, Odissi, Manipuri, Sattriya). Folk dances, like Bihu, Ghoomar, and Nati, reflect local community celebrations and seasonal harvest traditions.<br>• <b>Key Regional Dances:</b> Andhra Pradesh = Kuchipudi (Classical), Burra Katha, Dhimsa (Folk); Assam = Sattriya (Classical), Bihu, Bagurumba (Folk); Himachal = Nati, Dangi; Rajasthan = Ghoomar, Kalbelia, Bhavai.<br><b>Confusion Killer:</b><br>• <b>Ghoomar</b> (Rajasthan — gentle pirouettes in flared skirts) vs <b>Jhumar</b> (Haryana/Punjab — rhythmic folk dance) vs <b>Jhumair</b> (Jharkhand/Bihar — tribal harvest dance).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: UNESCO Intangible Heritage Tag Traps</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants assume Ghoomar or Bihu is inscribed on UNESCO's Intangible Cultural Heritage list.<br><b>Reality:</b> From Rajasthan, it is <b>Kalbelia folk songs and dances</b> (inscribed in 2010), not Ghoomar. Other inscribed traditions include <b>Chhau dance</b>, <b>Mudiyettu</b>, and <b>Garba of Gujarat</b> (2023).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>शास्त्रीय बनाम लोक नृत्य:</b> संगीत नाटक अकादमी भारत के 8 शास्त्रीय नृत्यों को मान्यता देती है (कथक, भरतनाट्यम, कथकली, मोहिनीअट्टम, कुचिपुड़ी, ओडिसी, मणिपुरी, सत्रिया)। बिहू, घूमर और नटी जैसे लोक नृत्य क्षेत्रीय संस्कृति और फसल कटाई से जुड़े हैं।<br>• <b>प्रमुख राज्यवार नृत्य:</b> आंध्र प्रदेश = कुचिपुड़ी (शास्त्रीय), बुर्रा कथा, ढिमसा (लोक); असम = सत्रिया (शास्त्रीय), बिहू, बागुरुम्बा (लोक); हिमाचल = नटी, डांगी; राजस्थान = घूमर, कालबेलिया, भवाई।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>घूमर</b> (राजस्थान — महिलाओं का वृत्ताकार लोक नृत्य) बनाम <b>झूमर</b> (हरियाणा/पंजाब का लोक नृत्य) बनाम <b>झुमइर</b> (झारखंड/बिहार का जनजातीय फसल नृत्य)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: यूनेस्को अमूर्त सांस्कृतिक विरासत (UNESCO ICH) सूची का जाल</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र मान लेते हैं कि घूमर या बिहू यूनेस्को की अमूर्त सांस्कृतिक विरासत सूची में शामिल हैं।<br><b>सत्य:</b> राजस्थान से <b>कालबेलिया लोक नृत्य एवं गीत</b> (2010 में शामिल) यूनेस्को सूची में हैं, न कि घूमर। गुजरात का <b>गरबा</b> 2023 में इस सूची में शामिल नवीनतम भारतीय लोक नृत्य है।"
+    },
+    "didYouKnow": {
+      "en": "In 2015, the Kullu Nati dance festival set a Guinness World Record when 9,892 women dressed in traditional Kullvi attires danced simultaneously at the Dhalpur ground in Kullu to promote girl child education.",
+      "hi": "वर्ष 2015 में कुल्लू के ढालपुर मैदान में बालिका शिक्षा को बढ़ावा देने के लिए पारंपरिक कुल्लवी पोशाक में 9,892 महिलाओं ने एक साथ 'कुल्लू नटी' नृत्य कर गिनीज वर्ल्ड रिकॉर्ड बनाया था।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p147_5_20",
+    "subject": "History",
+    "topic": "Ancient Art, Architecture & Inscriptions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Where is the largest stadium in the world located?",
+      "hi": "संसार का सबसे बड़ा स्टेडियम अवस्थित है-"
+    },
+    "options": {
+      "en": [
+        "Brazil",
+        "Czechoslovakia",
+        "Germany",
+        "United States of America",
+        "More than one of the above"
+      ],
+      "hi": [
+        "ब्राजील में",
+        "चेकोस्लाविया में",
+        "जर्मनी में",
+        "संयुक्त राष्ट्र अमेरिका में",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Historical Context (1992 Exam Setting):</b> When BPSC conducted this examination in 1992, the <b>Strahov Stadium</b> in Prague, <b>Czechoslovakia</b> held the historical world record with a capacity of approximately 250,000 spectators, while the <b>Maracanã Stadium</b> in Rio de Janeiro, <b>Brazil</b> famously held over 199,854 spectators during the 1950 FIFA World Cup final.<br>• <b>Commission Key Justification:</b> Because both Czechoslovakia (Strahov - overall largest sports ground) and Brazil (Maracanã - largest capacity football stadium of the 20th century) were legitimate contenders in 1992 sports references, <b>More than one of the above</b> was designated as the correct key.<br>• <b>Modern Benchmark:</b> Today, the <b>Narendra Modi Stadium</b> in Ahmedabad, Gujarat, India is the world's largest operating cricket stadium (132,000 capacity), and the <b>Rungrado 1st of May Stadium</b> in Pyongyang, North Korea is the largest multi-purpose arena (officially ~114,000 seated).",
+      "hi": "• <b>ऐतिहासिक संदर्भ (1992 परीक्षा समय):</b> 1992 में जब BPSC ने यह प्रश्न पूछा, तब प्राग (<b>चेकोस्लोवाकिया</b>) का <b>स्ट्राहोव स्टेडियम</b> लगभग 2,50,000 दर्शकों की क्षमता के साथ संसार का सबसे बड़ा परिसर माना जाता था, जबकि 1950 फीफा विश्व कप फाइनल में <b>ब्राजील</b> का <b>माराकाना स्टेडियम</b> 1,99,854 से अधिक दर्शकों की उपस्थिति का कीर्तिमान रखता था।<br>• <b>आयोग का आधिकारिक रुख:</b> चूंकि चेकोस्लोवाकिया (समग्र विशालतम मैदान) और ब्राजील (सर्वाधिक क्षमता वाला फुटबॉल स्टेडियम) दोनों ही उस दौर के संदर्भों में विशालतम माने जाते थे, इसलिए <b>उपर्युक्त में से एक से अधिक</b> को सही उत्तर माना गया।<br>• <b>वर्तमान अद्यतन तथ्य:</b> वर्तमान में दुनिया का सबसे बड़ा सक्रिय क्रिकेट स्टेडियम <b>नरेंद्र मोदी स्टेडियम</b> (अहमदाबाद, गुजरात - 1,32,000 दर्शक क्षमता) है, तथा <b>रुंगराडो 1 मई स्टेडियम</b> (प्योंगयांग, उत्तर कोरिया - लगभग 1,14,000 दर्शक) सबसे बड़ा बहुउद्देशीय स्टेडियम है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Brazil):</b> Maracanã held record attendances in football history (~200,000 standing/seated in 1950), but it was not the sole answer due to Strahov Stadium in Czechoslovakia.<br>• <b>Option B (Czechoslovakia):</b> Great Strahov Stadium held ~250,000 capacity for gymnastics displays, but because Brazil's Maracanã was also valid in contemporary records, single selection was incomplete.<br>• <b>Option C (Germany):</b> Home to historic venues like Berlin's Olympiastadion, but never the world's largest stadium in raw capacity.<br>• <b>Option D (United States of America):</b> Hosts massive college football arenas like Michigan Stadium (~107,601), but none exceeded Strahov or Maracanã in 1992.",
+      "hi": "• <b>विकल्प A (ब्राजील):</b> माराकाना स्टेडियम ने 1950 में फुटबॉल इतिहास में सर्वाधिक उपस्थिति दर्ज की थी, परंतु चेकोस्लोवाकिया के स्ट्राहोव की उपस्थिति के कारण यह अकेला उत्तर नहीं था।<br>• <b>विकल्प B (चेकोस्लोवाकिया):</b> स्ट्राहोव स्टेडियम में 2.5 लाख लोगों के बैठने की व्यवस्था थी, परंतु उस समय ब्राजील के माराकाना के भी विकल्प में होने से केवल इसे चुनना अधूरा था।<br>• <b>विकल्प C (जर्मनी):</b> बर्लिन का ओलंपियास्टेडियन प्रसिद्ध है, लेकिन यह कभी दुनिया का सबसे बड़ा स्टेडियम नहीं रहा।<br>• <b>विकल्प D (संयुक्त राज्य अमेरिका):</b> अमेरिका में मिशिगन स्टेडियम जैसे बड़े कॉलेज फुटबॉल मैदान हैं, पर 1992 में वे स्ट्राहोव या माराकाना से बड़े नहीं थे।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>World's Largest Active Stadiums:</b> 1. <b>Narendra Modi Stadium</b> (Ahmedabad, India) — 132,000 capacity (Cricket / Multi-sport); 2. <b>Rungrado 1st of May Stadium</b> (Pyongyang, North Korea) — ~114,000 capacity; 3. <b>Michigan Stadium</b> (Ann Arbor, USA) — 107,601 capacity (American Football).<br>• <b>Historical Wonder:</b> Strahov Stadium in Prague (Czech Republic) covers 63,500 m² and hosted Sokol mass gymnastics displays before falling into disuse.<br><b>Confusion Killer:</b><br>• <b>Narendra Modi Stadium</b> (Ahmedabad, India — 1,32,000, world's largest cricket and open-seating stadium) vs <b>Melbourne Cricket Ground (MCG)</b> (Australia — ~1,00,024, world's second-largest cricket stadium) vs <b>Eden Gardens</b> (Kolkata, India — ~66,000, historic Indian venue).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Cricket vs Overall Stadium Rankings</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants confuse Melbourne Cricket Ground (MCG) or Eden Gardens as the largest cricket stadium.<br><b>Reality:</b> Following its reconstruction in 2020–2021, <b>Narendra Modi Stadium (Motera, Ahmedabad)</b> surpassed both MCG and Eden Gardens to become the undisputed largest stadium by seating capacity in India and worldwide for cricket.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विश्व के विशालतम सक्रिय स्टेडियम:</b> 1. <b>नरेंद्र मोदी स्टेडियम</b> (अहमदाबाद, भारत) — 1,32,000 दर्शक क्षमता (क्रिकेट/बहुउद्देशीय); 2. <b>रुंगराडो 1 मई स्टेडियम</b> (प्योंगयांग, उत्तर कोरिया) — ~1,14,000 दर्शक; 3. <b>मिशिगन स्टेडियम</b> (एन आर्बर, यूएसए) — 1,07,601 दर्शक।<br>• <b>ऐतिहासिक विशाल मैदान:</b> प्राग (चेक गणराज्य) का स्ट्राहोव स्टेडियम 63,500 वर्ग मीटर में फैला है, जहाँ सामूहिक जिम्नास्टिक प्रदर्शनों के लिए 2.5 लाख लोग एकत्र होते थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नरेंद्र मोदी स्टेडियम</b> (अहमदाबाद — 1,32,000 क्षमता, विश्व का सबसे बड़ा क्रिकेट स्टेडियम) बनाम <b>मेलबर्न क्रिकेट ग्राउंड (MCG)</b> (ऑस्ट्रेलिया — ~1,00,024 क्षमता, दूसरा सबसे बड़ा) बनाम <b>ईडन गार्डन्स</b> (कोलकाता — ~66,000 क्षमता)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्रिकेट बनाम समग्र खेल स्टेडियम रैंकिंग</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र पुराने तथ्यों के आधार पर MCG या ईडन गार्डन्स को सबसे बड़ा क्रिकेट स्टेडियम मान लेते हैं।<br><b>सत्य:</b> 2020-21 के पुनर्निर्माण के बाद <b>नरेंद्र मोदी स्टेडियम (मोटेरा, अहमदाबाद)</b> ने MCG को पीछे छोड़ते हुए विश्व के सबसे बड़े क्रिकेट स्टेडियम का दर्जा हासिल कर लिया है।"
+    },
+    "didYouKnow": {
+      "en": "The 1950 World Cup final between Uruguay and Brazil at the Maracanã officially recorded 173,850 ticketed spectators, but historical estimates indicate that over 199,854 fans were crammed inside the venue, setting an all-time world attendance record for any football match in history.",
+      "hi": "1950 में माराकाना स्टेडियम में उरुग्वे और ब्राजील के बीच खेले गए फीफा विश्व कप फाइनल में आधिकारिक रूप से 1,73,850 टिकटधारी दर्शक दर्ज थे, लेकिन वास्तविक अनुमान के अनुसार 1,99,854 से अधिक लोग उपस्थित थे, जो फुटबॉल इतिहास में किसी एक मैच का अब तक का अटूट दर्शक रिकॉर्ड है।"
+    },
+    "isStarred": true,
+    "subSubject": "Ancient"
+  },
+  {
     "id": "bpsc_aso_1",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -180,7 +345,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_11",
     "subject": "History",
-    "topic": "Indus Valley Civilization (Rakhigarhi DNA)",
+    "topic": "Indus Valley Civilization",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -288,7 +453,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_24",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -342,7 +507,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_25",
     "subject": "History",
-    "topic": "Mahajanapadas",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -394,63 +559,9 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
     "subSubject": "Ancient"
   },
   {
-    "id": "bpsc_aedo_p2_2026_27",
-    "subject": "History",
-    "topic": "Delhi Sultanate (Iltutmish)",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-II",
-      "date": "17 Apr 2026",
-      "shift": "Series P"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-II",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Series P",
-    "q": {
-      "en": "In whose reign were the Mongols seen on the bank of the Indus river for the first time?",
-      "hi": "किसके शासनकाल में मंगोलों को पहली बार सिंधु नदी के तट पर देखा गया था?"
-    },
-    "options": {
-      "en": [
-        "Raziya",
-        "Iltutmish",
-        "Qutubuddin Aibak",
-        "Balban"
-      ],
-      "hi": [
-        "रजिया",
-        "इल्तुतमिश",
-        "कुतुबुद्दीन ऐबक",
-        "बलबन"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept (Mongol Incursion):</b> The Mongols appeared on the banks of the Indus River for the very first time in 1221 CE during the reign of Shams-ud-din Iltutmish.<br>• <b>Mechanism / Historical Context:</b> Genghis Khan, the fierce Mongol leader, chased the fleeing Khwarizm prince, Jalal-ud-din Mangburni, right up to the border of the Indus River when the prince sought asylum in the Delhi Sultanate.<br>• <b>Exam Application:</b> Iltutmish diplomatically refused refuge to Jalal-ud-din, thereby saving the nascent Delhi Sultanate from the wrath of Genghis Khan and securing his fledgling empire from catastrophic destruction.",
-      "hi": "• <b>अवधारणा (मंगोल आक्रमण):</b> शम्स-उद-दीन इल्तुतमिश के शासनकाल में वर्ष 1221 ईस्वी में पहली बार मंगोलों को सिंधु नदी के तट पर देखा गया था।<br>• <b>प्रक्रिया / ऐतिहासिक संदर्भ:</b> ख्वारिज़्म के भागे हुए राजकुमार जलाल-उद-दीन मंगबर्नी का पीछा करते हुए क्रूर मंगोल शासक चंगेज खान सिंधु नदी के तट तक आ पहुँचा था, क्योंकि वह राजकुमार दिल्ली सल्तनत में शरण चाहता था।<br>• <b>परीक्षा अनुप्रयोग:</b> इल्तुतमिश ने कूटनीतिक रूप से जलाल-उद-दीन को शरण देने से इनकार कर दिया, जिससे नवजात दिल्ली सल्तनत चंगेज खान के प्रकोप से बच गई और उसका उभरता हुआ साम्राज्य पूर्ण विनाश से सुरक्षित रहा।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Raziya):</b> Raziya Sultan reigned later (1236–1240 CE) and faced internal nobles' conspiracies and the rebellion of Altunia rather than direct Genghis Khan-led Mongol incursions on the Indus.<br>• <b>Option C (Qutubuddin Aibak):</b> Aibak was the founder of the Slave Dynasty (1206–1210 CE), and during his short tenure, the primary focus was consolidating North Indian territories rather than dealing with the Trans-Oxiana Mongol threat.<br>• <b>Option D (Balban):</b> Balban faced heavy Mongol threats decades later (post-1266 CE) and instituted a robust 'Blood and Iron' policy alongside constructing frontier forts, but he was not the ruler when Mongols first appeared on the Indus in 1221 CE.",
-      "hi": "• <b>विकल्प A (रजिया):</b> रजिया सुल्तान ने बाद में शासन किया (1236–1240 ई.) और उन्हें सिंधु नदी पर चंगेज खान के सीधे मंगोल आक्रमणों के बजाय आंतरिक अमीरों के षड्यंत्रों तथा अल्तूनिया के विद्रोह का सामना करना पड़ा था।<br>• <b>विकल्प C (कुतुबुद्दीन ऐबक):</b> ऐबक गुलाम वंश के संस्थापक थे (1206–1210 ई.) और उनके छोटे कार्यकाल का मुख्य ध्यान उत्तर भारतीय क्षेत्रों को समेकित करने पर था, न कि ट्रांस-ऑक्सियाना के मंगोल खतरे से निपटने पर।<br>• <b>विकल्प द (बलबन):</b> बलबन को दशकों बाद (1266 ई. के बाद) गंभीर मंगोल खतरों का सामना करना पड़ा और उन्होंने सीमावर्ती किलों के निर्माण के साथ कठोर 'लहौ और रक्त की नीति' अपनाई, लेकिन 1221 ई. में जब मंगोल पहली बार सिंधु पर आए थे, तब वे शासक नहीं थे।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Diplomatic Astuteness of Iltutmish:</b> By politely declining asylum to Jalal-ud-din Mangburni, Iltutmish displayed supreme statesmanship, averting the devastating Mongol onslaught that destroyed the Khwarizm Empire.<br>• <b>Consolidation of Delhi Sultanate:</b> Iltutmish is universally recognized as the real consolidator of the Delhi Sultanate, organizing the administrative machinery, introducing the silver <i>Tanka</i> and copper <i>Jital</i>, and establishing the <i>Iqta</i> system.<br>• <b>Genghis Khan's Strategy:</b> Genghis Khan operated with absolute ruthlessness against resisting states, but once his objective (pursuing Mangburni) ended, he withdrew his main forces back across Central Asia, sparing India.<br><b>Confusion Killer:</b><br>• <b>First Mongol Appearance on Indus (1221 CE under Iltutmish)</b> vs <b>Major Mongol Raids and Internal Devastation (During Ala-ud-din Khilji's reign, when generals like Zafar Khan and Malik Kafur defeated them repeatedly)</b> vs <b>Tughlaq Era Mongol Threat (Tarmashirin's invasion during Muhammad bin Tughlaq's reign)</b>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Who Defeated Genghis Khan on the Battlefield in India?</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants believe Iltutmish gathered a massive army and bravely defeated Genghis Khan in a pitched battle on the banks of the Indus.<br><b>Reality:</b> There was <b>no battle fought</b>; Iltutmish avoided war altogether through clever diplomacy by refusing asylum to the fugitive prince, thus giving Genghis Khan no pretext to invade India.<br><b>Trap 2: Tanka and Jital Currency Attribution</b> [BPSC / SSC]<br><b>Myth:</b> Students confuse the introduction of the standard Islamic currency system of Delhi Sultanate with Qutubuddin Aibak.<br><b>Reality:</b> Aibak and early Turkic rulers issued loose token currencies, but the pure silver <i>Tanka</i> and copper <i>Jital</i> were officially introduced and standardized exclusively by <b>Iltutmish</b>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>इल्तुतमिश की कूटनीतिक चतुराई:</b> जलाल-उद-दीन मंगबर्नी को शरण देने से विनम्रता से इनकार करके, इल्तुतमिश ने उत्कृष्ट राजनेता का परिचय दिया और उस विध्वंसक मंगोल आक्रमण को टाल दिया जिसने ख्वारिज़्म साम्राज्य को नष्ट कर दिया था।<br>• <b>दिल्ली सल्तनत का समेकन:</b> इल्तुतमिश को दिल्ली सल्तनत के वास्तविक संस्थापक/समेकितकर्ता के रूप में जाना जाता है, जिन्होंने प्रशासनिक मशीनरी को व्यवस्थित किया, चांदी का <i>टका</i> और तांबे का <i>जीतल</i> चलाया, तथा <i>इक्ता</i> प्रणाली की स्थापना की।<br>• <b>चंगेज खान की रणनीति:</b> चंगेज खान प्रतिरोध करने वाले राज्यों के प्रति अत्यंत क्रूर था, लेकिन जैसे ही उसका उद्देश्य (मंगबर्नी का पीछा करना) पूरा हुआ, उसने अपनी मुख्य सेनाओं को वापस मध्य एशिया बुला लिया और भारत को बख्श दिया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सिंधु पर मंगोलों का पहला आगमन (1221 ई. में इल्तुतमिश के काल में)</b> बनाम <b>बड़े पैमाने पर मंगोल छापे और आंतरिक तबाही (अलाउद्दीन खिलजी के शासनकाल के दौरान, जब जफर खान और मलिक काफूर जैसे सेनापतियों ने उन्हें बार-बार हराया)</b> बनाम <b>तुगलक काल का मंगोल खतरा (मुहम्मद बिन तुगलक के शासनकाल में तरगी/तारमाशिरिन का आक्रमण)</b>।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्या इल्तुतमिश ने युद्ध के मैदान में चंगेज खान को हराया था?</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि इल्तुतमिश ने एक विशाल सेना जुटाई और सिंधु नदी के तट पर एक भीषण युद्ध में चंगेज खान को पराजित किया।<br><b>सत्य:</b> कोई युद्ध <b>नहीं लड़ा गया था</b>; इल्तुतमिश ने भगोड़े राजकुमार को शरण न देकर चंगेज खान को भारत पर आक्रमण करने का कोई बहाना नहीं दिया और चतुराई से युद्ध को टाल दिया।<br><b>Trap 2: टका और जीतल मुद्रा का श्रेय</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र दिल्ली सल्तनत की मानक इस्लामी मुद्रा प्रणाली की शुरुआत कुतुबुद्दीन ऐबक से जोड़ देते हैं।<br><b>सत्य:</b> ऐबक और शुरुआती तुर्क शासकों ने अनियोजित मुद्राएँ जारी कीं, लेकिन शुद्ध चांदी का <i>टका</i> और तांबे का <i>जीतल</i> आधिकारिक तौर पर केवल <b>इल्तुतमिश</b> द्वारा शुरू और मानकीकृत किए गए थे।"
-    },
-    "didYouKnow": {
-      "en": "Genghis Khan is reputed to have respected clever rulers and strategic retreats; because Iltutmish denied shelter to Mangburni without throwing a hostile challenge, the terrifying Mongol storm skirted India entirely, sparing the nascent Indo-Islamic culture from premature devastation.",
-      "hi": "चंगेज खान चतुर शासकों और रणनीतिक संयम का सम्मान करने के लिए जाना जाता था; चूँकि इल्तुतमिश ने शत्रुतापूर्ण चुनौती दिए बिना मंगबर्नी को शरण देने से इनकार कर दिया था, इसलिए भयावह मंगोल आंधी भारत को पूरी तरह से बचाकर निकल गई और नवजात भारत-इस्लामिक संस्कृति अकाल विध्वंस से सुरक्षित रह गई।"
-    },
-    "subSubject": "Ancient"
-  },
-  {
     "id": "bpsc_aedo_p2_2026_37",
     "subject": "History",
-    "topic": "Magadha Empire",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -504,7 +615,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "q_1796741744223_2",
     "subject": "History",
-    "topic": "Vedic Literature",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -556,63 +667,9 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
     "subSubject": "Ancient"
   },
   {
-    "id": "q_1796741744223_15",
-    "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-I",
-      "date": "14 Apr 2026",
-      "shift": "Shift-I"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-I",
-    "difficulty": "Moderate",
-    "year": "2026",
-    "shift": "Shift-I",
-    "q": {
-      "en": "Assertion (A): The tomb of Itimad-ud-Daulah at Agra marks a transition from red sandstone to white marble in Mughal architecture.\nReason (R): It was built by Nur Jahan in memory of her father, Mirza Ghiyas Beg.",
-      "hi": "कथन (A): आगरा में एत्माद-उद-दौला का मकबरा मुगल स्थापत्य कला में लाल बलुआ पत्थर से सफेद संगमरमर की ओर संक्रमण को दर्शाता है।\nकारण (R): इसे नूरजहाँ ने अपने पिता मिर्जा ग्यास बेग की स्मृति में बनवाया था।"
-    },
-    "options": {
-      "en": [
-        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
-        "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
-        "(A) is false but (R) is true",
-        "(A) is true but (R) is false"
-      ],
-      "hi": [
-        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है",
-        "(A) और (R) दोनों सत्य हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
-        "(A) गलत है लेकिन (R) सत्य है",
-        "(A) सत्य है लेकिन (R) गलत है"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The tomb of Itimad-ud-Daulah is a landmark in Mughal architecture, serving as the first major structure to transition from the dominant red sandstone style of Akbar's era to the refined white marble aesthetic of Shah Jahan's period.<br>• <b>Mechanism / Key Facts:</b> Built between 1622 and 1628 by Nur Jahan for her father, Mirza Ghiyas Beg, the tomb is famous for being the first Mughal building to use <i>Pietra Dura</i> (inlay work of semi-precious stones into marble) extensively, marking a shift in material and decorative technique.<br>• <b>Exam Application:</b> Both statements are historically accurate. However, the reason (R) explains the patronage and purpose of the tomb, whereas the assertion (A) describes an architectural stylistic evolution. Since the patronage does not inherently explain the architectural transition, (R) is not the correct explanation of (A).",
-      "hi": "• <b>अवधारणा:</b> एत्माद-उद-दौला का मकबरा मुगल वास्तुकला में एक मील का पत्थर है, जो अकबर के काल की लाल बलुआ पत्थर शैली से शाहजहाँ के काल की परिष्कृत सफेद संगमरमर शैली की ओर संक्रमण का प्रतीक है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> 1622 और 1628 के बीच नूरजहाँ द्वारा अपने पिता मिर्जा ग्यास बेग के लिए निर्मित यह मकबरा, <i>पिएत्रा ड्यूरा</i> (संगमरमर में कीमती पत्थरों की जड़ाई) का बड़े पैमाने पर उपयोग करने वाली पहली मुगल इमारत है, जो सामग्री और सजावटी तकनीक में बदलाव को दर्शाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> दोनों कथन ऐतिहासिक रूप से सत्य हैं। हालाँकि, कारण (R) मकबरे के संरक्षक और उद्देश्य को स्पष्ट करता है, जबकि कथन (A) स्थापत्य शैली के विकास का वर्णन करता है। चूँकि संरक्षण का कार्य स्थापत्य संक्रमण का कारण नहीं है, इसलिए (R), (A) की सही व्याख्या नहीं है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Both true, R is explanation):</b> Incorrect because the patronage (Nur Jahan building it) is a historical fact but does not explain the architectural shift from sandstone to marble.<br>• <b>Option C (A is false, R is true):</b> Incorrect because the assertion (A) is factually correct; it is widely recognized as the 'jewel box' and the first transition point to marble.<br>• <b>Option D (A is true, R is false):</b> Incorrect because the reason (R) is also factually true; the tomb was indeed commissioned by Nur Jahan for her father, Mirza Ghiyas Beg.",
-      "hi": "• <b>विकल्प A (दोनों सत्य, R सही व्याख्या):</b> गलत है क्योंकि संरक्षण (नूरजहाँ द्वारा निर्माण) एक ऐतिहासिक तथ्य है, लेकिन यह लाल बलुआ पत्थर से संगमरमर की ओर स्थापत्य बदलाव का कारण नहीं है।<br>• <b>विकल्प C (A गलत, R सत्य):</b> गलत है क्योंकि कथन (A) तथ्यात्मक रूप से सही है; इसे 'ज्वेल बॉक्स' और संगमरमर की ओर संक्रमण का पहला बिंदु माना जाता है।<br>• <b>विकल्प D (A सत्य, R गलत):</b> गलत है क्योंकि कारण (R) भी तथ्यात्मक रूप से सत्य है; मकबरा वास्तव में नूरजहाँ द्वारा अपने पिता मिर्जा ग्यास बेग के लिए ही बनवाया गया था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Architectural Transition:</b> Akbar's period focused on red sandstone (e.g., Humayun's Tomb, Fatehpur Sikri). Itimad-ud-Daulah acts as a bridge, while Shah Jahan's reign (e.g., Taj Mahal) perfected the white marble style.<br>• <b>Pietra Dura:</b> This technique, also called <i>Parchin Kari</i>, involves embedding cut and polished colored stones into marble to create intricate floral or geometric patterns.<br>• <b>Patronage:</b> Nur Jahan was the daughter of Mirza Ghiyas Beg (Itimad-ud-Daulah), who served as the Wazir (Prime Minister) to Jahangir.<br><b>Confusion Killer:</b><br>• <b>Itimad-ud-Daulah</b> (First use of Pietra Dura, transition to marble) vs <b>Taj Mahal</b> (Peak of marble usage and symmetry). Do not confuse the 'transition' phase with the 'peak' phase.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Marble Building</b> [BPSC / SSC]<br><b>Myth:</b> Students often mistake the Taj Mahal as the first Mughal building made of white marble.<br><b>Reality:</b> Itimad-ud-Daulah's tomb is the first major Mughal structure to fully utilize white marble and inlay work, predating the Taj Mahal by several years.<br><b>Trap 2: Patronage vs Style</b> [CDS / NDA]<br><b>Myth:</b> Assuming that if both statements are true, the reason must be the explanation.<br><b>Reality:</b> Always check if the 'Reason' logically causes the 'Assertion'. Here, the builder's identity is independent of the architectural material choice.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>स्थापत्य संक्रमण:</b> अकबर का काल लाल बलुआ पत्थर पर केंद्रित था (जैसे हुमायूँ का मकबरा, फतेहपुर सीकरी)। एत्माद-उद-दौला एक सेतु का कार्य करता है, जबकि शाहजहाँ का शासन (जैसे ताजमहल) सफेद संगमरमर शैली का चरमोत्कर्ष था।<br>• <b>पिएत्रा ड्यूरा:</b> इस तकनीक को <i>पर्चीन कारी</i> भी कहा जाता है, जिसमें संगमरमर में कटे हुए रंगीन पत्थरों को जड़कर जटिल फूल या ज्यामितीय पैटर्न बनाए जाते हैं।<br>• <b>संरक्षण:</b> नूरजहाँ मिर्जा ग्यास बेग (एत्माद-उद-दौला) की बेटी थी, जो जहाँगीर के वजीर (प्रधानमंत्री) थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>एत्माद-उद-दौला</b> (पिएत्रा ड्यूरा का पहला उपयोग, संगमरमर की ओर संक्रमण) बनाम <b>ताजमहल</b> (संगमरमर के उपयोग और समरूपता का शिखर)। 'संक्रमण' चरण और 'शिखर' चरण में भ्रमित न हों।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहली संगमरमर की इमारत</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर ताजमहल को पहली मुगल संगमरमर की इमारत मान लेते हैं।<br><b>सत्य:</b> एत्माद-उद-दौला का मकबरा पहली प्रमुख मुगल संरचना है जिसने पूरी तरह से सफेद संगमरमर और जड़ाई का काम किया, जो ताजमहल से कई साल पहले बनी थी।<br><b>ट्रैप 2: संरक्षण बनाम शैली</b> [CDS / NDA]<br><b>भ्रम:</b> यह मान लेना कि यदि दोनों कथन सत्य हैं, तो कारण ही व्याख्या होगी।<br><b>सत्य:</b> हमेशा जाँचें कि क्या 'कारण' तार्किक रूप से 'कथन' का कारण बनता है। यहाँ, निर्माता की पहचान स्थापत्य सामग्री के चुनाव से स्वतंत्र है।"
-    },
-    "didYouKnow": {
-      "en": "The tomb of Itimad-ud-Daulah is often referred to as a 'Draft of the Taj Mahal' because it introduced the delicate inlay work and marble aesthetic that would later be perfected on a grand scale in the Taj Mahal. It remains one of the most significant examples of the transition from the robust, masculine architecture of Akbar to the feminine, ornamental style of the later Mughal era.",
-      "hi": "एत्माद-उद-दौला के मकबरे को अक्सर 'ताजमहल का मसौदा' (Draft of the Taj Mahal) कहा जाता है क्योंकि इसने उस नाजुक जड़ाई और संगमरमर की सुंदरता को पेश किया जिसे बाद में ताजमहल में बड़े पैमाने पर पूर्णता दी गई। यह अकबर की मजबूत, मर्दाना वास्तुकला से बाद के मुगल युग की स्त्री-सुलभ, सजावटी शैली में संक्रमण के सबसे महत्वपूर्ण उदाहरणों में से एक है।"
-    },
-    "subSubject": "Ancient"
-  },
-  {
     "id": "q_1796741744223_16",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -774,7 +831,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "q_1796741744223_52",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -822,60 +879,6 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
     "didYouKnow": {
       "en": "The Prayag Prashasti is not just a record of victories; it provides a detailed list of the kings of Dakshinapatha (Southern India) whom Samudragupta defeated but later reinstated as vassals, showcasing his 'Grahana-Moksha-Anugraha' policy (capture, release, and favor). This policy is a classic example of ancient Indian political diplomacy.",
       "hi": "प्रयाग प्रशस्ति केवल विजयों का रिकॉर्ड नहीं है; यह दक्षिणापथ (दक्षिण भारत) के उन राजाओं की विस्तृत सूची प्रदान करती है जिन्हें समुद्रगुप्त ने हराया था लेकिन बाद में उन्हें करद राजा के रूप में बहाल कर दिया था, जो उनकी 'ग्रहण-मोक्ष-अनुग्रह' नीति (पकड़ना, छोड़ना और कृपा करना) को दर्शाता है। यह नीति प्राचीन भारतीय राजनीतिक कूटनीति का एक उत्कृष्ट उदाहरण है।"
-    },
-    "subSubject": "Ancient"
-  },
-  {
-    "id": "q_1796741744223_66",
-    "subject": "History",
-    "topic": "Modern India (Revolutionary Organizations)",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-I",
-      "date": "14 Apr 2026",
-      "shift": "Shift-I"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-I",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Shift-I",
-    "q": {
-      "en": "The Hindustan Socialist Republican Association (HSRA) was founded in 1928 at:",
-      "hi": "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन (HSRA) की स्थापना 1928 में कहाँ हुई थी?"
-    },
-    "options": {
-      "en": [
-        "Kanpur",
-        "Lahore",
-        "Feroz Shah Kotla, Delhi",
-        "Allahabad"
-      ],
-      "hi": [
-        "कानपुर",
-        "लाहौर",
-        "फिरोजशाह कोटला, दिल्ली",
-        "इलाहाबाद"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The HSRA was formed by reorganizing the Hindustan Republican Association (HRA) to incorporate socialist ideals, marking a shift from individual heroism to mass-based revolutionary struggle.<br>• <b>Mechanism / Key Facts:</b> In September 1928, key revolutionaries including Chandrashekhar Azad, Bhagat Singh, Sukhdev, and Bhagwati Charan Vohra met at the ruins of the Feroz Shah Kotla ground in Delhi to finalize the new name and manifesto.<br>• <b>Exam Application:</b> This event is a landmark in Indian revolutionary history. BPSC and other state exams frequently test the location (Feroz Shah Kotla) and the year (1928) to distinguish it from the earlier HRA formation.",
-      "hi": "• <b>अवधारणा:</b> HSRA का गठन हिंदुस्तान रिपब्लिकन एसोसिएशन (HRA) को पुनर्गठित करके किया गया था ताकि इसमें समाजवादी आदर्शों को शामिल किया जा सके, जो व्यक्तिगत वीरता से जन-आधारित क्रांतिकारी संघर्ष की ओर एक बदलाव था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सितंबर 1928 में, चंद्रशेखर आजाद, भगत सिंह, सुखदेव और भगवती चरण वोहरा सहित प्रमुख क्रांतिकारियों ने दिल्ली के फिरोजशाह कोटला मैदान के खंडहरों में मुलाकात की और नए नाम और घोषणापत्र को अंतिम रूप दिया।<br>• <b>परीक्षा अनुप्रयोग:</b> यह घटना भारतीय क्रांतिकारी इतिहास में एक मील का पत्थर है। BPSC और अन्य राज्य परीक्षाएं अक्सर स्थान (फिरोजशाह कोटला) और वर्ष (1928) के बारे में पूछती हैं ताकि इसे पहले हुए HRA गठन से अलग किया जा सके।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Kanpur):</b> This is where the HRA (Hindustan Republican Association) was founded in October 1924 by Sachindra Nath Sanyal and Jogesh Chandra Chatterjee, not the HSRA.<br>• <b>Option B (Lahore):</b> While the Lahore Conspiracy Case (1929) involved HSRA members, the organization was not founded here; it was the site of the trial and execution of Bhagat Singh, Sukhdev, and Rajguru.<br>• <b>Option D (Allahabad):</b> This is where Chandrashekhar Azad died fighting the police at Alfred Park in 1931, but it is not the site of the HSRA's founding.",
-      "hi": "• <b>विकल्प A (कानपुर):</b> यहाँ अक्टूबर 1924 में सचिंद्र नाथ सान्याल और योगेश चंद्र चटर्जी द्वारा HRA (हिंदुस्तान रिपब्लिकन एसोसिएशन) की स्थापना की गई थी, न कि HSRA की।<br>• <b>विकल्प B (लाहौर):</b> हालाँकि लाहौर षड्यंत्र केस (1929) में HSRA के सदस्य शामिल थे, लेकिन संगठन की स्थापना यहाँ नहीं हुई थी; यह भगत सिंह, सुखदेव और राजगुरु के मुकदमे और फांसी का स्थल था।<br>• <b>विकल्प D (इलाहाबाद):</b> यहाँ 1931 में अल्फ्रेड पार्क में चंद्रशेखर आजाद पुलिस से लड़ते हुए शहीद हुए थे, लेकिन यह HSRA की स्थापना का स्थल नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>HRA vs HSRA:</b> HRA (1924, Kanpur) focused on armed revolution; HSRA (1928, Delhi) added 'Socialist' to its name, reflecting the influence of Marxist-Leninist ideology and the need for a socio-economic revolution alongside political independence.<br>• <b>Key Leaders:</b> The core leadership of HSRA included Chandrashekhar Azad (Commander-in-Chief), Bhagat Singh, Sukhdev, and Bhagwati Charan Vohra (who drafted the 'Philosophy of the Bomb').<br><b>Confusion Killer:</b><br>• <b>HRA (1924)</b> was founded by Sanyal/Chatterjee in Kanpur vs <b>HSRA (1928)</b> was founded by Azad/Bhagat Singh in Delhi. The addition of 'Socialist' is the key differentiator.<br><b>Examiner's Trap Zone:</b><br>• <b>Trap 1: HRA vs HSRA Location</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse the founding locations of HRA (Kanpur) and HSRA (Delhi).<br><b>Reality:</b> Always remember the 'S' (Socialist) was added in Delhi (1928), while the original HRA was formed in Kanpur (1924).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>HRA बनाम HSRA:</b> HRA (1924, कानपुर) सशस्त्र क्रांति पर केंद्रित था; HSRA (1928, दिल्ली) ने अपने नाम में 'सोशलिस्ट' जोड़ा, जो मार्क्सवादी-लेनिनवादी विचारधारा के प्रभाव और राजनीतिक स्वतंत्रता के साथ-साथ सामाजिक-आर्थिक क्रांति की आवश्यकता को दर्शाता है।<br>• <b>प्रमुख नेता:</b> HSRA के मुख्य नेतृत्व में चंद्रशेखर आजाद (कमांडर-इन-चीफ), भगत सिंह, सुखदेव और भगवती चरण वोहरा (जिन्होंने 'फिलॉसफी ऑफ द बॉम्ब' का मसौदा तैयार किया) शामिल थे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>HRA (1924)</b> की स्थापना सान्याल/चटर्जी ने कानपुर में की थी बनाम <b>HSRA (1928)</b> की स्थापना आजाद/भगत सिंह ने दिल्ली में की थी। 'सोशलिस्ट' शब्द का जुड़ना ही मुख्य अंतर है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br>• <b>ट्रैप 1: HRA बनाम HSRA स्थान</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर HRA (कानपुर) और HSRA (दिल्ली) के स्थापना स्थलों को लेकर भ्रमित हो जाते हैं।<br><b>सत्य:</b> हमेशा याद रखें कि 'S' (सोशलिस्ट) दिल्ली (1928) में जोड़ा गया था, जबकि मूल HRA का गठन कानपुर (1924) में हुआ था।"
-    },
-    "didYouKnow": {
-      "en": "The manifesto of the HSRA, titled 'The Philosophy of the Bomb', was written by Bhagwati Charan Vohra. It was a direct response to Mahatma Gandhi's article 'The Cult of the Bomb', which criticized the revolutionary movement, and it aimed to justify the necessity of revolutionary violence against colonial oppression.",
-      "hi": "HSRA का घोषणापत्र, जिसका शीर्षक 'फिलॉसफी ऑफ द बॉम्ब' (बम का दर्शन) था, भगवती चरण वोहरा द्वारा लिखा गया था। यह महात्मा गांधी के लेख 'द कल्ट ऑफ द बॉम्ब' का सीधा जवाब था, जिसमें क्रांतिकारी आंदोलन की आलोचना की गई थी, और इसका उद्देश्य औपनिवेशिक दमन के खिलाफ क्रांतिकारी हिंसा की आवश्यकता को सही ठहराना था।"
     },
     "subSubject": "Ancient"
   },
@@ -936,7 +939,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "q_1796741744223_95",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -990,7 +993,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_11",
     "subject": "History",
-    "topic": "Vedic Period",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1044,7 +1047,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_13",
     "subject": "History",
-    "topic": "Mauryan Empire (Ashoka)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1098,7 +1101,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_14",
     "subject": "History",
-    "topic": "Kushana Dynasty (Kanishka)",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1152,7 +1155,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_22",
     "subject": "History",
-    "topic": "Mauryan Art & Bihar History",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1206,7 +1209,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_23",
     "subject": "History",
-    "topic": "Magadha Empire & Mahajanapadas",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1260,7 +1263,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p1_1_1",
     "subject": "History",
-    "topic": "Human Evolution & Prehistory",
+    "topic": "Pre-History & Stone Age",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1316,7 +1319,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p1_2_2",
     "subject": "History",
-    "topic": "Human Evolution & Prehistory",
+    "topic": "Pre-History & Stone Age",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1370,7 +1373,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p1_3_3",
     "subject": "History",
-    "topic": "Human Evolution & Prehistory",
+    "topic": "Pre-History & Stone Age",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -1426,7 +1429,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p1_4_4",
     "subject": "History",
-    "topic": "Human Evolution & Prehistory",
+    "topic": "Pre-History & Stone Age",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -1480,7 +1483,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p1_5_5",
     "subject": "History",
-    "topic": "Human Evolution & Prehistory",
+    "topic": "Pre-History & Stone Age",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -1534,7 +1537,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p2_1_6",
     "subject": "History",
-    "topic": "Human Evolution & Prehistory",
+    "topic": "Pre-History & Stone Age",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "",
@@ -2356,7 +2359,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p4_4_2",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2410,7 +2413,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p4_5_3",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2464,7 +2467,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p4_6_4",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2518,7 +2521,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p4_7_5",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2572,7 +2575,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p4_8_6",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2626,7 +2629,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p5_1_7",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Pre-History & Stone Age",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -2682,7 +2685,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p5_2_8",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -2736,7 +2739,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p5_3_9",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -2790,7 +2793,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p5_4_10",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Vedic & Later Vedic Period",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -3120,7 +3123,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p6_4_6",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -3174,7 +3177,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p6_5_7",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3228,7 +3231,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p6_6_8",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -3284,7 +3287,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p6_7_9",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -3340,7 +3343,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p6_8_10",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -3396,7 +3399,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p7_1_11",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3450,7 +3453,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p7_2_12",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3506,7 +3509,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p7_3_13",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3560,7 +3563,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p7_4_14",
     "subject": "History",
-    "topic": "Buddhism & Buddhist Councils",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4053,7 +4056,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p8_6_23",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4545,7 +4548,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p10_1_9",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Buddhism & Jainism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4651,117 +4654,9 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
     "subSubject": "Ancient"
   },
   {
-    "id": "gc_history_p10_3_1",
-    "subject": "History",
-    "topic": "Bhakti & Sufi Movements",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1994",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1994",
-    "shift": "",
-    "q": {
-      "en": "Whose contribution was greatest in the development of the Bhagavata sect?",
-      "hi": "भागवत संप्रदाय के विकास में किसकी देन अत्यधिक थी?"
-    },
-    "options": {
-      "en": [
-        "Parthians",
-        "Indo-Greeks",
-        "Kushanas",
-        "Guptas"
-      ],
-      "hi": [
-        "पार्थियन",
-        "हिंद-यूनानी लोग",
-        "कुषाण",
-        "गुप्त"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Background & Rise of Bhagavata:</b> The Bhagavata sect, centered on the worship of Vasudeva-Krishna, evolved from the earlier Vedic traditions and the Pancharatra cult. It gained significant momentum during the post-Mauryan period but reached its zenith under the Gupta dynasty.<br>• <b>The Gupta Patronage:</b> The Gupta rulers were staunch Vaishnavas who elevated the Bhagavata sect to the status of a state religion. Most Gupta monarchs, including Chandragupta II and Samudragupta, adopted the title 'Paramabhagavata' (Supreme Devotee of Vishnu).<br>• <b>Historical Outcome:</b> During the Gupta era (circa 319–550 CE), the sect was formalized through the synthesis of Vedic rituals and Puranic devotion. The construction of numerous Vishnu temples and the widespread use of the Garuda emblem on royal coins solidified the sect's dominance in Indian religious life.",
-      "hi": "• <b>पृष्ठभूमि और भागवत का उदय:</b> वासुदेव-कृष्ण की पूजा पर केंद्रित भागवत संप्रदाय का विकास प्रारंभिक वैदिक परंपराओं और पांचरात्र पंथ से हुआ। इसने मौर्योत्तर काल में गति पकड़ी, लेकिन गुप्त राजवंश के दौरान यह अपने चरमोत्कर्ष पर पहुँचा।<br>• <b>गुप्त संरक्षण:</b> गुप्त शासक कट्टर वैष्णव थे जिन्होंने भागवत संप्रदाय को राज्य धर्म का दर्जा दिया। चंद्रगुप्त द्वितीय और समुद्रगुप्त सहित अधिकांश गुप्त सम्राटों ने 'परमभागवत' की उपाधि धारण की।<br>• <b>ऐतिहासिक परिणाम:</b> गुप्त काल (लगभग 319–550 ईस्वी) के दौरान, वैदिक अनुष्ठानों और पौराणिक भक्ति के समन्वय से इस संप्रदाय को औपचारिक रूप दिया गया। विष्णु मंदिरों के निर्माण और शाही सिक्कों पर गरुड़ के प्रतीक के व्यापक उपयोग ने भारतीय धार्मिक जीवन में इस संप्रदाय की प्रधानता को स्थापित किया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Parthians):</b> The Parthians (Pahlavas) were primarily focused on consolidating their rule in the northwestern regions and did not contribute significantly to the theological development of the Bhagavata sect.<br>• <b>Option B (Indo-Greeks):</b> While the Indo-Greek ruler Heliodorus (at Besnagar) is famous for erecting a Garuda pillar in honor of Vasudeva, their overall contribution to the systemic development of the sect was limited compared to the Guptas.<br>• <b>Option C (Kushanas):</b> The Kushanas, particularly Kanishka, were major patrons of Buddhism and Shaivism, and their influence on the development of the Vaishnava-Bhagavata tradition was minimal.",
-      "hi": "• <b>विकल्प A (पार्थियन):</b> पार्थियन (पहलव) मुख्य रूप से उत्तर-पश्चिमी क्षेत्रों में अपने शासन को मजबूत करने पर केंद्रित थे और उन्होंने भागवत संप्रदाय के वैचारिक विकास में कोई महत्वपूर्ण योगदान नहीं दिया।<br>• <b>विकल्प B (हिंद-यूनानी लोग):</b> हालांकि हिंद-यूनानी शासक हेलियोडोरस (बेस नगर में) वासुदेव के सम्मान में गरुड़ स्तंभ स्थापित करने के लिए प्रसिद्ध हैं, लेकिन गुप्तों की तुलना में संप्रदाय के व्यवस्थित विकास में उनका योगदान सीमित था।<br>• <b>विकल्प C (कुषाण):</b> कुषाण, विशेष रूप से कनिष्क, बौद्ध धर्म और शैव धर्म के प्रमुख संरक्षक थे, और वैष्णव-भागवत परंपरा के विकास पर उनका प्रभाव नगण्य था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Early Vedic/Pancharatra Roots → Heliodorus Pillar (2nd Century BCE) → Gupta Golden Age (4th–6th Century CE) → Puranic Vaishnavism.<br>• <b>State Religion:</b> The Guptas were the first to make Vaishnavism the official state religion, marking a shift from the Buddhist patronage of the Mauryas and Kushanas.<br>• <b>Bihar Linkage:</b> The Gupta heartland included Magadha (Bihar), where the Vaishnava influence is reflected in the architectural remnants and inscriptions found in the region.<br><b>Confusion Killer:</b><br>• <b>Heliodorus (Indo-Greek) vs. Gupta Rulers:</b> Heliodorus is a <i>devotee</i> who provides the earliest epigraphic evidence of the sect, whereas the Guptas are the <i>institutional patrons</i> who transformed it into a pan-Indian state religion.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Origin vs. Development</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the <i>origin</i> of the Bhagavata sect (which lies in the pre-Gupta era) with its <i>greatest development</i> (which occurred under the Guptas).<br><b>Reality:</b> While the sect existed earlier, the Guptas provided the structural, literary, and political framework that defined its classical form.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> प्रारंभिक वैदिक/पांचरात्र जड़ें → हेलियोडोरस स्तंभ (दूसरी शताब्दी ईसा पूर्व) → गुप्त स्वर्ण युग (चौथी-छठी शताब्दी ईस्वी) → पौराणिक वैष्णववाद।<br>• <b>राज्य धर्म:</b> गुप्त पहले शासक थे जिन्होंने वैष्णववाद को आधिकारिक राज्य धर्म बनाया, जो मौर्यों और कुषाणों के बौद्ध संरक्षण से एक बड़ा बदलाव था।<br>• <b>बिहार संबंध:</b> गुप्त साम्राज्य का केंद्र मगध (बिहार) था, जहाँ वैष्णव प्रभाव इस क्षेत्र में पाए गए स्थापत्य अवशेषों और शिलालेखों में स्पष्ट रूप से झलकता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>हेलियोडोरस (हिंद-यूनानी) बनाम गुप्त शासक:</b> हेलियोडोरस एक <i>भक्त</i> थे जिन्होंने संप्रदाय का सबसे प्रारंभिक पुरालेखीय प्रमाण दिया, जबकि गुप्त <i>संस्थागत संरक्षक</i> थे जिन्होंने इसे अखिल भारतीय राज्य धर्म में बदल दिया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: उत्पत्ति बनाम विकास</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर भागवत संप्रदाय की <i>उत्पत्ति</i> (जो गुप्त-पूर्व काल में है) और इसके <i>सर्वाधिक विकास</i> (जो गुप्तों के अधीन हुआ) के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> हालांकि संप्रदाय पहले से मौजूद था, लेकिन गुप्तों ने वह संरचनात्मक, साहित्यिक और राजनीतिक ढांचा प्रदान किया जिसने इसके शास्त्रीय स्वरूप को परिभाषित किया।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Besnagar Evidence:</b> The Heliodorus Pillar (c. 113 BCE) is the earliest archaeological evidence of a Greek adopting the Bhagavata faith, where the ambassador calls himself a 'Bhagavata' (devotee of Vasudeva).<br>• <b>Gupta Numismatic Devotion:</b> Gupta gold coins (Dinara) frequently depict the king as a devotee of Vishnu, often showing the king holding a Garuda-dhvaja (standard), symbolizing the divine authority of the monarch under the protection of the Bhagavata sect.",
-      "hi": "• <b>बेस नगर का प्रमाण:</b> हेलियोडोरस स्तंभ (लगभग 113 ईसा पूर्व) भागवत धर्म को अपनाने वाले किसी यूनानी का सबसे प्रारंभिक पुरातात्विक प्रमाण है, जहाँ राजदूत खुद को 'भागवत' (वासुदेव का भक्त) कहता है।<br>• <b>गुप्त सिक्कों पर भक्ति:</b> गुप्त स्वर्ण मुद्राएं (दीनार) अक्सर राजा को विष्णु के भक्त के रूप में चित्रित करती हैं, जिसमें राजा को गरुड़-ध्वज धारण किए हुए दिखाया गया है, जो भागवत संप्रदाय के संरक्षण में सम्राट के दैवीय अधिकार का प्रतीक है।"
-    },
-    "subSubject": "Ancient"
-  },
-  {
-    "id": "gc_history_p10_4_2",
-    "subject": "History",
-    "topic": "Bhakti & Sufi Movements",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "Nathpanthis, Siddhas and Yogis popularized the Bhakti religion in which region?",
-      "hi": "नाथपंथियों, सिद्धों और योगियों ने भक्ति धर्म को किस क्षेत्र में लोकप्रिय बनाया?"
-    },
-    "options": {
-      "en": [
-        "North India",
-        "South India",
-        "East India",
-        "West India"
-      ],
-      "hi": [
-        "उत्तर भारत",
-        "दक्षिण भारत",
-        "पूर्व भारत",
-        "पश्चिम भारत"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Background & Ideology:</b> The Nathpanthis, Siddhas, and Yogis emerged as a counter-culture movement challenging the rigid caste hierarchies and complex Vedic rituals of the medieval period. They advocated for <i>Nirguna</i> (formless) devotion, emphasizing the realization of the divine through internal meditation rather than external temple worship.<br>• <b>Main Event & Spread:</b> During the 10th to 14th centuries, these groups gained significant influence across the Indo-Gangetic plains. By utilizing vernacular languages and simple logic, they made spiritual practices accessible to the common masses, effectively laying the foundational bedrock for the later Bhakti movement in North India.<br>• <b>Historical Outcome:</b> Their emphasis on <i>Hatha Yoga</i> and mental discipline created a bridge between the ascetic traditions of the past and the devotional fervor of the later Bhakti saints like Kabir and Guru Nanak, who continued to critique orthodox religious practices.",
-      "hi": "• <b>पृष्ठभूमि और विचारधारा:</b> नाथपंथी, सिद्ध और योगी मध्यकालीन युग के कठोर जाति पदानुक्रम और जटिल वैदिक अनुष्ठानों को चुनौती देने वाले एक प्रति-सांस्कृतिक आंदोलन के रूप में उभरे। उन्होंने <i>निर्गुण</i> भक्ति की वकालत की, जिसमें बाहरी मंदिर पूजा के बजाय आंतरिक ध्यान के माध्यम से ईश्वर की प्राप्ति पर जोर दिया गया।<br>• <b>मुख्य घटना और विस्तार:</b> 10वीं से 14वीं शताब्दी के दौरान, इन समूहों ने गंगा के मैदानी इलाकों में व्यापक प्रभाव प्राप्त किया। स्थानीय भाषाओं और सरल तर्क का उपयोग करके, उन्होंने आध्यात्मिक प्रथाओं को आम जनता के लिए सुलभ बनाया, जिसने उत्तर भारत में बाद के भक्ति आंदोलन के लिए आधार तैयार किया।<br>• <b>ऐतिहासिक परिणाम:</b> <i>हठ योग</i> और मानसिक अनुशासन पर उनके जोर ने अतीत की तपस्वी परंपराओं और बाद के भक्ति संतों जैसे कबीर और गुरु नानक के बीच एक सेतु का काम किया, जिन्होंने रूढ़िवादी धार्मिक प्रथाओं की आलोचना जारी रखी।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (South India):</b> South India was the birthplace of the Alvars (Vaishnava) and Nayanars (Shaiva) who pioneered the Bhakti movement between the 7th and 9th centuries, distinct from the Nathpanthi tradition.<br>• <b>Option C (East India):</b> While Siddhas had a presence in Bengal and Bihar, the specific movement of Nathpanthis and Yogis as a pan-regional force is historically categorized as a North Indian phenomenon.<br>• <b>Option D (West India):</b> West India (Maharashtra/Gujarat) became the center of the Varkari tradition and the Bhakti movement led by saints like Jnaneshwar and Namdev, which evolved separately from the Nathpanthi ascetic tradition.",
-      "hi": "• <b>विकल्प B (दक्षिण भारत):</b> दक्षिण भारत अलवारों (वैष्णव) और नयनारों (शैव) की जन्मभूमि था, जिन्होंने 7वीं से 9वीं शताब्दी के बीच भक्ति आंदोलन की शुरुआत की थी, जो नाथपंथी परंपरा से भिन्न है।<br>• <b>विकल्प C (पूर्व भारत):</b> यद्यपि सिद्धों की उपस्थिति बंगाल और बिहार में थी, लेकिन नाथपंथियों और योगियों का विशिष्ट आंदोलन एक अखिल-क्षेत्रीय शक्ति के रूप में ऐतिहासिक रूप से उत्तर भारतीय घटना के रूप में वर्गीकृत है।<br>• <b>विकल्प D (पश्चिम भारत):</b> पश्चिम भारत (महाराष्ट्र/गुजरात) वारकरी परंपरा और ज्ञानेश्वर व नामदेव जैसे संतों के नेतृत्व वाले भक्ति आंदोलन का केंद्र बना, जो नाथपंथी तपस्वी परंपरा से अलग विकसित हुआ।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Alvars/Nayanars (7th–9th Century) → Nathpanthis/Siddhas (10th–14th Century) → Kabir/Nanak/Chaitanya (15th–16th Century).<br>• <b>Core Philosophy:</b> These groups rejected the authority of the Vedas and the Brahmanical priesthood, advocating for <i>Shunya</i> (void) and the liberation of the soul through physical control (Yoga).<br>• <b>Bihar Linkage:</b> The Siddhas (specifically the 84 Mahasiddhas) had deep roots in the monastic culture of Bihar, influencing the early development of vernacular literature (Charyapada).<br><b>Confusion Killer:</b><br>• <b>Nathpanthis vs. Alvars/Nayanars:</b> Nathpanthis focused on <i>Hatha Yoga</i> and asceticism (Nirguna), whereas Alvars/Nayanars focused on emotional devotion to Vishnu/Shiva (Saguna).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Regional Overlap</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume Bhakti movement started simultaneously across India.<br><b>Reality:</b> It originated in the South (Alvars/Nayanars) and moved North, where it was heavily influenced by the existing Nathpanthi and Sufi traditions.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> अलवार/नयनार (7वीं-9वीं शताब्दी) → नाथपंथी/सिद्ध (10वीं-14वीं शताब्दी) → कबीर/नानक/चैतन्य (15वीं-16वीं शताब्दी)।<br>• <b>मूल दर्शन:</b> इन समूहों ने वेदों और ब्राह्मणवादी पुरोहित वर्ग के अधिकार को अस्वीकार कर दिया और <i>शून्य</i> तथा शारीरिक नियंत्रण (योग) के माध्यम से आत्मा की मुक्ति की वकालत की।<br>• <b>बिहार लिंक:</b> सिद्धों (विशेषकर 84 महासिद्धों) की जड़ें बिहार की मठवासी संस्कृति में गहरी थीं, जिसने स्थानीय साहित्य (चर्यापद) के शुरुआती विकास को प्रभावित किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नाथपंथी बनाम अलवार/नयनार:</b> नाथपंथियों ने <i>हठ योग</i> और तपस्या (निर्गुण) पर ध्यान केंद्रित किया, जबकि अलवार/नयनारों ने विष्णु/शिव के प्रति भावनात्मक भक्ति (सगुण) पर ध्यान केंद्रित किया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्षेत्रीय अतिव्याप्ति (Regional Overlap)</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मानते हैं कि भक्ति आंदोलन पूरे भारत में एक साथ शुरू हुआ।<br><b>सत्य:</b> इसकी उत्पत्ति दक्षिण (अलवार/नयनार) में हुई और यह उत्तर की ओर बढ़ा, जहाँ यह पहले से मौजूद नाथपंथी और सूफी परंपराओं से अत्यधिक प्रभावित हुआ।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The 84 Mahasiddhas:</b> The Siddha tradition, which heavily influenced the Nathpanthis, is famously associated with the 84 Mahasiddhas, many of whom were believed to be historical figures who attained spiritual perfection through tantric and yogic practices in the regions of Bihar and Bengal.<br>• <b>Etymology of 'Nath':</b> The term 'Nath' literally means 'Lord' or 'Master', reflecting the sect's focus on mastering the body and mind to achieve a state of divine consciousness, a practice that remains a core component of Indian yogic heritage today.",
-      "hi": "• <b>84 महासिद्ध:</b> सिद्ध परंपरा, जिसने नाथपंथियों को गहराई से प्रभावित किया, प्रसिद्ध रूप से 84 महासिद्धों से जुड़ी है। माना जाता है कि इनमें से कई ऐतिहासिक व्यक्ति थे जिन्होंने बिहार और बंगाल के क्षेत्रों में तांत्रिक और योगिक प्रथाओं के माध्यम से आध्यात्मिक पूर्णता प्राप्त की थी।<br>• <b>'नाथ' की व्युत्पत्ति:</b> 'नाथ' शब्द का शाब्दिक अर्थ 'स्वामी' या 'मालिक' है, जो शरीर और मन को नियंत्रित करके दिव्य चेतना की स्थिति प्राप्त करने पर इस संप्रदाय के ध्यान को दर्शाता है, जो आज भी भारतीय योग विरासत का एक मुख्य घटक है।"
-    },
-    "subSubject": "Ancient"
-  },
-  {
     "id": "gc_history_p10_5_1",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4818,7 +4713,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p10_6_2",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4875,7 +4770,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p10_7_3",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -4931,7 +4826,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p10_8_4",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4985,7 +4880,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p11_1_5",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -5042,7 +4937,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p11_2_6",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -5098,7 +4993,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p11_3_7",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -5152,7 +5047,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p11_4_8",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -5206,7 +5101,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p11_5_9",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -5262,7 +5157,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p11_6_10",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5316,7 +5211,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p11_7_11",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -5370,7 +5265,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p11_8_12",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -5424,7 +5319,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p12_1_13",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5478,7 +5373,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p12_2_14",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5534,7 +5429,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p12_3_15",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5588,7 +5483,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p12_4_16",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5642,7 +5537,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p12_5_17",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5698,7 +5593,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p12_6_18",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5754,7 +5649,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p12_7_19",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5808,7 +5703,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p12_8_20",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5865,7 +5760,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p13_1_21",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5919,7 +5814,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p13_2_22",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5975,7 +5870,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p13_3_23",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -6029,7 +5924,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p13_4_1",
     "subject": "History",
-    "topic": "Foreign Invasions (Alexander)",
+    "topic": "Mahajanapadas & Rise of Magadha",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6083,7 +5978,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p13_5_1",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6137,7 +6032,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p13_6_2",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -6193,7 +6088,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p13_7_3",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -6247,7 +6142,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p14_1_4",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6301,7 +6196,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p14_2_5",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6355,7 +6250,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p14_3_6",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6411,7 +6306,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p14_4_7",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6465,7 +6360,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p14_5_8",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6519,7 +6414,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p14_6_9",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6573,7 +6468,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p15_1_10",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6627,7 +6522,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p15_2_11",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -6683,7 +6578,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p15_3_12",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6737,7 +6632,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p15_4_13",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6791,7 +6686,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p15_5_14",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6847,7 +6742,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p15_6_15",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6903,7 +6798,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p15_7_16",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6957,7 +6852,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p16_1_17",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "70th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -7011,7 +6906,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p16_2_18",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7065,7 +6960,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p16_3_19",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -7121,7 +7016,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p16_4_20",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "",
@@ -7175,7 +7070,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p16_5_21",
     "subject": "History",
-    "topic": "Ancient India (Ashokan Edicts)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -7229,7 +7124,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p16_7_23",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7283,7 +7178,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p16_8_24",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -7337,7 +7232,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p16_9_25",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7393,7 +7288,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p17_1_26",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7447,7 +7342,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p17_2_1",
     "subject": "History",
-    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7501,7 +7396,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p17_3_2",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7555,7 +7450,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p17_4_3",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -7611,7 +7506,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p17_5_4",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7665,7 +7560,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p17_6_5",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7719,7 +7614,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_1_1",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7773,7 +7668,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_2_2",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -7827,7 +7722,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_3_3",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -7883,7 +7778,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_4_4",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7937,7 +7832,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_6_6",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -7993,7 +7888,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_7_7",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -8049,7 +7944,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_8_8",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8105,7 +8000,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_9_9",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -8159,7 +8054,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_10_1",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam",
@@ -8215,7 +8110,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_11_2",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8269,7 +8164,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p18_12_3",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8323,7 +8218,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p19_1_4",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8377,7 +8272,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p19_2_5",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8431,7 +8326,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p19_3_6",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8485,7 +8380,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p19_4_7",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8539,7 +8434,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p19_5_8",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8593,7 +8488,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p19_6_9",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8647,7 +8542,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_1_10",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -8703,7 +8598,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_2_11",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "62nd BPSC",
       "stage": "Pre",
@@ -8759,7 +8654,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_3_12",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -8813,7 +8708,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_4_13",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -8869,7 +8764,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_5_14",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -8923,7 +8818,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_6_15",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -8977,7 +8872,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_7_16",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -9031,7 +8926,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_8_17",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "62nd BPSC",
       "stage": "Pre",
@@ -9087,7 +8982,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p20_9_18",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -9141,7 +9036,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p21_1_19",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9197,7 +9092,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p21_2_20",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9253,7 +9148,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p21_3_21",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9309,7 +9204,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p21_4_22",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9365,7 +9260,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p21_5_23",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9421,7 +9316,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p21_6_24",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9477,7 +9372,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p22_1_25",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -9531,7 +9426,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p22_2_26",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9585,7 +9480,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p22_3_27",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9639,7 +9534,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p22_4_28",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9693,7 +9588,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p22_5_29",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -9749,7 +9644,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p22_6_30",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -9805,7 +9700,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p23_1_31",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -9861,7 +9756,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p23_2_32",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -9918,7 +9813,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p23_3_1",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Mauryan Empire",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -10026,7 +9921,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p23_6_4",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -10080,7 +9975,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p23_7_5",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Post-Mauryan Period",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -10136,7 +10031,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p24_1_6",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -10192,7 +10087,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p24_2_7",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10248,7 +10143,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p24_3_8",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -10304,7 +10199,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p24_4_9",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10360,7 +10255,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p24_5_10",
     "subject": "History",
-    "topic": "Art & Architecture (Mughal Period)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -10416,7 +10311,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p24_6_11",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10472,7 +10367,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p25_1_1",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10528,7 +10423,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p25_2_2",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10584,7 +10479,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p25_3_3",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10640,7 +10535,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p25_4_4",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Assistant",
@@ -10696,7 +10591,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p25_5_5",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10752,7 +10647,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p25_6_6",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10808,7 +10703,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p25_7_7",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10864,7 +10759,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p25_8_8",
     "subject": "History",
-    "topic": "Gupta Empire",
+    "topic": "South Indian & Regional Dynasties",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10920,7 +10815,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p26_1_1",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10976,7 +10871,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p26_2_2",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11030,7 +10925,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p26_3_3",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11084,7 +10979,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p26_4_4",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11138,7 +11033,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p27_1_5",
     "subject": "History",
-    "topic": "Foreign Invasions (Alexander)",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11192,7 +11087,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p27_2_6",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC Auditor",
       "stage": "",
@@ -11246,7 +11141,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p27_3_7",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "",
@@ -11300,7 +11195,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p27_4_8",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11354,7 +11249,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p27_5_9",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11410,7 +11305,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p27_6_10",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11464,7 +11359,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p28_1_11",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11518,7 +11413,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p28_2_12",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "",
@@ -11572,7 +11467,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p28_3_13",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -11628,7 +11523,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p28_6_16",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -11682,7 +11577,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p28_7_17",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -11736,7 +11631,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p28_8_18",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -11792,7 +11687,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p28_9_19",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -11846,7 +11741,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p29_1_20",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11900,7 +11795,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p29_2_21",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11954,7 +11849,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p29_3_22",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12008,7 +11903,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p29_6_3",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12062,7 +11957,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p30_1_4",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12116,7 +12011,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p30_2_5",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12172,7 +12067,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p30_3_6",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12226,7 +12121,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p30_5_8",
     "subject": "History",
-    "topic": "Ancient Universities of Bihar",
+    "topic": "Gupta & Post-Gupta Period",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12282,7 +12177,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p137_3_48",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -12338,7 +12233,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p138_1_1",
     "subject": "History",
-    "topic": "Ancient India",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12392,7 +12287,7 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
   {
     "id": "gc_history_p144_7_2",
     "subject": "History",
-    "topic": "Bihar Special (Ancient & Medieval)",
+    "topic": "Ancient Art, Architecture & Inscriptions",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12444,6 +12339,829 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
       "hi": "• <b>चित्रकूट की भूगर्भीय प्राचीनता व शैलचित्र:</b> भूवैज्ञानिक दृष्टि से चित्रकूट की पहाड़ियाँ 1.4 अरब वर्ष से भी अधिक प्राचीन विंध्य बलुआ पत्थर और चूना पत्थर से निर्मित हैं; यहाँ की कर्वी एवं पयस्विनी घाटियों में प्रागैतिहासिक मध्यपाषाण कालीन (Mesolithic) शैलचित्रों की खोज हुई है।<br>• <b>अब्दुल रहीम खान-ए-खाना का आश्रय स्थल:</b> 17वीं शताब्दी के आरंभ में जब अकबर के नवरत्न कवि रहीम का जहाँगीर से मनमुटाव हुआ, तो उन्होंने चित्रकूट के बीहड़ वनों में शरण ली थी और प्रसिद्ध दोहा लिखा था: <i>'चित्रकूट में रमि रहे, रहिमन अवध-नरेस। जाहि पर बिपदा परत है, सो आवत यह देस॥'</i>"
     },
     "isStarred": true,
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "bpsc_aso_8",
+    "subject": "History",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which famous ancient Indian physician is considered one of the principal contributors to Ayurveda and authored 'Samhita'?",
+      "hi": "कौन-से प्रसिद्ध प्राचीन भारतीय चिकित्सक आयुर्वेद के प्रमुख संस्थापकों में से एक माने जाते हैं और जिन्होंने 'संहिता' की रचना की?"
+    },
+    "options": {
+      "en": [
+        "Sushruta",
+        "Patanjali",
+        "Aryabhata",
+        "Charaka"
+      ],
+      "hi": [
+        "सुश्रुत",
+        "पतंजलि",
+        "आर्यभट्ट",
+        "चरक"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Charaka authored the 'Charaka Samhita', a foundational text of Ayurveda.",
+      "hi": "चरक ने आयुर्वेद के प्रमुख ग्रंथ 'चरक संहिता' की रचना की।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> <b>Acharya Charaka</b> is celebrated as one of the principal founders/contributors of <b>Ayurveda</b> and the chief author/redactor of the <b>Charaka Samhita</b>, the foundational Sanskrit compendium of internal medicine (<i>Kaya-chikitsa</i>).<br>• <b>Mechanism / Key Facts:</b> Charaka served as the court physician (<i>Rajvaidya</i>) of the Kushana Emperor <b>Kanishka I</b> (1st–2nd century CE). Expanding the earlier <i>Agnivesha Tantra</i> (composed by Agnivesha, pupil of Atreya Punarvasu), Charaka organized the <i>Charaka Samhita</i> into 8 sections (<i>Sthanas</i>) and 120 chapters detailing the <i>Tridosha</i> theory (Vata, Pitta, Kapha), diagnosis, preventive hygiene, and herbal pharmacology.<br>• <b>Exam Application:</b> In BPSC and State PCS Ancient India questions, 'Charaka Samhita' is directly linked to Charaka and Kanishka's court, distinguishing him from Sushruta (surgery) and Gupta-era scholars like Dhanvantari.",
+      "hi": "• <b>अवधारणा:</b> <b>आचार्य चरक</b> को <b>आयुर्वेद</b> के प्रमुख संस्थापकों/योगदानकर्ताओं में से एक तथा काय-चिकित्सा (आंतरिक चिकित्सा / Internal Medicine) के आधारभूत संस्कृत ग्रंथ <b>'चरक संहिता'</b> के प्रणेता के रूप में जाना जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> चरक कुषाण सम्राट <b>कनिष्क प्रथम</b> (प्रथम–द्वितीय शताब्दी ईस्वी) के राजवैद्य थे। आत्रेय पुनर्वसु के शिष्य अग्निवेश द्वारा रचित पूर्ववर्ती <i>अग्निवेश तंत्र</i> को संपादित व समृद्ध कर उन्होंने <i>चरक संहिता</i> की रचना की, जिसमें 8 स्थानों और 120 अध्यायों में त्रिदोष सिद्धांत (वात, पित्त, कफ), रोग निदान और औषधीय उपचार का विस्तृत वर्णन है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC व राज्य PCS में 'चरक संहिता' को सीधे चरक और कनिष्क के दरबार से जोड़कर पूछा जाता है, ताकि सुश्रुत (शल्य चिकित्सा) व गुप्तकालीन धन्वंतरि से उनका अंतर स्पष्ट किया जा सके।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Sushruta):</b> Known as the <b>'Father of Indian Surgery'</b> (<i>Shalya-chikitsa</i>) and pioneer of plastic surgery (rhinoplasty) and cataract surgery; he authored the <b>Sushruta Samhita</b> (describing over 300 surgical procedures and 120+ surgical instruments), not the primary internal-medicine Samhita of Charaka.<br>• <b>Option B (Patanjali):</b> A 2nd-century BCE scholar contemporary with Pushyamitra Shunga; he authored the <b>Yoga Sutras</b> (founding text of Yoga philosophy) and the <b>Mahabhashya</b> (a grammatical commentary on Panini's <i>Ashtadhyayi</i>), not an Ayurveda Samhita.<br>• <b>Option C (Aryabhata):</b> A Gupta-era mathematician and astronomer (born 476 CE at Kusumapura/Pataliputra) who wrote the <b>Aryabhatiya</b> and <i>Arya-siddhanta</i>, giving the place-value system, π ≈ 3.1416, and explaining solar/lunar eclipses and Earth's axial rotation.",
+      "hi": "• <b>विकल्प A (सुश्रुत):</b> इन्हें <b>'भारतीय शल्य चिकित्सा का जनक'</b> (प्लास्टिक सर्जरी व मोतियाबिंद सर्जरी के अग्रदूत) कहा जाता है; इन्होंने <b>सुश्रुत संहिता</b> लिखी (जिसमें 300 से अधिक शल्य क्रियाओं व 120+ यंत्रों का वर्णन है), जबकि सामान्यतः काय-चिकित्सा की मुख्य संहिता चरक संहिता मानी जाती है।<br>• <b>विकल्प B (पतंजलि):</b> दूसरी शताब्दी ईसा पूर्व (पुष्यमित्र शुंग के समकालीन) के विद्वान; इन्होंने योग दर्शन के ग्रंथ <b>योगसूत्र</b> और पाणिनि की <i>अष्टाध्यायी</i> पर व्याकरण भाष्य <b>महाभाष्य</b> की रचना की, न कि आयुर्वेद संहिता की।<br>• <b>विकल्प C (आर्यभट्ट):</b> गुप्तकालीन महान गणितज्ञ व खगोलशास्त्री (जन्म 476 ईस्वी, कुसुमपुर/पाटलिपुत्र); इन्होंने <b>आर्यभटीय</b> व <i>आर्य-सिद्धांत</i> की रचना कर दशमलव/स्थानीय मान, π ≈ 3.1416 और पृथ्वी के अपनी धुरी पर घूर्णन की व्याख्या की।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Brihat-Trayi (Great Trio of Ayurveda):</b> <b>Charaka Samhita</b> (Charaka — internal medicine), <b>Sushruta Samhita</b> (Sushruta — surgery/<i>Shalya</i>), and <b>Ashtanga Hridaya</b> (Vagbhata — synthesis of both).<br>• <b>Scholars at Kanishka's Court (Kushana Period):</b> <b>Charaka</b> (Ayurveda), <b>Ashvaghosha</b> (<i>Buddhacharita</i>, <i>Saundarananda</i>), <b>Vasumitra</b> (President of the 4th Buddhist Council in Kashmir), and <b>Nagarjuna</b> (Madhyamaka Buddhist philosophy).<br><b>Confusion Killer:</b><br>• <b>Charaka</b> (<i>Charaka Samhita</i> — Internal Medicine / Kushana king Kanishka's court) vs <b>Sushruta</b> (<i>Sushruta Samhita</i> — Surgery & Plastic Surgery / Kashi tradition) vs <b>Dhanvantari</b> (Ayurvedic physician in Chandragupta II Vikramaditya's <i>Navaratnas</i>, Gupta period).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Charaka vs Dhanvantari Royal Patronage</b> [BPSC / State PCS]<br><b>Myth:</b> Students mix up the dynasties of ancient physicians and place Charaka in the Gupta court or Dhanvantari in Kanishka's court.<br><b>Reality:</b> <b>Charaka</b> was the royal physician of <b>Kanishka I (Kushana Dynasty)</b>, whereas <b>Dhanvantari</b> was one of the Nine Gems (<i>Navaratnas</i>) of <b>Chandragupta II (Gupta Dynasty)</b>.<br><b>Trap 2: Patanjali's Two Famous Works</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Aspirants assume Patanjali wrote only the <i>Yoga Sutras</i> (or mistake him for an Ayurvedic physician because of modern consumer brands).<br><b>Reality:</b> Classical Patanjali authored <b>Yoga Sutras</b> (philosophy) and <b>Mahabhashya</b> (Sanskrit grammar), NOT an ancient Ayurveda Samhita.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>आयुर्वेद की बृहत्त्रयी (तीन प्रमुख ग्रंथ):</b> <b>चरक संहिता</b> (चरक — काय-चिकित्सा/आंतरिक रोग), <b>सुश्रुत संहिता</b> (सुश्रुत — शल्य चिकित्सा) और <b>अष्टांग हृदय</b> (वाग्भट — दोनों का समन्वय)।<br>• <b>कनिष्क के दरबारी विद्वान (कुषाण काल):</b> <b>चरक</b> (आयुर्वेद), <b>अश्वघोष</b> (<i>बुद्धचरित</i>, <i>सौंदरानंद</i>), <b>वसुमित्र</b> (कश्मीर में चतुर्थ बौद्ध संगीति के अध्यक्ष) और <b>नागार्जुन</b> (माध्यमिक शून्यवाद दर्शन)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चरक</b> (<i>चरक संहिता</i> — काय-चिकित्सा / कुषाण शासक कनिष्क के दरबार में) बनाम <b>सुश्रुत</b> (<i>सुश्रुत संहिता</i> — शल्य व प्लास्टिक सर्जरी / काशी परंपरा) बनाम <b>धन्वंतरि</b> (गुप्त शासक चंद्रगुप्त द्वितीय 'विक्रमादित्य' के नवरत्नों में शामिल आयुर्वेदाचार्य)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: चरक बनाम धन्वंतरि का राजदरबार</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र प्राचीन चिकित्सकों के राजवंश मिला देते हैं और चरक को गुप्त दरबार या धन्वंतरि को कनिष्क के दरबार का मान लेते हैं।<br><b>सत्य:</b> <b>चरक</b> कुषाण शासक <b>कनिष्क प्रथम</b> के राजवैद्य थे, जबकि <b>धन्वंतरि</b> गुप्त शासक <b>चंद्रगुप्त द्वितीय</b> के नवरत्नों में से एक थे।<br><b>ट्रैप 2: पतंजलि की वास्तविक रचनाएँ</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> आधुनिक नामों के कारण छात्र पतंजलि को आयुर्वेदिक ग्रंथकार समझ लेते हैं या केवल <i>योगसूत्र</i> तक सीमित रखते हैं।<br><b>सत्य:</b> प्राचीन पतंजलि ने <b>योगसूत्र</b> (योग दर्शन) और <b>महाभाष्य</b> (संस्कृत व्याकरण) की रचना की थी, आयुर्वेद संहिता की नहीं।"
+    },
+    "didYouKnow": {
+      "en": "The Charaka Samhita contains a famous ethical code for medical students—comparable to the Hippocratic Oath—instructing physicians to treat patients selflessly without greed and never refuse care to the needy. Remarkably, it was later translated into Arabic (as 'Kitab-i-Charak') and Persian during the Abbasid Caliphate in Baghdad, influencing medieval Islamic medicine as well.",
+      "hi": "चरक संहिता में चिकित्सा विद्यार्थियों के लिए हिप्पोक्रेटिक शपथ के समतुल्य एक प्रसिद्ध नैतिक आचार संहिता दी गई है, जिसमें वैद्यों को लोभ त्यागकर निःस्वार्थ भाव से रोगियों का उपचार करने का निर्देश है। आगे चलकर अब्बासी खलीफाओं के काल में इसका अरबी ('किताब-ए-चरक') और फारसी में अनुवाद हुआ, जिसने मध्यकालीन चिकित्सा विज्ञान को भी प्रभावित किया।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_26",
+    "subject": "History",
+    "topic": "South Indian & Regional Dynasties",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Which religion received prominent Rashtrakuta protection?",
+      "hi": "राष्ट्रकूट शासकों ने किस धर्म को प्रमुख संरक्षण प्रदान किया?"
+    },
+    "options": {
+      "en": [
+        "Shakta",
+        "Jain",
+        "Shaiva",
+        "Buddha"
+      ],
+      "hi": [
+        "शाक्त संप्रदाय",
+        "जैन धर्म",
+        "शैव धर्म",
+        "बौद्ध धर्म"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Religious Patronage):</b> The Rashtrakuta dynasty (8th to 10th century CE) is historically renowned for its policy of broad religious tolerance, patronizing Hinduism, Buddhism, and Jainism alike. However, Jainism received exceptional royal patronage, flourishing to its zenith under several Rashtrakuta emperors.<br>• <b>Key Figures & Texts:</b> Emperor Amoghavarsha I (reigned 814–878 CE) was a devout follower and patron of Jainism, reportedly abdicating the throne temporarily or taking Jain vows towards the end of his life under the guidance of Jain acharya Jinasena (author of <i>Adipurana</i>). Eminent Jain scholars like Mahaviracharya (author of <i>Ganitasarasangraha</i>) and Jinasena adorned the Rashtrakuta royal court.<br>• <b>Architectural Marvels:</b> The Rashtrakutas funded monumental rock-cut Jain cave temples, such as the famous Jain bas-reliefs and shrines at Ellora (specifically Cave 32 or Indra Sabha), which stand as timeless testaments to their deep-rooted architectural and spiritual support for Jainism.",
+      "hi": "• <b>अवधारणा (धार्मिक संरक्षण):</b> राष्ट्रकूट राजवंश (8वीं से 10वीं शताब्दी ईस्वी) अपनी व्यापक धार्मिक सहिष्णुता की नीति के लिए ऐतिहासिक रूप से प्रसिद्ध है, जिसने हिंदू धर्म, बौद्ध धर्म और जैन धर्म तीनों को संरक्षण दिया। हालाँकि, जैन धर्म को असाधारण राजकीय संरक्षण प्राप्त हुआ और कई राष्ट्रकूट सम्राटों के अधीन यह अपने चरम पर पहुँचा।<br>• <b>प्रमुख व्यक्ति और ग्रंथ:</b> सम्राट अमोघवर्ष प्रथम (शासनकाल 814–878 ईस्वी) जैन धर्म के एक निष्ठावान अनुयायी और संरक्षक थे, जिन्होंने जैन आचार्य जिनसेन (<i>आदिपुराण</i> के रचयिता) के मार्गदर्शन में अपने जीवन के अंतिम चरण में जैन व्रत ग्रहण किए थे। महावीराचार्य (<i>गणितसारसंग्रह</i> के रचयिता) और आचार्य जिनसेन जैसे प्रसिद्ध जैन विद्वान राष्ट्रकूट दरबार की शोभा बढ़ाते थे।<br>• <b>वास्तुशिल्प कृतियाँ:</b> राष्ट्रकूटों ने भव्य चट्टान-कटे जैन गुफा मंदिरों के निर्माण के लिए वित्त पोषण किया, जैसे एलोरा में प्रसिद्ध जैन गुफाएँ (विशेषकर गुफा 32 या इंद्र सभा), जो जैन धर्म के प्रति उनके गहरे आध्यात्मिक और वास्तुशिल्प समर्थन के जीवंत प्रमाण हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Shakta / शाक्त संप्रदाय):</b> While Tantric and Shakta practices existed during the early medieval period and some rulers worshipped deities like Mahalakshmi, the royal state patronage was not predominantly directed toward the Shakta cult compared to Jainism or Shaivism.<br>• <b>Option C (Shaiva / शैव धर्म):</b> Many Rashtrakuta rulers, particularly Dantidurga and Krishna I (who commissioned the magnificent monolithic Kailash Temple at Ellora dedicated to Lord Shiva), were staunch patrons of Shaivism. However, Jainism received institutional and royal sponsorship that uniquely propelled its literature, merchant class support, and monastic expansion across the Deccan.<br>• <b>Option D (Buddha / बौद्ध धर्म):</b> Buddhism was already on a continuous decline in Western and Southern India during the Rashtrakuta period, overshadowed by the intense revival of Puranic Hinduism and the thriving presence of Jainism and Shaivism. Very few monastic centers like Kanheri received limited patronage.",
+      "hi": "• <b>विकल्प A (शाक्त संप्रदाय):</b> हालाँकि पूर्व मध्यकाल में तांत्रिक और शाक्त प्रथाएँ मौजूद थीं और कुछ शासकों ने महालक्ष्मी जैसी देवियों की पूजा की, लेकिन जैन धर्म या शैव धर्म की तुलना में राजकीय संरक्षण मुख्य रूप से शाक्त संप्रदाय की ओर केंद्रित नहीं था।<br>• <b>विकल्प C (शैव धर्म):</b> कई राष्ट्रकूट शासक, विशेष रूप से दंतीदुर्ग और कृष्ण प्रथम (जिन्होंने एलोरा में भगवान शिव को समर्पित भव्य एकाश्म कैलाश मंदिर का निर्माण कराया), शैव धर्म के पक्के संरक्षक थे। फिर भी, जैन धर्म को ऐसा संस्थागत और राजकीय समर्थन मिला जिसने दक्कन में इसके साहित्य, व्यापारी वर्ग के समर्थन और मठवासी विस्तार को विशिष्ट रूप से गति दी।<br>• <b>विकल्प D (बौद्ध धर्म):</b> राष्ट्रकूट काल के दौरान पश्चिमी और दक्षिणी भारत में पौराणिक हिंदू धर्म के तीव्र पुनरुत्थान तथा जैन व शैव धर्म के मजबूत प्रभाव के कारण बौद्ध धर्म पहले से ही निरंतर पतन की ओर था। कन्हेरी जैसे बहुत कम बौद्ध केंद्रों को ही सीमित संरक्षण प्राप्त हुआ।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Amoghavarsha I & Kannada Literature:</b> Amoghavarsha I was not only a patron of Jainism but also a celebrated scholar who authored <i>Kavirajamarga</i>, the earliest extant work of poetics in the Kannada language, and founded the capital city of Manyakheta (Malkhed).<br>• <b>Jain Basadis of Deccan:</b> Under Rashtrakuta rule, wealthy Jain merchants and feudatories constructed numerous structural and rock-cut temples called 'Basadis' across Karnataka and Maharashtra, integrating trade guilds with religious endowments.<br>• <b>Ellora Cave Patronage:</b> The UNESCO World Heritage site of Ellora reflects religious harmony under the Rashtrakutas, spanning Hindu (Caves 1–29), Buddhist (Caves 30–34 incomplete/Jain transition), and Jain (Caves 32-34) traditions.<br><b>Confusion Killer:</b><br>• <b>Rashtrakuta Religious Identity</b> vs <b>Chola Religious Identity:</b> While the Rashtrakutas provided balanced patronage across multiple faiths with an ultimate peak for <b>Jainism</b> under rulers like Amoghavarsha, the Imperial Cholas were staunch, centralized patrons of <b>Saivism</b> (building monumental temples like the Brihadisvara Temple).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Exclusive Jain Monarchy Myth</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume the Rashtrakuta dynasty was exclusively a Jain dynasty because of Amoghavarsha I's deep religious alignment.<br><b>Reality:</b> The founding and major rulers of the dynasty (like Dantidurga, Dhruva, and Krishna I) were devout Hindus who performed Vedic sacrifices (Hiranyagarbha) and built the massive Hindu Kailash temple, proving their patronage was broad and multi-religious.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अमोघवर्ष प्रथम और कन्नड़ साहित्य:</b> अमोघवर्ष प्रथम न केवल जैन धर्म के संरक्षक थे बल्कि एक प्रख्यात विद्वान भी थे जिन्होंने कन्नड़ भाषा में काव्यशास्त्र के सबसे शुरुआती उपलब्ध ग्रंथ <i>कविराजमार्ग</i> की रचना की और मान्यखेत (मालखेड़) शहर की स्थापना की थी।<br>• <b>दक्कन की जैन बसदियाँ:</b> राष्ट्रकूट शासन के दौरान, अमीर जैन व्यापारियों और सामंतों ने कर्नाटक और महाराष्ट्र भर में 'बसदि' नामक कई संरचनात्मक और चट्टान-कटे मंदिरों का निर्माण किया, जिससे व्यापारिक संघों और धार्मिक बंदोबस्तों का एकीकरण हुआ।<br>• <b>एलोरा गुफा संरक्षण:</b> एलोरा का यूनेस्को विश्व धरोहर स्थल राष्ट्रकूटों के अधीन धार्मिक सद्भाव को दर्शाता है, जिसमें हिंदू (गुफाएँ 1–29), बौद्ध (गुफाएँ 30–34) और जैन (गुफाएँ 32–34) परंपराएँ शामिल हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>राष्ट्रकूट धार्मिक पहचान</b> बनाम <b>चोल धार्मिक पहचान:</b> जहाँ राष्ट्रकूटों ने अमोघवर्ष जैसे शासकों के अधीन <b>जैन धर्म</b> को सर्वोच्च शिखर पर पहुँचाते हुए कई धर्मों को संतुलित संरक्षण दिया, वहीं इंपीरियल चोल राजवंश मुख्य रूप से <b>शैव धर्म</b> का कट्टर और केंद्रीय संरक्षक था (जिसने बृहदेश्वर मंदिर जैसे विशाल मंदिरों का निर्माण कराया)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: एकमात्र जैन राजवंश होने का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि अमोघवर्ष प्रथम के गहरे जैन झुकाव के कारण राष्ट्रकूट राजवंश पूरी तरह से एक जैन राजवंश था।<br><b>सत्य:</b> इस राजवंश के संस्थापक और प्रमुख शासक (जैसे दंतीदुर्ग, ध्रुव और कृष्ण प्रथम) कट्टर हिंदू थे जिन्होंने वैदिक यज्ञ (हिरण्यगर्भ) किए और विशाल हिंदू कैलाश मंदिर का निर्माण कराया, जो यह साबित करता है कि उनका संरक्षण व्यापक और बहुधार्मिक था।"
+    },
+    "didYouKnow": {
+      "en": "Arab merchant Suleiman, who visited India in the 9th century during the reign of Amoghavarsha I, recorded in his accounts that the ruler of Malkhed (Manyakheta) was counted by contemporary monarchs of the world (alongside the Caliph of Baghdad and the Emperor of China) as one of the four great sovereigns of the earth.",
+      "hi": "9वीं शताब्दी में अमोघवर्ष प्रथम के शासनकाल में भारत आने वाले अरब व्यापारी सुलेमान ने अपने यात्रा वृत्तांतों में दर्ज किया था कि मान्यखेत (मालखेड़) के शासक को दुनिया के समकालीन सम्राटों (बगदाद के खलीफा और चीन के सम्राट के साथ) द्वारा पृथ्वी के चार महान संप्रभु राजाओं में गिना जाता था।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_36",
+    "subject": "History",
+    "topic": "Gupta & Post-Gupta Period",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The Ancient University of Vikramshila was founded by which ruler of the Pala dynasty?",
+      "hi": "विक्रमशिला प्राचीन विश्वविद्यालय की स्थापना पाल वंश के किस शासक ने की थी?"
+    },
+    "options": {
+      "en": [
+        "Ramapala",
+        "Devapala",
+        "Gopala",
+        "Dharmapala"
+      ],
+      "hi": [
+        "रामपाल",
+        "देवपाल",
+        "गोपाल",
+        "धर्मपाल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Vikramshila Foundation):</b> Vikramshila University was one of the most prestigious ancient Buddhist learning centers in India, established during the late 8th or early 9th century CE by the great Pala monarch <b>Dharmapala</b>.<br>• <b>Mechanism / Key Facts:</b> Located in present-day Bhagalpur district in Bihar, Dharmapala founded Vikramshila specifically to promote Buddhist philosophy and higher learning after noticing a decline in the quality of scholarship elsewhere; it featured six college gates and housed eminent scholars like Atisa Dipankara.<br>• <b>Exam Application:</b> BPSC, Bihar SSC, and CDS frequently test the founders of ancient Bihar universities—remember that while Nalanda was patronized heavily by Kumaragupta I (Gupta dynasty), Vikramshila and Odantapuri were founded by the Pala dynasty kings Dharmapala and Gopala respectively.",
+      "hi": "• <b>अवधारणा (विक्रमशिला की स्थापना):</b> विक्रमशिला विश्वविद्यालय भारत के सबसे प्रतिष्ठित प्राचीन बौद्ध शिक्षण केंद्रों में से एक था, जिसकी स्थापना 8वीं शताब्दी के अंत या 9वीं शताब्दी की शुरुआत में महान पाल शासक <b>धर्मपाल</b> द्वारा की गई थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> वर्तमान बिहार के भागलपुर जिले में स्थित, धर्मपाल ने अन्य स्थानों पर विद्या के स्तर में गिरावट देखकर बौद्ध दर्शन और उच्च शिक्षा को बढ़ावा देने के लिए इसकी स्थापना की थी; इसमें छह कॉलेज द्वार थे और यहाँ अतीश दीपंकर जैसे महान विद्वान रहे।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, बिहार SSC और CDS में प्राचीन बिहार के विश्वविद्यालयों के संस्थापकों से जुड़े प्रश्न बार-बार पूछे जाते हैं—याद रखें कि जहाँ नालंदा को गुप्त वंश के कुमारगुप्त प्रथम का संरक्षण प्राप्त था, वहीं विक्रमशिला और ओदंतपुरी की स्थापना क्रमशः पाल वंश के राजाओं धर्मपाल और गोपाल ने की थी।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Ramapala):</b> Ramapala was a later ruler of the Pala dynasty (11th-12th century CE) who founded Jagaddala University in Varendra (now Bangladesh), not Vikramshila.<br>• <b>Option B (Devapala):</b> Devapala was the powerful son and successor of Dharmapala who expanded the Pala empire and patronized the Nalanda Mahavihara, but he did not found Vikramshila.<br>• <b>Option C (Gopala):</b> Gopala was the founder of the Pala dynasty and the builder of the Odantapuri University in Bihar, whereas Vikramshila was established by his son Dharmapala.",
+      "hi": "• <b>विकल्प A (रामपाल):</b> रामपाल पाल वंश के एक बाद के शासक (11वीं-12वीं शताब्दी ईस्वी) थे जिन्होंने विक्रमशिला नहीं, बल्कि वूरेन्द्र (अब बांग्लादेश) में जगतल विश्वविद्यालय की स्थापना की थी।<br>• <b>विकल्प B (देवपाल):</b> देवपाल धर्मपाल के शक्तिशाली पुत्र और उत्तराधिकारी थे जिन्होंने पाल साम्राज्य का विस्तार किया और नालंदा महाविहार को संरक्षण दिया, लेकिन उन्होंने विक्रमशिला की स्थापना नहीं की थी।<br>• <b>विकल्प C (गोपाल):</b> गोपाल पाल वंश के संस्थापक और बिहार में ओदंतपुरी विश्वविद्यालय के निर्माता थे, जबकि विक्रमशिला की स्थापना उनके पुत्र धर्मपाल ने की थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Pala Dynasty Patronage:</b> The Pala rulers were staunch patrons of Mahayana Buddhism, funding universities like Nalanda, Vikramshila, Odantapuri, Somapura, and Jagaddala, transforming eastern India into the epicenter of global Buddhist learning.<br>• <b>Destruction by Bakhtiyar Khilji:</b> Around 1203 CE, Vikramshila was brutally sacked and destroyed by the invading forces of Muhammad bin Bakhtiyar Khilji, who mistook the monastic complex for a fortified military installation and massacred the resident monks.<br>• <b>Academic Curriculum:</b> Vikramshila offered specialized teachings in Vajrayana Buddhism, logic, grammar, astronomy, and medicine, and awarded prestigious academic degrees directly evaluated by eminent scholars.<br><b>Confusion Killer:</b><br>• <b>Dharmapala</b> (Founded Vikramshila University + Revived Nalanda) vs <b>Gopala</b> (Founded the Pala Dynasty + Founded Odantapuri University) vs <b>Kumaragupta I</b> (Gupta ruler who founded Nalanda University in the 5th century CE).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Vikramshila Founder Confusion</b> [BPSC / Bihar SSC]<br><b>Myth:</b> Students often confuse Gopala (dynasty founder) with his son Dharmapala regarding who established Vikramshila.<br><b>Reality:</b> Gopala founded <i>Odantapuri</i>, whereas his son <i>Dharmapala</i> founded <i>Vikramshila</i>.<br><b>Trap 2: Destruction Attribution</b> [BPSC / NDA]<br><b>Myth:</b> Aspirants attribute the destruction of all ancient Bihar universities to foreign Kushan or Saka invaders.<br><b>Reality:</b> Nalanda, Vikramshila, and Odantapuri were all destroyed during the late-12th and early-13th-century military campaigns led by <b>Bakhtiyar Khilji</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पाल वंश का संरक्षण:</b> पाल शासक महायान बौद्ध धर्म के पक्के संरक्षक थे, जिन्होंने नालंदा, विक्रमशिला, ओदंतपुरी, सोमपुर और जगतल जैसे विश्वविद्यालयों को वित्तपोषित किया और पूर्वी भारत को वैश्विक बौद्ध शिक्षा का केंद्र बनाया।<br>• <b>बख्तियार खिलजी द्वारा ध्वंस:</b> लगभग 1203 ईस्वी में, मुहम्मद बिन बख्तियार खिलजी की आक्रमणकारी सेनाओं द्वारा विक्रमशिला को बुरी तरह लूटा गया और नष्ट कर दिया गया, जिन्होंने इस मठ परिसर को एक किला समझकर वहाँ के बौद्ध भिक्षुओं का नरसंहार किया था।<br>• <b>शैक्षणिक पाठ्यक्रम:</b> विक्रमशिला में वज्रयान बौद्ध धर्म, तर्कशास्त्र, व्याकरण, खगोल विज्ञान और चिकित्सा की विशेष शिक्षा दी जाती थी और प्रतिष्ठित डिग्रियाँ प्रदान की जाती थीं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>धर्मपाल</b> (विक्रमशिला विश्वविद्यालय के संस्थापक + नालंदा का पुनरुद्धार) बनाम <b>गोपाल</b> (पाल वंश के संस्थापक + ओदंतपुरी विश्वविद्यालय के संस्थापक) बनाम <b>कुमारगुप्त प्रथम</b> (गुप्त शासक जिन्होंने 5वीं शताब्दी ईस्वी में नालंदा विश्वविद्यालय की स्थापना की थी)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विक्रमशिला के संस्थापक का भ्रम</b> [BPSC / बिहार SSC]<br><b>भ्रम:</b> छात्र अक्सर गोपाल (वंश के संस्थापक) और उनके पुत्र धर्मपाल के बीच भ्रमित हो जाते हैं कि विक्रमशिला की स्थापना किसने की थी।<br><b>सत्य:</b> गोपाल ने <i>ओदंतपुरी</i> की स्थापना की थी, जबकि उनके पुत्र <i>धर्मपाल</i> ने <i>विक्रमशिला</i> की स्थापना की थी।<br><b>ट्रैप 2: विनाश का श्रेय</b> [BPSC / NDA]<br><b>भ्रम:</b> अभ्यर्थी प्राचीन बिहार के सभी विश्वविद्यालयों के विनाश का श्रेय कुषाण या शक आक्रमणकारियों को दे देते हैं।<br><b>सत्य:</b> नालंदा, विक्रमशिला और ओदंतपुरी तीनों को 12वीं शताब्दी के अंत और 13वीं शताब्दी की शुरुआत में <b>बख्तियार खिलजी</b> के सैन्य अभियानों के दौरान नष्ट किया गया था।"
+    },
+    "didYouKnow": {
+      "en": "Vikramshila University was situated on a hillock on the right bank of the Ganges River in Bhagalpur, specifically chosen because its elevated terrain offered a peaceful, contemplative sanctuary away from urban disruptions, mirroring the scenic isolation sought by ancient sages.",
+      "hi": "विक्रमशिला विश्वविद्यालय भागलपुर में गंगा नदी के दाहिने तट पर एक छोटी पहाड़ी पर स्थित था, जिसे विशेष रूप से इसलिए चुना गया था कि इसकी ऊँची भूमि शहरी विकर्षणों से दूर एक शांतिपूर्ण और मननशील आश्रय प्रदान कर सके, जो प्राचीन ऋषियों द्वारा खोजी गई शांत एकांतता को दर्शाता है।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_40",
+    "subject": "History",
+    "topic": "Gupta & Post-Gupta Period",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The Palas of Bengal and Bihar were patrons of:",
+      "hi": "बंगाल एवं बिहार के पाल शासक किस धर्म के संरक्षक (अनुयायी) थे?"
+    },
+    "options": {
+      "en": [
+        "Vaishnavism",
+        "Shaivism",
+        "Buddhism",
+        "Jainism"
+      ],
+      "hi": [
+        "वैष्णव धर्म",
+        "शैव धर्म",
+        "बौद्ध धर्म",
+        "जैन धर्म"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Patronage of Buddhism):</b> The Pala dynasty of Bengal and Bihar (c. 8th to 12th century CE) was exceptionally renowned for their ardent and large-scale patronage of Buddhism, particularly the Mahayana and Vajrayana (Tantric) sects.<br>• <b>Mechanism / Key Facts:</b> Founded by Gopala around 750 CE, the Pala kings established world-famous monastic and educational centers such as Vikramshila University, Odantapuri, Somapura Mahavihara, and Jagaddala, which attracted scholars from across Asia, including Tibet.<br>• <b>Exam Application:</b> BPSC and state PCS exams frequently test Pala architecture and royal patronage; Dharmapala and Devapala are particularly celebrated for reviving Nalanda University and funding Buddhist monks for overseas propagation.",
+      "hi": "• <b>अवधारणा (बौद्ध धर्म का संरक्षण):</b> बंगाल और बिहार के पाल राजवंश (लगभग आठवीं से बारहवीं शताब्दी ईस्वी) को विशेष रूप से बौद्ध धर्म, विशेषकर महायान और वज्रयान (तांत्रिक) संप्रदायों के घनिष्ठ और व्यापक संरक्षण के लिए जाना जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> लगभग 750 ईस्वी में गोपाल द्वारा स्थापित पाल राजाओं ने विक्रमशिला विश्वविद्यालय, ओदंतपुरी, सोमपुर महाविहार और जगद्दल जैसे विश्व प्रसिद्ध मठ और शिक्षण केंद्र स्थापित किए, जिन्होंने तिब्बत सहित पूरे एशिया के विद्वानों को आकर्षित किया।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS की परीक्षाओं में पाल वास्तुकला और शाही संरक्षण से जुड़े प्रश्न अक्सर पूछे जाते हैं; धर्मपाल और देवपाल को नालंदा विश्वविद्यालय के पुनरुद्धार और बौद्ध प्रचार के लिए वित्त पोषण हेतु विशेष रूप से याद किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Vaishnavism):</b> While some individual Pala rulers or their queens made occasional land grants to Brahmanas or temples of Hindu deities as part of general royal policy, Vaishnavism was not the primary state religion or focus of royal patronage for the Pala dynasty.<br>• <b>Option B (Shaivism):</b> Although Shaivism was widely practiced by the general population and minor inscriptions record endowments to Shiva temples, the Pala kings themselves did not champion or patronize Shaivism as their principal faith.<br>• <b>Option D (Jainism):</b> Jainism held a marginal presence in certain pockets of Bengal and Bihar during the early medieval period, but it lacked royal patronage or major institutional backing from the Pala monarchs, who explicitly channeled state wealth into Buddhist foundations.",
+      "hi": "• <b>विकल्प A (वैष्णव धर्म):</b> हालांकि कुछ व्यक्तिगत पाल शासकों या उनकी रानियों ने सामान्य शाही नीति के तहत कभी-कभार ब्राह्मणों या हिंदू देवी-देवताओं के मंदिरों को भूमि अनुदान दिया था, लेकिन वैष्णव धर्म पाल वंश का प्रमुख राजकीय धर्म या शाही संरक्षण का केंद्र नहीं था।<br>• <b>विकल्प B (शैव धर्म):</b> हालांकि सामान्य आबादी द्वारा शैव धर्म को बड़े पैमाने पर माना जाता था और कुछ छोटे शिलालेख शिव मंदिरों को दिए गए दान का उल्लेख करते हैं, लेकिन पाल राजाओं ने खुद शैव धर्म को अपने प्रमुख धर्म के रूप में बढ़ावा या संरक्षण नहीं दिया था।<br>• <b>विकल्प D (जैन धर्म):</b> पूर्व मध्यकाल के दौरान बंगाल और बिहार के कुछ हिस्सों में जैन धर्म की मामूली उपस्थिति थी, लेकिन पाल राजाओं से इसे कोई शाही संरक्षण या बड़ा संस्थागत समर्थन प्राप्त नहीं था, जिन्होंने अपने राज्य के धन को स्पष्ट रूप से बौद्ध संस्थानों के निर्माण में लगाया था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Major Monastic Universities:</b> Dharmapala founded Vikramshila University (near modern Bhagalpur, Bihar) and Somapura Mahavihara (in Paharpur, Bangladesh), while Gopala founded Odantapuri University.<br>• <b>Buddhist Philosophy:</b> The Pala era marked the peak of Tantric Buddhism (Vajrayana), and scholars like Atisha Dipankara traveled from Vikramshila to Tibet to reform Buddhism there.<br>• <b>Decline and Fall:</b> The patronage of Buddhism under the Palas ended abruptly with the invasion of Bakhtiyar Khilji in the late 12th century, which destroyed these monastic universities.<br><b>Confusion Killer:</b><br>• <b>Pala Dynasty</b> (Devout patrons of Buddhism, built Vikramshila/Odantapuri) vs <b>Sena Dynasty</b> (Successors of Palas in Bengal who strongly patronized Hinduism/Vaishnavism/Shaivism and Sanskrit literature, e.g., Jayadeva author of Gita Govinda).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Assuming all ancient/medieval rulers patronized only Hinduism</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants often assume that Indian dynasties before the Delhi Sultanate exclusively patronized Hindu sects like Shaivism or Vaishnavism.<br><b>Reality:</b> Major dynasties like the Palas in the east were staunch Buddhists, and the Mauryas (under Ashoka) or Satavahanas also heavily patronized Buddhism alongside Brahmanical traditions.<br><b>Trap 2: Founder Confusion</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse Gopala (founder of the Pala dynasty) with Dharmapala (founder of Vikramshila University).<br><b>Reality:</b> Gopala was elected by the prominent men of Bengal to end the anarchy (Matsyanyaya) and establish the dynasty, whereas his son Dharmapala was the great conqueror and university builder.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रमुख मठ विश्वविद्यालय:</b> धर्मपाल ने विक्रमशिला विश्वविद्यालय (आधुनिक भागलपुर, बिहार के पास) और सोमपुर महाविहार (पहाड़पुर, बांग्लादेश में) की स्थापना की, जबकि गोपाल ने ओदंतपुरी विश्वविद्यालय की स्थापना की थी।<br>• <b>बौद्ध दर्शन:</b> पाल काल तांत्रिक बौद्ध धर्म (वज्रयान) का स्वर्णकाल था, और अतीश दीपंकर जैसे विद्वान बौद्ध धर्म में सुधार करने के लिए विक्रमशिला से तिब्बत गए थे।<br>• <b>पतन:</b> 12वीं शताब्दी के अंत में बख्तियार खिलजी के आक्रमण के साथ इन मठ विश्वविद्यालयों के नष्ट होने पर पालों के अधीन बौद्ध संरक्षण समाप्त हो गया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पाल राजवंश</b> (बौद्ध धर्म के प्रबल संरक्षक, विक्रमशिला/ओदंतपुरी के निर्माता) बनाम <b>सेन राजवंश</b> (बंगाल में पालों के उत्तराधिकारी जिन्होंने हिंदू धर्म/वैष्णव धर्म/शैव धर्म और संस्कृत साहित्य को भारी संरक्षण दिया, जैसे 'गीत गोविंद' के रचयिता जयदेव)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: यह मान लेना कि सभी प्राचीन/मध्यकालीन शासकों ने केवल हिंदू धर्म का संरक्षण किया</b> [BPSC / UPSC]<br><b>भ्रम:</b> अक्सर छात्र यह मान लेते हैं कि दिल्ली सल्तनत से पहले के भारतीय राजवंशों ने विशेष रूप से शैव या वैष्णव जैसे हिंदू संप्रदयों का ही संरक्षण किया था।<br><b>सत्य:</b> पूर्व में पाल जैसे प्रमुख राजवंश कट्टर बौद्ध थे, और मौर्य (अशोक के अधीन) या सातवाहन ने भी ब्राह्मणवादी परंपराओं के साथ-साथ बौद्ध धर्म को भारी संरक्षण दिया था।<br><b>ट्रैप 2: संस्थापक का भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर पाल वंश के संस्थापक 'गोपाल' को विक्रमशिला विश्वविद्यालय के निर्माता 'धर्मपाल' से मिला देते हैं।<br><b>सत्य:</b> मत्स्यन्याय (अराजकता) को समाप्त करने और राजवंश की स्थापना के लिए बंगाल के प्रमुख लोगों द्वारा गोपाल को चुना गया था, जबकि उनके पुत्र धर्मपाल महान विजेता और विश्वविद्यालय निर्माता थे।"
+    },
+    "didYouKnow": {
+      "en": "The famous Buddhist scholar Atisha Dipankara, who served as the abbot of Vikramshila monastery in the 11th century, undertook a perilous journey to Tibet at the invitation of its king, fundamentally transforming Tibetan Buddhism and earning a revered status across Central Asia.",
+      "hi": "11वीं शताब्दी में विक्रमशिला मठ के मठाधीश के रूप में कार्य करने वाले प्रसिद्ध बौद्ध विद्वान अतीश दीपंकर ने वहाँ के राजा के निमंत्रण पर तिब्बत की एक खतरनाक यात्रा की थी, जिसने तिब्बती बौद्ध धर्म को मौलिक रूप से बदल दिया और मध्य एशिया भर में उन्हें एक सम्मानित दर्जा दिलाया।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "q_1796741744223_0",
+    "subject": "History",
+    "topic": "South Indian & Regional Dynasties",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "With reference to the Karkota dynasty, consider the following statements:\n1. Durlabhavardhana, also known as Prajnaditya, was the founder of the dynasty.\n2. Lalitaditya Muktapida defeated the Turks and built the Martand Sun Temple at Anantnag.\n3. Vajraditya's reign was marked by territorial expansion into the Deccan.\n4. Jayapida imposed excessive taxation, which weakened his rule.\nWhich of the above statements are correct?",
+      "hi": "कर्कोटा राजवंश के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. दुर्लभवर्धन, जिन्हें प्रज्ञादित्य भी कहा जाता था, इस राजवंश के संस्थापक थे।\n2. ललितादित्य मुक्तापीड ने तुर्कों को हराया और अनंतनाग में मार्तंड सूर्य मंदिर बनवाया।\n3. वज्रादित्य का शासन दक्कन में क्षेत्रीय विस्तार के लिए जाना जाता था।\n4. जयापीड ने अत्यधिक कराधान लगाया, जिससे उनका शासन कमजोर हुआ।\nउपरोक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2 only",
+        "3 and 4 only",
+        "1, 2 and 4 only",
+        "2 and 4 only"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 3 और 4",
+        "केवल 1, 2 और 4",
+        "केवल 2 और 4"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Karkota Dynasty Founders & Rulers):</b> The Karkota dynasty was a powerful Kashmiri imperial power that ruled parts of the northwestern Indian subcontinent during the 7th to 9th centuries CE, founded by Durlabhavardhana in 625 CE as documented by Kalhana in Rajatarangini.<br>• <b>Mechanism / Key Facts:</b> Statement 1 is correct because Durlabhavardhana established the dynasty. Statement 2 is correct as Lalitaditya Muktapida (reigned ~724–760 CE), the greatest Karkota king, repelled Turkic and Tibetan pressures, expanded boundaries up to Kanauj (defeating Yashovarman), and built the grand Martand Sun Temple in Anantnag. Statement 4 is correct because Jayapida (Vinayaditya) adopted oppressive financial policies, levying excessive taxes that alienated his subjects and ruined the economy.<br>• <b>Exam Application:</b> Statement 3 is wrong because Vajraditya's reign (c. 763–770 CE) was characterized by debauchery, cruelty, and slave-raiding, with no territorial expansion into the Deccan (which was dominated by the Rashtrakutas). Thus, statements 1, 2, and 4 are correct.",
+      "hi": "• <b>अवधारणा (कर्कोटा राजवंश के संस्थापक और शासक):</b> कर्कोटा राजवंश कश्मीर की एक शक्तिशाली शाही शक्ति थी जिसने 7वीं से 9वीं शताब्दी के दौरान उत्तर-पश्चिम भारतीय उपमहाद्वीप पर शासन किया, जिसकी स्थापना कलहण की राजतरंगिणी के अनुसार 625 ईस्वी में दुर्लभवर्धन ने की थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कथन 1 सही है क्योंकि दुर्लभवर्धन ने राजवंश की नींव रखी। कथन 2 सही है क्योंकि ललितादित्य मुक्तापीड (~724–760 ईस्वी), जो इस राजवंश के महानतम राजा थे, ने तुर्क और तिब्बती आक्रमणों को रोका, यशोवर्मन को हराकर कन्नौज तक साम्राज्य फैलाया और अनंतनाग में भव्य मार्तंड सूर्य मंदिर का निर्माण कराया। कथन 4 सही है क्योंकि जयापीड (विनयादित्य) के अंतिम वर्षों में उसकी नीतियां क्रूर हो गईं और उसने अत्यधिक कर (taxation) लादकर अपनी प्रजा को असंतुष्ट किया।<br>• <b>परीक्षा अनुप्रयोग:</b> कथन 3 गलत है क्योंकि वज्रादित्य का शासनकाल विलासिता और क्रूरता के लिए जाना जाता था और उसका दक्कन (जहाँ राष्ट्रकूटों का प्रभाव था) में कोई क्षेत्रीय विस्तार नहीं हुआ था। अतः कथन 1, 2 और 4 सही हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1 and 2 only):</b> Incorrect because it completely omits statement 4, ignoring the well-documented financial misrule and oppressive taxation of King Jayapida recorded in Kalhana's Rajatarangini.<br>• <b>Option B (3 and 4 only):</b> Incorrect because it includes statement 3, which falsely attributes a Deccan territorial expansion to Vajraditya, while he actually engaged in internal misgovernance and slave trade.<br>• <b>Option D (2 and 4 only):</b> Incorrect because it leaves out statement 1, failing to recognize Durlabhavardhana as the authenticated historical founder of the Karkota dynasty.",
+      "hi": "• <b>विकल्प A (केवल 1 और 2):</b> यह गलत है क्योंकि इसमें कथन 4 को छोड़ दिया गया है, जबकि राजा जयापीड द्वारा लगाए गए अत्यधिक करों और कुशासन का उल्लेख कलहण की राजतरंगिणी में स्पष्ट रूप से मिलता है।<br>• <b>विकल्प B (केवल 3 और 4):</b> यह गलत है क्योंकि इसमें कथन 3 को सही माना गया है, जबकि वज्रादित्य का दक्कन विस्तार पूरी तरह असत्य है और वह आंतरिक कुशासन के लिए कुख्यात था।<br>• <b>विकल्प D (केवल 2 और 4):</b> यह गलत है क्योंकि यह कथन 1 को छोड़ देता है, जो दुर्लभवर्धन को कर्कोटा राजवंश का वास्तविक संस्थापक होने के तथ्य को नकारता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Source Text Rajatarangini:</b> Written in Sanskrit verse by Kalhana in the 12th century CE, it is the primary historical chronicle detailing the kings of Kashmir, including the Karkota, Utpala, and Lohara dynasties.<br>• <b>Martand Sun Temple Architectural Masterpiece:</b> Built by Lalitaditya Muktapida in a majestic Kashmiri architectural style influenced by Gandhara, Gupta, and Chinese elements, dedicated to Surya with a panoramic view of the Kashmir Valley.<br>• <b>Military Campaign of Lalitaditya:</b> His conquests extended far beyond Kashmir across northern India, defeating Yashovarman of Kanauj and maintaining diplomatic missions with the Tang Dynasty of China.<br><b>Confusion Killer:</b><br>• <b>Karkota Dynasty</b> (founded by Durlabhavardhana, peak under Lalitaditya Muktapida, Shaivism and Vaishnavism patronage) vs <b>Utpala Dynasty</b> (founded by Avantivarman, famous for irrigation engineering by Suyya, successor to Karkotas) vs <b>Lohara Dynasty</b> (founded by Simharaja, under which Harsha and Jayasimha ruled as chronicled by Kalhana).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Deccan Expansion Attribution Trap</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Students often confuse northern military campaigns of Lalitaditya with general southern/Deccan conquests by later Karkota rulers like Vajraditya or Jayapida.<br><b>Reality:</b> Karkota power was firmly restricted to northern and northwestern India; they never established permanent sovereign control or territorial expansion deep into the Deccan.<br><b>Trap 2: Founder Identification Confusion</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants mistakenly attribute the foundation of the Karkota dynasty to Lalitaditya Muktapida because he is the most famous king.<br><b>Reality:</b> Lalitaditya was the <i>greatest imperial ruler</i>, but the <i>dynasty's founder</i> was Durlabhavardhana.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ऐतिहासिक ग्रंथ राजतरंगिणी:</b> 12वीं शताब्दी में कलहण द्वारा संस्कृत श्लोकों में रचित यह ग्रंथ कश्मीर के राजाओं (कर्कोटा, उत्पल और लोहार वंश) का एकमात्र प्रामाणिक इतिहास प्रस्तुत करता है।<br>• <b>मार्तंड सूर्य मंदिर वास्तुकला:</b> इसे ललितादित्य मुक्तापीड ने गंधार, गुप्त और चीनी शैलियों के मिश्रण से कश्मीरी वास्तुकला में बनवाया था, जो सूर्य देव को समर्पित है।<br>• <b>ललितादित्य का सैन्य अभियान:</b> उनका साम्राज्य कश्मीर से बाहर उत्तर भारत में फैला, उन्होंने कन्नौज के राजा यशोवर्मन को हराया और चीन के तांग राजवंश के साथ कूटनीतिक संबंध रखे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कर्कोटा राजवंश</b> (संस्थापक दुर्लभवर्धन, स्वर्णकाल ललितादित्य मुक्तापीड) बनाम <b>उत्पल राजवंश</b> (संस्थापक अवंतीवर्मन, सिंचाई अभियंता सुय्य द्वारा सुधार) बनाम <b>लोहार राजवंश</b> (संस्थापक सिंहराज, जिसके शासनकाल में कलहण ने इतिहास लिखा)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: दक्कन विस्तार का भ्रम</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र ललितादित्य के उत्तर भारतीय विजय अभियानों को दक्कन तक जोड़ लेते हैं और वज्रादित्य के नाम पर गलत दक्षिण विजय मान लेते हैं।<br><b>सत्य:</b> कर्कोटा राजवंश का प्रभाव केवल उत्तर और उत्तर-पश्चिम भारत तक सीमित था; उनका दक्कन में कभी कोई स्थायी क्षेत्रीय विस्तार नहीं हुआ।<br><b>ट्रैप 2: संस्थापक बनाम महान शासक का भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> चूंकि ललितादित्य सबसे प्रसिद्ध राजा हैं, छात्र उन्हें ही कर्कोटा वंश का संस्थापक समझ लेते हैं।<br><b>सत्य:</b> ललितादित्य इस वंश के सबसे प्रतापी सम्राट थे, परंतु राजवंश के वास्तविक संस्थापक दुर्लभवर्धन थे।"
+    },
+    "didYouKnow": {
+      "en": "King Lalitaditya Muktapida is recorded in history as a benevolent and ambitious conqueror who constructed the grand Martand Sun Temple; according to Kalhana's Rajatarangini, he also instructed his ministers that if state treasuries ran dry, villagers should be left with only enough grain and cattle to sustain agricultural production for the next year—showing early administrative astuteness.",
+      "hi": "राजा ललितादित्य मुक्तापीड को इतिहास में एक दूरदर्शी और महान विजेता के रूप में याद किया जाता है जिन्होंने भव्य मार्तंड सूर्य मंदिर बनवाया; कलहण की राजतरंगिणी के अनुसार उन्होंने अपने मंत्रियों को यह तक निर्देश दिया था कि यदि राज्य का खजाना खाली हो जाए, तब भी किसानों और ग्रामीणों के पास अगले वर्ष की कृषि के लिए पर्याप्त अनाज और पशु अवश्य बचने चाहिए।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_56",
+    "subject": "History",
+    "topic": "Pre-History & Stone Age",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "On the basis of fossils, which is the origin place of man?",
+      "hi": "जीवाश्म के आधार पर मानव उत्पत्ति केन्द्र कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Rift valley of Africa",
+        "Central Asia",
+        "Jerusalem",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अफ्रीका की रिफ्ट घाटी",
+        "मध्य एशिया",
+        "जेरुसलम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Based on both paleoanthropological fossil sequences and modern genetic ('Out of Africa') evidence, the <b>East African Rift Valley</b> is universally recognized as the primary <b>origin center of humans</b>—often called the 'Cradle of Humankind'.<br>• <b>Mechanism / Key Facts:</b> The tectonic rift stretching across Ethiopia, Kenya, and Tanzania created fluctuating savannah-woodland habitats and volcanic ash layers that preserved early hominin skeletons. Landmark discoveries here include <b><i>Australopithecus afarensis</i> ('Lucy', ~3.2 million years ago)</b> in Ethiopia's Afar region, <b><i>Homo habilis</i> ('handy man', ~2.4–1.4 million years ago)</b> at Olduvai Gorge in Tanzania, and early <b><i>Homo erectus</i></b> fossils in Kenya.<br>• <b>Exam Application:</b> BPSC and State PCS questions link Africa's Rift Valley directly to early bipedalism, the oldest stone tool industries (<b>Oldowan</b>), and subsequent human migrations outward across Eurasia via the Levant.",
+      "hi": "• <b>अवधारणा:</b> पुरातात्त्विक जीवाश्म श्रृंखला और आधुनिक आनुवंशिक ('आउट ऑफ़ अफ्रीका') दोनों प्रमाणों के आधार पर <b>अफ्रीका की पूर्वी रिफ्ट घाटी</b> को मानव का मुख्य उत्पत्ति केंद्र या 'मानवता का पालना' (Cradle of Humankind) माना जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इथियोपिया, केन्या और तंजानिया में फैली इस विवर्तनिक घाटी ने बदलते सवाना-वन आवास तथा ज्वालामुखीय राख की परतें प्रदान कीं, जिनमें प्रारंभिक मानव जीवाश्म सुरक्षित बचे रहे। प्रमुख खोजों में इथियोपिया के अफार क्षेत्र से प्राप्त <b><i>ऑस्ट्रेलोपिथेकस अफारेन्सिस</i> ('लूसी', ~32 लाख वर्ष पूर्व)</b>, तंजानिया के ओल्डुवाई गॉर्ज से <b><i>होमो हैबिलिस</i> ('औज़ार बनाने वाला मानव')</b> और केन्या से प्रारंभिक <b><i>होमो इरेक्टस</i></b> शामिल हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाओं में अफ्रीका की रिफ्ट घाटी को सीधे द्विपाद गमन (दो पैरों पर चलना), सबसे प्राचीन पाषाण उपकरण संस्कृति (<b>ओल्डोवान</b>) तथा अफ्रीका से बाहर मानव प्रवासन से जोड़कर पूछा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Central Asia):</b> Once proposed in older early-20th-century hypotheses and later linked to Eurasian dispersals (such as Denisovans in Siberia's Altai region and <i>Homo erectus</i> movements toward China/Java), but it lacks the earliest pre-human bipedal fossils found in Africa.<br>• <b>Option C (Jerusalem):</b> Located in the Levant (West Asia), it holds major religious significance for Judaism, Christianity, and Islam and sits near an ancient Out-of-Africa migration corridor (e.g., Skhul and Qafzeh caves), yet it is far too young to be the fossil origin center of humankind.<br>• <b>Option D (More than one of the above):</b> Incorrect because only the African Rift Valley yields the continuous early hominin fossil sequence starting millions of years ago.<br>• <b>Option E (None of the above):</b> Incorrect because Option A (Rift valley of Africa) is the established scientific and exam-approved answer.",
+      "hi": "• <b>विकल्प B (मध्य एशिया):</b> 20वीं सदी की कुछ पुरानी परिकल्पनाओं में इसका नाम लिया जाता था और यह बाद में यूरेशियाई प्रवासन (जैसे साइबेरिया के अल्ताई में डेनिसोवन और चीन/जावा की ओर <i>होमो इरेक्टस</i>) से जुड़ा, पर यहाँ अफ्रीका जैसे प्रारंभिक द्विपाद पूर्व-मानव जीवाश्म नहीं मिलते।<br>• <b>विकल्प C (जेरुसलम):</b> पश्चिम एशिया (लेवांत) में स्थित यह नगर यहूदी, ईसाई और इस्लाम धर्मों का पवित्र स्थल है और प्राचीन मानव प्रवासन मार्ग (जैसे स्खुल/काफ़ज़े गुफाएँ) के निकट है, लेकिन जीवाश्मों के आधार पर मानव उत्पत्ति का मूल केंद्र नहीं है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है, क्योंकि लाखों वर्ष पुरानी प्रारंभिक होमिनिन जीवाश्म श्रृंखला केवल अफ्रीका की रिफ्ट घाटी में ही पाई जाती है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है, क्योंकि विकल्प A (अफ्रीका की रिफ्ट घाटी) ही वैज्ञानिक और परीक्षा-मान्य सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Core Human Evolution Sequence:</b> <i>Australopithecus</i> (first well-known bipedal ancestor, Africa) → <i>Homo habilis</i> (first major stone tool maker, Oldowan tools) → <i>Homo erectus</i> (upright walker, controlled fire, first species to spread widely out of Africa) → <i>Homo neanderthalensis</i> (ice-age Europe/West Asia, buried dead) → <i>Homo sapiens</i> (modern humans; earliest fossils in Africa ~300,000 years ago).<br>• <b>Out-of-Africa Model:</b> Fossil skulls (like Ethiopia's Omo Kibish and Morocco's Jebel Irhoud) plus mitochondrial DNA ('Mitochondrial Eve') confirm that modern <i>Homo sapiens</i> evolved in Africa and migrated globally in waves, largely replacing or partially interbreeding with archaic species.<br>• <b>Key Indian Fossil Sites (PYQ Favorites):</b> <b>Hathnora</b> (Narmada Valley, MP) yielded the famous 'Narmada Man' skull (archaic <i>Homo erectus/heidelbergensis</i>) discovered by Arun Sonakia in 1982; <b>Bhimbetka</b> (MP) preserves Paleolithic rock paintings; <b>Siwalik Hills</b> yielded Miocene apes like <i>Ramapithecus</i>.<br><b>Confusion Killer:</b><br>• <b>Cradle of Humankind</b> (biological origin of humans — <b>Africa / East African Rift Valley</b>; UNESCO also lists South Africa's Sterkfontein caves) vs <b>Cradle of Civilization</b> (first urban farming settlements, writing &amp; cities — <b>Mesopotamia</b>, Tigris-Euphrates valley in modern Iraq).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Origin of Humans vs Origin of Civilizations</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants confuse Mesopotamia (Tigris-Euphrates) or the Indus Valley with the origin place of humankind itself.<br><b>Reality:</b> Mesopotamia and the Indus Valley are cradles of <b>urban civilization</b> (~5,000–6,000 years ago), whereas the biological origin of humans dates back millions of years to <b>Africa</b>.<br><b>Trap 2: Siwalik <i>Ramapithecus</i> Misconception</b> [State PCS / CDS]<br><b>Myth:</b> Outdated Indian textbooks once treated <i>Ramapithecus</i> (from the Siwalik hills) as a direct human ancestor, leading students to pick Asia/India as humanity's birthplace.<br><b>Reality:</b> Modern fossil and molecular evidence places <i>Ramapithecus</i>/<i>Sivapithecus</i> closer to the <b>orangutan</b> lineage, firmly leaving early bipedal hominins in <b>Africa</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मानव विकास का मुख्य क्रम:</b> <i>ऑस्ट्रेलोपिथेकस</i> (प्रारंभिक द्विपाद पूर्वज, अफ्रीका) → <i>होमो हैबिलिस</i> (प्रथम प्रमुख पाषाण उपकरण निर्माता, ओल्डोवान) → <i>होमो इरेक्टस</i> (सीधा चलने वाला, आग का नियंत्रित उपयोग, अफ्रीका से बाहर फैलने वाली पहली प्रमुख प्रजाति) → <i>होमो निएंडरथलेंसिस</i> (हिमयुगीन यूरोप/पश्चिम एशिया, शव दफ़नाने के प्रमाण) → <i>होमो सेपियंस</i> (आधुनिक मानव; अफ्रीका में ~3 लाख वर्ष पूर्व प्रारंभिक जीवाश्म)।<br>• <b>आउट ऑफ़ अफ्रीका सिद्धांत:</b> इथियोपिया (ओमो किबिश) व मोरक्को (जेबेल इरहाउड) के जीवाश्मों और माइटोकॉन्ड्रियल DNA अध्ययन से स्पष्ट है कि आधुनिक मानव अफ्रीका में विकसित होकर तरंगों में विश्वभर में फैला।<br>• <b>भारत के प्रमुख जीवाश्म/प्रागैतिहासिक स्थल (PYQ):</b> <b>हथनौरा</b> (नर्मदा घाटी, मध्य प्रदेश) से 1982 में अरुण सोनकिया ने 'नर्मदा मानव' कपाल खोजा; <b>भीमबेटका</b> (MP) में पुरापाषाणकालीन शैलचित्र मिलते हैं; <b>शिवालिक पहाड़ियों</b> से मायोसीन युग के वानर <i>रामापिथेकस</i> के जीवाश्म मिले।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मानवता का पालना (Cradle of Humankind)</b> (मानव का जैविक उद्भव — <b>अफ्रीका / पूर्वी रिफ्ट घाटी</b>; दक्षिण अफ्रीका की स्टर्कफ़ॉन्टेन गुफाएँ भी प्रसिद्ध UNESCO स्थल हैं) बनाम <b>सभ्यता का पालना (Cradle of Civilization)</b> (प्रथम नगर, कृषि व लिपि — <b>मेसोपोटामिया</b>, आधुनिक इराक की दजला-फ़रात घाटी)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मानव उत्पत्ति बनाम सभ्यता का उद्भव</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र मेसोपोटामिया (दजला-फ़रात) या सिंधु घाटी को ही मानव उत्पत्ति का केंद्र मान लेते हैं।<br><b>सत्य:</b> मेसोपोटामिया और सिंधु घाटी <b>नगरीय सभ्यताओं</b> (~5,000–6,000 वर्ष पूर्व) के केंद्र हैं, जबकि मानव का जैविक उद्भव लाखों वर्ष पूर्व <b>अफ्रीका</b> में हुआ था।<br><b>ट्रैप 2: शिवालिक के <i>रामापिथेकस</i> से जुड़ा भ्रम</b> [State PCS / CDS]<br><b>भ्रम:</b> कुछ पुरानी पुस्तकों के आधार पर छात्र शिवालिक (भारत) के <i>रामापिथेकस</i> को सीधा मानव पूर्वज मानकर एशिया को उत्पत्ति केंद्र चुन लेते हैं।<br><b>सत्य:</b> आधुनिक शोध <i>रामापिथेकस/शिवापिथेकस</i> को <b>ओरंगउटान</b> वंश के अधिक निकट मानते हैं, जबकि प्रारंभिक द्विपाद मानव पूर्वजों के ठोस प्रमाण <b>अफ्रीका</b> में मिलते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The famous 3.2-million-year-old fossil <b>'Lucy'</b> (<i>Australopithecus afarensis</i>) received her nickname because the Beatles' song <i>'Lucy in the Sky with Diamonds'</i> was playing repeatedly at Donald Johanson's Ethiopian camp the night her discovery was celebrated in 1974. Equally crucial for science, the Rift Valley's volcanic ash layers acted like natural geological clocks, allowing researchers to date fossils accurately via potassium-argon (K–Ar) radiometric dating.",
+      "hi": "लगभग 32 लाख वर्ष पुराने प्रसिद्ध जीवाश्म <b>'लूसी'</b> (<i>ऑस्ट्रेलोपिथेकस अफारेन्सिस</i>) को यह नाम इसलिए मिला क्योंकि 1974 में इथियोपिया के अफार शिविर में इसकी खोज का जश्न मनाते समय बीटल्स का गीत <i>'लूसी इन द स्काई विद डायमंड्स'</i> लगातार बज रहा था। वैज्ञानिक दृष्टि से रिफ्ट घाटी की ज्वालामुखीय राख की परतें प्राकृतिक घड़ी की तरह कार्य करती हैं, जिनसे पोटैशियम-आर्गन (K–Ar) विधि द्वारा जीवाश्मों की सटीक आयु मापी जाती है।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_12",
+    "subject": "History",
+    "topic": "Mahajanapadas & Rise of Magadha",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which area did Alexander grant to King Pururaj (Porus)?",
+      "hi": "सिकंदर ने राजा पुरु (पोरस) को कौन-सा क्षेत्र प्रदान किया था?"
+    },
+    "options": {
+      "en": [
+        "Between Beas and Jhelum",
+        "Between Sindh and Jhelum",
+        "Between Ravi and Jhelum",
+        "Between Jhelum and Chenab"
+      ],
+      "hi": [
+        "ब्यास और झेलम के बीच",
+        "सिंधु और झेलम के बीच",
+        "रावी और झेलम के बीच",
+        "झेलम और चिनाब के बीच"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> After defeating King Porus (Pururaj) in the Battle of the Hydaspes (326 BCE), Alexander the Great was so impressed by Porus's valor and royal dignity that he not only restored his original kingdom but greatly expanded his territory.<br>• <b>Mechanism / Key Facts:</b> Before the war, Porus ruled between the Jhelum (Hydaspes) and Chenab (Acesines) rivers. Following their peace treaty, Alexander added all defeated eastern territories up to the Beas (Hyphasis) river under Porus's governance, making his realm extend between Beas and Jhelum.<br>• <b>Exam Application:</b> BPSC questions require distinguishing between Porus's original ancestral realm (Jhelum to Chenab) and his enlarged post-war domain granted by Alexander (Jhelum to Beas).",
+      "hi": "• <b>अवधारणा:</b> 326 ईसा पूर्व में झेलम (हाइडेस्पीज) के युद्ध के बाद, सिकंदर राजा पुरु (पोरस) की वीरता और आत्मसम्मान से इतना प्रभावित हुआ कि उसने पोरस का राज्य लौटाने के साथ-साथ उसके साम्राज्य का विस्तार भी कर दिया।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> युद्ध से पहले पोरस का शासन झेलम और चिनाब नदियों के बीच था। युद्ध के बाद हुई संधि के तहत सिकंदर ने पूर्व की ओर ब्यास (हाईफिसिस) नदी तक के सभी जीते गए क्षेत्रों को पोरस के अधीन कर दिया, जिससे उनका कुल क्षेत्र ब्यास और झेलम के बीच हो गया।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC की परीक्षाओं में पोरस के मूल राज्य (झेलम से चिनाब) और सिकंदर द्वारा दिए गए विस्तारित क्षेत्र (झेलम से ब्यास) के अंतर पर प्रश्न पूछे जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Between Sindh and Jhelum):</b> This western region was ruled by King Ambhi of Taxila (Takshashila), who surrendered unconditionally to Alexander and allied with him against Porus.<br>• <b>Option C (Between Ravi and Jhelum):</b> An inaccurate geographic division; the region between Ravi and Chenab belonged to autonomous tribes like the Kathaeans whom Alexander subdued separately.<br>• <b>Option D (Between Jhelum and Chenab):</b> This was Porus's original ancestral kingdom before the invasion, but Alexander expanded his territory further east up to the Beas River after the battle.",
+      "hi": "• <b>विकल्प B (सिंधु और झेलम के बीच):</b> यह पश्चिमी क्षेत्र तक्षशिला के राजा आंभी के अधीन था, जिसने सिकंदर के सामने बिना लड़े आत्मसमर्पण कर दिया था और पोरस के खिलाफ सिकंदर का साथ दिया था।<br>• <b>विकल्प C (रावी और झेलम के बीच):</b> यह एक गलत भौगोलिक विभाजन है; रावी और चिनाब के बीच का क्षेत्र कठ जैसे स्वतंत्र गणराज्यों के अधीन था जिन्हें सिकंदर ने बाद में जीता था।<br>• <b>विकल्प D (झेलम और चिनाब के बीच):</b> यह युद्ध से पहले पोरस का मूल पैतृक राज्य था, लेकिन युद्ध के बाद सिकंदर ने उनका राज्य ब्यास नदी तक बढ़ा दिया था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Battle of Hydaspes (326 BCE):</b> Fought on the banks of Jhelum River (Hydaspes in Greek, Vitasta in Vedic); Porus used war elephants against Alexander's cavalry.<br>• <b>Mutiny at the Beas River:</b> Alexander's army refused to advance beyond the Beas River (Hyphasis) due to war fatigue and fear of the formidable Nanda army of Magadha.<br>• <b>Vedic Names of Rivers:</b> Jhelum = Vitasta; Chenab = Asikni; Ravi = Parushni; Beas = Vipasa; Sutlej = Shutudri; Indus = Sindhu.<br><b>Confusion Killer:</b><br>• <b>Original Kingdom of Porus</b> (Jhelum to Chenab) vs <b>Enlarged Territory Granted by Alexander</b> (Jhelum to Beas) vs <b>Realm of Ambhi</b> (Indus to Jhelum).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Original Realm vs Post-War Granted Territory</b> [BPSC / SSC]<br><b>Myth:</b> Candidates often mark 'Jhelum and Chenab' because standard textbooks describe Porus as the king between Jhelum and Chenab.<br><b>Reality:</b> That was Porus's pre-war domain. After defeating Porus, Alexander extended his authority all the way eastward to the Beas river.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>हाइडेस्पीज का युद्ध (326 ई.पू.):</b> झेलम नदी (वैदिक नाम वितस्ता) के तट पर लड़ा गया; पोरस ने सिकंदर के घुड़सवारों के खिलाफ युद्ध हाथियों का इस्तेमाल किया था।<br>• <b>ब्यास नदी पर विद्रोह:</b> सिकंदर की सेना ने थकान और मगध के नंद साम्राज्य की विशाल हाथियों वाली सेना के डर से ब्यास (हाईफिसिस) नदी से आगे बढ़ने से मना कर दिया था।<br>• <b>नदियों के प्राचीन नाम:</b> झेलम = वितस्ता; चिनाब = असिक्नी; रावी = परुष्णी; ब्यास = विपाशा; सतलुज = शुतुद्रि।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पोरस का मूल राज्य</b> (झेलम से चिनाब) बनाम <b>युद्ध के बाद सिकंदर द्वारा सौंपा गया बढ़ा हुआ क्षेत्र</b> (झेलम से ब्यास) बनाम <b>राजा आंभी का राज्य</b> (सिंधु से झेलम)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मूल राज्य बनाम युद्धोत्तर दिया गया क्षेत्र</b> [BPSC / SSC]<br><b>भ्रम:</b> अभ्यर्थी अक्सर 'झेलम और चिनाब' विकल्प चुन लेते हैं क्योंकि एनसीईआरटी में पोरस का शुरुआती राज्य झेलम से चिनाब के बीच बताया गया है।<br><b>सत्य:</b> झेलम-चिनाब उनका शुरुआती राज्य था, परंतु युद्ध के बाद संधि करके सिकंदर ने पोरस का राज्य पूर्व में ब्यास नदी तक विस्तारित कर दिया था।"
+    },
+    "didYouKnow": {
+      "en": "When a defeated and severely wounded Porus was brought before Alexander and asked how he expected to be treated, Porus famously replied, 'Treat me as a King treats another King.' Touched by his response, Alexander restored his throne and turned him into a satrap.",
+      "hi": "जब युद्ध में पराजित और घायल पोरस को सिकंदर के सामने लाया गया और पूछा गया कि उसके साथ कैसा व्यवहार किया जाए, तो पोरस ने गर्व से कहा, 'वैसा ही जैसा एक राजा दूसरे राजा के साथ करता है।' इस उत्तर से प्रभावित होकर सिकंदर ने उनका राज्य लौटा दिया।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p23_5_3",
+    "subject": "History",
+    "topic": "Ancient Art, Architecture & Inscriptions",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who were the patrons in the construction of Khajuraho temple architecture?",
+      "hi": "खजुराहो मंदिर स्थापत्य के निर्माण में सहयोगी थे-"
+    },
+    "options": {
+      "en": [
+        "Chandelas",
+        "Gurjara-Pratiharas",
+        "Chahamanas",
+        "Paramaras"
+      ],
+      "hi": [
+        "चंदेल",
+        "गुर्जर-प्रतिहार",
+        "चाहमान",
+        "परमार"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Historical Background & Patronage:</b> The Khajuraho temple complex, located in the Chhatarpur district of Madhya Pradesh, was developed under the patronage of the <b>Chandela dynasty</b>, who ruled the Bundelkhand region (then known as Jejakabhukti) between the 9th and 13th centuries.<br>• <b>Main Construction Phase:</b> The majority of the surviving temples, including the iconic <b>Kandariya Mahadeva Temple</b>, were constructed during the peak of Chandela power between <b>950 AD and 1050 AD</b>.<br>• <b>Historical Outcome:</b> These temples represent the zenith of the <b>Nagara style</b> of architecture, characterized by the <i>shikhara</i> (tower), <i>mandapa</i> (pillared hall), and intricate erotic and secular sculptures, serving as a testament to the cultural and economic prosperity of the Chandela kingdom.",
+      "hi": "• <b>ऐतिहासिक पृष्ठभूमि और संरक्षण:</b> मध्य प्रदेश के छतरपुर जिले में स्थित खजुराहो मंदिर परिसर का विकास <b>चंदेल राजवंश</b> के संरक्षण में हुआ, जिन्होंने 9वीं से 13वीं शताब्दी के बीच बुंदेलखंड क्षेत्र (तत्कालीन जेजाकभुक्ति) पर शासन किया था।<br>• <b>निर्माण का मुख्य चरण:</b> अधिकांश जीवित मंदिर, जिनमें प्रतिष्ठित <b>कंदरिया महादेव मंदिर</b> शामिल है, <b>950 ईस्वी से 1050 ईस्वी</b> के बीच चंदेल शक्ति के चरमोत्कर्ष के दौरान निर्मित किए गए थे।<br>• <b>ऐतिहासिक परिणाम:</b> ये मंदिर <b>नागर शैली</b> की वास्तुकला के शिखर को दर्शाते हैं, जो अपने ऊंचे शिखर, मंडप और जटिल कामुक व धर्मनिरपेक्ष मूर्तिकला के लिए प्रसिद्ध हैं, जो चंदेल साम्राज्य की सांस्कृतिक और आर्थिक समृद्धि का प्रमाण हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Gurjara-Pratiharas):</b> While they were a major power in North India and influenced early temple styles, they were not the patrons of the Khajuraho complex.<br>• <b>Option C (Chahamanas):</b> Also known as the Chauhans, they ruled over the Ajmer and Delhi regions and were contemporaries of the Chandelas, but they did not build the Khajuraho temples.<br>• <b>Option D (Paramaras):</b> The Paramaras ruled the Malwa region (Dhar) and were famous for their own temple architecture, such as the Bhojeshwar Temple, but they were not involved in the Khajuraho project.",
+      "hi": "• <b>विकल्प B (गुर्जर-प्रतिहार):</b> यद्यपि वे उत्तर भारत की एक प्रमुख शक्ति थे और उन्होंने प्रारंभिक मंदिर शैलियों को प्रभावित किया, लेकिन वे खजुराहो परिसर के संरक्षक नहीं थे।<br>• <b>विकल्प C (चाहमान):</b> चौहानों के रूप में भी जाने जाने वाले, उन्होंने अजमेर और दिल्ली क्षेत्रों पर शासन किया और वे चंदेलों के समकालीन थे, लेकिन उन्होंने खजुराहो मंदिरों का निर्माण नहीं किया।<br>• <b>विकल्प D (परमार):</b> परमारों ने मालवा क्षेत्र (धार) पर शासन किया और वे अपने स्वयं के मंदिर वास्तुकला, जैसे भोजेश्वर मंदिर, के लिए प्रसिद्ध थे, लेकिन वे खजुराहो परियोजना में शामिल नहीं थे।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Rise of Chandela Power (c. 831 AD) → Peak Temple Construction (950–1050 AD) → Decline of Chandela Power (13th Century).<br>• <b>Architectural Marker:</b> Khajuraho temples are the finest examples of the <b>Nagara Style</b>, specifically the <i>Panchayatana</i> layout, where the main shrine is surrounded by four subsidiary shrines.<br>• <b>Bihar Linkage:</b> Like the Chandela temples, the <b>Mundeshwari Temple</b> in Bihar (Kaimur district) is one of the oldest functional temples in India, showcasing the evolution of early Nagara-style stone architecture.<br><b>Confusion Killer:</b><br>• <b>Chandela (Khajuraho) vs. Solanki (Modhera/Dilwara):</b> Both are famous for medieval temple architecture, but the Chandelas built in Madhya Pradesh (Khajuraho) while the Solankis built in Gujarat (Modhera Sun Temple, Dilwara Jain Temples).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Religious Exclusivity</b> [BPSC / SSC]<br><b>Myth:</b> Students often assume Khajuraho is exclusively a Hindu temple site.<br><b>Reality:</b> It is a mixed site containing both <b>Hindu and Jain temples</b> (e.g., Parsvanatha and Adinatha temples), reflecting the religious tolerance of the Chandela rulers.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> चंदेल शक्ति का उदय (लगभग 831 ईस्वी) → मंदिर निर्माण का चरमोत्कर्ष (950–1050 ईस्वी) → चंदेल शक्ति का पतन (13वीं शताब्दी)।<br>• <b>वास्तुकला संकेतक:</b> खजुराहो मंदिर <b>नागर शैली</b> के बेहतरीन उदाहरण हैं, विशेष रूप से <i>पंचायतन</i> लेआउट, जहाँ मुख्य मंदिर चार सहायक मंदिरों से घिरा होता है।<br>• <b>बिहार लिंक:</b> चंदेल मंदिरों की तरह, बिहार (कैमूर जिला) का <b>मुंडेश्वरी मंदिर</b> भारत के सबसे पुराने कार्यात्मक मंदिरों में से एक है, जो प्रारंभिक नागर-शैली की पत्थर वास्तुकला के विकास को दर्शाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंदेल (खजुराहो) बनाम सोलंकी (मोढेरा/दिलवाड़ा):</b> दोनों मध्यकालीन मंदिर वास्तुकला के लिए प्रसिद्ध हैं, लेकिन चंदेलों ने मध्य प्रदेश (खजुराहो) में निर्माण किया जबकि सोलंकी शासकों ने गुजरात (मोढेरा सूर्य मंदिर, दिलवाड़ा जैन मंदिर) में निर्माण किया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: धार्मिक विशिष्टता</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर मान लेते हैं कि खजुराहो केवल एक हिंदू मंदिर स्थल है।<br><b>सत्य:</b> यह एक मिश्रित स्थल है जिसमें <b>हिंदू और जैन दोनों मंदिर</b> शामिल हैं (जैसे पार्श्वनाथ और आदिनाथ मंदिर), जो चंदेल शासकों की धार्मिक सहिष्णुता को दर्शाता है।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Forgotten Site:</b> Khajuraho remained largely unknown to the outside world for centuries, hidden in the dense forests of Bundelkhand until it was 'rediscovered' by British surveyor T.S. Burt in 1838, who was guided to the site by local villagers.<br>• <b>Engineering Marvel:</b> The temples are built using a dry masonry technique where stones are held together by mortise and tenon joints, without the use of mortar, allowing the structures to withstand centuries of seismic activity in the region.",
+      "hi": "• <b>विस्मृत स्थल:</b> खजुराहो सदियों तक बाहरी दुनिया के लिए लगभग अज्ञात रहा और बुंदेलखंड के घने जंगलों में छिपा रहा, जब तक कि 1838 में ब्रिटिश सर्वेक्षक टी.एस. बर्ट ने इसे 'पुनः खोजा' नहीं, जिन्हें स्थानीय ग्रामीणों ने इस स्थल तक पहुँचाया था।<br>• <b>इंजीनियरिंग चमत्कार:</b> इन मंदिरों का निर्माण 'ड्राई मेसनरी' तकनीक का उपयोग करके किया गया है, जहाँ पत्थरों को बिना किसी गारे (मोर्टार) के उपयोग के, मॉर्टिस और टेनन जोड़ों (खांचे) के माध्यम से एक साथ जोड़ा गया है, जिससे ये संरचनाएं क्षेत्र में सदियों की भूकंपीय गतिविधियों को झेलने में सक्षम रही हैं।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_4_14",
+    "subject": "History",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of 'Prithviraj Raso'?",
+      "hi": "‘पृथ्वीराज रासो’ के लेखक हैं-"
+    },
+    "options": {
+      "en": [
+        "Kalhana",
+        "Bilhana",
+        "Jayanaka",
+        "Chand Bardai"
+      ],
+      "hi": [
+        "कल्हण",
+        "बिल्हण",
+        "जयानक",
+        "चंदबरदाई"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Historical Context & Authorship:</b> 'Prithviraj Raso' is an epic poem written in Braj Bhasha, attributed to the court poet Chand Bardai. He served as the close companion and chronicler of the Chahamana (Chauhan) ruler Prithviraj III, also known as Rai Pithora.<br>• <b>Narrative Scope:</b> The text chronicles the life, military campaigns, and the legendary romance of Prithviraj Chauhan, culminating in the pivotal battles of Tarain (1191–1192) against Muhammad Ghori, which marked a significant turning point in the establishment of Islamic rule in Northern India.",
+      "hi": "• <b>ऐतिहासिक संदर्भ और रचनाकार:</b> 'पृथ्वीराज रासो' ब्रज भाषा में रचित एक महाकाव्य है, जिसके रचयिता चंदबरदाई माने जाते हैं। वे चाहमान (चौहान) शासक पृथ्वीराज तृतीय, जिन्हें राय पिथौरा के नाम से भी जाना जाता है, के दरबारी कवि और घनिष्ठ मित्र थे।<br>• <b>वर्णन का दायरा:</b> यह ग्रंथ पृथ्वीराज चौहान के जीवन, उनके सैन्य अभियानों और उनकी वीरतापूर्ण कथाओं का वर्णन करता है। इसका समापन मोहम्मद गोरी के विरुद्ध तराइन के निर्णायक युद्धों (1191–1192) के साथ होता है, जो उत्तर भारत में इस्लामी शासन की स्थापना का एक महत्वपूर्ण मोड़ साबित हुआ।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Kalhana):</b> He is the author of 'Rajatarangini', a historical chronicle of the kings of Kashmir, written in the 12th century.<br>• <b>Option B (Bilhana):</b> He was a Kashmiri poet who wrote 'Vikramankadeva Charita', a biography of the Chalukya king Vikramaditya VI.<br>• <b>Option C (Jayanaka):</b> He was the author of 'Prithviraja Vijaya', another significant historical poem detailing the life of Prithviraj III, often considered more historically accurate than the Raso.",
+      "hi": "• <b>विकल्प A (कल्हण):</b> ये 12वीं शताब्दी के कश्मीरी इतिहासकार थे, जिन्होंने कश्मीर के राजाओं के इतिहास पर 'राजतरंगिणी' की रचना की थी।<br>• <b>विकल्प B (बिल्हण):</b> ये एक कश्मीरी कवि थे जिन्होंने चालुक्य राजा विक्रमादित्य VI की जीवनी पर 'विक्रमांकदेव चरित' लिखा था।<br>• <b>विकल्प C (जयानक):</b> इन्होंने 'पृथ्वीराज विजय' की रचना की थी, जो पृथ्वीराज तृतीय के जीवन पर आधारित एक अन्य महत्वपूर्ण ऐतिहासिक काव्य है, जिसे अक्सर रासो की तुलना में अधिक ऐतिहासिक रूप से सटीक माना जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Prithviraj III (1177–1192) → First Battle of Tarain (1191) → Second Battle of Tarain (1192) → Establishment of Delhi Sultanate (1206).<br>• <b>Literary Significance:</b> 'Prithviraj Raso' is considered the first epic poem in Hindi literature, providing a heroic account of the Rajput resistance against the Ghurid invasions.<br><b>Confusion Killer:</b><br>• <b>Prithviraj Raso (Chand Bardai)</b> vs <b>Prithviraja Vijaya (Jayanaka)</b>. While both focus on the same ruler, 'Raso' is a legendary epic in Braj Bhasha, whereas 'Vijaya' is a Sanskrit work written by a Kashmiri scholar who lived in Prithviraj's court.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Historical Accuracy vs Literary Epic</b> [BPSC / UPSC]<br><b>Myth:</b> Students treat 'Prithviraj Raso' as a strictly factual historical document.<br><b>Reality:</b> Historians view it as a 'heroic poem' (Charit Kavya) containing significant poetic embellishments and legendary elements, unlike the more contemporary and sober 'Prithviraja Vijaya'.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> पृथ्वीराज तृतीय (1177–1192) → तराइन का प्रथम युद्ध (1191) → तराइन का द्वितीय युद्ध (1192) → दिल्ली सल्तनत की स्थापना (1206)।<br>• <b>साहित्यिक महत्व:</b> 'पृथ्वीराज रासो' को हिंदी साहित्य का प्रथम महाकाव्य माना जाता है, जो घुरिद आक्रमणों के विरुद्ध राजपूत प्रतिरोध का वीरतापूर्ण विवरण प्रस्तुत करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पृथ्वीराज रासो (चंदबरदाई)</b> बनाम <b>पृथ्वीराज विजय (जयानक)</b>। यद्यपि दोनों एक ही शासक पर केंद्रित हैं, 'रासो' ब्रज भाषा में रचित एक पौराणिक महाकाव्य है, जबकि 'विजय' एक कश्मीरी विद्वान द्वारा संस्कृत में लिखा गया ग्रंथ है जो पृथ्वीराज के दरबार में रहते थे।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: ऐतिहासिक सटीकता बनाम साहित्यिक महाकाव्य</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र 'पृथ्वीराज रासो' को पूरी तरह से तथ्यात्मक ऐतिहासिक दस्तावेज़ मानते हैं।<br><b>सत्य:</b> इतिहासकार इसे एक 'वीरगाथा काव्य' (चरित काव्य) के रूप में देखते हैं जिसमें काफी काव्यात्मक अतिशयोक्ति और पौराणिक तत्व शामिल हैं, जो 'पृथ्वीराज विजय' की तुलना में कम ऐतिहासिक रूप से सटीक है।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Legend of the Blind Archer:</b> According to the Raso, after being captured and blinded by Muhammad Ghori, Prithviraj Chauhan used the 'Shabdbhedi' (sound-piercing) arrow technique to kill Ghori, guided only by the voice of Chand Bardai who recited a couplet to pinpoint the Sultan's location.<br>• <b>The Linguistic Evolution:</b> While the Raso is traditionally attributed to the 12th century, modern linguistic analysis suggests that the text underwent significant interpolations and expansions over several centuries, leading to multiple versions (recensions) of the manuscript.",
+      "hi": "• <b>अंधे तीरंदाज की किंवदंती:</b> रासो के अनुसार, मोहम्मद गोरी द्वारा बंदी बनाए जाने और आँखें फोड़े जाने के बाद, पृथ्वीराज चौहान ने 'शब्दभेदी' बाण तकनीक का उपयोग करके गोरी को मार गिराया था। इसमें चंदबरदाई ने एक दोहा सुनाकर सुल्तान की सटीक स्थिति का संकेत दिया था।<br>• <b>भाषाई विकास:</b> यद्यपि रासो को पारंपरिक रूप से 12वीं शताब्दी का माना जाता है, आधुनिक भाषाई विश्लेषण से पता चलता है कि इस ग्रंथ में कई शताब्दियों तक महत्वपूर्ण प्रक्षेप और विस्तार हुए, जिसके कारण पांडुलिपि के कई संस्करण (पाठ) अस्तित्व में आए।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_5_15",
+    "subject": "History",
+    "topic": "Ancient Literature, Philosophy & Foreign Travellers",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "By whom was the book titled 'Prithviraj Raso' written?",
+      "hi": "‘पृथ्वीराज रासो’ नामक पुस्तक किसके द्वारा लिखी गई?"
+    },
+    "options": {
+      "en": [
+        "Kalidasa",
+        "Chand Bardai",
+        "Kalhana",
+        "Vishakhadatta"
+      ],
+      "hi": [
+        "कालिदास",
+        "चंदबरदाई",
+        "कल्हण",
+        "विशाखदत्त"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Historical Background & Patronage:</b> In the late 12th century, Prithviraj Chauhan (Prithviraj III) of the Chahamana (Chauhan) dynasty ruled over Ajmer and Delhi during the advancing campaigns of Muhammad Ghori (Mu'izz ad-Din Muhammad) into northwestern India. <b>Chand Bardai</b> served as Prithviraj III's court poet and close companion.<br>• <b>Composition & Key Event:</b> Chand Bardai composed the heroic epic <b><i>Prithviraj Raso</i></b> in early Hindi/Apabhramsha diction known as <b>Pingal</b> (a blend of <b>Brajbhasha and Rajasthani</b>). The epic chronicles Prithviraj's lineage, military feats, marriage to Samyukta, victory over Ghori in the <b>First Battle of Tarain (1191 CE)</b>, and defeat in the <b>Second Battle of Tarain (1192 CE)</b>.<br>• <b>Literary & Historical Impact:</b> The Second Battle of Tarain shattered Chauhan dominance and opened northern India to Turkish rule, laying the foundation for the Delhi Sultanate. In literature, <i>Prithviraj Raso</i> stands as a landmark text of the <b>Adi Kala (Viragatha Kala)</b> and established the Rajput <i>Raso</i> epic tradition celebrating chivalry (<i>veer rasa</i>).",
+      "hi": "• <b>ऐतिहासिक पृष्ठभूमि व संरक्षण:</b> 12वीं सदी के उत्तरार्ध में चाहमान (चौहान) वंश के शासक पृथ्वीराज चौहान (पृथ्वीराज तृतीय) ने अजमेर और दिल्ली पर शासन किया, जब उत्तर-पश्चिमी भारत में मुहम्मद गोरी (मुइज़-उद-दीन मुहम्मद) के अभियान तेज़ हो रहे थे। <b>चंदबरदाई</b> पृथ्वीराज तृतीय के दरबारी कवि और घनिष्ठ मित्र थे।<br>• <b>रचना व प्रमुख घटनाक्रम:</b> चंदबरदाई ने <b><i>पृथ्वीराज रासो</i></b> नामक वीरकाव्य की रचना <b>पिंगल</b> शैली (<b>ब्रजभाषा और राजस्थानी</b> का मिश्रित प्रारंभिक रूप) में की। इसमें पृथ्वीराज के वंश, युद्ध-अभियानों, संयोगिता विवाह, <b>तराइन के प्रथम युद्ध (1191 ई.)</b> में विजय और <b>तराइन के द्वितीय युद्ध (1192 ई.)</b> में पराजय का वर्णन है।<br>• <b>ऐतिहासिक व साहित्यिक प्रभाव:</b> तराइन के द्वितीय युद्ध ने उत्तर भारत में चौहान सत्ता को समाप्त कर तुर्क शासन और दिल्ली सल्तनत की नींव रखी। साहित्यिक दृष्टि से <i>पृथ्वीराज रासो</i> हिंदी के <b>आदिकाल (वीरगाथा काल)</b> का प्रमुख महाकाव्य माना जाता है, जिसने राजपूत वीर रस परंपरा को स्थापित किया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Kalidasa):</b> Celebrated Gupta-era Sanskrit poet and playwright (c. 4th–5th century CE), associated with Chandragupta II Vikramaditya. <b>PYQ Works:</b> <i>Abhijnanashakuntalam</i>, <i>Meghaduta</i>, <i>Raghuvamsha</i>, <i>Kumarasambhava</i>, and <i>Malavikagnimitram</i>.<br>• <b>Option C (Kalhana):</b> 12th-century Kashmiri Brahmin historian who authored <i>Rajatarangini</i> (1148–1149 CE), a Sanskrit historical chronicle tracing the dynasties of Kashmir.<br>• <b>Option D (Vishakhadatta):</b> Classical Sanskrit dramatist known for political-historical plays. <b>PYQ Works:</b> <i>Mudrarakshasa</i> (rise of Chandragupta Maurya with Chanakya's diplomacy) and <i>Devichandraguptam</i>.",
+      "hi": "• <b>विकल्प A (कालिदास):</b> गुप्तकालीन (लगभग चौथी–पाँचवीं सदी ई.) महान संस्कृत कवि व नाटककार, जो चंद्रगुप्त द्वितीय विक्रमादित्य के दरबार से संबद्ध थे। <b>प्रमुख PYQ रचनाएँ:</b> <i>अभिज्ञानशाकुंतलम्</i>, <i>मेघदूत</i>, <i>रघुवंश</i>, <i>कुमारसंभव</i> और <i>मालविकाग्निमित्रम्</i>।<br>• <b>विकल्प C (कल्हण):</b> 12वीं सदी के कश्मीरी ब्राह्मण इतिहासकार, जिन्होंने 1148–1149 ई. में कश्मीर के राजवंशों का प्रामाणिक संस्कृत इतिहास <i>राजतरंगिणी</i> लिखा।<br>• <b>विकल्प D (विशाखदत्त):</b> प्रसिद्ध संस्कृत नाटककार, जो राजनीतिक-ऐतिहासिक नाटकों के लिए जाने जाते हैं। <b>प्रमुख PYQ रचनाएँ:</b> <i>मुद्राराक्षस</i> (चाणक्य की कूटनीति और चंद्रगुप्त मौर्य का उदय) तथा <i>देवीचंद्रगुप्तम्</i>।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain of Late-12th-Century Battles:</b> Battle of Kasahrada / Kayadara (1178 CE, Bhima II of Gujarat defeats Ghori) → First Battle of Tarain (1191 CE, Prithviraj III defeats Ghori) → Second Battle of Tarain (1192 CE, Ghori defeats Prithviraj III) → Battle of Chandawar (1194 CE, Ghori defeats Jayachandra of Kannauj).<br>• <b>Regional & Bihar Linkage:</b> Following the decisive victories at Tarain (1192) and Chandawar (1194), Ghori's commander Bakhtiyar Khilji advanced eastward through Bihar and Bengal, leading to the destruction of Nalanda, Vikramashila, and Odantapuri around 1193–1203 CE.<br>• <b>Literary Classification:</b> <i>Prithviraj Raso</i> belongs to the medieval <i>Raso</i> kavya tradition and is widely cited as the first major epic poem of the early Hindi literary stream (completed, per tradition, by Chand Bardai's son Jalhana).<br><b>Confusion Killer:</b><br>• <b><i>Prithviraj Raso</i></b> (Chand Bardai — early Hindi / Pingal / Brajbhasha-Rajasthani, heroic legend expanded in later centuries) vs <b><i>Prithviraj Vijaya</i></b> (Jayanaka — contemporary 12th-century Sanskrit poem, regarded by historians as chronologically more reliable) vs <b><i>Alha-Khand</i> / <i>Parmal Raso</i></b> (Jagnik — Bundeli ballads on Chandel heroes Alha and Udal).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: <i>Prithviraj Raso</i> vs <i>Prithviraj Vijaya</i></b> [BPSC / UPPCS]<br><b>Myth:</b> Aspirants attribute both Prithviraj epics to Chand Bardai or classify <i>Prithviraj Raso</i> as a Sanskrit work.<br><b>Reality:</b> Chand Bardai composed <b><i>Prithviraj Raso</i></b> in <b>Brajbhasha/Pingal</b>, whereas the Kashmiri poet <b>Jayanaka</b> composed <b><i>Prithviraj Vijaya</i></b> in <b>Sanskrit</b>.<br><b>Trap 2: Contemporary Chronology vs Legendary Account</b> [CDS / State PCS]<br><b>Myth:</b> Students treat every episode in <i>Prithviraj Raso</i>—including the killing of Muhammad Ghori by a blindfolded Prithviraj—as verified contemporary fact.<br><b>Reality:</b> Contemporary Persian chronicles such as Minhaj-us-Siraj's <b><i>Tabaqat-i-Nasiri</i></b> state that Prithviraj was executed soon after Tarain II (1192 CE), whereas Ghori survived until his assassination in <b>1206 CE</b> near the Jhelum.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>12वीं सदी के उत्तरार्ध के प्रमुख युद्धों का कालक्रम:</b> कासहरदा / कयादरा का युद्ध (1178 ई., गुजरात के भीम द्वितीय ने गोरी को हराया) → तराइन का प्रथम युद्ध (1191 ई., पृथ्वीराज तृतीय की विजय) → तराइन का द्वितीय युद्ध (1192 ई., गोरी की विजय) → चंदावर का युद्ध (1194 ई., गोरी ने कन्नौज के जयचंद्र को हराया)।<br>• <b>बिहार व पूर्वी भारत से संबंध:</b> तराइन (1192) और चंदावर (1194) की निर्णायक विजयों के बाद गोरी के सेनानायक बख्तियार खिलजी ने बिहार व बंगाल की ओर कूच किया और लगभग 1193–1203 ई. के बीच नालंदा, विक्रमशिला तथा ओदंतपुरी महाविहारों को नष्ट कर दिया।<br>• <b>साहित्यिक वर्ग:</b> <i>पृथ्वीराज रासो</i> मध्यकालीन <i>रासो</i> काव्य परंपरा की कृति है और प्रारंभिक हिंदी साहित्य के प्रथम महाकाव्य के रूप में चर्चित है (परंपरा के अनुसार इसे चंदबरदाई के पुत्र जल्हण ने पूर्ण किया)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b><i>पृथ्वीराज रासो</i></b> (चंदबरदाई — प्रारंभिक हिंदी / पिंगल / ब्रजभाषा-राजस्थानी, वीरगाथात्मक महाकाव्य) बनाम <b><i>पृथ्वीराज विजय</i></b> (जयानक — 12वीं सदी का समकालीन संस्कृत काव्य, ऐतिहासिक दृष्टि से अधिक विश्वसनीय) बनाम <b><i>आल्हा-खंड</i> / <i>परमाल रासो</i></b> (जगनिक — चंदेल वीरों आल्हा और ऊदल की बुंदेली गाथा)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: <i>पृथ्वीराज रासो</i> बनाम <i>पृथ्वीराज विजय</i></b> [BPSC / UPPCS]<br><b>भ्रम:</b> छात्र दोनों ग्रंथों का लेखक चंदबरदाई मान लेते हैं या <i>पृथ्वीराज रासो</i> को संस्कृत की रचना समझ बैठते हैं।<br><b>सत्य:</b> <b>चंदबरदाई</b> ने <i>पृथ्वीराज रासो</i> की रचना <b>ब्रजभाषा/पिंगल</b> में की थी, जबकि कश्मीरी कवि <b>जयानक</b> ने <i>पृथ्वीराज विजय</i> की रचना <b>संस्कृत</b> में की थी।<br><b>ट्रैप 2: लोक-गाथा बनाम समकालीन ऐतिहासिक साक्ष्य</b> [CDS / State PCS]<br><b>भ्रम:</b> छात्र <i>पृथ्वीराज रासो</i> की हर घटना—विशेषकर नेत्रहीन पृथ्वीराज द्वारा गोरी को मारने की कथा—को अक्षरशः ऐतिहासिक तथ्य मान लेते हैं।<br><b>सत्य:</b> मिनहाज-उस-सिराज की समकालीन फ़ारसी कृति <b><i>तबक़ात-ए-नासिरी</i></b> के अनुसार पृथ्वीराज को तराइन के द्वितीय युद्ध (1192 ई.) के शीघ्र बाद मार दिया गया था, जबकि मुहम्मद गोरी <b>1206 ई.</b> तक जीवित रहा।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The <i>Shabda-Bhedi Baan</i> Episode vs Persian Chronicles:</b> <i>Prithviraj Raso</i> ends dramatically with the blinded Prithviraj shooting Muhammad Ghori using sound alone, guided by Chand Bardai's famous couplet specifying Ghori's exact distance (<i>'Char baans chaubis gaj, angul ashta praman'</i>). By contrast, medieval Persian histories record that Ghori ruled for fourteen more years before being assassinated on the banks of the Jhelum in 1206 CE.<br>• <b>Source of the Mount Abu <i>Agnikula</i> Myth:</b> <i>Prithviraj Raso</i> is one of the earliest major texts popularizing the <i>Agnikula</i> origin legend, describing how sage Vashishtha summoned four warrior clans—the Pratiharas, Paramaras, Chalukyas (Solankis), and Chahamanas—from a sacred fire pit on Mount Abu.<br>• <b>Scholarly Footprint of Ajmer Before Tarain II:</b> Before the Chauhan capital fell in 1192 CE, Prithviraj's predecessor Vigraharaja IV (Visaladeva) established a renowned Sanskrit college in Ajmer and authored the stone-inscribed drama <i>Harikeli Nataka</i>; its pillars were later repurposed into the mosque known as <i>Adhai Din Ka Jhonpra</i>.",
+      "hi": "• <b>शब्दभेदी बाण का प्रसंग बनाम फ़ारसी इतिहास:</b> <i>पृथ्वीराज रासो</i> का चरम दृश्य नेत्रहीन पृथ्वीराज द्वारा चंदबरदाई के प्रसिद्ध दोहे (<i>'चार बांस चौबीस गज, अंगुल अष्ट प्रमाण'</i>) के आधार पर शब्दभेदी बाण से गोरी को मारने का वर्णन करता है। इसके विपरीत, मध्यकालीन फ़ारसी ग्रंथों के अनुसार गोरी उसके बाद चौदह वर्षों तक शासन करता रहा और 1206 ई. में झेलम नदी के तट पर मारा गया।<br>• <b>माउंट आबू के अग्निकुल सिद्धांत का प्रमुख स्रोत:</b> <i>पृथ्वीराज रासो</i> उन प्रारंभिक प्रमुख ग्रंथों में है जिन्होंने राजपूतों के <i>अग्निकुल</i> सिद्धांत को लोकप्रिय बनाया—जिसके अनुसार ऋषि वशिष्ठ ने माउंट आबू के यज्ञकुंड से चार योद्धा कुलों (प्रतिहार, परमार, चालुक्य/सोलंकी और चाहमान) की उत्पत्ति की।<br>• <b>तराइन से पूर्व अजमेर की साहित्यिक विरासत:</b> 1192 ई. से पहले चौहान शासक विग्रहराज चतुर्थ (वीसलदेव) ने अजमेर में एक प्रसिद्ध संस्कृत महाविद्यालय बनवाया था और स्वयं शिलालेखों पर अंकित नाटक <i>हरिकेलि</i> की रचना की थी; बाद में इसी परिसर को <i>अढ़ाई दिन का झोंपड़ा</i> मस्जिद में रूपांतरित कर दिया गया।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p29_4_1",
+    "subject": "History",
+    "topic": "South Indian & Regional Dynasties",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Karnata dynasty?",
+      "hi": "कर्नाट वंश का संस्थापक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Nanyadeva",
+        "Narasimhadeva",
+        "Vijayadeva",
+        "Harideva",
+        "More than one of the above"
+      ],
+      "hi": [
+        "नान्यदेव",
+        "नरसिंहदेव",
+        "विजयदेव",
+        "हरिदेव",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Background & Foundation:</b> The Karnata dynasty emerged in the Mithila region of Bihar during the late 11th century, following the decline of the Pala dynasty's influence in the area.<br>• <b>The Founder (1097 AD):</b> Nanyadeva established the Karnata dynasty in 1097 AD. He successfully consolidated power in the Mithila region and set up his capital at Simraongarh (modern-day Nepal-Bihar border area).<br>• <b>Historical Outcome:</b> Nanyadeva's reign marked the beginning of a distinct cultural and political era in Mithila, often referred to as the 'Golden Age' of Mithila, which lasted until the mid-14th century.",
+      "hi": "• <b>पृष्ठभूमि और स्थापना:</b> कर्नाट वंश का उदय 11वीं शताब्दी के अंत में बिहार के मिथिला क्षेत्र में हुआ, जो पाल वंश के प्रभाव के कम होने के बाद अस्तित्व में आया।<br>• <b>संस्थापक (1097 ईस्वी):</b> नान्यदेव ने 1097 ईस्वी में कर्नाट वंश की स्थापना की। उन्होंने मिथिला क्षेत्र में अपनी सत्ता को सुदृढ़ किया और सिमराँवगढ़ (वर्तमान नेपाल-बिहार सीमा क्षेत्र) को अपनी राजधानी बनाया।<br>• <b>ऐतिहासिक परिणाम:</b> नान्यदेव का शासन मिथिला में एक विशिष्ट सांस्कृतिक और राजनीतिक युग की शुरुआत थी, जिसे अक्सर 'मिथिला का स्वर्ण युग' कहा जाता है, जो 14वीं शताब्दी के मध्य तक चला।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Narasimhadeva):</b> He was a later ruler of the Karnata dynasty, known for his conflict with the Sena dynasty, not the founder.<br>• <b>Option C (Vijayadeva):</b> He is not recognized as a ruler of the Karnata dynasty in historical records.<br>• <b>Option D (Harideva):</b> He was the last ruler of the Karnata dynasty, whose reign ended with the invasion of Ghiyasuddin Tughlaq in 1324 AD.<br>• <b>Option E (More than one of the above):</b> Since only Nanyadeva is the founder, this option is incorrect.",
+      "hi": "• <b>विकल्प B (नरसिंहदेव):</b> यह कर्नाट वंश के बाद के शासक थे, जो सेन वंश के साथ अपने संघर्ष के लिए जाने जाते हैं, न कि संस्थापक के रूप में।<br>• <b>विकल्प C (विजयदेव):</b> ऐतिहासिक अभिलेखों में इन्हें कर्नाट वंश के शासक के रूप में मान्यता प्राप्त नहीं है।<br>• <b>विकल्प D (हरिदेव):</b> ये कर्नाट वंश के अंतिम शासक थे, जिनका शासन 1324 ईस्वी में गयासुद्दीन तुगलक के आक्रमण के साथ समाप्त हुआ।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> चूँकि केवल नान्यदेव ही संस्थापक हैं, इसलिए यह विकल्प गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Nanyadeva (1097 AD) → Gangadeva → Narasimhadeva → Harideva (Last Ruler, 1324 AD).<br>• <b>Bihar Linkage:</b> The Karnata dynasty is crucial for BPSC as it represents the independent political identity of Mithila after the collapse of the Pala Empire.<br>• <b>Capital Significance:</b> Simraongarh served as the strategic capital, acting as a gateway between the Gangetic plains and the Himalayan foothills.<br><b>Confusion Killer:</b><br>• <b>Nanyadeva (Founder) vs Harideva (Last Ruler):</b> Nanyadeva established the dynasty in 1097 AD, while Harideva was the final ruler who faced the Tughlaq invasion in 1324 AD.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Karnata vs Pala Dynasty</b> [BPSC]<br><b>Myth:</b> Students often confuse the Karnata dynasty with the Pala dynasty.<br><b>Reality:</b> The Palas ruled over a much larger territory including Bengal and Bihar, while the Karnatas were a regional power specifically centered in Mithila after the Pala decline.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> नान्यदेव (1097 ईस्वी) → गंगदेव → नरसिंहदेव → हरिदेव (अंतिम शासक, 1324 ईस्वी)।<br>• <b>बिहार लिंक:</b> कर्नाट वंश BPSC के लिए महत्वपूर्ण है क्योंकि यह पाल साम्राज्य के पतन के बाद मिथिला की स्वतंत्र राजनीतिक पहचान को दर्शाता है।<br>• <b>राजधानी का महत्व:</b> सिमराँवगढ़ एक रणनीतिक राजधानी थी, जो गंगा के मैदानों और हिमालय की तलहटी के बीच एक प्रवेश द्वार के रूप में कार्य करती थी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नान्यदेव (संस्थापक) बनाम हरिदेव (अंतिम शासक):</b> नान्यदेव ने 1097 ईस्वी में वंश की स्थापना की, जबकि हरिदेव अंतिम शासक थे जिन्हें 1324 ईस्वी में तुगलक आक्रमण का सामना करना पड़ा।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कर्नाट बनाम पाल वंश</b> [BPSC]<br><b>भ्रम:</b> छात्र अक्सर कर्नाट वंश को पाल वंश के साथ मिला देते हैं।<br><b>सत्य:</b> पाल वंश ने बंगाल और बिहार सहित एक बहुत बड़े क्षेत्र पर शासन किया, जबकि कर्नाट वंश पाल साम्राज्य के पतन के बाद विशेष रूप से मिथिला में केंद्रित एक क्षेत्रीय शक्ति थी।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Cultural Patronage:</b> Nanyadeva was not only a warrior but also a scholar and a patron of music; he is credited with writing the 'Nanyabhupala-nataka' and is often associated with the development of the classical music traditions of Mithila.<br>• <b>The Tughlaq Invasion (1324 AD):</b> The end of the Karnata dynasty came when Ghiyasuddin Tughlaq, while returning from his Bengal campaign, invaded Mithila and defeated Harideva, effectively ending the dynasty's rule and bringing the region under the Delhi Sultanate's influence.",
+      "hi": "• <b>सांस्कृतिक संरक्षण:</b> नान्यदेव न केवल एक योद्धा थे, बल्कि एक विद्वान और संगीत के संरक्षक भी थे; उन्हें 'नान्यभूपाल-नाटक' लिखने का श्रेय दिया जाता है और अक्सर उन्हें मिथिला की शास्त्रीय संगीत परंपराओं के विकास से जोड़ा जाता है।<br>• <b>तुगलक आक्रमण (1324 ईस्वी):</b> कर्नाट वंश का अंत तब हुआ जब गयासुद्दीन तुगलक ने अपने बंगाल अभियान से लौटते समय मिथिला पर आक्रमण किया और हरिदेव को पराजित किया, जिससे वंश का शासन समाप्त हो गया और यह क्षेत्र दिल्ली सल्तनत के प्रभाव में आ गया।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p29_5_2",
+    "subject": "History",
+    "topic": "South Indian & Regional Dynasties",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Who was the last ruler of the Karnata dynasty?",
+      "hi": "कर्नाट वंश का अंतिम शासक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Harisimhadeva",
+        "Ramsimha",
+        "Matisimha",
+        "Shyamsimha",
+        "More than one of the above"
+      ],
+      "hi": [
+        "हरिसिंह",
+        "रामसिंह",
+        "मतिसिंह",
+        "श्यामसिंह",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Background & Rise of Karnata Dynasty:</b> Established in 1097 AD by Nanyadeva in the Mithila region of Bihar, the Karnata dynasty served as a crucial buffer state between the Pala and Sena empires.<br>• <b>Reign of Harisimhadeva:</b> Harisimhadeva was the final and most prominent ruler of this dynasty, known for his administrative reforms and patronage of literature. He introduced the <i>Panji Prabandha</i> (a system of genealogical records) to regulate marriage alliances in Mithila, which remains a unique cultural feature of the region today.<br>• <b>Historical Outcome:</b> His reign ended in 1324–1325 AD when the Sultan of Delhi, Ghiyas-ud-din Tughlaq, invaded Mithila. Harisimhadeva fled to the Nepal hills, marking the formal collapse of the Karnata dynasty and the beginning of the Oinwar dynasty's influence in the region.",
+      "hi": "• <b>पृष्ठभूमि और कर्नाट वंश का उदय:</b> 1097 ईस्वी में नान्यदेव द्वारा बिहार के मिथिला क्षेत्र में स्थापित, कर्नाट वंश पाल और सेन साम्राज्यों के बीच एक महत्वपूर्ण बफर राज्य के रूप में कार्य करता था।<br>• <b>हरिसिंहदेव का शासन:</b> हरिसिंहदेव इस वंश के अंतिम और सबसे प्रमुख शासक थे, जो अपने प्रशासनिक सुधारों और साहित्य के संरक्षण के लिए जाने जाते हैं। उन्होंने मिथिला में विवाह संबंधों को विनियमित करने के लिए 'पंजी प्रबंध' (वंशावली रिकॉर्ड प्रणाली) की शुरुआत की, जो आज भी इस क्षेत्र की एक अनूठी सांस्कृतिक विशेषता है।<br>• <b>ऐतिहासिक परिणाम:</b> उनका शासन 1324-1325 ईस्वी में समाप्त हुआ जब दिल्ली के सुल्तान गयासुद्दीन तुगलक ने मिथिला पर आक्रमण किया। हरिसिंहदेव नेपाल की पहाड़ियों की ओर पलायन कर गए, जिससे कर्नाट वंश का औपचारिक पतन हुआ और क्षेत्र में ओइनवार वंश के प्रभाव की शुरुआत हुई।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Ramsimha):</b> He is not a historically recognized ruler of the Karnata dynasty; this name is often confused with later figures in Mithila history.<br>• <b>Option C (Matisimha):</b> There is no record of a ruler by this name in the established lineage of the Karnata dynasty of Mithila.<br>• <b>Option D (Shyamsimha):</b> This name does not appear in the chronological list of the Karnata rulers, which concludes with Harisimhadeva.<br>• <b>Option E (More than one/None):</b> Since Harisimhadeva is the universally accepted last ruler, this option is inapplicable.",
+      "hi": "• <b>विकल्प B (रामसिंह):</b> यह कर्नाट वंश का ऐतिहासिक रूप से मान्यता प्राप्त शासक नहीं है; यह नाम अक्सर मिथिला इतिहास के बाद के व्यक्तियों के साथ भ्रमित होता है।<br>• <b>विकल्प C (मतिसिंह):</b> मिथिला के कर्नाट वंश की स्थापित वंशावली में इस नाम के किसी शासक का कोई उल्लेख नहीं है।<br>• <b>विकल्प D (श्यामसिंह):</b> यह नाम कर्नाट शासकों की कालानुक्रमिक सूची में नहीं आता है, जो हरिसिंहदेव पर समाप्त होती है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक/कोई नहीं):</b> चूंकि हरिसिंहदेव सर्वमान्य अंतिम शासक हैं, इसलिए यह विकल्प लागू नहीं होता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Nanyadeva (1097) → Gangadeva → Narsimhadeva → Harisimhadeva (Last Ruler, 1324).<br>• <b>Bihar Linkage:</b> The Karnata dynasty is central to the history of Mithila; their administration laid the foundation for the social and cultural identity of the region, particularly through the <i>Panji</i> system.<br>• <b>Administrative Legacy:</b> Harisimhadeva's <i>Panji Prabandha</i> is a rare historical example of a state-sponsored genealogical registry used to prevent consanguineous marriages.<br><b>Confusion Killer:</b><br>• <b>Karnata Dynasty (Mithila) vs. Chalukyas of Kalyani (Karnata):</b> The Karnata dynasty of Mithila (1097–1324) is distinct from the Chalukyas of Kalyani (often referred to as the Later Chalukyas of Karnataka). The Mithila dynasty was founded by Nanyadeva, who is believed to have migrated from the Deccan region.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusion with Nanyadeva</b> [BPSC]<br><b>Myth:</b> Students often confuse the founder with the last ruler.<br><b>Reality:</b> Nanyadeva is the <b>founder</b> (1097 AD), while Harisimhadeva is the <b>last ruler</b> (1324 AD).<br><b>Trap 2: Invasion Context</b> [BPSC]<br><b>Myth:</b> Attributing the fall of the Karnata dynasty to Alauddin Khilji.<br><b>Reality:</b> The dynasty fell during the invasion of <b>Ghiyas-ud-din Tughlaq</b>, not the Khilji dynasty.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालानुक्रम श्रृंखला:</b> नान्यदेव (1097) → गंगदेव → नरसिंहदेव → हरिसिंहदेव (अंतिम शासक, 1324)।<br>• <b>बिहार संबंध:</b> कर्नाट वंश मिथिला के इतिहास के लिए केंद्रीय है; उनके प्रशासन ने मिथिला की सामाजिक और सांस्कृतिक पहचान की नींव रखी, विशेष रूप से 'पंजी' प्रणाली के माध्यम से।<br>• <b>प्रशासनिक विरासत:</b> हरिसिंहदेव का 'पंजी प्रबंध' राज्य द्वारा प्रायोजित वंशावली रजिस्ट्री का एक दुर्लभ ऐतिहासिक उदाहरण है, जिसका उपयोग निकट-रक्त संबंधों में विवाह को रोकने के लिए किया जाता था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कर्नाट वंश (मिथिला) बनाम कल्याणी के चालुक्य (कर्नाटक):</b> मिथिला का कर्नाट वंश (1097-1324) कल्याणी के चालुक्यों (जिन्हें अक्सर कर्नाटक के बाद के चालुक्य कहा जाता है) से पूरी तरह अलग है। मिथिला वंश की स्थापना नान्यदेव ने की थी, जिनके बारे में माना जाता है कि वे दक्कन क्षेत्र से आए थे।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: नान्यदेव के साथ भ्रम</b> [BPSC]<br><b>भ्रम:</b> छात्र अक्सर संस्थापक और अंतिम शासक के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> नान्यदेव <b>संस्थापक</b> (1097 ईस्वी) हैं, जबकि हरिसिंहदेव <b>अंतिम शासक</b> (1324 ईस्वी) हैं।<br><b>ट्रैप 2: आक्रमण का संदर्भ</b> [BPSC]<br><b>भ्रम:</b> कर्नाट वंश के पतन का श्रेय अलाउद्दीन खिलजी को देना।<br><b>सत्य:</b> यह वंश <b>गयासुद्दीन तुगलक</b> के आक्रमण के दौरान समाप्त हुआ, न कि खिलजी वंश के समय।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Panji System Legacy:</b> The <i>Panji Prabandha</i> introduced by Harisimhadeva was so effective that it remains a living tradition in Mithila today; <i>Panjikars</i> (genealogists) still maintain records of families to ensure marriage alliances are made outside prohibited degrees of kinship.<br>• <b>The Tughlaq Connection:</b> Ghiyas-ud-din Tughlaq's invasion of Mithila in 1324 was not just a military conquest but a strategic move to secure the route to Bengal; the coins minted by the Tughlaqs in the region following this victory provide archaeological evidence of their rapid consolidation of power in North Bihar.",
+      "hi": "• <b>पंजी प्रणाली की विरासत:</b> हरिसिंहदेव द्वारा शुरू की गई 'पंजी प्रबंध' प्रणाली इतनी प्रभावी थी कि यह आज भी मिथिला में एक जीवित परंपरा है; 'पंजीकार' (वंशावली विशेषज्ञ) आज भी परिवारों का रिकॉर्ड रखते हैं ताकि यह सुनिश्चित किया जा सके कि विवाह संबंध रक्त संबंधों की निषिद्ध श्रेणियों से बाहर हों।<br>• <b>तुगलक संबंध:</b> 1324 में गयासुद्दीन तुगलक का मिथिला पर आक्रमण केवल एक सैन्य विजय नहीं थी, बल्कि बंगाल के मार्ग को सुरक्षित करने के लिए एक रणनीतिक कदम था; इस जीत के बाद तुगलकों द्वारा क्षेत्र में ढाले गए सिक्के उत्तर बिहार में उनकी शक्ति के तेजी से सुदृढ़ीकरण का पुरातात्विक प्रमाण प्रदान करते हैं।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p30_4_7",
+    "subject": "History",
+    "topic": "South Indian & Regional Dynasties",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The development of Maithili language began during the reign of which of the following?",
+      "hi": "मैथिली भाषा का विकास निम्नलिखित में से किसके शासनकाल के दौरान शुरू हुआ?"
+    },
+    "options": {
+      "en": [
+        "Pithipati",
+        "Chero dynasty",
+        "Oiniwar dynasty",
+        "Karkota dynasty"
+      ],
+      "hi": [
+        "पिथिपति",
+        "चेरो राजवंश",
+        "ओइनिवार राजवंश",
+        "कर्नाट राजवंश"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Background & Rise of the Karnat Dynasty:</b> Established in 1097 AD by <b>Nanyadeva</b>, the Karnat dynasty emerged in the Mithila region of Bihar following the decline of the Pala empire. This period marked a transition from the dominance of Sanskrit to the patronage of regional vernaculars.<br>• <b>Main Event (Language Patronage):</b> The Karnat rulers, particularly under the influence of the courtly culture of Mithila, actively encouraged the use of the local Maithili dialect. This patronage provided the necessary stability for the language to evolve from its Apabhramsha roots into a distinct literary form.<br>• <b>Historical Outcome:</b> The foundation laid during the Karnat era (11th–14th century) paved the way for the later 'Golden Age' of Maithili literature under the Oiniwar dynasty, establishing Maithili as a sophisticated medium for poetry and religious texts.",
+      "hi": "• <b>पृष्ठभूमि और कर्नाट राजवंश का उदय:</b> 1097 ईस्वी में <b>नान्यदेव</b> द्वारा स्थापित, कर्नाट राजवंश पाल साम्राज्य के पतन के बाद बिहार के मिथिला क्षेत्र में उभरा। यह काल संस्कृत के प्रभुत्व से हटकर क्षेत्रीय भाषाओं को संरक्षण देने की शुरुआत का प्रतीक था।<br>• <b>मुख्य घटना (भाषा संरक्षण):</b> कर्नाट शासकों, विशेषकर मिथिला की दरबारी संस्कृति के प्रभाव में, ने स्थानीय मैथिली बोली के उपयोग को सक्रिय रूप से प्रोत्साहित किया। इस संरक्षण ने भाषा को अपभ्रंश से एक विशिष्ट साहित्यिक रूप में विकसित होने के लिए आवश्यक स्थिरता प्रदान की।<br>• <b>ऐतिहासिक परिणाम:</b> कर्नाट युग (11वीं-14वीं शताब्दी) के दौरान रखी गई नींव ने बाद में ओइनिवार राजवंश के तहत मैथिली साहित्य के 'स्वर्ण युग' का मार्ग प्रशस्त किया, जिससे मैथिली कविता और धार्मिक ग्रंथों के लिए एक परिष्कृत माध्यम के रूप में स्थापित हुई।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Pithipati):</b> The Pithipati dynasty (Sena-era feudatories) ruled the Gaya region and focused on local administration rather than the linguistic evolution of the Mithila region.<br>• <b>Option B (Chero Dynasty):</b> The Chero dynasty primarily ruled the Shahabad and Palamu regions of Bihar during the medieval period, long after the foundational development of Maithili had already occurred.<br>• <b>Option C (Oiniwar Dynasty):</b> While the Oiniwar dynasty is famous for the 'Golden Age' of Maithili literature (notably under Vidyapati), the initial development and formalization of the language began earlier under the preceding Karnat dynasty.",
+      "hi": "• <b>विकल्प A (पिथिपति):</b> पिथिपति राजवंश (सेन-युगीन सामंत) गया क्षेत्र पर शासन करता था और इनका ध्यान मिथिला क्षेत्र के भाषाई विकास के बजाय स्थानीय प्रशासन पर अधिक था।<br>• <b>विकल्प B (चेरो राजवंश):</b> चेरो राजवंश ने मुख्य रूप से मध्यकाल के दौरान बिहार के शाहाबाद और पलामू क्षेत्रों पर शासन किया, जो मैथिली के प्रारंभिक विकास के काफी बाद का समय है।<br>• <b>विकल्प C (ओइनिवार राजवंश):</b> हालांकि ओइनिवार राजवंश मैथिली साहित्य के 'स्वर्ण युग' (विशेषकर विद्यापति के संरक्षण में) के लिए प्रसिद्ध है, लेकिन भाषा का प्रारंभिक विकास और औपचारिकता इससे पहले कर्नाट राजवंश के शासनकाल में शुरू हो चुकी थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Karnat Dynasty (1097–1325 AD) → Oiniwar Dynasty (1325–1526 AD) → Khandavala Dynasty (1556–1947 AD).<br>• <b>Mithila Cultural Legacy:</b> The Karnat dynasty established the administrative and cultural framework that allowed Maithili to flourish, with Nanyadeva being a patron of both music and literature.<br>• <b>BPSC Linkage:</b> The Karnat dynasty is a high-yield topic in Bihar history, specifically regarding the transition from Pala rule to the regional kingdoms of the 11th century.<br><b>Confusion Killer:</b><br>• <b>Karnat Dynasty vs Oiniwar Dynasty:</b> The Karnat dynasty (Nanyadeva) is credited with the <i>initial development</i> and formalization of Maithili, whereas the Oiniwar dynasty (Shiv Singh/Vidyapati) is credited with the <i>literary peak</i> and widespread popularity of the language.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Vidyapati' Trap</b> [BPSC]<br><b>Myth:</b> Students often attribute the birth of Maithili to the Oiniwar dynasty because of the fame of the poet Vidyapati.<br><b>Reality:</b> Vidyapati flourished during the Oiniwar period, but the linguistic roots and the start of Maithili's development as a distinct language date back to the earlier Karnat dynasty.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> कर्नाट राजवंश (1097–1325 ईस्वी) → ओइनिवार राजवंश (1325–1526 ईस्वी) → खंडवाला राजवंश (1556–1947 ईस्वी)।<br>• <b>मिथिला सांस्कृतिक विरासत:</b> कर्नाट राजवंश ने वह प्रशासनिक और सांस्कृतिक ढांचा तैयार किया जिसने मैथिली को फलने-फूलने का अवसर दिया, जिसमें नान्यदेव स्वयं संगीत और साहित्य के संरक्षक थे।<br>• <b>BPSC लिंक:</b> कर्नाट राजवंश बिहार के इतिहास में एक महत्वपूर्ण विषय है, विशेष रूप से पाल शासन से 11वीं शताब्दी के क्षेत्रीय राज्यों में संक्रमण के संदर्भ में।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कर्नाट राजवंश बनाम ओइनिवार राजवंश:</b> कर्नाट राजवंश (नान्यदेव) को मैथिली के <i>प्रारंभिक विकास</i> और औपचारिकता का श्रेय दिया जाता है, जबकि ओइनिवार राजवंश (शिव सिंह/विद्यापति) को भाषा के <i>साहित्यिक शिखर</i> और व्यापक लोकप्रियता का श्रेय दिया जाता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'विद्यापति' ट्रैप</b> [BPSC]<br><b>भ्रम:</b> छात्र अक्सर कवि विद्यापति की प्रसिद्धि के कारण मैथिली के जन्म का श्रेय ओइनिवार राजवंश को दे देते हैं।<br><b>सत्य:</b> विद्यापति ओइनिवार काल के दौरान फले-फूले, लेकिन भाषाई जड़ें और एक विशिष्ट भाषा के रूप में मैथिली के विकास की शुरुआत पहले के कर्नाट राजवंश के समय से ही हो गई थी।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Musical King:</b> Nanyadeva, the founder of the Karnat dynasty, was not just a political ruler but also a profound scholar of music. He authored the <i>Bharatabhashya</i>, a comprehensive treatise on Indian music, which highlights the high level of intellectual and cultural refinement in the Mithila court during the 11th century.<br>• <b>The Simraon Fort Legacy:</b> The capital of the Karnat dynasty was Simraon (in modern-day Nepal/Bihar border region). Archaeological surveys of the site reveal sophisticated terracotta art and stone sculptures that reflect the distinct artistic style of the Karnat period, serving as a physical testament to the era's prosperity.",
+      "hi": "• <b>संगीतज्ञ राजा:</b> कर्नाट राजवंश के संस्थापक नान्यदेव न केवल एक राजनीतिक शासक थे, बल्कि संगीत के भी गहरे विद्वान थे। उन्होंने भारतीय संगीत पर एक व्यापक ग्रंथ <i>भरतभाष्य</i> लिखा, जो 11वीं शताब्दी में मिथिला दरबार में उच्च स्तर के बौद्धिक और सांस्कृतिक परिष्कार को दर्शाता है।<br>• <b>सिमरौन गढ़ की विरासत:</b> कर्नाट राजवंश की राजधानी सिमरौन (आधुनिक नेपाल/बिहार सीमा क्षेत्र) थी। इस स्थल के पुरातात्विक सर्वेक्षणों में परिष्कृत टेराकोटा कला और पत्थर की मूर्तियां मिली हैं जो कर्नाट काल की विशिष्ट कलात्मक शैली को दर्शाती हैं, जो उस युग की समृद्धि का भौतिक प्रमाण हैं।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p146_2_14",
+    "subject": "History",
+    "topic": "South Indian & Regional Dynasties",
+    "source": {
+      "exam": "BPSC District Art & Culture Officer",
+      "stage": "",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC District Art & Culture Officer"
+    ],
+    "stage": "",
+    "difficulty": "Hard",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding Hoysala art:<br>1. The Hoysala style (1050 - 1300 AD) developed in the southern region of Karnataka.<br>2. The beginning of Hoysala art can be considered in the early Chalukya temples at Aihole, Badami and Pattadakal.<br>3. An important monument planning this art is the Kesava Temple located in Belur.<br>4. Apart from the architectural plan, the Hoysala style acquired some more specific features. For example, chloritic schist was abandoned due to more convenient sandstone.<br>Which of the above statements is/are correct?",
+      "hi": "होयसल कला के संबंध में निम्नलिखित कथनों पर विचार करें:<br>1. होयसल शैली (1050 - 1300 ई.) कर्नाटक के दक्षिणी क्षेत्र में विकसित हुई।<br>2. होयसल कला की शुरुआत एहोल, बादामी और पट्टडकल में आरंभिक चालुक्य मंदिरों में मानी जा सकती है।<br>3. इस कला को नियोजित करने वाला एक महत्वपूर्ण स्मारक बेलूर में स्थित केशव मंदिर है।<br>4. वास्तुशिल्प योजना के अलावा, होयसल शैली ने कुछ अधिक विशिष्ट विशेषताओं को प्राप्त किया। उदाहरण के लिए, अधिक सुविधाजनक रेतीले पत्थर के कारण क्लोरीटिक शीस्ट को त्याग दिया गया।<br>दिए गए उपर्युक्त कथनों में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2 only",
+        "3 and 4 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 3 और 4",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Origin & Core Geography (Statements 1 & 2):</b> Between <b>1050 and 1300 CE</b>, the <b>Hoysala dynasty</b> developed its distinctive temple architecture across southern Karnataka (centred around Belur, Halebidu, and Somanathapura). Stylistically, Hoysala art belongs to the <b>Vesara</b> hybrid tradition—tracing its architectural lineage back to the early <b>Badami Chalukya</b> experimental temples at <b>Aihole, Badami, and Pattadakal</b>, evolved through the Western (Kalyani) Chalukyas.<br>• <b>Flagship Monument (Statement 3):</b> The <b>Chennakeshava (Keshava) Temple at Belur</b>, commissioned by Hoysala king <b>Vishnuvardhana</b> in <b>1117 CE</b> to commemorate his decisive victory over the Cholas at Talakad, stands as one of the finest masterpieces of Hoysala planning and ornamentation.<br>• <b>Material Science Error in Statement 4:</b> Hoysala artisans did <b>not</b> abandon chloritic schist for sandstone. On the contrary, their hallmark achievement rested precisely on adopting <b>chloritic schist (soapstone / steatite)</b>, because this stone is soft and pliable when freshly quarried—allowing deep, jewellery-like carving and lathe-turned bell pillars—and gradually hardens upon exposure to air.",
+      "hi": "• <b>उत्पत्ति और मुख्य क्षेत्र (कथन 1 और 2):</b> <b>1050 से 1300 ई.</b> के मध्य <b>होयसल राजवंश</b> ने दक्षिणी कर्नाटक (मुख्यतः बेलूर, हलेबिदु और सोमनाथपुर के आसपास) में अपनी विशिष्ट मंदिर स्थापत्य शैली विकसित की। कलात्मक रूप से होयसल शैली <b>वेसर</b> (मिश्रित) परंपरा का हिस्सा है, जिसकी प्रारंभिक जड़ें <b>एहोल, बादामी और पट्टडकल</b> के आरंभिक <b>चालुक्य मंदिरों</b> और तत्पश्चात पश्चिमी (कल्याणी) चालुक्य कला में मानी जाती हैं।<br>• <b>प्रमुख स्मारक (कथन 3):</b> <b>बेलूर स्थित चेन्नकेशव (केशव) मंदिर</b>, जिसका निर्माण होयसल शासक <b>विष्णुवर्धन</b> ने <b>1117 ई.</b> में तलकाड में चोलों पर अपनी निर्णायक विजय के उपलक्ष्य में करवाया था, इस शैली के सर्वोत्तम उदाहरणों में से एक है।<br>• <b>कथन 4 में पत्थर संबंधी त्रुटि:</b> होयसल शिल्पकारों ने बलुआ पत्थर के लिए क्लोरीटिक शीस्ट का त्याग <b>नहीं</b> किया था। इसके विपरीत, उनकी संपूर्ण कलात्मक विशिष्टता <b>क्लोरीटिक शीस्ट (सोपस्टोन / सेलखड़ी-नुमा पत्थर)</b> के प्रयोग पर आधारित थी, क्योंकि यह खदान से निकलते समय नरम होता है—जिससे आभूषण जैसी बारीक नक्काशी और खराद से बने स्तंभ संभव हुए—और हवा के संपर्क में आने पर धीरे-धीरे कठोर हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1 and 2 only):</b> Incorrect because it omits statement 3; the <b>Chennakeshava Temple at Belur</b> (1117 CE) is the foremost surviving monument celebrating early Hoysala royal patronage.<br>• <b>Option B (3 and 4 only):</b> Incorrect because it omits valid statements 1 and 2 while mistakenly accepting statement 4—Hoysala sculptors <i>preferred</i> soft <b>chloritic schist (soapstone)</b> over coarser sandstone to achieve intricate miniature carvings.<br>• <b>Option C (2 and 3 only):</b> Incorrect because it drops statement 1, whereas the golden phase of Hoysala temple building (c. 1050–1300 CE) undeniably flourished in the southern region of Karnataka.",
+      "hi": "• <b>विकल्प A (केवल 1 और 2):</b> गलत है क्योंकि इसमें कथन 3 छोड़ दिया गया है; <b>बेलूर का चेन्नकेशव मंदिर</b> (1117 ई.) प्रारंभिक होयसल राजकीय संरक्षण का सबसे प्रमुख जीवित स्मारक है।<br>• <b>विकल्प B (केवल 3 और 4):</b> गलत है क्योंकि यह सही कथन 1 और 2 को छोड़ देता है और गलत कथन 4 को स्वीकार करता है—होयसल मूर्तिकारों ने महीन नक्काशी के लिए खुरदरे बलुआ पत्थर के बजाय नरम <b>क्लोरीटिक शीस्ट (सोपस्टोन)</b> को <i>अपनाया</i> था।<br>• <b>विकल्प C (केवल 2 और 3):</b> गलत है क्योंकि इसमें कथन 1 को छोड़ दिया गया है, जबकि होयसल कला का स्वर्णिम काल (लगभग 1050–1300 ई.) निश्चित रूप से दक्षिणी कर्नाटक क्षेत्र में ही विकसित हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology Chain:</b> Early Chalukyas at Badami, Aihole & Pattadakal (6th–8th c. CE) → Western/Kalyani Chalukyas (10th–12th c. CE) → Chennakeshava Temple, Belur (1117 CE) → Hoysaleswara Temple, Halebidu (1121–1160 CE) → Keshava Temple, Somanathapura (1268 CE) → UNESCO World Heritage Inscription (2023).<br>• <b>Defining Architectural Features:</b> <b>Stellate (star-shaped) ground plan</b> set atop a raised platform (<i>jagati</i>) that serves as an open circumambulatory path (<i>pradakshina patha</i>), intricate horizontal wall friezes (elephants, horses, floral scrolls, epics), highly polished <b>lathe-turned bell-shaped pillars</b>, and bracket sculptures (<i>Madanikas</i>).<br>• <b>UNESCO Recognition:</b> In September 2023, the <i>Sacred Ensembles of the Hoysalas</i> (Belur, Halebidu, and Somanathapura) became India's <b>42nd UNESCO World Heritage Site</b>.<br><b>Confusion Killer:</b><br>• <b>Nagara (North India)</b> — curvilinear <i>rekha-prasada</i> tower, no boundary wall vs <b>Dravida (South India)</b> — stepped pyramidal <i>vimana</i> and tall entrance <i>gopurams</i> vs <b>Hoysala / Vesara (Southern Karnataka)</b> — hybrid plan built on a star-shaped raised platform using <b>soapstone (chloritic schist)</b>.<br>• <b>Three Great Hoysala Temples:</b> <b>Belur</b> (Chennakeshava, dedicated to <b>Vishnu</b>) vs <b>Halebidu</b> (Hoysaleswara, dedicated to <b>Shiva</b>) vs <b>Somanathapura</b> (Keshava, dedicated to <b>Vishnu</b>, <i>trikuta</i> or triple-shrine plan).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sandstone vs Chloritic Schist (Soapstone) Inversion</b> [BPSC / UPSC]<br><b>Myth:</b> Examiners flip the material description by claiming Hoysalas abandoned soapstone for sandstone or built with granite like the Cholas.<br><b>Reality:</b> <b>Cholas</b> (Brihadisvara) mastered hard <b>granite</b>; <b>Pallavas/Early Chalukyas</b> used rock-cut caves & sandstone; <b>Hoysalas</b> mastered <b>chloritic schist (soapstone)</b> specifically for extreme micro-carving detail.<br><b>Trap 2: Temple–Deity Mismatch (Belur vs Halebidu)</b> [BPSC / CDS]<br><b>Myth:</b> Candidates often assume both Belur and Halebidu temples are dedicated to Lord Shiva or both to Lord Vishnu.<br><b>Reality:</b> The Belur temple honours <b>Vishnu</b> (Chennakeshava), whereas the twin-shrined Halebidu temple honours <b>Shiva</b> (Hoysaleswara).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कालक्रम श्रृंखला:</b> बादामी, एहोल व पट्टडकल के आरंभिक चालुक्य (6वीं–8वीं सदी ई.) → पश्चिमी/कल्याणी चालुक्य (10वीं–12वीं सदी ई.) → चेन्नकेशव मंदिर, बेलूर (1117 ई.) → होयसलेश्वर मंदिर, हलेबिदु (1121–1160 ई.) → केशव मंदिर, सोमनाथपुर (1268 ई.) → यूनेस्को विश्व धरोहर सूची में शामिल (2023)।<br>• <b>प्रमुख वास्तुशिल्प विशेषताएँ:</b> ऊँचे चबूतरे (<i>जगती</i>) पर बना <b>ताराकार (स्टैलेट) तल-विन्यास</b> जो खुले प्रदक्षिणा पथ का काम करता है, दीवारों पर हाथी-घोड़ों व महाकाव्यों की क्षैतिज पट्टियाँ, चमकीले <b>खराद से बने घंटाकार स्तंभ</b> और कोणीय देवकन्या प्रतिमाएँ (<i>मदनिकाएँ</i>)।<br>• <b>यूनेस्को मान्यता:</b> सितंबर 2023 में <i>होयसल के पवित्र समूह</i> (बेलूर, हलेबिदु और सोमनाथपुर) भारत का <b>42वाँ यूनेस्को विश्व धरोहर स्थल</b> घोषित हुआ।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नागर (उत्तर भारत)</b> — वक्ररेखीय शिखर, चारदीवारी रहित बनाम <b>द्रविड़ (दक्षिण भारत)</b> — पिरामिडनुमा <i>विमान</i> और विशाल प्रवेश <i>गोपुरम</i> बनाम <b>होयसल / वेसर (दक्षिणी कर्नाटक)</b> — ऊँचे ताराकार चबूतरे पर <b>सोपस्टोन (क्लोरीटिक शीस्ट)</b> से निर्मित मिश्रित शैली।<br>• <b>तीन प्रमुख होयसल मंदिर:</b> <b>बेलूर</b> (चेन्नकेशव, <b>विष्णु</b> को समर्पित) बनाम <b>हलेबिदु</b> (होयसलेश्वर, <b>शिव</b> को समर्पित) बनाम <b>सोमनाथपुर</b> (केशव, <b>विष्णु</b> को समर्पित, <i>त्रिकूट</i> या त्रि-गर्भगृह योजना)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: बलुआ पत्थर बनाम क्लोरीटिक शीस्ट (सोपस्टोन) का उलटफेर</b> [BPSC / UPSC]<br><b>भ्रम:</b> परीक्षक अक्सर कथन पलटकर लिख देते हैं कि होयसलों ने बलुआ पत्थर के लिए सोपस्टोन छोड़ दिया या चोलों की तरह ग्रेनाइट का उपयोग किया।<br><b>सत्य:</b> <b>चोलों</b> (बृहदीश्वर) ने कठोर <b>ग्रेनाइट</b> का प्रयोग किया; <b>पल्लव/आरंभिक चालुक्यों</b> ने चट्टान-काट गुफाओं व बलुआ पत्थर का; जबकि <b>होयसलों</b> ने अत्यधिक सूक्ष्म नक्काशी के लिए <b>क्लोरीटिक शीस्ट (सोपस्टोन)</b> का उपयोग किया।<br><b>ट्रैप 2: मंदिर–देवता युग्म भ्रम (बेलूर बनाम हलेबिदु)</b> [BPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी मान लेते हैं कि बेलूर और हलेबिदु दोनों मंदिर शिव के हैं या दोनों विष्णु के।<br><b>सत्य:</b> बेलूर का मंदिर <b>विष्णु</b> (चेन्नकेशव) को और हलेबिदु का युगल-गर्भगृह मंदिर <b>शिव</b> (होयसलेश्वर) को समर्पित है।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Named Sculptors Who Signed Their Stonework:</b> Unlike most medieval Indian temples where master artisans stayed anonymous, over 40 Hoysala sculptors—including renowned figures such as <b>Dasoja</b> and his son <b>Chavana</b>—signed their carvings at Belur. Because freshly cut chloritic schist was soft like dense clay, they hollowed out stone jewellery and bangles so finely that thin stalks or threads could pass behind them.<br>• <b>A Century-Long Victory Monument (1117 CE):</b> Originally named Bittideva, Hoysala ruler <b>Vishnuvardhana</b> converted to Sri Vaishnavism under the influence of philosopher <b>Ramanujacharya</b>. After routing the Cholas at Talakad in 1117 CE, he shifted royal patronage toward the Chennakeshava Temple at Belur—a project so intricately planned that construction spanned <b>103 years</b> across three generations of kings.<br>• <b>Why Halebidu's Temple Has No Tall Tower:</b> Despite possessing some of the densest figurative sculpture in Asia (over 20,000 carvings on its outer friezes), the Hoysaleswara Temple at Halebidu (ancient capital Dwarasamudra) lacks a completed towering <i>vimana</i> today. Frequent raids by Delhi Sultanate commander <b>Malik Kafur</b> in <b>1311 CE</b> disrupted Hoysala royal patronage before its superstructure could be raised.",
+      "hi": "• <b>वे मूर्तिकार जिन्होंने अपनी कृतियों पर हस्ताक्षर किए:</b> अधिकांश मध्यकालीन भारतीय मंदिरों के अनाम शिल्पकारों के विपरीत, बेलूर में 40 से अधिक होयसल मूर्तिकारों—जिनमें प्रसिद्ध <b>दासो जा</b> और उनके पुत्र <b>चवण</b> शामिल हैं—ने अपनी मूर्तियों के नीचे नाम अंकित किए। ताज़ा कटा क्लोरीटिक शीस्ट चिकनी मिट्टी की तरह नरम होने के कारण वे पत्थर की चूड़ियों और आभूषणों को अंदर से इतना खोखला तराशते थे कि उनके पीछे से बारीक धागा आर-पार निकल जाता था।<br>• <b>एक शताब्दी तक बना विजय स्मारक (1117 ई.):</b> मूल रूप से बिट्टिदेव नाम के होयसल शासक <b>विष्णुवर्धन</b> ने दार्शनिक <b>रामानुजाचार्य</b> के प्रभाव से श्री वैष्णव मत अपनाया था। 1117 ई. में तलकाड में चोलों को पराजित करने के बाद उन्होंने बेलूर में चेन्नकेशव मंदिर का निर्माण आरंभ कराया, जिसकी सूक्ष्म योजना के कारण इसे पूर्ण होने में तीन पीढ़ियों व <b>103 वर्षों</b> का समय लगा।<br>• <b>हलेबिदु मंदिर पर ऊँचे शिखर का न होना:</b> बाहरी दीवारों पर 20,000 से अधिक सघन मूर्तियाँ होने के बावजूद प्राचीन राजधानी द्वारसमुद्र (हलेबिदु) स्थित होयसलेश्वर मंदिर में आज पूर्ण <i>विमान</i> (शिखर) नहीं है। <b>1311 ई.</b> में दिल्ली सल्तनत के सेनापति <b>मलिक काफूर</b> के आक्रमण से होयसल राजकीय संरक्षण बाधित हो गया और मंदिर का शीर्ष भाग अधूरा रह गया।"
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p145_1_3",
+    "subject": "History",
+    "topic": "Ancient Art, Architecture & Inscriptions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Where was the last Kumbh Mela of the 20th century celebrated?",
+      "hi": "20वीं शताब्दी का आखिरी कुंभ मेला कहां मनाया गया?"
+    },
+    "options": {
+      "en": [
+        "Allahabad",
+        "Ayodhya",
+        "Haridwar",
+        "Varanasi"
+      ],
+      "hi": [
+        "इलाहाबाद",
+        "अयोध्या",
+        "हरिद्वार",
+        "वाराणसी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Background and Chronological Context:</b> Kumbh Mela is rotated among four major pilgrimage sites in India—Haridwar, Prayagraj (formerly Allahabad), Nashik, and Ujjain—based on planetary positions and Hindu astrological calculations.<br>• <b>The 20th Century Finale:</b> The final Kumbh Mela of the 20th century was held in <b>Haridwar in the year 1998</b>, drawing millions of pilgrims to the banks of the holy Ganges river.<br>• <b>Historical Rotation Pattern:</b> Haridwar hosts the Ardh Kumbh every 6 years and the Purna Kumbh every 12 years, making 1998 the culminating grand centennial gathering of the 1900s for this sacred tradition.",
+      "hi": "• <b>पृष्ठभूमि और कालक्रम का संदर्भ:</b> कुंभ मेले का आयोजन भारत के चार प्रमुख तीर्थ स्थलों—हरिद्वार, प्रयागराज (पूर्व में इलाहाबाद), नासिक और उज्जैन में ग्रह स्थितियों और हिंदू ज्योतिषीय गणनाओं के आधार पर किया जाता है।<br>• <b>20वीं शताब्दी का समापन:</b> 20वीं शताब्दी का अंतिम कुंभ मेला वर्ष <b>1998 में हरिद्वार</b> में आयोजित किया गया था, जिसमें पवित्र गंगा नदी के तट पर लाखों श्रद्धालुओं ने स्नान किया।<br>• <b>ऐतिहासिक आवर्तन पैटर्न:</b> हरिद्वार में हर 6 साल पर अर्ध कुंभ और 12 साल पर पूर्ण कुंभ आयोजित होता है, जिससे 1998 का आयोजन 1900 के दशक का आखिरी महाकुंभ बना।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Allahabad):</b> Allahabad (now Prayagraj) hosts Kumbh Melas based on the confluence of the Ganga, Yamuna, and mythical Saraswati rivers, but its late 20th-century Kumbh fell in 1989 and 2001 (Mahakumbh), not at the very close of the century.<br>• <b>Option B (Ayodhya):</b> Ayodhya is a prominent religious city situated on the banks of the Saryu river and is famous for Ram Janmabhoomi, but it is not one of the four traditional sites designated for holding the Kumbh Mela.<br>• <b>Option D (Varanasi):</b> Varanasi is an ancient sacred city on the banks of the Ganges known for its ghats and temples, but it is historically not a designated venue for the rotating Kumbh Mela cycle.",
+      "hi": "• <b>विकल्प A (इलाहाबाद):</b> इलाहाबाद (अब प्रयागराज) में गंगा, यमुना और पौराणिक सरस्वती के संगम पर कुंभ मेले होते हैं, लेकिन 20वीं शताब्दी के अंत के पास वहाँ का कुंभ 1989 और 2001 (महाकुंभ) में था, न कि शताब्दी के अंत में।<br>• <b>विकल्प B (अयोध्या):</b> अयोध्या सरयू नदी के तट पर स्थित एक प्रमुख धार्मिक शहर है और राम जन्मभूमि के लिए प्रसिद्ध है, लेकिन यह कुंभ मेले के आयोजन के लिए निर्धारित चार पारंपरिक स्थलों में शामिल नहीं है।<br>• <b>विकल्प D (वाराणसी):</b> वाराणसी गंगा के तट पर स्थित एक प्राचीन पवित्र शहर है जो अपने घाटों और मंदिरों के लिए जाना जाता है, लेकिन यह पारंपरिक कुंभ मेला चक्र का अधिकृत स्थल नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Four Traditional Kumbh Venues:</b> Haridwar (Ganga), Prayagraj (Sangam of Ganga-Yamuna-Saraswati), Nashik (Godavari), and Ujjain (Shipra).<br>• <b>Astrological Basis:</b> The rotation depends on the zodiac positions of the Sun, Moon, and Jupiter (Brihaspati).<br>• <b>UNESCO Recognition:</b> Kumbh Mela was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in December 2017.<br><b>Confusion Killer:</b><br>• <b>Purna Kumbh</b> (held every 12 years at a specific site) vs <b>Ardh Kumbh</b> (held every 6 years strictly between Haridwar and Prayagraj) vs <b>Maha Kumbh</b> (held at Prayagraj after 12 Purna Kumbh cycles, i.e., every 144 years).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Venue Misidentification</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants frequently assume Varanasi or Puri are part of the four official rotating Kumbh Mela sites due to their massive religious significance.<br><b>Reality:</b> Only Haridwar, Prayagraj, Nashik, and Ujjain host the official Kumbh Mela cycle.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चार पारंपरिक कुंभ स्थल:</b> हरिद्वार (गंगा), प्रयागराज (गंगा-यमुना-सरस्वती संगम), नासिक (गोदावरी), और उज्जैन (शिप्रा)।<br>• <b>ज्योतिषीय आधार:</b> कुंभ का चक्र सूर्य, चंद्रमा और बृहस्पति की राशि स्थिति पर निर्भर करता है।<br>• <b>यूनेस्को मान्यता:</b> दिसंबर 2017 में कुंभ मेले को यूनेस्को की मानवता की अमूर्त सांस्कृतिक धरोहर की सूची में शामिल किया गया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पूर्ण कुंभ</b> (हर 12 साल पर एक विशेष स्थान पर) बनाम <b>अर्ध कुंभ</b> (हर 6 साल पर केवल हरिद्वार और प्रयागराज में) बनाम <b>महा कुंभ</b> (प्रयागराज में 12 पूर्ण कुंभ चक्रों के बाद यानी 144 वर्षों में)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्थल की गलत पहचान</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अत्यधिक धार्मिक महत्व के कारण वाराणसी या पुरी को भी चार आधिकारिक कुंभ स्थलों में मान लेते हैं।<br><b>सत्य:</b> केवल हरिद्वार, प्रयागराज, नासिक और उज्जैन ही आधिकारिक कुंभ मेला चक्र के स्थल हैं।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Ancient Literary Roots:</b> The earliest written mention of Kumbh Mela dates back to the 7th-century travelogues of the Chinese Buddhist pilgrim Xuanzang (Hiuen Tsang), who recorded King Harsha distributing wealth to ascetics and the poor at Prayagraj.<br>• <b>Historical Astrological Tradition:</b> Medieval texts like the <i>Prayaga Mahatmya</i> and various Puranas link the Kumbh gathering to the mythological churning of the ocean (Samudra Manthan) and the drops of nectar falling at the four celestial spots.",
+      "hi": "• <b>प्राचीन साहित्यिक स्रोत:</b> कुंभ मेले का सबसे पहला लिखित उल्लेख 7वीं शताब्दी के चीनी बौद्ध यात्री ह्वेनसांग (Xuanzang) के यात्रा वृत्तांतों में मिलता है, जिन्होंने राजा हर्षवर्धन द्वारा प्रयागराज में साधుओं और गरीबों को दान देने का वर्णन किया है।<br>• <b>ऐतिहासिक ज्योतिषीय परंपरा:</b> <i>प्रयाग माहात्म्य</i> और विभिन्न पुराण जैसे मध्यकालीन ग्रंथ कुंभ मेले के आयोजन को पौराणिक समुद्र मंथन और चार पवित्र स्थलों पर अमृत की बूंदें गिरने की कथा से जोड़ते हैं।"
+    },
     "subSubject": "Ancient"
   }
 ];

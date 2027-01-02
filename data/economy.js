@@ -1,9 +1,66 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["economy.js"] = [
   {
+    "id": "gc_economics_p45_7_3",
+    "subject": "Economy",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "As of December 2018, which of the following countries has the largest Indian population?",
+      "hi": "दिसंबर, 2018 तक के अनुसार, विश्व के निम्न देशों में से किस देश में सबसे अधिक भारतीय आबादी है?"
+    },
+    "options": {
+      "en": [
+        "United Arab Emirates",
+        "Malaysia",
+        "United Kingdom",
+        "United States of America",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "संयुक्त अरब अमीरात",
+        "मलेशिया",
+        "यूनाइटेड किंगडम",
+        "संयुक्त राज्य अमेरिका",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Indian Diaspora / Overseas Indians Defined:</b> Overseas Indians comprise two official categories tracked by the Ministry of External Affairs (MEA)—<b>Non-Resident Indians (NRIs)</b>, who are Indian passport-holding citizens residing abroad, and <b>Persons of Indian Origin / Overseas Citizens of India (PIOs/OCIs)</b>, who are foreign nationals of Indian ancestry.<br>• <b>December 2018 Position & BPSC Commission Dispute:</b> In the MEA December 2018 dataset, the <b>United Arab Emirates (UAE)</b> hosted the largest number of <b>NRIs (Indian citizens abroad)</b> globally (followed by Saudi Arabia and the USA), making Option A accurate for Indian citizens living overseas. However, the <b>United States of America (USA)</b> ranked first in <b>total Overseas Indian population (NRIs + PIOs combined)</b>, which is why the BPSC official answer key accepted Option D.<br>• <b>Latest Official Status (2025–2026):</b> According to the latest MEA Overseas Indians statistics, the <b>UAE</b> continues to hold the largest concentration of <b>NRIs</b> globally, whereas the <b>USA</b> hosts the largest <b>total Indian diaspora (NRIs + PIOs combined)</b>. Separately, per UN DESA World Population Prospects (2024 revision / 2026 estimates), <b>India</b> leads the world as the most populous country with approximately <b>1.44 billion</b> people, ahead of China's <b>1.41 billion</b>.",
+      "hi": "• <b>भारतीय प्रवासी समुदाय (Overseas Indians) की परिभाषा:</b> विदेश मंत्रालय (MEA) द्वारा प्रवासी भारतीयों को दो श्रेणियों में रखा जाता है—<b>अनिवासी भारतीय (NRI)</b>, जो विदेश में रहने वाले भारतीय पासपोर्ट धारक नागरिक हैं, तथा <b>भारतीय मूल के व्यक्ति / ओवरसीज सिटिज़न ऑफ़ इंडिया (PIO/OCI)</b>, जो भारतीय मूल के विदेशी नागरिक हैं।<br>• <b>दिसंबर 2018 की स्थिति एवं BPSC आयोग विवाद:</b> दिसंबर 2018 के MEA आँकड़ों के अनुसार, वैश्विक स्तर पर सर्वाधिक <b>NRI (विदेश में रहने वाले भारतीय नागरिक)</b> <b>संयुक्त अरब अमीरात (UAE)</b> में रहते थे (इसके बाद सऊदी अरब और अमेरिका का स्थान था), जिससे विकल्प A NRI आबादी के संदर्भ में सही है। वहीं <b>कुल प्रवासी भारतीय आबादी (NRI + PIO मिलाकर)</b> में <b>संयुक्त राज्य अमेरिका (USA)</b> प्रथम स्थान पर था, जिसे आधार मानकर BPSC की आधिकारिक उत्तर कुंजी ने विकल्प D स्वीकार किया था।<br>• <b>ताज़ा आधिकारिक स्थिति (2025–2026):</b> विदेश मंत्रालय के नवीनतम आँकड़ों के अनुसार, सर्वाधिक <b>NRI</b> आबादी वाला देश अभी भी <b>UAE</b> है, जबकि <b>कुल भारतीय प्रवासी (NRI + PIO)</b> आबादी में <b>USA</b> शीर्ष पर बना हुआ है। इसके अतिरिक्त, UN DESA के विश्व जनसंख्या अनुमान (2024 संशोधन / 2026 अनुमान) के अनुसार <b>भारत</b> लगभग <b>1.44 अरब</b> जनसंख्या के साथ विश्व का सबसे अधिक आबादी वाला देश है (चीन: <b>1.41 अरब</b>)।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Malaysia):</b> Hosts a large historic Tamil-descended PIO community (over 2 million total overseas Indians, predominantly PIOs), placing it well behind the UAE and the USA.<br>• <b>Option C (United Kingdom):</b> Houses a prominent Indian diaspora (around 1.8–1.9 million total overseas Indians), ranking highest in Europe but far below Gulf NRI hubs and the USA.<br>• <b>Option D (United States of America):</b> Leads globally in <i>combined</i> Overseas Indian population (NRIs + PIOs due to large naturalized Indian-American citizens), though it trails the UAE specifically in NRI (Indian passport holder) count.<br>• <b>Option E (None of the above/More than one of the above):</b> Incorrect because the UAE clearly led the NRI category while the USA led total overseas Indians—each fitting a specific single option rather than invalidating the list.",
+      "hi": "• <b>विकल्प B (मलेशिया):</b> यहाँ भारतीय मूल (विशेषकर तमिल वंश) के PIO लोगों की बड़ी आबादी है, किंतु कुल प्रवासी भारतीय संख्या के मामले में यह UAE और USA से काफी पीछे है।<br>• <b>विकल्प C (यूनाइटेड किंगडम):</b> यूरोप में सबसे बड़ा भारतीय प्रवासी समुदाय यहीं है, फिर भी इसकी कुल संख्या खाड़ी देशों और अमेरिका की तुलना में बहुत कम है।<br>• <b>विकल्प D (संयुक्त राज्य अमेरिका):</b> नागरिकता प्राप्त भारतीय-अमेरिकियों (PIO/OCI) के कारण यह <i>कुल</i> प्रवासी भारतीय आबादी (NRI + PIO) में प्रथम है, परंतु केवल भारतीय नागरिकों (NRI) की संख्या में UAE से पीछे है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि NRI श्रेणी में UAE और कुल प्रवासी श्रेणी में USA स्पष्ट रूप से शीर्ष पर थे।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Pravasi Bharatiya Divas (PBD):</b> Observed on <b>9 January</b> to commemorate Mahatma Gandhi's return from South Africa to Mumbai in <b>1915</b>; instituted in <b>2003</b> on the recommendation of the <b>L.M. Singhvi Committee (2000)</b>.<br>• <b>PIO–OCI Merger (2015):</b> The Citizenship (Amendment) Act, 2015 merged the PIO card scheme into the <b>OCI (Overseas Citizen of India)</b> card scheme, granting lifelong multiple-entry visa privileges.<br>• <b>Global Remittances Leader:</b> Supported heavily by Gulf NRIs (UAE, Saudi Arabia) and US professionals, India consistently ranks as the world's largest recipient of international remittances.<br><b>Confusion Killer:</b><br>• <b>NRI (Non-Resident Indian)</b> holds an Indian passport, lives abroad (>182 days in a financial year under FEMA/Income Tax rules), and retains Indian voting rights vs <b>OCI (Overseas Citizen of India)</b> holds a foreign passport, enjoys lifelong visa-free entry and economic parity (except agricultural land purchase), but holds NO Indian citizenship or voting rights.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: NRI Count vs Total Diaspora Count</b> [BPSC]<br><b>Myth:</b> Aspirants treat NRIs and the total Indian diaspora as identical metrics when reading MEA tables.<br><b>Reality:</b> Gulf nations like the <b>UAE</b> and <b>Saudi Arabia</b> grant almost no naturalization, so nearly all Indians there remain <b>NRIs</b>; Western nations like the <b>USA</b> and <b>UK</b> grant citizenship, making their totals predominantly <b>PIOs/OCIs</b>.<br><b>Trap 2: OCI Status Misinterpreted as Dual Citizenship</b> [BPSC / CDS]<br><b>Myth:</b> The phrase 'Overseas Citizen of India' implies dual citizenship.<br><b>Reality:</b> Under Part II (Articles 5–11) of the Constitution and the Citizenship Act, 1955 (Article 9), India strictly enforces <b>single citizenship</b>; OCI is only a lifelong visa and residency privilege.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रवासी भारतीय दिवस (PBD):</b> <b>9 जनवरी</b> को महात्मा गांधी के <b>1915</b> में दक्षिण अफ्रीका से भारत लौटने की स्मृति में मनाया जाता है; <b>एल.एम. सिंघवी समिति (2000)</b> की सिफारिश पर <b>2003</b> में इसकी शुरुआत हुई।<br>• <b>PIO और OCI का विलय (2015):</b> नागरिकता (संशोधन) अधिनियम, 2015 द्वारा PIO कार्ड योजना को <b>OCI (ओवरसीज सिटिज़न ऑफ़ इंडिया)</b> में विलय कर दिया गया, जिससे आजीवन बहु-प्रवेश वीज़ा सुविधा मिलती है।<br>• <b>वैश्विक प्रेषण (Remittances) में शीर्ष स्थान:</b> खाड़ी देशों के NRIs और पश्चिमी देशों के प्रवासियों के योगदान से भारत विश्व में सर्वाधिक विदेशी धन प्रेषण (Remittances) प्राप्त करने वाला देश है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>NRI (अनिवासी भारतीय)</b> भारतीय पासपोर्ट धारक होता है और उसे भारत में मतदान का अधिकार प्राप्त रहता है, जबकि <b>OCI कार्डधारक</b> विदेशी नागरिक होता है जिसे आजीवन भारत आने-जाने और आर्थिक अधिकार (कृषि भूमि खरीद को छोड़कर) मिलते हैं, किंतु भारतीय नागरिकता या मताधिकार नहीं मिलता।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: NRI संख्या बनाम कुल प्रवासी (Diaspora) संख्या</b> [BPSC]<br><b>भ्रम:</b> छात्र MEA की रिपोर्ट में NRI और कुल प्रवासी भारतीयों को एक ही मान लेते हैं।<br><b>सत्य:</b> <b>UAE</b> और <b>सऊदी अरब</b> जैसे खाड़ी देश नागरिकता नहीं देते, इसलिए वहाँ लगभग सभी भारतीय <b>NRI</b> हैं; जबकि <b>USA</b> और <b>UK</b> में बड़ी संख्या नागरिकता प्राप्त <b>PIO/OCI</b> लोगों की है।<br><b>ट्रैप 2: OCI को दोहरी नागरिकता समझना</b> [BPSC / CDS]<br><b>भ्रम:</b> 'ओवरसीज सिटिज़न ऑफ़ इंडिया' नाम देखकर छात्र इसे दोहरी नागरिकता मान लेते हैं।<br><b>सत्य:</b> संविधान के भाग II (अनुच्छेद 5–11, विशेषकर अनुच्छेद 9) के तहत भारत में केवल <b>एकल नागरिकता</b> है; OCI केवल एक विशेष आजीवन वीज़ा दर्जा है।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Why India Merged PIO into OCI (2015):</b> Earlier, PIO cardholders faced a 15-year validity limit and mandatory police registration in India for stays exceeding 180 days, whereas OCI cards offered lifelong validity without police reporting—prompting the 2015 unification into a single OCI framework.<br>• <b>World's Earliest Girmitiya Migration:</b> Alongside modern Gulf and US migration, historic 19th-century indentured labour migration (1834–1917) created permanent Indian-origin majorities or large minorities in nations such as Mauritius, Fiji, Guyana, Suriname, and Trinidad & Tobago.",
+      "hi": "• <b>PIO को OCI में विलय करने का कारण (2015):</b> पूर्व में PIO कार्ड केवल 15 वर्षों के लिए मान्य था और 180 दिनों से अधिक रुकने पर पुलिस पंजीकरण अनिवार्य था, जबकि OCI में आजीवन वैधता और पुलिस रिपोर्टिंग से छूट थी—इसी असमानता को समाप्त करने हेतु 2015 में दोनों को एकीकृत कर दिया गया।<br>• <b>गिरमिटिया प्रवासन की ऐतिहासिक जड़ें:</b> आधुनिक खाड़ी और अमेरिकी प्रवासन से पूर्व, 19वीं सदी (1834–1917) के अनुबंधित (गिरमिटिया) श्रमिक प्रवासन ने मॉरीशस, फिजी, गुयाना, सूरीनाम और त्रिनिदाद एवं टोबैगो जैसे देशों में स्थायी भारतीय मूल की आबादी को जन्म दिया।"
+    },
+    "isStarred": true,
+    "subSubject": ""
+  },
+  {
     "id": "bpsc_aso_12",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -56,12 +113,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "India's first official GDP series was released in 1956 with 1948–49 as the base year. Updating base years every 5–10 years is essential to capture newly emerging sectors like digital services, fintech, and renewable energy that did not exist in older baskets.",
       "hi": "भारत की पहली आधिकारिक जीडीपी श्रृंखला 1956 में 1948–49 को आधार वर्ष मानकर शुरू की गई थी। डिजिटल सेवाओं, फिनटेक और नवीकरणीय ऊर्जा जैसे नए उभरते क्षेत्रों के प्रभाव को दर्ज करने के लिए हर 5-10 वर्षों में आधार वर्ष बदलना अनिवार्य होता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_15",
     "subject": "Economy",
-    "topic": "Union Budget 2025",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -115,12 +173,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "MSMEs are known as the backbone of the Indian economy, contributing approximately 30% to India's GDP, 45% to total manufacturing output, and over 40% to overall exports, employing more than 11 crore workers nationwide.",
       "hi": "एमएसएमई क्षेत्र को भारतीय अर्थव्यवस्था की रीढ़ कहा जाता है। यह भारत के जीडीपी में लगभग 30%, कुल विनिर्माण उत्पादन में 45% और कुल निर्यात में 40% से अधिक का योगदान देता है तथा 11 करोड़ से अधिक लोगों को रोज़गार प्रदान करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_28",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -174,12 +233,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The World Trade Organization (WTO) is the only global international body dealing directly with the rules of trade between nations. Its predecessor, GATT (General Agreement on Tariffs and Trade), functioned from 1948 to 1994 purely as a provisional treaty without a permanent institutional base until the Marrakesh Agreement officially established the WTO!",
       "hi": "विश्व व्यापार संगठन (WTO) राष्ट्रों के बीच व्यापार के नियमों का संचालन करने वाली एकमात्र वैश्विक संस्था है। इसका पूर्ववर्ती संगठन, GATT (शुल्क और व्यापार पर सामान्य समझौता), 1948 से 1994 तक बिना किसी स्थाई संस्थागत ढांचे के काम करता रहा, जब तक कि 1994 के मराकेश समझौते ने आधिकारिक तौर पर WTO को जन्म नहीं दिया!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_32",
     "subject": "Economy",
-    "topic": "IMF & Global Finance",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -233,12 +293,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "SDR is nicknamed 'Paper Gold' because when created in 1969, 1 SDR was defined as exactly equal to 0.888671 grams of fine gold—which was also equivalent to 1 US Dollar at the time. After the collapse of the Bretton Woods fixed exchange rate regime in 1973, the IMF redefined SDR as a valuation basket of major currencies!",
       "hi": "SDR को अक्सर 'पेपर गोल्ड' कहा जाता है क्योंकि 1969 में इसके निर्माण के समय 1 SDR को 0.888671 ग्राम शुद्ध सोने के बराबर परिभाषित किया गया था—जो उस समय 1 अमेरिकी डॉलर के भी बराबर था। 1973 में ब्रेटन वुड्स प्रणाली के ध्वस्त होने के बाद, IMF ने SDR को प्रमुख मुद्राओं के बास्केट के रूप में पुनर्गठित किया!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_46",
     "subject": "Economy",
-    "topic": "Union Budget 2025",
+    "topic": "Agriculture, MSP & Rural Development",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -291,12 +352,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "India is simultaneously the world's largest producer (approx 25%), largest consumer (approx 27%), and largest importer (approx 14%) of pulses globally. Leguminous pulse crops naturally enrich soil fertility through Rhizobium root-nodule nitrogen fixation.",
       "hi": "भारत दुनिया में दालों का सबसे बड़ा उत्पादक (लगभग 25%), सबसे बड़ा उपभोक्ता (27%) और सबसे बड़ा आयोजक/आयातक (14%) है। दलहनी फसलें अपनी जड़ों में राइज़ोबियम जीवाणु द्वारा नाइट्रोजन स्थिरीकरण करके मिट्टी की उर्वरता बढ़ाती हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aso_50",
     "subject": "Economy",
-    "topic": "Union Budget 2025",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -349,12 +411,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Interest payments alone consume nearly 19% of India's total central budget spending. Debt servicing stands as the single largest non-developmental revenue expenditure item, exceeding the entire national defence outlay.",
       "hi": "भारत में केवल ब्याज भुगतान पर केंद्र सरकार के कुल बजट का लगभग 19% हिस्सा व्यय होता है। यह ऋण सेवा देश का सबसे बड़ा गैर-विकासनात्मक राजस्व व्यय है जो पूरे राष्ट्रीय रक्षा बजट से भी अधिक है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_18",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -402,12 +465,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Why the Netherlands Ranks 3rd:</b> Rotterdam in the Netherlands is Europe's largest seaport and fuel-trading hub. Because India exports huge volumes of refined diesel and aviation fuel from coastal refineries (such as Jamnagar) into Rotterdam for onward distribution across Europe, the Netherlands climbed into India's top three export destinations.<br>• <b>1991 Turning Point in India's Trade Policy:</b> Before the 1991 Balance of Payments crisis, India followed strict import substitution and high tariff walls; the abolition of the 'Licence Raj' and rupee devaluation under the 1991 LPG reforms transformed India from an inward-looking economy into a major services and merchandise exporter.",
       "hi": "• <b>नीदरलैंड के तीसरे स्थान पर होने का कारण:</b> नीदरलैंड का रॉटरडैम बंदरगाह यूरोप का सबसे बड़ा समुद्री पोर्ट और ईंधन व्यापार केंद्र है। भारत की तटीय रिफाइनरियों (जैसे जामनगर) से बड़ी मात्रा में परिष्कृत डीज़ल व एविएशन ईंधन रॉटरडैम भेजा जाता है, जिससे नीदरलैंड भारत के शीर्ष तीन निर्यात गंतव्यों में शामिल हो गया।<br>• <b>1991 की व्यापार नीति का मोड़:</b> 1991 के भुगतान संतुलन (BoP) संकट से पहले भारत आयात-प्रतिस्थापन और ऊँचे टैरिफ पर निर्भर था; 1991 के LPG सुधारों में 'लाइसेंस राज' समाप्त करने और रुपये के अवमूल्यन ने भारत को एक प्रमुख वैश्विक निर्यातक के रूप में स्थापित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_19",
     "subject": "Economy",
-    "topic": "Government Schemes (Make in India)",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -455,12 +519,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The iconic 'Make in India' lion logo is composed entirely of small gear teeth, deliberately chosen to symbolize manufacturing, strength, and national progress while drawing inspiration from India's ancient national emblem of Ashoka.",
       "hi": "प्रतीक चिन्ह के रूप में उपयोग किया जाने वाला 'मेक इन इंडिया' का शेर पूरी तरह से छोटे गियर दांतों से बना है, जिसे अशोक के प्राचीन राष्ट्रीय प्रतीक से प्रेरणा लेते हुए विनिर्माण, शक्ति और राष्ट्रीय प्रगति का प्रतीक बनाने के लिए जानबूझकर चुना गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_59",
     "subject": "Economy",
-    "topic": "Agricultural Marketing (e-NAM)",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -508,12 +573,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The e-NAM platform integrates over 1,300 mandis across 22 states and 4 Union Territories, creating a unified digital trading ecosystem where farmers can sell their produce across state boundaries without paying multiple market fees.",
       "hi": "ई-नाम प्लेटफॉर्म 22 राज्यों और 4 केंद्र शासित प्रदेशों में 1,300 से अधिक मंडियों को एकीकृत करता है, जिससे एक एकीकृत डिजिटल ट्रेडिंग पारिस्थितिकी तंत्र बनता है जहां किसान कई बाजार शुल्क दिए बिना राज्य की सीमाओं के पार अपनी उपज बेच सकते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_60",
     "subject": "Economy",
-    "topic": "Economic Survey 2024-25",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -561,12 +627,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Though India's share of world manufacturing output is 2.8%, India is the world's 2nd largest manufacturer of smartphones and mobile phones, trailing only China!",
       "hi": "यद्यपि विश्व विनिर्माण उत्पादन में भारत की हिस्सेदारी 2.8% है, लेकिन भारत केवल चीन के बाद दुनिया का दूसरा सबसे बड़ा स्मार्टफोन और मोबाइल फोन निर्माता है!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_61",
     "subject": "Economy",
-    "topic": "Indian Textile Industry",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -614,12 +681,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Shift from Cotton to Man-Made Fibres (MMF):</b> Historically, India's textile exports relied heavily on cotton, whereas global demand is dominated (~70%) by Man-Made Fibres (polyester, nylon, viscose) and technical textiles—which is why the PLI scheme specifically targets MMF and technical textiles.<br>• <b>End of the Multi-Fibre Arrangement (2005):</b> Until 2004, global textile trade was restricted by country-wise export quotas under the Multi-Fibre Arrangement (MFA); its abolition on 1 January 2005 under WTO rules opened quota-free global competition.",
       "hi": "• <b>कपास से मानव-निर्मित फाइबर (MMF) की ओर बदलाव:</b> पारंपरिक रूप से भारत का वस्त्र निर्यात कपास पर केंद्रित रहा, जबकि वैश्विक बाज़ार की ~70% माँग मानव-निर्मित फाइबर (पॉलिएस्टर, नायलॉन) और तकनीकी वस्त्रों में है—इसी अंतर को पाटने के लिए PLI योजना मुख्य रूप से MMF और तकनीकी वस्त्रों पर केंद्रित है।<br>• <b>मल्टी-फाइबर समझौते (MFA) की समाप्ति (2005):</b> 2004 तक वैश्विक कपड़ा व्यापार कोटा प्रणाली (MFA) से बँधा था; WTO नियमों के तहत 1 जनवरी 2005 को कोटा समाप्त होने के बाद भारतीय कपड़ा उद्योग को मुक्त वैश्विक प्रतिस्पर्धा का अवसर मिला।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_65",
     "subject": "Economy",
-    "topic": "Bihar Budget 2025-26",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -667,12 +735,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Bihar was one of the first states in India to enact its own Fiscal Responsibility and Budget Management (FRBM) Act in 2006, leading to a consecutive series of revenue surplus years between 2008 and 2019!",
       "hi": "बिहार 2006 में अपना राजकोषीय उत्तरदायित्व और बजट प्रबंधन (FRBM) अधिनियम लागू करने वाले भारत के पहले राज्यों में से एक था, जिसके परिणामस्वरूप 2008 और 2019 के बीच लगातार राजस्व अधिशेष के वर्ष रहे!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_67",
     "subject": "Economy",
-    "topic": "Government Schemes (SANKALP)",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -720,12 +789,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The SANKALP scheme introduced the concept of 'District Skill Committees' (DSCs) to bridge the gap between local employer demands and youth skill sets, decentralizing workforce planning down to the grassroots district level across India.",
       "hi": "संकल्प योजना ने स्थानीय नियोक्ताओं की मांग और युवाओं के कौशल सेट के बीच की खाई को पाटने के लिए 'जिला कौशल समितियों' (DSCs) की अवधारणा पेश की, जिससे पूरे भारत में जमीनी स्तर पर कार्यबल योजना का विकेंद्रीकरण हुआ।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_68",
     "subject": "Economy",
-    "topic": "GST Reforms 2025",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -773,12 +843,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>17 Taxes Merged Into One:</b> Before July 2017, India's indirect tax system suffered from the 'cascading effect' (tax on tax) across Central Excise, Service Tax, VAT, Octroi, and Entertainment Tax; GST subsumed 17 central and state levies and 23 cesses into a unified value-added chain with Input Tax Credit.<br>• <b>Bihar's Early Endorsement of GST:</b> Bihar was among the very first states in India to ratify the 101st Constitutional Amendment Bill in August 2016 because a destination-based consumption tax shifts tax revenue toward populous consumer states.",
       "hi": "• <b>17 करों का एकीकरण:</b> जुलाई 2017 से पहले केंद्रीय उत्पाद शुल्क, सेवा कर, VAT, चुंगी व मनोरंजन कर के कारण 'कर पर कर' (Cascading Effect) लगता था; GST ने केंद्र व राज्यों के 17 करों और 23 उपकरों को समाप्त कर इनपुट टैक्स क्रेडिट (ITC) आधारित एकल श्रृंखला बनाई।<br>• <b>बिहार द्वारा शीघ्र अनुमोदन:</b> अगस्त 2016 में 101वें संविधान संशोधन विधेयक को मंजूरी देने वाले शुरुआती राज्यों में बिहार शामिल था, क्योंकि गंतव्य-आधारित कर प्रणाली से अधिक जनसंख्या वाले उपभोक्ता राज्यों को सीधा राजस्व लाभ मिलता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_76",
     "subject": "Economy",
-    "topic": "Skill Development (PMKVY)",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -826,12 +897,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The Skill India Mission was launched on World Youth Skills Day (July 15, 2015) with the ambitious target of training over 40 crore people in India by 2022, laying the foundational bedrock for India's demographic dividend.",
       "hi": "कौशल भारत मिशन की शुरुआत विश्व युवा कौशल दिवस (15 जुलाई 2015) को 2022 तक भारत में 40 करोड़ से अधिक लोगों को प्रशिक्षित करने के महत्वाकांक्षी लक्ष्य के साथ की गई थी, जिसने भारत के जनसांख्यिकी लाभांश के लिए बुनियादी नींव रखी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p2_2026_77",
     "subject": "Economy",
-    "topic": "Urban Development Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -879,12 +951,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The Real Estate (Regulation and Development) Act (RERA) was enacted in 2016 after years of widespread consumer grievances regarding project delays and fund diversions, making India one of the few developing nations to establish a statutory regulatory authority exclusively dedicated to protecting homebuyers' rights.",
       "hi": "रियल एस्टेट (विनियमन और विकास) अधिनियम (RERA) को परियोजनाओं में देरी और धन के डायवर्जन से जुड़ी व्यापक उपभोक्ता शिकायतों के बाद 2016 में अधिनियमित किया गया था, जिससे भारत घर खरीदार के अधिकारों की रक्षा के लिए विशेष रूप से समर्पित एक वैधानिक नियामक प्राधिकरण स्थापित करने वाले कुछ विकासशील देशों में से एक बन गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_4",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -932,12 +1005,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The MPI uses the mathematical <b>Alkire–Foster method</b>, named after economists Sabina Alkire and James Foster, which captures both the <i>incidence</i> (headcount ratio) and <i>intensity</i> of poverty. Multiplying these two percentages (0.164 × 0.420 ≈ 0.069) directly gives India's MPI score!",
       "hi": "MPI की गणना प्रसिद्ध <b>एल्कायर–फ़ॉस्टर पद्धति (Alkire–Foster method)</b> पर आधारित है, जो गरीबी के <i>प्रसार (Headcount)</i> और <i>तीव्रता (Intensity)</i> दोनों को मापती है। इन दोनों प्रतिशतों का गुणनफल (0.164 × 0.420 ≈ 0.069) ही सीधे भारत का MPI स्कोर देता है!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_18",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -985,12 +1059,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "In April 2022, the RBI introduced the <b>Standing Deposit Facility (SDF)</b> as the new floor of the LAF corridor—allowing RBI to absorb excess cash from banks <i>without</i> handing over government securities as collateral, unlike the traditional Reverse Repo.",
       "hi": "अप्रैल 2022 में RBI ने LAF कॉरिडोर की नई निचली सीमा के रूप में <b>स्थायी जमा सुविधा (SDF)</b> शुरू की—इसके तहत RBI बिना सरकारी प्रतिभूतियाँ गिरवी रखे ही बैंकों से अतिरिक्त नकदी सोख सकता है, जो पारंपरिक रिवर्स रेपो से अलग है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_25",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1038,12 +1113,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "NABARD's establishment marked a paradigm shift in Indian rural finance by consolidating the agricultural credit functions previously scattered across the RBI and the Agricultural Refinance and Development Corporation. It is the primary agency responsible for implementing the 'Kisan Credit Card' (KCC) scheme, which revolutionized access to credit for millions of farmers.",
       "hi": "नाबार्ड की स्थापना ने भारतीय ग्रामीण वित्त में एक आदर्श बदलाव को चिह्नित किया, क्योंकि इसने उन कृषि ऋण कार्यों को एकीकृत किया जो पहले RBI और कृषि पुनर्वित्त और विकास निगम (ARDC) के बीच बिखरे हुए थे। यह 'किसान क्रेडिट कार्ड' (KCC) योजना को लागू करने वाली प्राथमिक एजेंसी है, जिसने लाखों किसानों के लिए ऋण तक पहुंच में क्रांति ला दी है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_34",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1091,12 +1167,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Professor P.C. Mahalanobis was so influential that his birthday, June 29th, is celebrated as National Statistics Day in India. His model was so robust that it remained the blueprint for India's industrial policy for decades, even influencing the creation of the public sector giant, SAIL (Steel Authority of India Limited).",
       "hi": "प्रोफेसर पी.सी. महालनोबिस इतने प्रभावशाली थे कि उनके जन्मदिन, 29 जून को भारत में 'राष्ट्रीय सांख्यिकी दिवस' के रूप में मनाया जाता है। उनका मॉडल इतना मजबूत था कि यह दशकों तक भारत की औद्योगिक नीति का खाका बना रहा, यहाँ तक कि इसने सार्वजनिक क्षेत्र की दिग्गज कंपनी SAIL (स्टील अथॉरिटी ऑफ इंडिया लिमिटेड) के निर्माण को भी प्रभावित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_40",
     "subject": "Economy",
-    "topic": "Inflation & Price Indices",
+    "topic": "Inflation, Price Indices (CPI/WPI) & Business Cycles",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1144,12 +1221,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>2014 Policy Shift from WPI to CPI:</b> Until 2014, the RBI relied heavily on WPI as its headline inflation gauge. Because WPI ignored food-heavy retail household pressures and excluded services like healthcare and education, the Dr. Urjit Patel Committee recommended switching to CPI-Combined so interest rate policy reflects actual household cost of living.<br>• <b>Why Wholesale & Retail Inflation Often Diverge:</b> When global crude oil or steel prices drop sharply, WPI can even turn negative (deflation) because ~77% of WPI is manufactured goods and fuel, whereas CPI stays positive because food items hold nearly ~46% weight in CPI-Combined.",
       "hi": "• <b>2014 में WPI से CPI की ओर ऐतिहासिक बदलाव:</b> 2014 से पहले RBI मौद्रिक नीति में मुख्यतः WPI को देखता था। चूँकि WPI में सेवाएँ (स्वास्थ्य, शिक्षा) और खुदरा स्तर की महँगाई शामिल नहीं थी, इसलिए डॉ. उर्जित पटेल समिति ने आम परिवारों की वास्तविक जीवन-लागत को दर्शाने वाले CPI-संयुक्त को अपनाने की सिफारिश की।<br>• <b>WPI और CPI की दिशा अलग होने का कारण:</b> वैश्विक कच्चे तेल या इस्पात के सस्ते होने पर WPI शून्य से नीचे (अपस्फीति) भी जा सकता है क्योंकि इसमें ~77% भार विनिर्मित वस्तुओं और ईंधन का है, जबकि CPI-संयुक्त में खाद्य पदार्थों का ~46% भार होने से खुदरा महँगाई ऊँची बनी रह सकती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_50",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1197,12 +1275,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "In 1997, India formally abolished the practice of automatic deficit financing through <b>ad-hoc Treasury Bills</b> (which created the old 'Budget Deficit'), replacing it with RBI's <b>Ways and Means Advances (WMA)</b> and making Fiscal and Primary Deficits the core Budget benchmarks.",
       "hi": "वर्ष 1997 में भारत ने <b>तदर्थ ट्रेज़री बिलों (Ad-hoc T-Bills)</b> के ज़रिए स्वतः घाटा वित्तपोषण (जिससे पुराना 'बजट घाटा' मापा जाता था) को समाप्त कर दिया और इसके स्थान पर RBI की <b>अर्थोपाय अग्रिम (WMA)</b> प्रणाली लागू कर राजकोषीय व प्राथमिक घाटे को मुख्य मानक बनाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_55",
     "subject": "Economy",
-    "topic": "GST & Taxation",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1250,12 +1329,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin of GST in India:</b> France was the first country to implement GST in 1954. India adopted the dual-GST model (CGST + SGST/UTGST) based on the Canadian structure in 2017.<br>• <b>First State Ratification:</b> Assam was the first Indian state to ratify the GST Constitutional Amendment Bill in August 2016.",
       "hi": "• <b>जीएसटी की शुरुआत:</b> 1954 में जीएसटी लागू करने वाला फ्रांस दुनिया का पहला देश था। भारत ने 2017 में कनाडाई मॉडल पर आधारित दोहरे जीएसटी (CGST + SGST) मॉडल को अपनाया।<br>• <b>पहला राज्य अनुसमर्थन:</b> अगस्त 2016 में जीएसटी संविधान संशोधन विधेयक की पुष्टि करने वाला असम भारत का पहला राज्य था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_65",
     "subject": "Economy",
-    "topic": "International Financial Institutions",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1303,12 +1383,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The SDR was created in 1969 during the Bretton Woods system era to address concerns that the supply of gold and US dollars would be insufficient to support the expansion of world trade. It remains a vital tool for IMF members to maintain financial stability during global economic shocks.",
       "hi": "SDR को 1969 में ब्रेटन वुड्स प्रणाली के दौरान बनाया गया था ताकि इस चिंता को दूर किया जा सके कि सोने और अमेरिकी डॉलर की आपूर्ति विश्व व्यापार के विस्तार का समर्थन करने के लिए अपर्याप्त होगी। यह वैश्विक आर्थिक झटकों के दौरान वित्तीय स्थिरता बनाए रखने के लिए IMF सदस्यों के लिए एक महत्वपूर्ण उपकरण बना हुआ है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_72",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1356,12 +1437,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "India's massive inflow of remittances, primarily from the Gulf countries, North America, and Europe, acts as a vital cushion for the economy, often offsetting the trade deficit caused by high oil and gold imports. This makes India the top remittance-receiving nation globally, consistently surpassing countries like Mexico and China.",
       "hi": "मुख्य रूप से खाड़ी देशों, उत्तरी अमेरिका और यूरोप से भारत में आने वाला प्रेषण (remittances) अर्थव्यवस्था के लिए एक महत्वपूर्ण सहारा है, जो अक्सर उच्च तेल और सोने के आयात के कारण होने वाले व्यापार घाटे की भरपाई करता है। यह भारत को विश्व स्तर पर शीर्ष प्रेषण प्राप्त करने वाला देश बनाता है, जो लगातार मेक्सिको और चीन जैसे देशों से आगे है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_84",
     "subject": "Economy",
-    "topic": "National Income (GDP & GNP)",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1409,12 +1491,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "In India, the very first attempt to estimate national income was made by <b>Dadabhai Naoroji</b> in his book <i>Poverty and Un-British Rule in India</i> (calculating ₹20 per capita for 1867–68), while the first <b>scientific</b> estimate using modern methodology was carried out by <b>Dr. V.K.R.V. Rao</b> for 1931–32. Globally, economist Simon Kuznets pioneered GDP/GNP accounting during the 1930s Great Depression and later won the 1971 Nobel Prize in Economics.",
       "hi": "भारत में राष्ट्रीय आय का पहला अनुमान <b>दादाभाई नौरोजी</b> ने अपनी प्रसिद्ध पुस्तक <i>पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया</i> में लगाया था (1867–68 के लिए प्रति व्यक्ति ₹20), जबकि आधुनिक पद्धति पर आधारित पहला <b>वैज्ञानिक</b> अनुमान <b>डॉ. वी.के.आर.वी. राव</b> ने 1931–32 के लिए किया था। वैश्विक स्तर पर अर्थशास्त्री साइमन कुजनेत्स ने 1930 के दशक की महामंदी के दौरान GDP/GNP लेखांकन की नींव रखी और उन्हें 1971 में अर्थशास्त्र का नोबेल पुरस्कार मिला।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "q_1796741744223_92",
     "subject": "Economy",
-    "topic": "NITI Aayog",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1462,12 +1545,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The erstwhile <b>National Development Council (NDC)</b>, established on 6 August 1952 to approve India's Five-Year Plans, became functionally superseded after NITI Aayog's Governing Council convened its first meeting in February 2015. Crucially, the word <b>NITI</b> is a backronym designed to echo the ancient Sanskrit term <i>Niti</i> (meaning policy, ethics, and sound governance).",
       "hi": "पंचवर्षीय योजनाओं को मंज़ूरी देने के लिए 6 अगस्त 1952 को बनाई गई <b>राष्ट्रीय विकास परिषद (NDC)</b> की व्यावहारिक भूमिका फ़रवरी 2015 में नीति आयोग की शासी परिषद की पहली बैठक के बाद समाप्त जैसी हो गई। ख़ास बात यह है कि <b>NITI</b> एक ऐसा संक्षिप्त नाम (backronym) है जिसे जानबूझकर प्राचीन संस्कृत शब्द <i>नीति</i> (अर्थात् सुशासन, सिद्धांत और मार्गदर्शन) से जोड़ा गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_44",
     "subject": "Economy",
-    "topic": "Flagship Central Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1515,12 +1599,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The PM Mudra Yojana is unique because it provides collateral-free loans, meaning borrowers do not need to pledge assets like land or gold to secure the loan. This scheme is a cornerstone of the 'Financial Inclusion' drive, aiming to fund the unfunded.",
       "hi": "पीएम मुद्रा योजना अद्वितीय है क्योंकि यह बिना गारंटी (collateral-free) के ऋण प्रदान करती है, जिसका अर्थ है कि उधारकर्ताओं को ऋण सुरक्षित करने के लिए भूमि या सोने जैसी संपत्ति गिरवी रखने की आवश्यकता नहीं है। यह योजना 'वित्तीय समावेशन' अभियान की आधारशिला है, जिसका उद्देश्य उन लोगों को वित्तपोषित करना है जिनके पास बैंकिंग सुविधा नहीं थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_46",
     "subject": "Economy",
-    "topic": "NITI Aayog & Economic Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1568,12 +1653,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Sindhushree Khullar served as the <b>last Secretary of India's Planning Commission</b> (from April 2012) before transitioning straight into becoming the <b>first CEO of NITI Aayog</b> in January 2015. This unique institutional bridge ensured smooth administrative continuity during India's historic shift from Five-Year Plans to modern cooperative policymaking.",
       "hi": "सिंधुश्री खुल्लर अप्रैल 2012 से भारत के <b>योजना आयोग की अंतिम सचिव</b> रहीं और जनवरी 2015 में सीधे <b>नीति आयोग की पहली CEO</b> बनीं। इस अनूठी भूमिका ने पंचवर्षीय योजनाओं से आधुनिक सहकारी नीति निर्माण की ओर भारत के ऐतिहासिक संक्रमण के दौरान प्रशासनिक निरंतरता सुनिश्चित की।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_47",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1621,12 +1707,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The Tarapore Committee's recommendations on Capital Account Convertibility were never fully implemented because the 1997 Asian Financial Crisis highlighted the risks of volatile capital flows. This serves as a classic example of how global economic events dictate domestic policy decisions.",
       "hi": "पूंजी खाता परिवर्तनीयता पर तारापोर समिति की सिफारिशों को कभी पूरी तरह से लागू नहीं किया गया क्योंकि 1997 के एशियाई वित्तीय संकट ने अस्थिर पूंजी प्रवाह के जोखिमों को उजागर कर दिया था। यह एक उत्कृष्ट उदाहरण है कि कैसे वैश्विक आर्थिक घटनाएँ घरेलू नीतिगत निर्णयों को प्रभावित करती हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_48",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1674,12 +1761,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "India's digital transformation is globally recognized as a 'Digital Public Infrastructure' (DPI) model, which the IMF and World Bank now cite as a blueprint for other developing nations to achieve financial inclusion at scale. This shift has turned India into the world's largest real-time payment market, processing billions of transactions annually via UPI.",
       "hi": "भारत का डिजिटल परिवर्तन विश्व स्तर पर 'डिजिटल पब्लिक इंफ्रास्ट्रक्चर' (DPI) मॉडल के रूप में पहचाना जाता है, जिसे IMF और विश्व बैंक अब अन्य विकासशील देशों के लिए वित्तीय समावेशन प्राप्त करने हेतु एक खाका (ब्लूप्रिंट) मानते हैं। इस बदलाव ने भारत को दुनिया का सबसे बड़ा रीयल-टाइम भुगतान बाजार बना दिया है, जो UPI के माध्यम से सालाना अरबों लेनदेन संसाधित करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_49",
     "subject": "Economy",
-    "topic": "Sectors of Indian Economy (Services)",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1727,12 +1815,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The 'Eight Core Industries' are monitored monthly by the Office of the Economic Adviser, DPIIT. Interestingly, the service sector's rapid growth in India is often described as 'leapfrogging' because India transitioned from an agrarian economy to a service-led economy, bypassing the traditional manufacturing-led industrialization phase seen in Western nations.",
       "hi": "'आठ कोर उद्योगों' की निगरानी मासिक रूप से आर्थिक सलाहकार कार्यालय, DPIIT द्वारा की जाती है। दिलचस्प बात यह है कि भारत में सेवा क्षेत्र की तीव्र वृद्धि को अक्सर 'लीपफ्रॉगिंग' (छलांग लगाना) कहा जाता है क्योंकि भारत ने कृषि अर्थव्यवस्था से सीधे सेवा-आधारित अर्थव्यवस्था में संक्रमण किया, और पश्चिमी देशों में देखी गई पारंपरिक विनिर्माण-आधारित औद्योगीकरण की प्रक्रिया को छोड़ दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_50",
     "subject": "Economy",
-    "topic": "Financial Inclusion Schemes",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1780,12 +1869,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The Pradhan Mantri Jan Dhan Yojana (PMJDY), launched in 2014, holds the Guinness World Record for the 'most bank accounts opened in one week' as part of the financial inclusion drive. It serves as the foundation for the direct benefit transfer (DBT) system, which has significantly reduced leakages in government subsidies.",
       "hi": "2014 में शुरू की गई प्रधानमंत्री जन धन योजना (PMJDY) के नाम 'एक सप्ताह में सबसे अधिक बैंक खाते खोलने' का गिनीज वर्ल्ड रिकॉर्ड है, जो वित्तीय समावेशन अभियान का हिस्सा था। यह प्रत्यक्ष लाभ हस्तांतरण (DBT) प्रणाली का आधार है, जिसने सरकारी सब्सिडी में होने वाली लीकेज को काफी हद तक कम कर दिया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_51",
     "subject": "Economy",
-    "topic": "Employment & PLFS Data (2025)",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1833,12 +1923,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Before PLFS was launched in 2017, India depended on NSSO's <b>quinquennial (every 5 years)</b> Employment–Unemployment Surveys (EUS), leaving multi-year blind spots in official job data. Moving to high-frequency monthly PLFS bulletins enables policymakers and the RBI to monitor rural and urban labour demand in near real time.",
       "hi": "2017 में PLFS की शुरुआत से पहले भारत को NSSO के <b>पंचवर्षीय (हर 5 साल में)</b> रोज़गार–बेरोज़गारी सर्वेक्षण (EUS) पर निर्भर रहना पड़ता था, जिससे कई वर्षों तक आधिकारिक रोज़गार आँकड़ों में अंतराल बना रहता था। मासिक PLFS बुलेटिन प्रणाली से सरकार और भारतीय रिज़र्व बैंक (RBI) ग्रामीण व शहरी श्रम माँग की लगभग वास्तविक समय में निगरानी कर सकते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_52",
     "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1886,12 +1977,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The term 'Infrastructure' gained global prominence in the 19th century, originally referring to the permanent installations (like tracks and bridges) required for the operation of a railway system. Today, it has expanded to include 'Soft Infrastructure' like digital networks and financial systems that keep the modern global economy running.",
       "hi": "'बुनियादी ढाँचा' (Infrastructure) शब्द 19वीं सदी में वैश्विक स्तर पर प्रमुख हुआ, जो मूल रूप से रेलवे प्रणाली के संचालन के लिए आवश्यक स्थायी प्रतिष्ठानों (जैसे पटरियां और पुल) को संदर्भित करता था। आज, इसका विस्तार 'सॉफ्ट इंफ्रास्ट्रक्चर' जैसे डिजिटल नेटवर्क और वित्तीय प्रणालियों तक हो गया है जो आधुनिक वैश्विक अर्थव्यवस्था को चलाए रखते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_53",
     "subject": "Economy",
-    "topic": "Bihar Economic Survey 2024–25 (Urban Development)",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1939,12 +2031,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Every designated Smart City built an <b>Integrated Command and Control Centre (ICCC)</b>—a digital nerve centre combining CCTV, traffic, weather, and utility feeds—which unexpectedly became India's frontline 'war rooms' for real-time tracking, ambulance coordination, and public alerts during the COVID-19 pandemic. In India's very first Round 1 Smart City Challenge list (January 2016, 20 cities), <b>Bhubaneswar</b> secured the top rank nationwide.",
       "hi": "प्रत्येक नामित स्मार्ट शहर में बनाया गया <b>इंटीग्रेटेड कमांड एंड कंट्रोल सेंटर (ICCC)</b>—जो CCTV, ट्रैफ़िक, मौसम और नागरिक सेवाओं के डेटा को एक जगह जोड़ता है—COVID-19 महामारी के दौरान देश के प्रमुख डिजिटल 'वॉर रूम' बन गए, जहाँ से रियल-टाइम निगरानी, एम्बुलेंस समन्वय और सार्वजनिक अलर्ट संचालित किए गए। जनवरी 2016 में जारी पहली स्मार्ट सिटी सूची (20 शहर) में <b>भुवनेश्वर</b> ने पूरे देश में प्रथम स्थान प्राप्त किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_59",
     "subject": "Economy",
-    "topic": "World Currencies & ISO Codes",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1992,12 +2085,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The Swiss Franc's currency code 'CHF' stands for 'Confoederatio Helvetica Franc', utilizing 'Helvetica' which is the Latin name for Switzerland—the same root origin that inspired the famous Swiss typographic typeface Helvetica designed in 1957.",
       "hi": "स्विस फ्रैंक का मुद्रा कोड 'CHF' 'Confoederatio Helvetica Franc' के लिए है, जो स्विट्जरलैंड के लैटिन नाम 'हेल्वेटिका' का उपयोग करता है—यही वह मूल नाम है जिससे 1957 में प्रसिद्ध स्विस टाइपोग्राफिक फॉन्ट 'हेल्वेटिका' को प्रेरणा मिली थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "bpsc_aedo_p3_2026_66",
     "subject": "Economy",
-    "topic": "Public Finance & International Fiscal Years",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2045,709 +2139,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The US fiscal year was not always October-September. Before 1976, it ran from July 1 to June 30. The shift was made to give the US Congress more time to debate and pass the budget, preventing the frequent 'government shutdowns' that occur when funding bills are not passed on time.",
       "hi": "अमेरिकी वित्तीय वर्ष हमेशा अक्टूबर-सितंबर नहीं था। 1976 से पहले, यह 1 जुलाई से 30 जून तक चलता था। यह बदलाव इसलिए किया गया ताकि अमेरिकी कांग्रेस को बजट पर बहस करने और उसे पारित करने के लिए अधिक समय मिल सके, जिससे उन 'सरकारी शटडाउन' (government shutdowns) को रोका जा सके जो तब होते हैं जब फंडिंग बिल समय पर पारित नहीं होते हैं।"
-    }
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p65_2_3",
-    "subject": "Economy",
-    "topic": "Agricultural Marketing (e-NAM)",
-    "source": {
-      "exam": "BPSC CDPO",
-      "stage": "Pre",
-      "date": "2005",
-      "shift": ""
     },
-    "exams": [
-      "BPSC CDPO"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2005",
-    "shift": "",
-    "q": {
-      "en": "The use of pesticides leads to the improvement of-",
-      "hi": "कीटनाशी के उपयोग से उन्‍नति होती है-"
-    },
-    "options": {
-      "en": [
-        "Health",
-        "Economy",
-        "Home",
-        "Roads",
-        "None of the above"
-      ],
-      "hi": [
-        "स्वास्थ्य की",
-        "अर्थनीति की",
-        "गृह की",
-        "सड़क की",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Pesticides are chemical substances or biological agents used to kill, repel, or control pests (insects, weeds, fungi) that destroy crops. By protecting crops from damage and severe infestation, pesticides directly increase agricultural output and farmer incomes, driving rural economic growth.<br>• <b>Mechanism / Key Facts:</b> Agricultural productivity is a major contributor to a nation's Gross Domestic Product (GDP). Enhanced crop yields ensure surplus grain production, boosting agricultural trade, food processing industries, and export revenues, which strengthen the overall macroeconomy.<br>• <b>Exam Application:</b> In BPSC and State PCS economic surveys, agricultural inputs such as high-yielding variety (HYV) seeds, fertilizers, and pesticides are classified under primary sector investments that accelerate rural economic development and poverty alleviation.",
-      "hi": "• <b>अवधारणा:</b> कीटनाशी (Pesticides) ऐसे रासायनिक पदार्थ या जैविक एजेंट होते हैं जिनका उपयोग फसलों को नष्ट करने वाले कीटों, खरपतवारों और कवक को मारने या नियंत्रित करने के लिए किया जाता है। फसलों को नुकसान से बचाकर कीटनाशी कृषि उत्पादन और किसानों की आय में सीधे वृद्धि करते हैं, जिससे ग्रामीण अर्थव्यवस्था को बढ़ावा मिलता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कृषि उत्पादकता किसी देश के सकल घरेलू उत्पाद (GDP) में एक प्रमुख योगदानकर्ता है। उन्नत फसल उत्पादन यह सुनिश्चित करता है कि खाद्यान्न का अधिशेष हो, जिससे कृषि व्यापार, खाद्य प्रसंस्करण उद्योग और निर्यात राजस्व में वृद्धि होती है और संपूर्ण व्यापक अर्थव्यवस्था मजबूत होती है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS की आर्थिक समीक्षाओं में, उच्च उपज देने वाली किस्म (HYV) के बीज, उर्वरक और कीटनाशकों जैसे कृषि इनपुट को प्राथमिक क्षेत्र के निवेश के रूप में वर्गीकृत किया जाता है जो ग्रामीण आर्थिक विकास और गरीबी उन्मूलन को गति देते हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Health):</b> Incorrect because excessive and indiscriminate use of chemical pesticides leads to toxic chemical residues in food chains, water contamination, and severe health hazards (such as cancers and neurological disorders) for humans and animals rather than improving health.<br>• <b>Option C (Home):</b> Incorrect because pesticides are agricultural and industrial input chemicals applied in crop fields or vector control programs, not domestic consumer goods meant for improving housing or home management.<br>• <b>Option D (Roads):</b> Incorrect because roads are part of public infrastructure and civil engineering transport networks built using bitumen, concrete, and aggregates, which have no direct link to agricultural pest control chemicals.<br>• <b>Option E (None of the above):</b> Incorrect because Option B (Economy) is the correct answer. In BPSC exams, this option is only chosen when multiple options are correct or none is correct.",
-      "hi": "• <b>विकल्प A (स्वास्थ्य):</b> गलत है क्योंकि रासायनिक कीटनाशकों के अत्यधिक और अंधाधुंध उपयोग से खाद्य श्रृंखलाओं में विषैले रासायनिक अवशेष, जल संदूषण और मनुष्यों व जानवरों के लिए गंभीर स्वास्थ्य खतरे (जैसे कैंसर और तंत्रिका संबंधी विकार) उत्पन्न होते हैं, न कि स्वास्थ्य में सुधार होता है।<br>• <b>विकल्प C (गृह):</b> गलत है क्योंकि कीटनाशी कृषि और औद्योगिक इनपुट रसायन हैं जिनका उपयोग खेतों या वेक्टर नियंत्रण कार्यक्रमों में किया जाता है, न कि गृह सुधार या घरेलू प्रबंधन के लिए उपयोग की जाने वाली घरेलू उपभोक्ता वस्तुएँ।<br>• <b>विकल्प D (सड़क):</b> गलत है क्योंकि सड़कें सार्वजनिक बुनियादी ढांचे और सिविल इंजीनियरिंग परिवहन नेटवर्क का हिस्सा हैं जिन्हें बिटुमेन, कंक्रीट और एग्रीगेट से बनाया जाता है, जिनका कृषि कीट नियंत्रण रसायनों से कोई सीधा संबंध नहीं है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि विकल्प B (अर्थनीति की) सही उत्तर है। BPSC परीक्षाओं में इस विकल्प को तभी चुना जाता है जब एक से अधिक विकल्प सही हों या कोई भी सही न हो।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Role of Agricultural Inputs:</b> Inputs like fertilizers (NPK), quality seeds, irrigation, and pesticides are vital for transforming subsistence farming into commercial agriculture, thereby lifting rural purchasing power.<br>• <b>Economic Multiplier Effect:</b> Agricultural growth generates demand for storage facilities, cold chains, transport logistics, and rural banking, stimulating secondary and tertiary economic sectors.<br>• <b>BPSC Economic Trend:</b> BPSC frequently tests the relationship between primary sector productivity, agro-industries, and state GDP growth during economic and rural development planning.<br><b>Confusion Killer:</b><br>• <b>Direct Agricultural Benefit (Economy)</b> vs <b>Direct Environmental/Health Hazard:</b> While pesticides boost immediate agricultural economy and crop output (+), their bioaccumulation and biomagnification in food webs cause severe environmental degradation and long-term health risks (-).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Pesticide Impact Scope</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants often link pesticides to public health improvement or vector eradication under general welfare schemes.<br><b>Reality:</b> In standard competitive exams, pesticide use is strictly tied to macroeconomic agricultural output and rural economy unless specifically asked in the context of disease vector control (like mosquitoes for malaria).<br><b>Trap 2: Positive vs Negative Economic Balance</b> [State PCS]<br><b>Myth:</b> Students assume higher pesticide usage indefinitely sustains maximum economic growth.<br><b>Reality:</b> Beyond an optimal threshold, chemical overuse causes soil toxicity, pest resistance (super-pests), and massive crop failure, eventually harming the rural economy.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कृषि इनपुट की भूमिका:</b> उर्वरक (NPK), गुणवत्ता वाले बीज, सिंचाई और कीटनाशक निर्वाह खेती को व्यावसायिक कृषि में बदलने के लिए महत्वपूर्ण हैं, जिससे ग्रामीण क्रय शक्ति बढ़ती है।<br>• <b>आर्थिक गुणक प्रभाव (Multiplier Effect):</b> कृषि विकास से भंडारण सुविधाओं, कोल्ड चेन, परिवहन लॉजिस्टिक्स और ग्रामीण बैंकिंग की मांग पैदा होती है, जो द्वितीयक और तृतीयक आर्थिक क्षेत्रों को प्रोत्साहित करती है।<br>• <b>BPSC आर्थिक रुझान:</b> BPSC अक्सर आर्थिक और ग्रामीण विकास योजना के दौरान प्राथमिक क्षेत्र की उत्पादकता, कृषि-उद्योगों और राज्य की GDP वृद्धि के बीच के संबंध का परीक्षण करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रत्यक्ष कृषि लाभ (अर्थनीति)</b> बनाम <b>प्रत्यक्ष पर्यावरणीय/स्वास्थ्य खतरा:</b> जबकि कीटनाशक तत्काल कृषि अर्थव्यवस्था और फसल उत्पादन को बढ़ावा देते हैं (+), खाद्य श्रृंखलाओं में उनका जैव-संचयन (Bioaccumulation) और बायोमैग्निफिकेशन गंभीर पर्यावरणीय क्षरण और दीर्घकालिक स्वास्थ्य जोखिम पैदा करता (-)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कीटनाशक प्रभाव का दायरा</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर सामान्य कल्याण योजनाओं के तहत कीटनाशकों को जनस्वास्थ्य सुधार या वेक्टर उन्मूलन से जोड़ देते हैं।<br><b>सत्य:</b> मानक प्रतियोगी परीक्षाओं में, कीटनाशक के उपयोग को सख्ती से व्यापक आर्थिक कृषि उत्पादन और ग्रामीण अर्थव्यवस्था से जोड़ा जाता है, जब तक कि मलेरिया के लिए मच्छरों जैसे रोग वेक्टर नियंत्रण के संदर्भ में विशेष रूप से न पूछा जाए।<br><b>ट्रैप 2: सकारात्मक बनाम नकारात्मक आर्थिक संतुलन</b> [State PCS]<br><b>Myth:</b> छात्र यह मान लेते हैं कि अधिक कीटनाशक उपयोग अनिश्चितकाल तक अधिकतम आर्थिक विकास को बनाए रखता है।<br><b>सत्य:</b> एक इष्टतम सीमा से परे, रसायनों के अत्यधिक उपयोग से मिट्टी की विषाक्तता, कीट प्रतिरोध (सुपर-पेस्ट) और भारी फसल की विफलता होती है, जिससे अंततः ग्रामीण अर्थव्यवस्था को नुकसान पहुंचता है।"
-    },
-    "didYouKnow": {
-      "en": "The widespread introduction of synthetic pesticides like DDT during the mid-20th century Green Revolution drastically curbed crop losses from pests, temporarily preventing mass famines worldwide and securing national grain self-sufficiency before environmental bioaccumulation concerns came to light.",
-      "hi": "बीसवीं सदी के मध्य में हरित क्रांति के दौरान डीडीटी (DDT) जैसे सिंथेटिक कीटनाशकों के व्यापक परिचय ने कीटों से होने वाले फसल नुकसान पर काफी हद तक अंकुश लगाया, जिससे पर्यावरणीय जैव-संचयन संबंधी चिंताएं सामने आने से पहले दुनिया भर में बड़े पैमाने पर पड़ने वाले अकालों को अस्थायी रूप से रोका गया और राष्ट्रीय खाद्यान्न आत्मनिर्भरता सुरक्षित हुई।"
-    }
-  },
-  {
-    "id": "gc_polity_p41_5_1",
-    "subject": "Economy",
-    "topic": "NITI Aayog & Economic Planning",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2005",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2005",
-    "shift": "",
-    "q": {
-      "en": "When was the Planning Commission established?",
-      "hi": "योजना आयोग की स्थापना कब हुई थी?"
-    },
-    "options": {
-      "en": [
-        "10 March, 1950",
-        "15 March, 1950",
-        "16 March, 1951",
-        "20 March, 1950"
-      ],
-      "hi": [
-        "10 मार्च, 1950",
-        "15 मार्च, 1950",
-        "16 मार्च, 1951",
-        "20 मार्च, 1950"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Planning Commission:</b> India's former central apex body tasked with assessing the nation's material, capital, and human resources and formulating <b>Five-Year Plans</b> for balanced economic and social development.<br>• <b>Establishment Date & Mode:</b> It was set up on <b>15 March, 1950</b>—just weeks after the Constitution came into force on 26 January 1950—through a simple <b>Union Cabinet Resolution</b> (an executive order), following the 1946 recommendation of the <b>Advisory Planning Board</b> chaired by <b>K.C. Neogy</b>. Prime Minister <b>Jawaharlal Nehru</b> was its first Chairperson and <b>Gulzarilal Nanda</b> its first Deputy Chairperson.<br>• <b>Current Institutional Status (NITI Aayog):</b> The Planning Commission no longer exists; it was dissolved and replaced by <b>NITI Aayog</b> (National Institution for Transforming India) on <b>1 January 2015</b> via a Cabinet resolution (announced on 15 August 2014). The final Five-Year Plan drafted before dissolution was the <b>12th Five-Year Plan (2012–2017)</b>.",
-      "hi": "• <b>योजना आयोग (Planning Commission):</b> भारत का पूर्व केंद्रीय शीर्ष निकाय था, जिसका मुख्य कार्य देश के भौतिक, पूँजीगत और मानवीय संसाधनों का आकलन कर संतुलित आर्थिक-सामाजिक विकास हेतु <b>पंचवर्षीय योजनाएँ</b> तैयार करना था।<br>• <b>स्थापना तिथि व माध्यम:</b> संविधान लागू होने (26 जनवरी 1950) के कुछ ही सप्ताह बाद, <b>K.C. नियोगी</b> की अध्यक्षता वाले <b>सलाहकार योजना बोर्ड (1946)</b> की सिफ़ारिश पर, <b>15 मार्च, 1950</b> को एक साधारण <b>केंद्रीय मंत्रिमंडल प्रस्ताव (कार्यकारी आदेश)</b> द्वारा इसकी स्थापना की गई। इसके प्रथम अध्यक्ष प्रधानमंत्री <b>जवाहरलाल नेहरू</b> और प्रथम उपाध्यक्ष <b>गुलज़ारीलाल नंदा</b> थे।<br>• <b>वर्तमान स्थिति (नीति आयोग):</b> योजना आयोग अब अस्तित्व में नहीं है; 15 अगस्त 2014 की घोषणा के बाद <b>1 जनवरी 2015</b> को इसे भंग कर मंत्रिमंडल प्रस्ताव द्वारा <b>नीति आयोग</b> (राष्ट्रीय भारत परिवर्तन संस्थान) की स्थापना की गई। अंतिम पंचवर्षीय योजना <b>12वीं योजना (2012–2017)</b> थी।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (10 March, 1950):</b> Incorrect date; no major planning body was formed on 10 March 1950 (it misses the official Cabinet resolution date by five days).<br>• <b>Option C (16 March, 1951):</b> Incorrect year and date; by 1951 the Commission was already functional, and India's <b>First Five-Year Plan (1951–56)</b> formally launched on <b>1 April 1951</b>.<br>• <b>Option D (20 March, 1950):</b> Incorrect date; five days after the actual resolution passed on 15 March 1950.",
-      "hi": "• <b>विकल्प A (10 मार्च, 1950):</b> गलत तिथि है; इस दिन किसी प्रमुख योजना संस्था की स्थापना नहीं हुई (आधिकारिक प्रस्ताव इससे पाँच दिन बाद आया था)।<br>• <b>विकल्प C (16 मार्च, 1951):</b> गलत वर्ष और तिथि है; 1951 तक आयोग सक्रिय था और भारत की <b>प्रथम पंचवर्षीय योजना (1951–56)</b> की शुरुआत <b>1 अप्रैल 1951</b> को हुई थी।<br>• <b>विकल्प D (20 मार्च, 1950):</b> गलत तिथि है; वास्तविक मंत्रिमंडल प्रस्ताव इससे पाँच दिन पहले 15 मार्च 1950 को पारित हो चुका था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Core Planning Chronology (High-Yield PYQs):</b> <b>15 March 1950</b> — Planning Commission created | <b>1 April 1951</b> — First Five-Year Plan launched (Harrod–Domar model, agriculture priority) | <b>6 August 1952</b> — National Development Council (NDC) formed to give final approval to Plans | <b>1 January 2015</b> — NITI Aayog replaced Planning Commission.<br>• <b>Leadership Fact:</b> The Prime Minister always served as the <i>ex-officio</i> Chairperson of the Planning Commission (and holds the same role in NITI Aayog). <b>Montek Singh Ahluwalia</b> was the last Deputy Chairperson of the Planning Commission.<br>• <b>Cabinet Resolution Basis:</b> Because it was created by an executive resolution rather than the Constitution or an Act of Parliament, it required no constitutional amendment to abolish and replace with NITI Aayog in 2015.<br><b>Confusion Killer:</b><br>• <b>Planning Commission (15 March 1950)</b> — formulated Five-Year Plans vs <b>First Five-Year Plan (1 April 1951)</b> — launched over a year later (1951–56) vs <b>National Development Council / NDC (6 August 1952)</b> — gave final national approval to Plans vs <b>NITI Aayog (1 January 2015)</b> — replaced the Planning Commission.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Establishment Dates of Planning Commission (1950) and NDC (1952)</b> [BPSC / UPPSC / SSC]<br><b>Myth:</b> Aspirants frequently mix up 15 March 1950, 1 April 1951, and 6 August 1952—or pick 'August 1952' when asked for the Planning Commission.<br><b>Reality:</b> Chronologically remember <b>P–F–N</b>: <b>P</b>lanning Commission (March <b>1950</b>) → <b>F</b>irst Plan (April <b>1951</b>) → <b>N</b>DC (August <b>1952</b>).<br><b>Trap 2: Mistaking the First Chairman of Planning Commission for K.C. Neogy</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Seeing K.C. Neogy linked to the origin of planning, students mark him as the first Chairman of the Planning Commission.<br><b>Reality:</b> <b>K.C. Neogy</b> chaired the <b>1946 Advisory Planning Board</b> that recommended creating the Commission (and later chaired the 1st Finance Commission). The first Chairperson of the Planning Commission was <b>PM Jawaharlal Nehru</b>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>योजना से जुड़ी प्रमुख तिथियाँ (PYQ अनुक्रम):</b> <b>15 मार्च 1950</b> — योजना आयोग की स्थापना | <b>1 अप्रैल 1951</b> — प्रथम पंचवर्षीय योजना की शुरुआत (हैरोड–डोमर मॉडल, कृषि प्राथमिकता) | <b>6 अगस्त 1952</b> — राष्ट्रीय विकास परिषद (NDC) का गठन (योजनाओं की अंतिम स्वीकृति) | <b>1 जनवरी 2015</b> — नीति आयोग द्वारा प्रतिस्थापन।<br>• <b>नेतृत्व तथ्य:</b> प्रधानमंत्री हमेशा योजना आयोग के <i>पदेन (ex-officio)</i> अध्यक्ष रहे (यही व्यवस्था नीति आयोग में भी है)। योजना आयोग के अंतिम उपाध्यक्ष <b>मोंटेक सिंह अहलूवालिया</b> थे।<br>• <b>सरल प्रतिस्थापन कारण:</b> चूँकि इसकी स्थापना संविधान या संसदीय अधिनियम के बिना केवल मंत्रिमंडल प्रस्ताव से हुई थी, इसलिए 2015 में इसे भंग कर नीति आयोग बनाने हेतु किसी संविधान संशोधन की आवश्यकता नहीं पड़ी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>योजना आयोग (15 मार्च 1950)</b> — योजनाएँ तैयार करने वाला निकाय बनाम <b>प्रथम पंचवर्षीय योजना (1 अप्रैल 1951)</b> — लगभग एक साल बाद शुरू (1951–56) बनाम <b>राष्ट्रीय विकास परिषद / NDC (6 अगस्त 1952)</b> — योजनाओं को अंतिम स्वीकृति देने वाला निकाय बनाम <b>नीति आयोग (1 जनवरी 2015)</b> — नया उत्तराधिकारी थिंक टैंक।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: योजना आयोग (1950) और NDC (1952) की तिथियों में उलझन</b> [BPSC / UPPSC / SSC]<br><b>भ्रम:</b> छात्र 15 मार्च 1950, 1 अप्रैल 1951 और 6 अगस्त 1952 को आपस में बदल देते हैं और योजना आयोग के लिए 'अगस्त 1952' चुन लेते हैं।<br><b>सत्य:</b> सही कालक्रम याद रखें — <b>योजना आयोग</b> (मार्च <b>1950</b>) → <b>प्रथम पंचवर्षीय योजना</b> (अप्रैल <b>1951</b>) → <b>NDC</b> (अगस्त <b>1952</b>)।<br><b>ट्रैप 2: K.C. नियोगी को योजना आयोग का प्रथम अध्यक्ष समझ लेना</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> आयोग के गठन से नाम जुड़ा देखकर कई छात्र K.C. नियोगी को ही इसका प्रथम अध्यक्ष मान लेते हैं।<br><b>सत्य:</b> <b>K.C. नियोगी</b> उस <b>सलाहकार योजना बोर्ड (1946)</b> के अध्यक्ष थे जिसने आयोग बनाने की सिफ़ारिश की थी (और वे प्रथम वित्त आयोग के भी अध्यक्ष रहे)। योजना आयोग के प्रथम अध्यक्ष <b>प्रधानमंत्री जवाहरलाल नेहरू</b> थे।"
-    },
-    "didYouKnow": {
-      "en": "Soon after the Planning Commission was created in March 1950, India's then Finance Minister <b>John Mathai</b> resigned in May 1950 in protest—arguing that a powerful extra-constitutional commission chaired by the Prime Minister would function like a <b>'Super Cabinet'</b> and undermine the Finance Ministry's authority and Cabinet responsibility. India's Five-Year Plan model itself drew early inspiration from the Soviet Union's centralised planning system (started in 1928).",
-      "hi": "मार्च 1950 में योजना आयोग की स्थापना के तुरंत बाद, मई 1950 में तत्कालीन वित्त मंत्री <b>जॉन मथाई</b> ने विरोधस्वरूप इस्तीफ़ा दे दिया था—उनका तर्क था कि प्रधानमंत्री की अध्यक्षता वाला यह गैर-संवैधानिक आयोग एक <b>'सुपर कैबिनेट'</b> की तरह काम करेगा और वित्त मंत्रालय व कैबिनेट की सामूहिक ज़िम्मेदारी को कमज़ोर करेगा। भारत की पंचवर्षीय योजनाओं की अवधारणा सोवियत संघ की केंद्रीकृत नियोजन प्रणाली (1928 में शुरू) से प्रेरित थी।"
-    }
-  },
-  {
-    "id": "gc_polity_p42_4_6",
-    "subject": "Economy",
-    "topic": "NITI Aayog & Economic Planning",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1999",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1999",
-    "shift": "",
-    "q": {
-      "en": "The Planning Commission is a-",
-      "hi": "योजना आयोग है, एक-"
-    },
-    "options": {
-      "en": [
-        "Constitutional body",
-        "Ad-hoc body",
-        "Non-constitutional body",
-        "None of the above"
-      ],
-      "hi": [
-        "संवैधानिक निकाय",
-        "तदर्थ निकाय",
-        "गैर-संवैधानिक निकाय",
-        "इनमें से कोई नहीं"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Non-Constitutional Body:</b> An organisation that is <b>not mentioned</b> in any Article or Schedule of the Constitution of India and derives neither its existence nor its powers from the Constitution (also called an <b>extra-constitutional body</b>).<br>• <b>Why Planning Commission Fits:</b> Established on <b>15 March 1950</b> by a simple Union Cabinet Resolution—without any Constitutional Article or Act of Parliament—the Planning Commission was <b>both non-constitutional and non-statutory</b> (an executive body).<br>• <b>Current Successor Status:</b> On <b>1 January 2015</b>, it was replaced by <b>NITI Aayog</b>, which shares the exact same legal classification: a <b>non-constitutional, non-statutory executive body</b> (government policy think tank).",
-      "hi": "• <b>गैर-संवैधानिक निकाय (Non-Constitutional Body):</b> ऐसी संस्था जिसका उल्लेख भारत के संविधान के किसी भी अनुच्छेद या अनुसूची में <b>नहीं</b> है और जिसे अपना अस्तित्व या शक्तियाँ संविधान से प्राप्त नहीं होतीं (इसे <b>संविधानेतर / Extra-constitutional निकाय</b> भी कहते हैं)।<br>• <b>योजना आयोग इस श्रेणी में क्यों है:</b> इसकी स्थापना <b>15 मार्च 1950</b> को बिना किसी संवैधानिक अनुच्छेद या संसदीय अधिनियम के, केवल केंद्रीय मंत्रिमंडल के एक साधारण प्रस्ताव से हुई थी। इसलिए यह <b>गैर-संवैधानिक और गैर-वैधानिक</b> दोनों तरह का (कार्यकारी) निकाय था।<br>• <b>वर्तमान उत्तराधिकारी की स्थिति:</b> <b>1 जनवरी 2015</b> को इसका स्थान लेने वाला <b>नीति आयोग</b> भी ठीक इसी श्रेणी में आता है—वह भी एक <b>गैर-संवैधानिक, गैर-वैधानिक कार्यकारी निकाय</b> (नीतिगत थिंक टैंक) है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Constitutional body):</b> Incorrect; constitutional bodies are explicitly created by Articles of the Constitution. <b>PYQ Examples:</b> Election Commission (Art. 324), Finance Commission (Art. 280), UPSC (Art. 315), CAG (Art. 148).<br>• <b>Option B (Ad-hoc body):</b> Incorrect; an ad-hoc body is set up temporarily for one specific task and dissolved once it submits its report (e.g., Sarkaria Commission, 1983, or a Joint Parliamentary Committee). The Planning Commission was a <b>permanent</b> standing body for over six decades (1950–2014).<br>• <b>Option D (None of the above):</b> Incorrect because Option C accurately defines the Commission's extra-constitutional status.",
-      "hi": "• <b>विकल्प A (संवैधानिक निकाय):</b> गलत है; संवैधानिक निकायों का निर्माण सीधे संविधान के अनुच्छेदों द्वारा होता है। <b>PYQ उदाहरण:</b> निर्वाचन आयोग (अनुच्छेद 324), वित्त आयोग (अनुच्छेद 280), UPSC (अनुच्छेद 315), CAG (अनुच्छेद 148)।<br>• <b>विकल्प B (तदर्थ / Ad-hoc निकाय):</b> गलत है; तदर्थ निकाय किसी एक विशेष कार्य या जाँच के लिए अस्थायी रूप से बनाया जाता है और रिपोर्ट सौंपने के बाद भंग हो जाता है (जैसे सरकारिया आयोग, 1983 या संयुक्त संसदीय समिति)। योजना आयोग छह दशकों (1950–2014) तक एक <b>स्थायी</b> निकाय था।<br>• <b>विकल्प D (इनमें से कोई नहीं):</b> गलत है, क्योंकि विकल्प C आयोग की संविधानेतर स्थिति को बिल्कुल सही दर्शाता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Fold Classification of Indian Bodies:</b><br>1) <b>Constitutional</b> (backed by the Constitution) — e.g., Finance Commission (Art. 280), UPSC (Art. 315), NCSC/NCST/NCBC (Arts. 338, 338A, 338B), GST Council (Art. 279A).<br>2) <b>Statutory</b> (backed by an Act of Parliament/State Legislature) — e.g., <b>RBI</b> (1934 Act), <b>SEBI</b> (1992 Act), <b>NHRC</b> (1993 Act), <b>CVC</b> (2003 Act), <b>Lokpal</b> (2013 Act).<br>3) <b>Executive / Non-Statutory</b> (created by Cabinet resolution only) — e.g., Planning Commission (dissolved), <b>NITI Aayog</b>, <b>National Development Council (NDC)</b>.<br>• <b>Key Amendment Power:</b> Changing a constitutional body requires a <b>Constitutional Amendment (Art. 368)</b>; changing a statutory body needs an <b>Act of Parliament</b>; changing an executive body needs only a <b>Cabinet resolution</b>.<br><b>Confusion Killer:</b><br>• <b>Non-Constitutional</b> (broad umbrella = anything NOT in the Constitution, so it covers <i>both</i> Statutory and Executive bodies) vs <b>Non-Statutory</b> (narrower = NOT created by an Act of Parliament). Hence, NHRC & SEBI are <i>non-constitutional</i> yet <b>statutory</b>; whereas Planning Commission & NITI Aayog are <b>both</b> <i>non-constitutional AND non-statutory</i>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Clubbing Finance Commission with Planning Commission / NITI Aayog</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Because both bodies deal with public finances and allocations to States, students wrongly classify the Planning Commission/NITI Aayog as constitutional—or think the Finance Commission is statutory.<br><b>Reality:</b> The <b>Finance Commission (Article 280)</b> is a <b>constitutional, quasi-judicial body</b> reconstituted every five years (16th FC chaired by Dr. Arvind Panagariya for 2026–31), whereas Planning Commission/NITI Aayog is an <b>executive, non-constitutional body</b>.<br><b>Trap 2: Assuming 'Non-Constitutional' Means 'Unconstitutional'</b> [SSC / State PCS]<br><b>Myth:</b> Some beginners confuse the word <i>non-constitutional / extra-constitutional</i> with <i>illegal or unconstitutional</i>.<br><b>Reality:</b> 'Non-constitutional' simply means <b>not written in the Constitution</b>; executive bodies like NITI Aayog are perfectly legal and operate under the Government's executive power (<b>Article 73</b>).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारतीय निकायों का त्रि-स्तरीय वर्गीकरण:</b><br>1) <b>संवैधानिक (Constitutional):</b> संविधान में उल्लेखित — जैसे वित्त आयोग (अनु. 280), UPSC (अनु. 315), NCSC/NCST/NCBC (अनु. 338, 338A, 338B), GST परिषद (अनु. 279A)।<br>2) <b>वैधानिक / सांविधिक (Statutory):</b> संसद/विधानमंडल के कानून से निर्मित — जैसे <b>RBI</b> (1934 अधिनियम), <b>SEBI</b> (1992), <b>NHRC</b> (1993), <b>CVC</b> (2003), <b>लोकपाल</b> (2013)।<br>3) <b>कार्यकारी / गैर-वैधानिक (Executive / Non-Statutory):</b> केवल मंत्रिमंडल प्रस्ताव से निर्मित — जैसे योजना आयोग (भंग), <b>नीति आयोग</b>, <b>राष्ट्रीय विकास परिषद (NDC)</b>।<br>• <b>बदलाव की प्रक्रिया:</b> संवैधानिक निकाय बदलने हेतु <b>संविधान संशोधन (अनु. 368)</b>, वैधानिक निकाय हेतु <b>संसदीय कानून</b>, जबकि कार्यकारी निकाय हेतु केवल <b>मंत्रिमंडल प्रस्ताव</b> पर्याप्त है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>गैर-संवैधानिक (Non-Constitutional)</b> एक व्यापक शब्द है जिसमें संविधान से बाहर के <i>सभी</i> निकाय (वैधानिक व कार्यकारी दोनों) आते हैं, जबकि <b>गैर-वैधानिक (Non-Statutory)</b> का अर्थ है जो संसद के कानून से न बना हो। इसलिए NHRC व SEBI <i>गैर-संवैधानिक</i> होकर भी <b>वैधानिक</b> हैं; जबकि योजना आयोग व नीति आयोग <b>गैर-संवैधानिक और गैर-वैधानिक दोनों</b> हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वित्त आयोग और योजना आयोग/नीति आयोग को एक श्रेणी में रखना</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> दोनों के वित्तीय कार्यों में समानता देखकर छात्र योजना आयोग/नीति आयोग को संवैधानिक या वित्त आयोग को वैधानिक मान बैठते हैं।<br><b>सत्य:</b> <b>वित्त आयोग (अनुच्छेद 280)</b> हर पाँच वर्ष पर गठित होने वाला एक <b>संवैधानिक व अर्ध-न्यायिक निकाय</b> है (16वाँ वित्त आयोग: डॉ. अरविंद पनगड़िया, अवधि 2026–31), जबकि योजना आयोग/नीति आयोग <b>गैर-संवैधानिक कार्यकारी निकाय</b> है।<br><b>ट्रैप 2: 'गैर-संवैधानिक' को 'असंवैधानिक' समझ लेना</b> [SSC / राज्य PCS]<br><b>भ्रम:</b> कई नए छात्र <i>गैर-संवैधानिक / संविधानेतर</i> शब्द का अर्थ <i>गैर-कानूनी या असंवैधानिक</i> लगा लेते हैं।<br><b>सत्य:</b> 'गैर-संवैधानिक' का सीधा अर्थ केवल <b>संविधान में लिखित न होना</b> है। नीति आयोग जैसे निकाय पूरी तरह वैध हैं और कार्यपालिका की शक्ति (<b>अनुच्छेद 73</b>) के अधीन कार्य करते हैं।"
-    },
-    "didYouKnow": {
-      "en": "Planned economic thinking in India started well before independence. In <b>1934</b>, engineer-statesman <b>M. Visvesvaraya</b> published <i>Planned Economy for India</i>; in <b>1938</b>, Congress President <b>Subhas Chandra Bose</b> set up the <b>National Planning Committee</b> (chaired by Jawaharlal Nehru) at the Haripura session; and in <b>1944</b>, eight leading industrialists including J.R.D. Tata and G.D. Birla presented the famous <b>Bombay Plan</b>—followed by M.N. Roy's People's Plan (1945) and Jayaprakash Narayan's Sarvodaya Plan (January 1950).",
-      "hi": "भारत में आर्थिक नियोजन की नींव आज़ादी से बहुत पहले पड़ चुकी थी। <b>1934</b> में अभियंता-राजनेता <b>एम. विश्वेश्वरैया</b> ने <i>'प्लान्ड इकोनॉमी फ़ॉर इंडिया'</i> पुस्तक लिखी; <b>1938</b> में हरिपुरा कांग्रेस अधिवेशन में अध्यक्ष <b>सुभाषचंद्र बोस</b> ने जवाहरलाल नेहरू की अध्यक्षता में <b>राष्ट्रीय योजना समिति</b> बनाई; और <b>1944</b> में जे.आर.डी. टाटा व जी.डी. बिड़ला सहित आठ उद्योगपतियों ने प्रसिद्ध <b>बॉम्बे प्लान</b> प्रस्तुत किया—जिसके बाद एम.एन. रॉय का जन-योजना (1945) और जयप्रकाश नारायण का सर्वोदय प्लान (जनवरी 1950) आया।"
-    }
-  },
-  {
-    "id": "gc_polity_p42_1_3",
-    "subject": "Economy",
-    "topic": "NITI Aayog & Economic Planning",
-    "source": {
-      "exam": "BPSC CDPO",
-      "stage": "Pre",
-      "date": "2005",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC CDPO"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2005",
-    "shift": "",
-    "q": {
-      "en": "India's Planning Commission is-",
-      "hi": "भारत का योजना आयोग है-"
-    },
-    "options": {
-      "en": [
-        "A statutory body",
-        "An advisory board",
-        "A constitutional body",
-        "An independent and autonomous body"
-      ],
-      "hi": [
-        "एक वैधानिक संस्था",
-        "एक सलाहकार बोर्ड",
-        "एक संवैधानिक संस्था",
-        "एक स्वतंत्र एवं स्वचालित संस्था"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Advisory Board / Body:</b> An institution that conducts research, assesses resources, and offers <b>non-binding policy recommendations</b> to the government, without possessing constitutional or statutory power to force Parliament or States to obey its directives.<br>• <b>Why Planning Commission Was Advisory:</b> Set up by a Cabinet resolution in March 1950 (not an Act or Constitutional Article), it functioned as a <b>staff/advisory agency</b> to prepare Five-Year Plans, review progress, and suggest policy priorities. Final formal approval of the Plans rested with the <b>Union Cabinet</b> and the <b>National Development Council (NDC)</b>.<br>• <b>Shift to NITI Aayog (Current Status):</b> Replaced on <b>1 January 2015</b> by <b>NITI Aayog</b>, which explicitly strengthened this pure advisory role as India's premier <b>public policy think tank</b>—while stripping away the discretionary fund-allocation powers that had made the old Planning Commission overly centralised.",
-      "hi": "• <b>सलाहकार बोर्ड / निकाय (Advisory Body):</b> ऐसी संस्था जो शोध, संसाधन-आकलन और विश्लेषण के आधार पर सरकार को <b>गैर-बाध्यकारी नीतिगत सिफ़ारिशें</b> देती है, परंतु जिसके पास संसद या राज्यों को अपने निर्देश मानने के लिए बाध्य करने की कोई संवैधानिक या वैधानिक शक्ति नहीं होती।<br>• <b>योजना आयोग सलाहकार क्यों था:</b> मार्च 1950 के मंत्रिमंडल प्रस्ताव से गठित होने के कारण यह एक <b>परामर्शदात्री (Staff/Advisory) संस्था</b> के रूप में पंचवर्षीय योजनाएँ तैयार करता, समीक्षा करता और प्राथमिकताएँ सुझाता था। योजनाओं की अंतिम औपचारिक स्वीकृति <b>केंद्रीय मंत्रिमंडल</b> और <b>राष्ट्रीय विकास परिषद (NDC)</b> के पास होती थी।<br>• <b>नीति आयोग में परिवर्तन (वर्तमान स्थिति):</b> <b>1 जनवरी 2015</b> को इसका स्थान लेने वाला <b>नीति आयोग</b> इसी विशुद्ध सलाहकार भूमिका को भारत के शीर्ष <b>थिंक टैंक</b> के रूप में निभाता है—और इसने राज्यों को विवेकाधीन अनुदान बाँटने की वह शक्ति समाप्त कर दी जिसने पुराने योजना आयोग को अत्यधिक केंद्रीकृत बना दिया था।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (A statutory body):</b> Incorrect; statutory bodies are created by an Act of Parliament (e.g., <b>RBI</b>, <b>SEBI</b>, <b>NHRC</b>, <b>CVC</b>). No parliamentary law ever established the Planning Commission.<br>• <b>Option C (A constitutional body):</b> Incorrect; constitutional bodies derive authority straight from Constitutional Articles (e.g., <b>Finance Commission — Art. 280</b>, <b>ECI — Art. 324</b>, <b>UPSC — Art. 315</b>). The Planning Commission had zero mention in the Constitution.<br>• <b>Option D (An independent and autonomous body):</b> Incorrect; an autonomous/independent body (like the ECI, CAG, or Supreme Court) enjoys security of tenure and insulation from political control. The Planning Commission was chaired by the <b>serving Prime Minister</b>, included Cabinet Ministers, and worked directly under the Union executive.",
-      "hi": "• <b>विकल्प A (एक वैधानिक संस्था):</b> गलत है; वैधानिक संस्थाएँ संसद द्वारा पारित कानून से बनती हैं (जैसे <b>RBI</b>, <b>SEBI</b>, <b>NHRC</b>, <b>CVC</b>)। योजना आयोग के लिए संसद ने कभी कोई अधिनियम पारित नहीं किया।<br>• <b>विकल्प C (एक संवैधानिक संस्था):</b> गलत है; संवैधानिक संस्थाओं को शक्ति सीधे संविधान के अनुच्छेदों से मिलती है (जैसे <b>वित्त आयोग — अनु. 280</b>, <b>निर्वाचन आयोग — अनु. 324</b>, <b>UPSC — अनु. 315</b>)। संविधान में योजना आयोग का कहीं उल्लेख नहीं था।<br>• <b>विकल्प D (एक स्वतंत्र एवं स्वचालित संस्था):</b> गलत है; स्वतंत्र/स्वायत्त संस्था (जैसे निर्वाचन आयोग, CAG या सर्वोच्च न्यायालय) कार्यपालिका के नियंत्रण से मुक्त होती है और उसके पदाधिकारियों को कार्यकाल की सुरक्षा मिलती है। योजना आयोग के अध्यक्ष स्वयं <b>प्रधानमंत्री</b> होते थे और इसमें केंद्रीय मंत्री शामिल होते थे, अतः यह कार्यपालिका के अधीन था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Core Functions of the Old Planning Commission:</b> Assessing India's resource base, drafting Five-Year Plans, fixing plan priorities, recommending execution machinery, and monitoring progress across sectors.<br>• <b>Top-Down vs Bottom-Up Approach:</b> Planning Commission followed a centralised <b>'top-down' (one-size-fits-all)</b> model and allocated discretionary Plan funds to States (via the <b>Gadgil Formula</b>). By contrast, <b>NITI Aayog</b> follows a <b>'bottom-up'</b> model built on <b>Cooperative Federalism</b> with <b>zero fund-allocation power</b> (grants now handled by the Finance Ministry and Finance Commission).<br>• <b>NITI Aayog's Two Hubs & Planning Horizon:</b> Operates via the <b>Team India Hub</b> (Centre–State engagement) and <b>Knowledge & Innovation Hub</b>, replacing 5-year plans with a <b>15-year Vision, 7-year Strategy, and 3-year Action Agenda</b>.<br><b>Confusion Killer:</b><br>• <b>Planning Commission</b> (advisory on paper, <i>but</i> controlled discretionary Plan grants; top-down; PM + nominated experts; NDC approved plans) vs <b>NITI Aayog</b> (pure advisory think tank; <i>no</i> fund-allocation power; bottom-up; Governing Council includes <b>all State CMs + UT LGs</b> directly inside the body).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Thinking Only Planning Commission Gave 'Recommendatory' Advice</b> [BPSC / CDS / UPSC]<br><b>Myth:</b> Students assume that because the Finance Commission (Art. 280) is constitutional, its recommendations are legally binding on Parliament—unlike the advisory Planning Commission.<br><b>Reality:</b> Even the <b>Finance Commission's recommendations are advisory / non-binding in strict legal terms</b> (the President merely lays them before Parliament with an explanatory action-taken note), though governments normally accept them by strong constitutional convention.<br><b>Trap 2: Confusing Composition of NITI Aayog with Planning Commission</b> [BPSC / UPPSC]<br><b>Myth:</b> Aspirants assume State Chief Ministers were members of the Planning Commission itself.<br><b>Reality:</b> Chief Ministers were <b>not</b> members of the Planning Commission—they sat in a separate body, the <b>National Development Council (NDC)</b>. In <b>NITI Aayog</b>, State CMs and UT LGs sit directly on its <b>Governing Council</b>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पुराने योजना आयोग के मुख्य कार्य:</b> राष्ट्रीय संसाधनों का आकलन, पंचवर्षीय योजनाएँ बनाना, प्राथमिकताओं का निर्धारण, क्रियान्वयन तंत्र सुझाना और प्रगति की समीक्षा करना।<br>• <b>टॉप-डाउन बनाम बॉटम-अप मॉडल:</b> योजना आयोग <b>'टॉप-डाउन' (एक जैसा मॉडल सब राज्यों पर)</b> दृष्टिकोण अपनाता था और राज्यों को <b>गाडगिल फ़ॉर्मूले</b> के तहत विवेकाधीन योजना अनुदान देता था। इसके विपरीत, <b>नीति आयोग</b> <b>सहकारी संघवाद</b> पर आधारित <b>'बॉटम-अप'</b> मॉडल अपनाता है और इसके पास <b>धन आवंटन की शक्ति नहीं है</b> (अनुदान अब वित्त मंत्रालय व वित्त आयोग तय करते हैं)।<br>• <b>नीति आयोग के दो मुख्य स्तंभ व समय-रेखा:</b> <b>टीम इंडिया हब</b> (केंद्र-राज्य समन्वय) और <b>ज्ञान एवं नवाचार हब</b>। इसने पंचवर्षीय योजनाओं की जगह <b>15-वर्षीय विज़न, 7-वर्षीय रणनीति और 3-वर्षीय एक्शन एजेंडा</b> अपनाया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>योजना आयोग</b> (कागज़ पर सलाहकार <i>परंतु</i> अनुदान आवंटन की शक्ति थी; टॉप-डाउन; योजना स्वीकृति अलग निकाय NDC करती थी) बनाम <b>नीति आयोग</b> (विशुद्ध सलाहकार थिंक टैंक; धन आवंटन शक्ति <i>नहीं</i>; बॉटम-अप; इसकी <b>शासी परिषद / Governing Council</b> में <b>सभी राज्यों के मुख्यमंत्री व UT के उपराज्यपाल</b> सीधे शामिल हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वित्त आयोग की सिफ़ारिशों को कानूनी रूप से बाध्यकारी मान लेना</b> [BPSC / CDS / UPSC]<br><b>भ्रम:</b> संवैधानिक होने के कारण छात्र मान लेते हैं कि वित्त आयोग (अनु. 280) की सिफ़ारिशें सरकार पर कानूनी रूप से बाध्यकारी हैं और केवल योजना आयोग ही सलाहकार था।<br><b>सत्य:</b> सख्त कानूनी अर्थ में <b>वित्त आयोग की सिफ़ारिशें भी सलाहकारी (गैर-बाध्यकारी)</b> होती हैं—राष्ट्रपति उन्हें कार्यवाही टिप्पणी सहित संसद में रखते हैं; हालाँकि संवैधानिक परंपरा से सरकार उन्हें सामान्यतः स्वीकार कर लेती है।<br><b>ट्रैप 2: मुख्यमंत्रियों को योजना आयोग का सदस्य समझ लेना</b> [BPSC / UPPSC]<br><b>भ्रम:</b> नीति आयोग के पैटर्न को देखकर छात्र सोचते हैं कि राज्य मुख्यमंत्री योजना आयोग के भी सदस्य होते थे।<br><b>सत्य:</b> मुख्यमंत्री योजना आयोग के सदस्य <b>नहीं</b> थे; वे अलग निकाय <b>राष्ट्रीय विकास परिषद (NDC)</b> में बैठते थे। <b>नीति आयोग</b> में सभी मुख्यमंत्री सीधे इसकी <b>शासी परिषद (Governing Council)</b> के सदस्य होते हैं।"
-    },
-    "didYouKnow": {
-      "en": "Although created merely as an advisory board, the Planning Commission grew so dominant over state budgets that <b>K. Santhanam</b> (Chairman of the 2nd Finance Commission) famously remarked it had eclipsed the constitutional Finance Commission and acted as a <b>'Super Cabinet'</b>—often cited in BPSC Mains and UPSC Polity answers. To end this friction, when NITI Aayog replaced it in 2015, the acronym <b>NITI</b> was carefully chosen (National Institution for Transforming India), literally meaning <i>'policy'</i> in Hindi.",
-      "hi": "भले ही योजना आयोग का गठन एक सलाहकार बोर्ड के रूप में हुआ था, किंतु राज्यों के बजट पर इसका प्रभाव इतना बढ़ गया कि <b>द्वितीय वित्त आयोग के अध्यक्ष K. संथानम</b> ने प्रसिद्ध टिप्पणी की थी कि इसने संवैधानिक वित्त आयोग की भूमिका को भी सीमित कर दिया है और यह एक <b>'सुपर कैबिनेट'</b> बन गया है—यह कथन BPSC मुख्य परीक्षा व UPSC में अक्सर उद्धृत किया जाता है। इसी टकराव को समाप्त करने के लिए 2015 में जब इसे बदला गया, तो नए निकाय का संक्षिप्त नाम <b>NITI</b> (National Institution for Transforming India) रखा गया, जिसका अर्थ ही हिंदी में <i>'नीति'</i> होता है।"
-    }
-  },
-  {
-    "id": "gc_polity_p42_2_4",
-    "subject": "Economy",
-    "topic": "NITI Aayog & Economic Planning",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1996",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1996",
-    "shift": "",
-    "q": {
-      "en": "What is the nature of the Planning Commission?",
-      "hi": "योजना आयोग का स्वरूप क्या है?"
-    },
-    "options": {
-      "en": [
-        "Government department",
-        "Advisory body",
-        "Autonomous corporation",
-        "A ministry"
-      ],
-      "hi": [
-        "सरकारी विभाग",
-        "परामर्शदात्री संस्था",
-        "स्वायत्त निगम",
-        "एक मंत्रालय"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Advisory Body:</b> An institution that analyses national resources, advises the government on policy, and recommends priorities without exercising binding legislative, judicial, or constitutional powers.<br>• <b>Extra-Constitutional Nature of the Planning Commission:</b> Established on <b>15 March 1950</b> by a <b>Union Cabinet Resolution</b> (an executive order), the Planning Commission was neither a constitutional body (like the Finance Commission under Article 280) nor a statutory body (created by an Act of Parliament). It acted as a staff agency advising the Union Cabinet on Five-Year Plans.<br>• <b>Current Institutional Status (NITI Aayog):</b> On <b>1 January 2015</b>, the Government of India replaced the Planning Commission with <b>NITI Aayog</b> (National Institution for Transforming India) via a Cabinet Resolution. NITI Aayog also functions as a non-constitutional, non-statutory advisory think tank without powers to allocate funds to states.",
-      "hi": "• <b>परामर्शदात्री संस्था (Advisory Body):</b> ऐसी संस्था जो राष्ट्रीय संसाधनों का आकलन कर सरकार को नीतियों व प्राथमिकताओं पर सलाह देती है, पर जिसके पास बाध्यकारी विधायी, न्यायिक या संवैधानिक शक्तियाँ नहीं होतीं।<br>• <b>योजना आयोग की संवैधानिक स्थिति:</b> इसकी स्थापना <b>15 मार्च 1950</b> को <b>केंद्रीय मंत्रिमंडल के प्रस्ताव</b> (कार्यकारी आदेश) द्वारा की गई थी। यह न तो संवैधानिक निकाय था (जैसे अनुच्छेद 280 के तहत वित्त आयोग) और न ही वैधानिक/सांविधिक निकाय (संसद के अधिनियम द्वारा निर्मित)। यह पंचवर्षीय योजनाओं के लिए सरकार को सलाह देने वाली संस्था थी।<br>• <b>वर्तमान स्थिति (नीति आयोग):</b> भारत सरकार ने <b>1 जनवरी 2015</b> को एक मंत्रिमंडलीय प्रस्ताव द्वारा योजना आयोग के स्थान पर <b>नीति आयोग</b> (National Institution for Transforming India) की स्थापना की। नीति आयोग भी एक गैर-संवैधानिक और गैर-सांविधिक परामर्शदात्री थिंक टैंक है, जिसे राज्यों को धन आवंटित करने का अधिकार नहीं है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Government department):</b> A permanent administrative branch working under a specific ministry to execute laws and deliver services (e.g., Department of Revenue under the Ministry of Finance). The Planning Commission had its own secretariat but functioned outside regular ministerial departments as an executive advisory body.<br>• <b>Option C (Autonomous corporation):</b> A legally independent entity created by a specific statute with its own corporate identity and commercial or operational autonomy (e.g., Life Insurance Corporation of India, ONGC, Food Corporation of India). The Planning Commission had no statutory corporate status.<br>• <b>Option D (A ministry):</b> A formal Union portfolio headed by a Cabinet Minister under the Government of India (Allocation of Business) Rules (e.g., Ministry of Finance, Ministry of Home Affairs). The Planning Commission was chaired by the Prime Minister and was not a regular ministry.",
-      "hi": "• <b>विकल्प A (सरकारी विभाग):</b> यह किसी मंत्रालय के अधीन कार्य करने वाली स्थायी प्रशासनिक इकाई होती है जो कानूनों और सेवाओं का क्रियान्वयन करती है (जैसे वित्त मंत्रालय के अधीन राजस्व विभाग)। योजना आयोग का स्वतंत्र सचिवालय था, पर यह सामान्य विभागीय व्यवस्था से बाहर एक परामर्शदात्री निकाय था।<br>• <b>विकल्प C (स्वायत्त निगम):</b> यह किसी विशेष कानून द्वारा गठित कानूनी रूप से स्वतंत्र इकाई होती है जिसे वाणिज्यिक या परिचालन स्वायत्तता प्राप्त होती है (जैसे LIC, ONGC, भारतीय खाद्य निगम)। योजना आयोग के पास ऐसी कोई वैधानिक निगम पहचान नहीं थी।<br>• <b>विकल्प D (एक मंत्रालय):</b> यह कार्य-आवंटन नियमों के तहत एक कैबिनेट मंत्री के नेतृत्व वाला औपचारिक केंद्रीय पोर्टफोलियो होता है (जैसे वित्त मंत्रालय, गृह मंत्रालय)। योजना आयोग के पदेन अध्यक्ष प्रधानमंत्री होते थे और यह कोई सामान्य मंत्रालय नहीं था।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Origin of Advisory Planning:</b> Set up following the recommendation of the <b>Advisory Planning Board (1946)</b> chaired by K.C. Neogy, the Planning Commission was tasked with formulating Five-Year Plans for balanced utilisation of material, capital, and human resources.<br>• <b>Shift to NITI Aayog (2015):</b> Replacing the centralised 'top-down' planning model of the Planning Commission, NITI Aayog promotes <b>Cooperative Federalism</b> ('bottom-up' approach) with State Chief Ministers in its Governing Council and focuses on strategic policy design rather than grant allocation.<br><b>Confusion Killer:</b><br>• <b>Constitutional Body</b> (explicitly mentioned in the Constitution; e.g., Finance Commission Art. 280, Election Commission Art. 324) vs <b>Statutory Body</b> (created by an Act of Parliament; e.g., RBI, SEBI, NHRC) vs <b>Executive / Advisory Body</b> (created by a Cabinet Resolution; e.g., erstwhile Planning Commission, NITI Aayog).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Constitutional vs Extra-Constitutional Status</b> [BPSC / SSC / CDS]<br><b>Myth:</b> Aspirants assume major national institutions like the Planning Commission or NITI Aayog derive their authority from a Constitutional Article or an Act of Parliament.<br><b>Reality:</b> Both the erstwhile Planning Commission and NITI Aayog are <b>non-constitutional (extra-constitutional) and non-statutory</b> bodies created solely through Union Cabinet Resolutions.<br><b>Trap 2: Financial Allocation Powers</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume NITI Aayog inherited the exact grant-distribution powers of the Planning Commission.<br><b>Reality:</b> The Planning Commission allocated Plan funds to ministries and states, whereas NITI Aayog has <b>no power to allocate funds</b>; financial devolution is handled by the Finance Ministry and the constitutional Finance Commission.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>परामर्शदात्री नियोजन की पृष्ठभूमि:</b> के.सी. नियोगी की अध्यक्षता वाले <b>सलाहकार योजना बोर्ड (1946)</b> की सिफ़ारिश पर गठित योजना आयोग का मुख्य कार्य देश के भौतिक, पूँजीगत और मानवीय संसाधनों के संतुलित उपयोग हेतु पंचवर्षीय योजनाएँ बनाना था।<br>• <b>नीति आयोग में परिवर्तन (2015):</b> योजना आयोग के केंद्रीकृत 'टॉप-डाउन' मॉडल के स्थान पर नीति आयोग <b>सहकारी संघवाद</b> ('बॉटम-अप' दृष्टिकोण) को बढ़ावा देता है। इसकी शासी परिषद में राज्यों के मुख्यमंत्री शामिल हैं और यह धन बाँटने के बजाय रणनीतिक नीति-निर्माण पर केंद्रित है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>संवैधानिक निकाय</b> (संविधान में स्पष्ट उल्लेख; जैसे वित्त आयोग अनुच्छेद 280, निर्वाचन आयोग अनुच्छेद 324) बनाम <b>वैधानिक/सांविधिक निकाय</b> (संसद के अधिनियम द्वारा निर्मित; जैसे RBI, SEBI, NHRC) बनाम <b>कार्यकारी/परामर्शदात्री निकाय</b> (मंत्रिमंडलीय प्रस्ताव द्वारा निर्मित; जैसे पूर्ववर्ती योजना आयोग, नीति आयोग)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: संवैधानिक बनाम गैर-संवैधानिक दर्जा</b> [BPSC / SSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी मान लेते हैं कि योजना आयोग या नीति आयोग जैसी प्रमुख राष्ट्रीय संस्थाओं का उल्लेख संविधान या किसी संसदीय अधिनियम में होगा।<br><b>सत्य:</b> पूर्ववर्ती योजना आयोग और नीति आयोग दोनों ही <b>गैर-संवैधानिक (संविधानेतर) और गैर-सांविधिक</b> निकाय हैं, जिन्हें केवल केंद्रीय मंत्रिमंडल के प्रस्ताव से बनाया गया।<br><b>ट्रैप 2: वित्तीय आवंटन की शक्ति</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र समझते हैं कि नीति आयोग को योजना आयोग जैसी ही अनुदान बाँटने की शक्ति प्राप्त है।<br><b>सत्य:</b> योजना आयोग मंत्रालयों व राज्यों को योजनागत धन आवंटित करता था, जबकि नीति आयोग के पास <b>धन आवंटित करने की कोई शक्ति नहीं</b> है; यह कार्य वित्त मंत्रालय और संवैधानिक वित्त आयोग करते हैं।"
-    },
-    "didYouKnow": {
-      "en": "Veteran politician and Chairman of the Second Finance Commission, K. Santhanam, famously described the Planning Commission as India's 'Super Cabinet' because its sweeping control over discretionary Plan grants to states often overshadowed the constitutional role of the Finance Commission itself.",
-      "hi": "वरिष्ठ नेता और दूसरे वित्त आयोग के अध्यक्ष के. संथानम ने योजना आयोग को भारत की 'सुपर कैबिनेट' कहा था, क्योंकि राज्यों को योजनागत अनुदान देने के व्यापक अधिकारों के कारण यह कई बार संवैधानिक वित्त आयोग की भूमिका से भी अधिक प्रभावशाली प्रतीत होता था।"
-    }
-  },
-  {
-    "id": "gc_polity_p42_3_5",
-    "subject": "Economy",
-    "topic": "NITI Aayog & Economic Planning",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1995",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1995",
-    "shift": "",
-    "q": {
-      "en": "When was the Planning Commission constituted?",
-      "hi": "योजना आयोग का गठन कब हुआ है?"
-    },
-    "options": {
-      "en": [
-        "In 1949",
-        "In 1950",
-        "In 1951",
-        "In 1952"
-      ],
-      "hi": [
-        "1949 में",
-        "1950 में",
-        "1951 में",
-        "1952 में"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Planning Commission:</b> An extra-constitutional (outside the Constitution) and non-statutory advisory body set up to assess India's resources and formulate national economic plans.<br>• <b>Date of Constitution:</b> It was formally constituted on <b>15 March 1950</b> by an executive resolution of the Union Cabinet under Prime Minister Jawaharlal Nehru, acting on the recommendation of the 1946 Advisory Planning Board (K.C. Neogy Committee).<br>• <b>Current Status After 2015:</b> While this 1995 PYQ asks about the founding year of the Planning Commission, India ended the Commission in 2014 and replaced it with <b>NITI Aayog</b> on <b>1 January 2015</b>. India's Five-Year Plan era concluded with the 12th Five-Year Plan (2012–2017).",
-      "hi": "• <b>योजना आयोग:</b> यह देश के संसाधनों का आकलन करने और राष्ट्रीय आर्थिक योजनाएँ तैयार करने के लिए बनाया गया एक संविधानेतर (गैर-संवैधानिक) तथा गैर-सांविधिक परामर्शदात्री निकाय था।<br>• <b>गठन की तिथि:</b> इसका औपचारिक गठन <b>15 मार्च 1950</b> को प्रधानमंत्री जवाहरलाल नेहरू की अध्यक्षता में केंद्रीय मंत्रिमंडल के एक कार्यकारी प्रस्ताव द्वारा किया गया था। यह 1946 के सलाहकार योजना बोर्ड (के.सी. नियोगी समिति) की सिफ़ारिश पर आधारित था।<br>• <b>2015 के बाद की वर्तमान स्थिति:</b> वर्ष 1995 का यह प्रश्न योजना आयोग की स्थापना से संबंधित है, परंतु अब इसके स्थान पर <b>1 जनवरी 2015</b> को <b>नीति आयोग</b> का गठन किया जा चुका है। 12वीं पंचवर्षीय योजना (2012–2017) के साथ भारत में पंचवर्षीय योजनाओं का दौर समाप्त हो गया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (In 1949):</b> Notable for the Reserve Bank of India's nationalisation (1 January 1949) and the Constituent Assembly's adoption of the Constitution (26 November 1949); the Planning Commission had not yet been established.<br>• <b>Option C (In 1951):</b> The year India's <b>First Five-Year Plan</b> was launched (1 April 1951–56, based on the Harrod–Domar model) and the First Constitutional Amendment Act was enacted—frequently confused with the Commission's setup year.<br>• <b>Option D (In 1952):</b> The year the <b>National Development Council (NDC)</b> was created (6 August 1952) as the apex body to approve Five-Year Plans, and the Community Development Programme was launched (2 October 1952).",
-      "hi": "• <b>विकल्प A (1949 में):</b> यह वर्ष भारतीय रिज़र्व बैंक के राष्ट्रीयकरण (1 जनवरी 1949) और संविधान सभा द्वारा संविधान को अंगीकृत किए जाने (26 नवंबर 1949) के लिए प्रसिद्ध है; इस वर्ष योजना आयोग नहीं बना था।<br>• <b>विकल्प C (1951 में):</b> इस वर्ष भारत की <b>प्रथम पंचवर्षीय योजना</b> लागू हुई थी (1 अप्रैल 1951 से 1956, हैरोड–डोमर मॉडल) और पहला संविधान संशोधन अधिनियम पारित हुआ—अभ्यर्थी इसे प्रायः आयोग की स्थापना वर्ष से भ्रमित कर लेते हैं।<br>• <b>विकल्प D (1952 में):</b> इस वर्ष पंचवर्षीय योजनाओं को अंतिम मंज़ूरी देने वाली शीर्ष संस्था <b>राष्ट्रीय विकास परिषद (NDC)</b> का गठन (6 अगस्त 1952) और सामुदायिक विकास कार्यक्रम की शुरुआत (2 अक्टूबर 1952) हुई थी।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Founding & Operational Timeline:</b> K.C. Neogy Advisory Planning Board (1946) → Planning Commission constituted (<b>15 March 1950</b>) → First Five-Year Plan launched (<b>1 April 1951</b>) → National Development Council formed (<b>6 August 1952</b>).<br>• <b>End of Five-Year Plans:</b> Following the creation of NITI Aayog on <b>1 January 2015</b>, the 12th Five-Year Plan (2012–2017) became India's final FYP, replaced by 15-year vision, 7-year strategy, and 3-year action-agenda frameworks.<br><b>Confusion Killer:</b><br>• <b>1950 (Planning Commission formed)</b> vs <b>1951 (First Five-Year Plan started)</b> vs <b>1952 (National Development Council created)</b>—each milestone belongs to a consecutive year, making chronological accuracy vital.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Consecutive-Year Mix-Up (1950 vs 1951 vs 1952)</b> [BPSC / UP PCS / RRB]<br><b>Myth:</b> Students often mark 1951 (plan start) or 1952 (NDC) when asked for the establishment year of the Planning Commission.<br><b>Reality:</b> Memorise the exact sequence: <b>1950</b> = Commission formed (15 March), <b>1951</b> = 1st FYP began (1 April), <b>1952</b> = NDC set up (6 August).<br><b>Trap 2: Present-Tense PYQ Phrasing Trap</b> [BPSC / SSC]<br><b>Myth:</b> Old PYQs written in the present tense lead first-time learners to believe the Planning Commission still operates alongside NITI Aayog.<br><b>Reality:</b> The Planning Commission stands <b>dissolved</b>; NITI Aayog is its official successor since 1 January 2015.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>नियोजन की कालानुक्रमिक यात्रा:</b> के.सी. नियोगी सलाहकार योजना बोर्ड (1946) → योजना आयोग का गठन (<b>15 मार्च 1950</b>) → प्रथम पंचवर्षीय योजना प्रारंभ (<b>1 अप्रैल 1951</b>) → राष्ट्रीय विकास परिषद का गठन (<b>6 अगस्त 1952</b>)।<br>• <b>पंचवर्षीय योजनाओं का समापन:</b> <b>1 जनवरी 2015</b> को नीति आयोग बनने के बाद 12वीं पंचवर्षीय योजना (2012–2017) भारत की अंतिम पंचवर्षीय योजना रही। अब 15-वर्षीय विज़न, 7-वर्षीय रणनीति और 3-वर्षीय कार्य-योजना का मॉडल अपनाया गया है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>1950 (योजना आयोग का गठन)</b> बनाम <b>1951 (प्रथम पंचवर्षीय योजना की शुरुआत)</b> बनाम <b>1952 (राष्ट्रीय विकास परिषद की स्थापना)</b>—ये तीनों घटनाएँ लगातार तीन वर्षों में हुईं, इसलिए क्रम याद रखना अनिवार्य है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: लगातार वर्षों का भ्रम (1950 बनाम 1951 बनाम 1952)</b> [BPSC / UP PCS / RRB]<br><b>भ्रम:</b> छात्र योजना आयोग के गठन के वर्ष में प्रायः 1951 (योजना प्रारंभ) या 1952 (NDC) टिक कर देते हैं।<br><b>सत्य:</b> सटीक क्रम याद रखें: <b>1950</b> = योजना आयोग (15 मार्च), <b>1951</b> = प्रथम योजना (1 अप्रैल), <b>1952</b> = राष्ट्रीय विकास परिषद (6 अगस्त)।<br><b>ट्रैप 2: पुराने प्रश्नों का वर्तमान काल भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> पुराने परीक्षा प्रश्नों की भाषा देखकर नए छात्र मान लेते हैं कि योजना आयोग आज भी नीति आयोग के साथ कार्यरत है।<br><b>सत्य:</b> योजना आयोग अब <b>समाप्त</b> किया जा चुका है और 1 जनवरी 2015 से नीति आयोग उसका आधिकारिक उत्तराधिकारी है।"
-    },
-    "didYouKnow": {
-      "en": "Before the Planning Commission took shape in 1950, India debated five notable planning blueprints: M. Visvesvaraya's 1934 book <i>Planned Economy for India</i>, the Congress National Planning Committee (1938, chaired by Nehru), the Bombay Plan (1944, by leading industrialists), the Gandhian Plan (1944, S.N. Agarwal), and the People's Plan (1945, M.N. Roy)—all frequently tested in BPSC Prelims.",
-      "hi": "1950 में योजना आयोग बनने से पहले भारत में नियोजन के पाँच प्रसिद्ध प्रारूप आए थे—एम. विश्वेश्वरैया की 1934 की पुस्तक <i>प्लैन्ड इकोनॉमी फॉर इंडिया</i>, राष्ट्रीय नियोजन समिति (1938, नेहरू की अध्यक्षता में), बॉम्बे प्लान (1944, उद्योगपतियों द्वारा), गांधीवादी योजना (1944, श्रीमन नारायण अग्रवाल) और जन योजना (1945, एम.एन. रॉय)—जो सभी BPSC प्रारंभिक परीक्षा में बार-बार पूछे जाते हैं।"
-    }
-  },
-  {
-    "id": "gc_polity_p42_5_7",
-    "subject": "Economy",
-    "topic": "NITI Aayog & Economic Planning",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2011",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2011",
-    "shift": "",
-    "q": {
-      "en": "In which year was the 'Planning Commission' established in India?",
-      "hi": "भारत में ‘योजना आयोग’ की स्थापना किस वर्ष हुई थी?"
-    },
-    "options": {
-      "en": [
-        "1950",
-        "1947",
-        "1948",
-        "1951"
-      ],
-      "hi": [
-        "1950",
-        "1947",
-        "1948",
-        "1951"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Five-Year Plan (FYP) & Planning Commission:</b> A Five-Year Plan was India's centralised five-year economic roadmap directing capital, labour, and material resources toward priority sectors. The Planning Commission was the extra-constitutional, non-statutory executive body created to draft and monitor these plans.<br>• <b>Establishment Year & Instrument:</b> It was established in <b>1950</b> (exact date: <b>15 March 1950</b>) via a <b>Cabinet Resolution</b> of the Government of India, without any constitutional amendment or Parliamentary statute.<br>• <b>Institutional Update (NITI Aayog):</b> In 2014 the government wound up the Planning Commission and established <b>NITI Aayog</b> on <b>1 January 2015</b> as its successor public-policy think tank, operating from the same Sansad Marg complex in New Delhi (erstwhile Yojana Bhawan).",
-      "hi": "• <b>पंचवर्षीय योजना और योजना आयोग:</b> पंचवर्षीय योजना देश की पूँजी, श्रम और संसाधनों को प्राथमिक क्षेत्रों में लगाने का पाँच-वर्षीय केंद्रीकृत आर्थिक रोडमैप थी। योजना आयोग इन्हें तैयार करने व निगरानी रखने हेतु बनाया गया एक गैर-संवैधानिक और गैर-सांविधिक कार्यकारी निकाय था।<br>• <b>स्थापना वर्ष व माध्यम:</b> इसकी स्थापना <b>1950</b> (सटीक तिथि: <b>15 मार्च 1950</b>) में भारत सरकार के <b>केंद्रीय मंत्रिमंडल प्रस्ताव</b> द्वारा की गई थी। इसके लिए संविधान संशोधन या संसद के किसी अधिनियम का प्रयोग नहीं किया गया।<br>• <b>संस्थागत अद्यतन (नीति आयोग):</b> 2014 में सरकार ने योजना आयोग को समाप्त कर <b>1 जनवरी 2015</b> को इसके उत्तराधिकारी के रूप में <b>नीति आयोग</b> की स्थापना की, जो नई दिल्ली के संसद मार्ग स्थित उसी पूर्ववर्ती योजना भवन परिसर से कार्य करता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (1947):</b> The year India attained independence (15 August 1947) and faced immediate challenges of partition and refugee rehabilitation; Nehru formed the Congress Economic Programme Committee late that year, but no Planning Commission existed yet.<br>• <b>Option C (1948):</b> Marked by India's <b>First Industrial Policy Resolution</b> (6 April 1948), which formally introduced the mixed-economy framework, and the creation of the Damodar Valley Corporation (DVC)—not the Planning Commission.<br>• <b>Option D (1951):</b> The year independent India held its first decennial census and launched the <b>First Five-Year Plan</b> (1 April 1951–56), nearly thirteen months after the Planning Commission had already been established.",
-      "hi": "• <b>विकल्प B (1947):</b> यह भारत की स्वतंत्रता (15 अगस्त 1947) और विभाजन तथा शरणार्थी पुनर्वास जैसी तत्काल चुनौतियों का वर्ष था; उस वर्ष के अंत में आर्थिक कार्यक्रम समिति अवश्य बनी, पर योजना आयोग अस्तित्व में नहीं आया था।<br>• <b>विकल्प C (1948):</b> यह वर्ष भारत के <b>प्रथम औद्योगिक नीति प्रस्ताव</b> (6 अप्रैल 1948) के लिए जाना जाता है, जिसने मिश्रित अर्थव्यवस्था की नींव रखी, तथा दामोदर घाटी निगम (DVC) का गठन भी इसी वर्ष हुआ—योजना आयोग नहीं।<br>• <b>विकल्प D (1951):</b> इस वर्ष स्वतंत्र भारत की पहली दशकीय जनगणना हुई और <b>प्रथम पंचवर्षीय योजना</b> (1 अप्रैल 1951–56) शुरू हुई, जो योजना आयोग की स्थापना के लगभग तेरह महीने बाद लागू हुई थी।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Key Officeholders of the Erstwhile Commission:</b> Prime Minister <b>Jawaharlal Nehru</b> was the first ex-officio Chairman and <b>Gulzarilal Nanda</b> was the first Deputy Chairman. Its final Deputy Chairman (before dissolution in 2014) was <b>Montek Singh Ahluwalia</b>.<br>• <b>Exact Resolution vs Constitutional Basis:</b> Created directly under the executive power of the Union Cabinet on <b>15 March 1950</b>; note that its headquarters was called Yojana Bhawan in New Delhi and it was inspired by the Soviet model of centralised economic planning.<br><b>Confusion Killer:</b><br>• <b>1948 Industrial Policy Resolution</b> (broad rules dividing public & private industries for a mixed economy) vs <b>1950 Planning Commission</b> (executive body formed on 15 March 1950 to design plans) vs <b>1951 First FYP</b> (actual plan launched on 1 April 1951 focusing on agriculture and irrigation).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Republic Day Date Trap (26 January vs 15 March 1950)</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Students assume the Planning Commission came into force on 26 January 1950 alongside the Constitution of India.<br><b>Reality:</b> It was established nearly two months later on <b>15 March 1950</b> by Cabinet Resolution (whereas the 1st constitutional Finance Commission under Article 280 was constituted in November 1951).<br><b>Trap 2: First Chairman vs First Deputy Chairman</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Candidates often write Jawaharlal Nehru when asked for the first Deputy Chairman, or Gulzarilal Nanda as the first Chairman.<br><b>Reality:</b> <b>Jawaharlal Nehru</b> was the first <b>Chairman</b> (ex-officio, as PM), while <b>Gulzarilal Nanda</b> was the first <b>Deputy Chairman</b>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रमुख पदाधिकारी:</b> प्रधानमंत्री <b>जवाहरलाल नेहरू</b> योजना आयोग के प्रथम पदेन अध्यक्ष थे और <b>गुलज़ारीलाल नंदा</b> प्रथम उपाध्यक्ष। वर्ष 2014 में समाप्ति से पूर्व इसके अंतिम उपाध्यक्ष <b>मोंटेक सिंह अहलूवालिया</b> थे।<br>• <b>प्रस्ताव का आधार व प्रेरणा:</b> इसे <b>15 मार्च 1950</b> को केंद्रीय मंत्रिमंडल के कार्यकारी प्रस्ताव से बनाया गया। इसका मुख्यालय नई दिल्ली का योजना भवन था और यह सोवियत संघ के केंद्रीकृत आर्थिक नियोजन मॉडल से प्रेरित था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>1948 औद्योगिक नीति प्रस्ताव</b> (मिश्रित अर्थव्यवस्था में सार्वजनिक व निजी उद्योगों का विभाजन) बनाम <b>1950 योजना आयोग</b> (15 मार्च 1950 को योजना निर्माण हेतु गठित निकाय) बनाम <b>1951 प्रथम पंचवर्षीय योजना</b> (1 अप्रैल 1951 से कृषि व सिंचाई केंद्रित योजना का आरंभ)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: गणतंत्र दिवस तिथि का भ्रम (26 जनवरी बनाम 15 मार्च 1950)</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि योजना आयोग संविधान लागू होने के साथ ही 26 जनवरी 1950 को बना था।<br><b>सत्य:</b> यह लगभग दो महीने बाद <b>15 मार्च 1950</b> को मंत्रिमंडलीय प्रस्ताव से बना था (जबकि अनुच्छेद 280 के तहत प्रथम संवैधानिक वित्त आयोग नवंबर 1951 में गठित हुआ)।<br><b>ट्रैप 2: प्रथम अध्यक्ष बनाम प्रथम उपाध्यक्ष</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र प्रथम उपाध्यक्ष पूछे जाने पर जवाहरलाल नेहरू या प्रथम अध्यक्ष के रूप में गुलज़ारीलाल नंदा चुन लेते हैं।<br><b>सत्य:</b> <b>जवाहरलाल नेहरू</b> प्रथम पदेन <b>अध्यक्ष</b> थे, जबकि <b>गुलज़ारीलाल नंदा</b> प्रथम <b>उपाध्यक्ष</b> थे।"
-    },
-    "didYouKnow": {
-      "en": "Independent India's Finance Minister John Mathai actually resigned from Nehru's Cabinet in 1950 in protest against establishing the Planning Commission, warning that an extra-constitutional body of unelected experts would weaken Cabinet collective responsibility and encroach upon the Finance Ministry's mandate.",
-      "hi": "स्वतंत्र भारत के वित्त मंत्री जॉन मथाई ने 1950 में योजना आयोग की स्थापना के विरोध में नेहरू मंत्रिमंडल से इस्तीफ़ा दे दिया था। उनकी आपत्ति थी कि गैर-निर्वाचित विशेषज्ञों का यह संविधानेतर निकाय मंत्रिमंडल की सामूहिक ज़िम्मेदारी और वित्त मंत्रालय के अधिकारों को कमज़ोर करेगा।"
-    }
-  },
-  {
-    "id": "gc_polity_p42_6_8",
-    "subject": "Economy",
-    "topic": "NITI Aayog & Economic Planning",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1996",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1996",
-    "shift": "",
-    "q": {
-      "en": "Who is the Ex-officio Chairman of the Indian Planning Commission?",
-      "hi": "भारतीय योजना आयोग के पदेन अध्यक्ष (Ex-officio Chairman) होते हैं-"
-    },
-    "options": {
-      "en": [
-        "Planning Minister",
-        "Prime Minister",
-        "President",
-        "Governor of Reserve Bank"
-      ],
-      "hi": [
-        "योजना मंत्री",
-        "प्रधानमंत्री",
-        "राष्ट्रपति",
-        "रिजर्व बैंक के गवर्नर"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Ex-Officio Chairman:</b> 'Ex-officio' is a Latin term meaning <b>'by virtue of one's office'</b>—whoever occupies a specified post automatically holds the chairmanship without a separate election or appointment.<br>• <b>Leadership of the Planning Commission:</b> The <b>Prime Minister of India</b> served as the ex-officio Chairman of the Planning Commission (from Jawaharlal Nehru in 1950 to Narendra Modi in 2014). Day-to-day functioning was managed by a full-time <b>Deputy Chairman</b> holding the rank of a Cabinet Minister.<br>• <b>Current Position Under NITI Aayog:</b> Following the replacement of the Planning Commission on <b>1 January 2015</b>, the <b>Prime Minister of India</b> continues to serve as the ex-officio Chairperson of <b>NITI Aayog</b>, assisted by a full-time Vice-Chairperson (Cabinet Minister rank) and a Chief Executive Officer (CEO).",
-      "hi": "• <b>पदेन अध्यक्ष (Ex-Officio Chairman):</b> 'Ex-officio' एक लैटिन शब्द है जिसका अर्थ <b>'पद के कारण'</b> होता है—अर्थात् जो भी व्यक्ति किसी निर्धारित पद को धारण करता है, वह बिना किसी अलग चुनाव या नियुक्ति के स्वतः ही अध्यक्ष बन जाता है।<br>• <b>योजना आयोग का नेतृत्व:</b> <b>भारत के प्रधानमंत्री</b> योजना आयोग के पदेन अध्यक्ष होते थे (1950 में जवाहरलाल नेहरू से 2014 में नरेंद्र मोदी तक)। इसके दैनिक प्रशासनिक कार्यों का संचालन पूर्णकालिक <b>उपाध्यक्ष</b> करते थे, जिन्हें कैबिनेट मंत्री का दर्जा प्राप्त होता था।<br>• <b>नीति आयोग में वर्तमान व्यवस्था:</b> <b>1 जनवरी 2015</b> को योजना आयोग के स्थान पर <b>नीति आयोग</b> के गठन के बाद भी <b>प्रधानमंत्री</b> ही इसके पदेन अध्यक्ष होते हैं। उनके नीचे एक पूर्णकालिक उपाध्यक्ष (कैबिनेट मंत्री का दर्जा) और एक मुख्य कार्यकारी अधिकारी (CEO) कार्य करते हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Planning Minister):</b> Held the ministerial portfolio (often as a Minister of State) responsible for answering Parliament questions and coordinating with the Commission; historically served as an ex-officio member rather than its Chairman.<br>• <b>Option C (President):</b> The constitutional Head of State (Article 52) in whose name executive actions of the Union are formally taken. The President appoints constitutional bodies such as the Finance Commission (Article 280), but does not chair executive planning bodies.<br>• <b>Option D (Governor of Reserve Bank):</b> Heads India's central bank (RBI) and serves as the ex-officio Chairperson of the <b>Monetary Policy Committee (MPC)</b> overseeing inflation and policy interest rates—not national development planning agencies.",
-      "hi": "• <b>विकल्प A (योजना मंत्री):</b> यह संसद में योजना से संबंधित प्रश्नों का उत्तर देने और आयोग से समन्वय करने वाला मंत्री होता था (प्रायः राज्य मंत्री); यह पदेन सदस्य होता था, अध्यक्ष नहीं।<br>• <b>विकल्प C (राष्ट्रपति):</b> भारत के संवैधानिक राष्ट्राध्यक्ष (अनुच्छेद 52) जिनके नाम से संघ के औपचारिक कार्यकारी कार्य होते हैं। राष्ट्रपति वित्त आयोग (अनुच्छेद 280) जैसे संवैधानिक निकायों की नियुक्ति करते हैं, पर योजना आयोग की अध्यक्षता नहीं करते।<br>• <b>विकल्प D (रिज़र्व बैंक के गवर्नर):</b> यह भारत के केंद्रीय बैंक (RBI) के प्रमुख और मुद्रास्फीति व ब्याज दरों से संबंधित <b>मौद्रिक नीति समिति (MPC)</b> के पदेन अध्यक्ष होते हैं, राष्ट्रीय विकास योजना निकायों के नहीं।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Other Bodies Chaired Ex-Officio by the PM:</b> Besides the erstwhile Planning Commission and NITI Aayog, the Prime Minister serves as ex-officio Chairman of the <b>National Development Council (NDC)</b>, <b>Inter-State Council</b>, <b>National Integration Council</b>, and the <b>National Disaster Management Authority (NDMA)</b>.<br>• <b>Dual Leadership Structure:</b> Under NITI Aayog (since 1 January 2015), the PM chairs the <b>Governing Council</b> (comprising Chief Ministers of all States & UTs with legislatures plus LGs of other UTs), while the Vice-Chairperson functions as the de facto full-time administrative head.<br><b>Confusion Killer:</b><br>• <b>PM (ex-officio Chair):</b> Planning Commission, NITI Aayog, NDC, Inter-State Council vs <b>Vice-President (ex-officio Chair):</b> Rajya Sabha (Article 64) vs <b>RBI Governor (ex-officio Chair):</b> Monetary Policy Committee (MPC).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Chairman vs Deputy Chairman / Vice-Chairperson</b> [BPSC / SSC / CDS]<br><b>Myth:</b> Students often assume the Deputy Chairman is the formal head of the Planning Commission because they run daily operations and hold Cabinet Minister rank.<br><b>Reality:</b> The <b>Prime Minister</b> is always the ex-officio Chairman; the Deputy Chairman (Planning Commission) or Vice-Chairperson (NITI Aayog) acts as the full-time executive head.<br><b>Trap 2: Planning Commission vs Finance Commission Leadership</b> [BPSC / UPSC]<br><b>Myth:</b> Beginners assume both national economic commissions are chaired by the Prime Minister.<br><b>Reality:</b> Only the Planning Commission / NITI Aayog is chaired ex-officio by the PM; the constitutional <b>Finance Commission (Article 280)</b> is chaired by an expert appointed by the President (for instance, the 16th Finance Commission for 2026–31 is chaired by <b>Dr. Arvind Panagariya</b>).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रधानमंत्री की अध्यक्षता वाले अन्य प्रमुख निकाय:</b> पूर्ववर्ती योजना आयोग और नीति आयोग के अतिरिक्त प्रधानमंत्री <b>राष्ट्रीय विकास परिषद (NDC)</b>, <b>अंतर-राज्यीय परिषद</b>, <b>राष्ट्रीय एकता परिषद</b> और <b>राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA)</b> के भी पदेन अध्यक्ष होते हैं।<br>• <b>नीति आयोग की दोहरी नेतृत्व संरचना:</b> 1 जनवरी 2015 से प्रधानमंत्री नीति आयोग की <b>शासी परिषद</b> की अध्यक्षता करते हैं (जिसमें सभी राज्यों व विधानमंडल वाले केंद्रशासित प्रदेशों के मुख्यमंत्री और अन्य केंद्रशासित प्रदेशों के उपराज्यपाल शामिल हैं), जबकि उपाध्यक्ष पूर्णकालिक वास्तविक प्रमुख होते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रधानमंत्री (पदेन अध्यक्ष):</b> योजना आयोग, नीति आयोग, NDC, अंतर-राज्यीय परिषद बनाम <b>उपराष्ट्रपति (पदेन सभापति):</b> राज्यसभा (अनुच्छेद 64) बनाम <b>RBI गवर्नर (पदेन अध्यक्ष):</b> मौद्रिक नीति समिति (MPC)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अध्यक्ष बनाम उपाध्यक्ष</b> [BPSC / SSC / CDS]<br><b>भ्रम:</b> छात्र कैबिनेट मंत्री के दर्जे और दैनिक कार्यों के कारण उपाध्यक्ष को ही योजना आयोग का औपचारिक अध्यक्ष मान लेते हैं।<br><b>सत्य:</b> <b>प्रधानमंत्री</b> सदैव पदेन अध्यक्ष होते हैं; उपाध्यक्ष केवल पूर्णकालिक कार्यकारी प्रमुख के रूप में कार्य करते हैं।<br><b>ट्रैप 2: योजना आयोग बनाम वित्त आयोग की अध्यक्षता</b> [BPSC / UPSC]<br><b>भ्रम:</b> नए छात्र दोनों राष्ट्रीय आर्थिक आयोगों का अध्यक्ष प्रधानमंत्री को मान लेते हैं।<br><b>सत्य:</b> केवल योजना आयोग/नीति आयोग के पदेन अध्यक्ष प्रधानमंत्री होते हैं; संवैधानिक <b>वित्त आयोग (अनुच्छेद 280)</b> के अध्यक्ष की नियुक्ति राष्ट्रपति द्वारा की जाती है (जैसे 2026–31 अवधि के 16वें वित्त आयोग के अध्यक्ष <b>डॉ. अरविंद पनगढ़िया</b> हैं)।"
-    },
-    "didYouKnow": {
-      "en": "Every Prime Minister who chaired the Planning Commission automatically chaired the National Development Council (NDC) as well. Interestingly, Dr. Arvind Panagariya—who became the very first Vice-Chairperson of NITI Aayog in 2015—was later appointed Chairman of the 16th Finance Commission (2026–31), creating a rare link between India's advisory think tank and its constitutional fiscal body.",
-      "hi": "योजना आयोग की अध्यक्षता करने वाला प्रत्येक प्रधानमंत्री स्वतः ही राष्ट्रीय विकास परिषद (NDC) का भी अध्यक्ष होता था। रोचक तथ्य यह है कि डॉ. अरविंद पनगढ़िया—जो 2015 में नीति आयोग के प्रथम उपाध्यक्ष बने—बाद में 16वें वित्त आयोग (2026–31) के अध्यक्ष नियुक्त हुए, जो देश के परामर्शदात्री थिंक टैंक और संवैधानिक राजकोषीय निकाय के बीच एक दुर्लभ जुड़ाव है।"
-    }
-  },
-  {
-    "id": "gc_polity_p42_7_9",
-    "subject": "Economy",
-    "topic": "NITI Aayog",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2018",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2018",
-    "shift": "",
-    "q": {
-      "en": "What is the full form of NITI in the Government of India's NITI Aayog, which is a think tank for economic policy determination?",
-      "hi": "भारत सरकार के नीति (NITI) आयोग, जो आर्थिक नीति-निर्धारण का चिंतन-समूह (Think Tank) है, में NITI का पूरा स्वरूप क्या है?"
-    },
-    "options": {
-      "en": [
-        "National Internal Trade Information",
-        "National Institution for Transforming India",
-        "National Integrated Treaty Institute",
-        "National Intellectual Training Institute",
-        "None of the above/More than one of the above"
-      ],
-      "hi": [
-        "नेशनल इंटरनल ट्रेड इंफॉर्मेशन",
-        "नेशनल इंस्टीट्यूशन फॉर ट्रांसफॉर्मिंग इंडिया",
-        "नेशनल इंटीग्रेटेड ट्रीटी इंस्टीट्यूट",
-        "नेशनल इंटीलेक्चुअल ट्रेनिंग इंस्टीट्यूट",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>NITI Aayog Full Form:</b> <b>NITI</b> officially stands for <b>National Institution for Transforming India</b>. Note that the letter <i>I</i> stands for <b>Institution</b> (not Institute), reflecting a broad national framework rather than a single training centre.<br>• <b>Policy Think Tank:</b> A think tank is a specialized advisory body that conducts research and provides directional, strategic, and technical inputs to shape public policy instead of administering funds. Formed on <b>1 January 2015</b> through a Union Cabinet resolution, NITI Aayog replaced the 65-year-old <b>Planning Commission</b> (1950–2014).<br>• <b>Cooperative Federalism:</b> This principle treats the Union and State governments as equal partners in national development. Unlike the Planning Commission's top-down model, NITI Aayog promotes a bottom-up approach via its Governing Council, which brings together the Prime Minister, Chief Ministers of all States and UTs with legislatures, and Lieutenant Governors of other UTs.",
-      "hi": "• <b>नीति (NITI) आयोग का पूरा नाम:</b> <b>NITI</b> का आधिकारिक पूर्ण रूप <b>National Institution for Transforming India</b> (राष्ट्रीय भारत परिवर्तन संस्थान) है। ध्यान दें कि इसमें दूसरे <i>I</i> का अर्थ <b>Institution</b> है (Institute नहीं), जो एक व्यापक राष्ट्रीय मंच को दर्शाता है।<br>• <b>पॉलिसी थिंक टैंक (चिंतन-समूह):</b> थिंक टैंक ऐसा विशेषज्ञ सलाहकार निकाय होता है जो सीधे धन बाँटने के बजाय शोध के आधार पर नीति-निर्माण हेतु रणनीतिक और तकनीकी सुझाव देता है। <b>1 जनवरी 2015</b> को केंद्रीय मंत्रिमंडल के प्रस्ताव द्वारा गठित नीति आयोग ने 65 वर्ष पुराने <b>योजना आयोग</b> (1950–2014) का स्थान लिया।<br>• <b>सहकारी संघवाद (Cooperative Federalism):</b> इस सिद्धांत के तहत केंद्र और राज्य सरकारें राष्ट्र के विकास में समान साझेदार के रूप में काम करती हैं। योजना आयोग के ऊपर-से-नीचे (Top-Down) मॉडल के विपरीत, नीति आयोग अपनी शासी परिषद (प्रधानमंत्री, सभी राज्यों व विधानसभा वाले केंद्र शासित प्रदेशों के मुख्यमंत्री और अन्य केंद्र शासित प्रदेशों के उपराज्यपाल) के माध्यम से नीचे-से-ऊपर (Bottom-Up) दृष्टिकोण अपनाता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (National Internal Trade Information):</b> Incorrect expansion. Matters related to domestic trade policy and facilitation are handled by the <b>Department for Promotion of Industry and Internal Trade (DPIIT)</b> under the Ministry of Commerce and Industry, not by NITI Aayog.<br>• <b>Option C (National Integrated Treaty Institute):</b> Incorrect expansion. No such economic policy body exists in India; negotiation and coordination of international treaties fall under the <b>Ministry of External Affairs (MEA)</b> and the relevant Union Ministries.<br>• <b>Option D (National Intellectual Training Institute):</b> Incorrect expansion. Intellectual property rights (patents, trademarks, copyrights) are administered by the <b>Office of the Controller General of Patents, Designs and Trade Marks (CGPDTM)</b>, whereas NITI Aayog fosters innovation through initiatives like the <b>Atal Innovation Mission (AIM)</b>.<br>• <b>Option E (None of the above/More than one of the above):</b> Does not apply because<br>• <b>Option B</b> gives the exact official expansion approved in the Union Cabinet resolution of 1 January 2015.",
-      "hi": "• <b>विकल्प A (नेशनल इंटरनल ट्रेड इंफॉर्मेशन):</b> यह गलत पूर्ण रूप है। आंतरिक व्यापार नीति और उसके संवर्धन का कार्य वाणिज्य एवं उद्योग मंत्रालय के अधीन <b>उद्योग संवर्धन और आंतरिक व्यापार विभाग (DPIIT)</b> द्वारा देखा जाता है, न कि नीति आयोग द्वारा।<br>• <b>विकल्प C (नेशनल इंटीग्रेटेड ट्रीटी इंस्टीट्यूट):</b> यह गलत पूर्ण रूप है। इस नाम का कोई आर्थिक नीति निकाय भारत में नहीं है; अंतरराष्ट्रीय संधियों का समन्वय <b>विदेश मंत्रालय (MEA)</b> और संबंधित केंद्रीय मंत्रालयों के अधिकार क्षेत्र में आता है।<br>• <b>विकल्प D (नेशनल इंटीलेक्चुअल ट्रेनिंग इंस्टीट्यूट):</b> यह गलत पूर्ण रूप है। बौद्धिक संपदा अधिकारों (पेटेंट, ट्रेडमार्क, कॉपीराइट) का संचालन <b>महानियंत्रक पेटेंट, डिज़ाइन और ट्रेडमार्क (CGPDTM)</b> करता है, जबकि नीति आयोग <b>अटल नवाचार मिशन (AIM)</b> के ज़रिए नवाचार को बढ़ावा देता है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> यह लागू नहीं होता क्योंकि<br>• <b>विकल्प B</b> में 1 जनवरी 2015 के केंद्रीय मंत्रिमंडल प्रस्ताव द्वारा स्वीकृत बिल्कुल सही पूर्ण रूप दिया गया है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Status:</b> NITI Aayog is an <b>extra-constitutional (non-constitutional) and non-statutory</b> body—it is neither mentioned in the Constitution nor created by an Act of Parliament, having been established purely by an executive resolution of the Union Cabinet.<br>• <b>Core Structure:</b> The <b>Prime Minister</b> is the ex-officio Chairperson. Other key roles include a Vice-Chairperson (appointed by the PM), a Chief Executive Officer (CEO, Secretary-rank, appointed for a fixed tenure), full-time and part-time members, up to 4 ex-officio Union Minister members, and special invitees.<br>• <b>Twin Hubs & Major Indices:</b> It functions through the <b>Team India Hub</b> (Centre–State coordination) and the <b>Knowledge and Innovation Hub</b> (think-tank research). Flagship reports include the <b>SDG India Index</b>, <b>National Multidimensional Poverty Index (MPI)</b>, <b>India Innovation Index</b>, and <b>Composite Water Management Index</b>.<br><b>Confusion Killer:</b><br>• <b>NITI Aayog</b> (non-constitutional, non-statutory advisory think tank; <b>no fund-allocation power</b>) vs <b>Finance Commission</b> (constitutional body under <b>Article 280</b> recommending tax devolution and grants between Centre and States; e.g., 16th FC chaired by Dr. Arvind Panagariya for 2026–31) vs <b>Planning Commission</b> (1950–2014; drafted Five-Year Plans and directly allocated plan funds to States).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: 'Institute' vs 'Institution' Wording Swap</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Under exam pressure, candidates treat <i>Institute</i> and <i>Institution</i> as interchangeable in the NITI acronym.<br><b>Reality:</b> The official full form strictly uses <b>Institution</b>—<i>National <b>Institution</b> for Transforming India</i>—not <i>Institute</i>.<br><b>Trap 2: Assuming NITI Aayog Is Statutory or Distributes Grants</b> [BPSC / CDS / State PCS]<br><b>Myth:</b> Because NITI Aayog releases flagship development indices and sits at the apex of economic planning, aspirants mark it as a statutory body or assume it allocates funds to States like the erstwhile Planning Commission.<br><b>Reality:</b> It was formed by a <b>Cabinet resolution</b> (not an Act of Parliament) and holds <b>zero fund-allocation power</b>; grants and central transfers are handled by the <b>Ministry of Finance</b> guided by Finance Commission recommendations.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक स्थिति:</b> नीति आयोग एक <b>गैर-संवैधानिक (संविधानेतर) एवं गैर-सांविधिक</b> निकाय है—इसका उल्लेख न तो संविधान में है और न ही यह संसद के किसी अधिनियम से बना है; इसे केवल केंद्रीय मंत्रिमंडल के कार्यकारी प्रस्ताव द्वारा गठित किया गया था।<br>• <b>मुख्य संरचना:</b> <b>प्रधानमंत्री</b> इसके पदेन अध्यक्ष होते हैं। अन्य प्रमुख पदों में उपाध्यक्ष (प्रधानमंत्री द्वारा नियुक्त), मुख्य कार्यकारी अधिकारी (CEO, सचिव स्तर का अधिकारी, निश्चित कार्यकाल हेतु नियुक्त), पूर्णकालिक व अंशकालिक सदस्य, अधिकतम 4 पदेन केंद्रीय मंत्री सदस्य तथा विशेष आमंत्रित सदस्य शामिल होते हैं।<br>• <b>दो मुख्य हब व प्रमुख सूचकांक:</b> यह <b>टीम इंडिया हब</b> (केंद्र-राज्य समन्वय) और <b>ज्ञान एवं नवाचार हब</b> (थिंक-टैंक शोध) के माध्यम से कार्य करता है। इसके प्रमुख सूचकांकों में <b>SDG इंडिया इंडेक्स</b>, <b>राष्ट्रीय बहुआयामी गरीबी सूचकांक (MPI)</b>, <b>इंडिया इनोवेशन इंडेक्स</b> और <b>समग्र जल प्रबंधन सूचकांक</b> शामिल हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नीति आयोग</b> (गैर-संवैधानिक, गैर-सांविधिक सलाहकार थिंक टैंक; <b>धन आवंटन की शक्ति नहीं</b>) बनाम <b>वित्त आयोग</b> (<b>अनुच्छेद 280</b> के तहत संवैधानिक निकाय जो केंद्र-राज्य के बीच कर विभाजन व अनुदान की सिफारिश करता है; जैसे 2026–31 हेतु डॉ. अरविंद पनगढ़िया की अध्यक्षता वाला 16वाँ वित्त आयोग) बनाम <b>योजना आयोग</b> (1950–2014; पंचवर्षीय योजनाएँ बनाता था और राज्यों को योजनागत निधि आवंटित करता था)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'Institute' बनाम 'Institution' का सूक्ष्म अंतर</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> परीक्षा के दबाव में छात्र NITI के पूर्ण रूप में <i>Institute</i> और <i>Institution</i> को एक जैसा मान लेते हैं।<br><b>सत्य:</b> इसका आधिकारिक पूर्ण रूप केवल <b>Institution</b> का प्रयोग करता है—<i>National <b>Institution</b> for Transforming India</i>—न कि <i>Institute</i>।<br><b>ट्रैप 2: नीति आयोग को सांविधिक या निधि-आवंटक निकाय मान लेना</b> [BPSC / CDS / State PCS]<br><b>भ्रम:</b> इसके राष्ट्रीय स्तर के सूचकांकों और आर्थिक भूमिका को देखकर छात्र इसे संसद के कानून से बना निकाय मान लेते हैं या समझते हैं कि यह योजना आयोग की तरह राज्यों को धन बाँटता है।<br><b>सत्य:</b> यह केवल <b>कैबिनेट प्रस्ताव</b> से बना है (संसदीय अधिनियम से नहीं) और इसके पास <b>धन आवंटन की कोई शक्ति नहीं</b> है; अनुदान वितरण वित्त आयोग की सिफारिशों के अनुरूप <b>वित्त मंत्रालय</b> द्वारा किया जाता है।"
-    },
-    "didYouKnow": {
-      "en": "When naming the successor to the Planning Commission, the Government intentionally chose an acronym that spells the Sanskrit-rooted word <b>NITI</b>, meaning <i>policy, strategy, and righteous guidance</i>. The name also evokes India's classical treatises on statecraft such as Kamandaka's <i>Nitisara</i>, symbolically linking ancient Indian governance wisdom with 21st-century cooperative federalism.",
-      "hi": "योजना आयोग के उत्तराधिकारी का नाम चुनते समय सरकार ने जानबूझकर ऐसा संक्षिप्त रूप चुना जिससे संस्कृत-मूल का शब्द <b>नीति (NITI)</b> बनता है, जिसका अर्थ है <i>रणनीति, मार्गदर्शक सिद्धांत और सुशासन</i>। यह नाम कामंदक के <i>नीतिसार</i> जैसे प्राचीन भारतीय राजशास्त्र ग्रंथों की भी याद दिलाता है, जो प्राचीन शासन-दृष्टि को आधुनिक सहकारी संघवाद से जोड़ता है।"
-    }
-  },
-  {
-    "id": "gc_polity_p42_8_10",
-    "subject": "Economy",
-    "topic": "NITI Aayog",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2017",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2017",
-    "shift": "",
-    "q": {
-      "en": "When did NITI Aayog come into existence?",
-      "hi": "नीति आयोग अस्तित्व में कब आया?"
-    },
-    "options": {
-      "en": [
-        "1 January, 2014",
-        "1 June, 2014",
-        "1 January, 2015",
-        "1 June, 2015",
-        "None of the above/More than one of the above"
-      ],
-      "hi": [
-        "1 जनवरी, 2014",
-        "1 जून, 2014",
-        "1 जनवरी, 2015",
-        "1 जून, 2015",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Official Establishment Date:</b> NITI Aayog officially came into existence on <b>1 January 2015</b> through a resolution passed by the Union Cabinet. It serves as the Government of India's apex public policy think tank, focusing on sustainable economic development and cooperative federalism.<br>• <b>Transition from Planning Commission:</b> The dissolution of the erstwhile <b>Planning Commission</b> (set up on 15 March 1950) was publicly announced on <b>15 August 2014</b> during the Independence Day address. After consultations with States, the formal transition took effect on <b>1 January 2015</b>, followed by NITI Aayog's first Governing Council meeting on <b>8 February 2015</b>.<br>• <b>Executive Resolution Basis:</b> An executive (Cabinet) resolution is an administrative decision taken directly by the Union Council of Ministers without enacting a parliamentary statute. Consequently, like the Planning Commission before it, NITI Aayog is an <b>extra-constitutional and non-statutory</b> institution.",
-      "hi": "• <b>आधिकारिक स्थापना तिथि:</b> नीति आयोग आधिकारिक रूप से <b>1 जनवरी 2015</b> को केंद्रीय मंत्रिमंडल द्वारा पारित एक प्रस्ताव के माध्यम से अस्तित्व में आया। यह भारत सरकार के सर्वोच्च लोक-नीति चिंतन-समूह (Think Tank) के रूप में सतत आर्थिक विकास और सहकारी संघवाद पर केंद्रित है।<br>• <b>योजना आयोग से संक्रमण:</b> पूर्ववर्ती <b>योजना आयोग</b> (स्थापित: 15 मार्च 1950) को समाप्त करने की घोषणा <b>15 अगस्त 2014</b> को स्वतंत्रता दिवस के संबोधन में की गई थी। राज्यों से परामर्श के बाद <b>1 जनवरी 2015</b> को नया आयोग प्रभावी हुआ और इसकी शासी परिषद की पहली बैठक <b>8 फरवरी 2015</b> को हुई।<br>• <b>कार्यकारी प्रस्ताव का अर्थ:</b> कार्यकारी (कैबिनेट) प्रस्ताव का आशय संसद से कानून पास किए बिना सीधे केंद्रीय मंत्रिपरिषद द्वारा लिया गया प्रशासनिक निर्णय है। इसी कारण, पूर्ववर्ती योजना आयोग की भाँति नीति आयोग भी एक <b>गैर-संवैधानिक और गैर-सांविधिक</b> निकाय है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (1 January, 2014):</b> Incorrect date. On 1 January 2014, the <b>Planning Commission</b> was still active under the <b>12th Five-Year Plan (2012–2017)</b>; the decision to replace it had not even been announced yet.<br>• <b>Option B (1 June, 2014):</b> Incorrect date. In late May 2014 the new Union Government had just taken office (26 May 2014); the announcement to create a new policy body replacing the Planning Commission came later on <b>15 August 2014</b>.<br>• <b>Option D (1 June, 2015):</b> Incorrect date. By June 2015, NITI Aayog was already operational—its formal launch had taken place five months earlier on <b>1 January 2015</b>, and its inaugural Governing Council meeting had already concluded on <b>8 February 2015</b>.<br>• <b>Option E (None of the above/More than one of the above):</b> Does not apply because<br>• <b>Option C (1 January, 2015)</b> is the exact verified establishment date of NITI Aayog.",
-      "hi": "• <b>विकल्प A (1 जनवरी, 2014):</b> यह गलत तिथि है। 1 जनवरी 2014 को <b>योजना आयोग</b> <b>12वीं पंचवर्षीय योजना (2012–2017)</b> के अंतर्गत पूरी तरह सक्रिय था और इसे बदलने की घोषणा भी नहीं हुई थी।<br>• <b>विकल्प B (1 जून, 2014):</b> यह गलत तिथि है। मई 2014 के अंत (26 मई 2014) में नई केंद्र सरकार ने कार्यभार सँभाला ही था; योजना आयोग के स्थान पर नए निकाय की सार्वजनिक घोषणा इसके बाद <b>15 अगस्त 2014</b> को की गई थी।<br>• <b>विकल्प D (1 जून, 2015):</b> यह गलत तिथि है। जून 2015 तक नीति आयोग सक्रिय रूप से कार्यरत हो चुका था—इसकी स्थापना पाँच महीने पहले <b>1 जनवरी 2015</b> को हुई थी और शासी परिषद की पहली बैठक <b>8 फरवरी 2015</b> को संपन्न हो चुकी थी।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> यह लागू नहीं होता क्योंकि<br>• <b>विकल्प C (1 जनवरी, 2015)</b> नीति आयोग की सटीक और प्रमाणित स्थापना तिथि है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Complete Timeline to Remember:</b> Planning Commission formed on <b>15 March 1950</b> → National Development Council (NDC) formed on <b>6 August 1952</b> → Dissolution announced on <b>15 August 2014</b> → NITI Aayog established on <b>1 January 2015</b> → First Governing Council meeting on <b>8 February 2015</b> → Last Five-Year Plan (12th) ended on <b>31 March 2017</b>.<br>• <b>Shift from Five-Year Plans:</b> After the 12th Five-Year Plan (2012–17), NITI Aayog moved away from rigid 5-year cycles to a three-tier strategic framework: a <b>15-year Vision</b>, a <b>7-year Strategy</b>, and a <b>3-year Action Agenda</b>.<br>• <b>7 Pillars of Effective Governance & Flagship Programme:</b> NITI Aayog emphasizes seven pillars—<i>Pro-People, Pro-Activity, Participation, Empowering, Inclusion of all, Equality, and Transparency</i>. Its flagship <b>Aspirational Districts Programme</b> (launched January 2018) closely tracks key socio-economic indicators in backward districts, including <b>13 districts in Bihar</b>.<br><b>Confusion Killer:</b><br>• <b>Planning Commission</b> (15 March 1950; drafted Five-Year Plans; had allocation powers) vs <b>National Development Council / NDC</b> (6 August 1952; approved Five-Year Plans) vs <b>NITI Aayog</b> (1 January 2015; merged the policy-advisory and Centre–State coordination roles without fund-allocation powers).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Announcement Date vs Establishment Date</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Candidates confuse <b>15 August 2014</b> (Independence Day announcement) or <b>8 February 2015</b> (first Governing Council meeting) with the date NITI Aayog officially came into existence.<br><b>Reality:</b> The announcement was made on <b>15 August 2014</b>, NITI Aayog came into existence on <b>1 January 2015</b>, and its first Governing Council met on <b>8 February 2015</b>.<br><b>Trap 2: End of Planning Commission vs End of 12th Five-Year Plan</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants assume that once NITI Aayog started on 1 January 2015, the 12th Five-Year Plan ended immediately on the same day.<br><b>Reality:</b> Even though NITI Aayog replaced the Planning Commission on <b>1 January 2015</b>, the ongoing <b>12th Five-Year Plan (2012–2017)</b> ran its full course until <b>31 March 2017</b>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>महत्वपूर्ण कालक्रम:</b> योजना आयोग की स्थापना <b>15 मार्च 1950</b> → राष्ट्रीय विकास परिषद (NDC) का गठन <b>6 अगस्त 1952</b> → योजना आयोग को भंग करने की घोषणा <b>15 अगस्त 2014</b> → नीति आयोग की स्थापना <b>1 जनवरी 2015</b> → शासी परिषद की पहली बैठक <b>8 फरवरी 2015</b> → अंतिम (12वीं) पंचवर्षीय योजना का समापन <b>31 मार्च 2017</b>।<br>• <b>पंचवर्षीय योजनाओं से नई व्यवस्था की ओर:</b> 12वीं पंचवर्षीय योजना (2012–17) के बाद कठोर 5-वर्षीय चक्र के स्थान पर त्रि-स्तरीय ढाँचा अपनाया गया: <b>15-वर्षीय विज़न</b>, <b>7-वर्षीय रणनीति</b> और <b>3-वर्षीय कार्य-योजना (Action Agenda)</b>।<br>• <b>प्रभावी शासन के 7 स्तंभ व प्रमुख कार्यक्रम:</b> नीति आयोग सात स्तंभों पर बल देता है—<i>जन-समर्थक (Pro-People), सक्रियता (Pro-Activity), भागीदारी (Participation), सशक्तीकरण (Empowering), सभी का समावेशन (Inclusion of all), समानता (Equality) और पारदर्शिता (Transparency)</i>। जनवरी 2018 में शुरू किया गया इसका <b>आकांक्षी ज़िला कार्यक्रम</b> पिछड़े ज़िलों में सामाजिक-आर्थिक संकेतकों की निगरानी करता है, जिसमें <b>बिहार के 13 ज़िले</b> शामिल हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>योजना आयोग</b> (15 मार्च 1950; पंचवर्षीय योजनाओं का निर्माण; धन आवंटन की शक्ति) बनाम <b>राष्ट्रीय विकास परिषद / NDC</b> (6 अगस्त 1952; पंचवर्षीय योजनाओं को अंतिम मंज़ूरी) बनाम <b>नीति आयोग</b> (1 जनवरी 2015; नीति-सलाह और केंद्र-राज्य समन्वय का एकीकृत मंच, परंतु धन आवंटन की शक्ति नहीं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: घोषणा तिथि बनाम स्थापना तिथि</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> छात्र <b>15 अगस्त 2014</b> (स्वतंत्रता दिवस की घोषणा) या <b>8 फरवरी 2015</b> (शासी परिषद की पहली बैठक) को ही नीति आयोग के अस्तित्व में आने की तिथि मान लेते हैं।<br><b>सत्य:</b> घोषणा <b>15 अगस्त 2014</b> को हुई थी, नीति आयोग आधिकारिक रूप से <b>1 जनवरी 2015</b> को अस्तित्व में आया और इसकी पहली शासी परिषद बैठक <b>8 फरवरी 2015</b> को हुई थी।<br><b>ट्रैप 2: योजना आयोग की समाप्ति बनाम 12वीं पंचवर्षीय योजना का अंत</b> [BPSC / CDS]<br><b>भ्रम:</b> कई छात्र मान लेते हैं कि 1 जनवरी 2015 को नीति आयोग बनते ही 12वीं पंचवर्षीय योजना उसी दिन समाप्त हो गई।<br><b>सत्य:</b> यद्यपि नीति आयोग <b>1 जनवरी 2015</b> को स्थापित हो गया था, फिर भी चल रही <b>12वीं पंचवर्षीय योजना (2012–2017)</b> अपने निर्धारित कार्यकाल <b>31 मार्च 2017</b> तक पूरी चली।"
-    },
-    "didYouKnow": {
-      "en": "NITI Aayog's <b>1 January 2015</b> launch ended India's 65-year era of centralised Five-Year Plans inspired by the Soviet model—starting with the <b>1st Five-Year Plan (1951–56)</b> based on the <b>Harrod–Domar model</b>. Notably, the former Planning Commission's building in New Delhi, <i>Yojana Bhawan</i>, was renamed <b>NITI Bhawan</b> to reflect India's shift toward decentralised, cooperative federalism.",
-      "hi": "<b>1 जनवरी 2015</b> को नीति आयोग की स्थापना ने सोवियत मॉडल से प्रेरित भारत के 65-वर्षीय केंद्रीकृत पंचवर्षीय योजना युग को विराम दिया—जिसकी शुरुआत <b>हैरोड-डोमर मॉडल</b> पर आधारित <b>पहली पंचवर्षीय योजना (1951–56)</b> से हुई थी। उल्लेखनीय है कि नई दिल्ली स्थित पूर्ववर्ती योजना आयोग के मुख्यालय <i>योजना भवन</i> का नाम बदलकर विकेंद्रीकृत और सहकारी संघवाद के प्रतीक रूप में <b>नीति भवन</b> कर दिया गया।"
-    }
-  },
-  {
-    "id": "gc_geography_p38_5_5",
-    "subject": "Economy",
-    "topic": "Indian Textile Industry",
-    "source": {
-      "exam": "39th BPSC",
-      "stage": "Pre",
-      "date": "1994",
-      "shift": ""
-    },
-    "exams": [
-      "39th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1994",
-    "shift": "",
-    "q": {
-      "en": "In which industry are the maximum number of people employed in India?",
-      "hi": "भारत में किस उद्योग में सर्वाधिक लोग कार्यरत हैं?"
-    },
-    "options": {
-      "en": [
-        "Jute industry",
-        "Iron and Steel industry",
-        "Textile industry",
-        "Sugar industry"
-      ],
-      "hi": [
-        "जूट उद्योग में",
-        "लोहा तथा इस्पात उद्योग में",
-        "कपड़ा उद्योग में",
-        "शक्कर उद्योग में"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept (Employment Giant):</b> The Indian textile industry is the largest employment generator in the manufacturing sector after agriculture, providing direct employment to over 45 million people and millions more indirectly across spinning, weaving, and apparel production.<br>• <b>Mechanism / Key Facts:</b> It spans the entire value chain from fiber cultivation (cotton, jute, silk) to finished garments, holding a massive share in India's total export basket and contributing roughly 2 percent to the country's GDP.<br>• <b>Exam Application:</b> BPSC and State PCS frequently ask this as a direct economic geography question to test your knowledge of India's traditional labor-intensive industries versus capital-intensive sectors like iron and steel.",
-      "hi": "• <b>अवधारणा (रोजगार का विशाल केंद्र):</b> भारतीय कपड़ा उद्योग कृषि के बाद विनिर्माण क्षेत्र में सबसे बड़ा रोजगार प्रदाता है, जो प्रत्यक्ष रूप से 45 मिलियन से अधिक लोगों और कताई, बुनाई तथा परिधान निर्माण में अप्रत्यक्ष रूप से लाखों लोगों को रोजगार देता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह फाइबर की खेती (कपास, जूट, रेशम) से लेकर तैयार कपड़ों तक पूरी श्रृंखला को कवर करता है, भारत के कुल निर्यात में बड़ी हिस्सेदारी रखता है और देश के सकल घरेलू उत्पाद (GDP) में लगभग 2 प्रतिशत का योगदान देता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS इस प्रश्न को भारत के पारंपरिक श्रम-प्रधान उद्योगों और पूंजी-प्रधान क्षेत्रों (जैसे लोहा और इस्पात) के बीच अंतर परखने के लिए सीधे तौर पर पूछते हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Jute industry):</b> While historically concentrated heavily in West Bengal along the Hooghly river basin, the jute industry employs only around 0.37 million workers directly, making it much smaller than the textile industry overall.<br>• <b>Option B (Iron and Steel industry):</b> A core capital-intensive and heavy industry requiring massive infrastructural investment, but it employs far fewer people compared to decentralized, labor-intensive sectors like textiles.<br>• <b>Option D (Sugar industry):</b> A major agro-based seasonal industry providing employment to around 5 million sugarcane farmers and factory workers, which is significantly lower than the nationwide workforce of the textile sector.",
-      "hi": "• <b>विकल्प A (जूट उद्योग):</b> हालांकि यह ऐतिहासिक रूप से हुगली नदी बेसिन के पास पश्चिम बंगाल में केंद्रित है, लेकिन जूट उद्योग प्रत्यक्ष रूप से केवल 0.37 मिलियन श्रमिकों को रोजगार देता है, जो कपड़ा उद्योग की कुल संख्या से बहुत कम है।<br>• <b>विकल्प B (लोहा तथा इस्पात उद्योग):</b> यह एक भारी और पूंजी-प्रधान उद्योग है जिसमें भारी बुनियादी ढांचा निवेश की आवश्यकता होती है, लेकिन कपड़ा जैसे विकेंद्रीकृत, श्रम-प्रधान क्षेत्रों की तुलना में इसमें काफी कम लोग कार्यरत हैं।<br>• <b>विकल्प C (कपड़ा उद्योग):</b> सही उत्तर।<br>• <b>विकल्प D (शक्कर उद्योग):</b> यह एक प्रमुख कृषि-आधारित मौसमी उद्योग है जो लगभग 5 मिलियन गन्ना किसानों और मिल श्रमिकों को रोजगार देता है, जो कपड़ा क्षेत्र के राष्ट्रव्यापी कार्यबल से काफी कम है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Second Largest Employment Provider:</b> In the overall industrial ecosystem, agriculture is India's largest livelihood source, but among industrial sectors, the textile and apparel industry stands supreme in job creation, particularly empowering women workers in rural and semi-urban belts.<br>• <b>Decentralized Sector (Handlooms & Powerlooms):</b> Unlike the steel sector which requires massive centralized plants, the textile sector includes handlooms, powerlooms, and mill sectors, allowing widespread grassroots participation.<br>• <b>Major Export Earner:</b> India is one of the world's largest producers of cotton and jute, and a leading exporter of textiles and garments globally, acting as a major foreign exchange earner.<br><b>Confusion Killer:</b><br>• <b>Textile Industry</b> (Largest employer in manufacturing / labor-intensive, spanning millions of artisans, weavers, and mill workers) vs <b>Iron and Steel Industry</b> (Core capital-intensive heavy industry with high output value and heavy machinery investment, but lower absolute headcounts).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Agriculture vs Manufacturing Employment Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume agriculture is an industry or that the iron and steel sector employs more people due to its heavy capital and media visibility.<br><b>Reality:</b> While agriculture is India's absolute largest employment sector overall, <i>within the secondary/industrial sector</i>, the textile industry holds the crown for maximum employment.<br><b>Trap 2: Jute vs Textile Dominance</b> [BPSC / SSC]<br><b>Myth:</b> Because West Bengal and Eastern India have a historically dense cluster of jute mills, candidates often overestimate jute's share in national industrial employment.<br><b>Reality:</b> Jute is regionally prominent in West Bengal, but nationwide aggregate employment is vastly dominated by the cotton and synthetic textile sector.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>दूसरा सबसे बड़ा रोजगार प्रदाता:</b> समग्र आर्थिक पारिस्थितिकी तंत्र में कृषि भारत का सबसे बड़ा आजीविका स्रोत है, लेकिन औद्योगिक क्षेत्रों में कपड़ा और परिधान उद्योग रोजगार सृजन में सर्वोपरि है, जो विशेष रूप से ग्रामीण और अर्ध-शहरी क्षेत्रों में महिला श्रमिकों को सशक्त बनाता है।<br>• <b>विकेंद्रीकृत क्षेत्र (हथकरघा और पावरलूम):</b> इस्पात क्षेत्र के विपरीत जिसके लिए विशाल केंद्रीय संयंत्रों की आवश्यकता होती है, कपड़ा क्षेत्र में हथकरघा, पावरलूम और मिल क्षेत्र शामिल हैं, जो व्यापक जमीनी स्तर की भागीदारी की अनुमति देते हैं।<br>• <b>प्रमुख निर्यातक:</b> भारत कपास और जूट के दुनिया के सबसे बड़े उत्पादकों में से एक है, और वैश्विक स्तर पर वस्त्र और परिधानों का एक प्रमुख निर्यातक है, जो विदेशी मुद्रा अर्जित करने में महत्वपूर्ण भूमिका निभाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कपड़ा उद्योग</b> (विनिर्माण क्षेत्र में सबसे बड़ा नियोक्ता / श्रम-प्रधान, जिसमें लाखों कारीगर, बुनकर और मिल श्रमिक शामिल हैं) बनाम <b>लोहा तथा इस्पात उद्योग</b> (प्रमुख पूंजी-प्रधान भारी उद्योग जिसमें उच्च उत्पादन मूल्य और भारी मशीनरी निवेश होता है, लेकिन कुल कार्यबल कम होता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कृषि बनाम विनिर्माण रोजगार भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि कृषि एक उद्योग है या भारी पूंजी और मीडिया दृश्यता के कारण लोहा और इस्पात क्षेत्र अधिक लोगों को रोजगार देता है।<br><b>सत्य:</b> हालांकि कृषि कुल मिलाकर भारत का सबसे बड़ा रोजगार क्षेत्र है, लेकिन <i>द्वितीयक/औद्योगिक क्षेत्र के भीतर</i>, कपड़ा उद्योग अधिकतम रोजगार के मामले में शीर्ष पर है।<br><b>Trap 2: जूट बनाम कपड़ा प्रभुत्व</b> [BPSC / SSC]<br><b>भ्रम:</b> चूंकि पश्चिम बंगाल और पूर्वी भारत में जूट मिलों का ऐतिहासिक रूप से घना क्लस्टर है, उम्मीदवार अक्सर राष्ट्रीय औद्योगिक रोजगार में जूट की हिस्सेदारी को अधिक आंक लेते हैं।<br><b>सत्य:</b> जूट पश्चिम बंगाल में क्षेत्रीय रूप से प्रमुख है, लेकिन देशव्यापी कुल रोजगार पर कपास और सिंथेटिक कपड़ा क्षेत्र का भारी वर्चस्व है।"
-    },
-    "didYouKnow": {
-      "en": "The Indian textile heritage dates back to the Indus Valley Civilization, where cotton traces have been discovered at archaeological sites like Mehrgarh and Mohenjodaro. Today, India is one of the rare nations capable of producing every single fiber type commercially available, ranging from natural cotton, silk, and wool to advanced synthetics.",
-      "hi": "भारत की वस्त्र विरासत सिंधु घाटी सभ्यता के समय से चली आ रही है, जहाँ मेहरगढ़ और मोहनजोदड़ो जैसे पुरातात्विक स्थलों पर कपास के निशान खोजे गए हैं। आज, भारत उन दुर्लभ देशों में से एक है जो प्राकृतिक कपास, रेशम और ऊन से लेकर उन्नत सिंथेटिक तक व्यावसायिक रूप से उपलब्ध हर एक फाइबर प्रकार का उत्पादन करने में सक्षम है।"
-    }
-  },
-  {
-    "id": "gc_geography_p38_6_6",
-    "subject": "Economy",
-    "topic": "Indian Textile Industry",
-    "source": {
-      "exam": "41st BPSC",
-      "stage": "Pre",
-      "date": "1996",
-      "shift": ""
-    },
-    "exams": [
-      "41st BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1996",
-    "shift": "",
-    "q": {
-      "en": "Which is the oldest large-scale industry in India?",
-      "hi": "भारत में सबसे प्राचीन बृहत-स्तरीय उद्योग है-"
-    },
-    "options": {
-      "en": [
-        "Iron and Steel",
-        "Jute",
-        "Cotton",
-        "Paper"
-      ],
-      "hi": [
-        "लोहा एवं इस्पात",
-        "पटसन",
-        "कपास",
-        "कागज"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept (Historical Roots):</b> The cotton textile industry is the oldest large-scale industry in India, rooted deeply in traditional handloom weaving and later transitioning to modern mechanization during the British colonial era.<br>• <b>Mechanism / Key Facts:</b> The first modern cotton mill in India was established in 1818 at Fort Gloster near Kolkata, though it failed. The true industrial breakthrough came with the successful establishment of the Bombay Spinning and Weaving Co. in 1854 by Cowasji Nanabhoy Davar in Mumbai.<br>• <b>Exam Application:</b> Mumbai (formerly Bombay) became known as the 'Cottonopolis of India' due to favorable humid climate, port facilities, and proximity to black cotton soil (Regur) of the Deccan plateau, a recurring PYQ point in BPSC and SSC exams.",
-      "hi": "• <b>अवधारणा (ऐतिहासिक जड़ें):</b> सूती वस्त्र उद्योग भारत का सबसे पुराना वृहत-स्तरीय (large-scale) उद्योग है, जिसकी जड़ें पारंपरिक हथकरघा बुनाई में हैं और बाद में ब्रिटिश औपनिवेशिक काल के दौरान यह आधुनिक मशीनीकरण में बदला।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारत की पहली आधुनिक सूती मिल 1818 में कोलकाता के पास फोर्ट ग्लास्टर में स्थापित हुई थी, जो असफल रही। वास्तविक औद्योगिक सफलता 1854 में मुंबई में कावासजी नानाभॉय दावर द्वारा 'बॉम्बे स्पिनिंग एंड वीविंग कंपनी' की स्थापना के साथ मिली।<br>• <b>परीक्षा अनुप्रयोग:</b> मुंबई (तत्कालीन बॉम्बे) को अनुकूल आर्द्र जलवायु, बंदरगाह सुविधाओं और दक्कन के पठार की काली कपासी मिट्टी (रेगुर) की निकटता के कारण 'भारत का कॉटनोपोलिस' कहा जाता है, जो BPSC और SSC परीक्षाओं का एक बार-बार पूछा जाने वाला तथ्य है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Iron and Steel):</b> The modern iron and steel industry in India began later with the establishment of the Tata Iron and Steel Company (TISCO) in Jamshedpur in 1907, making it younger than the cotton textile industry. PYQ tests the founding year (1907) and location (Sakchi/Jamshedpur).<br>• <b>Option B (Jute):</b> The modern jute industry began in 1855 with the first mill set up at Rishra near Kolkata on the banks of the Hooghly River, which is later than the initial attempts and establishment of the cotton industry.<br>• <b>Option D (Paper):</b> The modern paper industry in India took formal shape much later with the Bally Mill established near Kolkata in 1867, making it a relatively younger large-scale sector compared to cotton.",
-      "hi": "• <b>विकल्प A (लोहा एवं इस्पात):</b> भारत में आधुनिक लोहा और इस्पात उद्योग की शुरुआत बाद में 1907 में जमशेदपुर में टाटा आयरन एंड स्टील कंपनी (TISCO) की स्थापना के साथ हुई, जो सूती वस्त्र उद्योग से नया है। PYQ में स्थापना वर्ष (1907) और स्थान (साकची/जमशेदपुर) पूछा जाता है।<br>• <b>विकल्प B (पटसन):</b> आधुनिक पटसन उद्योग की शुरुआत 1855 में हुगली नदी के तट पर कोलकाता के पास रिशरा में पहली मिल की स्थापना के साथ हुई थी, जो सूती उद्योग की शुरुआती स्थापना से बाद की है।<br>• <b>विकल्प D (कागज):</b> भारत में आधुनिक कागज उद्योग ने 1867 में कोलकाता के पास स्थापित बाली मिल के साथ काफी बाद में मूर्त रूप लिया, जो कपास की तुलना में एक अपेक्षाकृत नया वृहत-स्तरीय क्षेत्र है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Decentralized Nature:</b> Unlike the iron and steel industry which is strictly localized near raw material and mineral belts (Chota Nagpur plateau), the cotton textile industry is both agro-based and widely dispersed across states like Maharashtra, Gujarat, Tamil Nadu, and Uttar Pradesh.<br>• <b>Employment Generation:</b> The textile sector is the second-largest employment provider in India after agriculture, supporting millions of rural and urban workers, particularly women.<br>• <b>Handloom vs Mill Sector:</b> The Indian textile sector is uniquely divided into organized mill sectors, powerloom sectors, and handloom sectors, with the handloom sector enjoying statutory protection under the Handlooms (Reservation of Articles for Production) Act.<br><b>Confusion Killer:</b><br>• <b>Oldest Large-Scale Industry (Cotton)</b> vs <b>Oldest Plantation Industry (Tea - started in Assam in 1835 by the British)</b> vs <b>Largest Foreign Exchange Earning Traditional Industry (Jute / Handicrafts historically)</b>. Students often confuse 'large-scale manufacturing' with 'plantation' or 'mineral' industries.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Cotton Mill Ever vs First Successful Modern Mill</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants mark 1854 (Mumbai) as the absolute inception of any cotton mill in India.<br><b>Reality:</b> While 1854 marked the first <i>successful</i> commercial modern mill, the very <i>first</i> attempt happened in 1818 at Fort Gloster (Kolkata), though it failed commercially.<br><b>Trap 2: Agro-based Industry Localization Trap</b> [CDS / NDA]<br><b>Myth:</b> Students assume cotton mills are strictly set up only where cotton is grown.<br><b>Reality:</b> Due to the non-weight-losing nature of raw cotton and high humidity helping yarn spinning without snapping, mills flourished in coastal/humid regions like Mumbai and Ahmedabad even when raw cotton had to be transported.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विकेंद्रीकृत प्रकृति:</b> खनिज और कच्चे माल के पास सख्ती से केंद्रित रहने वाले लोहा-इस्पात उद्योग (छोटा नागपुर पठार) के विपरीत, सूती वस्त्र उद्योग कृषि-आधारित है और महाराष्ट्र, गुजरात, तमिलनाडु और उत्तर प्रदेश जैसे राज्यों में फैला हुआ है।<br>• <b>रोज़गार सृजन:</b> कपड़ा क्षेत्र कृषि के बाद भारत में दूसरा सबसे बड़ा रोज़गार प्रदाता है, जो लाखों ग्रामीण और शहरी श्रमिकों, विशेषकर महिलाओं को सहायता प्रदान करता है।<br>• <b>हथकरघा बनाम मिल क्षेत्र:</b> भारतीय कपड़ा क्षेत्र संगठित मिल क्षेत्र, पावरलूम क्षेत्र और हथकरघा क्षेत्र में विभाजित है, जिसमें हथकरघा क्षेत्र को हथकरघा (उत्पादन के लिए वस्तुओं का आरक्षण) अधिनियम के तहत वैधानिक संरक्षण प्राप्त है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सबसे पुराना वृहत-स्तरीय उद्योग (कपास/सूती वस्त्र)</b> बनाम <b>सबसे पुराना बागान उद्योग (चाय - अंग्रेजों द्वारा 1835 में असम में शुरू किया गया)</b>। छात्र 'वृहत-स्तरीय विनिर्माण' और 'बागान या खनिज' उद्योगों के बीच भ्रमित हो जाते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहली सूती मिल बनाम पहली सफल आधुनिक मिल</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र 1854 (मुंबई) को भारत में किसी भी सूती मिल की पूर्ण शुरुआत मानते हैं।<br><b>सत्य:</b> हालांकि 1854 पहली <i>सफल</i> व्यावसायिक आधुनिक मिल थी, लेकिन सबसे पहला <i>प्रयास</i> 1818 में फोर्ट ग्लास्टर (कोलकाता) में हुआ था, जो व्यावसायिक रूप से विफल रहा था।<br><b>ट्रैप 2: कृषि-आधारित उद्योग का स्थानीयकरण</b> [CDS / NDA]<br><b>भ्रम:</b> छात्र मान लेते हैं कि सूती मिलें केवल वहीं स्थापित होती हैं जहाँ कपास उगाई जाती है।<br><b>सत्य:</b> कच्चे कपास के वजन में कमी न आने वाले (non-weight-losing) स्वभाव और उच्च आर्द्रता (humidity) के कारण धागा टूटने से बचता है, इसलिए मुंबई और अहमदाबाद जैसे तटीय/आर्द्र क्षेत्रों में मिलें फलीं-फूलीं, भले ही कच्चा कपास दूर से लाना पड़े।"
-    },
-    "didYouKnow": {
-      "en": "Long before British colonial mechanization, ancient India was the world's undisputed textile superpower, exporting legendary fabrics like Dacca Muslin—so finely woven that a full 50-meter bolt could pass effortlessly through a standard finger ring—making the textile industry the backbone of India's ancient economy.",
-      "hi": "ब्रिटिश औपनिवेशिक मशीनीकरण से बहुत पहले, प्राचीन भारत दुनिया महाशक्ति था और ढाका मलमल जैसे प्रसिद्ध वस्त्रों का निर्यात करता था—जो इतने बारीक बुने होते थे कि 50 मीटर लंबी मलमल की साड़ी आसानी से एक अंगूठी के अंदर से निकल सकती थी।"
-    }
-  },
-  {
-    "id": "gc_history_p59_1_1",
-    "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
-    "source": {
-      "exam": "BPSC TRE 3.0",
-      "stage": "Pre",
-      "date": "July 2024",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC TRE 3.0"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2024",
-    "shift": "",
-    "q": {
-      "en": "What was the impact of railways on Indian industries during the colonial period?",
-      "hi": "औपनिवेशिक काल के दौरान रेलवे का भारतीय उद्योगों पर क्या प्रभाव पड़ा?"
-    },
-    "options": {
-      "en": [
-        "Hindered industrial development by promoting imports",
-        "Encouraged entrepreneurship in remote areas",
-        "Promoted industrial development by providing cheap transport",
-        "More than one of the above",
-        "None of the above"
-      ],
-      "hi": [
-        "आयात को बढ़ावा देकर औद्योगिक विकास में बाधा डाली",
-        "दूरदराज के क्षेत्रों में उद्यमिता को प्रोत्साहित किया गया",
-        "सस्ता परिवहन प्रदान करके औद्योगिक विकास को बढ़ावा दिया",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Colonial Railway Strategy:</b> The introduction of the railway network in British India—initiated formally under Lord Dalhousie in 1853—was primarily engineered to serve British imperial and economic interests rather than native industrialization.<br>• <b>One-Way Free Trade & Deindustrialization:</b> Railways connected India's interior raw material producing regions directly to the export ports (such as Bombay, Calcutta, and Madras). This facilitated the unhindered inflow of cheap, machine-made British manufactured goods into domestic markets while draining essential raw materials (cotton, jute, and food grains) out of the country.<br>• <b>Discriminatory Freight Policy:</b> The freight rate policy adopted by British railway companies was heavily skewed against internal manufacturing. Raw materials were transported to ports at heavily discounted rates, while finished indigenous goods carried within the country faced exorbitant shipping costs, effectively destroying traditional Indian cottage industries and handicrafts.",
-      "hi": "• <b>औपनिवेशिक रेलवे रणनीति:</b> ब्रिटिश भारत में रेलवे नेटवर्क की शुरुआत—जिसे लॉर्ड डलहौजी के अधीन 1853 में औपचारिक रूप से आगे बढ़ाया गया—मुख्य रूप से देशी औद्योगीकरण के बजाय ब्रिटिश साम्राज्य और आर्थिक हितों की सेवा के लिए की गई थी।<br>• <b>एकतरफा मुक्त व्यापार और विऔद्योगीकरण:</b> रेलवे ने भारत के आंतरिक कच्चे माल उत्पादक क्षेत्रों को सीधे निर्यात बंदरगाहों (जैसे बॉम्बे, कलकत्ता और मद्रास) से जोड़ दिया। इससे घरेलू बाजारों में सस्ते, मशीन-निर्मित ब्रिटिश निर्मित सामानों का अबाध प्रवाह सुगम हुआ, जबकि देश से आवश्यक कच्चे माल (कपास, जूट और खाद्यान्न) बाहर निकाले गए।<br>• <b>भेदभावपूर्ण मालभाड़ा नीति:</b> ब्रिटिश रेलवे कंपनियों द्वारा अपनाई गई मालभाड़ा नीति घरेलू विनिर्माण के खिलाफ भारी रूप से पक्षपाती थी। कच्चे माल को भारी छूट वाली दरों पर बंदरगाहों तक पहुँचाया जाता था, जबकि देश के भीतर ले जाए जाने वाले तैयार स्वदेशी सामानों पर अत्यधिक शिपिंग शुल्क लगता था, जिससे पारंपरिक भारतीय कुटीर उद्योगों और हस्तशिल्प का प्रभावी ढंग से विनाश हुआ।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Encouraged entrepreneurship in remote areas):</b> Colonial railways bypassed regional industrial integration; instead of boosting remote local entrepreneurship, they integrated interior markets merely as captive consumers for Manchester goods and suppliers of cheap agrarian raw materials.<br>• <b>Option C (Promoted industrial development by providing cheap transport):</b> While transport was cheap for British imperial trade and troop movement, discriminatory freight structures penalized domestic producers, causing systematic deindustrialization rather than growth.<br>• <b>Option D (More than one of the above):</b> Incorrect because only Option A correctly identifies the negative colonial impact on Indian industries, making options B and C factually invalid.<br>• <b>Option E (None of the above):</b> Incorrect because Option A accurately represents the established historical consensus regarding colonial railway economics.",
-      "hi": "• <b>विकल्प B (दूरदराज के क्षेत्रों में उद्यमिता को प्रोत्साहित किया गया):</b> औपनिवेशिक रेलवे ने क्षेत्रीय औद्योगिक एकीकरण की उपेक्षा की; दूरदराज के स्थानीय उद्यम को बढ़ावा देने के बजाय, उन्होंने आंतरिक बाजारों को केवल मैनचेस्टर के सामानों के लिए कैदियों के रूप में और सस्ते कृषि कच्चे माल के आपूर्तिकर्ताओं के रूप में एकीकृत किया।<br>• <b>विकल्प C (सस्ता परिवहन प्रदान करके औद्योगिक विकास को बढ़ावा दिया):</b> हालांकि ब्रिटिश शाही व्यापार और सेना की आवाजाही के लिए परिवहन सस्ता था, लेकिन भेदभावपूर्ण मालभाड़ा संरचनाओं ने घरेलू उत्पादकों को दंडित किया, जिससे विकास के बजाय व्यवस्थित विऔद्योगीकरण हुआ।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि केवल विकल्प A भारतीय उद्योगों पर नकारात्मक औपनिवेशिक प्रभाव की सही पहचान करता है, जिससे विकल्प B और C तथ्यात्मक रूप से अमान्य हो जाते हैं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि विकल्प A औपनिवेशिक रेलवे अर्थशास्त्र के संबंध में स्थापित ऐतिहासिक सर्वसम्मति का सटीक प्रतिनिधित्व करता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Strategic Imperial Motive:</b> British capital invested in Indian railways was guaranteed a minimum return (often 5%) from Indian revenues, shifting financial risk to Indian taxpayers while profits flowed to British shareholders.<br>• <b>Classic Deindustrialization:</b> The synergy of steamships and railways dismantled India's self-sufficient village economy, converting a premier global exporter of finished textiles into a net exporter of raw produce.<br><b>Confusion Killer:</b><br>• <b>Colonial Railway Economic Impact</b> (promoted British imports, drained raw materials, caused deindustrialization) vs <b>Post-Independence Railway Economic Impact</b> (integrated domestic markets, moved heavy industrial coal/iron ore, and supported nation-building PSU heavy industries).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Modernization vs Exploitation Fallacy</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants assume that because railways represented high-tech modernization infrastructure, their primary socioeconomic outcome in colonial India must have been progressive and industrializing.<br><b>Reality:</b> Historians (such as Dadabhai Naoroji and R.C. Dutt) established that colonial infrastructure operated as a 'free gift' to foreign capital, designed explicitly to suck wealth out of the colony and suppress domestic manufacturing.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>रणनीतिक शाही उद्देश्य:</b> भारतीय रेलवे में निवेश की गई ब्रिटिश पूंजी को भारतीय राजस्व से न्यूनतम रिटर्न (अक्सर 5%) की गारंटी दी गई थी, जिससे वित्तीय जोखिम भारतीय करदाताओं पर स्थानांतरित हो गया जबकि मुनाफा ब्रिटिश शेयरधारकों के पास गया।<br>• <b>शास्त्रीय विऔद्योगीकरण:</b> स्टीमशिप और रेलवे के तालमेल ने भारत की आत्मनिर्भर ग्रामीण अर्थव्यवस्था को नष्ट कर दिया, जिससे तैयार कपड़ों के एक प्रमुख वैश्विक निर्यातक को कच्चे माल के शुद्ध निर्यातक में बदल दिया गया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>औपनिवेशिक रेलवे का आर्थिक प्रभाव</b> (ब्रिटिश आयात को बढ़ावा दिया, कच्चे माल की निकासी की, विऔद्योगीकरण का कारण बना) बनाम <b>स्वतंत्रता के बाद का रेलवे का आर्थिक प्रभाव</b> (घरेलू बाजारों को एकीकृत किया, भारी औद्योगिक कोयला/लोह अयस्क को स्थानांतरित किया, और राष्ट्र-निर्माण भारी उद्योगों का समर्थन किया)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: आधुनिकीकरण बनाम शोषण भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि चूँकि रेलवे ने उच्च-तकनीकी आधुनिकीकरण के बुनियादी ढाँचे का प्रतिनिधित्व किया था, इसलिए औपनिवेशिक भारत में उनका प्राथमिक सामाजिक-आर्थिक परिणाम प्रगतिशील और औद्योगिकीकरण वाला रहा होगा।<br><b>सत्य:</b> इतिहासकारों (जैसे दादाभाई नौरोजी और आर.सी. दत्त) ने स्थापित किया कि औपनिवेशिक बुनियादी ढाँचा विदेशी पूंजी के लिए एक 'मुफ्त उपहार' के रूप में संचालित था, जिसे colony से धन बाहर निकालने और घरेलू विनिर्माण को दबाने के लिए स्पष्ट रूप से डिज़ाइन किया गया था।"
-    },
-    "didYouKnow": {
-      "en": "• <b>Guaranteed Returns & Zero Financial Risk:</b> British investors in Indian railways enjoyed a state-guaranteed interest of 5 percent on their capital, paid directly from Indian tax revenues regardless of whether the rail lines turned a profit or a loss.<br>• <b>Strategic Troop Movement Priority:</b> Following the Revolt of 1857, railway expansion was aggressively accelerated not for public convenience or trade integration, but to ensure rapid mobilization of British military troops to any troubled interior district within hours.",
-      "hi": "• <b>गारंटीशुदा रिटर्न और शून्य वित्तीय जोखिम:</b> भारतीय रेलवे में ब्रिटिश निवेशकों ने अपनी पूंजी पर 5 प्रतिशत के राज्य-गारंटीशुदा ब्याज का आनंद लिया, जिसका भुगतान सीधे भारतीय कर राजस्व से किया जाता था, चाहे रेल लाइनों को लाभ हुआ हो या हानि।<br>• <b>रणनीतिक सेना आवाजाही प्राथमिकता:</b> 1857 के विद्रोह के बाद, जनता की सुविधा या व्यापार एकीकरण के लिए नहीं, बल्कि किसी भी अशांत आंतरिक जिले में कुछ ही घंटों के भीतर ब्रिटिश सैनिकों की तीव्र गतिशीलता सुनिश्चित करने के लिए रेलवे विस्तार को आक्रामक रूप से तेज किया गया था।"
-    }
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p1_1_1",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2795,12 +2193,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Why India Enacted CAROTAR, 2020:</b> Following surges in imports of electronics, metals, and palm oil products routed through FTA partners (especially ASEAN nations) with minimal local value addition, India shifted the burden of origin verification onto importers via CAROTAR 2020 to curb 'trade deflection'.<br>• <b>Digital Certificate of Origin:</b> India's DGFT operates a centralized electronic Common Digital Platform for Certificates of Origin, enabling exporters to obtain verifiable e-CoOs across multiple FTAs without physical paperwork.",
       "hi": "• <b>CAROTAR, 2020 लाने का मुख्य कारण:</b> कई गैर-FTA देशों के उत्पाद (जैसे इलेक्ट्रॉनिक्स व धातुएँ) न्यूनतम मूल्य संवर्धन के साथ FTA साझेदार देशों के रास्ते भारत में शून्य शुल्क पर आ रहे थे; इस 'व्यापार विचलन' (Trade Deflection) को रोकने हेतु भारत ने 2020 में आयातकों पर उत्पत्ति प्रमाणित करने की सख्त जिम्मेदारी तय की।<br>• <b>डिजिटल उत्पत्ति प्रमाण-पत्र:</b> भारतीय निर्यातकों की सुविधा के लिए DGFT एक एकीकृत कॉमन डिजिटल प्लेटफॉर्म के माध्यम से सभी प्रमुख FTAs हेतु इलेक्ट्रॉनिक Certificate of Origin (e-CoO) जारी करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p1_2_2",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam Pre",
@@ -2850,12 +2249,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Evolution of Base Years:</b> India has updated its GDP base year six times since independence: 1948–49, 1960–61, 1970–71, 1980–81, 1993–94, 2004–05, and the current base year of 2011–12.<br>• <b>First National Income Estimate:</b> Dadabhai Naoroji prepared the first national income estimate of India in 1867–68 in his book <i>Poverty and Un-British Rule in India</i>, calculating a per capita income of ₹20.",
       "hi": "• <b>आधार वर्ष का इतिहास:</b> स्वतंत्रता के बाद से भारत ने छह बार जीडीपी आधार वर्ष बदला है: 1948–49, 1960–61, 1970–71, 1980–81, 1993–94, 2004–05, और वर्तमान में 2011–12।<br>• <b>प्रथम राष्ट्रीय आय अनुमान:</b> दादाभाई नौरोजी ने 1867–68 में अपनी पुस्तक <i>Poverty and Un-British Rule in India</i> में भारत की पहली राष्ट्रीय आय का अनुमान लगाया था, जिसमें प्रति व्यक्ति आय ₹20 बताई गई थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p1_3_3",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2903,12 +2303,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Ragnar Nurkse's Vicious Circle of Poverty:</b> Economist Ragnar Nurkse demonstrated that underdeveloped countries suffer from low productivity → low real income → low savings → low investment → low capital formation → low productivity.<br>• <b>V.K.R.V. Rao's Pioneer Work:</b> Prof. V.K.R.V. Rao was the first economist to apply scientific national income accounting techniques to India in 1931–32.",
       "hi": "• <b>नर्क्स का गरीबी का दुष्चक्र (Vicious Circle of Poverty):</b> अर्थशास्त्री राग्नार नर्क्स ने दर्शाया था कि अल्पविकसित देशों में कम उत्पादकता → कम वास्तविक आय → कम बचत → कम निवेश → पूँजी निर्माण की कमी → कम उत्पादकता का दुष्चक्र चलता है।<br>• <b>वी.के.आर.वी. राव का योगदान:</b> प्रो. वी.के.आर.वी. राव 1931–32 में भारत में वैज्ञानिक राष्ट्रीय आय लेखांकन पद्धतियों का उपयोग करने वाले पहले अर्थशास्त्री थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p1_4_4",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2956,12 +2357,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Hindu Rate of Growth':</b> Coined by economist Raj Krishna in 1978, this term described the low annual growth rate of the Indian economy (around 3.5%) between the 1950s and 1980s, contrasting it with the high-growth 'Asian Tigers'.<br>• <b>1991 Turning Point:</b> The Balance of Payments (BoP) crisis forced India to abandon the 'License Raj' and move toward the LPG (Liberalization, Privatization, Globalization) model, which finally broke the cycle of structural stagnation.",
       "hi": "• <b>'हिंदू विकास दर':</b> अर्थशास्त्री राज कृष्ण द्वारा 1978 में गढ़ा गया यह शब्द 1950 से 1980 के दशक के बीच भारतीय अर्थव्यवस्था की कम वार्षिक विकास दर (लगभग 3.5%) का वर्णन करता है, जो 'एशियन टाइगर्स' की उच्च विकास दर के विपरीत थी।<br>• <b>1991 का मोड़:</b> भुगतान संतुलन (BoP) संकट ने भारत को 'लाइसेंस राज' छोड़ने और LPG (उदारीकरण, निजीकरण, वैश्वीकरण) मॉडल की ओर बढ़ने के लिए मजबूर किया, जिसने अंततः संरचनात्मक ठहराव के चक्र को तोड़ दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p1_5_5",
     "subject": "Economy",
-    "topic": "Sectors of Indian Economy (Services)",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3009,12 +2411,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Lewis Turning Point:</b> This is the theoretical point in a developing economy where surplus labor from the agricultural sector is exhausted, causing wages to rise rapidly as the industrial sector must compete for workers.<br>• <b>Agricultural Disguised Unemployment:</b> A phenomenon where more people are engaged in farming than required, meaning the marginal productivity of the additional workers is zero—a classic symptom of a labor-surplus economy.",
       "hi": "• <b>लुईस टर्निंग पॉइंट:</b> यह एक विकासशील अर्थव्यवस्था में वह सैद्धांतिक बिंदु है जहाँ कृषि क्षेत्र से अतिरिक्त श्रम समाप्त हो जाता है, जिससे वेतन में तेजी से वृद्धि होती है क्योंकि औद्योगिक क्षेत्र को श्रमिकों के लिए प्रतिस्पर्धा करनी पड़ती है।<br>• <b>कृषि प्रच्छन्न बेरोजगारी:</b> एक ऐसी घटना जहाँ खेती में आवश्यकता से अधिक लोग लगे होते हैं, जिसका अर्थ है कि अतिरिक्त श्रमिकों की सीमांत उत्पादकता शून्य है—यह श्रम-अधिक्य अर्थव्यवस्था का एक क्लासिक लक्षण है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p2_1_6",
     "subject": "Economy",
-    "topic": "National Income (GDP & GNP)",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3062,12 +2465,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Turning Point:</b> India's economic liberalization in 1991, triggered by a severe Balance of Payments (BoP) crisis, dismantled the 'License Raj' and opened the economy to global competition, setting the stage for India's climb into the top 5 global economies.<br>• <b>GDP Etymology:</b> The concept of GDP was first developed by Simon Kuznets for a US Congress report in 1934, though he warned against using it as a sole measure of national welfare.",
       "hi": "• <b>1991 का टर्निंग पॉइंट:</b> 1991 में भुगतान संतुलन (BoP) के गंभीर संकट के कारण भारत के आर्थिक उदारीकरण ने 'लाइसेंस राज' को समाप्त कर दिया और अर्थव्यवस्था को वैश्विक प्रतिस्पर्धा के लिए खोल दिया, जिसने भारत के शीर्ष 5 वैश्विक अर्थव्यवस्थाओं में शामिल होने की नींव रखी।<br>• <b>जीडीपी शब्द की उत्पत्ति:</b> जीडीपी की अवधारणा पहली बार 1934 में अमेरिकी कांग्रेस की रिपोर्ट के लिए साइमन कुजनेट्स द्वारा विकसित की गई थी, हालांकि उन्होंने इसे राष्ट्रीय कल्याण के एकमात्र उपाय के रूप में उपयोग करने के खिलाफ चेतावनी दी थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p2_2_7",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3117,12 +2521,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Crisis Trigger:</b> The crisis was precipitated by the Gulf War (1990), which caused oil prices to spike and reduced remittances from Indian workers in the Middle East, leaving India with only about 1.2 billion in reserves.<br>• <b>Gold Pledging:</b> To secure an emergency loan from the IMF, the RBI had to airlift 47 tonnes of gold to the Bank of England and the Union Bank of Switzerland as collateral, a move that shocked the nation and catalyzed the reform process.",
       "hi": "• <b>1991 संकट का कारण:</b> यह संकट खाड़ी युद्ध (1990) के कारण शुरू हुआ, जिससे तेल की कीमतें बढ़ गईं और मध्य पूर्व में काम करने वाले भारतीय श्रमिकों से मिलने वाली विदेशी मुद्रा (रेमिटेंस) कम हो गई, जिससे भारत के पास केवल 1.2 बिलियन डॉलर का भंडार बचा था।<br>• <b>सोना गिरवी रखना:</b> IMF से आपातकालीन ऋण सुरक्षित करने के लिए, RBI को 47 टन सोना बैंक ऑफ इंग्लैंड और यूनियन बैंक ऑफ स्विट्जरलैंड में गिरवी रखना पड़ा, जिसने पूरे देश को झकझोर दिया और सुधार प्रक्रिया को तेज कर दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p2_3_8",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3170,12 +2575,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'License Raj' Legacy:</b> Before 1991, an entrepreneur needed government approval for almost every business decision, including capacity expansion and product diversification, which stifled innovation.<br>• <b>Gold Pledging:</b> To secure an emergency loan from the IMF during the 1991 crisis, the RBI had to airlift 47 tonnes of gold to the Bank of England and the Union Bank of Switzerland as collateral.",
       "hi": "• <b>'लाइसेंस राज' की विरासत:</b> 1991 से पहले, एक उद्यमी को क्षमता विस्तार और उत्पाद विविधीकरण सहित लगभग हर व्यावसायिक निर्णय के लिए सरकार की मंजूरी की आवश्यकता होती थी, जिसने नवाचार को बाधित किया था।<br>• <b>सोना गिरवी रखना:</b> 1991 के संकट के दौरान IMF से आपातकालीन ऋण सुरक्षित करने के लिए, RBI को 47 टन सोना बैंक ऑफ इंग्लैंड और यूनियन बैंक ऑफ स्विट्जरलैंड में गिरवी के रूप में हवाई मार्ग से भेजना पड़ा था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p2_4_9",
     "subject": "Economy",
-    "topic": "Sectors of Indian Economy (Services)",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -3223,12 +2629,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Back Office' Revolution:</b> The 1990s saw the rise of India as a global hub for IT services, primarily because the cost of skilled software engineers in India was a fraction of those in the US, leading to massive outsourcing.<br>• <b>WTO and Agriculture:</b> The Agreement on Agriculture (AoA) under the WTO has often been a point of contention for India, as it limits the government's ability to provide price support to farmers compared to the massive subsidies provided by developed nations.",
       "hi": "• <b>'बैक ऑफिस' क्रांति:</b> 1990 के दशक में भारत आईटी सेवाओं के लिए एक वैश्विक केंद्र के रूप में उभरा, मुख्य रूप से इसलिए क्योंकि भारत में कुशल सॉफ्टवेयर इंजीनियरों की लागत अमेरिका की तुलना में बहुत कम थी, जिससे बड़े पैमाने पर आउटसोर्सिंग हुई।<br>• <b>WTO और कृषि:</b> WTO के तहत कृषि पर समझौता (AoA) अक्सर भारत के लिए विवाद का विषय रहा है, क्योंकि यह विकसित देशों द्वारा प्रदान की जाने वाली भारी सब्सिडी की तुलना में किसानों को मूल्य समर्थन प्रदान करने की सरकार की क्षमता को सीमित करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p2_5_10",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3276,12 +2683,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Gold Pledge (1991):</b> To avoid a sovereign default during the 1991 crisis, the Reserve Bank of India had to airlift 47 tonnes of gold to the Bank of England and the Union Bank of Switzerland as collateral to secure emergency loans.<br>• <b>License Raj:</b> Before 1991, an entrepreneur needed government approval for almost every business decision, including capacity expansion and product diversification, which stifled competition and innovation.",
       "hi": "• <b>स्वर्ण गिरवी (1991):</b> 1991 के संकट के दौरान संप्रभु डिफ़ॉल्ट से बचने के लिए, भारतीय रिज़र्व बैंक को आपातकालीन ऋण सुरक्षित करने के लिए 47 टन सोना बैंक ऑफ़ इंग्लैंड और यूनियन बैंक ऑफ़ स्विट्ज़रलैंड में गिरवी रखना पड़ा था।<br>• <b>लाइसेंस राज:</b> 1991 से पहले, एक उद्यमी को क्षमता विस्तार और उत्पाद विविधीकरण सहित लगभग हर व्यावसायिक निर्णय के लिए सरकारी अनुमोदन की आवश्यकता होती थी, जिसने प्रतिस्पर्धा और नवाचार को बाधित किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p2_6_11",
     "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3329,12 +2737,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Infrastructure Etymology:</b> The term 'infrastructure' originated in the late 19th century, derived from the French 'infra' (below) and 'structure', originally referring to the physical installations (like railway beds) that form the foundation of a system.<br>• <b>Development Shift:</b> Post-1991, India shifted focus from purely state-led economic infrastructure to Public-Private Partnerships (PPP) to bridge the massive funding gap in sectors like highways and power.",
       "hi": "• <b>अधिसंरचना की व्युत्पत्ति:</b> 'इन्फ्रास्ट्रक्चर' शब्द 19वीं सदी के अंत में फ्रांसीसी शब्द 'इन्फ्रा' (नीचे) और 'स्ट्रक्चर' से निकला है, जो मूल रूप से उन भौतिक प्रतिष्ठानों (जैसे रेलवे बेड) को संदर्भित करता है जो किसी प्रणाली की नींव बनाते हैं।<br>• <b>विकास में बदलाव:</b> 1991 के बाद, भारत ने राजमार्गों और बिजली जैसे क्षेत्रों में भारी फंडिंग अंतर को पाटने के लिए पूरी तरह से राज्य के नेतृत्व वाली आर्थिक अधिसंरचना से सार्वजनिक-निजी भागीदारी (PPP) की ओर रुख किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p2_7_12",
     "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3382,12 +2791,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Infrastructure Etymology:</b> The term 'infrastructure' originated in the late 19th century from the French 'infra' (below) and 'structure', originally referring to the permanent installations (like roadbeds) that form the foundation for a system.<br>• <b>The Digital Shift:</b> In the 21st century, telecommunication has evolved from a luxury service to a 'public good' infrastructure, essential for financial inclusion through digital payments and government service delivery (e-Governance).",
       "hi": "• <b>अधिसंरचना की व्युत्पत्ति:</b> 'अधिसंरचना' (Infrastructure) शब्द 19वीं सदी के अंत में फ्रेंच शब्द 'infra' (नीचे) और 'structure' से आया है, जो मूल रूप से उन स्थायी प्रतिष्ठानों (जैसे सड़क का आधार) को संदर्भित करता है जो किसी प्रणाली की नींव बनाते हैं।<br>• <b>डिजिटल बदलाव:</b> 21वीं सदी में, दूर-संचार एक विलासितापूर्ण सेवा से बदलकर एक 'सार्वजनिक वस्तु' अधिसंरचना बन गया है, जो डिजिटल भुगतान और सरकारी सेवा वितरण (ई-गवर्नेंस) के माध्यम से वित्तीय समावेशन के लिए आवश्यक है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p2_8_13",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3435,12 +2845,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Industrial Licensing Era:</b> The joint sector was a strategic tool during the 'License Raj' (pre-1991) to allow the government to monitor and guide private capital toward national priorities like infrastructure and heavy industry.<br>• <b>Evolution of Ownership:</b> Many joint sector companies were formed by converting private firms into joint ventures to prevent the concentration of economic power, a core concern of the 1960s Indian economic policy.",
       "hi": "• <b>औद्योगिक लाइसेंसिंग युग:</b> संयुक्त क्षेत्र 'लाइसेंस राज' (1991 से पहले) के दौरान एक रणनीतिक उपकरण था, ताकि सरकार निजी पूंजी की निगरानी कर सके और उसे बुनियादी ढांचे और भारी उद्योग जैसी राष्ट्रीय प्राथमिकताओं की ओर निर्देशित कर सके।<br>• <b>स्वामित्व का विकास:</b> कई संयुक्त क्षेत्र की कंपनियां निजी फर्मों को संयुक्त उद्यमों में बदलकर बनाई गई थीं ताकि आर्थिक शक्ति के संकेंद्रण को रोका जा सके, जो 1960 के दशक की भारतीय आर्थिक नीति की एक मुख्य चिंता थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p3_1_1",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Pre",
@@ -3490,12 +2901,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>P.C. Mahalanobis Legacy:</b> The Central Statistical Organisation (CSO) was established in 1951 under the guidance of Prof. Prasanta Chandra Mahalanobis, the architect of India's Second Five-Year Plan and a pioneer of modern Indian statistics.<br>• <b>National Statistics Day:</b> India celebrates National Statistics Day on 29th June every year, marking the birth anniversary of Prof. Mahalanobis to acknowledge his immense contribution to the national statistical system.",
       "hi": "• <b>पी.सी. महालनोबिस की विरासत:</b> केंद्रीय सांख्यिकी संगठन (CSO) की स्थापना 1951 में प्रोफेसर प्रशांत चंद्र महालनोबिस के मार्गदर्शन में हुई थी, जो भारत की दूसरी पंचवर्षीय योजना के वास्तुकार और आधुनिक भारतीय सांख्यिकी के जनक थे।<br>• <b>राष्ट्रीय सांख्यिकी दिवस:</b> भारत हर साल 29 जून को राष्ट्रीय सांख्यिकी दिवस मनाता है, जो प्रोफेसर महालनोबिस की जयंती है, ताकि राष्ट्रीय सांख्यिकीय प्रणाली में उनके योगदान को सम्मानित किया जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p3_2_2",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3546,12 +2958,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>29 June — National Statistics Day:</b> India celebrates National Statistics Day every year on 29 June to honour the birth anniversary of <b>Prof. P.C. Mahalanobis</b> ('Father of Indian Statistics'), who founded ISI Kolkata (1931), chaired the National Income Committee (1949), and shaped the Second Five-Year Plan.<br>• <b>2015 GDP Calculation Shift:</b> Until 2015, India's headline growth rate used GDP at Factor Cost; in January 2015, CSO shifted the headline indicator to <b>GDP at Market Prices</b> alongside sector-wise <b>GVA at Basic Prices</b>.",
       "hi": "• <b>29 जून — राष्ट्रीय सांख्यिकी दिवस:</b> प्रतिवर्ष 29 जून को 'भारतीय सांख्यिकी के जनक' <b>प्रो. पी.सी. महालनोबिस</b> की जयंती पर राष्ट्रीय सांख्यिकी दिवस मनाया जाता है, जिन्होंने 1931 में ISI कोलकाता की स्थापना की और 1949 की राष्ट्रीय आय समिति की अध्यक्षता की।<br>• <b>2015 में GDP मापन पद्धति में बदलाव:</b> 2015 से पहले भारत की मुख्य आर्थिक वृद्धि दर 'साधन लागत पर GDP' (GDP at Factor Cost) से मापी जाती थी; जनवरी 2015 में CSO ने इसे बदलकर <b>बाजार मूल्य पर GDP</b> तथा क्षेत्रवार <b>आधारभूत मूल्य पर GVA</b> लागू किया।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p3_3_3",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -3602,12 +3015,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Rangarajan Commission & Statistical Reforms:</b> The <b>C. Rangarajan Commission (2001)</b> recommended establishing a permanent <b>National Statistical Commission (NSC)</b> (set up in 2005–06) and strengthening central statistical coordination—paving the way for the eventual 2019 merger of CSO and NSSO into the NSO.<br>• <b>Start of Annual National Accounts (1956):</b> Following the 1951 and 1954 reports of the Mahalanobis-led National Income Committee, CSO began publishing India's official annual National Accounts Statistics (White Papers on National Income) regularly from 1956 onward.",
       "hi": "• <b>सी. रंगराजन आयोग एवं सांख्यिकी सुधार:</b> <b>सी. रंगराजन आयोग (2001)</b> की सिफारिशों के आधार पर स्थायी <b>राष्ट्रीय सांख्यिकी आयोग (NSC, 2005–06)</b> की स्थापना हुई और सांख्यिकी समन्वय को सुदृढ़ किया गया, जिसने आगे चलकर 2019 में CSO व NSSO के विलय (NSO) की नींव रखी।<br>• <b>वार्षिक राष्ट्रीय लेखा प्रकाशन की शुरुआत (1956):</b> महालनोबिस की अध्यक्षता वाली राष्ट्रीय आय समिति की 1951 व 1954 की रिपोर्टों के बाद, CSO ने वर्ष 1956 से नियमित रूप से भारत की वार्षिक राष्ट्रीय लेखा सांख्यिकी (श्वेत पत्र) प्रकाशित करना प्रारंभ किया।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p3_4_4",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -3655,12 +3069,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Turning Point:</b> The 1991 Balance of Payments (BoP) crisis forced India to move away from the 'License Raj' and adopt Liberalization, Privatization, and Globalization (LPG) reforms, which accelerated the shift from an agriculture-dominated economy to a service-led growth model.<br>• <b>Sectoral Shift:</b> India is a unique case in economic history where it bypassed the traditional 'Industrialization' phase of development, moving directly from an agrarian economy to a service-oriented economy.",
       "hi": "• <b>1991 का मोड़:</b> 1991 के भुगतान संतुलन (BoP) संकट ने भारत को 'लाइसेंस राज' से दूर होने और उदारीकरण, निजीकरण और वैश्वीकरण (LPG) सुधारों को अपनाने के लिए मजबूर किया, जिसने कृषि-प्रधान अर्थव्यवस्था से सेवा-आधारित विकास मॉडल की ओर बदलाव को गति दी।<br>• <b>क्षेत्रीय बदलाव:</b> भारत आर्थिक इतिहास में एक अनूठा मामला है जहाँ इसने विकास के पारंपरिक 'औद्योगीकरण' चरण को दरकिनार कर दिया और सीधे कृषि अर्थव्यवस्था से सेवा-उन्मुख अर्थव्यवस्था की ओर बढ़ गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p3_5_5",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -3708,12 +3123,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Turning Point:</b> The 1991 Balance of Payments (BoP) crisis forced India to abandon the 'License Raj' and adopt LPG (Liberalization, Privatization, Globalization) reforms, which shifted the economy from a low-growth 'Hindu Rate of Growth' (approx. 3.5%) to a high-growth trajectory.<br>• <b>GNP vs GDP Shift:</b> Before 2015, India primarily used GDP at Factor Cost to measure economic performance. The shift to GVA (Gross Value Added) at Basic Prices was implemented to better capture the value added by different sectors of the economy, excluding indirect taxes and including subsidies.",
       "hi": "• <b>1991 का निर्णायक मोड़:</b> 1991 के भुगतान संतुलन (BoP) संकट ने भारत को 'लाइसेंस राज' छोड़ने और LPG (उदारीकरण, निजीकरण, वैश्वीकरण) सुधारों को अपनाने के लिए मजबूर किया, जिसने अर्थव्यवस्था को निम्न-विकास दर 'हिंदू रेट ऑफ ग्रोथ' (लगभग 3.5%) से उच्च-विकास पथ पर स्थानांतरित कर दिया।<br>• <b>GNP बनाम GDP बदलाव:</b> 2015 से पहले, भारत मुख्य रूप से आर्थिक प्रदर्शन को मापने के लिए 'कारक लागत पर GDP' का उपयोग करता था। 'मूल्यवर्धित सकल' (GVA) पर बदलाव को इसलिए लागू किया गया ताकि अर्थव्यवस्था के विभिन्न क्षेत्रों द्वारा जोड़े गए मूल्य को बेहतर ढंग से समझा जा सके, जिसमें अप्रत्यक्ष करों को हटाकर और सब्सिडी को शामिल किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p3_6_6",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -3763,12 +3179,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Shadow' Economy:</b> The unorganized sector is often referred to as the 'shadow' or 'black' economy in some contexts, not because all activities are illegal, but because they remain 'in the shadows' of official government records and tax nets.<br>• <b>GDP vs GVA:</b> Since 2015, India shifted its primary measure of economic growth from GDP at factor cost to <b>Gross Value Added (GVA) at basic prices</b>, which better captures the value added by different sectors, including the informal ones, by excluding indirect taxes and including subsidies.",
       "hi": "• <b>'छाया' अर्थव्यवस्था:</b> असंगठित क्षेत्र को अक्सर कुछ संदर्भों में 'छाया' या 'काली' अर्थव्यवस्था कहा जाता है, इसलिए नहीं कि सभी गतिविधियाँ अवैध हैं, बल्कि इसलिए कि वे आधिकारिक सरकारी रिकॉर्ड और कर के दायरे से बाहर रहती हैं।<br>• <b>GDP बनाम GVA:</b> 2015 से, भारत ने अपनी आर्थिक विकास की प्राथमिक माप को फैक्टर कॉस्ट पर GDP से बदलकर <b>बेसिक कीमतों पर सकल मूल्य वर्धित (GVA)</b> कर दिया है, जो अप्रत्यक्ष करों को हटाकर और सब्सिडी को शामिल करके अनौपचारिक क्षेत्रों सहित विभिन्न क्षेत्रों द्वारा जोड़े गए मूल्य को बेहतर ढंग से दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p3_7_7",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -3818,12 +3235,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin of National Accounting:</b> Simon Kuznets developed the modern concept of GDP for a US Congressional report in 1934 and later won the Nobel Prize in Economics in 1971.<br>• <b>Green GDP Concept:</b> Green GDP adjusts standard GDP by subtracting the monetary costs of environmental degradation and natural resource depletion.",
       "hi": "• <b>राष्ट्रीय लेखांकन का इतिहास:</b> साइमन कुज़नेट्स ने 1934 में अमेरिकी कांग्रेस की रिपोर्ट के लिए जीडीपी की आधुनिक अवधारणा विकसित की थी और 1971 में अर्थशास्त्र का नोबेल पुरस्कार प्राप्त किया।<br>• <b>ग्रीन जीडीपी (Green GDP):</b> ग्रीन जीडीपी मानक जीडीपी में से पर्यावरण नुकसान और प्राकृतिक संसाधनों के क्षय की लागत को घटाकर गणना करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p4_1_8",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3873,12 +3291,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of the Term:</b> Prof. Raj Krishna used the term 'Hindu rate of growth' to highlight the paradox of India's slow growth despite high savings and investment rates, ironically contrasting it with the faster growth rates of other developing nations at the time.<br>• <b>The 1991 Turning Point:</b> The 1991 Balance of Payments (BoP) crisis forced India to abandon the restrictive 'License Raj' system, marking the definitive end of the 'Hindu rate of growth' era and the beginning of a market-oriented economic structure.",
       "hi": "• <b>शब्द की व्युत्पत्ति:</b> प्रो. राज कृष्ण ने 'हिंदू वृद्धि दर' शब्द का उपयोग उच्च बचत और निवेश दरों के बावजूद भारत की धीमी वृद्धि के विरोधाभास को उजागर करने के लिए किया था, जो उस समय अन्य विकासशील देशों की तुलना में काफी कम थी।<br>• <b>1991 का टर्निंग पॉइंट:</b> 1991 के भुगतान संतुलन (BoP) संकट ने भारत को प्रतिबंधात्मक 'लाइसेंस राज' प्रणाली को छोड़ने के लिए मजबूर किया, जिसने 'हिंदू वृद्धि दर' के युग का निश्चित अंत और बाजार-उन्मुख आर्थिक संरचना की शुरुआत की।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p4_2_9",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3928,12 +3347,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>First Estimate of National & Per Capita Income:</b> Dadabhai Naoroji made the very first attempt to calculate India's national income and per capita income in his 1868 book <i>Poverty and Un-British Rule in India</i>, estimating per capita income at ₹20 per year.<br>• <b>First Scientific Estimation:</b> Dr. V.K.R.V. Rao carried out the first scientific estimation of national income in India for the year 1931–32 using structural sector-wise accounting.",
       "hi": "• <b>राष्ट्रीय आय का पहला अनुमान:</b> दादाभाई नौरोजी ने 1868 में अपनी पुस्तक <i>पावर्टी एंड अन-ब्रिटिश रूल इन इंडिया</i> में भारत की राष्ट्रीय आय और प्रति व्यक्ति आय का पहला अनुमान लगाया था, जो ₹20 प्रति वर्ष था।<br>• <b>पहला वैज्ञानिक अनुमान:</b> डॉ. वी.के.आर.वी. राव ने वर्ष 1931-32 के लिए भारत में राष्ट्रीय आय का पहला वैज्ञानिक और संरचनात्मक अनुमान तैयार किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p4_3_10",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3983,12 +3403,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>GDP Deflator Formula:</b> The ratio of Nominal GDP to Real GDP multiplied by 100 is known as the <b>GDP Deflator</b> (<i>GDP Deflator = Nominal GDP ÷ Real GDP × 100</i>). Unlike CPI or WPI, the GDP Deflator covers all domestically produced goods and services in the economy.",
       "hi": "• <b>जीडीपी डिफ्लेटर (GDP Deflator):</b> नाममात्र जीडीपी और वास्तविक जीडीपी के अनुपात को 100 से गुणा करने पर <b>जीडीपी डिफ्लेटर</b> प्राप्त होता है (<i>जीडीपी डिफ्लेटर = Nominal GDP ÷ Real GDP × 100</i>)। यह मुद्रास्फीति का सबसे व्यापक संकेतक है क्योंकि इसमें अर्थव्यवस्था की सभी उत्पादित वस्तुएं शामिल होती हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p4_4_11",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4038,12 +3459,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Insurance Penetration Indicator:</b> Insurance Penetration is calculated as the percentage of insurance premium to GDP. India's insurance penetration stands near ~4%, which sector reforms aim to double by leveraging foreign capital inflows.",
       "hi": "• <b>बीमा पैठ (Insurance Penetration):</b> बीमा पैठ को जीडीपी के प्रतिशत के रूप में बीमा प्रीमियम की मात्रा से मापा जाता है। भारत में बीमा पैठ लगभग 4% के करीब है, जिसे विदेशी निवेश आकर्षित करके बढ़ाने का लक्ष्य रखा गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p4_5_12",
     "subject": "Economy",
-    "topic": "Public Finance & International Fiscal Years",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4093,12 +3515,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>1997 Navratna & Miniratna Origin:</b> The Government of India introduced the 'Navratna' and 'Miniratna' classifications in <b>1997</b> (starting with 9 premier PSUs like ONGC, IOCL, NTPC, and BHEL) following post-1991 liberalization reforms so strategic state enterprises could compete with private and global multinationals without bureaucratic delays.<br>• <b>Creation of the Maharatna Tier (2010):</b> As top Navratnas grew rapidly in global scale, ₹1,000 crore proved too restrictive for overseas oilfield and power acquisitions, prompting the introduction of the <b>Maharatna</b> category in <b>2010</b> with a fivefold jump in investment autonomy to ₹5,000 crore.",
       "hi": "• <b>1997 में नवरत्न व मिनीरत्न की शुरुआत:</b> 1991 के आर्थिक उदारीकरण के बाद सरकारी उद्यमों को निजी और बहुराष्ट्रीय कंपनियों के समकक्ष प्रतिस्पर्धी बनाने हेतु भारत सरकार ने <b>1997</b> में 'नवरत्न' (ONGC, IOCL, NTPC, BHEL सहित 9 उपक्रमों से शुरुआत) और 'मिनीरत्न' श्रेणियाँ प्रारंभ कीं ताकि उन्हें त्वरित निर्णय की स्वतंत्रता मिले।<br>• <b>महारत्न श्रेणी का गठन (2010):</b> जब शीर्ष नवरत्न कंपनियों का वैश्विक आकार बढ़ा और ₹1,000 करोड़ की सीमा विदेशी ऊर्जा व अवसंरचना अधिग्रहणों के लिए कम पड़ने लगी, तब <b>2010</b> में निवेश सीमा को पाँच गुना बढ़ाकर ₹5,000 करोड़ करने हेतु <b>महारत्न</b> श्रेणी बनाई गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p4_6_13",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4148,12 +3571,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Dadabhai Naoroji's Pioneering Effort:</b> In 1867-68, Dadabhai Naoroji made the first scientific attempt to calculate India's national income and per capita income in his book <i>'Poverty and Un-British Rule in India'</i>, estimating the per capita income at ₹20.<br>• <b>Standard of Living Indicator:</b> While Per Capita Income is a standard metric, it is often criticized for masking income inequality, as it does not reflect how wealth is distributed among different sections of society.",
       "hi": "• <b>दादाभाई नौरोजी का अग्रणी प्रयास:</b> 1867-68 में, दादाभाई नौरोजी ने अपनी पुस्तक <i>'पावर्टी एंड अन-ब्रिटिश रूल इन इंडिया'</i> में भारत की राष्ट्रीय आय और प्रति व्यक्ति आय की गणना करने का पहला वैज्ञानिक प्रयास किया, जिसमें उन्होंने प्रति व्यक्ति आय ₹20 आंकी थी।<br>• <b>जीवन स्तर का संकेतक:</b> हालांकि प्रति व्यक्ति आय एक मानक मीट्रिक है, लेकिन अक्सर इसकी आलोचना की जाती है क्योंकि यह आय असमानता को छिपा देती है, क्योंकि यह यह नहीं दर्शाती है कि समाज के विभिन्न वर्गों के बीच धन का वितरण कैसे हुआ है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p4_7_14",
     "subject": "Economy",
-    "topic": "National Income (GDP & GNP)",
+    "topic": "National Income (GDP, GNP, NNP & Per Capita Income)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4203,12 +3627,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Why India Shifted Base Years & Definitions in 2015:</b> In January 2015, CSO shifted the National Accounts base year from 2004–05 to 2011–12 and adopted <b>GDP at Market Prices</b> as the headline indicator instead of GDP at Factor Cost, aligning India with global IMF and UN SNA-2008 standards and incorporating MCA-21 corporate database filings.<br>• <b>The Drain Theory Connection:</b> Dadabhai Naoroji's 1867–68 calculation of India's per capita income at just <b>₹20</b> was not merely an academic exercise—it provided empirical ammunition for his <i>Drain of Wealth</i> critique against British colonial extraction.",
       "hi": "• <b>2015 में आधार वर्ष व परिभाषा में बदलाव:</b> जनवरी 2015 में CSO ने राष्ट्रीय लेखा का आधार वर्ष 2004–05 से बदलकर 2011–12 किया और अंतरराष्ट्रीय IMF व UN SNA-2008 मानकों के अनुरूप 'साधन लागत पर GDP' के स्थान पर <b>बाजार मूल्य पर GDP</b> को मुख्य संकेतक अपनाया, जिसमें MCA-21 कॉर्पोरेट डेटा को भी जोड़ा गया।<br>• <b>धन के निष्कासन सिद्धांत से जुड़ाव:</b> दादाभाई नौरोजी द्वारा 1867–68 में भारत की प्रति व्यक्ति आय मात्र <b>₹20</b> आंकना केवल सांख्यिकीय गणना नहीं थी, बल्कि इसने ब्रिटिश औपनिवेशिक शोषण के विरुद्ध उनके <i>धन के निष्कासन (Drain of Wealth)</i> सिद्धांत को ठोस प्रमाण दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p5_1_1",
     "subject": "Economy",
-    "topic": "Agricultural Marketing (e-NAM)",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4256,12 +3681,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Green Revolution's Seed Breakthrough (1966–67):</b> India's transformation from PL-480 food-aid dependence to grain self-sufficiency began with importing semi-dwarf Mexican wheat seeds (<i>Lerma Rojo 64-A</i> and <i>Sonora 64</i> developed by Norman Borlaug) and IR-8 rice, adapted to Indian conditions under M.S. Swaminathan's leadership.<br>• <b>Why Bihar & Eastern India Need Consolidation:</b> While Punjab achieved early land consolidation (<i>Chakbandi</i>) and tube-well mechanization in the 1960s, fragmented holdings in the Gangetic plains (including Bihar) delayed mechanical harvesting—making FPO-led Custom Hiring Centres a major policy priority today.",
       "hi": "• <b>हरित क्रांति की बीज क्रांति (1966–67):</b> भारत की PL-480 खाद्यान्न निर्भरता से आत्मनिर्भरता की यात्रा नॉर्मन बोरलॉग द्वारा विकसित मैक्सिकन बौने गेहूँ के बीजों (<i>लर्मा रोजो 64-ए</i> और <i>सोनोरा 64</i>) तथा IR-8 धान के आयात और एम.एस. स्वामीनाथन के नेतृत्व में उनके भारतीय अनुकूलन से शुरू हुई।<br>• <b>बिहार व पूर्वी भारत में चकबंदी का महत्व:</b> जहाँ पंजाब में 1960 के दशक में ही चकबंदी और नलकूप मशीनीकरण सफल हो गया, वहीं बिहार सहित गंगा के मैदानी क्षेत्रों में खंडित जोतों के कारण मशीनीकरण में देरी हुई—इसी कारण आज FPO आधारित कस्टम हायरिंग केंद्रों पर विशेष जोर दिया जा रहा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p5_2_2",
     "subject": "Economy",
-    "topic": "Public Finance & International Fiscal Years",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4311,12 +3737,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Monsoon Alignment:</b> The choice of 1 July as the start of the crop year is rooted in the Indian agricultural calendar, as it marks the period when the Kharif sowing is in full swing across the country following the arrival of the monsoon.<br>• <b>Proposed Shift:</b> There have been periodic policy discussions by government committees (such as the Shankar Acharya Committee) regarding shifting the Indian financial year to match the calendar year (January–December), but the agricultural crop year remains distinct due to its biological dependence on seasonal rainfall.",
       "hi": "• <b>मानसून के साथ तालमेल:</b> फसल वर्ष की शुरुआत के रूप में 1 जुलाई का चयन भारतीय कृषि कैलेंडर में निहित है, क्योंकि यह वह समय है जब मानसून के आगमन के बाद पूरे देश में खरीफ की बुवाई जोरों पर होती है।<br>• <b>प्रस्तावित बदलाव:</b> भारतीय वित्तीय वर्ष को कैलेंडर वर्ष (जनवरी–दिसंबर) के अनुरूप बदलने के संबंध में सरकारी समितियों (जैसे शंकर आचार्य समिति) द्वारा समय-समय पर नीतिगत चर्चाएं हुई हैं, लेकिन कृषि फसल वर्ष मौसमी वर्षा पर अपनी जैविक निर्भरता के कारण अलग बना हुआ है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p5_3_3",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -4366,12 +3793,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Land Fragmentation:</b> The average size of operational holdings in India has been consistently declining over decades due to inheritance laws and population pressure, leading to increased land fragmentation.<br>• <b>Agriculture Census Origin:</b> The first comprehensive Agriculture Census in India was conducted in 1970-71, establishing the standardized classification system for land holdings still in use today.",
       "hi": "• <b>भूमि विखंडन:</b> उत्तराधिकार कानूनों और जनसंख्या के दबाव के कारण दशकों से भारत में परिचालन जोत का औसत आकार लगातार घट रहा है, जिससे भूमि का विखंडन बढ़ रहा है।<br>• <b>कृषि जनगणना की उत्पत्ति:</b> भारत में पहली व्यापक कृषि जनगणना 1970-71 में आयोजित की गई थी, जिसने भूमि जोत के लिए मानकीकृत वर्गीकरण प्रणाली स्थापित की जो आज भी उपयोग में है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p5_4_4",
     "subject": "Economy",
-    "topic": "Agricultural Marketing (e-NAM)",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -4421,12 +3849,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Green Revolution Legacy:</b> The MSP regime was institutionalized in the 1960s to incentivize farmers to adopt High-Yielding Variety (HYV) seeds, which was critical for India's transition from a food-deficit nation to a food-surplus nation.<br>• <b>e-NAM Integration:</b> The National Agriculture Market (e-NAM) is a pan-India electronic trading portal that integrates existing APMC mandis to create a unified national market for agricultural commodities, moving beyond traditional physical market constraints.",
       "hi": "• <b>हरित क्रांति की विरासत:</b> एम.एस.पी. व्यवस्था को 1960 के दशक में किसानों को उच्च उपज वाली किस्म (एच.वाई.वी.) के बीजों को अपनाने के लिए प्रोत्साहित करने हेतु संस्थागत बनाया गया था, जो भारत के खाद्य-घाटे वाले देश से खाद्य-अधिशेष वाले देश बनने के लिए महत्वपूर्ण था।<br>• <b>ई-नाम एकीकरण:</b> राष्ट्रीय कृषि बाजार (ई-नाम) एक अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल है जो कृषि वस्तुओं के लिए एक एकीकृत राष्ट्रीय बाजार बनाने हेतु मौजूदा ए.पी.एम.सी. मंडियों को जोड़ता है, जो पारंपरिक भौतिक बाजार की बाधाओं से परे है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p5_5_5",
     "subject": "Economy",
-    "topic": "Agricultural Marketing (e-NAM)",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -4477,12 +3906,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Fair and Remunerative Price (FRP):</b> Sugarcane does not have an MSP; instead, it is governed by FRP declared under the Sugarcane (Control) Order, 1966, which sugar mills are legally bound to pay to sugarcane farmers.",
       "hi": "• <b>उचित और लाभकारी मूल्य (FRP):</b> गन्ने के लिए एमएसपी घोषित नहीं किया जाता; बल्कि गन्ने के लिए 'एफआरपी' (FRP) घोषित किया जाता है, जिसका भुगतान चीनी मिलों द्वारा गन्ना किसानों को करना कानूनन अनिवार्य है।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p5_6_6",
     "subject": "Economy",
-    "topic": "Employment & PLFS Data (2025)",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -4532,12 +3962,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Feminization of Agriculture:</b> The trend where women increasingly manage agricultural operations as men migrate to urban centers for non-farm work, making women the primary decision-makers in rural agrarian households.<br>• <b>PLFS Methodology:</b> The survey uses a 'rotating panel' design in urban areas, where households are visited four times over a year to capture short-term fluctuations in employment, a significant upgrade from the static annual surveys of the past.",
       "hi": "• <b>कृषि का नारीकरण:</b> यह वह रुझान है जहाँ पुरुष गैर-कृषि कार्यों के लिए शहरी केंद्रों की ओर पलायन करते हैं और महिलाएँ कृषि कार्यों का प्रबंधन करती हैं, जिससे वे ग्रामीण कृषि परिवारों में प्राथमिक निर्णय लेने वाली बन जाती हैं।<br>• <b>PLFS कार्यप्रणाली:</b> यह सर्वेक्षण शहरी क्षेत्रों में 'रोटेटिंग पैनल' डिज़ाइन का उपयोग करता है, जहाँ रोजगार में अल्पकालिक उतार-चढ़ाव को पकड़ने के लिए एक वर्ष में चार बार परिवारों का दौरा किया जाता है, जो अतीत के स्थिर वार्षिक सर्वेक्षणों से एक महत्वपूर्ण सुधार है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p6_1_10",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4585,12 +4016,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 2002 Drought Impact:</b> The 2002 drought was one of the most severe in independent India, affecting over 300 million people and leading to a significant decline in food grain production, which prompted the government to strengthen food security and water management policies.<br>• <b>GVA vs GDP:</b> Since 2015, India has shifted its primary focus from GDP at factor cost to GVA at basic prices to better align with international standards (SNA 2008), providing a more accurate picture of the value added by each sector.",
       "hi": "• <b>2002 के सूखे का प्रभाव:</b> 2002 का सूखा स्वतंत्र भारत के सबसे गंभीर सूखे में से एक था, जिसने 30 करोड़ से अधिक लोगों को प्रभावित किया और खाद्यान्न उत्पादन में भारी गिरावट आई, जिसके कारण सरकार को खाद्य सुरक्षा और जल प्रबंधन नीतियों को मजबूत करना पड़ा।<br>• <b>GVA बनाम GDP:</b> 2015 से, भारत ने अंतरराष्ट्रीय मानकों (SNA 2008) के साथ बेहतर तालमेल बिठाने के लिए अपना प्राथमिक ध्यान 'फैक्टर कॉस्ट पर जीडीपी' से हटाकर 'बेसिक प्राइसेज पर GVA' पर केंद्रित किया है, जिससे प्रत्येक क्षेत्र द्वारा जोड़े गए मूल्य की अधिक सटीक तस्वीर मिलती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p6_2_11",
     "subject": "Economy",
-    "topic": "Employment & PLFS Data (2025)",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4641,12 +4073,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Lewis Turning Point & Structural Transformation:</b> In development economics, Arthur Lewis's dual-sector model explains that rapid industrialization occurs when surplus labour with near-zero marginal productivity shifts smoothly from agriculture to manufacturing—a transition India is still completing, as Services (contributing >54% of GVA) expanded faster than labour-intensive Manufacturing (~17%).<br>• <b>Birth of PLFS (2017):</b> Prior to 2017, India relied on 5-year NSSO employment-unemployment surveys, leaving multi-year data blind spots; launching the annual <b>Periodic Labour Force Survey (PLFS)</b> by NSO enabled yearly tracking of rural-urban shifts and female labour force participation.",
       "hi": "• <b>लुईस मॉडल और संरचनात्मक रूपांतरण:</b> विकास अर्थशास्त्र में आर्थर लुईस का द्वैत-क्षेत्र मॉडल बताता है कि तीव्र औद्योगीकरण तब होता है जब कृषि से शून्य सीमांत उत्पादकता वाला अतिरिक्त श्रम विनिर्माण क्षेत्र में स्थानांतरित हो—भारत में सेवा क्षेत्र (GVA में >54% योगदान) श्रम-गहन विनिर्माण (~17%) की तुलना में अधिक तेजी से बढ़ा, जिससे कृषि पर श्रम बोझ बना रहा।<br>• <b>PLFS की शुरुआत (2017):</b> 2017 से पहले भारत 5-वर्षीय NSSO रोजगार सर्वेक्षणों पर निर्भर था, जिससे बीच के वर्षों के आँकड़ों का अभाव रहता था; 2017 में NSO द्वारा वार्षिक <b>आवधिक श्रम बल सर्वेक्षण (PLFS)</b> की शुरुआत से ग्रामीण-शहरी रोजगार व महिला श्रम भागीदारी की वार्षिक निगरानी संभव हुई।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p6_3_12",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4694,12 +4127,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Lewis Model' Connection:</b> Economist W. Arthur Lewis proposed that developing economies have a 'surplus labor' sector (agriculture) that can be shifted to the industrial sector without reducing agricultural output, providing the theoretical basis for understanding disguised unemployment.<br>• <b>Evolution of Measurement:</b> India transitioned from the 'Usual Status' approach to the 'Current Weekly Status' (CWS) in labor surveys to better capture the reality of seasonal and short-term unemployment prevalent in the informal sector.",
       "hi": "• <b>लुईस मॉडल (Lewis Model) का संबंध:</b> अर्थशास्त्री डब्ल्यू. आर्थर लुईस ने प्रस्तावित किया था कि विकासशील अर्थव्यवस्थाओं में एक 'अधिशेष श्रम' क्षेत्र (कृषि) होता है जिसे कृषि उत्पादन को कम किए बिना औद्योगिक क्षेत्र में स्थानांतरित किया जा सकता है, जो प्रच्छन्न बेरोजगारी को समझने का सैद्धांतिक आधार प्रदान करता है।<br>• <b>मापन का विकास:</b> भारत ने श्रम सर्वेक्षणों में 'सामान्य स्थिति' (Usual Status) दृष्टिकोण से 'वर्तमान साप्ताहिक स्थिति' (CWS) की ओर रुख किया ताकि अनौपचारिक क्षेत्र में व्याप्त मौसमी और अल्पकालिक बेरोजगारी की वास्तविकता को बेहतर ढंग से समझा जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p6_4_13",
     "subject": "Economy",
-    "topic": "Flagship Central Government Schemes",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4747,12 +4181,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Bihar Triggered India's First Constitutional Amendment (1951):</b> In the landmark <i>Kameshwar Singh v. State of Bihar</i> case, the Patna High Court struck down the Bihar Land Reforms Act, 1950 as violating Article 14 (equality before law). Parliament responded swiftly by enacting the <b>First Amendment Act, 1951</b> to create Article 31B and the Ninth Schedule.<br>• <b>Etymology of 'Chakbandi':</b> Derived from <i>chak</i> (a compact, consolidated parcel of agricultural land) and <i>bandi</i> (grouping/fixing boundaries), consolidation first operated voluntarily in colonial Punjab during the 1920s before expanding as compulsory post-independence legislation.",
       "hi": "• <b>बिहार से निकला पहला संविधान संशोधन (1951):</b> ऐतिहासिक <i>कामेश्वर सिंह बनाम बिहार राज्य</i> मामले में पटना उच्च न्यायालय ने बिहार भूमि सुधार अधिनियम, 1950 को अनुच्छेद 14 (समानता का अधिकार) के उल्लंघन पर रद्द कर दिया। इसके तुरंत बाद संसद ने <b>प्रथम संविधान संशोधन अधिनियम, 1951</b> पारित कर अनुच्छेद 31B और नौवीं अनुसूची का निर्माण किया।<br>• <b>'चकबंदी' शब्द की व्युत्पत्ति:</b> यह <i>चक</i> (खेती की एक सुगठित इकाई/भूखंड) और <i>बंदी</i> (सीमा निर्धारण/एकत्रीकरण) से बना है। स्वतंत्रता से पूर्व 1920 के दशक में पंजाब में यह स्वैच्छिक रूप से शुरू हुई थी, जिसे बाद में अनेक राज्यों ने अनिवार्य कानून बनाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p7_1_1",
     "subject": "Economy",
-    "topic": "National Income (GDP & GNP)",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4800,12 +4235,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Periodic Base-Year Revisions Since 1937:</b> India originally constructed its industrial production index with a 1937 base year and periodically updates it (including 2004–05, 2011–12, and now 2022–23 = 100) so emerging sunrise industries replace obsolete products inside the factory basket.<br>• <b>Why Economists Prefer Physical Volume:</b> Because IIP tracks physical quantities produced rather than nominal rupee sales, a sharp jump in factory prices cannot artificially inflate industrial growth numbers—making it a reliable real-economy gauge for RBI monetary policy.",
       "hi": "• <b>1937 से आधार वर्ष का क्रमिक अद्यतन:</b> भारत का औद्योगिक उत्पादन सूचकांक मूलतः 1937 के आधार वर्ष पर तैयार हुआ था और नए उभरते उद्योगों को शामिल करने के लिए इसे समय-समय पर संशोधित किया जाता रहा है (2004–05, 2011–12 और अब 2022–23 = 100)।<br>• <b>भौतिक मात्रा को प्राथमिकता क्यों:</b> चूँकि IIP रुपये में बिक्री मूल्य के बजाय उत्पादित भौतिक मात्रा को मापता है, इसलिए कीमतों में अचानक उछाल औद्योगिक वृद्धि आँकड़ों को कृत्रिम रूप से नहीं बढ़ा सकता—यही इसे RBI की मौद्रिक नीति के लिए एक विश्वसनीय संकेतक बनाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p7_2_2",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4853,12 +4289,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Socialistic Pattern' Goal:</b> The 1956 resolution was the direct outcome of the Avadi Session (1955) of the Indian National Congress, where the party officially adopted the 'Socialistic Pattern of Society' as its goal, necessitating state control over the 'commanding heights' of the economy.<br>• <b>Public Sector Dominance:</b> Under the 1956 policy, 17 industries were reserved exclusively for the public sector, including iron and steel, heavy machinery, and coal, marking the peak of state-led industrial planning in India.",
       "hi": "• <b>'समाजवादी पैटर्न' का लक्ष्य:</b> 1956 का संकल्प भारतीय राष्ट्रीय कांग्रेस के अवादी अधिवेशन (1955) का सीधा परिणाम था, जहाँ पार्टी ने आधिकारिक तौर पर 'समाजवादी समाज के ढांचे' को अपना लक्ष्य बनाया, जिससे अर्थव्यवस्था की 'कमांडिंग हाइट्स' पर राज्य का नियंत्रण आवश्यक हो गया।<br>• <b>सार्वजनिक क्षेत्र का प्रभुत्व:</b> 1956 की नीति के तहत, 17 उद्योगों को विशेष रूप से सार्वजनिक क्षेत्र के लिए आरक्षित किया गया था, जिसमें लोहा और इस्पात, भारी मशीनरी और कोयला शामिल थे, जो भारत में राज्य-नेतृत्व वाली औद्योगिक योजना का चरम था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p7_3_3",
     "subject": "Economy",
-    "topic": "Government Schemes (Make in India)",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4906,12 +4343,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Shift from Input Subsidies to Performance Rewards:</b> India's earlier industrial policies subsidized factory construction even when plants under-produced. PLI flipped the incentive rule—zero payout unless a firm hits both investment <i>and</i> incremental sales targets.<br>• <b>Smartphone Trade Turnaround:</b> Combined with the Phased Manufacturing Programme (PMP), electronics PLI transformed India from a heavily import-dependent mobile market into the world's second-largest mobile phone manufacturer by volume, pushing smartphones among India's top export goods.",
       "hi": "• <b>इनपुट सब्सिडी से प्रदर्शन-आधारित प्रोत्साहन की ओर बदलाव:</b> पूर्व की औद्योगिक नीतियाँ उत्पादन कम होने पर भी फैक्ट्री निर्माण पर सब्सिडी देती थीं। PLI ने इस नियम को बदल दिया—निवेश के साथ-साथ आधार वर्ष से <i>अतिरिक्त बिक्री</i> का लक्ष्य पूरा होने पर ही प्रोत्साहन मिलता है।<br>• <b>स्मार्टफोन व्यापार में बड़ा मोड़:</b> चरणबद्ध विनिर्माण कार्यक्रम (PMP) और इलेक्ट्रॉनिक्स PLI के कारण भारत मोबाइल फोन के भारी आयातक से निकलकर मात्रा के हिसाब से विश्व का दूसरा सबसे बड़ा मोबाइल निर्माता बना तथा स्मार्टफोन भारत के शीर्ष निर्यात उत्पादों में शामिल हो गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p8_1_4",
     "subject": "Economy",
-    "topic": "Employment & PLFS Data (2025)",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Pre",
@@ -4961,12 +4399,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>'Creative Destruction' & The Dwarf Debate:</b> Economist Joseph Schumpeter coined the term <i>creative destruction</i> to describe how inefficient legacy firms make way for innovative, scaling enterprises—the exact theoretical framework invoked by the Economic Survey 2018–19 while recommending time-bound sunset clauses on small-firm subsidies.<br>• <b>India's 'Missing Middle':</b> Unlike East Asian manufacturing hubs powered by thriving medium-to-large factories, India historically displayed a hollow middle—abundant micro/informal units at one end and a handful of huge conglomerates at the other.",
       "hi": "• <b>‘रचनात्मक विनाश’ और बौने उद्यमों पर बहस:</b> अर्थशास्त्री जोसेफ़ शुम्पीटर ने <i>क्रिएटिव डिस्ट्रक्शन</i> (रचनात्मक विनाश) की अवधारणा दी, जिसके अनुसार अकुशल पुरानी फ़र्में नवोन्मेषी और बढ़ने वाली फ़र्मों के लिए रास्ता खाली करती हैं—आर्थिक सर्वेक्षण 2018–19 ने इसी सिद्धांत के आधार पर छोटे उद्यमों को मिलने वाली रियायतों के लिए समय-सीमा तय करने का सुझाव दिया था।<br>• <b>भारत का ‘मिसिंग मिडिल’:</b> पूर्वी एशियाई विनिर्माण केंद्रों के विपरीत, भारत के औद्योगिक ढाँचे में लंबे समय तक मध्यम-से-बड़े आकार की फ़ैक्ट्रियों की कमी रही—एक छोर पर असंख्य सूक्ष्म इकाइयाँ और दूसरे छोर पर कुछ विशाल औद्योगिक समूह।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p8_2_5",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -5016,12 +4455,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Mahalanobis & The Institutional Blueprint (1931–1950):</b> After establishing the Indian Statistical Institute (ISI) in Kolkata in 1931, Prof. P.C. Mahalanobis chaired the National Income Committee (1949), directly shaping the creation of both the National Sample Survey (1950) and the Central Statistical Organisation—laying the architecture of independent India's economic data system.<br>• <b>From Fragmented Bureaus to Unified NSO:</b> The 2019 merger of CSO and NSSO consolidated survey collection and national accounting under one operational roof, addressing long-standing coordination recommendations traced to the <b>C. Rangarajan Commission (2001)</b>.",
       "hi": "• <b>महालनोबिस और संस्थागत ढाँचा (1931–1950):</b> 1931 में कोलकाता में भारतीय सांख्यिकीय संस्थान (ISI) की स्थापना के बाद प्रो. पी.सी. महालनोबिस ने राष्ट्रीय आय समिति (1949) की अध्यक्षता की, जिससे राष्ट्रीय प्रतिदर्श सर्वेक्षण (1950) और केंद्रीय सांख्यिकी संगठन की नींव पड़ी।<br>• <b>एकीकृत NSO का निर्माण:</b> 2019 में CSO और NSSO के विलय ने सर्वेक्षण संग्रहण और राष्ट्रीय लेखांकन को एक प्रशासनिक छत के नीचे लाया, जो <b>सी. रंगराजन आयोग (2001)</b> की समन्वय संबंधी सिफारिशों के अनुरूप था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p8_3_6",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -5071,12 +4511,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Udyam Portal Revolution:</b> The transition to the 'Udyam' registration portal in 2020 replaced the cumbersome 'Udyog Aadhaar' process, making registration paperless, digital, and self-declared based on PAN and GST-linked data.<br>• <b>Employment Engine:</b> MSMEs are the second-largest employer in India after the agriculture sector, contributing significantly to inclusive growth and rural industrialization.",
       "hi": "• <b>उद्यम पोर्टल क्रांति:</b> 2020 में 'उद्यम' पंजीकरण पोर्टल पर संक्रमण ने बोझिल 'उद्योग आधार' प्रक्रिया को प्रतिस्थापित किया, जिससे पंजीकरण पेपरलेस, डिजिटल और पैन व GST-लिंक्ड डेटा पर आधारित स्व-घोषित हो गया।<br>• <b>रोज़गार इंजन:</b> MSME कृषि क्षेत्र के बाद भारत में रोज़गार देने वाला दूसरा सबसे बड़ा क्षेत्र है, जो समावेशी विकास और ग्रामीण औद्योगीकरण में महत्वपूर्ण योगदान देता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p8_4_7",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -5126,12 +4567,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Ending Industrial 'Dwarfism':</b> Under the rigid 2006 caps, many Indian factories deliberately stayed small (avoiding machine upgrades beyond ₹5 cr or ₹10 cr) just to keep MSME priority-sector credit and tax incentives. Introducing composite turnover limits (2020) and multiplying caps again in Budget 2025–26 aimed directly at letting firms scale up without losing support.<br>• <b>Export Turnover Exemption:</b> Under the revised MSME calculation rules, revenue earned from <b>exports of goods and services</b> is excluded when measuring turnover—encouraging small Indian firms to compete globally without fear of losing MSME status.",
       "hi": "• <b>औद्योगिक 'बौनेपन' (Dwarfism) का अंत:</b> 2006 की कठोर निवेश सीमाओं के कारण अनेक भारतीय इकाइयाँ MSME लाभ (प्राथमिकता क्षेत्र ऋण व कर छूट) खोने के डर से ₹5 करोड़ या ₹10 करोड़ से अधिक मशीन विस्तार से बचती थीं। 2020 में मिश्रित सीमा लागू करने और बजट 2025–26 में उन्हें फिर बढ़ाने का मुख्य उद्देश्य उद्यमों को बड़े पैमाने पर बढ़ने हेतु प्रोत्साहित करना था।<br>• <b>निर्यात टर्नओवर पर छूट:</b> संशोधित MSME गणना नियमों में <b>वस्तुओं व सेवाओं के निर्यात</b> से प्राप्त आय को टर्नओवर सीमा में नहीं जोड़ा जाता, जिससे भारतीय लघु इकाइयाँ MSME दर्जा खोने की चिंता किए बिना वैश्विक बाजार में विस्तार कर सकें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p9_1_8",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC Re-Exam",
       "stage": "",
@@ -5181,12 +4623,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Udyam' Portal:</b> The name 'Udyam' is derived from Sanskrit, meaning 'enterprise' or 'effort'. The portal was launched to simplify the registration process, making it paperless and self-declared, effectively removing the need for physical documentation.<br>• <b>Priority Sector Lending (PSL):</b> MSMEs are a critical component of the Priority Sector Lending targets set by the RBI, ensuring that banks allocate a specific percentage of their Adjusted Net Bank Credit (ANBC) to these sectors to foster inclusive economic growth.",
       "hi": "• <b>'उद्यम' पोर्टल:</b> 'उद्यम' नाम संस्कृत से लिया गया है, जिसका अर्थ है 'प्रयास' या 'व्यवसाय'। इस पोर्टल को पंजीकरण प्रक्रिया को सरल बनाने के लिए लॉन्च किया गया था, जिससे यह पूरी तरह से कागज़ रहित और स्व-घोषित हो गया है।<br>• <b>प्राथमिकता प्राप्त क्षेत्र ऋण (PSL):</b> MSMEs भारतीय रिज़र्व बैंक द्वारा निर्धारित प्राथमिकता प्राप्त क्षेत्र ऋण लक्ष्यों का एक महत्वपूर्ण हिस्सा हैं, जो यह सुनिश्चित करते हैं कि बैंक समावेशी आर्थिक विकास को बढ़ावा देने के लिए अपने समायोजित शुद्ध बैंक ऋण (ANBC) का एक विशिष्ट प्रतिशत इन क्षेत्रों को आवंटित करें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p9_2_9",
     "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "",
@@ -5236,12 +4679,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Dadri to JNPT' Backbone:</b> The Delhi-Mumbai Industrial Corridor is strategically aligned with the Western Dedicated Freight Corridor, which is one of the longest freight-only railway lines in the world, significantly reducing transit time for goods between the National Capital Region and the Arabian Sea.<br>• <b>JICA's Long-term Partnership:</b> Japan has been India's largest bilateral donor for infrastructure projects for several decades, focusing on high-impact sectors like urban metro systems, power plants, and industrial corridors.",
       "hi": "• <b>'दादरी से JNPT' बैकबोन:</b> दिल्ली-मुंबई औद्योगिक गलियारा रणनीतिक रूप से पश्चिमी समर्पित फ्रेट कॉरिडोर के साथ संरेखित है, जो दुनिया की सबसे लंबी माल-ढुलाई वाली रेलवे लाइनों में से एक है, जो राष्ट्रीय राजधानी क्षेत्र और अरब सागर के बीच माल के पारगमन समय को काफी कम करती है।<br>• <b>JICA की दीर्घकालिक साझेदारी:</b> जापान कई दशकों से बुनियादी ढांचा परियोजनाओं के लिए भारत का सबसे बड़ा द्विपक्षीय दाता रहा है, जो शहरी मेट्रो सिस्टम, बिजली संयंत्रों और औद्योगिक गलियारों जैसे उच्च-प्रभाव वाले क्षेत्रों पर केंद्रित है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p9_3_10",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "",
@@ -5291,12 +4735,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1980s Consumer-Durables Wave:</b> Far from shrinking demand, the 1980s launched India's first modern middle-class consumer boom—colour televisions (triggered by the 1982 Delhi Asian Games), Maruti 800 cars (launched December 1983), refrigerators, and two-wheelers—helped by early licensing relaxations ahead of the 1991 LPG reforms.<br>• <b>Origin of National Statistics Day:</b> Statistician <b>P.C. Mahalanobis</b> (founder of the Indian Statistical Institute, Kolkata) formulated the growth model proving that prioritizing capital goods temporarily slows short-term consumption growth but builds self-reliant long-term industrial capacity; his birthday, <b>29 June</b>, is celebrated as India's <b>National Statistics Day</b>.",
       "hi": "• <b>1980 के दशक की उपभोक्ता-टिकाऊ वस्तु क्रांति:</b> माँग घटने के विपरीत, 1980 का दशक भारत में आधुनिक मध्यम-वर्गीय उपभोग के पहले बड़े उभार का काल था—रंगीन टीवी (1982 दिल्ली एशियाई खेलों के बाद), मारुति 800 कार (दिसंबर 1983 में लॉन्च), फ्रिज व दुपहिया वाहनों की माँग तेजी से बढ़ी, जिसे 1991 के LPG सुधारों से पूर्व की आंशिक लाइसेंस ढील ने भी गति दी।<br>• <b>राष्ट्रीय सांख्यिकी दिवस का संबंध:</b> प्रसिद्ध सांख्यिकीविद् <b>पी.सी. महालनोबिस</b> (भारतीय सांख्यिकी संस्थान, कोलकाता के संस्थापक) ने गणितीय रूप से सिद्ध किया कि पूँजीगत उद्योगों को प्राथमिकता देने से अल्पकालिक उपभोग भले धीमा हो, परंतु दीर्घकाल में आत्मनिर्भर औद्योगिक क्षमता बनती है। उनका जन्मदिन <b>29 जून</b> देश में <b>राष्ट्रीय सांख्यिकी दिवस</b> के रूप में मनाया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p9_4_11",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "",
@@ -5346,12 +4791,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>RBI's Agricultural Exit (1982):</b> Before 1982, the Reserve Bank of India directly managed agricultural credit through its Agricultural Credit Department (ACD) and Rural Planning and Credit Cell. Creating NABARD allowed RBI to transfer those refinancing roles and concentrate on monetary policy and banking regulation.<br>• <b>Narasimham Reforms & DFI Conversion:</b> Following the <b>Narasimham Committee (1991)</b> recommendations against subsidized concessional funding for DFIs, traditional giants <b>ICICI (2002)</b> and <b>IDBI (2004)</b> converted into universal commercial banks—until India revived the DFI model specifically for long-gestation infrastructure via <b>NaBFID (2021)</b>.",
       "hi": "• <b>RBI से कृषि ऋण का हस्तांतरण (1982):</b> 1982 से पहले भारतीय रिज़र्व बैंक स्वयं अपने कृषि ऋण विभाग (ACD) के माध्यम से कृषि ऋण का प्रबंधन करता था। नाबार्ड के गठन से RBI अपने कृषि पुनर्वित्त कार्य सौंपकर मौद्रिक नीति और बैंकिंग विनियमन पर केंद्रित हो सका।<br>• <b>नरसिंहम सुधार व DFIs का रूपांतरण:</b> <b>नरसिंहम समिति (1991)</b> द्वारा रियायती वित्तपोषण पर रोक की सिफ़ारिश के बाद पारंपरिक DFI संस्थानों <b>ICICI (2002)</b> और <b>IDBI (2004)</b> का वाणिज्यिक बैंकों में रूपांतरण हुआ; आगे चलकर दीर्घकालिक बुनियादी ढाँचे के लिए भारत ने <b>NaBFID (2021)</b> के रूप में नया DFI मॉडल पुनः अपनाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p10_1_1",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5399,12 +4845,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Service-Led' Anomaly:</b> India's economic path is unique because it bypassed the labor-intensive manufacturing stage that historically drove growth in countries like China and the UK, leading to a 'jobless growth' debate in the services sector.<br>• <b>Evolution of NSO:</b> The National Statistical Office (NSO) was formed by the merger of the Central Statistical Office (CSO) and the National Sample Survey Office (NSSO) in 2019 to streamline the collection and reporting of national income data.",
       "hi": "• <b>'सेवा-आधारित' विसंगति:</b> भारत का आर्थिक मार्ग अद्वितीय है क्योंकि इसने उस श्रम-गहन विनिर्माण चरण को छोड़ दिया जिसने ऐतिहासिक रूप से चीन और यूके जैसे देशों में विकास को गति दी थी, जिससे सेवा क्षेत्र में 'रोज़गारविहीन विकास' पर बहस छिड़ गई है।<br>• <b>NSO का विकास:</b> राष्ट्रीय सांख्यिकी कार्यालय (NSO) का गठन 2019 में केंद्रीय सांख्यिकी कार्यालय (CSO) और राष्ट्रीय नमूना सर्वेक्षण कार्यालय (NSSO) के विलय से हुआ था ताकि राष्ट्रीय आय डेटा के संग्रह और रिपोर्टिंग को सुव्यवस्थित किया जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p10_2_2",
     "subject": "Economy",
-    "topic": "National Income & Indices",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5452,12 +4899,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Structural Transformation:</b> India bypassed the traditional 'Industrialization-led growth' path seen in Western nations, jumping directly from an agrarian economy to a service-led economy, a phenomenon often termed 'Service-led Growth'.<br>• <b>GVA vs GDP:</b> Since 2015, India shifted its primary metric for measuring economic activity from GDP at factor cost to <b>GVA at basic prices</b>, which better reflects the value added by producers by excluding product taxes and including product subsidies.",
       "hi": "• <b>संरचनात्मक परिवर्तन:</b> भारत ने पश्चिमी देशों में देखे गए पारंपरिक 'औद्योगीकरण-आधारित विकास' पथ को छोड़ दिया और सीधे कृषि अर्थव्यवस्था से सेवा-आधारित अर्थव्यवस्था में छलांग लगा दी, जिसे अक्सर 'सेवा-आधारित विकास' कहा जाता है।<br>• <b>GVA बनाम GDP:</b> 2015 से, भारत ने आर्थिक गतिविधि को मापने के लिए अपने प्राथमिक मीट्रिक को कारक लागत पर GDP से बदलकर <b>बुनियादी कीमतों पर GVA</b> कर दिया है, जो उत्पाद करों को छोड़कर और उत्पाद सब्सिडी को शामिल करके उत्पादकों द्वारा जोड़े गए मूल्य को बेहतर ढंग से दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p10_3_3",
     "subject": "Economy",
-    "topic": "Sectors of Indian Economy (Services)",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5505,12 +4953,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Services-Led Growth' Phenomenon:</b> India's economic trajectory is unique because it bypassed the traditional industrialization path, leveraging its English-speaking demographic and IT infrastructure to become the 'back office of the world'.<br>• <b>Quaternary Sector Emergence:</b> Modern economists now distinguish a 'Quaternary' sector within the Tertiary sector, focusing on intellectual activities like information technology, education, and research, which are the primary drivers of current high-end economic growth.",
       "hi": "• <b>'सेवा-आधारित विकास' घटना:</b> भारत का आर्थिक प्रक्षेपवक्र अद्वितीय है क्योंकि इसने पारंपरिक औद्योगीकरण पथ को दरकिनार कर दिया, और अपनी अंग्रेजी बोलने वाली जनसांख्यिकी और आईटी बुनियादी ढांचे का लाभ उठाकर 'दुनिया का बैक ऑफिस' बन गया।<br>• <b>चतुर्थक क्षेत्र का उदय:</b> आधुनिक अर्थशास्त्री अब तृतीयक क्षेत्र के भीतर एक 'चतुर्थक' क्षेत्र को अलग करते हैं, जो सूचना प्रौद्योगिकी, शिक्षा और अनुसंधान जैसी बौद्धिक गतिविधियों पर केंद्रित है, जो वर्तमान उच्च-स्तरीय आर्थिक विकास के प्राथमिक चालक हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p10_4_4",
     "subject": "Economy",
-    "topic": "Economic Survey 2024-25",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5558,12 +5007,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>2015 Shift From Factor Cost to GVA at Basic Prices:</b> Before January 2015, India reported sectoral output as <i>GDP at Factor Cost</i>. Adopting international SNA-2008 standards separated <i>production taxes/subsidies</i> (such as land revenue or stamp duty, retained inside GVA) from <i>product taxes/subsidies</i> (such as GST, added only to reach Market-Price GDP).<br>• <b>India's Services-Led 'Leapfrog':</b> Unlike Britain, the US, or China—which progressed sequentially from Agriculture → Manufacturing → Services—India bypassed a prolonged manufacturing-peak stage after the 1991 LPG reforms, driven by IT/software exports, telecom expansion, and financial liberalisation.",
       "hi": "• <b>2015 में फ़ैक्टर कॉस्ट से GVA की ओर बदलाव:</b> जनवरी 2015 से पहले भारत क्षेत्रीय उत्पादन को <i>साधन लागत पर GDP (Factor Cost)</i> में दर्शाता था। SNA-2008 मानकों को अपनाने के बाद <i>उत्पादन कर/सब्सिडी</i> (जैसे भूमि राजस्व व स्टाम्प शुल्क, GVA में शामिल) को <i>उत्पाद कर/सब्सिडी</i> (जैसे GST, केवल बाज़ार मूल्य GDP में जोड़े जाने वाले) से अलग कर दिया गया।<br>• <b>भारत की सेवा-आधारित ‘छलांग’:</b> ब्रिटेन, अमेरिका या चीन के विपरीत—जो क्रमशः कृषि → विनिर्माण → सेवा के चरण से गुज़रे—भारत ने 1991 के LPG सुधारों के बाद IT/सॉफ़्टवेयर निर्यात, दूरसंचार विस्तार और वित्तीय उदारीकरण के बल पर सीधे सेवा-प्रधान अर्थव्यवस्था की छलांग लगाई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p10_5_5",
     "subject": "Economy",
-    "topic": "Sectors of Indian Economy (Services)",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5611,12 +5061,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Clark-Fisher Hypothesis:</b> Proposed by Colin Clark and Allan Fisher, this economic theory posits that as a country develops, the labor force and national income shift from the primary sector to the secondary and eventually to the tertiary sector.<br>• <b>The 'Service' Dominance:</b> In most developed nations, the tertiary sector accounts for over 70-80% of the GDP, highlighting that economic maturity is synonymous with the expansion of complex service-based activities.",
       "hi": "• <b>क्लार्क-फिशर परिकल्पना:</b> कॉलिन क्लार्क और एलन फिशर द्वारा प्रस्तावित, यह आर्थिक सिद्धांत मानता है कि जैसे-जैसे कोई देश विकसित होता है, श्रम बल और राष्ट्रीय आय प्राथमिक क्षेत्र से द्वितीयक और अंततः तृतीयक क्षेत्र में स्थानांतरित हो जाती है।<br>• <b>'सेवा' का प्रभुत्व:</b> अधिकांश विकसित देशों में, तृतीयक क्षेत्र जीडीपी के 70-80% से अधिक के लिए जिम्मेदार है, जो यह दर्शाता है कि आर्थिक परिपक्वता जटिल सेवा-आधारित गतिविधियों के विस्तार का पर्याय है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p10_6_1",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5666,12 +5117,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Abolition of Ad-hoc Treasury Bills (1994 & 1997):</b> Prior to 1997, India tracked a narrower Budgetary Deficit funded automatically via ad-hoc Treasury Bills printed by RBI—fuelling inflation. Two landmark agreements between the Government and RBI (1994 and 1997) phased out automatic monetisation and replaced it with temporary <b>Ways and Means Advances (WMA)</b>.<br>• <b>Birth of Effective Revenue Deficit (2011–12):</b> Introduced in the Union Budget 2011–12 to distinguish unproductive consumption deficits from grants transferred to states/local bodies for building durable assets like schools and rural roads.",
       "hi": "• <b>एड-हॉक ट्रेज़री बिल की समाप्ति (1994 एवं 1997):</b> 1997 से पूर्व भारत में संकीर्ण 'बजटीय घाटा' मापा जाता था, जिसकी पूर्ति RBI के एड-हॉक ट्रेज़री बिल (स्वचालित नोट छपाई) से होकर मुद्रास्फीति बढ़ाती थी। सरकार व RBI के बीच 1994 व 1997 के ऐतिहासिक समझौतों ने इसे समाप्त कर अस्थायी <b>वेज़ एंड मीन्स एडवांसेज़ (WMA)</b> प्रणाली लागू की।<br>• <b>प्रभावी राजस्व घाटे की शुरुआत (2011–12):</b> केंद्रीय बजट 2011–12 में इसे इस उद्देश्य से जोड़ा गया कि अनुत्पादक उपभोग घाटे और राज्यों/स्थानीय निकायों को स्कूल व ग्रामीण सड़कों जैसी पूँजीगत संपत्ति बनाने हेतु दिए गए अनुदानों में स्पष्ट अंतर किया जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p10_7_2",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5719,12 +5171,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Birth of Service Tax (1994–95):</b> In the early 1990s, services already generated over 40% of India's GDP yet remained completely outside the tax net. Acting on the <b>Chelliah Committee's</b> recommendation, Finance Minister Dr. Manmohan Singh introduced <b>Service Tax at 5%</b> on just <b>three services</b>—telephones, non-life insurance, and stockbroking—in Budget 1994–95 (later subsumed into GST in 2017).<br>• <b>Twin 1991 Reform Committees:</b> When foreign exchange reserves plunged to cover barely two weeks of imports in mid-1991, India simultaneously deployed the <b>Chelliah Committee (Tax & Fiscal Reforms)</b> and the <b>Narasimham Committee (Banking & Financial Sector Reforms)</b> to rebuild macroeconomic stability.",
       "hi": "• <b>सेवा कर का जन्म (1994–95):</b> 1990 के दशक की शुरुआत में सेवा क्षेत्र का भारत की GDP में 40% से अधिक योगदान होने के बावजूद वह कर दायरे से बाहर था। <b>चेलैय्या समिति</b> की सिफ़ारिश पर वित्त मंत्री डॉ. मनमोहन सिंह ने बजट 1994–95 में केवल <b>तीन सेवाओं</b>—टेलीफोन, गैर-जीवन बीमा और स्टॉकब्रोकिंग—पर <b>5% की दर से सेवा कर</b> शुरू किया (जो 2017 में GST में समाहित हुआ)।<br>• <b>1991 की जुड़वाँ सुधार समितियाँ:</b> जब 1991 में विदेशी मुद्रा भंडार केवल लगभग दो सप्ताह के आयात के लायक रह गया था, तब व्यापक आर्थिक स्थिरता बहाल करने हेतु सरकार ने एक साथ <b>चेलैय्या समिति (कर एवं राजकोषीय सुधार)</b> और <b>नरसिंहम समिति (बैंकिंग व वित्तीय क्षेत्र सुधार)</b> का गठन किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p10_8_3",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5772,12 +5225,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Fiscal' & the Keynesian Shift (1936):</b> The word <i>fiscal</i> comes from the Latin <b>'fiscus'</b>, originally referring to the woven basket used in ancient Rome to collect state revenue. Until the Great Depression (1929), classical economics favoured balanced budgets; <b>John Maynard Keynes</b> (<i>The General Theory</i>, 1936) transformed modern policy by demonstrating how <b>counter-cyclical fiscal policy</b>—cutting taxes and raising public spending during downturns—restores aggregate demand and jobs.<br>• <b>Abolition of CRR Interest & Band (2007):</b> Under the <b>RBI (Amendment) Act, 2006</b> (effective 2007), India removed both the old 3%–20% statutory CRR band and interest payments on CRR balances, giving the central bank cleaner, sharper leverage over excess banking liquidity.",
       "hi": "• <b>'फ़िस्कल' शब्द की व्युत्पत्ति व कीन्सियन क्रांति (1936):</b> <i>फ़िस्कल (Fiscal)</i> शब्द लैटिन के <b>'fiscus'</b> से आया है, जिसका अर्थ प्राचीन रोम में राज्य का कर/कोष एकत्र करने वाली टोकरी था। 1929 की महामंदी तक शास्त्रीय अर्थशास्त्री संतुलित बजट के पक्षधर थे; <b>जॉन मेनार्ड कीन्स</b> (<i>द जनरल थ्योरी</i>, 1936) ने सिद्ध किया कि मंदी में कर घटाकर और सार्वजनिक व्यय बढ़ाकर <b>प्रतिकूल-चक्रीय राजकोषीय नीति</b> से माँग व रोजगार पुनर्जीवित किए जा सकते हैं।<br>• <b>CRR ब्याज व वैधानिक सीमा की समाप्ति (2007):</b> <b>RBI (संशोधन) अधिनियम, 2006</b> (2007 से प्रभावी) द्वारा CRR की पुरानी 3%–20% वैधानिक सीमा और उस पर मिलने वाला ब्याज दोनों समाप्त कर दिए गए, जिससे केंद्रीय बैंक को बैंकिंग तरलता पर अधिक प्रभावी नियंत्रण मिला।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p11_1_4",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -5825,12 +5279,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>2025 Sovereign Credit Rating Upgrades:</b> India's disciplined post-pandemic fiscal consolidation—bringing the Union deficit from <b>9.2% (FY21)</b> toward <b>4.4% (FY26)</b> alongside strong capital expenditure—acted as a major pillar behind sovereign credit rating upgrades in <b>2025</b> by agencies including <b>S&P, DBRS, and R&I</b>.<br>• <b>Quality-of-Expenditure Strategy:</b> Rather than harsh austerity cuts, post-2021 Indian fiscal policy shifted spending away from consumption subsidies toward <b>public capital expenditure (roads, railways, ports)</b>, which delivers a much higher economic multiplier (~2.5× compared to under 1× for routine revenue spending).",
       "hi": "• <b>2025 सॉवरेन क्रेडिट रेटिंग अपग्रेड:</b> महामारी के बाद <b>9.2% (FY21)</b> से <b>4.4% (FY26)</b> की ओर विश्वसनीय राजकोषीय सुदृढ़ीकरण और मजबूत पूंजीगत व्यय <b>2025</b> में <b>S&P, DBRS और R&I</b> जैसी एजेंसियों द्वारा भारत की सॉवरेन क्रेडिट रेटिंग में सुधार का एक प्रमुख आधार बने।<br>• <b>व्यय-गुणवत्ता की रणनीति:</b> कठोर मितव्ययिता कटौती के बजाय 2021 के बाद भारत की राजकोषीय नीति ने उपभोग सब्सिडी से संसाधन मोड़कर <b>सार्वजनिक पूंजीगत व्यय (सड़क, रेलवे, बंदरगाह)</b> बढ़ाया, जिसका आर्थिक गुणक (Multiplier) सामान्य राजस्व व्यय (<1×) की तुलना में कहीं अधिक (~2.5×) होता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p11_2_7",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -5880,12 +5335,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>COVID-19 Invocation of the Escape Clause:</b> During the pandemic disruption, India utilised the fiscal flexibility framework to widen the deficit from <b>4.6% (FY 2019-20)</b> to <b>9.2% (FY 2020-21)</b>, after which Union Budget 2021-22 laid out the multi-year glide path targeting <b>4.5% of GDP by FY 2025-26</b>.<br>• <b>End of Automatic Monetisation (1997):</b> Until March 1997, the government routinely financed deficits by issuing <i>ad-hoc Treasury Bills</i> directly to the RBI (printing money, which fuelled inflation). Following the landmark 1994 Government–RBI agreement, automatic monetisation ended in April 1997 and was replaced by <b>Ways and Means Advances (WMA)</b> for temporary cash-flow mismatches.",
       "hi": "• <b>कोविड-19 में एस्केप क्लॉज़ का उपयोग:</b> महामारी संकट के दौरान राजकोषीय लचीलेपन के प्रावधान से घाटा <b>4.6% (FY 2019-20)</b> से बढ़कर <b>9.2% (FY 2020-21)</b> हुआ, जिसके बाद बजट 2021-22 ने <b>वित्त वर्ष 2025-26 तक 4.5%</b> पर लाने का बहु-वर्षीय पथ निर्धारित किया।<br>• <b>स्वतः मुद्रीकरण (Automatic Monetisation) का अंत (1997):</b> मार्च 1997 तक सरकार अक्सर RBI को सीधे <i>तदर्थ ट्रेजरी बिल</i> जारी करके घाटे की भरपाई करती थी (जिससे नोट छापने के कारण मुद्रास्फीति बढ़ती थी)। 1994 के सरकार–RBI समझौते के तहत अप्रैल 1997 से इसे समाप्त कर अस्थायी नकदी अंतर के लिए <b>वेज़ एंड मीन्स एडवांसेज़ (WMA)</b> लागू किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p11_3_8",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC Re-Exam",
       "stage": "Pre",
@@ -5935,12 +5391,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Shift from Moneylenders to Banks (1951–2020s):</b> At the time of the first All-India Rural Credit Survey (1954, chaired by A. D. Gorwala), over 70% of Indian rural household borrowing came from informal moneylenders and traders, while institutional agencies supplied less than 10%. Bank nationalization (1969, 1980), RRBs (1975), and NABARD (1982) reversed this structural dependency.<br>• <b>Origin of 'Priority Sector':</b> The term 'Priority Sector' was formally popularized in India after the 1969 nationalization of 14 major commercial banks and defined operationally by the RBI in 1972 to direct bank credit toward socially vital yet under-banked sectors like agriculture and small-scale industries.",
       "hi": "• <b>साहूकारों से बैंकों की ओर ऐतिहासिक बदलाव (1951–2020 का दशक):</b> प्रथम अखिल भारतीय ग्रामीण ऋण सर्वेक्षण (1954, अध्यक्ष: ए. डी. गोरवाला) के समय ग्रामीण परिवारों का 70% से अधिक ऋण अनौपचारिक साहूकारों और व्यापारियों से आता था, जबकि संस्थागत एजेंसियों की हिस्सेदारी 10% से भी कम थी। बैंकों के राष्ट्रीयकरण (1969, 1980), RRBs (1975) और NABARD (1982) की स्थापना ने इस संरचनात्मक निर्भरता को पलट दिया।<br>• <b>'प्राथमिकता क्षेत्र' शब्दावली का उद्गम:</b> भारत में 'Priority Sector' अवधारणा को 1969 में 14 प्रमुख वाणिज्यिक बैंकों के राष्ट्रीयकरण के बाद औपचारिक रूप मिला और 1972 में RBI ने कृषि व लघु उद्योगों जैसे आवश्यक परंतु वंचित क्षेत्रों की ओर ऋण मोड़ने के लिए इसे परिचालन रूप से परिभाषित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p11_4_9",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -5988,12 +5445,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>From 'Family Planning' to 'Family Welfare' (1977):</b> After the backlash against coercive sterilization drives during the Emergency (1975–77), India formally renamed its Ministry of Family Planning to the <b>Ministry of Family Welfare</b> in 1977—shifting policy emphasis toward voluntary maternal health, immunization, and child survival.<br>• <b>The 1991–96 Manmohan Singh Budget Era:</b> Union Budget 1995–96 was the fifth consecutive budget presented by Dr. Manmohan Singh following the 1991 Balance of Payments crisis, pivoting from emergency fiscal stabilization toward rural infrastructure (launching RIDF under NABARD) and targeted social-sector spending.",
       "hi": "• <b>'परिवार नियोजन' से 'परिवार कल्याण' नामकरण (1977):</b> आपातकाल (1975–77) के दौरान जबरन नसबंदी अभियानों के विरोध के बाद, 1977 में भारत सरकार ने 'परिवार नियोजन मंत्रालय' का नाम बदलकर <b>'परिवार कल्याण मंत्रालय'</b> कर दिया—जिससे नीतिगत ज़ोर स्वैच्छिक मातृ स्वास्थ्य, टीकाकरण और शिशु सुरक्षा की ओर मुड़ गया।<br>• <b>1991–96 का मनमोहन सिंह बजट दौर:</b> केंद्रीय बजट 1995–96, 1991 के भुगतान संतुलन संकट के बाद डॉ. मनमोहन सिंह द्वारा प्रस्तुत लगातार पाँचवाँ बजट था, जिसमें आपातकालीन राजकोषीय स्थिरीकरण से आगे बढ़कर ग्रामीण अवसंरचना (NABARD के अधीन RIDF की शुरुआत) और लक्षित सामाजिक क्षेत्र व्यय पर बल दिया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p12_1_10",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -6043,12 +5501,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>FMC-SEBI Merger (2015):</b> Before 2015, the Forward Markets Commission (FMC) regulated commodity markets. The merger with SEBI was a major institutional shift to integrate the regulation of financial and commodity markets, enhancing surveillance and investor protection.<br>• <b>Taxation Parity:</b> The introduction of CTT was a strategic move to discourage excessive speculation in the commodity market, which was often blamed for volatility in the prices of essential goods.",
       "hi": "• <b>FMC-SEBI विलय (2015):</b> 2015 से पहले, फॉरवर्ड मार्केट्स कमीशन (FMC) कमोडिटी बाजारों को नियंत्रित करता था। SEBI के साथ विलय वित्तीय और कमोडिटी बाजारों के विनियमन को एकीकृत करने के लिए एक बड़ा संस्थागत बदलाव था, जिससे निगरानी और निवेशक सुरक्षा में वृद्धि हुई।<br>• <b>कराधान समानता:</b> CTT की शुरुआत कमोडिटी बाजार में अत्यधिक सट्टेबाजी को हतोत्साहित करने के लिए एक रणनीतिक कदम था, जिसे अक्सर आवश्यक वस्तुओं की कीमतों में अस्थिरता के लिए जिम्मेदार ठहराया जाता था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p12_2_11",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -6098,12 +5557,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Why 'Effective Revenue Deficit' Was Created (2011–12):</b> Previously, the Union Government faced criticism whenever centrally sponsored schemes (like PMGSY rural roads or Sarva Shiksha Abhiyan) appeared to bloat its Revenue Deficit. On the advice of economists including C. Rangarajan, the concept of <b>Effective Revenue Deficit</b> was introduced in Budget 2011–12 and formalized via the 2012 FRBM Amendment to separate asset-building grants from routine consumption spending.<br>• <b>Origin of 'FRBM Act' (2003):</b> Enacted in August 2003 following high fiscal deficits of the late 1990s (drafted after the <b>E. A. S. Sarma Committee</b> report), the FRBM Act bound governments to transparent medium-term fiscal targets—later reviewed by the <b>N. K. Singh Committee (2017)</b>, which recommended a combined Debt-to-GDP anchor of 60% (40% Centre + 20% States).",
       "hi": "• <b>'प्रभावी राजस्व घाटे' की अवधारणा क्यों बनी (2011–12):</b> पहले PMGSY ग्रामीण सड़कों या सर्व शिक्षा अभियान जैसी योजनाओं के अनुदान से केंद्र का राजस्व घाटा बढ़ा हुआ दिखता था। सी. रंगराजन सहित अर्थशास्त्रियों की सलाह पर बजट 2011–12 में <b>प्रभावी राजस्व घाटा</b> पेश हुआ और 2012 के FRBM संशोधन से इसे कानूनी रूप मिला, ताकि परिसंपत्ति निर्माण अनुदानों को सामान्य उपभोग व्यय से अलग देखा जा सके।<br>• <b>FRBM अधिनियम (2003) की पृष्ठभूमि:</b> 1990 के दशक के अंत में ऊँचे राजकोषीय घाटे के बाद (<b>ई. ए. एस. शर्मा समिति</b> की रिपोर्ट के उपरांत) अगस्त 2003 में पारित FRBM अधिनियम ने सरकारों को पारदर्शी राजकोषीय लक्ष्यों से बाँधा। बाद में <b>एन. के. सिंह समिति (2017)</b> ने 60% संयुक्त ऋण-जीडीपी अनुपात (40% केंद्र + 20% राज्य) का लक्ष्य सुझाया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p12_3_12",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -6153,12 +5613,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>NSC Etymology:</b> National Savings Certificates were introduced in India in 1950 to mobilize household savings for national development while providing a secure, tax-saving investment option for citizens.<br>• <b>Custodian Role:</b> The government's role in the Public Account is strictly that of a trustee; it cannot use these funds for its own operational expenses without accounting for them as debt.",
       "hi": "• <b>NSC की उत्पत्ति:</b> राष्ट्रीय बचत प्रमाण-पत्र (NSC) को 1950 में भारत में शुरू किया गया था ताकि राष्ट्रीय विकास के लिए घरेलू बचत को जुटाया जा सके और नागरिकों को एक सुरक्षित, कर-बचत निवेश विकल्प प्रदान किया जा सके।<br>• <b>संरक्षक की भूमिका:</b> सार्वजनिक निधि में सरकार की भूमिका केवल एक ट्रस्टी (न्यासी) की होती है; वह इन निधियों का उपयोग अपने परिचालन खर्चों के लिए तब तक नहीं कर सकती जब तक कि उन्हें ऋण के रूप में न दिखाया जाए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p12_4_13",
     "subject": "Economy",
-    "topic": "GST & Taxation",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -6208,12 +5669,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Cooperative Federalism:</b> The GST Council is often cited as the first major experiment in 'cooperative federalism' in India, where the Centre and States pool their sovereignty to make collective decisions on indirect taxation.<br>• <b>Quorum Requirement:</b> For any meeting of the GST Council, the quorum is one-half of the total number of members, ensuring that both central and state representation is mandatory for valid proceedings.",
       "hi": "• <b>सहकारी संघवाद:</b> जीएसटी परिषद को अक्सर भारत में 'सहकारी संघवाद' के पहले बड़े प्रयोग के रूप में उद्धृत किया जाता है, जहाँ केंद्र और राज्य अप्रत्यक्ष कराधान पर सामूहिक निर्णय लेने के लिए अपनी संप्रभुता को साझा करते हैं।<br>• <b>कोरम आवश्यकता:</b> जीएसटी परिषद की किसी भी बैठक के लिए, कोरम सदस्यों की कुल संख्या का आधा होता है, यह सुनिश्चित करते हुए कि वैध कार्यवाही के लिए केंद्र और राज्य दोनों का प्रतिनिधित्व अनिवार्य है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p12_5_14",
     "subject": "Economy",
-    "topic": "GST & Taxation",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -6263,12 +5725,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>One Nation, One Tax:</b> The implementation of GST on July 1, 2017, replaced 17 different indirect taxes and 13 cesses, significantly simplifying the 'cascading effect' (tax on tax) that previously plagued the Indian manufacturing sector.<br>• <b>The 101st Amendment:</b> The GST regime was introduced through the 101st Constitutional Amendment Act, 2016, which empowered both the Parliament and State Legislatures to make laws simultaneously on GST.",
       "hi": "• <b>एक राष्ट्र, एक कर:</b> 1 जुलाई 2017 को GST के कार्यान्वयन ने 17 अलग-अलग अप्रत्यक्ष करों और 13 उपकरों को प्रतिस्थापित किया, जिसने 'कैस्केडिंग प्रभाव' (कर पर कर) को काफी हद तक सरल बना दिया, जो पहले भारतीय विनिर्माण क्षेत्र के लिए एक बड़ी समस्या थी।<br>• <b>101वां संशोधन:</b> GST व्यवस्था को 101वें संवैधानिक संशोधन अधिनियम, 2016 के माध्यम से पेश किया गया था, जिसने संसद और राज्य विधानसभाओं दोनों को GST पर एक साथ कानून बनाने का अधिकार दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p12_6_15",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6318,12 +5781,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Power of the Purse:</b> This term originates from the British Parliament's historical struggle to control the monarch's spending, a principle now embedded in the Indian Constitution where no tax can be levied or expenditure incurred without the authority of Parliament (Article 265 and 266).<br>• <b>Budgetary Origin:</b> The word 'Budget' is derived from the French word 'Bougette', meaning a small leather bag, which was traditionally used by the Chancellor of the Exchequer to carry financial documents to Parliament.",
       "hi": "• <b>पर्स की शक्ति (Power of the Purse):</b> यह शब्द ब्रिटिश संसद के सम्राट के खर्च को नियंत्रित करने के ऐतिहासिक संघर्ष से उत्पन्न हुआ है, जो अब भारतीय संविधान में निहित है जहाँ संसद के अधिकार के बिना कोई कर नहीं लगाया जा सकता और न ही व्यय किया जा सकता है (अनुच्छेद 265 और 266)।<br>• <b>बजट की उत्पत्ति:</b> 'बजट' शब्द फ्रेंच शब्द 'Bougette' से आया है, जिसका अर्थ है एक छोटा चमड़े का थैला, जिसका उपयोग पारंपरिक रूप से वित्त चांसलर द्वारा वित्तीय दस्तावेजों को संसद तक ले जाने के लिए किया जाता था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p12_7_16",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6374,12 +5838,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>2019 Corporate Tax Cut Reshaped Revenue Shares:</b> In September 2019, India slashed the base corporate tax rate for domestic companies from 30% to <b>22%</b> (Section 115BAA) and to <b>15%</b> for new manufacturing firms (Section 115BAB) to attract global investment—one major reason why personal income tax collections later caught up with and surpassed corporation tax in recent Union Budgets.<br>• <b>Constitutional Etymology of 'Excise' vs 'Customs':</b> In India's Seventh Schedule (Union List), <b>Excise Duty (Entry 84)</b> derives from taxation on goods <i>manufactured domestically inside the country</i>, whereas <b>Customs Duty (Entry 83)</b> applies strictly to goods <i>crossing international borders</i> via import or export.",
       "hi": "• <b>2019 की निगम कर कटौती से राजस्व संतुलन में बदलाव:</b> सितंबर 2019 में भारत ने घरेलू कंपनियों के लिए आधार निगम कर दर को 30% से घटाकर <b>22%</b> (धारा 115BAA) और नई विनिर्माण कंपनियों के लिए <b>15%</b> (धारा 115BAB) कर दिया—यह एक प्रमुख कारण रहा जिससे बाद के केंद्रीय बजटों में व्यक्तिगत आयकर संग्रह निगम कर के बराबर पहुँचकर उससे आगे निकल गया।<br>• <b>'उत्पाद शुल्क' बनाम 'सीमा शुल्क' की संवैधानिक व्युत्पत्ति:</b> सातवीं अनुसूची (संघ सूची) में <b>उत्पाद शुल्क (प्रविष्टि 84)</b> देश की सीमाओं के भीतर <i>निर्मित वस्तुओं</i> पर लगने वाले कर से जुड़ा है, जबकि <b>सीमा शुल्क (प्रविष्टि 83)</b> केवल आयात-निर्यात द्वारा <i>अंतर्राष्ट्रीय सीमा पार करने वाली वस्तुओं</i> पर लगाया जाता है।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p13_1_17",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC Re-Exam",
       "stage": "Pre",
@@ -6427,12 +5892,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Twin Budget Reform of 2017–18:</b> Alongside abolishing the Plan vs Non-Plan divide, the Union Budget 2017–18 ended a 92-year-old British-era practice by merging the <b>Railway Budget</b> with the General Budget (separately presented since 1924 on the <b>Acworth Committee</b> recommendation) and advanced budget presentation from February 28 to <b>February 1</b>.<br>• <b>Perverse Maintenance Bias of the Old System:</b> Under the pre-2017 framework, funds to build a new highway or school counted as prestigious 'Plan' spending, whereas funds to repair and maintain that same highway after five years shifted to 'Non-Plan' spending—creating a policy bias toward announcing new schemes while neglecting existing public assets.",
       "hi": "• <b>2017–18 का दोहरा बजट सुधार:</b> योजना बनाम गैर-योजना विभाजन समाप्त करने के साथ ही केंद्रीय बजट 2017–18 ने <b>रेल बजट</b> को आम बजट में मिलाकर 92 साल पुरानी ब्रिटिश-कालीन परंपरा समाप्त कर दी (1924 से <b>एकवर्थ समिति</b> की सिफ़ारिश पर यह अलग प्रस्तुत होता था) और बजट प्रस्तुति की तिथि 28 फ़रवरी से बढ़ाकर <b>1 फ़रवरी</b> कर दी।<br>• <b>पुरानी प्रणाली का रखरखाव पूर्वाग्रह:</b> 2017 से पहले के ढाँचे में नया राजमार्ग या स्कूल बनाना 'योजना व्यय' कहलाता था, लेकिन पाँच साल बाद उसी राजमार्ग की मरम्मत व रखरखाव 'गैर-योजना व्यय' में चला जाता था—जिससे नई योजनाएँ घोषित करने और पुरानी परिसंपत्तियों की उपेक्षा करने की प्रवृत्ति पैदा हुई थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p13_2_18",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6480,12 +5946,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Turning Point:</b> The 1991 Balance of Payments crisis necessitated the Chelliah Committee reforms, which simplified India's tax structure, reduced high marginal tax rates, and shifted the focus toward broadening the tax base.<br>• <b>GST Integration:</b> While direct taxes remain under the CBDT, the introduction of GST in 2017 consolidated multiple indirect taxes (like Excise Duty and Service Tax) under the Central Board of Indirect Taxes and Customs (CBIC), creating a clear administrative divide between direct and indirect tax governance.",
       "hi": "• <b>1991 का मोड़:</b> 1991 के भुगतान संतुलन संकट ने चेलैया समिति के सुधारों को आवश्यक बना दिया, जिसने भारत की कर संरचना को सरल बनाया, उच्च सीमांत कर दरों को कम किया और कर आधार को व्यापक बनाने पर ध्यान केंद्रित किया।<br>• <b>GST एकीकरण:</b> जबकि प्रत्यक्ष कर CBDT के अधीन हैं, 2017 में GST की शुरुआत ने कई अप्रत्यक्ष करों (जैसे उत्पाद शुल्क और सेवा कर) को केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड (CBIC) के तहत समेकित किया, जिससे प्रत्यक्ष और अप्रत्यक्ष कर प्रशासन के बीच एक स्पष्ट विभाजन हो गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p13_3_19",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6536,12 +6003,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Why Railways Needed Its Own Budget in 1924:</b> In the early 1920s, Railway finances accounted for nearly 70–80% of the British Indian Government's total expenditure, making separation logical; by 2016, Railways represented less than 15% of the Union Budget, making a separate presentation outdated.<br>• <b>Abolition of the Railway Dividend:</b> Until 2016–17, Indian Railways had to pay an annual 'dividend' to the General Revenues on budgetary capital invested by the Centre; merging the budgets in 2017–18 abolished this dividend payment while preserving Indian Railways' functional and commercial autonomy.",
       "hi": "• <b>1924 में अलग रेल बजट की आवश्यकता क्यों पड़ी:</b> 1920 के दशक के आरंभ में रेलवे का वित्तीय आकार ब्रिटिश भारत सरकार के कुल व्यय का लगभग 70–80% था, इसलिए अलग बजट व्यावहारिक था; किंतु 2016 तक यह केंद्रीय बजट के 15% से भी कम रह गया, जिससे पृथक बजट की प्रासंगिकता समाप्त हो गई।<br>• <b>रेलवे लाभांश (Dividend) की समाप्ति:</b> 2016–17 तक भारतीय रेल को केंद्र द्वारा निवेशित पूँजी पर सामान्य राजस्व को हर वर्ष 'लाभांश' देना पड़ता था; 2017–18 में बजट विलय के साथ यह लाभांश देनदारी समाप्त कर दी गई और रेलवे की परिचालन स्वायत्तता बरकरार रखी गई।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p13_4_20",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6589,12 +6057,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Shift to Direct Taxes:</b> The transition from indirect to direct tax dominance reflects the 'formalization' of the Indian economy, where a larger portion of income is captured through PAN-linked banking and digital transactions.<br>• <b>Tax Etymology:</b> The word 'Tax' originates from the Latin 'taxare' (to estimate or assess), highlighting that taxation has been the primary tool for state-building since ancient civilizations.",
       "hi": "• <b>प्रत्यक्ष करों की ओर बदलाव:</b> अप्रत्यक्ष से प्रत्यक्ष कर प्रभुत्व की ओर संक्रमण भारतीय अर्थव्यवस्था के 'औपचारिकीकरण' को दर्शाता है, जहाँ आय का एक बड़ा हिस्सा पैन-लिंक्ड बैंकिंग और डिजिटल लेनदेन के माध्यम से दर्ज किया जाता है।<br>• <b>कर की व्युत्पत्ति:</b> 'Tax' शब्द लैटिन शब्द 'taxare' (आकलन करना) से आया है, जो यह दर्शाता है कि प्राचीन सभ्यताओं के बाद से कराधान राष्ट्र-निर्माण का प्राथमिक उपकरण रहा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p13_5_21",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6642,12 +6111,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Turning Point:</b> Before the 1991 LPG (Liberalization, Privatization, Globalization) reforms, India relied heavily on high customs duties and excise taxes. Post-1991, the Chelliah Committee recommended broadening the tax base and lowering rates, which eventually shifted the revenue focus toward direct taxes.<br>• <b>Etymology of 'Tax':</b> The word 'tax' originates from the Latin <i>taxare</i>, meaning 'to estimate' or 'to touch', reflecting the ancient practice of assessing property value to determine a mandatory contribution to the state.",
       "hi": "• <b>1991 का मोड़:</b> 1991 के एलपीजी (उदारीकरण, निजीकरण, वैश्वीकरण) सुधारों से पहले, भारत भारी सीमा शुल्क और उत्पाद करों पर निर्भर था। 1991 के बाद, चेलैया समिति ने कर आधार को व्यापक बनाने और दरों को कम करने की सिफारिश की, जिसने धीरे-धीरे राजस्व का ध्यान प्रत्यक्ष करों की ओर स्थानांतरित कर दिया।<br>• <b>'टैक्स' की व्युत्पत्ति:</b> 'टैक्स' शब्द लैटिन शब्द <i>taxare</i> से आया है, जिसका अर्थ है 'आकलन करना' या 'स्पर्श करना', जो राज्य को अनिवार्य योगदान निर्धारित करने के लिए संपत्ति के मूल्य का आकलन करने की प्राचीन प्रथा को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p13_6_22",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6695,12 +6165,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Evolution of Indian Taxation:</b> The modern Indian income tax system traces its roots to the 1860 Act, introduced by James Wilson (the first Finance Member of the Viceroy's Council) to recover the costs incurred by the British during the 1857 Revolt.<br>• <b>Progressive Shift:</b> Post-1991 LPG reforms, India shifted focus from high-rate, low-compliance tax regimes to a broader base, lower-rate structure, significantly increasing the share of direct taxes in the total tax pie.",
       "hi": "• <b>भारतीय कराधान का विकास:</b> आधुनिक भारतीय आयकर प्रणाली की जड़ें 1860 के अधिनियम में हैं, जिसे जेम्स विल्सन (वायसराय की परिषद के पहले वित्त सदस्य) द्वारा 1857 के विद्रोह के दौरान अंग्रेजों द्वारा उठाए गए खर्चों की भरपाई के लिए पेश किया गया था।<br>• <b>प्रगतिशील बदलाव:</b> 1991 के LPG सुधारों के बाद, भारत ने उच्च-दर, कम-अनुपालन वाली कर व्यवस्थाओं से हटकर एक व्यापक आधार, कम-दर वाली संरचना पर ध्यान केंद्रित किया, जिससे कुल कर राजस्व में प्रत्यक्ष करों की हिस्सेदारी में काफी वृद्धि हुई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p13_7_23",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6748,12 +6219,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Turning Point:</b> Before the 1991 LPG reforms, India relied heavily on indirect taxes and high customs duties. Post-1991, tax reforms (Raja Chelliah Committee) focused on broadening the tax base and reducing tax rates to improve compliance, shifting the revenue reliance toward direct taxes.<br>• <b>Etymology of 'Tax':</b> The word 'tax' originates from the Latin 'taxare', meaning 'to estimate' or 'to assess', reflecting the historical practice of assessing a person's property to determine their contribution to the state.",
       "hi": "• <b>1991 का मोड़:</b> 1991 के LPG सुधारों से पहले, भारत भारी मात्रा में अप्रत्यक्ष करों और उच्च सीमा शुल्क पर निर्भर था। 1991 के बाद, कर सुधारों (राजा चेलैया समिति) ने अनुपालन में सुधार के लिए कर आधार को व्यापक बनाने और कर दरों को कम करने पर ध्यान केंद्रित किया, जिससे राजस्व निर्भरता प्रत्यक्ष करों की ओर स्थानांतरित हो गई।<br>• <b>'कर' (Tax) की व्युत्पत्ति:</b> 'Tax' शब्द लैटिन शब्द 'taxare' से आया है, जिसका अर्थ है 'आकलन करना' या 'मूल्यांकन करना', जो राज्य के प्रति किसी व्यक्ति के योगदान को निर्धारित करने के लिए उसकी संपत्ति का आकलन करने की ऐतिहासिक प्रथा को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p13_8_24",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6801,12 +6273,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Non-Plan Expenditure Dominance:</b> Historically, interest payments have been the single largest item of expenditure in the Indian Union Budget, often exceeding the total expenditure on major social sectors like health and education combined.<br>• <b>Fiscal Responsibility:</b> The FRBM Act (2003) mandates the government to reduce fiscal deficits, but interest payments remain a 'committed expenditure' that the government cannot easily cut, making fiscal consolidation a long-term challenge.",
       "hi": "• <b>गैर-योजना व्यय का प्रभुत्व:</b> ऐतिहासिक रूप से, ब्याज भुगतान भारतीय केंद्रीय बजट में व्यय की सबसे बड़ी मद रही है, जो अक्सर स्वास्थ्य और शिक्षा जैसे प्रमुख सामाजिक क्षेत्रों पर कुल खर्च से भी अधिक होती है।<br>• <b>राजकोषीय उत्तरदायित्व:</b> FRBM अधिनियम (2003) सरकार को राजकोषीय घाटे को कम करने का निर्देश देता है, लेकिन ब्याज भुगतान एक 'प्रतिबद्ध व्यय' है जिसे सरकार आसानी से कम नहीं कर सकती, जिससे राजकोषीय समेकन एक दीर्घकालिक चुनौती बनी हुई है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p14_1_25",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -6856,12 +6329,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Effective' Revenue Deficit:</b> Introduced in the 2011-12 Union Budget, this concept excludes grants given to states for the creation of capital assets from the revenue deficit, providing a more accurate picture of the government's consumption-based borrowing.<br>• <b>Fiscal Discipline:</b> The term 'Revenue Deficit' essentially highlights the government's inability to meet its routine administrative and operational expenses from its own tax and non-tax revenue sources.",
       "hi": "• <b>'प्रभावी' राजस्व घाटा:</b> 2011-12 के केंद्रीय बजट में पेश की गई यह अवधारणा राजस्व घाटे से उन अनुदानों को बाहर करती है जो राज्यों को पूंजीगत परिसंपत्तियों के निर्माण के लिए दिए जाते हैं, जिससे सरकार के उपभोग-आधारित उधार की अधिक सटीक तस्वीर मिलती है।<br>• <b>राजकोषीय अनुशासन:</b> 'राजस्व घाटा' शब्द अनिवार्य रूप से सरकार की अपने कर और गैर-कर राजस्व स्रोतों से अपने नियमित प्रशासनिक और परिचालन खर्चों को पूरा करने में असमर्थता को उजागर करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p14_2_26",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6909,12 +6383,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Ownership Rule Behind ERD:</b> Under Indian Government Accounting Standards, expenditure qualifies as 'Capital Expenditure' of the Union only if it creates assets owned by the Union or reduces Union liabilities; therefore, grants enabling States or Panchayats to build schools, clinics, or rural roads appear as Union Revenue Expenditure.<br>• <b>Shift in Statutory Anchor After 2017:</b> Although the 2012 FRBM amendment originally aimed to eliminate Effective Revenue Deficit completely by March 2015, the N.K. Singh Committee (2017) recommended moving away from rigid Revenue/Effective Revenue Deficit elimination targets toward Fiscal Deficit and Debt-to-GDP anchors.",
       "hi": "• <b>ERD के पीछे का स्वामित्व नियम:</b> भारतीय सरकारी लेखा मानकों के अनुसार केंद्र का व्यय तभी 'पूँजीगत व्यय' माना जाता है जब उससे केंद्र के स्वामित्व वाली संपत्ति बने या देनदारी घटे; इसलिए राज्यों व पंचायतों को स्कूल, अस्पताल या ग्रामीण सड़कें बनाने हेतु दिया गया अनुदान केंद्र के राजस्व व्यय में जुड़ जाता है।<br>• <b>2017 के बाद राजकोषीय मानक में बदलाव:</b> यद्यपि 2012 के FRBM संशोधन ने मार्च 2015 तक प्रभावी राजस्व घाटे को शून्य करने का लक्ष्य रखा था, एन.के. सिंह समिति (2017) ने इसके कठोर उन्मूलन लक्ष्य के बजाय राजकोषीय घाटे और ऋण-से-GDP अनुपात को मुख्य आधार बनाने की सिफारिश की।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p14_3_27",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -6965,12 +6440,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>End of Automatic Printing of Money (1997):</b> Prior to 1997, whenever the Central Government ran short of cash, it issued 'ad-hoc Treasury Bills' directly to the RBI, forcing the central bank to print new reserve money—a practice phased out via Ways and Means Advances (WMA) to curb chronic inflation.<br>• <b>Why 1992–93 Was a Pivotal Budget:</b> Presented right after the 1991 Balance of Payments crisis by Dr. Manmohan Singh, the 1992–93 Union Budget introduced partial convertibility of the rupee (LERMS) and slashed peak import tariffs alongside sharp fiscal consolidation.",
       "hi": "• <b>नोट छापकर घाटा भरने की समाप्ति (1997):</b> 1997 से पहले केंद्र सरकार नकदी की कमी होने पर RBI को 'तदर्थ ट्रेजरी बिल' जारी कर सीधे नई मुद्रा छपवा लेती थी; महंगाई पर काबू पाने हेतु 1997 में इसे समाप्त कर 'अर्थोपाय अग्रिम (WMA)' प्रणाली लागू की गई।<br>• <b>1992–93 का निर्णायक बजट:</b> 1991 के भुगतान संतुलन संकट के ठीक बाद डॉ. मनमोहन सिंह द्वारा प्रस्तुत 1992–93 के बजट ने राजकोषीय समेकन के साथ रुपये की आंशिक परिवर्तनीयता (LERMS) और आयात शुल्क में बड़ी कटौती की शुरुआत की।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p14_4_28",
     "subject": "Economy",
-    "topic": "Union Budget 2025",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -7018,12 +6494,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Budget':</b> The term derives from the Old French word <i>bougette</i>, meaning a small leather bag or pouch—historically carried by the British Chancellor of the Exchequer containing financial proposals opened before Parliament.<br>• <b>2017–18 Presentation & Merger Reform:</b> Acting on the Bibek Debroy Committee recommendations and to ensure funds were available from April 1, India shifted the Union Budget presentation from the last working day of February to <b>February 1</b> and merged the 92-year-old separate Railway Budget into the Union Budget in <b>2017–18</b>.",
       "hi": "• <b>'बजट' शब्द की व्युत्पत्ति:</b> यह शब्द पुरानी फ्रांसीसी भाषा के <i>बुजेट (Bougette)</i> से आया है, जिसका अर्थ चमड़े का छोटा थैला होता है—ब्रिटिश वित्त मंत्री इसी थैले में वित्तीय प्रस्ताव रखकर संसद के समक्ष खोलते थे।<br>• <b>2017–18 का ऐतिहासिक बजट सुधार:</b> विवेक देबरॉय समिति की सिफारिशों और 1 अप्रैल से वित्तीय आवंटन सुचारु करने के लिए वर्ष <b>2017–18</b> में केंद्रीय बजट की तारीख फरवरी के अंतिम कार्यदिवस से बदलकर <b>1 फरवरी</b> की गई तथा 92 वर्ष पुराने अलग रेल बजट का आम बजट में विलय किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p14_5_29",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -7073,12 +6550,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Journey from Disinvestment Commission to DIPAM:</b> Following the <b>Rangarajan Committee (1993)</b>, India created an advisory Disinvestment Commission in 1996 (chaired by G.V. Ramakrishna), upgraded it into a Ministry/Department of Disinvestment in 1999–2001, and finally renamed it <b>DIPAM</b> in April 2016 to reflect broader public asset management beyond mere stake sales.<br>• <b>The 'Seven Engines' of PM Gati Shakti:</b> Priority #1 of Budget 2022-23, PM Gati Shakti (launched October 2021), integrates seven infrastructure drivers—<b>Roads, Railways, Airports, Ports, Mass Transport, Waterways, and Logistics Infrastructure</b>—on a unified GIS spatial portal built with <b>BISAG-N</b> so ministries coordinate projects before digging roads.",
       "hi": "• <b>विनिवेश आयोग से DIPAM तक का सफर:</b> <b>रंगराजन समिति (1993)</b> की सिफारिश के बाद 1996 में जी.वी. रामकृष्ण की अध्यक्षता में विनिवेश आयोग बना, 1999–2001 में इसे अलग विभाग/मंत्रालय का रूप मिला और अप्रैल 2016 में इसे <b>DIPAM</b> नाम दिया गया ताकि केवल शेयर बिक्री नहीं बल्कि समग्र लोक परिसंपत्ति प्रबंधन किया जा सके।<br>• <b>पी.एम. गति शक्ति के 'सात इंजन':</b> बजट 2022-23 की पहली प्राथमिकता 'पी.एम. गति शक्ति' (अक्टूबर 2021 में प्रारंभ) सात बुनियादी ढाँचा इंजनों—<b>सड़क, रेलवे, हवाई अड्डे, बंदरगाह, जन परिवहन, जलमार्ग और लॉजिस्टिक्स इंफ्रास्ट्रक्चर</b>—को <b>BISAG-N</b> के एकीकृत GIS पोर्टल पर जोड़ता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p15_1_30",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -7128,12 +6606,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Budget':</b> The English word <i>Budget</i> derives from the French word <b><i>bougette</i></b>, meaning a 'small leather bag'. When Britain's Chancellor of the Exchequer Sir Robert Walpole opened his leather briefcase in Parliament to reveal tax proposals, critics quipped he was 'opening the budget'—a phrase that stuck globally.<br>• <b>From Evening 5 PM to Morning 11 AM (1999):</b> Until 1998, India presented its Union Budget at 5:00 PM on the last working day of February—a colonial-era habit aligned with British parliamentary daylight hours. Finance Minister <b>Yashwant Sinha</b> shifted the presentation to <b>11:00 AM</b> in 1999, giving Indian lawmakers and markets the full working day to examine it.",
       "hi": "• <b>'बजट' शब्द की व्युत्पत्ति:</b> अंग्रेज़ी का <i>Budget</i> शब्द फ़्रेंच भाषा के <b><i>bougette</i> (बूज़ेट)</b> से बना है, जिसका अर्थ होता है 'चमड़े का छोटा थैला'। जब ब्रिटेन के वित्त मंत्री सर रॉबर्ट वॉलपोल संसद में कर प्रस्ताव निकालने के लिए अपना चमड़े का ब्रीफकेस खोलते थे, तो उसे 'बजट खोलना' कहा गया—और यही शब्द विश्वभर में प्रचलित हो गया।<br>• <b>शाम 5 बजे से सुबह 11 बजे तक का बदलाव (1999):</b> 1998 तक भारत का केंद्रीय बजट औपनिवेशिक परंपरा (ब्रिटिश संसद के समय के अनुसार) के चलते फरवरी के अंतिम कार्यदिवस को शाम 5 बजे पेश होता था। वर्ष 1999 में वित्त मंत्री <b>यशवंत सिन्हा</b> ने इसे बदलकर <b>सुबह 11 बजे</b> कर दिया, जिससे संसद और बाज़ारों को उस पर विचार के लिए पूरा कार्यदिवस मिलने लगा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p15_2_31",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -7183,12 +6662,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Raja Chelliah Committee (1991):</b> India's modern tax system design stems from the Tax Reforms Committee chaired by Dr. Raja J. Chelliah, which recommended lowering high marginal tax rates, simplifying tax codes, and broadening the tax base to boost compliance.<br>• <b>First Service Tax (1994):</b> Service Tax was first introduced in India in 1994–95 under Union Finance Minister Dr. Manmohan Singh, initially covering just three services: telephones, non-life insurance, and stockbroking at a rate of 5%.",
       "hi": "• <b>राजा चेलैया समिति (1991):</b> भारत में आधुनिक कर प्रणाली की नींव डॉ. राजा जे. चेलैया की अध्यक्षता वाली कर सुधार समिति ने रखी थी, जिसने कर अनुपालन बढ़ाने के लिए उच्च सीमांत कर दरों को घटाने और कर आधार को व्यापक बनाने की सिफारिश की थी।<br>• <b>पहला सेवा कर (1994):</b> भारत में सेवा कर पहली बार 1994-95 में केंद्रीय वित्त मंत्री डॉ. मनमोहन सिंह द्वारा शुरू किया गया था, जिसमें शुरुआत में केवल तीन सेवाएँ शामिल थीं: टेलीफोन, सामान्य बीमा और शेयर ब्रोकिंग (5% की दर पर)।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p15_3_32",
     "subject": "Economy",
-    "topic": "GST & Taxation",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -7238,12 +6718,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991-95 Reform Era:</b> The 1995-96 budget was a continuation of the structural reforms initiated after the 1991 Balance of Payments (BoP) crisis, focusing on rationalizing the tax structure to improve compliance and broaden the tax base.<br>• <b>Direct Tax vs. Indirect Tax:</b> While income tax (direct) is based on the 'ability to pay' principle, indirect taxes like the erstwhile Excise Duty and current GST are consumption-based, impacting all consumers regardless of their income level.",
       "hi": "• <b>1991-95 सुधार युग:</b> 1995-96 का बजट 1991 के भुगतान संतुलन (BoP) संकट के बाद शुरू किए गए संरचनात्मक सुधारों का विस्तार था, जिसका उद्देश्य अनुपालन में सुधार और कर आधार को व्यापक बनाने के लिए कर संरचना को तर्कसंगत बनाना था।<br>• <b>प्रत्यक्ष कर बनाम अप्रत्यक्ष कर:</b> जहाँ आयकर (प्रत्यक्ष) 'भुगतान करने की क्षमता' के सिद्धांत पर आधारित है, वहीं पूर्ववर्ती उत्पाद शुल्क (Excise Duty) और वर्तमान जीएसटी जैसे अप्रत्यक्ष कर उपभोग-आधारित हैं, जो आय स्तर की परवाह किए बिना सभी उपभोक्ताओं को प्रभावित करते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p15_4_33",
     "subject": "Economy",
-    "topic": "GST & Taxation",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -7293,12 +6774,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>L.K. Jha Committee:</b> The MODVAT scheme was introduced based on the recommendations of the L.K. Jha Committee (1977), which emphasized the need for rationalizing the indirect tax structure to boost industrial efficiency.<br>• <b>Etymology of 'Excise':</b> The term 'Excise' originates from the Dutch word 'accijs', historically referring to a tax on goods produced, sold, or consumed within a country, distinct from customs duties levied on imports.",
       "hi": "• <b>एल.के. झा समिति:</b> MODVAT योजना एल.के. झा समिति (1977) की सिफारिशों के आधार पर शुरू की गई थी, जिसने औद्योगिक दक्षता बढ़ाने के लिए अप्रत्यक्ष कर संरचना को तर्कसंगत बनाने की आवश्यकता पर जोर दिया था।<br>• <b>'उत्पाद शुल्क' (Excise) की व्युत्पत्ति:</b> 'Excise' शब्द डच शब्द 'accijs' से आया है, जो ऐतिहासिक रूप से देश के भीतर उत्पादित, बेची या उपभोग की जाने वाली वस्तुओं पर लगाए जाने वाले कर को संदर्भित करता है, जो आयात पर लगाए जाने वाले सीमा शुल्क (Customs) से अलग है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p15_5_34",
     "subject": "Economy",
-    "topic": "GST & Taxation",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -7348,12 +6830,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 5% Beginning:</b> When Service Tax was introduced in 1994, it was initially levied at a modest rate of 5% on only three services, a stark contrast to the current standard GST rates of 12% or 18% applied to most services.<br>• <b>Taxing the Intangible:</b> The introduction of Service Tax marked a major shift in Indian fiscal policy, acknowledging that the service sector—which contributes over 50% to India's GDP—must contribute proportionately to the national exchequer.",
       "hi": "• <b>5% की शुरुआत:</b> जब 1994 में सेवा कर पेश किया गया था, तो इसे शुरू में केवल तीन सेवाओं पर 5% की मामूली दर से लगाया गया था, जो अधिकांश सेवाओं पर लागू वर्तमान मानक GST दरों (12% या 18%) के विपरीत है।<br>• <b>अमूर्त पर कर:</b> सेवा कर की शुरुआत ने भारतीय राजकोषीय नीति में एक बड़ा बदलाव किया, यह स्वीकार करते हुए कि सेवा क्षेत्र—जो भारत की GDP में 50% से अधिक का योगदान देता है—को राष्ट्रीय खजाने में आनुपातिक रूप से योगदान देना चाहिए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p15_6_35",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -7403,12 +6886,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1997 Turning Point:</b> The abolition of ad-hoc treasury bills marked the end of the 'automatic monetization' era in India, significantly enhancing the RBI's ability to conduct independent monetary policy and manage inflation effectively.<br>• <b>Etymology of 'Treasury Bill':</b> These are short-term debt instruments issued by the government to manage short-term liquidity mismatches, essentially acting as a 'promise to pay' the holder a fixed amount at maturity.",
       "hi": "• <b>1997 का महत्वपूर्ण मोड़:</b> तदर्थ ट्रेजरी बिलों का उन्मूलन भारत में 'स्वचालित मुद्रीकरण' के युग का अंत था, जिसने स्वतंत्र मौद्रिक नीति का संचालन करने और मुद्रास्फीति को प्रभावी ढंग से प्रबंधित करने की RBI की क्षमता को काफी बढ़ा दिया।<br>• <b>'ट्रेजरी बिल' की व्युत्पत्ति:</b> ये सरकार द्वारा अल्पकालिक तरलता असंतुलन को प्रबंधित करने के लिए जारी किए गए अल्पकालिक ऋण साधन हैं, जो अनिवार्य रूप से परिपक्वता पर धारक को एक निश्चित राशि का भुगतान करने का 'वादा' करते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_1_36",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam",
@@ -7458,12 +6942,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Railway Budget Merger (2017):</b> Ending a 92-year-old tradition started under the Acworth Committee recommendations in 1924, Union Finance Minister Arun Jaitley merged the separate Railway Budget into the General Budget in 2017, reducing the overall number of Demands for Grants presented in Parliament.<br>• <b>Guillotine Provision:</b> If Lok Sabha runs out of time allocated for budget debates, the Speaker applies the 'Guillotine' on the last day, putting all remaining undiscussed Demands for Grants straight to vote at once.",
       "hi": "• <b>रेल बजट का विलय (2017):</b> 1924 में एकवर्थ समिति की सिफारिशों पर शुरू हुई 92 साल पुरानी परंपरा को समाप्त करते हुए, 2017 में अलग रेल बजट को आम बजट में मिला दिया गया, जिससे संसद में पेश की जाने वाली अनुदान की मांगों की कुल संख्या में बदलाव आया।<br>• <b>गिलोटिन प्रावधान:</b> यदि बजट चर्चा के लिए आवंटित समय समाप्त हो जाता है, तो चर्चा के अंतिम दिन अध्यक्ष 'गिलोटिन' लागू करते हैं, जिससे बची हुई सभी अनिर्णीत अनुदान की मांगें बिना चर्चा के एक साथ सीधे मतदान के लिए रख दी जाती हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_2_37",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -7514,12 +6999,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Global & State Firsts in VAT / GST:</b> <b>France (1954)</b> was the first nation in the world to adopt a Value Added Tax (GST/VAT). Within India, <b>Haryana (1 April 2003)</b> became the first state to adopt State VAT ahead of the 2005 national rollout, while <b>Assam (12 August 2016)</b> became the first state—and <b>Bihar (16 August 2016)</b> the second state overall (and first non-NDA-ruled state)—to ratify the 101st Constitutional Amendment Bill for GST.<br>• <b>What Cascading Effect Means:</b> Without input tax credit, a 10% tax on raw material becomes embedded in the factory cost and gets taxed <i>again</i> at the final sale—producing a hidden <b>tax-on-tax</b> burden known as the <b>cascading effect</b>, which MODVAT first attacked in 1986 and GST fully dismantled in 2017.",
       "hi": "• <b>VAT/GST में विश्व व भारत के प्रथम स्थान:</b> <b>फ़्रांस (1954)</b> मूल्य वर्धित कर (VAT/GST) लागू करने वाला विश्व का पहला देश था। भारत में <b>हरियाणा (1 अप्रैल 2003)</b> 2005 के राष्ट्रीय कार्यान्वयन से पहले राज्य VAT अपनाने वाला पहला राज्य बना; वहीं GST से जुड़े 101वें संविधान संशोधन विधेयक को अनुमोदित करने वाला <b>असम (12 अगस्त 2016)</b> पहला और <b>बिहार (16 अगस्त 2016)</b> देश का दूसरा राज्य (तथा पहला गैर-NDA शासित राज्य) था।<br>• <b>कैस्केडिंग प्रभाव का अर्थ:</b> इनपुट टैक्स क्रेडिट के बिना कच्चे माल पर लगा कर उत्पाद की लागत में जुड़ जाता है और अंतिम बिक्री पर उस पर <i>दोबारा</i> कर लग जाता है। यही <b>कर-पर-कर</b> का छिपा बोझ <b>कैस्केडिंग प्रभाव</b> कहलाता है, जिसे रोकने की पहली बड़ी पहल 1986 में MODVAT ने और पूर्ण समाधान 2017 में GST ने किया।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_3_38",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam",
@@ -7569,12 +7055,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 92-Year Gap:</b> The separation of the Railway Budget in 1924 was unique to India, as no other major economy maintained a separate budget for its national railway system at that time.<br>• <b>Administrative Efficiency:</b> The merger eliminated the need for the Railway Ministry to pay a 'dividend' to the General Exchequer, simplifying the accounting process and allowing for a more focused capital expenditure strategy.",
       "hi": "• <b>92 साल का अंतराल:</b> 1924 में रेल बजट का अलगाव भारत के लिए अद्वितीय था, क्योंकि उस समय किसी अन्य प्रमुख अर्थव्यवस्था ने अपनी राष्ट्रीय रेलवे प्रणाली के लिए अलग बजट नहीं रखा था।<br>• <b>प्रशासनिक दक्षता:</b> विलय ने रेल मंत्रालय के लिए सामान्य खजाने (General Exchequer) को 'लाभांश' (dividend) देने की आवश्यकता को समाप्त कर दिया, जिससे लेखांकन प्रक्रिया सरल हो गई और अधिक केंद्रित पूंजीगत व्यय रणनीति की अनुमति मिली।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_4_39",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -7625,12 +7112,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>First VAT State (2003 → 2005):</b> <b>Haryana</b> became the first Indian state to replace legacy Sales Tax with Value Added Tax (VAT) in April 2003, ahead of the nationwide rollout in April 2005—eliminating tax-on-tax cascading on goods before GST extended seamless input tax credit to services as well.<br>• <b>Origin of 'Octroi':</b> Before GST dismantled inter-state check-posts, many states and urban bodies levied <i>Octroi</i> (from the French <i>octroyer</i>, meaning 'to grant') on goods entering municipal limits, creating severe highway transit delays across India.",
       "hi": "• <b>पहला VAT राज्य (2003 → 2005):</b> <b>हरियाणा</b> अप्रैल 2003 में बिक्री कर की जगह मूल्य वर्धित कर (VAT) लागू करने वाला भारत का पहला राज्य बना (राष्ट्रव्यापी शुरुआत अप्रैल 2005 से)। इससे वस्तुओं पर 'कर के ऊपर कर' (Cascading Effect) घटा, जिसे बाद में GST ने सेवाओं तक विस्तारित किया।<br>• <b>'चुंगी (Octroi)' शब्द की उत्पत्ति:</b> GST द्वारा अंतर-राज्यीय चेक-पोस्ट समाप्त करने से पहले नगरपालिका सीमा में प्रवेश पर <i>Octroi</i> वसूला जाता था। यह शब्द फ्रेंच शब्द <i>octroyer</i> ('अनुमति देना') से बना था, जो माल ढुलाई में भारी समय-विलंब का कारण बनता था।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_5_40",
     "subject": "Economy",
-    "topic": "Public Finance & International Fiscal Years",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -7680,12 +7168,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Plan vs Non-Plan' Abolition (2017):</b> Until 2017, India's budget was divided into 'Plan' (schemes) and 'Non-Plan' (routine) expenditure. The Union Budget 2017–18 abolished this distinction to focus on the functional classification of expenditure (Revenue vs Capital).<br>• <b>Interest Burden:</b> The high share of interest payments in India's budget is a legacy of past fiscal deficits, where the government borrowed heavily to cover revenue shortfalls, creating a 'debt trap' cycle that consumes a significant portion of tax revenue annually.",
       "hi": "• <b>'योजना बनाम गैर-योजना' का उन्मूलन (2017):</b> 2017 तक, भारत का बजट 'योजना' (योजनाएं) और 'गैर-योजना' (नियमित) व्यय में विभाजित था। केंद्रीय बजट 2017–18 ने व्यय के कार्यात्मक वर्गीकरण (राजस्व बनाम पूंजी) पर ध्यान केंद्रित करने के लिए इस अंतर को समाप्त कर दिया।<br>• <b>ब्याज का बोझ:</b> भारत के बजट में ब्याज भुगतान का उच्च हिस्सा पिछले राजकोषीय घाटे की विरासत है, जहां सरकार ने राजस्व की कमी को पूरा करने के लिए भारी उधार लिया, जिससे एक 'ऋण जाल' चक्र बन गया जो सालाना कर राजस्व का एक महत्वपूर्ण हिस्सा खा जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_6_41",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -7735,12 +7224,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>First Income Tax in India (1860):</b> Income Tax was introduced in British India in <b>1860</b> by <b>Sir James Wilson</b> (then Finance Member of the Viceroy's Council) specifically to plug the fiscal deficit caused by the Revolt of 1857.<br>• <b>Etymology of 'Excise':</b> The word <i>excise</i> comes from the Dutch <i>excijs</i> (a tax carved out of goods produced domestically). First introduced in British India in 1894 on cotton yarn, Central Excise on petrol and diesel continues to act as a major fiscal lever even after GST subsumed most other manufacturing excises.",
       "hi": "• <b>भारत में पहला आयकर (1860):</b> ब्रिटिश भारत में आयकर की शुरुआत वर्ष <b>1860</b> में <b>सर जेम्स विल्सन</b> (वायसराय की परिषद के वित्त सदस्य) द्वारा 1857 के विद्रोह से उत्पन्न वित्तीय घाटे की भरपाई के लिए की गई थी।<br>• <b>'Excise' शब्द की व्युत्पत्ति:</b> <i>Excise</i> शब्द डच भाषा के <i>excijs</i> से निकला है (घरेलू उत्पादित वस्तु पर काटा गया शुल्क)। भारत में केंद्रीय उत्पाद शुल्क सर्वप्रथम 1894 में सूती धागे पर लगाया गया था; GST के बाद भी पेट्रोल और डीजल पर उत्पाद शुल्क सरकार के लिए बड़ा राजस्व साधन बना हुआ है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_7_42",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -7791,12 +7281,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Historic 14th Finance Commission Jump (2015):</b> Chaired by <b>Dr. Y.V. Reddy</b>, the 14th Finance Commission lifted states' vertical share in the divisible pool by <b>10 percentage points — from 32% to 42%</b> in a single step, marking the largest devolution leap in independent India's fiscal history.<br>• <b>Why 'Income Distance' Is Used:</b> Instead of older absolute poverty indices, the Finance Commission measures <i>Income Distance</i> as the gap between a state's per-capita GSDP and that of the top-performing comparable state—ensuring lagging economies automatically get stronger fiscal equalisation transfers.",
       "hi": "• <b>14वें वित्त आयोग की ऐतिहासिक छलांग (2015):</b> <b>डॉ. वाई.वी. रेड्डी</b> की अध्यक्षता वाले 14वें वित्त आयोग ने विभाज्य पूल में राज्यों की हिस्सेदारी को एक ही बार में <b>32% से बढ़ाकर 42%</b> (+10 प्रतिशत अंक) कर दिया—यह स्वतंत्र भारत के राजकोषीय इतिहास का सबसे बड़ा हस्तांतरण उछाल था।<br>• <b>'आय अंतर (Income Distance)' मानदंड का तर्क:</b> पुराने गरीबी सूचकांकों के बजाय वित्त आयोग किसी राज्य की प्रति-व्यक्ति GSDP की तुलना शीर्ष प्रदर्शन करने वाले समकक्ष राज्य से करता है—जिससे कम आय वाले राज्यों को स्वतः अधिक संतुलित वित्तीय सहायता प्राप्त होती है।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_8_43",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -7846,12 +7337,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of Excise:</b> The term 'Excise' originates from the Dutch word 'accijs', meaning 'tax', and historically referred to a tax on goods produced or sold within a country.<br>• <b>The 1991 Turning Point:</b> The 1991 LPG (Liberalization, Privatization, Globalization) reforms shifted India's tax structure from high-rate, complex indirect taxes toward a more rationalized system, eventually paving the way for the unified GST framework.",
       "hi": "• <b>उत्पाद शुल्क (Excise) की व्युत्पत्ति:</b> 'Excise' शब्द डच शब्द 'accijs' से आया है, जिसका अर्थ है 'कर', और ऐतिहासिक रूप से यह किसी देश के भीतर उत्पादित या बेची जाने वाली वस्तुओं पर कर को संदर्भित करता था।<br>• <b>1991 का मोड़:</b> 1991 के LPG (उदारीकरण, निजीकरण, वैश्वीकरण) सुधारों ने भारत की कर संरचना को उच्च-दर, जटिल अप्रत्यक्ष करों से हटाकर अधिक तर्कसंगत प्रणाली की ओर स्थानांतरित किया, जिसने अंततः एकीकृत GST ढांचे का मार्ग प्रशस्त किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p16_9_44",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam",
@@ -7901,12 +7393,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Crowding-In Effect:</b> In developing economies like India, public capital expenditure (government building highways, ports, railways) does not displace private business investment; instead, it creates a 'crowding-in' effect by lowering logistics costs and encouraging private enterprise capital formation.",
       "hi": "• <b>क्राउडिंग-इन प्रभाव (Crowding-In Effect):</b> भारत जैसी विकासशील अर्थव्यवस्थाओं में, सार्वजनिक पूँजी व्यय (सरकार द्वारा राजमार्ग, बंदरगाह, रेलवे का निर्माण) निजी निवेश को विस्थापित नहीं करता; बल्कि यह लॉजिस्टिक्स लागत घटाकर निजी पूँजी निर्माण को प्रोत्साहित (Crowding-in) करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p17_1_45",
     "subject": "Economy",
-    "topic": "Fiscal Policy & Budget",
+    "topic": "Union Budget, Fiscal Policy & Taxation (GST)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -7956,12 +7449,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>K.C. Neogy (1951):</b> K.C. Neogy served as the Chairman of the First Finance Commission of India set up in 1951, recommending a 55% share of income tax proceeds to states.<br>• <b>No State Taxes Included:</b> The Finance Commission only deals with the sharing of Central taxes; state-collected taxes (like State Excise, SGST, Stamp Duty) belong entirely to the respective states.",
       "hi": "• <b>के.सी. नियोगी (1951):</b> के.सी. नियोगी 1951 में स्थापित भारत के पहले वित्त आयोग के अध्यक्ष थे, जिन्होंने आयकर राजस्व का 55% हिस्सा राज्यों को देने की सिफारिश की थी।<br>• <b>राज्य के कर शामिल नहीं:</b> वित्त आयोग केवल केंद्रीय करों के बंटवारे से निपटता है; राज्यों द्वारा एकत्र किए गए कर (जैसे राज्य उत्पाद शुल्क, SGST, स्टाम्प ड्यूटी) पूरी तरह से संबंधित राज्यों के होते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p17_2_1",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8009,12 +7503,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Pre-Independence Planning Milestones:</b> India's planning debate began in <b>1934</b> with <b>M. Visvesvaraya's</b> <i>Planned Economy for India</i>, followed by the <b>National Planning Committee (1938)</b> under Jawaharlal Nehru, the industrialists' <b>Bombay Plan (1944)</b>, Shriman Narayan's <b>Gandhian Plan (1944)</b>, and the <b>Sarvodaya Plan (1950)</b> authored by Bihar's socialist leader <b>Jayaprakash Narayan</b>.<br>• <b>Top-Down vs Bottom-Up Shift:</b> After 64 years of centralised, uniform resource allocation under the Planning Commission, NITI Aayog shifted India toward a <b>bottom-up cooperative federalism</b> architecture in which state chief ministers participate directly through its Governing Council.",
       "hi": "• <b>स्वतंत्रता-पूर्व नियोजन की नींव:</b> भारत में आर्थिक नियोजन की चर्चा <b>1934</b> में <b>एम. विश्वेश्वरैया</b> की पुस्तक <i>Planned Economy for India</i> से शुरू हुई। इसके बाद <b>राष्ट्रीय नियोजन समिति (1938)</b> (अध्यक्ष: जवाहरलाल नेहरू), उद्योगपतियों का <b>बॉम्बे प्लान (1944)</b>, श्रीमन्नारायण का <b>गांधीवादी प्लान (1944)</b> और बिहार के समाजवादी नेता <b>जयप्रकाश नारायण</b> का <b>सर्वोदय प्लान (1950)</b> आए।<br>• <b>टॉप-डाउन से बॉटम-अप बदलाव:</b> योजना आयोग के 64 वर्षों के केंद्रीकृत ('ऊपर से नीचे') आवंटन मॉडल को बदलकर नीति आयोग ने <b>'नीचे से ऊपर' (Bottom-Up) सहकारी संघवाद</b> का ढाँचा अपनाया, जहाँ राज्यों के मुख्यमंत्री शासी परिषद (Governing Council) में सीधे नीति निर्माण में भागीदार हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p17_3_2",
     "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -8062,12 +7557,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Bombay Plan (1944):</b> Before independence, eight leading Indian industrialists (including J.R.D. Tata and G.D. Birla) proposed a 'Bombay Plan' advocating for a mixed economy, which heavily influenced the government's post-1947 economic strategy.<br>• <b>Etymology of 'Economy':</b> The word 'Economy' originates from the Greek word 'Oikonomia', meaning 'household management' (Oikos = house, Nomos = management), reflecting the core principle of resource allocation.",
       "hi": "• <b>बॉम्बे प्लान (1944):</b> स्वतंत्रता से पहले, आठ प्रमुख भारतीय उद्योगपतियों (जे.आर.डी. टाटा और जी.डी. बिड़ला सहित) ने मिश्रित अर्थव्यवस्था की वकालत करते हुए एक 'बॉम्बे प्लान' प्रस्तावित किया, जिसने 1947 के बाद की सरकारी आर्थिक रणनीति को गहराई से प्रभावित किया।<br>• <b>अर्थव्यवस्था (Economy) की व्युत्पत्ति:</b> 'इकोनॉमी' शब्द ग्रीक शब्द 'ओकोनोमिया' से आया है, जिसका अर्थ है 'घरेलू प्रबंधन' (ओइकोस = घर, नोमोस = प्रबंधन), जो संसाधन आवंटन के मूल सिद्धांत को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p17_4_3",
     "subject": "Economy",
-    "topic": "NITI Aayog",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -8117,12 +7613,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>K. Santhanam's 'Super Cabinet' Remark (1952):</b> Because the NDC combined the Union Cabinet and every State Chief Minister under the Prime Minister to approve national plans above individual ministries, constitutional expert K. Santhanam famously described the NDC as a <b>'Super Cabinet'</b>.<br>• <b>Meaning & Vision of NITI Aayog:</b> <i>NITI</i> stands for <b>National Institution for Transforming India</b>. Its creation shifted India from a rigid <i>one-size-fits-all</i> five-year command model to a <b>three-tier strategic framework</b>: a <b>15-Year Vision</b>, a <b>7-Year Strategy</b>, and a <b>3-Year Action Agenda</b> emphasizing bottom-up cooperative and competitive federalism.",
       "hi": "• <b>के. संथानम का 'सुपर कैबिनेट' कथन (1952):</b> चूँकि NDC में प्रधानमंत्री की अध्यक्षता में केंद्रीय कैबिनेट और सभी राज्यों के मुख्यमंत्री एक साथ राष्ट्रीय योजनाओं को अंतिम स्वीकृति देते थे, इसलिए संविधान विशेषज्ञ के. संथानम ने NDC को <b>'सुपर कैबिनेट'</b> की संज्ञा दी थी।<br>• <b>नीति आयोग का पूर्ण रूप एवं दृष्टिपत्र:</b> <i>NITI</i> का अर्थ है <b>National Institution for Transforming India</b>। इसके गठन से भारत 'सबके लिए एक समान' केंद्रीकृत पंचवर्षीय योजना ढाँचे से निकलकर <b>त्रि-स्तरीय रणनीति</b>—<b>15 वर्षीय विज़न</b>, <b>7 वर्षीय रणनीति</b> और <b>3 वर्षीय कार्य-योजना</b>—तथा नीचे से ऊपर की ओर सहकारी व प्रतिस्पर्धी संघवाद की ओर बढ़ा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p17_5_4",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -8170,12 +7667,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Super Cabinet' Label:</b> K. Santhanam, a member of the First Administrative Reforms Commission, famously described the National Development Council as a 'Super Cabinet' due to its immense influence over national policy and state-level resource allocation.<br>• <b>Planning Commission's Origin:</b> The idea of the Planning Commission was inspired by the Soviet Union's model of centralized economic planning, adapted to India's democratic framework by the first Prime Minister, Jawaharlal Nehru.",
       "hi": "• <b>'सुपर कैबिनेट' लेबल:</b> प्रथम प्रशासनिक सुधार आयोग के सदस्य के. संथानम ने राष्ट्रीय विकास परिषद को 'सुपर कैबिनेट' कहा था, क्योंकि राष्ट्रीय नीति और राज्य-स्तरीय संसाधन आवंटन पर इसका अत्यधिक प्रभाव था।<br>• <b>योजना आयोग की उत्पत्ति:</b> योजना आयोग का विचार सोवियत संघ के केंद्रीकृत आर्थिक नियोजन के मॉडल से प्रेरित था, जिसे पहले प्रधानमंत्री जवाहरलाल नेहरू द्वारा भारत के लोकतांत्रिक ढांचे के अनुकूल बनाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p17_6_5",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -8223,12 +7721,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Super Cabinet' Label:</b> The National Development Council was often referred to as the 'Super Cabinet' of India due to its immense influence over the country's economic direction and the presence of all state heads in its deliberations.<br>• <b>End of an Era:</b> The 12th Five Year Plan (2012–2017) was the final plan approved by the NDC before the government transitioned to the 15-year Vision Document and 7-year Strategy framework under NITI Aayog.",
       "hi": "• <b>'सुपर कैबिनेट' का दर्जा:</b> राष्ट्रीय विकास परिषद को अक्सर भारत की 'सुपर कैबिनेट' कहा जाता था क्योंकि देश की आर्थिक दिशा पर इसका अत्यधिक प्रभाव था और इसकी विचार-विमर्श बैठकों में सभी राज्यों के प्रमुख शामिल होते थे।<br>• <b>एक युग का अंत:</b> 12वीं पंचवर्षीय योजना (2012–2017) NDC द्वारा अनुमोदित अंतिम योजना थी, जिसके बाद सरकार ने नीति आयोग के तहत 15-वर्षीय विज़न दस्तावेज़ और 7-वर्षीय रणनीति ढांचे को अपनाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p18_1_6",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -8278,12 +7777,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Soviet Inspiration & Early Indian Consensus:</b> Five Year Plans originated in the <b>Soviet Union (USSR)</b> under Joseph Stalin in <b>1928</b>. Remarkably, even India's top industrialists (Tata, Birla, Purshotamdas Thakurdas) backed state-led planning through the <b>Bombay Plan (1944)</b> to build heavy infrastructure that private capital alone could not finance.<br>• <b>Industrial Policy Resolution of 1956:</b> Operationalising India's mixed-economy model, IPR 1956 divided industries into <b>three schedules</b>—<b>Schedule A</b> (17 industries exclusively state-owned), <b>Schedule B</b> (12 industries progressively state-owned with private participation), and <b>Schedule C</b> (remaining industries open to the private sector under licensing).",
       "hi": "• <b>सोवियत प्रेरणा एवं शुरुआती भारतीय सहमति:</b> पंचवर्षीय योजनाओं की शुरुआत <b>सोवियत संघ (USSR)</b> में जोसेफ स्टालिन द्वारा <b>1928</b> में की गई थी। उल्लेखनीय है कि भारत के शीर्ष उद्योगपतियों (टाटा, बिड़ला आदि) ने भी <b>बॉम्बे प्लान (1944)</b> के माध्यम से राज्य-नेतृत्व वाले नियोजन का समर्थन किया था, क्योंकि भारी बुनियादी ढाँचे का निवेश निजी पूँजी अकेले नहीं कर सकती थी।<br>• <b>औद्योगिक नीति संकल्प, 1956:</b> भारत के मिश्रित अर्थव्यवस्था मॉडल को मूर्त रूप देते हुए IPR 1956 ने उद्योगों को <b>तीन अनुसूचियों</b> में बाँटा—<b>अनुसूची A</b> (17 उद्योग पूर्णतः राज्य के अधीन), <b>अनुसूची B</b> (12 उद्योग जिनमें राज्य के साथ निजी भागीदारी), और <b>अनुसूची C</b> (शेष उद्योग लाइसेंसिंग के तहत निजी क्षेत्र के लिए खुले)।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p18_2_7",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8331,12 +7831,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Architect of Indian Planning:</b> Prasanta Chandra Mahalanobis, a renowned statistician and founder of the Indian Statistical Institute (ISI) in Kolkata, was instrumental in shaping India's post-independence economic strategy.<br>• <b>The 'Heavy' Legacy:</b> The Second Five-Year Plan led to the establishment of major public sector steel plants in Bhilai, Durgapur, and Rourkela with foreign technical collaboration, forming the backbone of India's industrial infrastructure.",
       "hi": "• <b>भारतीय योजना के वास्तुकार:</b> प्रसिद्ध सांख्यिकीविद् और कोलकाता में भारतीय सांख्यिकी संस्थान (ISI) के संस्थापक प्रशांत चंद्र महालनोबिस ने भारत की स्वतंत्रता के बाद की आर्थिक रणनीति को आकार देने में महत्वपूर्ण भूमिका निभाई थी।<br>• <b>'भारी' विरासत:</b> दूसरी पंचवर्षीय योजना के परिणामस्वरूप भिलाई, दुर्गापुर और राउरकेला में विदेशी तकनीकी सहयोग से प्रमुख सार्वजनिक क्षेत्र के इस्पात संयंत्रों की स्थापना हुई, जो भारत के औद्योगिक बुनियादी ढांचे की रीढ़ बने।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p18_3_8",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -8384,12 +7885,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>National Statistics Day:</b> India celebrates National Statistics Day on June 29th every year to commemorate the birth anniversary of P.C. Mahalanobis, recognizing his immense contribution to the field of statistics and economic planning.<br>• <b>The 'Plan Holiday' Context:</b> The success of the Mahalanobis model was challenged by the severe droughts and wars (1962, 1965) that followed, eventually leading to a 'Plan Holiday' (1966–1969) where the government shifted to annual plans instead of a five-year framework.",
       "hi": "• <b>राष्ट्रीय सांख्यिकी दिवस:</b> भारत हर साल 29 जून को पी.सी. महालनोबिस की जयंती के उपलक्ष्य में राष्ट्रीय सांख्यिकी दिवस मनाता है, जो सांख्यिकी और आर्थिक नियोजन के क्षेत्र में उनके अपार योगदान को मान्यता देता है।<br>• <b>'योजना अवकाश' का संदर्भ:</b> महालनोबिस मॉडल की सफलता को बाद के वर्षों में आए भीषण सूखे और युद्धों (1962, 1965) ने चुनौती दी, जिसके परिणामस्वरूप अंततः 'योजना अवकाश' (1966–1969) हुआ, जहाँ सरकार ने पंचवर्षीय ढांचे के बजाय वार्षिक योजनाओं को अपनाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p18_4_9",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8437,12 +7939,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Green Revolution Catalyst:</b> The Plan Holiday period (1966-69) saw the introduction of High-Yielding Variety (HYV) seeds, which laid the foundation for the Green Revolution in India, shifting the focus from heavy industry to agricultural self-sufficiency.<br>• <b>Devaluation of Rupee:</b> In 1966, during the Plan Holiday, the Indian government devalued the Rupee by 36.5% against the US Dollar to boost exports and manage the severe balance of payments crisis.",
       "hi": "• <b>हरित क्रांति का उत्प्रेरक:</b> योजना अवकाश अवधि (1966-69) के दौरान ही अधिक उपज देने वाली किस्मों (HYV) के बीजों की शुरुआत हुई, जिसने भारत में हरित क्रांति की नींव रखी और भारी उद्योगों से ध्यान हटाकर कृषि आत्मनिर्भरता पर केंद्रित किया।<br>• <b>रुपये का अवमूल्यन:</b> 1966 में, योजना अवकाश के दौरान, भारत सरकार ने निर्यात को बढ़ावा देने और भुगतान संतुलन के गंभीर संकट से निपटने के लिए अमेरिकी डॉलर के मुकाबले रुपये का 36.5% अवमूल्यन किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p18_5_10",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -8490,12 +7993,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Gadgil Formula:</b> Named after D.R. Gadgil, this formula was adopted in 1969 to determine the allocation of central assistance for state plans, moving away from arbitrary distributions to a more objective, criteria-based system.<br>• <b>Planning Etymology:</b> The concept of Five-Year Plans was borrowed from the Soviet Union's 'Gosplan' system, which Joseph Stalin implemented in 1928 to rapidly industrialize the USSR.",
       "hi": "• <b>गाडगिल फॉर्मूला:</b> डी.आर. गाडगिल के नाम पर, इसे 1969 में राज्य योजनाओं के लिए केंद्रीय सहायता के आवंटन को निर्धारित करने के लिए अपनाया गया था, जो मनमाने वितरण से हटकर अधिक वस्तुनिष्ठ, मानदंड-आधारित प्रणाली की ओर था।<br>• <b>नियोजन की व्युत्पत्ति:</b> पंचवर्षीय योजनाओं की अवधारणा सोवियत संघ की 'गोसप्लान' प्रणाली से ली गई थी, जिसे जोसेफ स्टालिन ने 1928 में सोवियत संघ के तीव्र औद्योगीकरण के लिए लागू किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p18_6_11",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "38th BPSC",
       "stage": "Pre",
@@ -8543,12 +8047,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>1966 Crisis & Bihar Famine Triggered the Green Revolution:</b> Consecutive monsoon failures in 1965–66 caused one of the harshest droughts in independent India (including the severe <b>1966–67 Bihar famine</b>), forcing dependence on US <b>PL-480</b> wheat shipments. During the <b>Plan Holiday (1966–69)</b>, M.S. Swaminathan and C. Subramaniam pushed High-Yielding Variety (HYV) seeds, ending India's 'ship-to-mouth' vulnerability.<br>• <b>Origin of the 'Rolling Plan' Concept:</b> Swedish Nobel Laureate economist <b>Gunnar Myrdal</b> coined the Rolling Plan framework in his landmark book <i>Asian Drama</i> (1968), proposing annual reassessment of targets and rolling projections instead of rigid five-year lock-ins.",
       "hi": "• <b>1966 का संकट, बिहार अकाल और हरित क्रांति:</b> 1965–66 के लगातार मानसून विफल होने से स्वतंत्र भारत का भीषणतम सूखा पड़ा (जिसमें <b>1966–67 का गंभीर बिहार अकाल</b> शामिल था) और देश अमेरिकी <b>PL-480</b> गेहूँ आयात पर निर्भर हो गया। इसी <b>योजना अवकाश (1966–69)</b> के दौरान एम.एस. स्वामीनाथन व सी. सुब्रमण्यम ने HYV बीजों के साथ हरित क्रांति को गति दी, जिससे 'शिप-टू-माउथ' संकट समाप्त हुआ।<br>• <b>'रोलिंग प्लान' की उत्पत्ति:</b> स्वीडिश नोबेल विजेता अर्थशास्त्री <b>गुन्नार मिर्डल</b> ने अपनी प्रसिद्ध पुस्तक <i>एशियन ड्रामा</i> (1968) में रोलिंग प्लान (अनवरत योजना) की अवधारणा दी थी, जिसमें कठोर पंचवर्षीय लक्ष्यों के बजाय प्रति वर्ष समीक्षा व संशोधन किया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p18_7_12",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -8596,12 +8101,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1951–56 Agricultural Surplus:</b> The success of the First Plan was so significant that India achieved food self-sufficiency in specific grains, allowing the government to focus on the 'Big Push' industrialization strategy in the Second Plan.<br>• <b>Etymology of 'Plan':</b> The concept of Five Year Plans was adopted from the Soviet Union's 'Gosplan' system, adapted to India's democratic mixed-economy framework.",
       "hi": "• <b>1951–56 का कृषि अधिशेष:</b> प्रथम योजना की सफलता इतनी महत्वपूर्ण थी कि भारत ने विशिष्ट अनाजों में खाद्य आत्मनिर्भरता हासिल कर ली, जिससे सरकार को दूसरी योजना में 'बिग पुश' औद्योगीकरण रणनीति पर ध्यान केंद्रित करने का अवसर मिला।<br>• <b>'योजना' की व्युत्पत्ति:</b> पंचवर्षीय योजनाओं की अवधारणा सोवियत संघ की 'गोसप्लान' (Gosplan) प्रणाली से ली गई थी, जिसे भारत के लोकतांत्रिक मिश्रित-अर्थव्यवस्था ढांचे के अनुकूल बनाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p18_8_13",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "70th BPSC",
       "stage": "Re-Exam",
@@ -8649,12 +8155,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>A 26-Year-Old Economist Drafted India's First Plan:</b> <b>K.N. Raj</b> (Kakkadan Nandanath Raj), aged just 26 when brought into the Planning Commission, drafted the First Five Year Plan's introduction, famously urging India to <i>'hasten slowly'</i>—prioritising savings, price stability, and agriculture rather than risking hyperinflation through premature heavy-industry deficits.<br>• <b>Shift from Imperative to Indicative Planning (1992):</b> During the first seven plans (1951–90), India practised rigid, public-sector-led <b>imperative planning</b>. After the <b>1991 Balance of Payments crisis</b> (forex reserves fell below two weeks of imports), the <b>Eighth FYP (1992–97)</b> shifted India to <b>indicative planning</b>, where the state sets macro targets while the private sector drives competitive growth.",
       "hi": "• <b>26 वर्षीय अर्थशास्त्री ने लिखा प्रथम योजना का मसौदा:</b> योजना आयोग में मात्र 26 वर्ष की आयु में शामिल हुए अर्थशास्त्री <b>के.एन. राज</b> (कक्कडन नंदनाथ राज) ने प्रथम पंचवर्षीय योजना का परिचय तैयार किया था। उन्होंने <i>'धीरे-धीरे आगे बढ़ने'</i> की रणनीति सुझाई—ताकि भारी घाटे से मुद्रास्फीति बढ़ाए बिना बचत, मूल्य स्थिरता और कृषि को मजबूत किया जा सके।<br>• <b>आदेशात्मक से संकेतात्मक नियोजन में बदलाव (1992):</b> पहली सात योजनाओं (1951–90) के दौरान भारत में सार्वजनिक क्षेत्र आधारित कठोर <b>आदेशात्मक नियोजन (Imperative Planning)</b> चला। <b>1991 के भुगतान संतुलन संकट</b> (जब विदेशी मुद्रा भंडार दो सप्ताह के आयात से भी कम रह गया) के बाद <b>आठवीं योजना (1992–97)</b> से भारत <b>संकेतात्मक नियोजन (Indicative Planning)</b> की ओर बढ़ा, जहाँ राज्य व्यापक दिशा तय करता है और निजी क्षेत्र प्रतिस्पर्धी विकास का नेतृत्व करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p19_1_14",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -8704,12 +8211,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1980 Pivot:</b> The Sixth Five-Year Plan was unique because it was formulated twice—first by the Janata Party government (1978–83) as a 'Rolling Plan', and then scrapped and re-formulated by the Congress government in 1980 to cover the 1980–85 period.<br>• <b>Poverty Line Definition:</b> The Sixth Plan was the first to explicitly define the poverty line based on nutritional requirements—2,400 calories per person per day for rural areas and 2,100 calories for urban areas.",
       "hi": "• <b>1980 का बदलाव:</b> छठी पंचवर्षीय योजना अद्वितीय थी क्योंकि इसे दो बार तैयार किया गया था—पहली बार जनता पार्टी सरकार द्वारा (1978–83) 'रोलिंग प्लान' के रूप में, और फिर 1980 में कांग्रेस सरकार द्वारा इसे रद्द कर 1980–85 की अवधि के लिए फिर से तैयार किया गया।<br>• <b>गरीबी रेखा की परिभाषा:</b> छठी योजना पहली ऐसी योजना थी जिसने पोषण संबंधी आवश्यकताओं के आधार पर गरीबी रेखा को स्पष्ट रूप से परिभाषित किया—ग्रामीण क्षेत्रों के लिए प्रति व्यक्ति प्रतिदिन 2,400 कैलोरी और शहरी क्षेत्रों के लिए 2,100 कैलोरी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p19_2_15",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -8757,12 +8265,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Antyodaya' Philosophy:</b> The term 'Antyodaya' (upliftment of the last person) was popularized by Deendayal Upadhyaya, influencing the design of Indian rural development programs to ensure that the poorest households receive priority in government assistance.<br>• <b>Block-Level Planning:</b> IRDP was the first major national program to implement the 'Block-Level Planning' strategy, decentralizing the administration of poverty alleviation funds to the local administrative block level.",
       "hi": "• <b>'अंत्योदय' दर्शन:</b> 'अंत्योदय' (अंतिम व्यक्ति का उदय) शब्द को दीनदयाल उपाध्याय ने लोकप्रिय बनाया था, जिसने भारतीय ग्रामीण विकास कार्यक्रमों के डिज़ाइन को प्रभावित किया ताकि यह सुनिश्चित हो सके कि सबसे गरीब परिवारों को सरकारी सहायता में प्राथमिकता मिले।<br>• <b>ब्लॉक-स्तरीय नियोजन:</b> IRDP 'ब्लॉक-स्तरीय नियोजन' रणनीति को लागू करने वाला पहला बड़ा राष्ट्रीय कार्यक्रम था, जिसने गरीबी उन्मूलन निधि के प्रशासन को स्थानीय प्रशासनिक ब्लॉक स्तर तक विकेंद्रीकृत किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p19_3_16",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -8813,12 +8322,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>The Pre-1991 Fiscal Precursor:</b> The sharp rise in non-developmental expenditure during the Seventh Plan expanded India's fiscal deficit to over 8% of GDP by 1990–91. This compelled the government to pledge 67 tonnes of gold reserves with the Bank of England and Union Bank of Switzerland to avert default before implementing landmark LPG reforms in July 1991.<br>• <b>Scrapping of Planning Commission:</b> Replacing the 65-year-old Planning Commission, NITI Aayog (National Institution for Transforming India) was constituted on 1 January 2015 via an executive resolution, bringing an end to the Five-Year Plan model after the Twelfth Plan (2012–2017).",
       "hi": "• <b>1991 के संकट का आर्थिक कारण:</b> सातवीं योजना के दौरान अनियंत्रित अविकासीय खर्चों के कारण 1990-91 तक भारत का राजकोषीय घाटा जीडीपी के 8% से अधिक हो गया था। इसी वित्तीय असंतुलन के कारण भारत को बैंक ऑफ इंग्लैंड और यूबीएस के पास 67 टन सोना गिरवी रखना पड़ा था, जिसके बाद जुलाई 1991 में ऐतिहासिक एलपीजी (LPG) सुधार लागू हुए।<br>• <b>योजना आयोग की समाप्ति:</b> 65 वर्ष पुराने योजना आयोग को समाप्त करके 1 जनवरी 2015 को केंद्रीय मंत्रिमंडल के प्रस्ताव द्वारा नीति आयोग का गठन किया गया, जिससे बारहवीं योजना (2012-2017) के बाद पंचवर्षीय योजनाओं की व्यवस्था समाप्त हो गई।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p19_4_17",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -8868,12 +8378,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Rollover Plan Interruption (1978–1980):</b> The Janata Party government under Morarji Desai terminated the Fifth Plan a year early and introduced the 'Rolling Plan' concept, which was subsequently abandoned when Indira Gandhi returned to power in 1980.<br>• <b>Etymology of Plan Holiday:</b> India experienced three annual plans known as 'Plan Holidays' (1966–1969) due to severe resource shortages, consecutive droughts, and foreign exchange crises following the 1965 war.",
       "hi": "• <b>रोलिंग प्लान व्यवधान (1978-1980):</b> मोरारजी देसाई के नेतृत्व वाली जनता पार्टी सरकार ने पंचम योजना को एक वर्ष पहले समाप्त कर दिया और 'रोलिंग प्लान' अवधारणा पेश की, जिसे 1980 में इंदिरा गांधी के सत्ता में लौटने पर समाप्त कर दिया गया था।<br>• <b>प्लान हॉलिडे का अर्थ:</b> 1965 के युद्ध के बाद गंभीर संसाधन की कमी, लगातार सूखे और विदेशी मुद्रा संकट के कारण भारत को तीन वार्षिक योजनाओं का सामना करना पड़ा जिन्हें 'योजना अवकाश' (Plan Holidays: 1966-1969) कहा गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p19_5_18",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -8921,12 +8432,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Postponed by Crisis:</b> The Eighth Five-Year Plan was originally scheduled to begin in 1990, but the severe foreign exchange crisis and frequent changes in the central government forced a two-year postponement, making 1990–92 a period of Annual Plans.<br>• <b>Turning Point of 1991:</b> The launch of the Eighth Plan in 1992 formally integrated India into the global economy, dismantling the License-Permit-Quota Raj and re-orienting economic targets toward employment and private enterprise.",
       "hi": "• <b>संकट के कारण विलंब:</b> आठवीं पंचवर्षीय योजना मूल रूप से 1990 में शुरू होनी थी, लेकिन गंभीर विदेशी मुद्रा संकट और केंद्र सरकार में बार-बार बदलाव के कारण इसे दो साल टालना पड़ा, जिससे 1990–92 की अवधि वार्षिक योजनाओं की रही।<br>• <b>1991 का मोड़:</b> 1992 में आठवीं योजना की शुरुआत ने भारत को औपचारिक रूप से वैश्विक अर्थव्यवस्था से जोड़ा, लाइसेंस-परमिट-कोटा राज को समाप्त किया और आर्थिक लक्ष्यों को रोजगार व निजी उद्यम की ओर मोड़ा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p19_6_19",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -8974,12 +8486,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 BoP Crisis Catalyst:</b> The two-year delay in launching the Eighth Plan occurred because India's foreign exchange reserves plummeted to barely US 1.2 billion in June 1991—enough for less than two weeks of essential imports—forcing the government to pledge gold reserves to the Bank of England and IMF.<br>• <b>Human Development Focus:</b> The Eighth Plan was the first to explicitly recognize human development as the core goal of all developmental efforts, heavily influenced by the pioneering Human Development Index (HDI) framework introduced by economist Mahbub ul Haq and Amartya Sen.",
       "hi": "• <b>1991 के भुगतान संतुलन संकट का प्रभाव:</b> आठवीं योजना के शुरू होने में दो साल की देरी इसलिए हुई क्योंकि जून 1991 में भारत का विदेशी मुद्रा भंडार गिरकर मात्र 1.2 अरब अमेरिकी डॉलर रह गया था (जो दो सप्ताह के आयात के लिए भी पर्याप्त नहीं था), जिसके कारण सरकार को बैंक ऑफ इंग्लैंड और आईएमएफ के पास सोना गिरवी रखना पड़ा था।<br>• <b>मानव विकास पर जोर:</b> आठवीं योजना पहली ऐसी योजना थी जिसने अर्थशास्त्री महबूब उल हक और अमर्त्य सेन द्वारा प्रतिपादित मानव विकास सूचकांक (HDI) से प्रेरित होकर मानव विकास को सभी विकास प्रयासों का मुख्य उद्देश्य माना था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p19_7_20",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -9027,12 +8540,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Pao-Manmohan Era:</b> The Eighth Plan was the very first Five-Year Plan drafted in post-reform India, during which private sector investment exceeded public sector outlay for the first time in Indian planned history.<br>• <b>LPG Paradigm:</b> India transitioned from import substitution to export competitiveness, stabilizing foreign exchange reserves from a low of barely 2 weeks of imports in 1991 to robust health by 1997.",
       "hi": "• <b>राव-मनमोहन युग:</b> आठवीं योजना उदारीकरण के बाद की पहली पंचवर्षीय योजना थी, जिसमें भारतीय नियोजन के इतिहास में पहली बार निजी क्षेत्र का पूंजीगत निवेश सार्वजनिक क्षेत्र के व्यय से अधिक रहा।<br>• <b>एलपीजी मॉडल:</b> इस योजना काल में भारत आयात-प्रतिस्थापन नीति से बाहर निकलकर वैश्विक निर्यात प्रतिस्पर्धा की ओर बढ़ा, जिससे 1991 में दो हफ्तों के बराबर बचा विदेशी मुद्रा भंडार 1997 तक पूरी तरह सुरक्षित हो गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p19_8_21",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -9080,12 +8594,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Soviet Blueprint Origin:</b> India's Five-Year Plan model was directly inspired by the Soviet Union's state-directed economic planning pioneered by Joseph Stalin in 1928, adapted by Pandit Jawaharlal Nehru to suit a mixed economy framework.<br>• <b>Drafting the Second Plan:</b> The iconic Second Five-Year Plan (1956–1961), which focused on heavy industrialization, was formulated by the renowned statistician Prasanta Chandra Mahalanobis, establishing the foundational heavy-industries model for Indian economic growth.",
       "hi": "• <b>सोवियत ब्लूप्रिंट का उद्गम:</b> भारत की पंचवर्षीय योजना का मॉडल सीधे तौर पर 1928 में जोसफ स्टालिन द्वारा शुरू की गई सोवियत संघ की राज्य-निर्देशित आर्थिक योजना से प्रेरित था, जिसे पंडित जवाहरलाल नेहरू ने मिश्रित अर्थव्यवस्था के ढांचे के अनुकूल ढाला था।<br>• <b>दूसरी योजना का प्रारूप:</b> भारी औद्योगीकरण पर केंद्रित प्रतिष्ठित दूसरी पंचवर्षीय योजना (1956–1961) प्रसिद्ध सांख्यिकीविद् प्रशांत चंद्र महालनोबिस द्वारा तैयार की गई थी, जिसने भारतीय आर्थिक विकास के लिए बुनियादी भारी उद्योगों के मॉडल की नींव रखी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p20_1_22",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9133,12 +8648,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Soviet Roots of Indian Planning:</b> The concept of Five-Year Plans in India was directly inspired by the Soviet Union's state planning system, introduced by Joseph Stalin in 1928 with the First Soviet Five-Year Plan.<br>• <b>The Bombay Plan (1944):</b> Before independence, leading Indian industrialists—including J.R.D. Tata, G.D. Birla, and Purshottamdas Thakurdas—published 'A Plan of Economic Development for India' (popularly known as the Bombay Plan), which strongly advocated for state intervention and heavy industrialization, laying the intellectual bedrock for India's planned economy.",
       "hi": "• <b>भारतीय योजना की सोवियत जड़ें:</b> भारत में पंचवर्षीय योजनाओं की अवधारणा सीधे तौर पर सोवियत संघ की राज्य योजना प्रणाली से प्रेरित थी, जिसे जोसफ स्टालिन ने 1928 में पहली सोवियत पंचवर्षीय योजना के साथ शुरू किया था।<br>• <b>बॉम्बे प्लान (1944):</b> स्वतंत्रता से पहले, जे.आर.डी. टाटा, जी.डी. बिड़ला और पुरुषोत्तमदास ठाकुरदास सहित प्रमुख भारतीय उद्योगपतियों ने 'भारत के आर्थिक विकास की एक योजना' (जिसे बॉम्बे प्लान कहा जाता है) प्रकाशित की, जिसने राज्य के हस्तक्षेप और भारी औद्योगीकरण की जोरदार वकालत की, जिससे भारत की नियोजित अर्थव्यवस्था की वैचारिक नींव पड़ी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p20_2_23",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9186,12 +8702,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Transition from Planning to NITI:</b> The 12th Five-Year Plan marked the formal end of the centralized planning era in India. On January 1, 2015, the top-down Planning Commission was replaced by the National Institution for Transforming India (NITI Aayog), shifting the governance model from centralized state planning to 'Cooperative and Competitive Federalism'.<br>• <b>Etymology of 'Plan':</b> The term economic planning in India traces its intellectual roots to the 1934 book <i>'Planned Economy for India'</i> authored by the visionary engineer-statesman M. Visvesvaraya, which laid the foundational blueprint for systematic national development.",
       "hi": "• <b>योजना से नीति आयोग तक की संक्रमण काल:</b> 12वीं पंचवर्षीय योजना भारत में केंद्रीयकृत योजना युग के औपचारिक अंत का प्रतीक थी। 1 जनवरी 2015 को शीर्ष-से-नीचे की ओर चलने वाले योजना आयोग के स्थान पर 'भारत राष्ट्रीय परिवर्तन संस्थान' (NITI Aayog) की स्थापना की गई, जिससे शासन मॉडल केंद्रीयकृत राज्य योजना से बदलकर 'सहकारी और प्रतिस्पर्धी संघवाद' (Cooperative and Competitive Federalism) पर आधारित हो गया।<br>• <b>'प्लान' की उत्पत्ति:</b> भारत में आर्थिक नियोजन की बौद्धिक जड़ें दूरदर्शी इंजीनियर-राजनेता एम. विश्वेश्वरैया द्वारा 1934 में रचित पुस्तक <i>'प्लान्ड इकोनॉमी फॉर इंडिया'</i> से जुड़ी हैं, जिसने व्यवस्थित राष्ट्रीय विकास के लिए बुनियादी खाका तैयार किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p20_3_24",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9241,12 +8758,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Plan Holiday' (1966–69):</b> Following the severe drought and the 1965 war, India faced a resource crunch, leading to a three-year 'Plan Holiday' where only annual plans were formulated, marking a critical shift toward the Green Revolution to ensure food self-sufficiency.<br>• <b>End of Planning:</b> The Twelfth Five Year Plan (2012–2017) remains the final formal Five Year Plan in India's history, as the government transitioned to a more flexible, long-term strategic planning framework under NITI Aayog.",
       "hi": "• <b>'योजना अवकाश' (1966–69):</b> भीषण सूखे और 1965 के युद्ध के बाद, भारत को संसाधनों की कमी का सामना करना पड़ा, जिसके कारण तीन साल का 'योजना अवकाश' हुआ, जिसमें केवल वार्षिक योजनाएं बनाई गईं। यह खाद्य आत्मनिर्भरता सुनिश्चित करने के लिए हरित क्रांति की दिशा में एक महत्वपूर्ण बदलाव था।<br>• <b>योजना का अंत:</b> बारहवीं पंचवर्षीय योजना (2012–2017) भारत के इतिहास की अंतिम औपचारिक पंचवर्षीय योजना बनी, क्योंकि सरकार ने नीति आयोग के तहत अधिक लचीले, दीर्घकालिक रणनीतिक योजना ढांचे की ओर रुख किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p20_4_25",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9294,12 +8812,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology and Purpose:</b> The concept of a 'rolling' plan gets its name from how a cylinder rolls forward, constantly updating its base rather than waiting for a fixed multi-year block to conclude.<br>• <b>Short-lived Policy Experiment:</b> Although implemented with high economic aspirations to counter inflation and budgetary unpredictability, the Janata Party government collapsed before the rolling plan could complete its full intended multi-year cycle, making it one of the briefest experiments in Indian planning history.",
       "hi": "• <b>शब्द की उत्पत्ति और अर्थ:</b> 'रोलिंग प्लान' (निरंतर योजना) नाम इसलिए पड़ा क्योंकि इसमें योजना किसी स्थिर दीवार की तरह नहीं रुकती, बल्कि हर साल आगे की ओर लुढ़कते हुए (रोल होते हुए) नए आँकड़ों के साथ अपडेट होती जाती है।<br>• <b>अल्पकालिक प्रयोग:</b> यद्यपि इसे मुद्रास्फीति और संसाधनों की अनिश्चितता से निपटने के लिए लागू किया गया था, लेकिन राजनीतिक अस्थिरता के कारण जनता पार्टी की सरकार जल्द गिर गई और यह भारतीय नियोजन इतिहास के सबसे छोटे प्रयोगों में से एक बनकर रह गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p20_5_26",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9347,12 +8866,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin in Asian Drama:</b> Nobel laureate Gunnar Myrdal proposed the rolling plan mechanism specifically for developing nations in South Asia because rigid bureaucratic five-year targets routinely failed due to monsoon vagaries, inflation, and political shocks.<br>• <b>NITI Aayog Echo:</b> While India abandoned the nomenclature in 1980, the modern NITI Aayog 'Outcome Budget' and medium-term expenditure frameworks effectively mirror the rolling plan architecture.",
       "hi": "• <b>'एशियन ड्रामा' से उद्भव:</b> नोबेल पुरस्कार विजेता गुन्नार मिर्डल ने विकासशील दक्षिण एशियाई देशों के लिए रोलिंग प्लान का सुझाव दिया था, क्योंकि मानसून, मुद्रास्फीति और विदेशी झटकों के कारण कठोर 5-वर्षीय लक्ष्य अक्सर विफल हो जाते थे।<br>• <b>नीति आयोग में साम्यता:</b> 1980 में नाम हटाए जाने के बावजूद, वर्तमान नीति आयोग की मध्यम अवधि की रणनीतियाँ और वार्षिक 'आउटकम बजट' वास्तव में रोलिंग प्लान की कार्यप्रणाली पर ही आधारित हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p20_6_27",
     "subject": "Economy",
-    "topic": "Five Year Plans & Planning",
+    "topic": "Economic Planning, Five-Year Plans & NITI Aayog",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9400,12 +8920,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology and Origin of 'Planning':</b> India's economic planning model drew heavily from the <b>USSR's Gosplan</b> (State Planning Committee) established under Joseph Stalin in the 1920s, which later inspired India's Five-Year Plan framework initiated in 1951.<br>• <b>District Level Bureaucracy:</b> The creation of specialized district planning cells was designed to bridge the gap between macro-level national targets and micro-level rural development needs articulated by local bodies.",
       "hi": "• <b>नियोजन की उत्पत्ति और पृष्ठभूमि:</b> भारत का आर्थिक नियोजन मॉडल 1920 के दशक में जोसफ स्टालिन के तहत सोवियत संघ (USSR) की 'गोसप्लान' (राज्य योजना समिति) प्रणाली से प्रेरित था, जिसने 1951 में शुरू हुई भारत की पंचवर्षीय योजना प्रणाली की नींव रखी।<br>• <b>जिला स्तरीय नौकरशाही:</b> जिला स्तर पर विशेष नियोजन प्रकोष्ठों के गठन का मुख्य उद्देश्य वृहद राष्ट्रीय लक्ष्यों और स्थानीय निकायों द्वारा उठाए गए सूक्ष्म ग्रामीण विकास की आवश्यकताओं के बीच की खाई को पाटना था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p20_7_1",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9453,12 +8974,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Pledging Gold in 1991:</b> During the historic BoP crisis of 1991, India had barely 1.2 billion in forex reserves (enough for just 2 weeks of essential imports). The RBI had to airlift 46.9 tonnes of physical gold to the Bank of England and Bank of Japan as collateral to secure an emergency loan of 405 million.<br>• <b>Repatriation of Gold:</b> In recent years, the RBI has been actively repatriating its physical gold from the Bank of England vaults back to its domestic vaults inside India.",
       "hi": "• <b>1991 में सोने को गिरवी रखना:</b> 1991 के भुगतान संतुलन संकट के समय भारत का विदेशी मुद्रा भंडार गिरकर मात्र 1.2 अरब डॉलर (लगभग 2 सप्ताह के आयात लायक) रह गया था। आपातकालीन ऋण के लिए भारत को 46.9 टन सोना बैंक ऑफ इंग्लैंड और बैंक ऑफ जापान में गिरवी रखना पड़ा था।<br>• <b>स्वर्ण वापसी:</b> हाल के वर्षों में भारतीय रिज़र्व बैंक ने बैंक ऑफ इंग्लैंड से अपना भौतिक सोना वापस भारत लाकर अपनी घरेलू तिजोरियों में सुरक्षित किया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p21_1_2",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Financial Markets, SEBI & Capital Market",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9506,12 +9028,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The T. K. Viswanathan Committee (2015):</b> The IBC, 2016 was drafted based on the Bankruptcy Law Reforms Committee (BLRC) headed by Dr. T. K. Viswanathan, replacing a fragmented maze of outdated laws including SICA 1985, RDDBFI 1993, and SARFAESI 2002.<br>• <b>IBBI Foundation Day:</b> Established on 1 October 2016, IBBI is headquartered in New Delhi with M. S. Sahoo serving as its first Chairperson, revolutionizing India's ease of resolving insolvency ranking.",
       "hi": "• <b>टी. के. विश्वनाथन समिति (2015):</b> दिवाला और शोधन अक्षमता संहिता (IBC), 2016 का मसौदा डॉ. टी. के. विश्वनाथन की अध्यक्षता वाली समिति की सिफारिशों पर तैयार किया गया था, जिसने SICA 1985, RDDBFI 1993 और SARFAESI 2002 जैसे बिखरे हुए पुराने कानूनों को एक मंच पर ला दिया।<br>• <b>IBBI का स्थापना दिवस:</b> आई.बी.बी.आई. की स्थापना 1 अक्टूबर 2016 को हुई थी। इसका मुख्यालय नई दिल्ली में है और एम. एस. साहू इसके पहले अध्यक्ष बने थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p21_2_3",
     "subject": "Economy",
-    "topic": "Inflation & Price Indices",
+    "topic": "Inflation, Price Indices (CPI/WPI) & Business Cycles",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9559,12 +9082,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Coined in the British Parliament:</b> The term 'Stagflation' was coined in November 1965 by British Conservative politician Iain Macleod in a speech to the House of Commons, describing the UK's twin crisis of stagnation and inflation.<br>• <b>The 1973 OPEC Shock:</b> The world's most famous stagflation episode occurred in 1973 when the Organization of Arab Petroleum Exporting Countries (OAPEC) proclaimed an oil embargo, quadrupling oil prices, crippling industrial production, and sending global inflation above 10%.",
       "hi": "• <b>ब्रिटिश संसद में शब्द का जन्म:</b> 'स्टैगफ्लेशन' शब्द का सर्वप्रथम प्रयोग नवंबर 1965 में ब्रिटिश कंजर्वेटिव राजनेता इयान मैकलियोड ने हाउस ऑफ कॉमन्स में ब्रिटेन की आर्थिक स्थिति का वर्णन करते हुए किया था।<br>• <b>1973 का ओपेक (OPEC) तेल संकट:</b> वैश्विक स्तर पर स्टैगफ्लेशन का सबसे बड़ा उदाहरण 1973 में देखा गया जब अरब देशों ने तेल आपूर्ति रोकी, जिससे कच्चे तेल की कीमतें चौगुनी हो गईं, वैश्विक कारखाने ठप हो गए और महँगाई दर 10% के पार चली गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p21_3_4",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9614,12 +9138,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin of 'Repo':</b> The word 'Repo' stands for <b>Repurchase Option</b> (or Repurchase Agreement), introduced in India in December 1992 following the recommendations of the Narasimham Committee (1991).<br>• <b>Abolition of CRR Floor:</b> In 2006, the Reserve Bank of India (Amendment) Act removed both the statutory minimum floor (earlier 3%) and maximum ceiling (earlier 20%) on CRR, granting the RBI absolute operational flexibility to adjust reserve requirements in response to macroeconomic shifts.",
       "hi": "• <b>'रेपो' (Repo) शब्द का उद्भव:</b> 'Repo' का अर्थ <b>Repurchase Option</b> (पुनर्खरीद विकल्प) है। इसे नरसिम्हम समिति (1991) की सिफारिशों पर दिसंबर 1992 में भारत में लागू किया गया था।<br>• <b>CRR की न्यूनतम व अधिकतम सीमा की समाप्ति:</b> वर्ष 2006 में आरबीआई (संशोधन) अधिनियम द्वारा CRR की न्यूनतम 3% की निचली सीमा और 20% की ऊपरी सीमा को समाप्त कर दिया गया, जिससे रिज़र्व बैंक को तरलता के अनुसार दरें तय करने की पूरी स्वतंत्रता मिल गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p21_4_5",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9669,12 +9194,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Financial Services Institutions Bureau (FSIB):</b> In 2022, the Bank Board Bureau (BBB) established under the Indradhanush plan was restructured and renamed as the FSIB to select whole-time directors and non-executive chairpersons for Public Sector Banks and public sector insurers.<br>• <b>1969 Bank Nationalisation Milestone:</b> Through the Banking Companies (Acquisition and Transfer of Undertakings) Ordinance, 1969, Indira Gandhi's government nationalised 14 major commercial banks with deposits exceeding ₹50 crore, followed by 6 more banks in 1980.",
       "hi": "• <b>वित्तीय सेवा संस्थान ब्यूरो (FSIB):</b> 2022 में इंद्रधनुष योजना के तहत गठित 'बैंक बोर्ड ब्यूरो' (BBB) को नया स्वरूप देकर FSIB नाम दिया गया, जो सार्वजनिक क्षेत्र के बैंकों और सामान्य बीमा कंपनियों के पूर्णकालिक निदेशकों व प्रमुखों का चयन करता है।<br>• <b>1969 का ऐतिहासिक बैंक राष्ट्रीयकरण:</b> इंदिरा गांधी सरकार ने 19 जुलाई 1969 को ₹50 करोड़ से अधिक जमा वाले 14 बड़े वाणिज्यिक बैंकों का राष्ट्रीयकरण किया था, जिसके बाद 1980 में 6 और बैंकों का राष्ट्रीयकरण किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p21_5_6",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9722,12 +9248,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Expansion Beyond Crops (2018–19):</b> In the Union Budget 2018–19, the Kisan Credit Card (KCC) scheme was officially extended to cover animal husbandry, dairy, and fisheries farmers for their working capital requirements up to ₹2 lakh at the same concessional interest rates.<br>• <b>Genesis of Priority Sector Lending (PSL):</b> The concept of Priority Sector Lending in India originated in 1968, when the National Credit Council emphasized that commercial banks must direct adequate credit toward agriculture and small-scale industries.",
       "hi": "• <b>फसलों से आगे विस्तार (2018-19):</b> केंद्रीय बजट 2018-19 में किसान क्रेडिट कार्ड की सुविधा का विस्तार पशुपालन, डेयरी और मत्स्य पालन से जुड़े किसानों के लिए भी कर दिया गया, जिसके तहत 2 लाख रुपये तक का कार्यशील पूंजी ऋण रियायती ब्याज दर पर मिलता है।<br>• <b>प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) की शुरुआत:</b> भारत में प्राथमिकता क्षेत्र ऋण की अवधारणा 1968 में राष्ट्रीय ऋण परिषद (National Credit Council) द्वारा शुरू की गई थी, ताकि वाणिज्यिक बैंकों का ऋण केवल बड़े उद्योगों तक सीमित न रहकर कृषि और लघु उद्योगों तक पहुँचे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p22_1_7",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Financial Markets, SEBI & Capital Market",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9777,12 +9304,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origins of Gilt-Edged Securities:</b> The term 'gilt-edged' originated in the 18th-century Bank of England when government debt certificates were physically printed on high-grade parchment with gilded gold edges, assuring investors of absolute sovereign safety.<br>• <b>Monetary Transmission Link:</b> When RBI buys G-Secs from commercial banks under OMO purchases, it infuses fresh cash reserves into the banking system (<i>OMO Purchase → Bank Reserves ↑ → Lending Capacity ↑ → Money Supply ↑</i>).",
       "hi": "• <b>'गिल्ट-एज्ड' शब्द का इतिहास:</b> 'गिल्ट-एज्ड' (स्वर्ण-किनारे वाली) शब्दावली 18वीं सदी के बैंक ऑफ इंग्लैंड से आई, जहाँ सरकारी ऋण पत्रों के किनारे सुनहरे (गिल्ट) गढ़े जाते थे ताकि निवेशकों को यह भरोसा रहे कि यह संप्रभु सुरक्षा वाला सुरक्षित निवेश है।<br>• <b>मौद्रिक संचरण तंत्र:</b> जब RBI खुले बाज़ार (OMO) में बैंकों से सरकारी प्रतिभूतियाँ खरीदता है, तो वह बैंकिंग प्रणाली में नकदी डालता है (<i>प्रतिभूति खरीद → बैंक रिज़र्व ↑ → ऋण देने की क्षमता ↑ → मुद्रा आपूर्ति ↑</i>)।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p22_2_8",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9832,12 +9360,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Historic Governance Shift (2016):</b> Prior to the constitution of the MPC in September 2016, the RBI Governor held singular, veto-proof authority over interest rates, advised only informally by a Technical Advisory Committee whose counsel was non-binding.<br>• <b>First Inflation Failure Report:</b> In November 2022, the RBI was required for the first time since the MPC's inception to submit a formal failure report to the Ministry of Finance after retail inflation remained above the 6% ceiling for three successive quarters (Q1 to Q3 of 2022).",
       "hi": "• <b>ऐतिहासिक नीतिगत बदलाव (2016):</b> सितंबर 2016 में MPC के गठन से पहले, ब्याज दरों के निर्धारण पर संपूर्ण एकाधिकार केवल RBI गवर्नर का होता था; उन्हें सलाह देने वाली 'तकनीकी सलाहकार समिति' केवल परामर्शदात्री थी और उसका निर्णय बाध्यकारी नहीं था।<br>• <b>पहली वैधानिक विफलता रिपोर्ट:</b> MPC की स्थापना के बाद पहली बार नवंबर 2022 में RBI को वित्त मंत्रालय को एक औपचारिक विफलता रिपोर्ट सौंपनी पड़ी थी, क्योंकि 2022 की पहली तीन तिमाहियों में मुद्रास्फीति लगातार 6% के ऊपरी दायरे से बाहर रही थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p22_3_9",
     "subject": "Economy",
-    "topic": "Inflation & Price Indices",
+    "topic": "Inflation, Price Indices (CPI/WPI) & Business Cycles",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -9887,12 +9416,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The October 2022 Historic Report:</b> For the first time since the MPC framework began in 2016, the RBI was legally mandated to submit a confidential explanatory report to the Ministry of Finance in November 2022 after CPI inflation exceeded the 6% upper tolerance ceiling for three straight quarters (January to September 2022).<br>• <b>Voting Mechanism:</b> Each member of the MPC has one vote, and in the event of an equality of votes (3–3 tie), the RBI Governor exercises a second or casting vote under Section 45ZL of the RBI Act.",
       "hi": "• <b>अक्टूबर 2022 की ऐतिहासिक विफलता रिपोर्ट:</b> 2016 में MPC व्यवस्था लागू होने के बाद पहली बार ऐसा हुआ जब मुद्रास्फीति लगातार तीन तिमाहियों (जनवरी से सितंबर 2022) तक 6% से ऊपर रही, जिसके चलते नवंबर 2022 में RBI को केंद्र सरकार को औपचारिक स्पष्टीकरण रिपोर्ट सौंपनी पड़ी थी।<br>• <b>निर्णायक मत का अधिकार:</b> MPC के प्रत्येक सदस्य का एक वोट होता है; मत बराबर (3–3) होने की स्थिति में RBI गवर्नर को अधिनियम की धारा 45ZL के तहत 'कास्टिंग वोट' (निर्णायक मत) देने का विशेष अधिकार है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p22_4_10",
     "subject": "Economy",
-    "topic": "Inflation & Price Indices",
+    "topic": "Inflation, Price Indices (CPI/WPI) & Business Cycles",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9942,12 +9472,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Pre-2014 Divergence Crisis:</b> In 2013, WPI inflation was hovering around 6% while CPI consumer inflation soared above 10%–11%. Because the RBI was targeting WPI, real household savings were heavily eroded by negative real interest rates, prompting the historic policy pivot to CPI under Dr. Urjit Patel.<br>• <b>New Zealand's 1989 First:</b> New Zealand was the first country in the world to adopt formal inflation targeting in 1989 through its Reserve Bank Act, inspiring central banks worldwide to adopt CPI anchors.",
       "hi": "• <b>2014 से पूर्व का विचलन संकट:</b> वर्ष 2013 में WPI मुद्रास्फीति लगभग 6% थी जबकि खुदरा CPI मुद्रास्फीति 10%–11% से ऊपर पहुंच गई थी। RBI द्वारा WPI पर नजर रखने के कारण आम जनता की बचत नकारात्मक ब्याज दरों से नष्ट हो रही थी, जिसने डॉ. उर्जित पटेल समिति को CPI अपनाने की ऐतिहासिक सिफारिश करने पर विवश किया।<br>• <b>न्यूजीलैंड की 1989 की वैश्विक शुरुआत:</b> 1989 में न्यूजीलैंड विश्व का पहला देश बना था जिसने औपचारिक मुद्रास्फीति लक्ष्यीकरण (Inflation Targeting) को वैधानिक रूप से अपनाया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p22_5_11",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9997,12 +9528,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Marginal' Concept:</b> In economics, 'marginal' refers to the cost of producing one additional unit of output; in banking, it refers to the interest rate a bank must pay to attract the next rupee of deposit, which is more sensitive to current market conditions than the average cost of all existing deposits.<br>• <b>Transparency Shift:</b> The move from Base Rate to MCLR and finally to EBLR represents the RBI's long-term effort to reduce the 'information asymmetry' between banks and borrowers, ensuring that when the RBI cuts the Repo Rate, the benefit reaches the common man's EMI immediately.",
       "hi": "• <b>'सीमांत' (Marginal) अवधारणा:</b> अर्थशास्त्र में, 'सीमांत' का अर्थ आउटपुट की एक अतिरिक्त इकाई के उत्पादन की लागत है; बैंकिंग में, इसका अर्थ उस ब्याज दर से है जो बैंक को अगली जमा राशि आकर्षित करने के लिए चुकानी पड़ती है, जो सभी मौजूदा जमाओं की औसत लागत की तुलना में वर्तमान बाजार स्थितियों के प्रति अधिक संवेदनशील होती है।<br>• <b>पारदर्शिता में बदलाव:</b> बेस रेट से MCLR और अंततः EBLR की ओर बढ़ना बैंकों और उधारकर्ताओं के बीच 'सूचना विषमता' को कम करने के लिए RBI का दीर्घकालिक प्रयास है, ताकि जब RBI रेपो रेट में कटौती करे, तो उसका लाभ आम आदमी की EMI तक तुरंत पहुँचे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p22_6_12",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -10052,12 +9584,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Father of Banking Reforms:</b> Maidavolu Narasimham is universally celebrated as the 'Doyen of Indian Banking Reforms' and was the first and only career Reserve Bank officer to rise through the ranks to serve as RBI Governor (1977).<br>• <b>Stifling Pre-1991 Controls:</b> Prior to Narasimham's 1991 recommendations, the combined pre-emption of CRR (15%) and SLR (38.5%) forced commercial banks to lock away a staggering 53.5% of every fresh deposit in low-yield government requirements, severely crippling credit to the productive economy.",
       "hi": "• <b>भारतीय बैंकिंग सुधारों के जनक:</b> एम. नरसिम्हम को 'भारतीय बैंकिंग सुधारों का पितामह' माना जाता है। वे रिज़र्व बैंक कैडर के पहले और एकमात्र ऐसे अधिकारी थे जो निचले पदों से पदोन्नत होते हुए RBI के 13वें गवर्नर (1977) बने थे।<br>• <b>1991 से पहले का वित्तीय अवरोध:</b> 1991 के सुधारों से पहले, CRR (15%) और SLR (38.5%) का संयुक्त बोझ 53.5% था—यानी बैंकों में जमा प्रत्येक 100 रुपये में से 53.5 रुपये सरकारी नियंत्रण में बंध जाते थे, जिससे उद्योग और व्यापार को ऋण मिलना लगभग असंभव हो गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p23_1_13",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -10105,12 +9638,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Turning Point:</b> The Narasimham Committee's recommendations were a cornerstone of the 1991 LPG (Liberalization, Privatization, Globalization) reforms, shifting India from a highly controlled, state-dominated banking system to a more market-oriented, competitive framework.<br>• <b>Evolution of SLR:</b> Before the 1991 reforms, the SLR was used by the government as a tool to force banks to fund the fiscal deficit by buying government securities, often leading to a 'crowding out' effect where private businesses struggled to get credit.",
       "hi": "• <b>1991 का टर्निंग पॉइंट:</b> नरसिम्हम समिति की सिफारिशें 1991 के LPG (उदारीकरण, निजीकरण, वैश्वीकरण) सुधारों की आधारशिला थीं, जिसने भारत को एक अत्यधिक नियंत्रित, राज्य-प्रधान बैंकिंग प्रणाली से अधिक बाजार-उन्मुख, प्रतिस्पर्धी ढांचे में स्थानांतरित कर दिया।<br>• <b>SLR का विकास:</b> 1991 के सुधारों से पहले, सरकार SLR का उपयोग बैंकों को सरकारी प्रतिभूतियां खरीदने के लिए मजबूर करके राजकोषीय घाटे को वित्तपोषित करने के लिए करती थी, जिससे अक्सर 'क्राउडिंग आउट' प्रभाव पैदा होता था, जहाँ निजी व्यवसायों को ऋण प्राप्त करने में कठिनाई होती थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p23_2_14",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Financial Markets, SEBI & Capital Market",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10158,12 +9692,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Opening of the Indian Insurance Market:</b> Following the Malhotra Committee recommendations, the Insurance Regulatory and Development Authority (IRDA) Act was passed in 1999, which ended decades of state monopoly and allowed private companies to enter India's insurance sector alongside foreign direct investment (FDI) caps.<br>• <b>Etymology of 'Insurance':</b> The term originates from medieval maritime trade practices in Europe (such as bottomry bonds in ancient Greece and Genoa in the 14th century), where merchants paid a surety premium to cover the risk of cargo loss at sea.",
       "hi": "• <b>भारतीय बीमा बाजार का खुलना:</b> मल्होत्रा समिति की सिफारिशों के बाद वर्ष 1999 में इरडा (IRDA) अधिनियम पारित किया गया, जिसने दशकों पुराने सरकारी एकाधिकार को समाप्त किया और विदेशी प्रत्यक्ष निवेश (FDI) सीमा के साथ निजी कंपनियों के लिए बीमा क्षेत्र के द्वार खोले।<br>• <b>'बीमा' शब्द की उत्पत्ति:</b> बीमा (Insurance) की अवधारणा मध्ययुगीन यूरोपीय समुद्री व्यापार (जैसे 14वीं शताब्दी में जिनेवा और भूमध्यसागरीय बंदरगाहों) से उत्पन्न हुई, जहाँ व्यापारी समुद्र में माल डूबने के जोखिम से बचने के लिए प्रीमियम चुकाते थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p23_3_15",
     "subject": "Economy",
-    "topic": "Tax Reforms & Economic Committees",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10213,12 +9748,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Birth of Regional Rural Banks:</b> Regional Rural Banks were established on October 2, 1975, coinciding with Gandhi Jayanti, under the Regional Rural Banks Ordinance (later replaced by the RRB Act of 1976) to bridge the credit gap in rural areas.<br>• <b>Primary Objective:</b> RRBs were created specifically to provide credit and other banking facilities to small and marginal farmers, agricultural laborers, and rural artisans in order to uplift the rural economy.",
       "hi": "• <b>क्षेत्रीय ग्रामीण बैंकों का उदय:</b> क्षेत्रीय ग्रामीण बैंकों की स्थापना 2 अक्टूबर 1975 को गांधी जयंती के दिन क्षेत्रीय ग्रामीण बैंक अध्यादेश (बाद में आरआरबी अधिनियम 1976 द्वारा प्रतिस्थापित) के तहत ग्रामीण क्षेत्रों में ऋण अंतराल को पाटने के लिए की गई थी।<br>• <b>प्राथमिक उद्देश्य:</b> ग्रामीण अर्थव्यवस्था को ऊपर उठाने के लिए छोटे और सीमांत किसानों, कृषि श्रमिकों और ग्रामीण कारीगरों को ऋण और अन्य बैंकिंग सुविधाएँ प्रदान करने के लिए विशेष रूप से आरआरबी बनाए गए थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p23_4_16",
     "subject": "Economy",
-    "topic": "Inflation & Price Indices",
+    "topic": "Inflation, Price Indices (CPI/WPI) & Business Cycles",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10268,12 +9804,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Evolution of WPI in India:</b> India's first Wholesale Price Index was published in January 1942 (with the base week ending 19 August 1939 = 100), covering only 23 agricultural and industrial commodities.<br>• <b>Transition to Producer Price Index (PPI):</b> Most developed G20 nations have replaced WPI with the Producer Price Index (PPI), which measures price changes from the seller's perspective and tracks services alongside goods—a transition India is actively planning under the Ramesh Chand Committee framework.",
       "hi": "• <b>भारत में WPI का इतिहास:</b> भारत में पहली बार थोक मूल्य सूचकांक का प्रकाशन जनवरी 1942 में शुरू हुआ था (जिसका आधार 19 अगस्त 1939 को समाप्त सप्ताह = 100 था), और उसमें केवल 23 वस्तुएं शामिल थीं।<br>• <b>उत्पादक मूल्य सूचकांक (PPI) में बदलाव:</b> अधिकांश G20 विकसित देशों ने WPI के स्थान पर उत्पादक मूल्य सूचकांक (PPI) को अपना लिया है, क्योंकि यह विक्रेता के दृष्टिकोण से कीमतों को मापता है और वस्तुओं के साथ सेवाओं को भी शामिल करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p23_5_17",
     "subject": "Economy",
-    "topic": "Inflation & Price Indices",
+    "topic": "Inflation, Price Indices (CPI/WPI) & Business Cycles",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10324,12 +9861,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Urjit Patel Committee Shift (2014):</b> Until 2014, the Reserve Bank of India utilized the Wholesale Price Index (WPI) for conducting monetary policy. Following the Dr. Urjit Patel Committee recommendations, the RBI formally shifted to CPI-Combined because WPI completely excluded services (like education, healthcare, and transport), which form over 50% of India's GDP.<br>• <b>Merger of CSO and NSSO:</b> On 23 May 2019, the Government of India officially merged the Central Statistics Office (CSO) and the National Sample Survey Office (NSSO) to form a unified single entity named the National Statistical Office (NSO) under MoSPI.",
       "hi": "• <b>उर्जित पटेल समिति का ऐतिहासिक बदलाव (2014):</b> 2014 तक RBI मौद्रिक नीति के लिए WPI का उपयोग करता था। उर्जित पटेल समिति की सिफ़ारिश पर RBI ने CPI-संयुक्त को अपनाया क्योंकि WPI में सेवा क्षेत्र (शिक्षा, स्वास्थ्य, परिवहन) शामिल नहीं था, जो भारत की GDP का 50% से अधिक हिस्सा है।<br>• <b>CSO और NSSO का विलय:</b> 23 मई 2019 को भारत सरकार ने केंद्रीय सांख्यिकी कार्यालय (CSO) और राष्ट्रीय प्रतिदर्श सर्वेक्षण कार्यालय (NSSO) का विलय कर MoSPI के तहत 'राष्ट्रीय सांख्यिकी कार्यालय' (NSO) का गठन किया।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p23_6_18",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10377,12 +9915,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Genesis of the 1991 Reforms:</b> The sweeping financial sector reforms were catalyzed by India's severe 1991 Balance of Payments (BoP) crisis, when foreign exchange reserves plummeted enough to cover barely two weeks of essential imports, forcing India to pledge gold reserves and dismantle the Licence-Permit-Quota Raj.",
       "hi": "• <b>1991 के सुधारों की उत्पत्ति:</b> व्यापक वित्तीय क्षेत्र के सुधार भारत के गंभीर 1991 भुगतान संतुलन (BoP) संकट के कारण उत्प्रेरित हुए थे, जब विदेशी मुद्रा भंडार गिरकर केवल दो सप्ताह के आवश्यक आयात को कवर करने लायक बचा था, जिसके कारण भारत को स्वर्ण भंडार गिरवी रखना पड़ा और लाइसेंस-परमिट-कोटा राज को समाप्त करना पड़ा।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p24_1_19",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10430,12 +9969,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Repo':</b> The term 'Repo' stands for <b>Repurchase Option</b> (or Repurchase Agreement), originating as a short-term collateralized borrowing instrument where banks sell government securities to the RBI with a binding agreement to buy them back at a future date.<br>• <b>2014 Monetary Policy Framework Shift:</b> Following the Urjit Patel Committee report in 2014, India formally transitioned to a flexible Inflation Targeting (IT) framework, establishing the 4% CPI inflation target (with a +/- 2% tolerance band) managed exclusively by the RBI's Monetary Policy Committee.",
       "hi": "• <b>'रेपो' शब्द की उत्पत्ति:</b> 'रेपो' शब्द <b>रिपर्चेस ऑप्शन</b> (पुनर्खरीद विकल्प) का संक्षिप्त रूप है, जो एक अल्पकालिक संपार्श्विक उधारी उपकरण के रूप में शुरू हुआ था जहाँ बैंक भविष्य की निश्चित तिथि पर उन्हें वापस खरीदने के समझौते के साथ RBI को सरकारी प्रतिभूतियाँ बेचते हैं।<br>• <b>2014 मौद्रिक नीति ढांचा बदलाव:</b> 2014 में उर्जित पटेल समिति की रिपोर्ट के बाद, भारत ने औपचारिक रूप से लचीली मुद्रास्फीति लक्ष्यीकरण (IT) प्रणाली को अपनाया, जिसमें RBI की मौद्रिक नीति समिति द्वारा प्रबंधित 4% CPI मुद्रास्फीति लक्ष्य (+/- 2% सहिष्णुता बैंड के साथ) निर्धारित किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p24_2_20",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10483,12 +10023,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Temporary Pakistani Central Bank:</b> Following Indian independence and partition in 1947, the Reserve Bank of India temporarily served as the central bank of Pakistan until June 30, 1948, when the State Bank of Pakistan commenced operations.<br>• <b>Ex-Governor Prime Minister:</b> Dr. Manmohan Singh remains the only Prime Minister of India who previously served as the Governor of the Reserve Bank of India (from 1982 to 1985).",
       "hi": "• <b>अस्थायी पाकिस्तानी केंद्रीय बैंक:</b> 1947 में भारत की स्वतंत्रता और विभाजन के बाद, भारतीय रिजर्व बैंक ने 30 जून 1948 तक अस्थायी रूप से पाकिस्तान के केंद्रीय बैंक के रूप में कार्य किया, जब तक कि स्टेट बैंक ऑफ पाकिस्तान ने अपना कामकाज शुरू नहीं कर दिया।<br>• <b>पूर्व गवर्नर प्रधानमंत्री:</b> डॉ. मनमोहन सिंह भारत के एकमात्र ऐसे प्रधानमंत्री हैं जिन्होंने पहले भारतीय रिजर्व बैंक के गवर्नर (1982 से 1985 तक) के रूप में कार्य किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p24_3_21",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10536,12 +10077,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Repo':</b> The term 'Repo' is a portmanteau of <b>'Repurchase Option'</b> (or Repurchase Agreement), because the borrower sells a security to the RBI with an explicit contractual commitment to repurchase it back on a specified date at a predetermined higher price.<br>• <b>Introduction in India:</b> The Liquidity Adjustment Facility (LAF) incorporating Repo and Reverse Repo auctions was introduced in June 2000 based on the recommendations of the Narasimham Committee II (1998).",
       "hi": "• <b>'रेपो' शब्द की उत्पत्ति:</b> 'रेपो' (Repo) शब्द <b>'Repurchase Option'</b> (पुनर्खरीद समझौता) का संक्षिप्त रूप है, क्योंकि इसमें उधारकर्ता बैंक अपनी प्रतिभूतियों को एक निश्चित तिथि पर पूर्व-निर्धारित उच्च कीमत पर वापस खरीदने के कानूनी वादे के साथ RBI को बेचता है।<br>• <b>भारत में LAF की शुरुआत:</b> रेपो और रिवर्स रेपो पर आधारित 'तरलता समायोजन सुविधा' (LAF) को भारत में जून 2000 में नरसिम्हम समिति II (1998) की सिफारिशों के आधार पर लागू किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p24_4_22",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10589,12 +10131,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>British Colonial Legacy:</b> The one-rupee note was first introduced in British India on <b>November 30, 1917</b>, due to a silver shortage during World War I, replacing the silver one-rupee coin with a paper promissory note bearing the portrait of King George V.<br>• <b>Monetary Symbolism:</b> Ever since its colonial inception, the one-rupee note has retained distinct visual features, including the depiction of the iconic '1 Rupee' coin motif on its reverse side.",
       "hi": "• <b>ब्रिटिश औसपनिवेशिक विरासत:</b> प्रथम विश्व युद्ध के दौरान चाँदी की भारी कमी के कारण ब्रिटिश भारत में <b>30 नवंबर 1917</b> को पहली बार एक रुपये का नोट पेश किया गया था, जिसमें राजा जॉर्ज पंचम के चित्र वाले कागज़ी प्रॉमिसरी नोट द्वारा चाँदी के एक रुपये के सिक्के को प्रतिस्थापित किया गया था।<br>• <b>मौद्रिक प्रतीकवाद:</b> अपनी औपनिवेशिक शुरुआत से ही, एक रुपये के नोट ने अपनी विशिष्ट दृश्य विशेषताओं को बनाए रखा है, जिसमें इसके पिछले हिस्से पर प्रतिष्ठित '1 रुपया' सिक्के के प्रतीक का चित्रण शामिल है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p24_5_23",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10642,12 +10185,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Credit':</b> The word 'credit' derives from the Latin root <i>credere</i>, meaning 'to believe' or 'to trust', reflecting the fundamental trust foundation between a lending bank and a cardholder.<br>• <b>First Plastic Card Origin:</b> The world's first universal credit card was introduced in 1950 by the Diners Club, originally created so businessmen could settle restaurant bills without carrying cash.",
       "hi": "• <b>'क्रेडिट' शब्द की व्युत्पत्ति:</b> 'क्रेडिट' शब्द लैटिन मूल <i>credere</i> से लिया गया है, जिसका अर्थ है 'विश्वास करना' या 'भरोसा करना', जो एक ऋण देने वाले बैंक और कार्डधारक के बीच मौलिक विश्वास की नींव को दर्शाता है।<br>• <b>पहले प्लास्टिक कार्ड का इतिहास:</b> दुनिया का पहला सार्वभौमिक क्रेडिट कार्ड 1950 में डाइनर्स क्लब द्वारा पेश किया गया था, जिसे मूल रूप से इसलिए बनाया गया था ताकि व्यवसायी नकदी ले जाने के बिना रेस्तरां के बिलों का भुगतान कर सकें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p24_6_24",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10695,12 +10239,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Balance of Payments (BoP) Turning Point:</b> India's foreign exchange reserves plummeted to barely two weeks of essential imports in mid-1991, forcing emergency gold pledging with the Bank of England and the IMF-backed structural adjustment program that dismantled the License Raj.<br>• <b>Etymology of Repo:</b> The term 'Repo' is an abbreviation for 'Repurchase Agreement' or 'Repurchase Option', originating as a wholesale money-market instrument where securities are sold with a formal commitment to buy them back at a specified future date and price.",
       "hi": "• <b>1991 का भुगतान संतुलन (BoP) संकट:</b> वर्ष 1991 के मध्य में भारत का विदेशी मुद्रा भंडार गिरकर केवल दो सप्ताह के आयात के बराबर रह गया था, जिसके कारण बैंक ऑफ इंग्लैंड के पास आपातकालीन रूप से सोना गिरवी रखना पड़ा और IMF समर्थित सुधारों के तहत 'लाइसेंस राज' का अंत हुआ।<br>• <b>रेपो शब्द की उत्पत्ति:</b> 'रेपो' शब्द 'रिपर्चेस एग्रीमेंट' (पुनर्खरीद अनुबंध) या 'रिपर्चेस ऑप्शन' का संक्षिप्त रूप है, जो एक थोक मुद्रा-बाजार साधन के रूप में विकसित हुआ जहाँ एक निश्चित भविष्य की तारीख और मूल्य पर प्रतिभूतियों को वापस खरीदने की प्रतिबद्धता के साथ बेचा जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p24_7_25",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10751,12 +10296,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>No Interest Since 2007:</b> Prior to 2007, the RBI used to pay interest to commercial banks on eligible CRR balances exceeding the statutory minimum, but this practice was permanently abolished in March 2007 to reinforce monetary transmission.<br>• <b>Incremental CRR (I-CRR):</b> Following the demonetization of ₹2,000 banknotes in May 2023, the RBI temporarily imposed an Incremental CRR (I-CRR) of 10% on the increase in NDTL to absorb excessive surplus liquidity from the banking system.",
       "hi": "• <b>2007 से ब्याज का पूर्णतः खात्मा:</b> 2007 से पहले RBI वैधानिक सीमा से अधिक CRR राशि पर बैंकों को मामूली ब्याज देता था, लेकिन मौद्रिक नीति को प्रभावी बनाने के लिए मार्च 2007 से इसे पूरी तरह बंद कर दिया गया।<br>• <b>वृद्धिशील CRR (I-CRR):</b> मई 2023 में ₹2,000 के नोटों को वापस लेने के बाद बैंकों में आई अतिरिक्त तरलता को सोखने के लिए RBI ने NDTL में वृद्धि पर 10% का अस्थायी 'इंक्रीमेंटल CRR' (I-CRR) लागू किया था।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p25_1_26",
     "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10804,12 +10350,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Neutrality of Money & Equation of Exchange:</b> Economist <b>Irving Fisher</b> formalized the Quantity Theory of Money as <i>MV = PT</i> (Money Supply × Velocity = Price Level × Transactions). Under the classical dichotomy, doubling money supply in the long run doubles prices without raising real output or employment.<br>• <b>Shift from Income-Only Metrics to HDI (1990):</b> Pakistani economist <b>Mahbub ul Haq</b> and Indian Nobel laureate <b>Amartya Sen</b> created the United Nations Human Development Index (HDI) in 1990 to move global development policy beyond pure money-based GDP totals toward health, knowledge, and living standards.",
       "hi": "• <b>मुद्रा की तटस्थता व विनिमय समीकरण:</b> अर्थशास्त्री <b>इर्विंग फ़िशर</b> ने मुद्रा परिमाण सिद्धांत को <i>MV = PT</i> (मुद्रा आपूर्ति × वेग = मूल्य स्तर × लेनदेन) के रूप में सूत्रबद्ध किया। शास्त्रीय सिद्धांत के अनुसार दीर्घकाल में मुद्रा आपूर्ति दोगुनी करने पर केवल कीमतें दोगुनी होती हैं, वास्तविक उत्पादन नहीं बढ़ता।<br>• <b>आय-आधारित मानदंडों से HDI की ओर बदलाव (1990):</b> पाकिस्तानी अर्थशास्त्री <b>महबूब उल हक़</b> और भारतीय नोबेल विजेता <b>अमर्त्य सेन</b> ने 1990 में संयुक्त राष्ट्र का मानव विकास सूचकांक (HDI) विकसित किया ताकि विकास का मूल्यांकन केवल मौद्रिक GDP के बजाय स्वास्थ्य, शिक्षा और जीवन स्तर के आधार पर हो सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p25_2_27",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10857,12 +10404,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Insurance':</b> The concept of insurance originated from marine trade in ancient Babylon and later the 17th-century coffee houses of London (such as Lloyd's of London), where merchants shared shipping risks.<br>• <b>LIC's Towering Presence:</b> For decades, LIC's iconic Central Office building (Yogakshema) in Mumbai has stood as a testament to public sector financial muscle, holding assets that rival the combined balance sheets of several large commercial banks.",
       "hi": "• <b>'बीमा' (Insurance) की उत्पत्ति:</b> बीमा की अवधारणा प्राचीन बेबिलोन में समुद्री व्यापार से और बाद में 17वीं शताब्दी के लंदन के कॉफी हाउसों (जैसे लॉयड्स ऑफ लंदन) से उत्पन्न हुई, जहाँ व्यापारी नौवहन जोखिमों को साझा करते थे।<br>• <b>एलआईसी की विशाल उपस्थिति:</b> दशकों से मुंबई में एलआईसी की प्रतिष्ठित केंद्रीय कार्यालय इमारत (योगक्षेम) सार्वजनिक क्षेत्र की वित्तीय ताकत के प्रतीक के रूप में खड़ी है, जिसके पास ऐसी संपत्ति है जो कई बड़े व्यावसायिक बैंकों की संयुक्त बैलेंस शीट के बराबर है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p25_3_28",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Financial Markets, SEBI & Capital Market",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10910,12 +10458,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Before the nationalization of life insurance in 1956, over 245 Indian and foreign private insurance companies operated in the country, many of which suffered from financial mismanagement and exploitation of policyholders. Prime Minister Jawaharlal Nehru and Finance Minister C.D. Deshmukh championed the creation of LIC to channel household savings securely into nation-building and Five-Year Plan infrastructure projects.",
       "hi": "1956 में जीवन बीमा के राष्ट्रीयकरण से पहले देश में 245 से अधिक भारतीय और विदेशी निजी बीमा कंपनियाँ संचालित थीं, जिनमें से कई वित्तीय कुप्रबंधन और पॉलिसीधारकों के शोषण से ग्रस्त थीं। तत्कालीन प्रधानमंत्री जवाहरलाल नेहरू और वित्त मंत्री सी.डी. देशमुख ने घरेलू बचतों को राष्ट्र-निर्माण और पंचवर्षीय योजना की बुनियादी ढांचा परियोजनाओं में सुरक्षित रूप से लगाने के लिए LIC के गठन की अगुवाई की थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p25_4_29",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10963,12 +10512,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Rupee':</b> The word 'Rupee' is derived from the Sanskrit word <i>Rupya</i>, meaning shaped, wrought, or a coined silver coin, first introduced by Sher Shah Suri during his reign (1540–1545) when he issued a standard silver coin weighing 178 grains (the precursor to the modern rupee).",
       "hi": "• <b>'रुपये' शब्द की उत्पत्ति:</b> 'रुपया' शब्द संस्कृत के शब्द <i>रूप्य</i> (Rupya) से निकला है, जिसका अर्थ है गढ़ा हुआ या ढाला हुआ चांदी का सिक्का। इसे सबसे पहले शेरशाह सूरी ने अपने शासनकाल (1540–1545) के दौरान 178 ग्रेन वजन का एक मानक चांदी का सिक्का जारी करके शुरू किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p25_5_30",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11016,12 +10566,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Shift from WPI to CPI (2014–2016):</b> Prior to the Dr. Urjit Patel Committee recommendations (2014), RBI tracked the Wholesale Price Index (WPI), which excluded services such as education, healthcare, and housing. Adopting CPI-Combined aligned India's monetary policy directly with household retail living costs.<br>• <b>Etymology of 'Repo':</b> The term <b>Repo</b> stands for <b>Repurchase Option</b> (or Repurchase Agreement), because commercial banks borrow short-term liquidity by selling government securities to the RBI with an explicit commitment to repurchase them at a fixed date and predetermined price.",
       "hi": "• <b>WPI से CPI की ओर ऐतिहासिक बदलाव (2014–2016):</b> डॉ. उर्जित पटेल समिति (2014) की सिफ़ारिशों से पूर्व RBI थोक मूल्य सूचकांक (WPI) का उपयोग करता था, जिसमें शिक्षा, स्वास्थ्य और आवास जैसी सेवाएँ शामिल नहीं थीं। CPI-संयुक्त अपनाने से भारत की मौद्रिक नीति सीधे आम परिवारों की खुदरा महँगाई से जुड़ गई।<br>• <b>'रेपो' शब्द की व्युत्पत्ति:</b> <b>Repo</b> शब्द <b>Repurchase Option</b> (पुनर्खरीद विकल्प/समझौता) का संक्षिप्त रूप है, क्योंकि वाणिज्यिक बैंक अल्पकालिक तरलता लेने हेतु सरकारी प्रतिभूतियाँ RBI को इस स्पष्ट शर्त पर बेचते हैं कि वे तय तिथि और पूर्वनिर्धारित मूल्य पर उन्हें वापस खरीद लेंगे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p25_6_31",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11072,12 +10623,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Why Called 'Basel' Norms:</b> The accords are named after <b>Basel, Switzerland</b>, headquarters of the <b>Bank for International Settlements (BIS)</b>—founded in 1930 and widely known as the 'central bank of central banks'.<br>• <b>Trigger Behind Basel III (2008 Crisis):</b> The collapse of Lehman Brothers and the 2008 Global Financial Crisis exposed how thinly capitalized, over-leveraged banks threatened entire economies—prompting regulators to introduce higher-quality equity capital (CET1) and liquidity buffers under Basel III.",
       "hi": "• <b>'बेसल' मानदंडों का नामकरण:</b> ये समझौते स्विट्ज़रलैंड के <b>बेसल (Basel)</b> शहर के नाम पर हैं, जहाँ 1930 में स्थापित <b>बैंक फ़ॉर इंटरनेशनल सेटलमेंट्स (BIS)</b> का मुख्यालय है—इसे विश्व स्तर पर 'केंद्रीय बैंकों का केंद्रीय बैंक' कहा जाता है।<br>• <b>बेसल-III की पृष्ठभूमि (2008 का संकट):</b> लेहमन ब्रदर्स के पतन और 2008 के वैश्विक वित्तीय संकट ने उजागर किया कि कम पूँजी व अत्यधिक उधारी वाले बैंक पूरी अर्थव्यवस्था को डुबो सकते हैं—इसी के बाद बेसल-III में उच्च गुणवत्ता वाली इक्विटी पूँजी (CET1) और तरलता बफ़र अनिवार्य किए गए।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p25_7_32",
     "subject": "Economy",
-    "topic": "World Currencies & ISO Codes",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11125,12 +10677,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of Hard Currency:</b> The term 'hard' in economics implies firmness and resistance to depreciation, mirroring the historical backing of currency by hard physical assets like gold during the gold standard era.<br>• <b>Global Reserve Dominance:</b> Despite changing global economic shares, the US Dollar (USD) continues to account for nearly 60% of all allocated global foreign exchange reserves held by central banks worldwide.",
       "hi": "• <b>हार्ड करेंसी की व्युत्पत्ति:</b> अर्थशास्त्र में 'हार्ड' शब्द का अर्थ मूल्यह्रास के प्रति दृढ़ता और प्रतिरोध है, जो स्वर्ण मानक युग के दौरान सोने जैसी कठोर भौतिक संपत्तियों द्वारा मुद्रा के ऐतिहासिक समर्थन को दर्शाता है।<br>• <b>वैश्विक आरक्षित प्रभुत्व:</b> बदलते वैश्विक आर्थिक शेयरों के बावजूद, अमेरिकी डॉलर (USD) दुनिया भर के केंद्रीय बैंकों द्वारा रखे गए सभी आवंटित वैश्विक विदेशी मुद्रा भंडार का लगभग 60% हिस्सा बना हुआ है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p26_1_33",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11178,12 +10731,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Burmese Currency Management:</b> Following its establishment in 1935, the Reserve Bank of India also served as the central bank for Burma (now Myanmar) until 1947 and for Pakistan until June 1948, managing their currencies and monetary operations during the transition period.<br>• <b>No Prime Minister on RBI Notes:</b> Despite numerous notable economic figures and leaders featured on commemorative stamps or coins, no Indian Prime Minister has ever been depicted on Indian currency notes issued by the RBI, which predominantly feature Mahatma Gandhi.",
       "hi": "• <b>म्यांमार (बर्मा) की मुद्रा प्रबंधन:</b> 1935 में अपनी स्थापना के बाद, भारतीय रिजर्व बैंक ने 1947 तक बर्मा (अब म्यांमार) और जून 1948 तक पाकिस्तान के केंद्रीय बैंक के रूप में भी काम किया, संक्रमण काल के दौरान उनकी मुद्राओं और मौद्रिक संचालन का प्रबंधन किया।<br>• <b>RBI नोटों पर कोई प्रधानमंत्री नहीं:</b> स्मारक डाक टिकटों या सिक्कों पर कई उल्लेखनीय आर्थिक हस्तियों और नेताओं को चित्रित किए जाने के बावजूद, RBI द्वारा जारी भारतीय मुद्रा नोटों पर कभी भी किसी भारतीय प्रधानमंत्री को चित्रित नहीं किया गया है, जिन पर मुख्य रूप से महात्मा गांधी की तस्वीर होती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p26_2_34",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11233,12 +10787,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Manmohan Singh's Unique Record:</b> Dr. Manmohan Singh is the only personality in Indian history to have served as both the Governor of the Reserve Bank of India (1982–1985) and the Prime Minister of India (2004–2014).<br>• <b>Longest vs Shortest Tenures:</b> Sir Benegal Rama Rau holds the record for the longest tenure as RBI Governor (7.5 years, 1949–1957), while Amitabh Ghosh had the shortest tenure of just 21 days (15 January to 4 February 1985).",
       "hi": "• <b>डॉ. मनमोहन सिंह का अनूठा कीर्तिमान:</b> डॉ. मनमोहन सिंह भारत के एकमात्र ऐसे व्यक्ति हैं जो भारतीय रिज़र्व बैंक के गवर्नर (1982–1985) और बाद में भारत के प्रधानमंत्री (2004–2014) दोनों पदों पर रहे।<br>• <b>सबसे लंबा बनाम सबसे छोटा कार्यकाल:</b> सर बेनेगल रामा राव के पास सबसे लंबे समय तक (7.5 वर्ष, 1949–1957) गवर्नर रहने का रिकॉर्ड है, जबकि अमिताभ घोष का कार्यकाल सबसे छोटा (मात्र 21 दिन, 1985) था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p26_3_35",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11288,12 +10843,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Presidency Banks to SBI (1806–1955):</b> The British-era Banks of Bengal (1806), Bombay (1840), and Madras (1843) were amalgamated in <b>1921</b> to form the <b>Imperial Bank of India</b>, which became the <b>State Bank of India (SBI)</b> on 1 July 1955—giving India its largest rural-credit commercial branch network.<br>• <b>Origin of RIDF Under NABARD (1995–96):</b> The <b>Rural Infrastructure Development Fund (RIDF)</b> was created inside NABARD using Priority Sector Lending (PSL) shortfalls of scheduled commercial banks—turning missed bank targets into direct financing for rural roads, bridges, and irrigation projects across states including Bihar.",
       "hi": "• <b>प्रेसीडेंसी बैंकों से SBI का सफ़र (1806–1955):</b> ब्रिटिश कालीन बैंक ऑफ़ बंगाल (1806), बैंक ऑफ़ बॉम्बे (1840) और बैंक ऑफ़ मद्रास (1843) को मिलाकर <b>1921</b> में <b>इंपीरियल बैंक ऑफ़ इंडिया</b> बनाया गया, जो 1 जुलाई 1955 को <b>भारतीय स्टेट बैंक (SBI)</b> बन गया।<br>• <b>नाबार्ड के अंतर्गत RIDF का जन्म (1995–96):</b> अनुसूचित वाणिज्यिक बैंकों द्वारा प्राथमिकता क्षेत्र ऋण (PSL) लक्ष्य पूरा न कर पाने पर बची राशि से नाबार्ड में <b>ग्रामीण अवसंरचना विकास कोष (RIDF)</b> बनाया गया—जिससे बिहार सहित विभिन्न राज्यों की ग्रामीण सड़कों, पुलों और सिंचाई परियोजनाओं को सीधा वित्तपोषण मिला।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p26_4_36",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11343,12 +10899,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Imperial Bank Roots:</b> SBI traces its direct lineage to the Imperial Bank of India, which was formed in 1921 by the amalgamation of three Presidency Banks—the Bank of Bengal (1806), the Bank of Bombay (1840), and the Bank of Madras (1843).<br>• <b>The Banker to the Nation:</b> SBI acts as the principal agent of the Reserve Bank of India (RBI) under Section 45 of the RBI Act, 1934, handling government banking transactions across locations where RBI does not have its own offices.",
       "hi": "• <b>इम्पीरियल बैंक की जड़ें:</b> SBI अपनी सीधी वंशावली इम्पीरियल बैंक ऑफ इंडिया से जोड़ता है, जिसका गठन 1921 में तीन प्रेसीडेंसी बैंकों—बैंक ऑफ बंगाल (1806), बैंक ऑफ बॉम्बे (1840) और बैंक ऑफ मद्रास (1843) के विलय से हुआ था।<br>• <b>राष्ट्र का बैंक:</b> SBI, RBI अधिनियम, 1934 की धारा 45 के तहत भारतीय रिजर्व बैंक (RBI) के प्रमुख एजेंट के रूप में कार्य करता है, और उन स्थानों पर सरकारी बैंकिंग लेनदेन संभालता है जहाँ RBI के अपने कार्यालय नहीं हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p26_5_37",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11396,12 +10953,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin of Land Mortgage Banks:</b> The first Cooperative Land Mortgage Bank was established in Jhenidah, Bengal (now Bangladesh) in 1920 to rescue indebted farmers from moneylenders, later renamed Land Development Banks to focus on productive agricultural investments rather than mere debt redemption.<br>• <b>Etymology of Cooperative:</b> The cooperative movement globally traces its modern roots to the Rochdale Society of Equitable Pioneers, founded in Britain in 1844, establishing core principles of democratic control and mutual aid that shaped Indian cooperative legislation.",
       "hi": "• <b>भूमि बंधक बैंकों की उत्पत्ति:</b> किसानों को महाजनों के कर्ज से बचाने के लिए 1920 में बंगाल के झिझाइद (अब बांग्लादेश) में पहला सहकारी भूमि बंधक बैंक स्थापित किया गया था, जिसका नाम बदलकर बाद में भूमि विकास बैंक कर दिया गया ताकि केवल कर्ज चुकाने के बजाय उत्पादक कृषि निवेश पर ध्यान केंद्रित किया जा सके।<br>• <b>सहकारी शब्द की उत्पत्ति:</b> वैश्विक स्तर पर सहकारी आंदोलन की आधुनिक जड़ें ब्रिटेन में 1844 में स्थापित रोशदेल सोसाइटी ऑफ इक्विटेबल पायनियर्स से जुड़ी हैं, जिसने लोकतांत्रिक नियंत्रण और पारस्परिक सहायता के उन मूल सिद्धांतों को स्थापित किया जिन्होंने भारतीय सहकारी कानून को आकार दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p26_6_38",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11449,12 +11007,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology and Concept of 'Regional Rural':</b> The creation of RRBs in 1975 was a unique institutional innovation designed to combine the financial muscle and professional management of commercial banks with the rural ethos and low-cost structure of cooperative credit institutions.<br>• <b>The First RRB:</b> Prathama Grameen Bank, headquartered in Moradabad, Uttar Pradesh, was the very first Regional Rural Bank inaugurated on Gandhi Jayanti in 1975.",
       "hi": "• <b>'क्षेत्रीय ग्रामीण' अवधारणा का इतिहास:</b> 1975 में RRB का गठन वाणिज्यिक बैंकों की वित्तीय ताकत और पेशेवर प्रबंधन को सहकारी ऋण संस्थानों की ग्रामीण भावना और कम लागत वाली संरचना के साथ संयोजित करने के लिए किया गया था।<br>• <b>पहला RRB:</b> मुरादाबाद (उत्तर प्रदेश) में स्थित 'प्रथमा ग्रामीण बैंक' गांधी जयंती के दिन 1975 में स्थापित किया जाने वाला पहला क्षेत्रीय ग्रामीण बैंक था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p26_7_39",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11502,12 +11061,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of Fiat Money & Rupee:</b> The term 'Rupee' is derived from the Sanskrit word <i>Rupya</i>, meaning a wrought silver coin, first standardized during the reign of Sher Shah Suri (1540–1545) with his silver coin weighing 178 grains.<br>• <b>Transition to Minimum Reserve:</b> The shift from the Proportional Reserve System to the Minimum Reserve System in 1956 was necessitated by India's Second Five-Year Plan, which required massive public sector investment and credit expansion that rigid gold-backed rules could no longer sustain.",
       "hi": "• <b>रुपये शब्द की उत्पत्ति:</b> 'रुपया' शब्द संस्कृत के शब्द <i>रुप्यम्</i> से निकला है, जिसका अर्थ ढाला हुआ चांदी का सिक्का होता है। इसे पहली बार शेरशाह सूरी (1540-1545) के शासनकाल में मानकीकृत किया गया था, जिसका चांदी का सिक्का 178 ग्रेन का होता था।<br>• <b>न्यूनतम कोष में बदलाव का कारण:</b> वर्ष 1956 में आनुपातिक कोष प्रणाली से न्यूनतम कोष प्रणाली में बदलाव भारत की दूसरी पंचवर्षीय योजना के कारण आवश्यक हो गया था, जिसमें भारी सार्वजनिक क्षेत्र के निवेश और ऋण विस्तार की आवश्यकता थी जिसे कठोर स्वर्ण-समर्थित नियम अब और सहन नहीं कर सकते थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p26_8_40",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11555,12 +11115,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of EXIM:</b> The name 'EXIM' is a portmanteau derived directly by combining the first syllables of <b>EX</b>port and <b>IM</b>port, reflecting its dual mandate of supporting both outward shipments and inward procurement.<br>• <b>Global Project Footprint:</b> EXIM Bank of India has financed projects, joint ventures, and infrastructure developments across more than 60 developing countries spanning Africa, Asia, and Latin America, projecting India's economic diplomacy worldwide.",
       "hi": "• <b>एक्जिम शब्द की उत्पत्ति:</b> 'EXIM' नाम <b>EX</b>port (निर्यात) और <b>IM</b>port (आयात) के पहले अक्षरों को मिलाकर बनाया गया एक संक्षिप्त शब्द है, जो बाहरी शिपमेंट और आंतरिक खरीद दोनों का समर्थन करने के इसके दोहरे जनादेश को दर्शाता है।<br>• <b>वैश्विक परियोजना पदचिह्न:</b> भारत के एक्जिम बैंक ने अफ्रीका, एशिया और लैटिन अमेरिका के 60 से अधिक विकासशील देशों में परियोजनाओं, संयुक्त उद्यमों और बुनियादी ढांचे के विकास को वित्तपोषित किया है, जो दुनिया भर में भारत की आर्थिक कूटनीति को प्रोजेक्ट करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p27_1_41",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -11608,12 +11169,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Evolution of Differentiated Banking:</b> The concept of differentiated banking was introduced in India to bridge financial exclusion gaps, allowing specialized entities to serve segments that large commercial banks traditionally ignored.<br>• <b>Listing Mandate:</b> To ensure transparency and public accountability, the RBI mandates that any Small Finance Bank transitioning into a Universal Bank must already be listed on a recognized stock exchange.",
       "hi": "• <b>विभेदित बैंकिंग का विकास:</b> भारत में वित्तीय समावेशन के अंतराल को पाटने के लिए विभेदित बैंकिंग की अवधारणा पेश की गई थी, जिससे विशिष्ट संस्थाओं को उन क्षेत्रों की सेवा करने की अनुमति मिली जिन्हें बड़े वाणिज्यिक बैंक पारंपरिक रूप से नजरंदाज करते थे।<br>• <b>सूचीबद्धता अनिवार्य:</b> पारदर्शिता और सार्वजनिक जवाबदेही सुनिश्चित करने के लिए, RBI यह अनिवार्य करता है कि यूनिवर्सल बैंक में बदलने वाला कोई भी स्मॉल फाइनेंस बैंक पहले से ही किसी मान्यता प्राप्त स्टॉक एक्सचेंज में सूचीबद्ध होना चाहिए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p27_2_1",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -11661,12 +11223,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Amartya Sen's Initial Reluctance:</b> When Dr. Mahbub ul Haq approached Prof. Amartya Sen in 1989 to create a single composite number to challenge GDP, Sen was initially skeptical because human development is too complex to reduce to one number. However, Haq convinced him that only a single crisp index could draw political and media focus away from raw GDP.<br>• <b>Gender Development Index (GDI) & Multidimensional Poverty Index (MPI):</b> In addition to HDI, the UNDP publishes the Inequality-adjusted HDI (IHDI), Gender Inequality Index (GII), and the Multidimensional Poverty Index (MPI, developed with OPHI).",
       "hi": "• <b>अमर्त्य सेन की प्रारंभिक झिझक:</b> 1989 में जब महबूब उल हक ने अमर्त्य सेन से GDP के विकल्प के रूप में एक एकल सूचकांक बनाने का आग्रह किया, तो सेन ने मना कर दिया था क्योंकि मानव जीवन की विविधता को एक संख्या में नहीं बांधा जा सकता। किंतु हक ने समझाया कि नीति-निर्माताओं का ध्यान केवल GDP से हटाने के लिए एक संख्यात्मक सूचकांक ही कारगर होगा।<br>• <b>HDI के सहयोगी सूचकांक:</b> UNDP केवल HDI ही नहीं, बल्कि असमानता-समायोजित HDI (IHDI), लैंगिक असमानता सूचकांक (GII) और ऑक्सफ़ोर्ड (OPHI) के साथ मिलकर बहुआयामी गरीबी सूचकांक (MPI) भी जारी करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p27_3_2",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11714,12 +11277,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Why Arithmetic Mean Was Dropped (2010):</b> Under the pre-2010 arithmetic mean, a resource-rich country with soaring income could numerically offset dismal health or schooling scores. Switching to the geometric mean ensured balanced progress across all three dimensions.<br>• <b>India's Sub-National Milestone (1995):</b> In 1995, <b>Madhya Pradesh</b> became the first state in India—and among the earliest sub-national governments globally—to publish its own Human Development Report.",
       "hi": "• <b>2010 में समांतर माध्य क्यों छोड़ा गया:</b> पुराने समांतर माध्य सूत्र में कोई देश केवल अधिक आय के दम पर खराब स्वास्थ्य या शिक्षा के अंकों की भरपाई कर लेता था। ज्यामितीय माध्य अपनाने से तीनों आयामों में संतुलित प्रगति अनिवार्य हो गई।<br>• <b>भारत में राज्य-स्तरीय पहल (1995):</b> वर्ष 1995 में <b>मध्य प्रदेश</b> अपनी स्वतंत्र मानव विकास रिपोर्ट प्रकाशित करने वाला भारत का पहला राज्य (और विश्व के प्रारंभिक उप-राष्ट्रीय प्रयासों में से एक) बना।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p27_4_3",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -11767,12 +11331,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Pakistani economist Mahbub ul Haq and Indian Nobel laureate Amartya Sen devised the Human Development Index in 1990 for the UNDP to shift global focus from pure economic growth (GDP) to human-centric capabilities and well-being.",
       "hi": "पाकिस्तानी अर्थशास्त्री महबूब उल हक और भारतीय नोबेल पुरस्कार विजेता अमर्त्य सेन ने 1990 में UNDP के लिए मानव विकास सूचकांक तैयार किया था, ताकि वैश्विक ध्यान केवल आर्थिक विकास (GDP) से हटाकर मानव क्षमताओं और कल्याण पर केंद्रित किया जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p27_5_4",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -11820,12 +11385,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Shift in Economic Thought (1960s):</b> Nobel Laureates <b>Theodore Schultz</b> and <b>Gary Becker</b> formalized Human Capital Theory in the 1960s, proving empirically that investments in schooling and health explain a larger share of long-term economic growth than physical machinery alone.<br>• <b>Why 'Migration' Counts as Human Capital:</b> Economists treat migration as an investment because workers bear upfront transport, housing, and psychological costs today to unlock higher lifetime earnings and productivity in better-matched labour markets.",
       "hi": "• <b>आर्थिक चिंतन में मोड़ (1960 का दशक):</b> नोबेल पुरस्कार विजेता <b>थियोडोर शुल्त्ज़</b> और <b>गैरी बेकर</b> ने 1960 के दशक में मानव पूंजी सिद्धांत को औपचारिक रूप दिया और सिद्ध किया कि दीर्घकालिक आर्थिक वृद्धि में शिक्षा व स्वास्थ्य पर निवेश का योगदान केवल मशीनों से कहीं अधिक होता है।<br>• <b>'प्रवासन' मानव पूंजी क्यों कहलाता है:</b> अर्थशास्त्री प्रवासन को निवेश मानते हैं क्योंकि बेहतर रोज़गार व अधिक उत्पादकता वाले बाज़ार तक पहुँचने के लिए श्रमिक प्रारंभिक यात्रा, आवास व सामाजिक समायोजन की लागत वहन करते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p28_1_1",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11873,12 +11439,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Composition of the ₹20 Lakh Crore Package (2020):</b> Economists noted a key distinction in the headline announcement—it combined <i>direct fiscal outlays</i> from the Union Budget with <i>liquidity injections and credit guarantees</i> already rolled out by the <b>RBI</b> (meaning the immediate net budgetary cash outgo was smaller than the total package size).<br>• <b>1991 vs 2020 Self-Reliance Shift:</b> Pre-1991 India equated self-reliance with inward-looking <i>import substitution</i> under heavy tariffs. Post-2020 Aatmanirbhar Bharat links self-reliance directly to the philosophy of <i>'Vasudhaiva Kutumbakam'</i>—strengthening local production specifically to supply global markets.",
       "hi": "• <b>₹20 लाख करोड़ पैकेज की संरचना (2020):</b> अर्थशास्त्रियों ने स्पष्ट किया था कि इस कुल आँकड़े में केंद्र सरकार के <i>प्रत्यक्ष राजकोषीय व्यय</i> के साथ-साथ <b>RBI</b> द्वारा जारी की गई <i>तरलता व ऋण गारंटी योजनाएँ</i> भी शामिल थीं, इसलिए तात्कालिक वास्तविक बजटीय खर्च कुल घोषित राशि से कम था।<br>• <b>1991 बनाम 2020 की आत्मनिर्भरता में अंतर:</b> 1991 से पहले आत्मनिर्भरता का अर्थ उच्च शुल्क लगाकर <i>आयात प्रतिस्थापन</i> (बंद अर्थव्यवस्था) था। 2020 के बाद का आत्मनिर्भर भारत <i>'वसुधैव कुटुम्बकम'</i> के साथ वैश्विक बाज़ारों के लिए स्थानीय उत्पादन मज़बूत करने पर केंद्रित है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p28_2_2",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11926,12 +11493,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Why Rural Homes Were 'Dead Capital':</b> During colonial-era revenue surveys, authorities mapped agricultural plots carefully for land tax, while marking entire village residential clusters (<i>Abadi</i> / <i>Lal Dora</i>) as one blank block without individual house titles. SVAMITVA finally fills that century-old legal gap, turning rural dwellings into bankable financial assets.<br>• <b>Significance of 24 April:</b> Because the <b>73rd Constitutional Amendment Act, 1992</b> took effect on <b>24 April 1993</b>, the date is observed as National Panchayati Raj Day—the exact milestone chosen for both SVAMITVA's pilot launch (2020) and its nationwide rollout (2021).",
       "hi": "• <b>ग्रामीण घर 'मृत पूंजी (Dead Capital)' क्यों थे:</b> औपनिवेशिक राजस्व सर्वेक्षणों में कृषि भूमि पर कर लगाने हेतु हर खेत का नक्शा बना, लेकिन गाँव के आवासीय क्षेत्र (<i>आबादी / लाल डोरा</i>) को व्यक्तिगत पट्टे के बिना एक पूरे ब्लॉक के रूप में छोड़ दिया गया। स्वामित्व योजना इसी शताब्दी-पुरानी कानूनी कमी को दूर कर घरों को बैंकिंग योग्य संपत्ति बनाती है।<br>• <b>24 अप्रैल की ऐतिहासिक महत्ता:</b> <b>73वाँ संविधान संशोधन अधिनियम, 1992</b> <b>24 अप्रैल 1993</b> से लागू हुआ था। इसी कारण 24 अप्रैल को राष्ट्रीय पंचायती राज दिवस मनाया जाता है—और इसी दिन स्वामित्व का पायलट (2020) व राष्ट्रीय शुभारंभ (2021) किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p28_3_3",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -11981,12 +11549,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p28_4_4",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Financial Markets, SEBI & Capital Market",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12036,12 +11605,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Shift from Old Pension Scheme (OPS):</b> India's transition from the Defined Benefit Old Pension Scheme to the Defined Contribution National Pension System (NPS) in January 2004 marked a major structural fiscal reform to limit unbridled future government pension liabilities.",
       "hi": "• <b>पुरानी पेंशन योजना (OPS) से बदलाव:</b> जनवरी 2004 में परिभाषित लाभ वाली पुरानी पेंशन योजना से हटकर परिभाषित अंशदान वाली राष्ट्रीय पेंशन प्रणाली (NPS) को अपनाना भारत का एक बड़ा राजकोषीय सुधार था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p29_1_5",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12091,12 +11661,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of Indradhanush:</b> The scheme was named 'Indradhanush' (Rainbow) because it originally aimed to cover children with vaccines against seven vaccine-preventable diseases, symbolizing the seven colors of a rainbow, before expanding coverage to 12 diseases over subsequent years.<br>• <b>Intensified Drives:</b> The Intensified Mission Indradhanush (IMI) campaigns utilize micro-planning at district and block levels to map out migrant populations, brick kilns, construction sites, and remote tribal hamlets where regular health outreach often faces logistical hurdles.",
       "hi": "• <b>'इंद्रधनुष' नाम का कारण:</b> इस योजना का नाम इंद्रधनुष इसलिए रखा गया था क्योंकि शुरुआत में इसके तहत 7 बीमारियों के खिलाफ टीकाकरण का लक्ष्य रखा गया था, जो इंद्रधनुष के सात रंगों का प्रतीक था, हालांकि बाद में इसे बढ़ाकर 12 बीमारियों तक कर दिया गया।<br>• <b>माइक्रो-प्लानिंग रणनीति:</b> सघन मिशन इंद्रधनुष (IMI) अभियानों के तहत ईंट-भट्ठों, निर्माण स्थलों, घुमंतू समुदायों और दूरदराज की बस्तियों में विशेष रूप से सूक्ष्म-योजना (Micro-planning) बनाकर बच्चों और गर्भवती महिलाओं को ट्रैक किया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p29_2_6",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12146,12 +11717,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "PM-SYM was announced in the Union Interim Budget 2019-20 on February 1, 2019, by Piyush Goyal, creating one of the world's largest voluntary social security pension frameworks for informal workers who comprise over 85% of India's total workforce.",
       "hi": "PM-SYM की घोषणा 1 फरवरी 2019 को केंद्रीय अंतरिम बजट 2019-20 में की गई थी, जिससे भारत के कुल कार्यबल के 85% से अधिक हिस्सा बनाने वाले अनौपचारिक श्रमिकों के लिए दुनिया के सबसे बड़े स्वैच्छिक सामाजिक सुरक्षा पेंशन ढाँचों में से एक की शुरुआत हुई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p29_3_7",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12201,12 +11773,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Unorganized Sector Magnitude:</b> Over 90% of India's total workforce operates in the informal/unorganized economy, which historically lacked structured old-age social security until targeted interventions like PM-SYM were introduced.<br>• <b>Auto-Debit Convenience:</b> Contributions are collected primarily through auto-debit facility from the subscriber's savings bank account or Jan Dhan account, minimizing administrative overheads.",
       "hi": "• <b>असंगठित क्षेत्र का पैमाना:</b> भारत के कुल कार्यबल का 90% से अधिक हिस्सा अनौपचारिक अर्थव्यवस्था में काम करता है, जिसके पास ऐतिहासिक रूप से वृद्धावस्था सामाजिक सुरक्षा का अभाव था।<br>• <b>ऑटो-डेबिट सुविधा:</b> अंशदान मुख्य रूप से बचत बैंक खाते या जन धन खाते से ऑटो-डेबिट सुविधा के माध्यम से एकत्र किया जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p29_4_8",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12256,12 +11829,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Gandhi Jayanti Launch:</b> The selection of October 2, 1952, for launching the Community Development Programme was a deliberate symbolic tribute to Mahatma Gandhi's lifelong vision of <i>Gram Swaraj</i> (village self-sufficiency) and rural upliftment.<br>• <b>Foundation of Panchayati Raj:</b> The administrative block structure created during the rollout of CDP eventually became the primary geographical unit of administration and planning for the three-tier Panchayati Raj institutions established across India post-1959.",
       "hi": "• <b>गांधी जयंती पर शुभारंभ:</b> सामुदायिक विकास कार्यक्रम को शुरू करने के लिए 2 अक्टूबर 1952 की तिथि का चयन महात्मा गांधी के 'ग्राम स्वराज' (गांव की आत्मनिर्भरता) और ग्रामीण उत्थान के आजीवन दृष्टिकोण को एक जानबूझकर दी गई प्रतीकात्मक श्रद्धांजलि थी।<br>• <b>पंचायती राज की नींव:</b> CDP के क्रियान्वयन के दौरान बनाई गई प्रशासनिक ब्लॉक संरचना अंततः 1959 के बाद पूरे भारत में स्थापित त्रिस्तरीय पंचायती राज संस्थाओं के प्रशासन और योजना की प्राथमिक भौगोलिक इकाई बन गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p29_5_9",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12309,12 +11883,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Gandhi Jayanti Significance:</b> October 2nd was chosen for the launch of the CDP to honor Mahatma Gandhi's vision of rural self-sufficiency and the upliftment of the poorest sections of society.<br>• <b>Etawah Pilot Project:</b> The success of the Etawah project in Uttar Pradesh, which demonstrated that rural farmers were willing to adopt new agricultural techniques if shown practical results, served as the primary blueprint for the national-level CDP.",
       "hi": "• <b>गांधी जयंती का महत्व:</b> CDP की शुरुआत के लिए 2 अक्टूबर का दिन महात्मा गांधी के ग्रामीण आत्मनिर्भरता और समाज के सबसे गरीब वर्गों के उत्थान के दृष्टिकोण का सम्मान करने के लिए चुना गया था।<br>• <b>इटावा पायलट प्रोजेक्ट:</b> उत्तर प्रदेश में इटावा परियोजना की सफलता, जिसने यह प्रदर्शित किया कि यदि व्यावहारिक परिणाम दिखाए जाएं तो ग्रामीण किसान नई कृषि तकनीकों को अपनाने के लिए तैयार हैं, राष्ट्रीय स्तर के CDP के लिए प्राथमिक खाका बनी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p30_1_10",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -12365,12 +11940,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "",
       "hi": ""
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p30_2_11",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -12420,12 +11996,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of Antyodaya:</b> The term is a Sanskrit compound formed from <i>Antya</i> (meaning 'last' or 'lowest') and <i>Uday</i> (meaning 'rise' or 'elevation'), perfectly encapsulating the economic philosophy of ensuring that development reaches the last person in the socio-economic ladder.<br>• <b>Blueprint for Direct Benefit Transfers:</b> The original 1977 Rajasthan Antyodaya model of identifying the five poorest families per village served as an early manual for grassroots beneficiary identification, long before digital databases and Aadhaar-linked Direct Benefit Transfers (DBT) revolutionized welfare delivery.",
       "hi": "• <b>अंत्योदय शब्द की व्युत्पत्ति:</b> यह शब्द संस्कृत के 'अंत्य' (यानी सबसे अंतिम या निचला) और 'उदय' (यानी उत्थान या प्रगति) से मिलकर बना है, जो समाज के सबसे निचले पायदान पर खड़े व्यक्ति के विकास को समर्पित है।<br>• <b>जमीनी पहचान का मॉडल:</b> 1977 की राजस्थान अंत्योदय योजना के तहत प्रति गाँव पाँच सबसे गरीब परिवारों को चुनने की पद्धति ने आधुनिक समय में लक्षित कल्याणकारी योजनाओं और सामाजिक लेखा-परीक्षण (Social Auditing) की नींव रखने में महत्वपूर्ण भूमिका निभाई थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p30_3_12",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -12475,12 +12052,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p30_4_13",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -12530,12 +12108,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Strategic Shift in Border Management:</b> Historically, border development policies in India treated frontier areas merely as security buffers; the Vibrant Villages Programme marks a paradigm policy shift by recognizing border residents as the 'first citizens of India' whose economic prosperity is vital for national territorial integrity.",
       "hi": "• <b>सीमा प्रबंधन में रणनीतिक बदलाव:</b> ऐतिहासिक रूप से भारत में सीमा विकास नीतियों को केवल सुरक्षा बफर के रूप में देखा जाता था; जीवंत ग्राम कार्यक्रम सीमावर्ती नागरिकों को 'भारत का पहला नागरिक' मानकर उनके आर्थिक सशक्तिकरण को राष्ट्रीय क्षेत्रीय अखंडता के लिए अनिवार्य बनाने वाला एक ऐतिहासिक नीतिगत बदलाव है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p30_5_14",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -12585,12 +12164,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Solar Pump Revolution:</b> India possesses over 20 million agricultural pumps, out of which millions traditionally relied on polluting diesel generators. PM-KUSUM represents one of the world's largest initiatives to transition agrarian pumping systems to decentralized solar energy.",
       "hi": "• <b>सौर पंप क्रांति:</b> भारत में 2 करोड़ से अधिक कृषि पंप हैं, जिनमें से लाखों पारंपरिक रूप से प्रदूषण फैलाने वाले डीजल जनरेटर पर निर्भर थे। पीएम-कुसुम कृषि पंप प्रणालियों को विकेंद्रीकृत सौर ऊर्जा में बदलने के लिए दुनिया की सबसे बड़ी पहलों में से एक है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p31_1_15",
     "subject": "Economy",
-    "topic": "Government Schemes (Make in India)",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -12640,12 +12220,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Lion Capital Emblem:</b> The iconic logo of the 'Make in India' initiative is a striding lion made entirely of innumerable gears and cogs, symbolizing manufacturing, strength, and national progress, adapted from the Sarnath Lion Capital of Ashoka.<br>• <b>Shift in Strategic Focus:</b> Following its launch, the program catalyzed massive structural changes including the complete overhaul of the FDI policy regime, making India one of the most open economies in the world for foreign capital investments.",
       "hi": "• <b>सिंह प्रतीक चिन्ह:</b> ‘मेक इन इंडिया’ पहल का प्रतिष्ठित लोगो अनगिनत गियर और कॉग्स से बना एक चलता हुआ शेर है, जो विनिर्माण, ताकत और राष्ट्रीय प्रगति का प्रतीक है, जिसे अशोक के सारनाथ सिंह स्तंभ से लिया गया है।<br>• <b>रणनीतिक फोकस में बदलाव:</b> अपनी शुरुआत के बाद, इस कार्यक्रम ने FDI नीति व्यवस्था के पूर्ण सुधार सहित बड़े पैमाने पर संरचनात्मक बदलाव किए, जिससे भारत विदेशी पूंजी निवेश के लिए दुनिया की सबसे खुली अर्थव्यवस्थाओं में से एक बन गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p31_2_16",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -12695,12 +12276,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p31_3_17",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -12750,12 +12332,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p31_4_18",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12805,12 +12388,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p31_5_19",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -12860,12 +12444,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Informal Workforce Dominance:</b> Over 80% of India's total workforce operates within the unorganized sector, contributing nearly half of the nation's Gross Domestic Product (GDP).<br>• <b>Etymology of 'Social Security':</b> The modern concept of social security originated in Bismarckian Germany during the 1880s with pioneering worker insurance legislation, later formalised globally by the International Labour Organization (ILO).",
       "hi": "• <b>अनौपचारिक कार्यबल का वर्चस्व:</b> भारत के कुल कार्यबल का 80% से अधिक हिस्सा असंगठित क्षेत्र के भीतर काम करता है, जो देश के सकल घरेलू उत्पाद (GDP) में लगभग आधा योगदान देता है।<br>• <b>'सामाजिक सुरक्षा' की व्युत्पत्ति:</b> सामाजिक सुरक्षा की आधुनिक अवधारणा की शुरुआत 1880 के दशक में बिस्मार्क के जर्मनी में अग्रणी श्रमिक बीमा कानूनों के साथ हुई थी, जिसे बाद में अंतर्राष्ट्रीय श्रम संगठन (ILO) द्वारा वैश्विक स्तर पर औपचारिक रूप दिया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p31_6_20",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -12915,12 +12500,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p31_7_21",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -12970,12 +12556,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Gandhi Jayanti Launch Tradition:</b> Both the Community Development Programme (1952) and the National Extension Service (1953) were deliberately launched on October 2nd (Mahatma Gandhi's birth anniversary) to honor his lifelong vision of <i>Gram Swaraj</i> (village self-reliance) and rural upliftment.",
       "hi": "• <b>गांधी जयंती पर शुभारंभ परंपरा:</b> सामुदायिक विकास कार्यक्रम (1952) और राष्ट्रीय विस्तार सेवा (1953) दोनों को जानबूझकर 2 अक्टूबर (महात्मा गांधी की जयंती) को शुरू किया गया था ताकि 'ग्राम स्वराज' और ग्रामीण उत्थान के उनके दृष्टिकोण को सम्मान दिया जा सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p31_8_22",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -13026,12 +12613,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "",
       "hi": ""
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p32_1_1",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -13079,12 +12667,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The Capability Approach was developed by Nobel laureate Amartya Sen in his 1985 book <i>Commodities and Capabilities</i>, arguing that poverty is not simply a lack of money ('income poverty'), but the deprivation of basic capabilities to live a full and healthy life.",
       "hi": "क्षमता दृष्टिकोण (Capability Approach) का विकास नोबेल पुरस्कार विजेता अमर्त्य सेन ने अपनी 1985 की पुस्तक <i>कमोडिटीज एंड कैपेबिलिटीज</i> में किया था। उन्होंने तर्क दिया कि गरीबी केवल धन की कमी ('आय गरीबी') नहीं है, बल्कि एक पूर्ण और स्वस्थ जीवन जीने की बुनियादी क्षमताओं का अभाव है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p32_2_2",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -13132,12 +12721,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Kerala recorded a multidimensional poverty headcount ratio of just 0.55% in NFHS-5—the lowest across all Indian states—effectively making it India's first state to achieve near-total eradication of multidimensional poverty.",
       "hi": "केरल ने NFHS-5 में केवल 0.55% का बहुआयामी गरीबी अनुपात दर्ज किया—जो सभी भारतीय राज्यों में सबसे कम है—जिससे यह व्यावहारिक रूप से बहुआयामी गरीबी के पूर्ण उन्मूलन के निकट पहुँचने वाला भारत का पहला राज्य बन गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p33_1_3",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -13187,12 +12777,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origins of NSSO (1950):</b> The National Sample Survey was established in 1950 under the guidance of eminent Indian statistician Prasanta Chandra Mahalanobis to bridge massive statistical gaps in a newly independent India, making it one of the world's largest multi-subject sample survey systems.",
       "hi": "• <b>NSSO की उत्पत्ति (1950):</b> राष्ट्रीय नमूना सर्वेक्षण की स्थापना 1950 में प्रतिष्ठित भारतीय सांख्यिकीविद् प्रशांत चंद्र महालनोबिस के मार्गदर्शन में एक नव स्वतंत्र भारत में भारी सांख्यिकीय अंतराल को पाटने के लिए की गई थी, जो इसे दुनिया की सबसे बड़ी बहु-विषयक नमूना सर्वेक्षण प्रणालियों में से एक बनाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p33_2_4",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -13242,12 +12833,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p33_3_5",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -13295,12 +12887,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p33_4_6",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -13348,12 +12941,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin of the Gini Coefficient:</b> It was developed by the Italian statistician and sociologist <b>Corrado Gini</b> and published in his 1912 paper 'Variability and Mutability' ('<i>Variabilità e Mutabilità</i>').<br>• <b>Kuznets Curve Hypothesis:</b> Nobel laureate Simon Kuznets proposed that as an economy develops, market forces first increase and then decrease economic inequality—forming an inverted U-shape curve.",
       "hi": "• <b>गिनी गुणांक की उत्पत्ति:</b> इसे इतालवी सांख्यिकीविद् और समाजशास्त्री <b>कोराडो गिनी (Corrado Gini)</b> द्वारा विकसित किया गया था और 1912 में उनके शोध पत्र 'वेरिएबिलिटी एंड म्यूटेबिलिटी' में प्रकाशित किया गया था।<br>• <b>कुजनेट्स वक्र परिकल्पना:</b> नोबेल पुरस्कार विजेता साइमन कुजनेट्स ने प्रतिपादित किया था कि जैसे-जैसे कोई अर्थव्यवस्था विकसित होती है, बाजार की ताकतें पहले आर्थिक असमानता को बढ़ाती हैं और फिर घटाती हैं—जो एक उल्टे U-आकार के वक्र को दर्शाती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p33_5_7",
     "subject": "Economy",
-    "topic": "Financial Inclusion Schemes",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -13403,12 +12997,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Nobel Peace Prize 2006:</b> Dr. Muhammad Yunus and Grameen Bank were jointly awarded the Nobel Peace Prize in 2006 for their efforts to create economic and social development from below, proving that even the poorest of the poor can work to pull themselves out of poverty.<br>• <b>The Teacup Loan Origin:</b> Grameen Bank started its historic lending journey when Dr. Yunus lent a meager 27 of his own money to 42 basket weavers in a village near Jobra, Bangladesh, demonstrating that microloans could break crushing usurious debt traps.",
       "hi": "• <b>नोबेल शांति पुरस्कार 2006:</b> डॉ. मोहम्मद यूनुस और ग्रामीण बैंक को नीचे से आर्थिक और सामाजिक विकास करने के उनके प्रयासों के लिए 2006 में संयुक्त रूप से नोबेल शांति पुरस्कार दिया गया, जिसने साबित किया कि अति गरीब भी खुद को गरीबी से बाहर निकाल सकते हैं।<br>• <b>चाय के प्याले जितने ऋण की शुरुआत:</b> ग्रामीण बैंक ने अपनी ऐतिहासिक ऋण यात्रा तब शुरू की जब डॉ. यूनुस ने बांग्लादेश के जोबरा गाँव के पास 42 टोकरी बुनकरों को अपने पास से महज 27 डॉलर उधार दिए, जिससे यह साबित हुआ कि सूक्ष्म ऋण साहूकारों के चंगुल को तोड़ सकते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p33_6_8",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -13456,12 +13051,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'BIMARU' Acronym:</b> Coined by demographer Ashish Bose in the 1980s, the term 'BIMARU' (Bihar, Madhya Pradesh, Rajasthan, Uttar Pradesh) was used to describe states with poor socio-economic indicators, including high poverty and low literacy rates.<br>• <b>Shift to MPI (2021):</b> India's transition to the Multidimensional Poverty Index (MPI) aligns with the UN Sustainable Development Goals (SDG 1.2), moving beyond simple income-based metrics to capture the complexity of human deprivation.",
       "hi": "• <b>'बीमारू' (BIMARU) शब्द:</b> 1980 के दशक में जनसांख्यिकीविद् आशीष बोस द्वारा गढ़ा गया, 'बीमारू' (बिहार, मध्य प्रदेश, राजस्थान, उत्तर प्रदेश) शब्द का उपयोग उन राज्यों का वर्णन करने के लिए किया गया था जिनके सामाजिक-आर्थिक संकेतक खराब थे, जिसमें उच्च गरीबी और कम साक्षरता दर शामिल थी।<br>• <b>MPI (2021) की ओर बदलाव:</b> भारत का बहुआयामी गरीबी सूचकांक (MPI) की ओर संक्रमण संयुक्त राष्ट्र के सतत विकास लक्ष्यों (SDG 1.2) के अनुरूप है, जो मानवीय अभाव की जटिलता को समझने के लिए केवल आय-आधारित मेट्रिक्स से आगे बढ़ता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p34_1_1",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -13509,12 +13105,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p34_2_2",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -13564,12 +13161,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "The name 'NIRVIK' stands for 'Niryat Rin Vikas Yojana', where 'Niryat' means exports and 'Rin' means credit—symbolizing the government's aim to make small Indian exporters 'fearless' (nirvik) against foreign default risks.",
       "hi": "'निर्वीक' शब्द का अर्थ 'निर्यात ऋण विकास योजना' है, जिसमें निर्वीक का आशय निर्यातकों को अंतरराष्ट्रीय भुगतान चूक के जोखिमों से बेखौफ (निर्भीक/निर्वीक) बनाना है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p34_3_3",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -13617,12 +13215,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Ireland's disproportionately huge share in global service exports relative to its small population is known as 'Leprechaun economics', driven by global tech giants (Google, Apple, Meta) registering intellectual property and international service billings through Irish subsidiaries.",
       "hi": "आयरलैंड की कम जनसंख्या के बावजूद सेवा निर्यात में उच्च हिस्सेदारी को अर्थशास्त्र में 'लेप्रेचौन इकोनॉमिक्स' (Leprechaun Economics) कहा जाता है, जो गूगल, ऐपल और मेटा जैसी बहुराष्ट्रीय टेक कंपनियों द्वारा बौद्धिक संपदा (IP) का राजस्व आयरलैंड के रास्ते स्थानांतरित करने के कारण है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p34_4_4",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -13672,12 +13271,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Surat in Gujarat cuts and polishes 9 out of every 10 diamonds set in jewellery anywhere across the globe, making India the undisputed world leader in diamond processing despite producing almost zero raw un-cut diamonds domestically.",
       "hi": "दुनिया में बिकने वाली हर 10 में से 9 तराशी हुई डायमंड ज्वैलरी की प्रोसेसिंग गुजरात के सूरत शहर में होती है, जिससे भारत बिना कच्चे हीरे की खदानों के भी दुनिया का सबसे बड़ा डायमंड प्रोसेसिंग हब है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p34_5_5",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13727,12 +13327,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Invisible Items':</b> In early 20th-century British mercantile bookkeeping, transactions that could not be physically counted and weighed by customs officials at docks—such as shipping freight, insurance, and tourist spending—were dubbed 'invisible exports', a term that remains standard in modern balance of payments frameworks.",
       "hi": "• <b>'अदृश्य मदों' की व्युत्पत्ति:</b> 20वीं सदी की शुरुआत में ब्रिटिश बहीखाता पद्धति में, जिन लेन-देन को बंदरगाहों पर सीमा शुल्क अधिकारियों द्वारा भौतिक रूप से तौला या गिना नहीं जा सकता था—जैसे शिपिंग भाड़ा, बीमा और पर्यटक खर्च—उन्हें 'अदृश्य निर्यात' कहा गया, जो आज भी BoP में मानक बना हुआ है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p35_1_6",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13780,12 +13381,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p35_2_7",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -13833,12 +13435,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "India is one of the world's largest importers of unrefined crude oil and simultaneously a major exporter of refined petroleum products due to Jamnagar (Gujarat), which houses the world's largest single-location petroleum refining complex.",
       "hi": "भारत कच्चे तेल का दुनिया का सबसे बड़ा आयातकों में से एक होने के साथ-साथ रिफाइंड पेट्रोलियम उत्पादों का भी प्रमुख निर्यातक है, जिसका मुख्य कारण जामनगर (गुजरात) में स्थित दुनिया की सबसे बड़ी रिफाइनरी कॉम्प्लेक्स है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p35_3_8",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -13888,12 +13491,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "At the time of Independence in 1947, India accounted for nearly 2.2% of global trade. However, decades of inward-looking import substitution policies reduced this share to 0.5% by 1991, before post-1991 economic reforms catalyzed a steady recovery.",
       "hi": "1947 में स्वतंत्रता के समय वैश्विक व्यापार में भारत की हिस्सेदारी लगभग 2.2% थी। हालाँकि, आयात-प्रतिस्थापन नीतियों के कारण 1991 तक यह घटकर मात्र 0.5% रह गई थी, जिसे 1991 के आर्थिक सुधारों के बाद पुनर्जीवित किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p35_4_9",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -13941,12 +13545,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "In the 17th and 18th centuries, Indian handloom textiles (muslins and printed chintz) were so dominant in Europe that the British Parliament enacted the Calico Acts of 1700 and 1721 to ban imports of Indian printed cotton into England.",
       "hi": "17वीं और 18वीं शताब्दी में भारतीय हथकरघा वस्त्र (मलमल और छींट के कपड़े) यूरोप में इतने लोकप्रिय थे कि ब्रिटिश संसद ने 1700 और 1721 में 'कैलिको अधिनियम' पारित करके इंग्लैंड में भारतीय सूती कपड़ों के आयात पर प्रतिबंध लगा दिया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p36_1_10",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13994,12 +13599,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Green Revolution Pivot (1960s–1970s):</b> India's transition from a 'ship-to-mouth' economy dependent on PL-480 US wheat imports in the 1960s to becoming the world's leading exporter of rice was made possible by the high-yielding variety (HYV) seed adoption championed by M.S. Swaminathan.<br>• <b>Geographical Indication (GI) Boost:</b> Basmati rice, protected by a Geographical Indication (GI) tag across specific Indo-Gangetic plain districts, commands a massive premium in international markets, turning a domestic staple into a major luxury agricultural export.",
       "hi": "• <b>हरित क्रांति का मोड़ (1960-1970 का दशक):</b> 1960 के दशक में PL-480 अमेरिकी गेहूं के आयात पर निर्भर 'शिप-टू-माउथ' अर्थव्यवस्था से भारत का दुनिया का अग्रणी चावल निर्यातक बनना एम.एस. स्वामीनाथन द्वारा समर्थित उच्च उपज वाली किस्म (HYV) के बीजों को अपनाने से संभव हुआ था।<br>• <b>भौगोलिक संकेत (GI) का लाभ:</b> विशिष्ट भारत-गंगा के मैदानी जिलों में भौगोलिक संकेत (GI) टैग द्वारा संरक्षित बासमती चावल, अंतरराष्ट्रीय बाजारों में भारी प्रीमियम हासिल करता है, जो घरेलू खाद्यधान को एक प्रमुख लग्जरी कृषि निर्यात में बदल देता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p36_2_11",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14047,12 +13653,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Balance of Payments Crisis:</b> India's worst external sector crisis occurred in 1991 when foreign exchange reserves plummeted to barely two weeks of essential imports, forcing India to pledge gold reserves to the Bank of England and launch sweeping LPG (Liberalisation, Privatisation, Globalisation) reforms.<br>• <b>Etymology of 'Merchandise':</b> The term originates from the Latin <i>merx</i> (meaning goods or wares) and historically denoted tangible items transported physically across borders via ancient maritime silk routes.",
       "hi": "• <b>1991 का भुगतान संतुलन संकट:</b> भारत का सबसे गंभीर बाहरी क्षेत्र संकट वर्ष 1991 में आया था जब विदेशी मुद्रा भंडार घटकर केवल दो सप्ताह के आयात के बराबर रह गया था, जिसके चलते भारत को बैंक ऑफ इंग्लैंड के पास सोना गिरवी रखना पड़ा और देश में एलपीजी (उदारजीकरण, निजीकरण, वैश्वीकरण) सुधारों की शुरुआत करनी पड़ी।<br>• <b>'मर्चेंडाइज' शब्द की उत्पत्ति:</b> यह शब्द लैटिन भाषा के <i>merx</i> (यानी सामान या वस्तु) से आया है, जिसका ऐतिहासिक रूप से उपयोग प्राचीन समुद्री रेशम मार्गों के माध्यम से सीमाओं के पार ले जाने वाली भौतिक वस्तुओं के लिए किया जाता था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p36_3_12",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "TRE 3.0",
@@ -14102,12 +13709,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1918 Influenza Pandemic Concurrently Struck India:</b> As the First World War drew to a close, India was devastated by the catastrophic 1918 influenza pandemic, which claimed an estimated 12 to 20 million Indian lives—compounding the economic destruction caused by wartime trade deficits and severe food shortages.<br>• <b>Etymology of 'Balance of Trade':</b> The term originates from mercantilist economic thought in 17th-century Europe, where nations obsessively measured the physical weight and monetary value of bullion flowing across borders to ensure exports outweighed imports.",
       "hi": "• <b>1918 की इन्फ्लूएंजा महामारी का समकालीन प्रहार:</b> जैसे ही प्रथम विश्व युद्ध समाप्त हुआ, भारत विनाशकारी 1918 की इन्फ्लूएंजा महामारी की चपेट में आ गया, जिससे अनुमानित 1.2 से 2 करोड़ भारतीयों की जान चली गई — जिसने युद्धकालीन व्यापार घाटे और गंभीर खाद्य संकट से पैदा हुई आर्थिक तबाही को और बढ़ा दिया।<br>• <b>'व्यापार संतुलन' शब्द की उत्पत्ति:</b> यह शब्द 17वीं शताब्दी के यूरोप में व्यापारवादी (Mercantilist) आर्थिक विचारों से उत्पन्न हुआ, जहाँ राष्ट्र सीमाओं के पार बहने वाली कीमती धातुओं के भौतिक भार और मौद्रिक मूल्य को यह सुनिश्चित करने के लिए जुनूनी रूप से मापते थे कि निर्यात आयात से अधिक हो।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p36_4_13",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14158,12 +13766,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "To cut down high import dependence on edible oils (where India imports ~60% of domestic requirement), the Government launched the National Mission on Edible Oils – Oil Palm (NMEO-OP) with a focus on North-East states and Andaman & Nicobar Islands.",
       "hi": "खाद्य तेलों पर अत्यधिक आयात निर्भरता (जहाँ भारत अपनी आवश्यकता का ~60% आयात करता है) को कम करने के लिए, सरकार ने पूर्वोत्तर राज्यों और अंडमान और निकोबार द्वीप समूह पर विशेष ध्यान देने के साथ 'राष्ट्रीय खाद्य तेल - ऑयल पाम मिशन' शुरू किया है।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p36_5_14",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14213,12 +13822,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "Although India's total trade with China reached 151.1 billion in FY 2025–26, over 74% of this total (112.6 billion) comprised Indian imports from China (active pharmaceutical ingredients, solar cells, electronics), making China India's largest trade deficit source.",
       "hi": "यद्यपि FY 2025-26 में चीन के साथ भारत का कुल व्यापार 151.1 अरब तक पहुँच गया, लेकिन इस कुल व्यापार का 74% से अधिक (112.6 अरब) चीन से भारतीय आयात (दवा घटकों, सोलर सेल, इलेक्ट्रॉनिक्स) का था, जो चीन को भारत के सबसे बड़े व्यापार घाटे का स्रोत बनाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p36_6_15",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14268,12 +13878,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>APEDA & Meat Traceability:</b> APEDA runs 'MeatNet', an online traceability system that monitors meat processing facilities across India to ensure international sanitary standards and disease-free compliance for export markets.<br>• <b>Etymology of Pink Revolution:</b> The phrase was coined during the late 1990s to denote the commercialization of poultry and livestock processing, matching the pink hue of fresh processed meat.",
       "hi": "• <b>APEDA और मांस ट्रेसेबिलिटी:</b> APEDA 'MeatNet' नाम से एक ऑनलाइन ट्रेसेबिलिटी सिस्टम चलाता है, जो अंतरराष्ट्रीय स्वच्छता मानकों को सुनिश्चित करने के लिए भारत भर के मांस प्रसंस्करण संयंत्रों की निगरानी करता है।<br>• <b>गुलाबी क्रांति का नामकरण:</b> यह शब्द 1990 के दशक के अंत में पोल्ट्री और पशुधन प्रसंस्करण के व्यावसायीकरण को दर्शाने के लिए गढ़ा गया था, जो ताजे प्रसंस्कृत मांस के गुलाबी रंग से प्रेरित है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p37_1_16",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14321,12 +13932,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Japan's Post-War ODA Model:</b> Japan's massive ODA program to developing Asian nations began as part of its post-World War II economic diplomacy and war reparations policy, eventually evolving into the primary tool for cementing economic cooperation across the Indo-Pacific.<br>• <b>Delhi Metro Turning Point:</b> The Delhi Metro Rail Corporation (DMRC) stands as one of the most successful outcomes of Indo-Japanese bilateral cooperation, largely built using JICA soft loans and Japanese engineering expertise.",
       "hi": "• <b>जापान का युद्धोत्तर ODA मॉडल:</b> विकासशील एशियाई देशों के लिए जापान का विशाल ODA कार्यक्रम द्वितीय विश्व युद्ध के बाद की अपनी आर्थिक कूटनीति और युद्ध हर्जाना नीति के रूप में शुरू हुआ था, जो बाद में इंडो-पैसिफिक क्षेत्र में आर्थिक सहयोग को मजबूत करने का मुख्य साधन बन गया।<br>• <b>दिल्ली मेट्रो का मील का पत्थर:</b> दिल्ली मेट्रो रेल कॉर्पोरेशन (DMRC) भारत-जापान द्विपक्षीय सहयोग के सबसे सफल परिणामों में से एक है, जिसे मुख्य रूप से JICA के रियायती ऋण (सॉफ्ट लोन) और जापानी तकनीकी विशेषज्ञता से बनाया गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p37_2_1",
     "subject": "Economy",
-    "topic": "Economic Survey 2024-25",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14376,12 +13988,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin of 'Hot Money':</b> Foreign Portfolio Investment (FPI) is called 'hot money' because portfolio investors can instantly sell shares and move capital out of a country at the first sign of financial instability, whereas FDI factories and infrastructure cannot be quickly liquidated.<br>• <b>Mauritius & Singapore Advantage:</b> Historically, Singapore and Mauritius have contributed over 50% of India's total FDI inflows due to favorable Double Taxation Avoidance Agreements (DTAA).",
       "hi": "• <b>'हॉट मनी' का अर्थ:</b> FPI को 'हॉट मनी' कहा जाता है क्योंकि निवेशक वित्तीय अस्थिरता की पहली आहट पर तुरंत शेयर बेचकर पूंजी बाहर निकाल सकते हैं, जबकि FDI कारखानों को रातोंरात बंद नहीं किया जा सकता।<br>• <b>मॉरीशस और सिंगापुर का दबदबा:</b> दोहरा कराधान परिहार समझौते (DTAA) के कारण ऐतिहासिक रूप से भारत के कुल FDI अंतर्वाह में 50% से अधिक योगदान सिंगापुर और मॉरीशस से आता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p37_3_2",
     "subject": "Economy",
-    "topic": "Economic Survey 2024-25",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14429,12 +14042,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>History of Economic Survey:</b> The first Economic Survey of India was presented in 1950–51 alongside the main Union Budget. It was uncoupled from the Budget and presented as an independent document starting in 1964 to allow focused discussion on economic realities.<br>• <b>CEA Signatures:</b> The Chief Economic Advisor is the principal author of the Survey document, while the Union Finance Minister presents it in Parliament.",
       "hi": "• <b>आर्थिक सर्वेक्षण का इतिहास:</b> भारत का पहला आर्थिक सर्वेक्षण 1950-51 में केंद्रीय बजट के साथ पेश किया गया था। इसे 1964 से बजट से अलग कर एक स्वतंत्र दस्तावेज के रूप में पेश किया जाने लगा ताकि आर्थिक स्थिति पर केंद्रित चर्चा हो सके।<br>• <b>CEA का हस्ताक्षर:</b> मुख्य आर्थिक सलाहकार (CEA) सर्वेक्षण दस्तावेज का मुख्य लेखक होता है, जबकि केंद्रीय वित्त मंत्री इसे संसद में पेश करते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p37_4_3",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14484,12 +14098,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Trade Deficit':</b> The concept of tracking trade deficits originated with mercantilist economic theory in 17th-century Europe, where governments sought to maximize precious metal inflows by strictly forcing exports to exceed imports.<br>• <b>India's Service Sector Turnaround:</b> Before the 1991 economic reforms, India's foreign trade was heavily dominated by primary agricultural and mineral commodities; post-1991, the exponential rise of IT exports transformed India into a global powerhouse in services trade.",
       "hi": "• <b>व्यापार घाटे की उत्पत्ति:</b> व्यापार घाटे को ट्रैक करने की अवधारणा 17वीं शताब्दी के यूरोप में व्यापारवादी (Mercantilist) आर्थिक सिद्धांत से उत्पन्न हुई थी, जहाँ सरकारें निर्यात को आयात से अधिक रखकर बहुमूल्य धातुओं के प्रवाह को अधिकतम करना चाहती थीं।<br>• <b>भारत का सेवा क्षेत्र परिवर्तन:</b> 1991 के आर्थिक सुधारों से पहले, भारत के विदेशी व्यापार में प्राथमिक कृषि और खनिज वस्तुओं का वर्चस्व था; 1991 के बाद, आईटी निर्यात में घातीय वृद्धि ने भारत को सेवा व्यापार में एक वैश्विक पावरहाउस में बदल दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p38_1_4",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -14540,12 +14155,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>1991 Crisis vs Today:</b> In July 1991, India's foreign exchange reserves plunged to just <b>1.2 billion</b> (barely enough to cover 2 weeks of imports), forcing India to pledge 47 tonnes of gold to the Bank of England and UBS. Today, India's reserves exceed <b>700 billion</b>, covering nearly a full year of imports.<br>• <b>SDR Asset:</b> Special Drawing Rights (SDRs) were created by the IMF in 1969 as an international reserve asset and are valued based on a basket of 5 currencies: US Dollar, Euro, Chinese Renminbi, Japanese Yen, and British Pound.",
       "hi": "• <b>1991 का संकट बनाम आज:</b> जुलाई 1991 में भारत का विदेशी मुद्रा भंडार गिरकर मात्र <b>1.2 बिलियन</b> (केवल 2 सप्ताह के आयात के लिए पर्याप्त) रह गया था, जिससे भारत को बैंक ऑफ इंग्लैंड के पास 47 टन सोना गिरवी रखना पड़ा था। आज भारत का भंडार <b>700 बिलियन</b> को पार कर गया है, जो लगभग एक पूरे वर्ष के आयात को कवर करता है।<br>• <b>SDR क्या है?:</b> विशेष आहरण अधिकार (SDR) को 1969 में IMF द्वारा एक अंतरराष्ट्रीय आरक्षित संपत्ति के रूप में बनाया गया था, जिसका मूल्य 5 मुद्राओं की टोकरी (डॉलर, यूरो, युआन, येन, पाउंड) पर आधारित है।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p38_2_5",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -14596,12 +14212,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>The 1991 BoP Crisis & Gold Airlift:</b> In mid-1991, India's foreign exchange reserves plummeted to just US 1.2 billion—barely sufficient for 3 weeks of essential imports—forcing the Chandrashekhar government and RBI to pledge 46.9 tonnes of gold to the Bank of England and Bank of Japan to secure emergency loans before the landmark LPG reforms were unveiled.<br>• <b>Currency Composition:</b> The FCA component is held not just in US Dollars, but across major global reserve currencies including the Euro, British Pound, and Japanese Yen, with valuation expressed in US dollars.",
       "hi": "• <b>1991 का भुगतान संतुलन संकट और स्वर्ण गिरवी:</b> 1991 में भारत का विदेशी मुद्रा भंडार गिरकर मात्र 1.2 बिलियन डॉलर रह गया था (जो मुश्किल से 3 सप्ताह के अनिवार्य आयात के लिए पर्याप्त था)। इस संकट से निपटने के लिए तत्कालीन सरकार और RBI को बैंक ऑफ इंग्लैंड और बैंक ऑफ जापान के पास 46.9 टन सोना गिरवी रखना पड़ा था, जिसके बाद 1991 के ऐतिहासिक LPG सुधार लागू हुए।<br>• <b>मुद्रा विविधीकरण:</b> भारत की विदेशी मुद्रा परिसंपत्तियाँ (FCA) केवल अमेरिकी डॉलर में नहीं, बल्कि यूरो, ब्रिटिश पाउंड और जापानी येन जैसी प्रमुख वैश्विक मुद्राओं में रखी जाती हैं।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p38_3_6",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -14652,12 +14269,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Special Drawing Rights (SDR):</b> Created by the IMF in 1969, the SDR is not a currency nor a direct claim on the IMF, but a potential claim on freely usable currencies of IMF members. Its value is calculated daily from a basket of five currencies: US Dollar, Euro, Chinese Renminbi, Japanese Yen, and British Pound.<br>• <b>Reserve Tranche Position (RTP):</b> RTP represents the quota subscription portion that each member country contributes to the IMF in reserve assets, which can be drawn down unconditionally at any time during liquidity distress.",
       "hi": "• <b>विशेष आहरण अधिकार (SDR):</b> IMF द्वारा 1969 में बनाया गया SDR न तो कोई स्वतंत्र मुद्रा है और न ही IMF पर प्रत्यक्ष दावा, बल्कि यह सदस्य देशों की मुद्राओं पर एक संभावित दावा है। इसका मूल्य पाँच प्रमुख मुद्राओं की टोकरी से तय होता है: अमेरिकी डॉलर, यूरो, चीनी रैनमिन्बी, जापानी येन और ब्रिटिश पाउंड।<br>• <b>रिज़र्व ट्रेंच स्थिति (RTP):</b> यह सदस्य देश द्वारा IMF में आरक्षित संपत्ति के रूप में जमा कराए गए कोटे का वह हिस्सा है जिसे कोई भी देश संकट के समय बिना किसी शर्त के तुरंत निकाल सकता है।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p38_4_7",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -14707,12 +14325,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Dirty Float':</b> The term 'dirty float' was coined in international economics during the collapse of the fixed Bretton Woods system in the early 1970s to describe a floating exchange rate where central banks secretly or overtly intervene to manipulate currency values for trade advantages.<br>• <b>Buffer Role:</b> The massive build-up of India's foreign exchange reserves acts as an economic shock absorber against global oil price spikes and sudden capital outflows.",
       "hi": "• <b>'डर्टी फ्लोट' शब्द की उत्पत्ति:</b> 1970 के दशक की शुरुआत में ब्रेटन वुड्स प्रणाली के पतन के दौरान अंतरराष्ट्रीय अर्थशास्त्र में 'डर्टी फ्लोट' शब्द गढ़ा गया था, जो ऐसी तैरती विनिमय दर को दर्शाता है जहाँ केंद्रीय बैंक व्यापारिक लाभ के लिए मुद्रा मूल्य में हेरफेर करते हैं।<br>• <b>बफर भूमिका:</b> भारत के विशाल विदेशी मुद्रा भंडार का संचय वैश्विक तेल कीमतों में उछाल और पूंजी की अचानक निकासी के खिलाफ एक आर्थिक आघात अवशोषक (Shock Absorber) के रूप में कार्य करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p38_5_8",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -14760,12 +14379,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Hot Money':</b> The term originated in the early 20th century to describe capital moving so rapidly across European borders to escape taxation, political turmoil, or currency devaluation that it was figuratively described as being 'too hot to hold'.",
       "hi": "• <b>'हॉट मनी' शब्द की उत्पत्ति:</b> इस शब्द की उत्पत्ति 20वीं शताब्दी की शुरुआत में हुई थी ताकि उन पूँजी प्रवाहों का वर्णन किया जा सके जो कराधान, राजनीतिक उथल-पुथल या मुद्रा अवमूल्यन से बचने के लिए यूरोपीय सीमाओं के पार इतनी तेजी से आगे बढ़ते थे कि उन्हें लाक्षणिक रूप से 'पकड़ने के लिए बहुत गर्म' (too hot to hold) बताया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p38_6_9",
     "subject": "Economy",
-    "topic": "Sectors of Indian Economy (Services)",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -14815,12 +14435,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Abolition of FIPB (2017):</b> In 2017, the Union Government dismantled the 25-year-old Foreign Investment Promotion Board (FIPB) to streamline ease of doing business, delegating FDI clearance powers directly to individual line ministries under standard operating procedures overseen by DPIIT.<br>• <b>Prohibited Sectors for FDI:</b> Under Indian law, FDI is strictly prohibited in: Lottery business, Gambling and betting, Chit funds, Nidhi companies, Trading in Transferable Development Rights (TDRs), Real estate business (excluding township/commercial construction), and Atomic energy.",
       "hi": "• <b>FIPB का विघटन (2017):</b> केंद्र सरकार ने व्यापार सुगमता (Ease of Doing Business) को बढ़ावा देने के लिए 25 वर्ष पुराने विदेशी निवेश संवर्धन बोर्ड (FIPB) को 2017 में समाप्त कर दिया और विभिन्न मंत्रालयों को सीधे DPIIT के तहत FDI प्रस्ताव स्वीकृत करने का अधिकार सौंप दिया।<br>• <b>FDI के लिए पूर्णतः प्रतिबंधित क्षेत्र:</b> भारतीय कानून के अनुसार लाटरी, जुआ-सट्टा, चिट फंड, निधि कंपनियाँ, TDRs का व्यापार, रियल एस्टेट व्यवसाय (टाउनशिप व वाणिज्यिक निर्माण को छोड़कर) और परमाणु ऊर्जा में विदेशी निवेश 100% प्रतिबंधित है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p39_1_10",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14871,12 +14492,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>The Shift from Destination Quotas to Market Forces:</b> Until the end of 2004, global textile and clothing trade was governed by the restrictive <i>Multi-Fibre Arrangement (MFA)</i> quota system. Its abolition on 1 January 2005 under WTO rules opened up major European and American markets for competitive developing exporters like India and Bangladesh.<br>• <b>Smartphone Export Revolution:</b> Driven by the Production Linked Incentive (PLI) scheme, mobile phones transitioned from a minor import-dependent item into one of India's top 5 individual manufactured export commodities within just four years.",
       "hi": "• <b>मल्टी-फाइबर व्यवस्था (MFA) की समाप्ति:</b> 2004 के अंत तक वैश्विक वस्त्र व्यापार कोटा प्रणाली (MFA) द्वारा नियंत्रित था। 1 जनवरी 2005 को WTO के तहत इस कोटा प्रणाली के समाप्त होने से भारत और बांग्लादेश जैसे विकासशील देशों के लिए अमेरिकी और यूरोपीय बाजारों में निर्यात के विशाल अवसर खुले।<br>• <b>स्मार्टफोन निर्यात क्रांति:</b> उत्पादन आधारित प्रोत्साहन (PLI) योजना के कारण मोबाइल फोन भारत के लिए आयात-निर्भर वस्तु से बदलकर मात्र चार वर्षों में देश की शीर्ष 5 प्रमुख निर्यातित विनिर्मित वस्तुओं में शामिल हो गया।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p39_2_1",
     "subject": "Economy",
-    "topic": "International Financial Institutions",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Assistant",
@@ -14924,12 +14546,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'World Bank':</b> Originally, the institution created in 1944 was strictly the <i>International Bank for Reconstruction and Development (IBRD)</i>, meant to fund the reconstruction of war-torn European nations; the name 'World Bank' only emerged broadly later as its mandate expanded to global development.<br>• <b>First Post-War Loan:</b> The World Bank's very first loan was granted in 1947 to France amounting to 250 million to aid its post-World War II economic recovery.",
       "hi": "• <b>'विश्व बैंक' शब्द की उत्पत्ति:</b> मूल रूप से, 1944 में बनाई गई संस्था कड़ाई से <i>अंतर्राष्ट्रीय पुनर्निर्माण और विकास बैंक (IBRD)</i> थी, जिसका उद्देश्य युद्ध से तबाह हुए यूरोपीय देशों के पुनर्निर्माण को वित्तपोषित करना था; 'विश्व बैंक' नाम बाद में व्यापक रूप से सामने आया जब इसका दायरा वैश्विक विकास तक बढ़ गया।<br>• <b>पहला युद्धोत्तर ऋण:</b> विश्व बैंक का सबसे पहला ऋण 1947 में फ्रांस को द्वितीय विश्व युद्ध के बाद के आर्थिक सुधार में सहायता के लिए 250 मिलियन डॉलर की राशि के रूप में दिया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p39_3_2",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14977,12 +14600,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The NAM Summit Origin:</b> The idea for the G-15 was conceived during a period when developing nations faced severe debt crises and unfavourable terms of trade in the late 1980s, prompting them to create a collective bargaining platform outside traditional Western-dominated institutions.",
       "hi": "• <b>NAM शिखर सम्मेलन की उत्पत्ति:</b> G-15 का विचार 1980 के दशक के अंत में उस समय आया जब विकासशील देशों को गंभीर ऋण संकट और प्रतिकूल व्यापार शर्तों का सामना करना पड़ रहा था, जिससे उन्हें पारंपरिक पश्चिमी-प्रधान संस्थानों के बाहर एक सामूहिक मंच बनाने के लिए प्रेरित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p39_4_3",
     "subject": "Economy",
-    "topic": "International Groupings (G7)",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15030,12 +14654,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p39_5_4",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15083,12 +14708,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Cold War Origins:</b> ASEAN was founded during the height of the Cold War (1967) primarily as a protective anti-communist bloc by pro-Western Southeast Asian nations to prevent communist expansion and stabilize regional political turmoil.<br>• <b>ZOPFAN Declaration:</b> In 1971, ASEAN member states signed the Zone of Peace, Freedom and Neutrality (ZOPFAN) Declaration, committing to keep Southeast Asia free from interference by external superpowers.",
       "hi": "• <b>शीत युद्ध के दौरान उत्पत्ति:</b> आसियान की स्थापना शीत युद्ध के चरम काल (1967) में पश्चिमी समर्थक दक्षिण-पूर्व एशियाई राष्ट्रों द्वारा मुख्य रूप से साम्यवादी विस्तार को रोकने और क्षेत्रीय राजनीतिक उथल-पुथल को स्थिर करने के लिए एक सुरक्षात्मक गुट के रूप में की गई थी।<br>• <b>ZOPFAN घोषणा:</b> 1971 में, आसियान सदस्य देशों ने शांति, स्वतंत्रता और तटस्थता क्षेत्र (ZOPFAN) घोषणा पर हस्ताक्षर किए, जिसमें दक्षिण-पूर्व एशिया को बाहरी महाशक्तियों के हस्तक्षेप से मुक्त रखने की प्रतिबद्धता जताई गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p39_6_5",
     "subject": "Economy",
-    "topic": "International Financial Institutions",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15136,12 +14762,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>1958 Foreign Exchange Crisis:</b> The Aid-India Consortium was formed in 1958 specifically because India faced severe foreign exchange shortages during the Second Five-Year Plan due to aggressive industrialization and heavy machinery imports.<br>• <b>From Aid to Trade:</b> The transition from 'Aid-India Consortium' to 'India Development Forum' in the 1990s mirrored India's historic shift from foreign aid dependency toward self-reliance, foreign direct investment (FDI), and global trade integration post-1991.",
       "hi": "• <b>1958 का विदेशी मुद्रा संकट:</b> ऐड-इंडिया कंसोर्टियम का गठन 1958 में विशेष रूप से इसलिए किया गया था क्योंकि दूसरी पंचवर्षीय योजना के दौरान आक्रामक औद्योगिकीकरण और भारी मशीनरी के आयात के कारण भारत को गंभीर विदेशी मुद्रा की कमी का सामना करना पड़ा था।<br>• <b>सहायता से व्यापार की ओर:</b> 1990 के दशक में 'ऐड-इंडिया कंसोर्टियम' से 'भारतीय विकास फोरम' में नाम का परिवर्तन विदेशी सहायता पर निर्भरता से हटकर आत्मनिर्भरता, प्रत्यक्ष विदेशी निवेश (FDI) और वैश्विक व्यापार एकीकरण की ओर भारत के ऐतिहासिक बदलाव को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p39_7_6",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15189,12 +14816,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of SAARC Regional Trade:</b> The creation of SAPTA in 1993 marked South Asia's formal institutional response to global trading blocs like NAFTA and the European Single Market, attempting to foster regional self-reliance amidst globalization.<br>• <b>Geographic Scope:</b> SAARC represents nearly 3% of the world's area, 21% of the world's population, and over 5% of the global economy, making regional trade pacts like SAPTA and SAFTA critical geopolitical instruments for South Asian diplomacy.",
       "hi": "• <b>सार्क क्षेत्रीय व्यापार की पृष्ठभूमि:</b> 1993 में साप्टा का सृजन वैश्वीकरण के दौर में क्षेत्रीय आत्मनिर्भरता को बढ़ावा देने के प्रयास के तहत NAFTA और यूरोपीय एकल बाजार जैसे वैश्विक व्यापार ब्लॉकों के प्रति दक्षिण एशिया की औपचारिक संस्थागत प्रतिक्रिया थी।<br>• <b>भौगोलिक दायरा:</b> सार्क दुनिया के क्षेत्रफल का लगभग 3%, विश्व की जनसंख्या का 21% और वैश्विक अर्थव्यवस्था का 5% से अधिक हिस्सा प्रतिनिधित्व करता है, जो साप्टा और साफ्टा जैसे क्षेत्रीय व्यापार समझौतों को दक्षिण एशियाई कूटनीति के लिए महत्वपूर्ण भू-राजनीतिक उपकरण बनाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p40_1_7",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15242,12 +14870,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>SAARC Secretariat:</b> Unlike many international organizations headquartered in major financial capitals, the SAARC Secretariat is located in Kathmandu, Nepal, established in 1987 to coordinate regional activities.<br>• <b>The 'Preferential' Distinction:</b> The term 'Preferential' in SAPTA signifies that member countries agreed to lower duties on specific items imported from each other, rather than removing all trade barriers immediately, which is the hallmark of a 'Free Trade' agreement like SAFTA.",
       "hi": "• <b>सार्क सचिवालय:</b> कई अंतरराष्ट्रीय संगठनों के विपरीत जो प्रमुख वित्तीय राजधानियों में स्थित हैं, सार्क सचिवालय काठमांडू, नेपाल में स्थित है, जिसे 1987 में क्षेत्रीय गतिविधियों के समन्वय के लिए स्थापित किया गया था।<br>• <b>'प्राथमिकता' का अंतर:</b> SAPTA में 'प्राथमिकता' शब्द का अर्थ है कि सदस्य देशों ने एक-दूसरे से आयातित विशिष्ट वस्तुओं पर शुल्क कम करने पर सहमति व्यक्त की थी, न कि सभी व्यापार बाधाओं को तुरंत हटाने पर, जो SAFTA जैसे 'मुक्त व्यापार' समझौते की मुख्य विशेषता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p40_2_8",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15297,12 +14926,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p40_3_9",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15350,12 +14980,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Economy' Terminology:</b> APEC officially refers to its participants as 'member economies' rather than 'member countries'. This unique nomenclature was adopted specifically to allow <b>Hong Kong</b> (then a British colony and later a Special Administrative Region of China) and <b>Chinese Taipei</b> (Taiwan) to participate alongside sovereign nations like the United States and Japan without triggering diplomatic impasses over statehood.",
       "hi": "• <b>'अर्थव्यवस्था' शब्दावली का प्रयोग:</b> एपेक आधिकारिक तौर पर अपने प्रतिभागियों को 'सदस्य देशों' (member countries) के बजाय 'सदस्य अर्थव्यवस्थाओं' (member economies) के रूप में संदर्भित करता है। इस अनूठी शब्दावली को विशेष रूप से इसलिए अपनाया गया था ताकि <b>हांगकांग</b> (तब एक ब्रिटिश कॉलोनी और बाद में चीन का विशेष प्रशासनिक क्षेत्र) और <b>चीनी ताइपे</b> (ताइवान) को संयुक्त राज्य अमेरिका और जापान जैसे संप्रभु राष्ट्रों के साथ बिना किसी कूटनीतिक गतिरोध के भाग लेने की अनुमति मिल सके।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p40_4_10",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15406,12 +15037,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "",
       "hi": ""
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p40_5_11",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15462,12 +15094,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "",
       "hi": ""
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p40_6_12",
     "subject": "Economy",
-    "topic": "International Financial Institutions",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15515,12 +15148,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p40_7_13",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15568,12 +15202,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Birth of the Green Room Meetings:</b> The transition from GATT to the WTO formalized informal closed-door consensus-building sessions known as 'Green Room' negotiations, which often sparked debates regarding the representation of developing nations like India.<br>• <b>Trade-Related Aspects:</b> Unlike GATT, which focused exclusively on merchandise goods, the creation of the WTO under the Uruguay Round significantly expanded multilateral governance to cover Services (GATS) and Intellectual Property (TRIPS).",
       "hi": "• <b>ग्रीन रूम बैठकों का जन्म:</b> GATT से WTO में परिवर्तन ने 'ग्रीन रूम' वार्ताओं के रूप में जानी जाने वाली अनौपचारिक बंद कमरे की आम सहमति बनाने के सत्रों को औपचारिक रूप दिया, जिसने अक्सर भारत जैसे विकासशील देशों के प्रतिनिधित्व के संबंध में बहस को जन्म दिया।<br>• <b>व्यापार-संबंधित पहलू:</b> GATT के विपरीत, जो विशेष रूप से माल वस्तुओं पर केंद्रित था, उरुग्वे दौर के तहत WTO के निर्माण ने सेवाओं (GATS) और बौद्धिक संपदा (TRIPS) को कवर करने के लिए बहुपक्षीय शासन का काफी विस्तार किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p40_8_14",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15621,12 +15256,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Havana Charter Failure:</b> The WTO was originally envisioned as the 'International Trade Organization' (ITO) through the 1948 Havana Charter, but when the United States Congress failed to ratify it, the interim GATT agreement filled the void for nearly five decades until the WTO finally came into existence in 1995.",
       "hi": "• <b>हवाना चार्टर की विफलता:</b> WTO की मूल रूप से 1948 के हवाना चार्टर के माध्यम से 'अंतरराष्ट्रीय व्यापार संगठन' (ITO) के रूप में कल्पना की गई थी, लेकिन जब अमेरिकी कांग्रेस इसे पुष्ट करने में विफल रही, तो अंतरिम GATT समझौते ने लगभग पांच दशकों तक उस कमी को पूरा किया जब तक कि 1995 में अंततः WTO अस्तित्व में नहीं आया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p41_1_15",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15674,12 +15310,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Uruguay Round Breakthrough:</b> The negotiations that created the WTO were the longest and most complex trade talks in history, spanning seven and a half years (1986–1994) across the Uruguay Round and involving 123 countries before culminating in the Marrakesh Agreement.<br>• <b>General Council Governance:</b> Between Ministerial Conferences, the day-to-day work of the WTO is handled by three bodies: the General Council, the Dispute Settlement Body, and the Trade Policy Review Body, all operating out of the Centre William Rappard in Geneva.",
       "hi": "• <b>उरुग्वे राउंड की मैराथन वार्ता:</b> WTO को जन्म देने वाली व्यापार वार्ताएँ इतिहास की सबसे लंबी और जटिल वार्ता थीं, जो उरुग्वे दौर के तहत साढ़े सात साल (1986–1994) तक चलीं और माराकेश समझौते पर समाप्त होने से पहले इसमें 123 देश शामिल हुए थे।<br>• <b>सामान्य परिषद संचालन:</b> मंत्रिस्तरीय सम्मेलनों के बीच, WTO के रोजमर्रा के कार्यों का प्रबंधन तीन निकायों द्वारा किया जाता है: सामान्य परिषद, विवाद निपटान निकाय और व्यापार नीति समीक्षा निकाय, जो सभी जिनेवा में स्थित सेंटर विलियम रैपर्ड से संचालित होते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p41_2_16",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15727,12 +15364,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Monaco's Sporting Legacy:</b> Monaco is globally renowned for hosting the prestigious 'Herculis' track and field meeting, which is part of the Diamond League, reflecting the principality's deep-rooted connection to elite athletics.<br>• <b>Evolution of the IAAF:</b> Established in 1912, the federation was originally formed to standardize rules and regulations for international athletics after the success of the 1912 Stockholm Olympic Games.",
       "hi": "• <b>मोनाको की खेल विरासत:</b> मोनाको प्रतिष्ठित 'हर्कुलिस' ट्रैक एंड फील्ड मीटिंग की मेजबानी के लिए विश्व स्तर पर प्रसिद्ध है, जो डायमंड लीग का हिस्सा है, जो एलीट एथलेटिक्स के साथ मोनाको के गहरे जुड़ाव को दर्शाता है।<br>• <b>IAAF का विकास:</b> 1912 में स्थापित, इस महासंघ का गठन मूल रूप से 1912 के स्टॉकहोम ओलंपिक खेलों की सफलता के बाद अंतरराष्ट्रीय एथलेटिक्स के नियमों और विनियमों को मानकीकृत करने के लिए किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p41_3_17",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15780,12 +15418,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin in the 1973 Oil Shock:</b> The establishment of energy conservation cells and eventually PCRA was catalysed globally by the 1973 OPEC oil embargo, which quadrupled crude oil prices and forced oil-importing developing nations like India to institutionalize fuel economy.<br>• <b>Etymology of Petroleum:</b> The word petroleum originates from the Latin <i>petra</i> (rock) and <i>oleum</i> (oil), literally translating to 'rock oil' because it naturally seeps from subterranean rock strata.",
       "hi": "• <b>1973 के तेल संकट में उत्पत्ति:</b> भारत में ऊर्जा संरक्षण प्रकोष्ठों और अंततः PCRA की स्थापना को वैश्विक स्तर पर 1973 के ओपेक (OPEC) तेल प्रतिबंध से प्रेरणा मिली, जिसने कच्चे तेल की कीमतों को चौगुना कर दिया था और भारत जैसे तेल-आयात करने वाले विकासशील देशों को ईंधन अर्थव्यवस्था को संस्थागत बनाने के लिए मजबूर किया था।<br>• <b>पेट्रोलियम शब्द की उत्पत्ति:</b> 'पेट्रोलियम' शब्द लैटिन भाषा के <i>petra</i> (चट्टान) और <i>oleum</i> (तेल) से मिलकर बना है, जिसका शाब्दिक अर्थ 'चट्टानी तेल' है क्योंकि यह प्राकृतिक रूप से भूमिगत चट्टानी परतों से रिसता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p41_4_1",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -15833,12 +15472,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Global Pandemic Toll:</b> The 1918 Spanish Flu wiped out an estimated 12 to 14 million people in India alone—nearly 5% of the country's total population at the time—which directly precipitated the negative population tally in the 1921 Census.<br>• <b>First Synchronous Census:</b> Although India's first non-synchronous census began under Lord Mayo in 1872, the first complete, synchronized decennial census was executed under Viceroy Lord Ripon in 1881.",
       "hi": "• <b>वैश्विक महामारी का प्रभाव:</b> 1918 के स्पैनिश फ्लू (इन्फ्लूएंजा) ने भारत में लगभग 1.2 से 1.4 करोड़ लोगों की जान ले ली थी, जो तत्कालीन आबादी का लगभग 5% था; यही 1921 की जनगणना में ऋणात्मक वृद्धि का मुख्य कारण बना।<br>• <b>पहली समकालिक जनगणना:</b> यद्यपि भारत की पहली असामयिक जनगणना 1872 में लॉर्ड मेयो के कार्यकाल में हुई थी, किंतु पहली पूर्ण समकालिक (Synchronous) दशकीय जनगणना 1881 में लॉर्ड रिपन के कार्यकाल में संपन्न हुई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p41_5_2",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15887,12 +15527,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Pioneering Family Planning:</b> In 1952, India became the first country in the world to launch an official state-sponsored National Family Planning Programme.<br>• <b>Census Mascot & Motto:</b> The 2011 Census of India carried the official motto <i>'Our Census, Our Future'</i> (हमारी जनगणना, हमारा भविष्य) and featured an Enumerator with a kit as its official mascot.",
       "hi": "• <b>परिवार नियोजन में प्रथम:</b> वर्ष 1952 में भारत राष्ट्रीय स्तर पर सरकारी परिवार नियोजन कार्यक्रम शुरू करने वाला दुनिया का पहला देश बना था।<br>• <b>जनगणना शुभंकर व आदर्श वाक्य:</b> 2011 की जनगणना का आधिकारिक आदर्श वाक्य <i>'हमारी जनगणना, हमारा भविष्य'</i> था और एक महिला प्रगणक (Enumerator) को इसका आधिकारिक शुभंकर बनाया गया था।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p41_6_3",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15943,12 +15584,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Global Density Contrast:</b> While India averages 382 persons/sq km (Census 2011), Bangladesh has over 1,100, while countries like Australia and Canada sustain less than 4 persons per sq km.<br>• <b>Post-Independence Surge:</b> India's population density in 1951 was only 117 persons per sq km, meaning national density has increased more than fourfold over the planned era.",
       "hi": "• <b>वैश्विक घनत्व तुलना:</b> जहां 2011 की जनगणना में भारत का औसत 382 व्यक्ति प्रति वर्ग किमी था, वहीं बांग्लादेश में यह 1,100 से अधिक है, जबकि ऑस्ट्रेलिया और कनाडा जैसे विशाल देशों में जनसंख्या घनत्व 4 व्यक्ति प्रति वर्ग किमी से भी कम है।<br>• <b>स्वतंत्रता के बाद चौगुनी वृद्धि:</b> 1951 में भारत का जनसंख्या घनत्व मात्र 117 व्यक्ति प्रति वर्ग किमी था, जिसका अर्थ है कि स्वतंत्रता के बाद से घनत्व में 4 गुना से अधिक की वृद्धि हो चुकी है।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p41_7_4",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15998,12 +15640,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Alluvial Fertility Factor:</b> Bihar's immense density is driven by the fertile Gangetic alluvium, flat topography, and extensive perennial river networks, historically enabling intensive multi-crop subsistence farming capable of sustaining dense rural populations.<br>• <b>Global Sovereign Equivalent:</b> Bihar's population density of 1,106 per sq km is higher than almost all independent sovereign nations in the world, matching the density profile of nations like Bangladesh.",
       "hi": "• <b>जलोढ़ उर्वरता का प्रभाव:</b> बिहार में उच्च जनसंख्या घनत्व का मुख्य भौगोलिक कारण गंगा का उपजाऊ जलोढ़ मैदान और बारहमासी नदियों का जाल है, जिसने ऐतिहासिक रूप से सघन कृषि और बड़ी ग्रामीण आबादी के भरण-पोषण को संभव बनाया।<br>• <b>वैश्विक स्तर पर तुलना:</b> 1,106 व्यक्ति प्रति वर्ग किमी के घनत्व के साथ बिहार का जनसंख्या घनत्व विश्व के लगभग सभी स्वतंत्र संप्रभु देशों (बांग्लादेश जैसे कुछ अपवादों को छोड़कर) से अधिक है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p42_1_5",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16051,12 +15694,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Evolution of the Term 'Scheduled Castes':</b> The term 'Scheduled Castes' was first coined in the Government of India Act, 1935, replacing earlier colonial administrative terms like 'Depressed Classes'.<br>• <b>Article 341 Exception:</b> Under the Constitution (Scheduled Castes) Order 1950, only persons professing Hinduism, Sikhism (added 1956), or Buddhism (added 1990) can be recognized as Scheduled Castes.",
       "hi": "• <b>'अनुसूचित जाति' शब्द की उत्पत्ति:</b> 'अनुसूचित जाति' (Scheduled Castes) शब्द का सर्वप्रथम औपचारिक प्रयोग भारत शासन अधिनियम, 1935 में 'दलित वर्ग' (Depressed Classes) के स्थान पर किया गया था।<br>• <b>अनुच्छेद 341 का दायरा:</b> संविधान (अनुसूचित जातियाँ) आदेश 1950 के तहत केवल हिंदू, सिख (1956 में शामिल) और बौद्ध (1990 में शामिल) धर्म मानने वाले व्यक्तियों को ही अनुसूचित जाति का दर्जा प्राप्त हो सकता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p42_2_6",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16104,12 +15748,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology of 'Infant':</b> The word 'infant' originates from the Latin root <i>infans</i>, meaning 'unable to speak' or 'speechless'.<br>• <b>The 1,000-Denominator Tradition:</b> Demographers universally settled on 1,000 live births because infant deaths in absolute numbers were previously too sparse in small population samples, requiring a larger scale to yield statistically stable and comparable ratios across different nations.",
       "hi": "• <b>'शिशु' (Infant) शब्द की उत्पत्ति:</b> 'Infant' शब्द लैटिन भाषा के <i>infans</i> से आया है, जिसका शाब्दिक अर्थ 'बोलने में असमर्थ' या 'गूंगा' होता है।<br>• <b>1,000-आधार की परंपरा:</b> जनसांख्यिकीविदों ने प्रति 1,000 जीवित जन्मों का मानक इसलिए अपनाया क्योंकि छोटे जनसंख्या नमूनों में शिशु मृत्यु की संख्या बहुत कम होती है, जिससे विभिन्न देशों के बीच सांख्यिकीय रूप से स्थिर और तुलनात्मक अनुपात प्राप्त करने के लिए बड़े पैमाने की आवश्यकता होती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p42_4_8",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16157,12 +15802,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p42_5_9",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16210,12 +15856,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>National Literacy Mission (1988):</b> The unprecedented literacy jump of 12.62% during 1991–2001 was driven by the National Literacy Mission launched in May 1988 under Rajiv Gandhi, which introduced functional literacy campaigns through volunteer district literacy societies (Zilla Saksharata Samitis).<br>• <b>Ernakulam Milestone (1990):</b> Ernakulam district in Kerala became India's first fully literate district in February 1990, triggering mass literacy campaigns across 400+ districts.",
       "hi": "• <b>राष्ट्रीय साक्षरता मिशन (1988):</b> 1991–2001 के दौरान 12.62% की रिकॉर्ड छलांग का मुख्य श्रेय मई 1988 में शुरू किए गए राष्ट्रीय साक्षरता मिशन को जाता है, जिसने जिला साक्षरता समितियों के माध्यम से जन-अभियान चलाया था।<br>• <b>एर्नाकुलम मील का पत्थर (1990):</b> केरल का एर्नाकुलम जिला फरवरी 1990 में भारत का पहला पूर्ण साक्षर जिला बना था, जिसने पूरे देश में साक्षरता की लहर पैदा की थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p43_1_10",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -16266,12 +15913,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Independence to 2011 Trajectory:</b> At Independence in 1947, female literacy in India was barely 8.86% (recorded in the 1951 Census). It took six decades of expansion in primary education, Mid-Day Meal schemes, and Kasturba Gandhi Balika Vidyalayas to push it past 65%.<br>• <b>Beti Bachao Beti Padhao (2015):</b> Launched in Panipat, Haryana, this flagship scheme specifically targeted the dual crisis of low Child Sex Ratio (CSR) and low female school retention across 100+ critical districts.",
       "hi": "• <b>1947 से 2011 तक की ऐतिहासिक यात्रा:</b> 1951 की पहली स्वतंत्र जनगणना में भारत में महिला साक्षरता मात्र 8.86% थी। मध्याह्न भोजन (Mid-Day Meal) और कस्तूरबा गांधी बालिका विद्यालय जैसी योजनाओं के निरंतर प्रयासों से यह 2011 तक 65% के पार पहुँच सकी।<br>• <b>'बेटी बचाओ बेटी पढ़ाओ' अभियान (2015):</b> हरियाणा के पानीपत से शुरू किए गए इस प्रमुख अभियान का मुख्य उद्देश्य घटते बाल लिंगानुपात (CSR) को सुधारना और बालिकाओं की स्कूली शिक्षा में शत-प्रतिशत भागीदारी सुनिश्चित करना था।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p43_2_11",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -16322,12 +15970,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Why Iris Over Fingerprints:</b> An iris pattern has over 240 unique biometric degrees of freedom compared to about 30–40 in a fingerprint. Unlike fingerprints, which can wear down from manual labor, iris structures remain virtually unchanged from age 2 through death.<br>• <b>Kargil War Origin of NPR:</b> The recommendation to create a National Register of Citizens and issue biometric identity cards originated from the <b>Kargil Review Committee (1999)</b> chaired by K. Subrahmanyam to safeguard border security.",
       "hi": "• <b>उँगली के निशान से बेहतर आइरिस स्कैन क्यों:</b> उँगलियों के निशान में लगभग 30-40 विशिष्ट बायोमेट्रिक बिंदु होते हैं, जबकि आँखों की पुतली (Iris) में 240 से अधिक विशिष्ट बिंदु होते हैं। शारीरिक श्रम से उँगलियों की रेखाएँ घिस सकती हैं, परंतु पुतली की आंतरिक संरचना 2 वर्ष की आयु के बाद जीवन भर अपरिवर्तित रहती है।<br>• <b>NPR की ऐतिहासिक पृष्ठभूमि:</b> भारत में राष्ट्रीय नागरिक रजिस्टर बनाने और बायोमेट्रिक स्मार्ट कार्ड जारी करने की पहली औपचारिक अनुशंसा <b>कारगिल समीक्षा समिति (1999)</b> (अध्यक्ष: के. सुब्रह्मण्यम) द्वारा सीमा सुरक्षा सुदृढ़ करने हेतु की गई थी।"
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p43_3_12",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
@@ -16378,12 +16027,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "",
       "hi": ""
     },
-    "isStarred": true
+    "isStarred": true,
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p43_4_13",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -16431,12 +16081,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p43_5_14",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -16484,12 +16135,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p43_6_15",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -16537,12 +16189,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>First Decennial Population Dip in Absolute Numbers (2001–2011):</b> Census 2011 marked the first time in 90 years (since 1921) that the absolute population added in a decade (18.15 crore in 2001–2011) was slightly less than the absolute population added in the preceding decade (18.23 crore in 1991–2001).<br>• <b>First Synchronous Census (1881):</b> Although Lord Mayo conducted India's first non-synchronous census in 1872, the first comprehensive, synchronous decennial census covering the entire British Indian empire was conducted under Viceroy Lord Ripon in 1881 by Census Commissioner W.C. Plowden.",
       "hi": "• <b>निरपेक्ष वृद्धि में 90 वर्षों बाद पहली गिरावट (2001–2011):</b> 1921 के बाद 2011 की जनगणना पहला ऐसा अवसर थी जब किसी दशक में जुड़ी कुल निरपेक्ष आबादी (18.15 करोड़) पिछले दशक (1991–2001 में 18.23 करोड़) की तुलना में थोड़ी कम रही।<br>• <b>प्रथम समकालिक जनगणना (1881):</b> यद्यपि भारत में पहली जनगणना 1872 में लॉर्ड मेयो के कार्यकाल में हुई थी, किंतु पूरे देश में एक साथ व्यवस्थित समकालिक (Synchronous) दशकीय जनगणना 1881 में वायसराय लॉर्ड रिपन के कार्यकाल में जनगणना आयुक्त डब्ल्यू.सी. प्लॉडन के नेतृत्व में आरंभ हुई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p43_7_16",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -16590,12 +16243,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Amartya Sen's 'Missing Women' (1990):</b> Nobel laureate Amartya Sen coined the famous phrase <i>'100 Million Missing Women'</i> in <i>The New York Review of Books</i> (1990), highlighting the staggering deficit of females in South and East Asia caused by sex-selective abortion, female infanticide, and unequal medical/nutritional care.<br>• <b>Pre-Conception and Pre-Natal Diagnostic Techniques (PCPNDT) Act, 1994:</b> Enacted directly to combat worsening child sex ratios, this landmark Indian federal statute completely outlaws sex determination before or after conception and bans advertisements for sex-selection facilities.",
       "hi": "• <b>अमर्त्य सेन का 'मिसिंग वीमेन' सिद्धांत (1990):</b> नोबेल पुरस्कार विजेता अमर्त्य सेन ने 1990 में <i>'100 मिलियन मिसिंग वीमेन'</i> की अवधारणा प्रस्तुत की थी, जिसमें उन्होंने लिंग-चयनात्मक गर्भपात और स्वास्थ्य/पोषण में लैंगिक भेदभाव के कारण दक्षिण और पूर्वी एशिया में करोड़ों महिलाओं के 'गायब' होने पर वैश्विक ध्यान आकर्षित किया था।<br>• <b>गर्भधारण पूर्व और प्रसव पूर्व निदान तकनीक (PCPNDT) अधिनियम, 1994:</b> गिरते बाल लिंग अनुपात को रोकने के लिए लागू इस केंद्रीय कानून के तहत गर्भधारण पूर्व या बाद लिंग परीक्षण करना तथा लिंग चयन के विज्ञापनों पर पूर्ण प्रतिबंध लगाया गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p44_2_20",
     "subject": "Economy",
-    "topic": "Indian Economic Growth Indicators",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16643,12 +16297,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>First National Family Planning Programme (1952):</b> India was the very first country in the world to launch a state-sponsored national family planning programme in 1952, originally promoting the clinical rhythm method before expanding to modern contraceptive access in subsequent Five-Year Plans.<br>• <b>The SRS Innovation (1964):</b> Because civil registration of births and deaths was historically incomplete in rural India, the Registrar General introduced the dual-record Sample Registration System in 1964–65 to generate reliable national vital statistics via continuous field enumeration.",
       "hi": "• <b>विश्व का पहला राष्ट्रीय परिवार नियोजन कार्यक्रम (1952):</b> भारत 1952 में सरकारी स्तर पर राष्ट्रीय परिवार नियोजन कार्यक्रम शुरू करने वाला विश्व का पहला देश था, जिसमें शुरुआत में क्लिनिकल रिदम विधि पर बल दिया गया था और बाद में आधुनिक गर्भनिरोधकों का विस्तार किया गया।<br>• <b>SRS की शुरुआत (1964):</b> ग्रामीण भारत में जन्म और मृत्यु के अपूर्ण नागरिक पंजीकरण को देखते हुए, महारजिस्ट्रार कार्यालय ने 1964–65 में दोहरी-प्रणाली वाली प्रतिदर्श पंजीकरण प्रणाली (SRS) शुरू की ताकि निरंतर क्षेत्रीय सर्वेक्षण द्वारा विश्वसनीय आँकड़े मिल सकें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p45_1_1",
     "subject": "Economy",
-    "topic": "Bihar Economic Survey 2024–25 (Urban Development)",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16696,12 +16351,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Evolution of Megacities:</b> According to Census 2011, Greater Mumbai was India's largest urban agglomeration with 1.84 crore residents, closely followed by Delhi (1.63 crore) and Kolkata (1.41 crore).<br>• <b>The Census Town Surge:</b> Between 2001 and 2011, the number of Census Towns in India jumped from 1,362 to 3,894 (a 186% increase), primarily driven by rural settlements shifting their occupational structures away from agriculture without attaining formal municipal administration.",
       "hi": "• <b>मेगासिटीज का विकास:</b> जनगणना 2011 के अनुसार, ग्रेटर मुंबई 1.84 करोड़ आबादी के साथ भारत का सबसे बड़ा नगरीय संकुल (Urban Agglomeration) था, जिसके बाद दिल्ली (1.63 करोड़) और कोलकाता (1.41 करोड़) थे।<br>• <b>जनगणना शहरों (Census Towns) की छलांग:</b> 2001 से 2011 के बीच भारत में जनगणना शहरों की संख्या 1,362 से बढ़कर 3,894 (186% की वृद्धि) हो गई, जिसका मुख्य कारण ग्रामीण बस्तियों में बिना औपचारिक नगरपालिका बने ही कार्यबल का कृषि से गैर-कृषि में स्थानांतरित होना था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p45_4_4",
     "subject": "Economy",
-    "topic": "Bihar Economic Survey 2024–25 (Urban Development)",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16749,12 +16405,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "India is experiencing 'top-heavy urbanisation'—per Census 2011, Class-I cities (populations exceeding 100,000) account for more than 70% of the country's total urban population, with 53 million-plus urban agglomerations housing over 42% of all city dwellers.",
       "hi": "भारत 'शीर्ष-भारी शहरीकरण' का सामना कर रहा है—2011 की जनगणना के अनुसार, श्रेणी-I शहर (1 लाख से अधिक आबादी) देश की कुल शहरी आबादी के 70% से अधिक हिस्से का वहन करते हैं, और 53 मिलियन-प्लस शहरों में 42% से अधिक शहरी आबादी केंद्रित है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p46_1_1",
     "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16804,12 +16461,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>DataSmart Cities:</b> The NUIS is the backbone of the 'DataSmart Cities' strategy, which aims to move urban governance from 'ad-hoc' decision-making to a culture of data-driven insights.<br>• <b>Open-Source Philosophy:</b> NUIS is built on open-source principles to ensure that urban local bodies across India can customize and deploy digital tools without being locked into proprietary vendor software.",
       "hi": "• <b>डेटास्मार्ट सिटीज:</b> NUIS 'डेटास्मार्ट सिटीज' रणनीति की रीढ़ है, जिसका उद्देश्य शहरी शासन को 'तदर्थ' निर्णय लेने से हटाकर डेटा-संचालित अंतर्दृष्टि की संस्कृति की ओर ले जाना है।<br>• <b>ओपन-सोर्स दर्शन:</b> NUIS को ओपन-सोर्स सिद्धांतों पर बनाया गया है ताकि यह सुनिश्चित किया जा सके कि पूरे भारत के शहरी स्थानीय निकाय मालिकाना विक्रेता सॉफ़्टवेयर में लॉक हुए बिना डिजिटल टूल को अनुकूलित और तैनात कर सकें।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p46_2_2",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16857,12 +16515,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>SEZ Etymology:</b> The concept of SEZs was pioneered by China in 1980 (Shenzhen being the first) to attract foreign investment and technology, a model India adopted formally in 2005 to accelerate industrial growth.<br>• <b>Policy Shift:</b> The Nandigram incident forced a national debate on the 'Eminent Domain' doctrine, leading to stricter social impact assessment requirements for industrial land acquisition in India.",
       "hi": "• <b>SEZ की उत्पत्ति:</b> SEZ की अवधारणा को 1980 में चीन द्वारा (शेनझेन पहला था) विदेशी निवेश और तकनीक को आकर्षित करने के लिए शुरू किया गया था, जिसे भारत ने औद्योगिक विकास में तेजी लाने के लिए 2005 में औपचारिक रूप से अपनाया।<br>• <b>नीतिगत बदलाव:</b> नंदीग्राम की घटना ने 'एमिनेंट डोमेन' (राज्य का भूमि अधिग्रहण अधिकार) सिद्धांत पर राष्ट्रीय बहस को जन्म दिया, जिससे भारत में औद्योगिक भूमि अधिग्रहण के लिए सामाजिक प्रभाव मूल्यांकन की सख्त आवश्यकताएं लागू हुईं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p46_3_3",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16912,12 +16571,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "",
       "hi": ""
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p46_4_4",
     "subject": "Economy",
-    "topic": "India's Foreign Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16967,12 +16627,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Turning Point:</b> The EPCG scheme gained significant prominence post-1991, following the Balance of Payments (BoP) crisis, as India shifted from an import-substitution model to an export-oriented growth strategy to integrate with the global economy.<br>• <b>Etymology of 'Capital':</b> The term 'Capital' in economics derives from the Latin <i>capitalis</i> (meaning 'of the head' or 'chief'), reflecting its role as the primary asset or principal wealth used to generate further income.",
       "hi": "• <b>1991 का महत्वपूर्ण मोड़:</b> 1991 के भुगतान संतुलन (BoP) संकट के बाद EPCG योजना को काफी महत्व मिला, क्योंकि भारत ने वैश्विक अर्थव्यवस्था के साथ एकीकृत होने के लिए आयात-प्रतिस्थापन मॉडल से निर्यात-उन्मुख विकास रणनीति की ओर रुख किया।<br>• <b>'पूंजी' (Capital) की व्युत्पत्ति:</b> अर्थशास्त्र में 'पूंजी' शब्द लैटिन शब्द <i>capitalis</i> (जिसका अर्थ 'सिर का' या 'मुख्य' है) से आया है, जो आगे की आय उत्पन्न करने के लिए उपयोग की जाने वाली प्राथमिक संपत्ति या मूल धन के रूप में इसकी भूमिका को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p46_5_5",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17020,12 +16681,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Origin of 'LERMS' (1992):</b> Following the 1991 Balance of Payments crisis, India launched the Liberalized Exchange Rate Management System (LERMS), a transitional dual exchange-rate mechanism where exporters surrendered 40% of their earnings at the government's low official rate to subsidize petroleum and fertilizer imports, while remaining 60% was converted at free-market rates.<br>• <b>The Rupee Currency Symbol:</b> The Indian Rupee symbol (₹)—blending the Devanagari 'र' and Roman capital 'R' with twin horizontal parallel lines—was designed by D. Udaya Kumar and officially adopted by the Government of India on 15 July 2010, placing the rupee alongside the elite club of global currencies with unique typography.",
       "hi": "• <b>LERMS की शुरुआत (1992):</b> 1991 के भुगतान संतुलन (BoP) संकट के बाद भारत ने दोहरी विनिमय दर प्रणाली (LERMS) अपनाई थी। इसके तहत निर्यातकों को अपनी आय का 40% हिस्सा सरकार को आधिकारिक दर पर बेचना पड़ता था (ताकि सस्ता कच्चा तेल व खाद आयात किया जा सके), जबकि 60% विदेशी मुद्रा खुले बाजार में बेचने की छूट थी।<br>• <b>भारतीय रुपये का विशिष्ट प्रतीक चिन्ह:</b> भारतीय रुपये का प्रतीक चिन्ह (₹)—जो देवनागरी लिपि के 'र' और रोमन अक्षर 'R' को मिलाकर बनाया गया है—डी. उदय कुमार द्वारा डिज़ाइन किया गया था और इसे भारत सरकार ने 15 जुलाई 2010 को आधिकारिक तौर पर अंगीकार किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p46_6_6",
     "subject": "Economy",
-    "topic": "Monetary Policy & RBI",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17073,12 +16735,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1991 Gold Pledge:</b> To secure the emergency IMF loan that necessitated the 1991 devaluation, the RBI had to physically airlift 47 tonnes of gold to the Bank of England and the Union Bank of Switzerland as collateral.<br>• <b>The 'LPG' Catalyst:</b> The 1991 crisis was triggered by the Gulf War, which spiked oil prices and caused a massive outflow of remittances from Indian workers in the Middle East, leading to a total collapse of foreign exchange reserves.",
       "hi": "• <b>1991 का स्वर्ण गिरवी:</b> 1991 के अवमूल्यन के लिए आवश्यक आपातकालीन IMF ऋण प्राप्त करने के लिए, RBI को 47 टन सोना भौतिक रूप से बैंक ऑफ इंग्लैंड और यूनियन बैंक ऑफ स्विट्जरलैंड में गिरवी के रूप में भेजना पड़ा था।<br>• <b>'LPG' उत्प्रेरक:</b> 1991 का संकट खाड़ी युद्ध के कारण शुरू हुआ था, जिसने तेल की कीमतों में उछाल ला दिया और मध्य पूर्व में काम करने वाले भारतीय श्रमिकों से आने वाली रेमिटेंस में भारी गिरावट कर दी, जिससे विदेशी मुद्रा भंडार पूरी तरह समाप्त हो गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p47_1_7",
     "subject": "Economy",
-    "topic": "World Currencies & ISO Codes",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17126,12 +16789,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1993 Turning Point:</b> The shift to a market-determined exchange rate in March 1993 was a critical component of the 1991 Liberalization, Privatization, and Globalization (LPG) reforms, aimed at making the Indian economy globally competitive.<br>• <b>NEER vs REER:</b> The RBI publishes the Nominal Effective Exchange Rate (NEER) and Real Effective Exchange Rate (REER) as indices to measure the Rupee's value against a weighted average of currencies of India's major trading partners, providing a broader picture of trade competitiveness.",
       "hi": "• <b>1993 का महत्वपूर्ण मोड़:</b> मार्च 1993 में बाजार-निर्धारित विनिमय दर की ओर बदलाव 1991 के उदारीकरण, निजीकरण और वैश्वीकरण (LPG) सुधारों का एक महत्वपूर्ण हिस्सा था, जिसका उद्देश्य भारतीय अर्थव्यवस्था को विश्व स्तर पर प्रतिस्पर्धी बनाना था।<br>• <b>NEER बनाम REER:</b> RBI भारत के प्रमुख व्यापारिक भागीदारों की मुद्राओं के भारित औसत के मुकाबले रुपये के मूल्य को मापने के लिए NEER और REER सूचकांक प्रकाशित करता है, जो व्यापार प्रतिस्पर्धात्मकता की व्यापक तस्वीर प्रदान करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p47_2_8",
     "subject": "Economy",
-    "topic": "Balance of Payments & Trade",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17179,12 +16843,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>LERMS Era (1992):</b> Before full current account convertibility, India used the Liberalised Exchange Rate Management System (LERMS), where exporters had to surrender 60% of their foreign exchange earnings to the RBI at the official rate, while the remaining 40% could be converted at the market rate.<br>• <b>Capital Account Sensitivity:</b> The caution regarding full capital account convertibility stems from the 1997 Asian Financial Crisis, where countries with fully open capital accounts suffered massive economic collapse due to sudden capital flight.",
       "hi": "• <b>LERMS युग (1992):</b> चालू खाते की पूर्ण परिवर्तनीयता से पहले, भारत ने उदारीकृत विनिमय दर प्रबंधन प्रणाली (LERMS) का उपयोग किया, जहाँ निर्यातकों को अपनी विदेशी मुद्रा आय का 60% आधिकारिक दर पर आरबीआई को देना पड़ता था, जबकि शेष 40% बाजार दर पर परिवर्तित किया जा सकता था।<br>• <b>पूंजी खाता संवेदनशीलता:</b> पूर्ण पूंजी खाता परिवर्तनीयता के प्रति सावधानी 1997 के एशियाई वित्तीय संकट से उपजी है, जहाँ पूरी तरह से खुले पूंजी खातों वाले देशों को अचानक पूंजी पलायन के कारण भारी आर्थिक पतन का सामना करना पड़ा था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p47_3_9",
     "subject": "Economy",
-    "topic": "IMF & Global Finance",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -17232,12 +16897,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1969 Innovation:</b> The creation of SDRs in 1969 was a response to the 'Triffin Dilemma,' where the global demand for US dollars as a reserve currency threatened the stability of the gold-backed Bretton Woods system.<br>• <b>Etymology:</b> The term 'Paper Gold' was coined by journalists and economists to simplify the complex concept of a reserve asset that acts like gold but is created by a central international institution.",
       "hi": "• <b>1969 का नवाचार:</b> 1969 में SDR का निर्माण 'ट्रिफ़िन दुविधा' (Triffin Dilemma) के जवाब में किया गया था, जहाँ आरक्षित मुद्रा के रूप में अमेरिकी डॉलर की वैश्विक मांग ने स्वर्ण-समर्थित ब्रेटन वुड्स प्रणाली की स्थिरता को खतरे में डाल दिया था।<br>• <b>शब्द व्युत्पत्ति:</b> 'कागजी स्वर्ण' शब्द पत्रकारों और अर्थशास्त्रियों द्वारा गढ़ा गया था ताकि एक ऐसी आरक्षित संपत्ति की जटिल अवधारणा को सरल बनाया जा सके जो सोने की तरह कार्य करती है लेकिन एक केंद्रीय अंतरराष्ट्रीय संस्थान द्वारा बनाई जाती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p47_4_10",
     "subject": "Economy",
-    "topic": "International Organizations",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17287,12 +16953,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Uruguay Round Legacy:</b> The TRIMs agreement was a direct result of the Uruguay Round of trade negotiations, which transformed the General Agreement on Tariffs and Trade (GATT) into the modern World Trade Organization (WTO) in 1995.<br>• <b>Performance Requirements:</b> Before TRIMs, many developing nations used 'local content requirements' to protect infant industries; TRIMs phased these out to promote a more open, non-discriminatory global investment environment.",
       "hi": "• <b>उरुग्वे दौर की विरासत:</b> TRIMs समझौता व्यापार वार्ता के उरुग्वे दौर का सीधा परिणाम था, जिसने 1995 में टैरिफ और व्यापार पर सामान्य समझौते (GATT) को आधुनिक विश्व व्यापार संगठन (WTO) में बदल दिया।<br>• <b>प्रदर्शन आवश्यकताएं:</b> TRIMs से पहले, कई विकासशील देश शिशु उद्योगों (infant industries) की रक्षा के लिए 'स्थानीय सामग्री आवश्यकताओं' का उपयोग करते थे; TRIMs ने अधिक खुले, गैर-भेदभावपूर्ण वैश्विक निवेश वातावरण को बढ़ावा देने के लिए इन्हें चरणबद्ध तरीके से समाप्त कर दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p47_5_11",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17340,12 +17007,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Social Mandate:</b> HUDCO is unique among Indian financial institutions for its 'Social Housing' mandate, which requires it to allocate a significant portion of its loan portfolio to the Economically Weaker Sections (EWS) and Low-Income Groups (LIG).<br>• <b>Infrastructure Legacy:</b> Beyond housing, HUDCO has been instrumental in financing major urban infrastructure projects, including water supply, sanitation, and transport systems in various Indian states since the 1970s.",
       "hi": "• <b>सामाजिक जनादेश:</b> हुडको भारतीय वित्तीय संस्थानों में अपने 'सामाजिक आवास' जनादेश के लिए अद्वितीय है, जिसके तहत इसे अपने ऋण पोर्टफोलियो का एक महत्वपूर्ण हिस्सा आर्थिक रूप से कमजोर वर्गों (EWS) और निम्न-आय समूहों (LIG) को आवंटित करना अनिवार्य है।<br>• <b>बुनियादी ढांचे की विरासत:</b> आवास से परे, हुडको 1970 के दशक से विभिन्न भारतीय राज्यों में जल आपूर्ति, स्वच्छता और परिवहन प्रणालियों सहित प्रमुख शहरी बुनियादी ढांचा परियोजनाओं को वित्तपोषित करने में सहायक रहा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p47_6_12",
     "subject": "Economy",
-    "topic": "NITI Aayog",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -17393,12 +17061,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>NITI Etymology:</b> 'NITI' stands for <i>National Institution for Transforming India</i>, reflecting a shift from 'top-down' planning to a 'bottom-up' approach involving states.<br>• <b>The 17th Goal:</b> While the NITI Aayog index tracks 16 goals, the UN's global SDG framework includes 17 goals; the 17th goal, 'Partnerships for the Goals', is often excluded from state-level indexing due to its global nature.",
       "hi": "• <b>नीति (NITI) का अर्थ:</b> 'NITI' का पूर्ण रूप <i>National Institution for Transforming India</i> है, जो 'टॉप-डाउन' योजना से राज्यों को शामिल करने वाले 'बॉटम-अप' दृष्टिकोण में बदलाव को दर्शाता है।<br>• <b>17वां लक्ष्य:</b> जबकि नीति आयोग का सूचकांक 16 लक्ष्यों को ट्रैक करता है, संयुक्त राष्ट्र का वैश्विक एसडीजी ढांचा 17 लक्ष्यों को शामिल करता है; 17वां लक्ष्य, 'लक्ष्यों के लिए साझेदारी', अपनी वैश्विक प्रकृति के कारण अक्सर राज्य-स्तरीय अनुक्रमण से बाहर रखा जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p47_7_13",
     "subject": "Economy",
-    "topic": "Global Indices",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -17448,12 +17117,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Human Capital' Concept:</b> The term was popularized by economists Gary Becker and Theodore Schultz in the 1960s, arguing that education and health are not just consumption but investments that increase an individual's future productivity.<br>• <b>Pandemic Impact:</b> The 2020 HCI report was the last to be published before the full impact of the COVID-19 pandemic caused significant disruptions to global schooling and health services, leading to the first-ever decline in global human capital scores in subsequent years.",
       "hi": "• <b>'मानव पूंजी' अवधारणा:</b> यह शब्द 1960 के दशक में अर्थशास्त्री गैरी बेकर और थियोडोर शुल्त्स द्वारा लोकप्रिय बनाया गया था, जिनका तर्क था कि शिक्षा और स्वास्थ्य केवल उपभोग नहीं, बल्कि निवेश हैं जो व्यक्ति की भविष्य की उत्पादकता को बढ़ाते हैं।<br>• <b>महामारी का प्रभाव:</b> 2020 की HCI रिपोर्ट COVID-19 महामारी के पूर्ण प्रभाव से पहले प्रकाशित अंतिम रिपोर्ट थी, जिसके बाद वैश्विक स्कूली शिक्षा और स्वास्थ्य सेवाओं में भारी व्यवधान के कारण मानव पूंजी स्कोर में पहली बार गिरावट देखी गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p48_1_14",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -17503,12 +17173,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The Jungle Book Connection:</b> Chapter 10 of the Economic Survey 2020–21 opened with the iconic song <i>'The Bare Necessities'</i> from Rudyard Kipling's <i>The Jungle Book</i>: 'Look for the bare necessities, the simple bare necessities, forget about your worries and your strife!' to highlight that public policy must first guarantee fundamental necessities.<br>• <b>Child Health & Literacy Linkage:</b> The Survey empirically proved that states achieving higher BNI scores between 2012 and 2018 experienced a direct, statistically significant reduction in Infant Mortality Rates (IMR) and Under-5 Mortality Rates (U5MR), alongside gains in female literacy.",
       "hi": "• <b>'द जंगल बुक' से जुड़ाव:</b> आर्थिक सर्वेक्षण 2020-21 के 10वें अध्याय की शुरुआत रुडयार्ड किपलिंग की <i>'द जंगल बुक'</i> के प्रसिद्ध गीत <i>'The Bare Necessities'</i> से की गई थी, जिसका उद्देश्य यह रेखांकित करना था कि लोक नीति की सर्वोच्च प्राथमिकता हर नागरिक को बुनियादी आवश्यकताएँ सुनिश्चित कराना है।<br>• <b>बाल स्वास्थ्य से प्रत्यक्ष संबंध:</b> आर्थिक सर्वेक्षण ने अनुभवजन्य रूप से सिद्ध किया कि जिन राज्यों में 2012 से 2018 के दौरान BNI स्कोर में वृद्धि हुई, वहाँ शिशु मृत्यु दर (IMR) और 5 वर्ष से कम आयु के बच्चों की मृत्यु दर (U5MR) में तीव्र गिरावट तथा महिला साक्षरता में भारी वृद्धि दर्ज की गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p48_2_15",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -17556,12 +17227,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Brain Drain' Phenomenon:</b> Rural-to-urban migration often leads to 'brain drain' from villages, where the most skilled and energetic youth leave, leaving behind an aging population in the agricultural sector, which impacts rural productivity.<br>• <b>Etymology of Migration:</b> The term 'migration' is derived from the Latin word <i>migrare</i>, meaning 'to change one's abode', reflecting the fundamental human history of seeking better environments for survival.",
       "hi": "• <b>'ब्रेन ड्रेन' (प्रतिभा पलायन) की घटना:</b> ग्रामीण-से-शहरी प्रवास अक्सर गांवों से 'ब्रेन ड्रेन' की ओर ले जाता है, जहां सबसे कुशल और ऊर्जावान युवा चले जाते हैं, जिससे कृषि क्षेत्र में वृद्ध आबादी पीछे रह जाती है, जो ग्रामीण उत्पादकता को प्रभावित करती है।<br>• <b>प्रवास की व्युत्पत्ति:</b> 'माइग्रेशन' शब्द लैटिन शब्द <i>migrare</i> से लिया गया है, जिसका अर्थ है 'अपना निवास स्थान बदलना', जो जीवित रहने के लिए बेहतर वातावरण खोजने के मौलिक मानव इतिहास को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p48_3_16",
     "subject": "Economy",
-    "topic": "Employment & PLFS Data (2025)",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -17609,12 +17281,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'U-Shaped' Hypothesis:</b> Economists often cite the 'U-shaped' curve of female labour participation, where participation is high in agrarian societies, drops during industrialization (as domestic roles become more defined), and rises again with higher education and service sector growth.<br>• <b>Unpaid Work Recognition:</b> A major reason for the recent rise in FLFPR is the improved methodology in PLFS to capture 'own-account' work and unpaid help in household enterprises, which were previously under-reported.",
       "hi": "• <b>'यू-आकार' परिकल्पना:</b> अर्थशास्त्री अक्सर महिला श्रम भागीदारी के 'यू-आकार' वक्र का हवाला देते हैं, जहाँ कृषि समाजों में भागीदारी अधिक होती है, औद्योगीकरण के दौरान गिरती है (क्योंकि घरेलू भूमिकाएं अधिक परिभाषित हो जाती हैं), और उच्च शिक्षा व सेवा क्षेत्र के विकास के साथ फिर से बढ़ जाती है।<br>• <b>अवैतनिक कार्य की मान्यता:</b> FLFPR में हालिया वृद्धि का एक बड़ा कारण PLFS में 'स्व-खाता' कार्य और घरेलू उद्यमों में अवैतनिक सहायता को पकड़ने के लिए बेहतर कार्यप्रणाली है, जिसे पहले कम रिपोर्ट किया जाता था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p48_4_17",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -17664,12 +17337,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>ODF Plus Status:</b> Beyond just building toilets, the 'ODF Plus' status introduced in Phase II of the mission ensures that villages maintain their ODF status while also managing solid and liquid waste, effectively turning 'waste to wealth'.<br>• <b>Jal Shakti Ministry:</b> Formed in 2019 by merging the Ministry of Water Resources, River Development and Ganga Rejuvenation with the Ministry of Drinking Water and Sanitation to provide a holistic approach to water and sanitation management.",
       "hi": "• <b>ODF प्लस स्थिति:</b> केवल शौचालय बनाने से आगे बढ़कर, मिशन के चरण II में शुरू की गई 'ODF प्लस' स्थिति यह सुनिश्चित करती है कि गाँव अपनी ODF स्थिति बनाए रखें और साथ ही ठोस और तरल कचरे का प्रबंधन भी करें, जिससे 'कचरे से कंचन' (waste to wealth) का लक्ष्य प्राप्त हो सके।<br>• <b>जल शक्ति मंत्रालय:</b> जल और स्वच्छता प्रबंधन के लिए एक समग्र दृष्टिकोण प्रदान करने हेतु 2019 में जल संसाधन, नदी विकास और गंगा कायाकल्प मंत्रालय को पेयजल और स्वच्छता मंत्रालय के साथ विलय करके बनाया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p48_5_18",
     "subject": "Economy",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Basic Economic Concepts & Sectors of Economy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -17719,12 +17393,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Say's Law of Markets:</b> A foundational concept in classical economics stating that 'supply creates its own demand,' implying that the act of producing goods generates enough income to purchase those goods, thus preventing long-term overproduction.<br>• <b>The Phillips Curve:</b> An economic concept that illustrates the inverse relationship between rates of unemployment and corresponding rates of inflation within an economy, often influenced by shifts in aggregate supply.",
       "hi": "• <b>से का बाजार नियम (Say's Law):</b> शास्त्रीय अर्थशास्त्र की एक मूलभूत अवधारणा जो कहती है कि 'आपूर्ति अपनी मांग स्वयं पैदा करती है', जिसका अर्थ है कि वस्तुओं के उत्पादन का कार्य उन वस्तुओं को खरीदने के लिए पर्याप्त आय उत्पन्न करता है, जिससे दीर्घकालिक अति-उत्पादन को रोका जा सकता है।<br>• <b>फिलिप्स वक्र:</b> एक आर्थिक अवधारणा जो अर्थव्यवस्था के भीतर बेरोजगारी की दर और मुद्रास्फीति की संबंधित दरों के बीच विपरीत संबंध को दर्शाती है, जो अक्सर कुल आपूर्ति में बदलाव से प्रभावित होती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p48_6_19",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -17774,12 +17449,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Money Laundering Etymology:</b> The term 'money laundering' is widely believed to have originated from the 1920s American Mafia practice of using legitimate cash-based businesses, such as laundromats, to mix illicit 'dirty' money with 'clean' business revenue, making it appear legitimate.<br>• <b>FATF Linkage:</b> India became a full member of the Financial Action Task Force (FATF) in 2010, which mandates strict adherence to PMLA-like standards to combat global money laundering and terror financing.",
       "hi": "• <b>मनी लॉन्ड्रिंग की व्युत्पत्ति:</b> माना जाता है कि 'मनी लॉन्ड्रिंग' शब्द 1920 के दशक में अमेरिकी माफिया द्वारा वैध नकद-आधारित व्यवसायों, जैसे कि लॉन्ड्रोमैट (कपड़े धोने की दुकान), का उपयोग करके अवैध 'गंदे' पैसे को 'साफ' व्यावसायिक राजस्व के साथ मिलाने की प्रथा से उत्पन्न हुआ है, जिससे यह वैध दिखाई दे।<br>• <b>FATF संबंध:</b> भारत 2010 में फाइनेंशियल एक्शन टास्क फोर्स (FATF) का पूर्ण सदस्य बना, जो वैश्विक मनी लॉन्ड्रिंग और आतंकी वित्तपोषण का मुकाबला करने के लिए PMLA जैसे मानकों का सख्ती से पालन अनिवार्य करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p49_1_20",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17827,12 +17503,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Pioneering Micro-Weather Insurance:</b> India's first weather index-based insurance was designed in 2003 through a collaboration between microfinance institution BASIX, ICICI Lombard, and the World Bank in Mahbubnagar (Andhra Pradesh), which catalyzed AICIL's national Varsha Bima pilot in 2004.<br>• <b>Automatic Claim Settlement:</b> Varsha Bima was revolutionary because it bypassed the traditional need for agricultural loss assessors to visit inundated farm plots; if a local rain-gauge recorded rainfall below the specified trigger deficit, automated compensation was disbursed directly to farmers' bank accounts.",
       "hi": "• <b>भारत का पहला मौसम आधारित बीमा:</b> 2003 में महबूबनगर (आंध्र प्रदेश) में सूक्ष्म-वित्त संस्था BASIX, ICICI लोम्बार्ड और विश्व बैंक के सहयोग से ग्राउंडnut किसानों के लिए पहला पायलट प्रोजेक्ट चलाया गया, जिसने 2004 में AICIL के वर्षा बीमा के लिए मार्ग प्रशस्त किया।<br>• <b>स्वचालित दावा निपटान:</b> वर्षा बीमा की सबसे बड़ी विशेषता यह थी कि इसमें बीमा दावों के निपटारे के लिए सर्वेक्षकों द्वारा खेत में जाकर नुकसान का आकलन करने की आवश्यकता नहीं थी; मौसम केंद्र पर वर्षा की तय सीमा से कमी दर्ज होते ही दावा राशि सीधे बैंक खाते में स्वीकृत हो जाती थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p49_2_21",
     "subject": "Economy",
-    "topic": "Human Development & Poverty",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17882,12 +17559,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Functionings' Concept:</b> In Sen's framework, 'functionings' are the various things a person may value doing or being (e.g., being well-nourished, having self-respect, or participating in community life).<br>• <b>Nobel Recognition:</b> Prof. Amartya Sen was the first Asian to receive the Nobel Prize in Economics (1998), specifically for his work on social choice theory and the causes of famine, which highlighted that famines are often caused by a lack of 'entitlement' rather than a lack of food production.",
       "hi": "• <b>'कार्यक्षमता' (Functionings) की अवधारणा:</b> सेन के ढांचे में, 'कार्यक्षमता' वे विभिन्न चीजें हैं जिन्हें एक व्यक्ति करने या होने के लिए महत्व दे सकता है (जैसे, अच्छी तरह से पोषित होना, आत्म-सम्मान होना, या सामुदायिक जीवन में भाग लेना)।<br>• <b>नोबेल सम्मान:</b> प्रो. अमर्त्य सेन अर्थशास्त्र में नोबेल पुरस्कार (1998) प्राप्त करने वाले पहले एशियाई थे, विशेष रूप से सामाजिक चयन सिद्धांत और अकाल के कारणों पर उनके काम के लिए, जिसने यह उजागर किया कि अकाल अक्सर खाद्य उत्पादन की कमी के बजाय 'हक' (entitlement) की कमी के कारण होते हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p49_3_22",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Inflation, Price Indices (CPI/WPI) & Business Cycles",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17935,12 +17613,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>End of the 'License Raj':</b> Prior to the 1991 New Economic Policy (NEP), almost all capital and intermediate goods required cumbersome import licenses; placing critical industrial raw materials under Open General License (OGL) lists served as the earliest stepping stone toward trade liberalization.<br>• <b>Zero Interest on Cash Reserves:</b> Up until March 2007, the Reserve Bank of India paid statutory interest to scheduled commercial banks on CRR balances maintained above the 3% baseline, but an amendment to Section 42 of the RBI Act in 2006 permanently barred RBI from paying any interest on CRR balances.",
       "hi": "• <b>'लाइसेंस राज' का अंत:</b> 1991 के आर्थिक सुधारों से पहले लगभग सभी वस्तुओं के आयात के लिए सरकारी परमिट अनिवार्य थे; महत्वपूर्ण कच्चे माल को ओपन जनरल लाइसेंस (OGL) सूची में शामिल करना भारत के व्यापार उदारीकरण का पहला बड़ा कदम था।<br>• <b>CRR पर शून्य ब्याज:</b> मार्च 2007 से पहले RBI बैंकों को 3% से अधिक रखे गए CRR शेष पर सांविधिक ब्याज देता था, परंतु 2006 में RBI अधिनियम की धारा 42 में संशोधन करके CRR पर ब्याज भुगतान को पूरी तरह समाप्त कर दिया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p49_4_23",
     "subject": "Economy",
-    "topic": "Inflation & Price Indices",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17988,12 +17667,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 1999 Cess:</b> The 1999 diesel price hike was specifically linked to the 'Central Road Fund' (CRF), a dedicated cess of ₹1 per liter introduced to finance the massive expansion of the National Highway network.<br>• <b>Oil Bonds Legacy:</b> Between 2005 and 2010, the government issued over ₹1.4 lakh crore in long-term oil bonds to OMCs to shield consumers from record-high global crude prices, the interest of which is still being paid by the Union Government.",
       "hi": "• <b>1999 का उपकर:</b> 1999 की डीजल मूल्य वृद्धि विशेष रूप से 'केंद्रीय सड़क निधि' (CRF) से जुड़ी थी, जो राष्ट्रीय राजमार्ग नेटवर्क के बड़े विस्तार को वित्तपोषित करने के लिए ₹1 प्रति लीटर का एक समर्पित उपकर था।<br>• <b>ऑयल बॉन्ड विरासत:</b> 2005 और 2010 के बीच, सरकार ने उपभोक्ताओं को रिकॉर्ड-उच्च वैश्विक कच्चे तेल की कीमतों से बचाने के लिए OMCs को ₹1.4 लाख करोड़ से अधिक के दीर्घकालिक ऑयल बॉन्ड जारी किए, जिनका ब्याज आज भी केंद्र सरकार द्वारा चुकाया जा रहा है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p49_5_24",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Financial Markets, SEBI & Capital Market",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18041,12 +17721,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Reverse Merger of ICICI:</b> In 2002, in an unprecedented move in Indian financial history, the parent development finance institution (ICICI Ltd.) merged into its own commercial banking subsidiary (ICICI Bank Ltd.), creating India's first universal bank.<br>• <b>Sixth Plan Institutional Boom:</b> The Sixth Five-Year Plan (1980–1985) was pivotal for Indian institution-building, directly giving birth to both EXIM Bank and NABARD in 1982.",
       "hi": "• <b>ICICI का रिवर्स मर्जर:</b> वर्ष 2002 में भारतीय वित्तीय इतिहास में पहली बार मूल विकास संस्था (ICICI Ltd.) का विलय उसकी अपनी ही बैंकिंग सहायक कंपनी (ICICI Bank Ltd.) में कर दिया गया, जिससे देश का पहला यूनिवर्सल बैंक बना।<br>• <b>छठी पंचवर्षीय योजना का योगदान:</b> छठी पंचवर्षीय योजना (1980-1985) के दौरान भारत में विशेष वित्तीय संस्थानों के निर्माण में तेजी आई, जिसके तहत 1982 में एक्जिम बैंक और नाबार्ड दोनों अस्तित्व में आए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p50_1_25",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18094,12 +17775,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Sunken Vessel Rule:</b> India's Exclusive Economic Zone (EEZ) spans 200 nautical miles (~2.02 million km²), governed under UNCLOS, providing the constitutional territorial mandate for the Marine Fisheries Policy.<br>• <b>Shift in Foreign Trade Policy 2023:</b> For the first time in India's history, the Foreign Trade Policy abandoned the traditional 5-year fixed cycle and moved to a dynamic, open-ended policy framework that adapts continuously to global supply chain disruptions.",
       "hi": "• <b>विशेष आर्थिक क्षेत्र (EEZ) का विस्तार:</b> संयुक्त राष्ट्र समुद्री कानून सम्मेलन (UNCLOS) के तहत भारत का विशेष आर्थिक क्षेत्र 200 समुद्री मील (लगभग 20.2 लाख वर्ग किमी) तक फैला है, जिस पर समुद्री मत्स्य नीति लागू होती है।<br>• <b>विदेशी व्यापार नीति 2023 की अनूठी विशेषता:</b> भारत के आर्थिक इतिहास में पहली बार विदेश व्यापार नीति को पारंपरिक 5-वर्षीय निश्चित चक्र से हटाकर गतिशील और खुली समय-सीमा (open-ended) वाला बनाया गया है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p50_2_26",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18149,12 +17831,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Father of Indian Banking Reforms:</b> Maidavolu Narasimham is the only person to have served as both Governor of the Reserve Bank of India (1977) and Secretary in the Ministry of Finance, earning him the title of the 'Architect of Banking Reforms in India'.<br>• <b>Origin of Sarkaria Commission:</b> It was constituted during Indira Gandhi's tenure in June 1983 amid rising federal tensions between the Centre and non-Congress State governments.",
       "hi": "• <b>भारतीय बैंकिंग सुधारों के जनक:</b> एम. नरसिंहम एकमात्र ऐसे व्यक्ति रहे हैं जिन्होंने आरबीआई गवर्नर (1977) तथा वित्त मंत्रालय के सचिव दोनों पदों पर कार्य किया, इसलिए उन्हें 'भारतीय बैंकिंग सुधारों का जनक' कहा जाता है।<br>• <b>सरकारिया आयोग की पृष्ठभूमि:</b> जून 1983 में तत्कालीन प्रधानमंत्री इंदिरा गांधी द्वारा केंद्र तथा गैर-कांग्रेसी राज्य सरकारों के बीच बढ़ते तनाव के समाधान हेतु इस आयोग का गठन किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p50_3_27",
     "subject": "Economy",
-    "topic": "World Currencies & ISO Codes",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18202,12 +17885,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Etymology:</b> The name 'Euro' was officially adopted in December 1995 in Madrid, replacing the previous working name 'ECU' (European Currency Unit).<br>• <b>Symbolism:</b> The Euro symbol (€) is inspired by the Greek letter Epsilon (ε), representing the cradle of European civilization, with two parallel lines crossing it to signify the stability of the currency.",
       "hi": "• <b>व्युत्पत्ति:</b> 'यूरो' नाम को आधिकारिक तौर पर दिसंबर 1995 में मैड्रिड में अपनाया गया था, जिसने पिछले कामकाजी नाम 'ECU' (यूरोपीय मुद्रा इकाई) की जगह ली।<br>• <b>प्रतीकवाद:</b> यूरो प्रतीक (€) ग्रीक अक्षर एप्सिलॉन (ε) से प्रेरित है, जो यूरोपीय सभ्यता के पालने का प्रतिनिधित्व करता है, और इसे पार करने वाली दो समानांतर रेखाएं मुद्रा की स्थिरता का प्रतीक हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p50_4_28",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Agriculture, MSP & Rural Development",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18257,12 +17941,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Vision 2020:</b> Dr. Kalam's 'Vision 2020' was a roadmap for transforming India into a developed nation by 2020, emphasizing that the 'soul of India' resides in its villages, which must be empowered through technology.<br>• <b>Etymology of Rurban:</b> The term 'Rurban' is a portmanteau of 'Rural' and 'Urban', signifying the government's intent to provide urban-grade infrastructure in rural clusters to foster local economic growth.",
       "hi": "• <b>विज़न 2020:</b> डॉ. कलाम का 'विज़न 2020' भारत को 2020 तक एक विकसित राष्ट्र में बदलने का रोडमैप था, जिसमें इस बात पर जोर दिया गया कि 'भारत की आत्मा' गांवों में बसती है, जिन्हें तकनीक के माध्यम से सशक्त बनाया जाना चाहिए।<br>• <b>रर्बन (Rurban) का अर्थ:</b> 'रर्बन' शब्द 'रूरल' (ग्रामीण) और 'अर्बन' (शहरी) का मिश्रण है, जो ग्रामीण समूहों में शहरी स्तर का बुनियादी ढांचा प्रदान करके स्थानीय आर्थिक विकास को बढ़ावा देने के सरकारी इरादे को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p50_5_29",
     "subject": "Economy",
-    "topic": "Nobel Prize & Science",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18310,12 +17995,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Entitlement' Shift:</b> Before Sen's 1981 study on the Great Bengal Famine of 1943, economists largely blamed food shortages for famines. Sen proved that the Bengal famine occurred despite adequate food availability because the poor had lost their 'entitlement' to purchase food due to wartime inflation and policy failures.<br>• <b>Nobel Prize Etymology:</b> The official name is the <i>Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel</i>, distinct from the prizes established by Nobel's 1895 will.",
       "hi": "• <b>'अधिकार' (Entitlement) का सिद्धांत:</b> 1943 के बंगाल के अकाल पर सेन के 1981 के अध्ययन से पहले, अर्थशास्त्री अकाल के लिए भोजन की कमी को जिम्मेदार मानते थे। सेन ने सिद्ध किया कि बंगाल का अकाल पर्याप्त भोजन उपलब्धता के बावजूद हुआ क्योंकि युद्धकालीन मुद्रास्फीति और नीतिगत विफलताओं के कारण गरीबों ने भोजन खरीदने का अपना 'अधिकार' खो दिया था।<br>• <b>नोबेल पुरस्कार का नाम:</b> इसका आधिकारिक नाम <i>अल्फ्रेड नोबेल की स्मृति में अर्थशास्त्र में स्वेरिजेस रिक्सबैंक पुरस्कार</i> है, जो नोबेल की 1895 की वसीयत द्वारा स्थापित पुरस्कारों से अलग है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p51_1_30",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Foreign Trade, Balance of Payments & International Organizations",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18363,12 +18049,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Pravasi Bharatiya Divas:</b> Celebrated biannually on January 9 to commemorate Mahatma Gandhi's return from South Africa to Mumbai in 1915, this event was conceived on the recommendation of the L.M. Singhvi Committee report to engage the Indian diaspora.<br>• <b>No Dual Citizenship in India:</b> Article 9 of the Constitution of India strictly prohibits dual citizenship; acquiring foreign citizenship automatically results in the termination of Indian citizenship.",
       "hi": "• <b>प्रवासी भारतीय दिवस:</b> 9 जनवरी 1915 को महात्मा गांधी के दक्षिण अफ्रीका से मुंबई लौटने की स्मृति में हर दो साल पर प्रवासी भारतीय दिवस मनाया जाता है, जिसकी शुरुआत डॉ. एल.एम. सिंघवी समिति की सिफारिश पर हुई थी।<br>• <b>एकल नागरिकता का नियम:</b> भारतीय संविधान का अनुच्छेद 9 दोहरी नागरिकता की अनुमति नहीं देता; किसी अन्य देश की नागरिकता लेते ही भारतीय नागरिकता स्वतः समाप्त हो जाती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p51_2_31",
     "subject": "Economy",
-    "topic": "Government Schemes",
+    "topic": "Government Schemes, Economic Survey & Bihar Economy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18416,12 +18103,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>The 'Two-Teacher' Norm:</b> A revolutionary aspect of Operation Blackboard was the mandate that at least one of the two teachers in a primary school must be a woman, aimed at increasing female enrollment by creating a more welcoming environment for young girls.<br>• <b>Infrastructure Focus:</b> Before this scheme, many rural schools in India functioned in open spaces or under trees; the scheme's insistence on 'two large rooms' was the first major national push to formalize primary school architecture.",
       "hi": "• <b>'दो-शिक्षक' मानदंड:</b> ऑपरेशन ब्लैक बोर्ड का एक क्रांतिकारी पहलू यह अनिवार्य शर्त थी कि प्राथमिक विद्यालय के दो शिक्षकों में से कम से कम एक महिला होनी चाहिए, जिसका उद्देश्य छोटी लड़कियों के लिए अधिक अनुकूल वातावरण बनाकर महिला नामांकन बढ़ाना था।<br>• <b>बुनियादी ढांचे पर ध्यान:</b> इस योजना से पहले, भारत के कई ग्रामीण स्कूल खुले स्थानों या पेड़ों के नीचे चलते थे; योजना के तहत 'दो बड़े कमरों' की अनिवार्यता प्राथमिक विद्यालय के बुनियादी ढांचे को औपचारिक रूप देने का पहला बड़ा राष्ट्रीय प्रयास था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p51_3_32",
     "subject": "Economy",
-    "topic": "Digital Payments & UPI Global",
+    "topic": "Money, Banking & RBI Monetary Policy",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -18469,12 +18157,13 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>Launch Date:</b> UPI was launched by the National Payments Corporation of India (NPCI) on 11th April 2016, with an initial pilot launch involving 21 member banks.<br>• <b>Zero MDR Policy:</b> To promote digital adoption, the Government of India mandated a 'Zero Merchant Discount Rate' (MDR) on UPI transactions, meaning merchants pay no transaction fees for accepting UPI payments, which significantly accelerated its mass adoption in India.",
       "hi": "• <b>लॉन्च तिथि:</b> UPI को भारतीय राष्ट्रीय भुगतान निगम (NPCI) द्वारा 11 अप्रैल 2016 को लॉन्च किया गया था, जिसमें 21 सदस्य बैंकों के साथ प्रारंभिक पायलट लॉन्च शामिल था।<br>• <b>जीरो MDR नीति:</b> डिजिटल अपनाने को बढ़ावा देने के लिए, भारत सरकार ने UPI लेनदेन पर 'जीरो मर्चेंट डिस्काउंट रेट' (MDR) अनिवार्य किया, जिसका अर्थ है कि व्यापारी UPI भुगतान स्वीकार करने के लिए कोई लेनदेन शुल्क नहीं देते हैं, जिसने भारत में इसे बड़े पैमाने पर अपनाने में काफी तेजी लाई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_economics_p51_4_33",
     "subject": "Economy",
-    "topic": "Banking & Financial Institutions",
+    "topic": "Industry, MSMEs, PSUs & Infrastructure",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18522,6 +18211,623 @@ window.STUDYHUB_SHARDS["economy.js"] = [
     "didYouKnow": {
       "en": "• <b>SIDBI's Role:</b> SIDBI, the parent body of CGTMSE, was established in 1990 as the principal financial institution for the promotion, financing, and development of the MSME sector in India.<br>• <b>Collateral-Free Revolution:</b> The CGTMSE scheme is considered a landmark policy shift because it addresses the 'missing middle' problem—where small entrepreneurs have viable business ideas but lack the physical assets (land/building) required by banks to secure traditional loans.",
       "hi": "• <b>SIDBI की भूमिका:</b> CGTMSE की मूल संस्था SIDBI की स्थापना 1990 में भारत में MSME क्षेत्र के संवर्धन, वित्तपोषण और विकास के लिए प्रमुख वित्तीय संस्थान के रूप में की गई थी।<br>• <b>संपार्श्विक-मुक्त क्रांति:</b> CGTMSE योजना को एक ऐतिहासिक नीतिगत बदलाव माना जाता है क्योंकि यह 'मिसिंग मिडिल' समस्या का समाधान करती है—जहाँ छोटे उद्यमियों के पास व्यवहार्य व्यावसायिक विचार तो होते हैं, लेकिन बैंकों द्वारा पारंपरिक ऋण सुरक्षित करने के लिए आवश्यक भौतिक संपत्ति (भूमि/भवन) का अभाव होता है।"
-    }
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p43_8_17",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which state has the maximum population density?",
+      "hi": "किस राज्य में अधिकतम जनसंख्या घनत्व है?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Uttar Pradesh",
+        "West Bengal",
+        "Maharashtra",
+        "None of the above"
+      ],
+      "hi": [
+        "केरल",
+        "उत्तर प्रदेश",
+        "प. बंगाल",
+        "महाराष्ट्र",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Core Concept:</b> Population density evaluates demographic pressure on arable and habitable land by dividing the resident population by geographical area in square kilometres.<br>• <b>Shift from 2001 to 2011 Census:</b> In the 1991 and 2001 Censuses, West Bengal held the highest density among Indian states (903 in 1991; 1,028 in 2001). However, Census 2011 confirmed that <b>Bihar</b> became the highest with <b>1,106 persons/km²</b>. Because Bihar is missing from the options, <b>None of the above</b> is the correct choice.<br>• <b>Latest Official Status (2027):</b> As of 2027, Census 2011 remains the latest completed decennial census in India. Bihar maintains its #1 rank among all 28 states with 1,106 persons/km² (Census 2011), while the national average stands at 382 persons/km².",
+      "hi": "• <b>मूल अवधारणा:</b> जनसंख्या घनत्व किसी क्षेत्र की कुल जनसंख्या को उसके वर्ग किलोमीटर क्षेत्रफल से विभाजित करके भूमि और संसाधनों पर जनसांख्यिकीय दबाव को मापता है।<br>• <b>जनगणना 2001 से 2011 का बदलाव:</b> 1991 और 2001 की जनगणना में पश्चिम बंगाल राज्यों में शीर्ष पर था (1991 में 903; 2001 में 1,028 व्यक्ति/वर्ग किमी)। परंतु 2011 की जनगणना में <b>बिहार</b> <b>1,106 व्यक्ति/वर्ग किमी</b> के साथ देश में प्रथम स्थान पर आ गया। विकल्पों में बिहार न होने के कारण <b>उपर्युक्त में से कोई नहीं</b> सही उत्तर है।<br>• <b>ताज़ा आधिकारिक स्थिति (2027):</b> 2027 तक जनगणना 2011 ही भारत की अंतिम प्रकाशित दशकीय जनगणना है। 2011 की जनगणना के अनुसार सभी 28 राज्यों में 1,106 व्यक्ति/वर्ग किमी के साथ बिहार पहले स्थान पर बना हुआ है, जबकि भारत का राष्ट्रीय औसत 382 व्यक्ति/वर्ग किमी है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Kerala):</b> Incorrect. Kerala had a density of 860 persons/km² in Census 2011, ranking third among Indian states.<br>• <b>Option B (Uttar Pradesh):</b> Incorrect. Uttar Pradesh had a density of 829 persons/km² in Census 2011, placing it fourth among states despite having the largest gross population.<br>• <b>Option C (West Bengal):</b> Incorrect. West Bengal topped the 1991 and 2001 rankings, but its 2011 density of 1,028 persons/km² was surpassed by Bihar.<br>• <b>Option D (Maharashtra):</b> Incorrect. Maharashtra is the second most populous state (~11.24 crore in 2011), but its expansive area results in a moderate density of only 365 persons/km², which is below the national average of 382.",
+      "hi": "• <b>विकल्प A (केरल):</b> गलत है; 2011 की जनगणना में केरल का घनत्व 860 व्यक्ति/वर्ग किमी था, जो राज्यों में तीसरे स्थान पर था।<br>• <b>विकल्प B (उत्तर प्रदेश):</b> गलत है; उत्तर प्रदेश का घनत्व 829 व्यक्ति/वर्ग किमी था, जो सर्वाधिक जनसंख्या होने के बावजूद चौथे स्थान पर था।<br>• <b>विकल्प C (प. बंगाल):</b> गलत है; पश्चिम बंगाल 1991 और 2001 में शीर्ष पर था, परंतु 2011 में इसका घनत्व 1,028 रहा और यह बिहार से पीछे रह गया।<br>• <b>विकल्प D (महाराष्ट्र):</b> गलत है; महाराष्ट्र भारत का दूसरा सबसे अधिक आबादी वाला राज्य (~11.24 करोड़) है, परंतु बड़े क्षेत्रफल के कारण इसका घनत्व केवल 365 व्यक्ति/वर्ग किमी है, जो राष्ट्रीय औसत (382) से भी कम है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>National Average Density:</b> India's population density rose from 117 in 1951 to 325 in 2001, and reached 382 persons/km² in Census 2011.<br>• <b>State Extremes:</b> Highest state density is Bihar (1,106 persons/km²); lowest state density is Arunachal Pradesh (17 persons/km²).<br>• <b>Geographic Drivers:</b> Bihar and West Bengal lead density rankings due to fertile perennial Indo-Gangetic alluvial plains, intensive multi-cropping agriculture, and flat terrain supporting dense rural settlements.<br><b>Confusion Killer:</b><br>• <b>Density Traps across Top 4 States:</b> Bihar (1,106) > West Bengal (1,028) > Kerala (860) > Uttar Pradesh (829). Notice that Maharashtra (365) is below the national average (382).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Maharashtra's Population vs Density Trap</b> [BPSC / MPSC / SSC]<br><b>Myth:</b> Assuming Maharashtra has a very high population density because Mumbai is heavily congested.<br><b>Reality:</b> While Mumbai is extremely dense, Maharashtra's vast rural Deccan Plateau brings the statewide average density down to 365 persons/km², below India's average (382).<br><b>Trap 2: Bihar's Lowest Density District</b> [BPSC]<br><b>Myth:</b> Guessing Jamui or Banka as the least dense district in Bihar.<br><b>Reality:</b> Kaimur (Bhabhua) has the lowest population density in Bihar at 488 persons/km² due to the rugged Kaimur plateau and forest tracts.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>राष्ट्रीय औसत घनत्व:</b> भारत का जनसंख्या घनत्व 1951 में 117 से बढ़कर 2001 में 325 और 2011 की जनगणना में 382 व्यक्ति/वर्ग किमी तक पहुँच गया।<br>• <b>राज्यों के चरम आँकड़े:</b> सर्वाधिक राज्य घनत्व बिहार (1,106 व्यक्ति/वर्ग किमी) का है; सबसे कम राज्य घनत्व अरुणाचल प्रदेश (17 व्यक्ति/वर्ग किमी) का है।<br>• <b>भौगोलिक कारक:</b> बिहार और पश्चिम बंगाल उपजाऊ जलोढ़ मैदानों, बारहमासी नदियों और सघन कृषि के कारण जनसंख्या घनत्व में अग्रणी हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शीर्ष 4 राज्यों का पदानुक्रम:</b> बिहार (1,106) > पश्चिम बंगाल (1,028) > केरल (860) > उत्तर प्रदेश (829)। ध्यान दें कि महाराष्ट्र (365) राष्ट्रीय औसत (382) से भी नीचे है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: महाराष्ट्र की आबादी बनाम घनत्व</b> [BPSC / MPSC / SSC]<br><b>भ्रम:</b> मुंबई की भारी भीड़ देखकर छात्र मान लेते हैं कि पूरे महाराष्ट्र का घनत्व बहुत अधिक है।<br><b>सत्य:</b> मुंबई अत्यधिक सघन होने के बावजूद, दक्कन के पठारी ग्रामीण विस्तार के कारण पूरे राज्य का औसत घनत्व केवल 365 है, जो राष्ट्रीय औसत (382) से कम है।<br><b>ट्रैप 2: बिहार का न्यूनतम घनत्व वाला जिला</b> [BPSC]<br><b>भ्रम:</b> जमुई या बांका को बिहार का न्यूनतम घनत्व वाला जिला मान लेना।<br><b>सत्य:</b> कैमूर (भभुआ) पठारी और वनीय क्षेत्र होने के कारण 488 व्यक्ति/वर्ग किमी के साथ बिहार में सबसे कम घनत्व वाला जिला है।"
+    },
+    "didYouKnow": {
+      "en": "At the district level in India, North East Delhi holds the all-India record for the highest population density with 37,346 persons per square kilometre (Census 2011), while Dibang Valley in Arunachal Pradesh holds the lowest with just 1 person per square kilometre.",
+      "hi": "जिला स्तर पर, उत्तर-पूर्वी दिल्ली 37,346 व्यक्ति प्रति वर्ग किमी (जनगणना 2011) के साथ भारत का सबसे सघन जिला है, जबकि अरुणाचल प्रदेश की दिबांग घाटी में देश का न्यूनतम घनत्व (केवल 1 व्यक्ति प्रति वर्ग किमी) दर्ज है।"
+    },
+    "isStarred": true,
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p43_9_18",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "In which state of India is the maximum population density found?",
+      "hi": "भारत के किस राज्य में सर्वाधिक जनसंख्या घनत्व पाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Delhi",
+        "West Bengal",
+        "Kerala",
+        "Uttar Pradesh",
+        "None of the above"
+      ],
+      "hi": [
+        "दिल्‍ली",
+        "पश्चिम बंगाल",
+        "केरल",
+        "उत्तर प्रदेश",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Population Density Defined:</b> It measures the concentration of human habitation, expressed as the total number of individuals residing per square kilometre of land area (<i>Density = Total Population ÷ Total Geographical Area in km²</i>).<br>• <b>Historical Context vs Current Data:</b> At the time this question was asked (45th BPSC, 2001), West Bengal held the highest population density among Indian states (903 persons/km² in 1991 and 1,028 in 2001). However, in Census 2011, <b>Bihar</b> surged past West Bengal to claim the #1 spot with <b>1,106 persons/km²</b>. Because Bihar is absent from options A to D, <b>None of the above</b> is the correct choice under the updated key.<br>• <b>Latest Official Status (2027):</b> As of 2027, Census 2011 remains the latest completed decennial census in India. Per official data, Bihar remains the most densely populated <b>state</b> (1,106 persons/km²; projected ~1,300 in 2026 estimates), whereas Delhi is a <b>Union Territory</b> holding the highest density overall across all administrative units (11,320 persons/km²).",
+      "hi": "• <b>जनसंख्या घनत्व की परिभाषा:</b> यह प्रति वर्ग किलोमीटर भूमि क्षेत्र में निवास करने वाले व्यक्तियों की औसत संख्या को दर्शाता है (<i>घनत्व = कुल जनसंख्या ÷ कुल भौगोलिक क्षेत्रफल वर्ग किमी में</i>)।<br>• <b>ऐतिहासिक संदर्भ बनाम वर्तमान आँकड़ा:</b> 45वीं BPSC (2001) के समय पश्चिम बंगाल भारतीय राज्यों में शीर्ष पर था (1991 में 903 और 2001 में 1,028 व्यक्ति/वर्ग किमी)। परंतु जनगणना 2011 में <b>बिहार</b> <b>1,106 व्यक्ति/वर्ग किमी</b> के साथ पश्चिम बंगाल को पछाड़कर देश का सबसे सघन राज्य बन गया। चूँकि विकल्पों में बिहार शामिल नहीं है, अतः संशोधित उत्तर कुंजी के तहत <b>उपर्युक्त में से कोई नहीं</b> सही विकल्प है।<br>• <b>ताज़ा आधिकारिक स्थिति (2027):</b> 2027 तक जनगणना 2011 ही भारत की अंतिम प्रकाशित दशकीय जनगणना है। आधिकारिक आँकड़ों के अनुसार, <b>राज्यों</b> में बिहार अब भी शीर्ष पर है (1,106 व्यक्ति/वर्ग किमी; 2026 अनुमानों में ~1,300), जबकि दिल्ली एक <b>केंद्र शासित प्रदेश</b> है जो सभी प्रशासनिक इकाइयों में सर्वोच्च घनत्व (11,320 व्यक्ति/वर्ग किमी) रखता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Delhi):</b> Incorrect because the question specifically asks for a 'State' (राज्य). Delhi is a National Capital Territory / Union Territory, not a full state, although its density is highest overall (11,320 persons/km² in Census 2011).<br>• <b>Option B (West Bengal):</b> Incorrect. West Bengal ranked first in the 1991 and 2001 Censuses, but dropped to second position among states in Census 2011 with 1,028 persons/km².<br>• <b>Option C (Kerala):</b> Incorrect. Kerala had a population density of 860 persons/km² in Census 2011, placing it third among major states behind Bihar and West Bengal.<br>• <b>Option D (Uttar Pradesh):</b> Incorrect. Uttar Pradesh is the most populous state by total headcount (~19.98 crore), but its population density is 829 persons/km², ranking fourth among major states.",
+      "hi": "• <b>विकल्प A (दिल्‍ली):</b> गलत है क्योंकि प्रश्न में विशेष रूप से 'राज्य' पूछा गया है। दिल्ली एक राष्ट्रीय राजधानी क्षेत्र / केंद्र शासित प्रदेश है, पूर्ण राज्य नहीं, हालांकि इसका घनत्व समग्र रूप से सर्वाधिक (11,320 व्यक्ति/वर्ग किमी) है।<br>• <b>विकल्प B (पश्चिम बंगाल):</b> गलत है; पश्चिम बंगाल 1991 और 2001 की जनगणना में प्रथम था, परंतु 2011 में 1,028 व्यक्ति/वर्ग किमी के साथ दूसरे स्थान पर खिसक गया।<br>• <b>विकल्प C (केरल):</b> गलत है; जनगणना 2011 में केरल का जनसंख्या घनत्व 860 व्यक्ति/वर्ग किमी था, जो बिहार और पश्चिम बंगाल के बाद तीसरे स्थान पर था।<br>• <b>विकल्प D (उत्तर प्रदेश):</b> गलत है; उत्तर प्रदेश कुल आबादी (~19.98 करोड़) में सबसे बड़ा राज्य है, परंतु इसका घनत्व 829 व्यक्ति/वर्ग किमी है, जो प्रमुख राज्यों में चौथे स्थान पर आता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Top States by Density (Census 2011):</b> 1. Bihar (1,106 persons/km²), 2. West Bengal (1,028), 3. Kerala (860), 4. Uttar Pradesh (829).<br>• <b>Lowest Density:</b> Arunachal Pradesh is the lowest among states (17 persons/km²), while Andaman & Nicobar Islands (46) is the lowest among UTs (excluding Ladakh post-2019 reorganization, which has ~5 persons/km²).<br>• <b>Bihar District Benchmarks:</b> Highest density is in Sheohar (1,880 persons/km²), followed by Patna (1,823). Lowest density in Bihar is in Kaimur/Bhabhua (488 persons/km²).<br><b>Confusion Killer:</b><br>• <b>State vs UT vs Overall:</b> Highest State density = Bihar (1,106) | Highest UT & Overall density = NCT of Delhi (11,320) | Lowest State density = Arunachal Pradesh (17) | Lowest overall unit = Ladakh (approx 5).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Absolute Population vs Population Density</b> [BPSC / CDS / SSC CGL]<br><b>Myth:</b> Selecting Uttar Pradesh because it has the largest total population in India.<br><b>Reality:</b> Uttar Pradesh has the highest absolute population (~19.98 crore), but its vast area gives it a density of 829 persons/km², far below Bihar's 1,106 persons/km².<br><b>Trap 2: State vs Territory Phrasing Trap</b> [BPSC / UPPSC]<br><b>Myth:</b> Picking Delhi immediately when seeing the word 'highest population density'.<br><b>Reality:</b> If the question specifies <b>State</b>, the answer is Bihar; if it specifies <b>UT or Overall India</b>, the answer is Delhi.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>घनत्व के अनुसार शीर्ष राज्य (2011):</b> 1. बिहार (1,106 व्यक्ति/वर्ग किमी), 2. पश्चिम बंगाल (1,028), 3. केरल (860), 4. उत्तर प्रदेश (829)।<br>• <b>न्यूनतम घनत्व:</b> राज्यों में अरुणाचल प्रदेश सबसे कम (17 व्यक्ति/वर्ग किमी) है, जबकि केंद्र शासित प्रदेशों में अंडमान व निकोबार द्वीप समूह (46) सबसे कम था (2019 पुनर्गठन के बाद लद्दाख का घनत्व ~5 व्यक्ति/वर्ग किमी है)।<br>• <b>बिहार के जिले:</b> सर्वाधिक घनत्व शिवहर (1,880 व्यक्ति/वर्ग किमी) और पटना (1,823) में है। बिहार में सबसे कम घनत्व कैमूर/भभुआ (488 व्यक्ति/वर्ग किमी) में है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>राज्य बनाम केंद्र शासित प्रदेश:</b> सर्वोच्च राज्य घनत्व = बिहार (1,106) | सर्वोच्च केंद्र शासित प्रदेश व समग्र = दिल्ली (11,320) | न्यूनतम राज्य घनत्व = अरुणाचल प्रदेश (17) | न्यूनतम समग्र इकाई = लद्दाख (~5)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कुल जनसंख्या बनाम जनसंख्या घनत्व</b> [BPSC / CDS / SSC CGL]<br><b>भ्रम:</b> छात्र भारत में सबसे बड़ी आबादी देखकर उत्तर प्रदेश का चयन कर लेते हैं।<br><b>सत्य:</b> उत्तर प्रदेश में सबसे अधिक कुल जनसंख्या (~19.98 करोड़) है, परंतु इसका घनत्व 829 है, जो बिहार के 1,106 से बहुत कम है।<br><b>ट्रैप 2: 'राज्य' बनाम 'केंद्र शासित प्रदेश' का शब्द जाल</b> [BPSC / UPPSC]<br><b>भ्रम:</b> 'सर्वाधिक जनसंख्या घनत्व' देखते ही तुरंत दिल्ली को चुन लेना।<br><b>सत्य:</b> यदि प्रश्न में <b>राज्य</b> पूछा गया है, तो उत्तर बिहार होगा; यदि <b>केंद्र शासित प्रदेश या समग्र भारत</b> पूछा गया है, तब दिल्ली होगा।"
+    },
+    "didYouKnow": {
+      "en": "Between Census 2001 and Census 2011, India's overall national population density increased by 57 points from 325 to 382 persons per square kilometre. During this same decade, Bihar added 226 persons per square kilometre to overtake West Bengal.",
+      "hi": "2001 और 2011 की जनगणना के बीच भारत का राष्ट्रीय औसत जनसंख्या घनत्व 325 से 57 अंक बढ़कर 382 व्यक्ति प्रति वर्ग किमी हो गया। इसी दशक में बिहार ने 226 व्यक्ति प्रति वर्ग किमी जोड़कर पश्चिम बंगाल को पीछे छोड़ दिया।"
+    },
+    "isStarred": true,
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p44_1_19",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "According to the 2023 Census, which Indian state has the highest literacy rate?",
+      "hi": "2023 की जनगणना के अनुसार किस भारतीय राज्य में साक्षरता दर सबसे अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Himachal Pradesh",
+        "Goa",
+        "Mizoram",
+        "Kerala",
+        "None of the above"
+      ],
+      "hi": [
+        "हिमाचल प्रदेश",
+        "गोवा",
+        "मिजोरम",
+        "केरल",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Literacy Rate Defined:</b> In Indian Census methodology, the literacy rate is defined as the percentage of the population aged 7 years and above who can both read and write with understanding in any language.<br>• <b>Absence of 2023 Census & Starred Dispute:</b> The decennial Census of India scheduled for 2021 was postponed due to the COVID-19 pandemic and was not conducted in 2023. Because no official '2023 Census' exists, the commission marked this question as disputed/cancelled, making <b>None of the above</b> the technically correct choice.<br>• <b>Latest Official Status (2027):</b> As of 2027, Census 2011 remains the latest completed decennial census in India. In Census 2011, <b>Kerala</b> recorded the highest literacy rate in India at <b>94.00%</b> (Male: 96.11%, Female: 92.07%), followed by Lakshadweep (91.85%) and Mizoram (91.33%), while Bihar recorded the lowest literacy rate at 61.80%.",
+      "hi": "• <b>साक्षरता दर की परिभाषा:</b> भारतीय जनगणना पद्धति के अनुसार, 7 वर्ष और उससे अधिक आयु की कुल जनसंख्या में से किसी भी भाषा को समझ के साथ पढ़ने और लिखने में सक्षम जनसंख्या का प्रतिशत साक्षरता दर कहलाता है।<br>• <b>2023 जनगणना की अनुपस्थिति व विवाद:</b> भारत की वर्ष 2021 की दशकीय जनगणना को कोविड-19 महामारी के कारण स्थगित कर दिया गया था और वर्ष 2023 में कोई आधिकारिक जनगणना आयोजित नहीं हुई थी। अतः '2023 की जनगणना' अस्तित्व में न होने के कारण आयोग ने इसे विवादित माना, जिससे <b>उपर्युक्त में से कोई नहीं</b> सटीक उत्तर बनता है।<br>• <b>ताज़ा आधिकारिक स्थिति (2027):</b> 2027 तक जनगणना 2011 ही भारत की अंतिम प्रकाशित दशकीय जनगणना है। जनगणना 2011 के अनुसार <b>केरल</b> <b>94.00%</b> (पुरुष: 96.11%, महिला: 92.07%) के साथ शीर्ष पर था, जिसके बाद लक्षद्वीप (91.85%) और मिजोरम (91.33%) का स्थान था, जबकि बिहार 61.80% के साथ सबसे निचले पायदान पर था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Himachal Pradesh):</b> Incorrect. Himachal Pradesh recorded an 82.80% literacy rate in Census 2011, placing it 11th nationally, well behind Kerala and Mizoram.<br>• <b>Option B (Goa):</b> Incorrect. Goa ranked 4th overall with an 88.70% literacy rate in Census 2011, trailing Kerala, Lakshadweep, and Mizoram.<br>• <b>Option C (Mizoram):</b> Incorrect. Mizoram recorded 91.33% literacy in Census 2011, securing the 2nd position among states and 3rd overall behind Kerala and Lakshadweep.<br>• <b>Option D (Kerala):</b> Incorrect under the exact phrasing of the prompt because Kerala holds the top spot according to Census 2011 (94.00%), but no official '2023 Census' was ever conducted in India.",
+      "hi": "• <b>विकल्प A (हिमाचल प्रदेश):</b> गलत है; जनगणना 2011 में हिमाचल प्रदेश की साक्षरता दर 82.80% थी, जो राष्ट्रीय स्तर पर 11वें स्थान पर थी।<br>• <b>विकल्प B (गोवा):</b> गलत है; गोवा 88.70% साक्षरता दर के साथ केरल, लक्षद्वीप और मिजोरम के बाद चौथे स्थान पर था।<br>• <b>विकल्प C (मिजोरम):</b> गलत है; मिजोरम 91.33% साक्षरता दर के साथ राज्यों में दूसरे और समग्र रूप से लक्षद्वीप के बाद तीसरे स्थान पर था।<br>• <b>विकल्प D (केरल):</b> प्रश्न के संदर्भ में गलत है; हालांकि केरल 2011 की जनगणना में 94.00% के साथ शीर्ष पर था, लेकिन भारत में '2023 की जनगणना' नाम से कोई आधिकारिक जनगणना कभी हुई ही नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Census 2011 Literacy Hierarchy:</b> Top 3 States/UTs are Kerala (94.00%), Lakshadweep (91.85%), and Mizoram (91.33%). The bottom 3 are Bihar (61.80%), Arunachal Pradesh (65.38%), and Rajasthan (66.11%).<br>• <b>National Average:</b> India's overall literacy rate in Census 2011 was 74.04% (Males: 82.14%, Females: 65.46%, creating a gender gap of 16.68%).<br>• <b>Bihar Literacy Facts:</b> Bihar's total literacy was 61.80% (Male: 71.20%, Female: 51.50%). Rohtas district had the highest literacy (73.37%), while Purnia had the lowest overall (51.08%) and Saharsa had the lowest female literacy (41.68%).<br><b>Confusion Killer:</b><br>• <b>Crude vs Effective Literacy Rate:</b> Crude Literacy Rate calculates literates over the <i>entire population</i> including newborns, whereas Effective Literacy Rate (the official standard used by the Registrar General of India since 1991) calculates literates over the population <i>aged 7 years and older</i>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Highest Literacy in States vs Union Territories</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants frequently assume Lakshadweep is the highest overall territory in India.<br><b>Reality:</b> Kerala (94.00%) leads all States and UTs combined; Lakshadweep (91.85%) is #1 strictly among Union Territories.<br><b>Trap 2: Lowest Male vs Lowest Female Literacy in Bihar</b> [BPSC / Bihar SI]<br><b>Myth:</b> Assuming Purnia is lowest across both male and female literacy.<br><b>Reality:</b> Purnia has the lowest overall (51.08%) and lowest male literacy (59.06%), but <b>Saharsa</b> has the lowest female literacy (41.68%) in Bihar.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जनगणना 2011 साक्षरता पदानुक्रम:</b> शीर्ष 3 राज्य/केंद्र शासित प्रदेश केरल (94.00%), लक्षद्वीप (91.85%) और मिजोरम (91.33%) हैं। सबसे निचले 3 राज्य बिहार (61.80%), अरुणाचल प्रदेश (65.38%) और राजस्थान (66.11%) हैं।<br>• <b>राष्ट्रीय औसत:</b> 2011 की जनगणना में भारत की कुल साक्षरता दर 74.04% थी (पुरुष: 82.14%, महिला: 65.46%, लिंग अंतराल: 16.68%)।<br>• <b>बिहार साक्षरता तथ्य:</b> बिहार की कुल साक्षरता 61.80% थी (पुरुष: 71.20%, महिला: 51.50%)। रोहतास में सर्वाधिक साक्षरता (73.37%) थी, जबकि पूर्णिया में सबसे कम कुल साक्षरता (51.08%) और सहरसा में सबसे कम महिला साक्षरता (41.68%) दर्ज की गई थी।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सकल बनाम प्रभावी साक्षरता दर:</b> सकल साक्षरता दर की गणना कुल नवजातों सहित <i>पूरी जनसंख्या</i> पर की जाती है, जबकि प्रभावी साक्षरता दर (1991 से भारत के महापंजीयक द्वारा प्रयुक्त मानक) की गणना केवल <i>7 वर्ष और उससे अधिक आयु</i> के व्यक्तियों पर की जाती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राज्यों बनाम केंद्र शासित प्रदेशों में साक्षरता</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र अक्सर लक्षद्वीप को पूरे भारत में सर्वोच्च मान लेते हैं।<br><b>सत्य:</b> राज्यों और केंद्र शासित प्रदेशों दोनों में केरल (94.00%) शीर्ष पर है; लक्षद्वीप (91.85%) केवल केंद्र शासित प्रदेशों में प्रथम है।<br><b>ट्रैप 2: बिहार में न्यूनतम पुरुष बनाम न्यूनतम महिला साक्षरता</b> [BPSC / Bihar SI]<br><b>भ्रम:</b> छात्र मानते हैं कि पूर्णिया में पुरुष और महिला दोनों साक्षरता सबसे कम है।<br><b>सत्य:</b> पूर्णिया में कुल साक्षरता (51.08%) और पुरुष साक्षरता (59.06%) न्यूनतम है, परंतु बिहार में सबसे कम महिला साक्षरता <b>सहरसा</b> (41.68%) में दर्ज की गई थी।"
+    },
+    "didYouKnow": {
+      "en": "Prior to the 1991 Census, India defined literacy based on the population aged 5 and above. The threshold was raised to age 7 in 1991 to align strictly with UNESCO standards and primary schooling completion norms.",
+      "hi": "1991 की जनगणना से पहले भारत में 5 वर्ष और उससे अधिक आयु की जनसंख्या के आधार पर साक्षरता तय होती थी। यूनेस्को मानकों और प्राथमिक शिक्षा मानदंडों के अनुरूप इसे 1991 में बढ़ाकर 7 वर्ष किया गया।"
+    },
+    "isStarred": true,
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p44_3_21",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census, which of the following religious groups recorded the highest literacy rate percentage?",
+      "hi": "2011 की जनगणना के अनुसार, निम्नलिखित में से किस धार्मिक समूह में सर्वाधिक साक्षरता दर प्रतिशत दर्ज की गई है?"
+    },
+    "options": {
+      "en": [
+        "Christian",
+        "Hindu",
+        "Sikh",
+        "Jain",
+        "More than one of the above"
+      ],
+      "hi": [
+        "ईसाई",
+        "हिंदू",
+        "सिख",
+        "जैन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Literacy Rate Defined:</b> In Indian Census methodology, the literacy rate is defined as the percentage of the population aged 7 years and above who can both read and write with understanding in any language.<br>• <b>Religious Communities Literacy Standing (Census 2011):</b> The <b>Jain</b> community recorded the highest literacy rate among all religious groups in India at an astounding <b>94.9%</b> (with male literacy at 97.4% and female literacy at 92.5%). Christian literacy ranked second at 84.5%, followed by Buddhists at 79.8%, Sikhs at 75.4%, Hindus at 73.3%, and Muslims at 68.5% (against the national average of 74.04%).<br>• <b>Latest Official Status (2027):</b> As of 2027, Census 2011 remains the latest completed decennial census in India; Jains continue to maintain the highest documented literacy and female literacy rate among all major religious communities.",
+      "hi": "• <b>साक्षरता दर की परिभाषा:</b> भारतीय जनगणना पद्धति के अनुसार 7 वर्ष या उससे अधिक आयु का वह व्यक्ति जो किसी भी भाषा को समझकर पढ़ और लिख सकता है, साक्षर माना जाता है।<br>• <b>धार्मिक समुदायों की साक्षरता दर (जनगणना 2011):</b> भारत के सभी धार्मिक समुदायों में <b>जैन</b> समुदाय में सर्वाधिक <b>94.9%</b> साक्षरता दर दर्ज की गई (पुरुष साक्षरता 97.4% और महिला साक्षरता 92.5%)। ईसाइयों की साक्षरता 84.5% के साथ दूसरे, बौद्ध 79.8% के साथ तीसरे, सिख 75.4% के साथ चौथे, हिंदू 73.3% के साथ पाँचवें और मुस्लिम 68.5% के साथ छठे स्थान पर रहे (राष्ट्रीय औसत 74.04% था)।<br>• <b>ताज़ा आधिकारिक स्थिति (2027):</b> 2027 तक जनगणना 2011 ही भारत की अंतिम प्रकाशित दशकीय जनगणना है; सभी आधिकारिक रिपोर्टों में जैन समुदाय ही सर्वाधिक साक्षर धार्मिक समूह के रूप में मान्य है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Christian):</b> Christians recorded an 84.5% literacy rate (female literacy 82.2%), which is well above the national average (74.04%) and ranks second overall, but remains over 10 percentage points behind Jains.<br>• <b>Option B (Hindu):</b> Hindus recorded a literacy rate of 73.3% (male 81.6%, female 64.3%), slightly below the national aggregate average.<br>• <b>Option C (Sikh):</b> Sikhs recorded a 75.4% literacy rate (male 80.0%, female 70.3%), ranking fourth among the six major recognized religious groups.<br>• <b>Option E (More than one of the above):</b> Incorrect because the Jain community exclusively achieved the highest literacy percentage.",
+      "hi": "• <b>विकल्प A (ईसाई):</b> ईसाई समुदाय की साक्षरता दर 84.5% (महिला साक्षरता 82.2%) दर्ज की गई, जो राष्ट्रीय औसत से बेहतर और दूसरे स्थान पर है, किंतु जैन समुदाय से 10% से अधिक पीछे है।<br>• <b>विकल्प B (हिंदू):</b> हिंदू समुदाय की साक्षरता दर 73.3% (पुरुष 81.6%, महिला 64.3%) रही, जो राष्ट्रीय औसत से थोड़ी कम है।<br>• <b>विकल्प C (सिख):</b> सिख समुदाय की साक्षरता दर 75.4% रही, जो प्रमुख धार्मिक समूहों में चौथे स्थान पर आती है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि जैन समुदाय अकेले स्पष्ट रूप से शीर्ष स्थान पर है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Religious Literacy Hierarchy (Census 2011):</b> Jain (94.9%) → Christian (84.5%) → Buddhist (79.8%) → Sikh (75.4%) → Hindu (73.3%) → Muslim (68.5%).<br>• <b>Female Literacy Leader:</b> The Jain community also holds the highest female literacy rate in India at <b>92.5%</b> (followed by Christians at 82.2%).<br>• <b>National Census 2011 Literacy Rate:</b> India overall = <b>74.04%</b> (Male = 82.14%, Female = 65.46%; Gender Gap = 16.68%). Bihar had the lowest state literacy rate at <b>61.80%</b> (Male 71.20%, Female 51.50%).<br><b>Confusion Killer:</b><br>• <b>Highest Literacy Religious Group</b> = Jain (94.9%) vs <b>Highest Literacy State</b> = Kerala (94.00%) vs <b>Highest Literacy UT</b> = Lakshadweep (91.85%).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Christian Missionary School' Preconception</b> [BPSC / State PCS]<br><b>Myth:</b> Candidates intuitively select Christians assuming missionary educational institutions ensure the top rank.<br><b>Reality:</b> While Christians rank high (84.5%, 2nd), Jains lead overwhelmingly at 94.9% due to centuries of urban mercantile traditions and near-universal educational attainment across both genders.<br><b>Trap 2: Absolute Literates vs Literacy Rate</b> [BPSC / CDS]<br><b>Myth:</b> Confusing community literacy percentages with total volume of literate citizens.<br><b>Reality:</b> Jains constitute only 0.4% (~45 lakh) of India's population but have the highest literacy <i>rate</i> (94.9%); Hindus represent the vast majority of absolute literate individuals in India.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>धार्मिक साक्षरता का सही क्रम (2011):</b> जैन (94.9%) → ईसाई (84.5%) → बौद्ध (79.8%) → सिख (75.4%) → हिंदू (73.3%) → मुस्लिम (68.5%)।<br>• <b>महिला साक्षरता में शीर्ष:</b> जैन समुदाय में महिला साक्षरता दर भी भारत में सर्वाधिक <b>92.5%</b> है (ईसाई महिलाओं में 82.2%)।<br>• <b>राष्ट्रीय साक्षरता दर (2011):</b> भारत = <b>74.04%</b> (पुरुष = 82.14%, महिला = 65.46%; लैंगिक अंतर = 16.68%)। बिहार <b>61.80%</b> साक्षरता (पुरुष 71.20%, महिला 51.50%) के साथ राज्यों में सबसे निचले पायदान पर था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सर्वाधिक साक्षर धार्मिक समूह</b> = जैन (94.9%) बनाम <b>सर्वाधिक साक्षर राज्य</b> = केरल (94.00%) बनाम <b>सर्वाधिक साक्षर केंद्र शासित प्रदेश</b> = लक्षद्वीप (91.85%)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'ईसाई मिशनरी' का सहज अनुमान भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र मिशनरी स्कूलों के प्रभाव को देखकर अनुमान से ईसाई समुदाय को शीर्ष पर मान लेते हैं।<br><b>सत्य:</b> ईसाई समुदाय 84.5% के साथ दूसरे स्थान पर है, जबकि जैन समुदाय 94.9% के साथ निर्विवाद रूप से प्रथम स्थान पर है।<br><b>ट्रैप 2: कुल साक्षर संख्या बनाम साक्षरता दर का अंतर</b> [BPSC / CDS]<br><b>भ्रम:</b> जनसंख्या के आकार और साक्षरता प्रतिशत को मिला देना।<br><b>सत्य:</b> जैन समुदाय भारत की कुल आबादी का मात्र 0.4% (~45 लाख) है किंतु उनकी साक्षरता <i>दर</i> (94.9%) देश में सर्वोच्च है; कुल साक्षर व्यक्तियों की पूर्ण संख्या में हिंदू शीर्ष पर हैं।"
+    },
+    "didYouKnow": {
+      "en": "Census 2011 data also revealed that the Jain community is India's most urbanized religious group, with nearly 80% of its population residing in urban agglomerations, compared to the national urbanization average of just 31.16%.",
+      "hi": "जनगणना 2011 के आँकड़ों के अनुसार जैन समुदाय भारत का सबसे अधिक नगरीकृत धार्मिक समूह भी है, जिसकी लगभग 80% आबादी शहरों में निवास करती है, जबकि राष्ट्रीय स्तर पर नगरीकरण का औसत मात्र 31.16% है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p44_4_22",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census of India, which is the largest Scheduled Tribe?",
+      "hi": "भारत की जनगणना, 2011 के अनुसार, सबसे अधिक अनुसूचित जनजाति कौन है?"
+    },
+    "options": {
+      "en": [
+        "Santhal",
+        "Kol",
+        "Bhil",
+        "Gond",
+        "More than one of the above"
+      ],
+      "hi": [
+        "संथाल",
+        "कोल",
+        "भील",
+        "गोंड",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Scheduled Tribe (ST) Demographics Defined:</b> Article 366(25) defines Scheduled Tribes as communities specified under Article 342 possessing primitive traits, distinctive culture, geographical isolation, and socio-economic backwardness.<br>• <b>Census 2011 Verified Rankings:</b> As per the official 2011 Census enumeration, the <b>Bhil</b> community is the largest tribal group in India with a recorded population of approximately <b>1.71 crore (17,071,049)</b>, constituting roughly <b>37.7%</b> of India's total Scheduled Tribe population. They are distributed primarily across Rajasthan, Gujarat, Madhya Pradesh, and Maharashtra. The <b>Gond</b> community ranks second with approximately <b>1.33 crore (13,256,928)</b> members, followed by Santhal (third, ~65.7 lakh).<br>• <b>Latest Official Status (2027):</b> As of 2027, Census 2011 remains the latest completed decennial census in India; the Bhil tribe remains officially designated as India's single largest Scheduled Tribe community.",
+      "hi": "• <b>अनुसूचित जनजाति (ST) का संवैधानिक आधार:</b> संविधान का अनुच्छेद 366(25) उन समुदायों को ST मानता है जो अनुच्छेद 342 के तहत विशिष्ट संस्कृति, भौगोलिक अलगाव और सामाजिक-आर्थिक पिछड़ेपन के आधार पर अधिसूचित हैं।<br>• <b>जनगणना 2011 के आधिकारिक आँकड़े:</b> 2011 की जनगणना के अनुसार <b>भील</b> समुदाय लगभग <b>1.71 करोड़ (1,70,71,049)</b> की आबादी के साथ भारत का सबसे बड़ा जनजातीय समूह है, जो देश की कुल ST आबादी का लगभग <b>37.7%</b> है। इनका मुख्य विस्तार राजस्थान, गुजरात, मध्य प्रदेश और महाराष्ट्र में है। दूसरे स्थान पर <b>गोंड</b> समुदाय (~1.33 करोड़) और तीसरे स्थान पर संथाल समुदाय (~65.7 लाख) आता है।<br>• <b>ताज़ा आधिकारिक स्थिति (2027):</b> 2027 तक जनगणना 2011 ही भारत की अंतिम प्रकाशित दशकीय जनगणना है; आधिकारिक सांख्यिकी में भील जनजाति ही भारत की सबसे बड़ी अनुसूचित जनजाति बनी हुई है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Santhal):</b> Santhals are the third-largest Scheduled Tribe in India (~65.7 lakh) and the largest tribal group in Jharkhand, West Bengal, and Odisha, but their population is less than half that of the Bhils.<br>• <b>Option B (Kol):</b> The Kol tribe, concentrated in Madhya Pradesh, Uttar Pradesh, and Bihar, has a significantly smaller population (~10 lakh) compared to the Bhils.<br>• <b>Option D (Gond):</b> Gonds held the top spot in older 20th-century surveys, but in Census 2011 they ranked second (~1.33 crore) behind the Bhils (~1.71 crore).<br>• <b>Option E (More than one of the above):</b> Incorrect because the Bhil tribe uniquely holds the first position.",
+      "hi": "• <b>विकल्प A (संथाल):</b> संथाल भारत की तीसरी सबसे बड़ी जनजाति (~65.7 लाख) है और यह झारखंड, पश्चिम बंगाल और ओडिशा का सबसे बड़ा जनजातीय समूह है, किंतु इसकी संख्या भीलों की तुलना में आधी से भी कम है।<br>• <b>विकल्प B (कोल):</b> कोल जनजाति मुख्य रूप से मध्य प्रदेश, उत्तर प्रदेश और बिहार में पाई जाती है और इसकी आबादी (~10 लाख) भीलों की तुलना में अत्यंत कम है।<br>• <b>विकल्प D (गोंड):</b> 20वीं सदी के पुराने सर्वेक्षणों में गोंड शीर्ष पर थे, किंतु 2011 की जनगणना में यह ~1.33 करोड़ की आबादी के साथ दूसरे स्थान पर आ गए।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि भील जनजाति स्पष्ट रूप से अकेले शीर्ष स्थान पर है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Top 3 Tribes by Population in India (Census 2011):</b> 1st: Bhil (~1.71 crore) → 2nd: Gond (~1.33 crore) → 3rd: Santhal (~65.7 lakh).<br>• <b>Particularly Vulnerable Tribal Groups (PVTGs):</b> India has <b>75 PVTGs</b> identified across 18 States and 1 UT (Odisha has the highest number of PVTGs with 13 groups).<br>• <b>Bihar Tribal Context:</b> Scheduled Tribes make up only <b>1.3%</b> of Bihar's population (Census 2011); the Santhal and Tharu are the most prominent tribal groups within Bihar.<br><b>Confusion Killer:</b><br>• <b>Largest Tribe in India</b> = Bhil (~1.71 crore) vs <b>Second Largest Tribe</b> = Gond (~1.33 crore) vs <b>Largest Tribe in Jharkhand/Bihar region</b> = Santhal.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The Outdated 'Gond as Largest Tribe' Trap</b> [BPSC / State PCS / SSC CGL]<br><b>Myth:</b> Older textbooks and pre-2011 general knowledge guides listed Gond as India's largest tribe.<br><b>Reality:</b> Census 2011 officially established that the Bhil population (1.71 crore) surpassed Gond (1.33 crore); marking Gond in current exams is an obsolete error.<br><b>Trap 2: State Concentration Trap</b> [BPSC / CDS]<br><b>Myth:</b> Assuming Bhils are confined to Rajasthan.<br><b>Reality:</b> Bhils are widely spread across western and central India—with Madhya Pradesh actually having the single largest state-level contingent of Bhils, followed by Gujarat and Rajasthan.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारत की शीर्ष 3 जनजातियाँ (जनगणना 2011):</b> 1st: भील (~1.71 करोड़) → 2nd: गोंड (~1.33 करोड़) → 3rd: संथाल (~65.7 लाख)।<br>• <b>विशेष रूप से कमज़ोर जनजातीय समूह (PVTGs):</b> भारत में 18 राज्यों और 1 UT में कुल <b>75 PVTGs</b> पहचाने गए हैं (ओडिशा में सर्वाधिक 13 PVTG समूह हैं)।<br>• <b>बिहार संदर्भ:</b> 2011 की जनगणना के अनुसार बिहार की कुल आबादी में ST हिस्सा मात्र <b>1.3%</b> है; बिहार में संथाल और थारू प्रमुख जनजातियाँ हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>भारत की सबसे बड़ी जनजाति</b> = भील (~1.71 करोड़) बनाम <b>दूसरी सबसे बड़ी जनजाति</b> = गोंड (~1.33 करोड़) बनाम <b>झारखंड/बिहार क्षेत्र की सबसे बड़ी जनजाति</b> = संथाल।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'गोंड सबसे बड़ी जनजाति है' का पुराना भ्रम</b> [BPSC / State PCS / SSC CGL]<br><b>भ्रम:</b> पुरानी सामान्य ज्ञान पुस्तकों में गोंड को सबसे बड़ा समूह बताया गया था, जिससे छात्र आज भी गोंड चुन लेते हैं।<br><b>सत्य:</b> 2011 की आधिकारिक जनगणना में भील जनजाति (1.71 करोड़) गोंड (1.33 करोड़) से आगे निकल चुकी है; वर्तमान परीक्षाओं में गोंड चुनना तथ्यात्मक रूप से गलत है।<br><b>ट्रैप 2: क्षेत्रीय विस्तार का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र भील जनजाति को केवल राजस्थान तक सीमित मान लेते हैं।<br><b>सत्य:</b> भील जनजाति पश्चिमी व मध्य भारत में विस्तृत है—मध्य प्रदेश में भीलों की राज्यवार सबसे बड़ी आबादी निवास करती है, जिसके बाद गुजरात और राजस्थान आते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The name 'Bhil' is derived from the Dravidian root word <i>Veel</i> or <i>Bilu</i>, meaning 'bow'—reflecting their ancient martial heritage and legendary expertise in archery documented since the classical Sanskrit epics.",
+      "hi": "'भील' शब्द की उत्पत्ति द्रविड़ भाषा के मूल शब्द <i>वील</i> (Veel) या <i>बीलू</i> से हुई है, जिसका अर्थ 'धनुष' होता है—यह उनकी प्राचीन धनुर्विद्या में अद्वितीय निपुणता और मार्शल परंपरा का प्रतीक है जिसका उल्लेख प्राचीन भारतीय महाकाव्यों में भी मिलता है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p44_5_23",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census, in which Indian state is the percentage of tribal population highest compared to its total population?",
+      "hi": "2011 की जनगणना के अनुसार, भारत के किस राज्य के आदिवासियों की आबादी का प्रतिशत उसकी कुल आबादी की तुलना में सबसे अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Arunachal Pradesh",
+        "Nagaland",
+        "Mizoram",
+        "Meghalaya",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अरुणाचल प्रदेश",
+        "नगालैंड",
+        "मिजोरम",
+        "मेघालय",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Tribal Proportion Defined:</b> The percentage share of Scheduled Tribe (ST) individuals relative to the total enumerated resident population within a state's administrative boundary.<br>• <b>State-Level Census 2011 Standings:</b> Among all 28 Indian States, <b>Mizoram</b> ranks first with <b>94.4%</b> of its total population (1,036,115 out of 1,097,206) classified as Scheduled Tribes, predominantly comprising the Mizo sub-tribes (Lushai, Hmar, Mara, Lai). Nagaland ranks second among states with 86.5%, followed by Meghalaya at 86.1% and Arunachal Pradesh at 68.8%.<br>• <b>Latest Official Status (2027):</b> As of 2027, Census 2011 remains the latest completed decennial census in India; Mizoram continues to hold the undisputed rank as the Indian state with the highest tribal percentage share.",
+      "hi": "• <b>आदिवासी जनसंख्या प्रतिशत:</b> किसी राज्य की कुल जनसंख्या में अनुसूचित जनजाति (ST) आबादी का आनुपातिक प्रतिशत हिस्सा।<br>• <b>जनगणना 2011 में राज्यों की स्थिति:</b> भारत के सभी राज्यों में <b>मिजोरम</b> अपनी कुल आबादी का सर्वाधिक <b>94.4%</b> (10,97,206 में से 10,36,115) आदिवासी जनसंख्या वाला राज्य है, जहाँ मुख्य रूप से मिज़ो समुदाय (लुशाई, हमार, मारा, लाई) निवास करते हैं। राज्यों में नगालैंड 86.5% के साथ दूसरे, मेघालय 86.1% के साथ तीसरे और अरुणाचल प्रदेश 68.8% के साथ चौथे स्थान पर है।<br>• <b>ताज़ा आधिकारिक स्थिति (2027):</b> 2027 तक जनगणना 2011 ही भारत की अंतिम प्रकाशित दशकीय जनगणना है; भारतीय राज्यों में मिजोरम का 94.4% आदिवासी अनुपात अब भी सर्वोच्च आधिकारिक मानक है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Arunachal Pradesh):</b> Scheduled Tribes comprise 68.8% of Arunachal Pradesh's population (prominent tribes include Nyishi, Apatani, Adi, Mishmi), which is significantly lower than Mizoram's 94.4%.<br>• <b>Option B (Nagaland):</b> Nagaland has an ST population share of 86.5% (comprising Angami, Ao, Sema, Konyak tribes), placing it second among Indian states but well behind Mizoram.<br>• <b>Option D (Meghalaya):</b> Meghalaya has an ST population share of 86.1% (predominantly Khasi, Garo, and Jaintia tribes), ranking third among states.<br>• <b>Option E (More than one of the above):</b> Incorrect because Mizoram singularly holds the highest percentage among all states.",
+      "hi": "• <b>विकल्प A (अरुणाचल प्रदेश):</b> अरुणाचल प्रदेश में ST आबादी कुल जनसंख्या का 68.8% है (प्रमुख जनजातियाँ: निशि, आपातानी, आदि, मिशमी), जो मिजोरम के 94.4% से काफी कम है।<br>• <b>विकल्प B (नगालैंड):</b> नगालैंड में ST आबादी 86.5% है (प्रमुख जनजातियाँ: अंगामी, आओ, सेमा, कोन्याक); यह राज्यों में दूसरे स्थान पर है किंतु मिजोरम से पीछे है।<br>• <b>विकल्प D (मेघालय):</b> मेघालय में ST आबादी का अनुपात 86.1% है (प्रमुख जनजातियाँ: खासी, गारो और जयंतिया), जो राज्यों में तीसरे स्थान पर आता है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि मिजोरम अकेले सभी राज्यों में उच्चतम प्रतिशत रखता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Top 4 States by ST Percentage:</b> Mizoram (94.4%) → Nagaland (86.5%) → Meghalaya (86.1%) → Arunachal Pradesh (68.8%).<br>• <b>Top UT by ST Percentage:</b> Lakshadweep leads all administrative units nationwide at <b>94.8%</b>.<br>• <b>Top State by Absolute ST Population:</b> Madhya Pradesh leads nationwide with <b>1.53 crore</b> tribal residents (~14.7% of India's total ST population).<br><b>Confusion Killer:</b><br>• <b>Highest ST % among States</b> = Mizoram (94.4%) vs <b>Highest ST % across all States & UTs</b> = Lakshadweep (94.8%) vs <b>Highest ST Count (Absolute)</b> = Madhya Pradesh (1.53 crore).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'State' vs 'Union Territory' Wording Trap</b> [BPSC / CDS]<br><b>Myth:</b> Candidates mark Lakshadweep even when the question specifically asks for the 'State' (राज्य).<br><b>Reality:</b> Lakshadweep is a Union Territory (94.8%); if the word 'State' is exclusively specified, Mizoram (94.4%) is the only valid answer.<br><b>Trap 2: Absolute Tribal Giant vs Density Leader</b> [BPSC / SSC CGL]<br><b>Myth:</b> Confusing Madhya Pradesh with Mizoram.<br><b>Reality:</b> MP has the most tribal individuals in total headcount (1.53 crore), but STs form only 21.1% of MP's state population, whereas in Mizoram they make up 94.4%.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ST प्रतिशत में शीर्ष 4 राज्य:</b> मिजोरम (94.4%) → नगालैंड (86.5%) → मेघालय (86.1%) → अरुणाचल प्रदेश (68.8%)।<br>• <b>ST प्रतिशत में शीर्ष UT:</b> लक्षद्वीप <b>94.8%</b> के साथ समग्र देश में प्रथम है।<br>• <b>सर्वाधिक पूर्ण ST जनसंख्या वाला राज्य:</b> मध्य प्रदेश <b>1.53 करोड़</b> आदिवासी आबादी के साथ देश में शीर्ष पर है (भारत की कुल ST आबादी का ~14.7%)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>राज्यों में सर्वाधिक ST %</b> = मिजोरम (94.4%) बनाम <b>समग्र देश (राज्य + UT) में सर्वाधिक ST %</b> = लक्षद्वीप (94.8%) बनाम <b>सर्वाधिक ST आबादी (संख्या में)</b> = मध्य प्रदेश (1.53 करोड़)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'राज्य' बनाम 'केंद्र शासित प्रदेश' का शब्द-जाल</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र प्रश्न में 'राज्य' लिखा होने पर भी लक्षद्वीप को सही मान लेते हैं।<br><b>सत्य:</b> लक्षद्वीप एक केंद्र शासित प्रदेश (94.8%) है; यदि प्रश्न में केवल 'राज्य' पूछा गया है तो मिजोरम (94.4%) ही एकमात्र सही उत्तर होगा।<br><b>ट्रैप 2: पूर्ण जनसंख्या बनाम प्रतिशत का घालमेल</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> मध्य प्रदेश और मिजोरम में भ्रमित होना।<br><b>सत्य:</b> मध्य प्रदेश में आदिवासियों की कुल संख्या सबसे अधिक (1.53 करोड़) है, किंतु वहाँ ST का अनुपात मात्र 21.1% है, जबकि मिजोरम में यह 94.4% है।"
+    },
+    "didYouKnow": {
+      "en": "Mizoram was formerly known as the Lushai Hills District of Assam; it was carved out as a Union Territory in 1972 and attained full Statehood on 20 February 1987 following the historic 1986 Mizo Peace Accord signed under the Rajiv Gandhi administration.",
+      "hi": "मिजोरम को पहले असम के 'लुशाई हिल्स ज़िले' के रूप में जाना जाता था; 1972 में इसे केंद्र शासित प्रदेश बनाया गया और 1986 के ऐतिहासिक मिज़ो शांति समझौते के बाद 20 फ़रवरी 1987 को इसे पूर्ण राज्य का दर्जा प्राप्त हुआ।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p44_6_24",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO (Pre)",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO (Pre)",
+    "difficulty": "Hard",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census, which Indian state/union territory has the highest percentage of Scheduled Caste and Scheduled Tribe population respectively in their total population?",
+      "hi": "भारत के वे राज्य/केंद्र शासित प्रदेश, जहां 2011 की जनगणना के अनुसार, अनुसूचित जाति और अनुसूचित जनजाति जनसंख्या का प्रतिशत उनकी कुल जनसंख्या में सबसे अधिक है/हैं-"
+    },
+    "options": {
+      "en": [
+        "Uttar Pradesh and Mizoram",
+        "West Bengal and Nagaland",
+        "Punjab and Lakshadweep",
+        "Bihar and Meghalaya",
+        "More than one of the above"
+      ],
+      "hi": [
+        "उत्तर प्रदेश और मिजोरम",
+        "पश्चिम बंगाल और नगालैण्ड",
+        "पंजाब और लक्षद्वीप",
+        "बिहार और मेघालय",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Scheduled Caste (SC) & Scheduled Tribe (ST) Proportions Defined:</b> Proportionate population measures the percentage share of marginalized communities relative to the total population living within a specific administrative boundary, reflecting local demographic concentration.<br>• <b>Census 2011 Verified Metrics:</b> Among all States and Union Territories, <b>Punjab</b> recorded the highest proportion of Scheduled Castes at <b>31.9%</b> of its total population (followed by Himachal Pradesh at 25.2% and West Bengal at 23.5%), while the Union Territory of <b>Lakshadweep</b> recorded the highest proportion of Scheduled Tribes at <b>94.8%</b> (followed closely by the State of Mizoram at 94.4%).<br>• <b>Latest Official Status (2027):</b> As of 2027, Census 2011 remains the latest completed decennial census in India; official administrative records continue to use Punjab (31.9% SC) and Lakshadweep (94.8% ST) as the definitive national statistical benchmarks for highest proportionate demographic share.",
+      "hi": "• <b>अनुसूचित जाति (SC) और अनुसूचित जनजाति (ST) अनुपात:</b> यह किसी राज्य या केंद्र शासित प्रदेश की कुल आबादी में संबंधित सामाजिक वर्ग के प्रतिशत हिस्से को दर्शाता है, जिससे उनकी जनसांख्यिकीय सघनता का पता चलता है।<br>• <b>जनगणना 2011 के आधिकारिक आँकड़े:</b> सभी राज्यों और केंद्र शासित प्रदेशों में <b>पंजाब</b> में कुल आबादी का सर्वाधिक <b>31.9%</b> अनुसूचित जाति (SC) हिस्सा दर्ज किया गया (इसके बाद हिमाचल प्रदेश 25.2% और पश्चिम बंगाल 23.5%), जबकि केंद्र शासित प्रदेश <b>लक्षद्वीप</b> में सर्वाधिक <b>94.8%</b> अनुसूचित जनजाति (ST) अनुपात दर्ज किया गया (राज्यों में मिजोरम 94.4% पर शीर्ष रहा)।<br>• <b>ताज़ा आधिकारिक स्थिति (2027):</b> 2027 तक जनगणना 2011 ही भारत की अंतिम प्रकाशित और आधिकारिक दशकीय जनगणना है; सभी प्रतियोगी परीक्षाओं और नीतिगत दस्तावेज़ों में पंजाब (31.9% SC) और लक्षद्वीप (94.8% ST) ही उच्चतम प्रतिशत अनुपात के रूप में मान्य मानक हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Uttar Pradesh and Mizoram):</b> Uttar Pradesh holds the highest <i>absolute</i> SC population in India (~4.14 crore; 20.5% of total Indian SCs), but its internal SC proportion is only 20.7%, far lower than Punjab's 31.9%; Mizoram is the top <i>State</i> for ST proportion (94.4%), but ranks below Lakshadweep (94.8%) among all States/UTs combined.<br>• <b>Option B (West Bengal and Nagaland):</b> West Bengal has the second-largest absolute SC population (~2.15 crore) and an SC proportion of 23.5%, trailing Punjab; Nagaland has an ST proportion of 86.5%, well below Lakshadweep's 94.8%.<br>• <b>Option D (Bihar and Meghalaya):</b> Bihar's SC population proportion stands at 15.9% (ranking 15th nationally), while Meghalaya's ST proportion is 86.1%, trailing behind Lakshadweep and Mizoram.<br>• <b>Option E (More than one of the above):</b> Incorrect because only Option C accurately pairs the single highest SC territory and single highest ST territory.",
+      "hi": "• <b>विकल्प A (उत्तर प्रदेश और मिजोरम):</b> उत्तर प्रदेश में भारत की सर्वाधिक <i>पूर्ण संख्या</i> में SC आबादी (~4.14 करोड़) निवास करती है, लेकिन राज्य की कुल आबादी में इसका प्रतिशत केवल 20.7% है जो पंजाब (31.9%) से कम है; मिजोरम राज्यों में ST प्रतिशत (94.4%) में शीर्ष पर है किंतु समग्र रूप से लक्षद्वीप (94.8%) से पीछे है।<br>• <b>विकल्प B (पश्चिम बंगाल और नगालैण्ड):</b> पश्चिम बंगाल में SC आबादी का अनुपात 23.5% है जो पंजाब से कम है; नगालैंड में ST अनुपात 86.5% है जो लक्षद्वीप से काफी कम है।<br>• <b>विकल्प D (बिहार और मेघालय):</b> बिहार में SC आबादी का अनुपात मात्र 15.9% है, जबकि मेघालय में ST अनुपात 86.1% है, जो लक्षद्वीप और मिजोरम दोनों से कम है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि केवल विकल्प C ही सही और सटीक शीर्ष युग्म प्रस्तुत करता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Zero SC States & UTs:</b> No Scheduled Castes are notified in Nagaland, Arunachal Pradesh, Lakshadweep, and Andaman & Nicobar Islands.<br>• <b>Zero ST States & UTs:</b> No Scheduled Tribes are notified in Punjab, Haryana, Delhi, Chandigarh, and Puducherry.<br>• <b>National Census 2011 Benchmarks:</b> SCs constitute <b>16.6%</b> (20.14 crore) and STs constitute <b>8.6%</b> (10.43 crore) of India's total population.<br><b>Confusion Killer:</b><br>• <b>Highest SC Absolute Count</b> (Uttar Pradesh: ~4.14 crore) vs <b>Highest SC Percentage</b> (Punjab: 31.9%) vs <b>Highest ST Absolute Count</b> (Madhya Pradesh: ~1.53 crore) vs <b>Highest ST Percentage overall</b> (Lakshadweep: 94.8%) vs <b>Highest ST Percentage among States</b> (Mizoram: 94.4%).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Absolute Numbers vs Proportional Percentages</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants pick Uttar Pradesh for SC and Madhya Pradesh for ST whenever 'highest' appears in the question stem.<br><b>Reality:</b> UP and MP lead in <i>absolute volume</i> (sheer headcount), but Punjab and Lakshadweep/Mizoram lead in <i>proportionate percentage</i> of their total populations.<br><b>Trap 2: State vs State/UT Scope Trap</b> [BPSC / CDS]<br><b>Myth:</b> Assuming Mizoram is always the correct top ST proportion answer.<br><b>Reality:</b> If the question asks for 'State only', Mizoram (94.4%) is correct; if it asks for 'State or Union Territory', Lakshadweep (94.8%) takes the top spot.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>शून्य SC वाले राज्य व UT:</b> नगालैंड, अरुणाचल प्रदेश, लक्षद्वीप तथा अंडमान और निकोबार द्वीप समूह में कोई अनुसूचित जाति अधिसूचित नहीं है।<br>• <b>शून्य ST वाले राज्य व UT:</b> पंजाब, हरियाणा, दिल्ली, चंडीगढ़ तथा पुडुचेरी में कोई अनुसूचित जनजाति अधिसूचित नहीं है।<br>• <b>अखिल भारतीय अनुपात (2011):</b> भारत की कुल आबादी में अनुसूचित जाति (SC) का हिस्सा <b>16.6%</b> (20.14 करोड़) और अनुसूचित जनजाति (ST) का हिस्सा <b>8.6%</b> (10.43 करोड़) है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सर्वाधिक SC जनसंख्या (संख्या में)</b> (उत्तर प्रदेश: ~4.14 करोड़) बनाम <b>सर्वाधिक SC प्रतिशत</b> (पंजाब: 31.9%) बनाम <b>सर्वाधिक ST जनसंख्या (संख्या में)</b> (मध्य प्रदेश: ~1.53 करोड़) बनाम <b>सर्वाधिक ST प्रतिशत (समग्र UT/राज्य)</b> (लक्षद्वीप: 94.8%) बनाम <b>सर्वाधिक ST प्रतिशत (केवल राज्य)</b> (मिजोरम: 94.4%)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पूर्ण संख्या बनाम प्रतिशत का भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र 'सर्वाधिक' शब्द देखते ही SC के लिए उत्तर प्रदेश और ST के लिए मध्य प्रदेश चुन लेते हैं।<br><b>सत्य:</b> UP और MP पूर्ण जनसंख्या (Headcount) में प्रथम हैं, जबकि पंजाब और लक्षद्वीप/मिजोरम अपनी कुल आबादी के प्रतिशत अनुपात में शीर्ष पर हैं।<br><b>ट्रैप 2: केवल राज्य बनाम राज्य/UT का दायरा</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र हमेशा ST प्रतिशत में मिजोरम को ही शीर्ष मान लेते हैं।<br><b>सत्य:</b> यदि प्रश्न में केवल 'राज्य' पूछा जाए तो मिजोरम (94.4%) सही उत्तर है, किंतु 'राज्य/केंद्र शासित प्रदेश' पूछने पर लक्षद्वीप (94.8%) शीर्ष पर आता है।"
+    },
+    "didYouKnow": {
+      "en": "Under Article 341 (for Scheduled Castes) and Article 342 (for Scheduled Tribes) of the Constitution of India, the President specifies groups as SC or ST with respect to a specific State or Union Territory; because notifications are territory-specific, a community recognized as an ST in Madhya Pradesh or Rajasthan is not automatically an ST if they migrate to Punjab or Delhi.",
+      "hi": "भारतीय संविधान के अनुच्छेद 341 (SC) और अनुच्छेद 342 (ST) के तहत राष्ट्रपति किसी विशिष्ट राज्य या केंद्र शासित प्रदेश के संदर्भ में जातियों और जनजातियों को अधिसूचित करते हैं; यह सूची राज्य-विशिष्ट होती है, इसलिए किसी एक राज्य में ST के रूप में मान्यता प्राप्त समुदाय दूसरे राज्य में स्वतः यह दर्जा प्राप्त नहीं करता।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p45_2_2",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Pre",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states is urbanization the highest?",
+      "hi": "निम्नलिखित में से किस राज्य में नगरीकरण सर्वाधिक है?"
+    },
+    "options": {
+      "en": [
+        "Goa",
+        "Maharashtra",
+        "Karnataka",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गोवा",
+        "महाराष्ट्र",
+        "कर्नाटक",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Urbanization Rate Defined:</b> The level of urbanization measures the percentage of a state's total population residing in Census-defined urban areas (Statutory Towns and Census Towns), reflecting a shift from primary agriculture toward manufacturing and services.<br>• <b>Census 2011 Verified Answer (BPSC TRE 1.0 2023):</b> Located along the narrow <b>Konkan coastal plain</b> between the Western Ghats and the Arabian Sea, <b>Goa</b> was India's most urbanized state in <b>Census 2011</b> at <b>62.17%</b>, outranking Mizoram (52.11%), Tamil Nadu (48.45%), Kerala (47.70%), and Maharashtra (45.22%), against the national average of <b>31.16%</b>.<br>• <b>Latest Official Update (2026–27):</b> As of 2027, <b>Census 2011</b> remains the latest completed decennial census in India. However, per 2026 state-level urban reclassification and projection updates, <b>Kerala</b> has surged to the top among states at <b>81.4%</b> urban population, closely followed by <b>Goa</b> at <b>78.9%</b>, whereas <b>Himachal Pradesh (10.4%)</b> and <b>Bihar (12.5%)</b> remain the least urbanized states; among UTs, <b>Delhi (97.5%)</b> and <b>Chandigarh (97.25%)</b> lead.",
+      "hi": "• <b>नगरीकरण दर का अर्थ:</b> नगरीकरण स्तर किसी राज्य की कुल जनसंख्या का वह प्रतिशत है जो जनगणना द्वारा परिभाषित शहरी क्षेत्रों (सांविधिक नगर एवं जनगणना नगर) में निवास करता है; यह कृषि से उद्योग व सेवा क्षेत्र की ओर आर्थिक बदलाव को दर्शाता है।<br>• <b>जनगणना 2011 का प्रामाणिक उत्तर (BPSC TRE 1.0 2023):</b> पश्चिमी घाट और अरब सागर के बीच संकीर्ण <b>कोंकण तटीय मैदान</b> पर स्थित <b>गोवा</b> जनगणना 2011 के अनुसार <b>62.17%</b> शहरी आबादी के साथ भारत का सर्वाधिक नगरीकृत राज्य था (राष्ट्रीय औसत <b>31.16%</b> से दोगुना), जो मिज़ोरम (52.11%), तमिलनाडु (48.45%), केरल (47.70%) और महाराष्ट्र (45.22%) से आगे रहा।<br>• <b>ताज़ा आधिकारिक आँकड़ा (2026–27):</b> 2027 तक <b>जनगणना 2011</b> ही भारत की अंतिम प्रकाशित दशकीय जनगणना है। तथापि 2026 के नवीनतम शहरी अनुमानों के अनुसार राज्यों में <b>केरल</b> (<b>81.4%</b>) शीर्ष पर पहुँच गया है और <b>गोवा</b> (<b>78.9%</b>) दूसरे स्थान पर है, जबकि <b>हिमाचल प्रदेश (10.4%)</b> तथा <b>बिहार (12.5%)</b> सबसे कम नगरीकृत राज्य बने हुए हैं; केंद्रशासित प्रदेशों में <b>दिल्ली (97.5%)</b> और <b>चंडीगढ़ (97.25%)</b> सर्वाधिक नगरीकृत हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Maharashtra):</b> Holds India's <b>largest absolute urban population</b> (~5.08 crore in Census 2011) anchored by the Mumbai–Pune–Nagpur belts, yet its urbanization percentage stood at <b>45.22%</b> (5th among states), below Goa's 62.17%.<br>• <b>Option C (Karnataka):</b> Despite Bengaluru's rapid IT expansion, Karnataka's Census 2011 urbanization level was <b>38.67%</b>, trailing both Goa and Maharashtra.<br>• <b>Option D (More than one of the above):</b> Incorrect because Goa holds a clear lead over Maharashtra and Karnataka in Census 2011 percentage urbanization.<br>• <b>Option E (None of the above):</b> Incorrect because Goa, the top-ranked state in Census 2011, is explicitly given at Option A.",
+      "hi": "• <b>विकल्प B (महाराष्ट्र):</b> जनगणना 2011 में कुल शहरी आबादी की संख्या (~5.08 करोड़) में महाराष्ट्र प्रथम था, लेकिन राज्य की बड़ी ग्रामीण आबादी के कारण इसका नगरीकरण प्रतिशत <b>45.22%</b> (राज्यों में 5वाँ) ही रहा, जो गोवा के 62.17% से कम है।<br>• <b>विकल्प C (कर्नाटक):</b> बेंगलुरु के तीव्र आईटी विकास के बावजूद जनगणना 2011 में कर्नाटक का नगरीकरण स्तर <b>38.67%</b> था, जो गोवा और महाराष्ट्र दोनों से पीछे है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत, क्योंकि जनगणना 2011 के प्रतिशत मानक में गोवा स्पष्ट रूप से शीर्ष पर है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत, क्योंकि विकल्प A में गोवा स्पष्ट रूप से मौजूद है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Census 2011 State Urbanization Extremes:</b> Highest States: <b>Goa (62.17%)</b> > Mizoram (52.11%) > Tamil Nadu (48.45%) > Kerala (47.70%) > Maharashtra (45.22%). Lowest States: <b>Himachal Pradesh (10.03%)</b> < <b>Bihar (11.29%)</b> < Assam (14.10%).<br>• <b>Bihar District Urbanization Linkage (Census 2011):</b> Bihar's urbanization (11.29%) is the 2nd lowest in India; within Bihar, <b>Patna (43.07%)</b> is the most urbanized district, followed by Munger (27.79%) and Bhagalpur (19.83%), whereas <b>Samastipur (~3.47%)</b> and <b>Banka (~3.50%)</b> record the lowest levels.<br><b>Confusion Killer:</b><br>• <b>Highest Urbanization % (2011)</b> (Goa: 62.17% overall; Tamil Nadu: 48.45% among large states) vs <b>Highest Absolute Urban Population (2011)</b> (Maharashtra: 5.08 crore > Uttar Pradesh: 4.45 crore > Tamil Nadu: 3.49 crore) vs <b>Highest UT Urbanization</b> (Delhi: 97.50% > Chandigarh: 97.25%).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Urban Percentage vs Total Urban Heads</b> [BPSC / CDS]<br><b>Myth:</b> Candidates pick Maharashtra as the 'most urbanized state' because Mumbai and Pune give it the largest number of city dwellers.<br><b>Reality:</b> Maharashtra ranks 1st in <b>absolute urban population</b> (5.08 crore), but <b>Goa (62.17%)</b> ranks 1st in <b>urbanization percentage</b> under Census 2011.<br><b>Trap 2: Three-Part Census Town Criteria</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume a place becomes urban only when the state government notifies a municipality.<br><b>Reality:</b> Even without municipal status, any settlement qualifies as a <b>Census Town</b> if it has (1) population ≥ <b>5,000</b>, (2) density ≥ <b>400 persons/sq km</b>, and (3) at least <b>75% of male main workers</b> engaged in non-agricultural work.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जनगणना 2011 में राज्य नगरीकरण क्रम:</b> सर्वाधिक नगरीकृत राज्य: <b>गोवा (62.17%)</b> > मिज़ोरम (52.11%) > तमिलनाडु (48.45%) > केरल (47.70%) > महाराष्ट्र (45.22%)। न्यूनतम नगरीकृत राज्य: <b>हिमाचल प्रदेश (10.03%)</b> < <b>बिहार (11.29%)</b> < असम (14.10%)।<br>• <b>बिहार ज़िला-स्तरीय नगरीकरण (जनगणना 2011):</b> भारत में बिहार (11.29%) नीचे से दूसरे स्थान पर है; बिहार के भीतर <b>पटना (43.07%)</b> सर्वाधिक नगरीकृत ज़िला है (इसके बाद मुंगेर 27.79% व भागलपुर 19.83%), जबकि <b>समस्तीपुर (~3.47%)</b> और <b>बांका (~3.50%)</b> सबसे कम नगरीकृत ज़िले हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सर्वाधिक नगरीकरण प्रतिशत (2011)</b> (राज्यों में गोवा 62.17%; बड़े राज्यों में तमिलनाडु 48.45%) बनाम <b>सर्वाधिक कुल शहरी जनसंख्या (2011)</b> (महाराष्ट्र 5.08 करोड़ > उत्तर प्रदेश 4.45 करोड़ > तमिलनाडु 3.49 करोड़) बनाम <b>केंद्रशासित प्रदेश</b> (दिल्ली 97.50% > चंडीगढ़ 97.25%)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: शहरी प्रतिशत बनाम कुल शहरी जनसंख्या</b> [BPSC / CDS]<br><b>भ्रम:</b> मुंबई और पुणे जैसे महानगरों के कारण अभ्यर्थी महाराष्ट्र को सर्वाधिक नगरीकृत राज्य मान लेते हैं।<br><b>सत्य:</b> महाराष्ट्र <b>कुल शहरी आबादी (5.08 करोड़)</b> में प्रथम है, किंतु <b>नगरीकरण प्रतिशत</b> में जनगणना 2011 के तहत <b>गोवा (62.17%)</b> प्रथम है।<br><b>ट्रैप 2: 'जनगणना नगर' (Census Town) के तीन मानदंड</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र समझते हैं कि कोई बस्ती केवल नगर पालिका बनने पर ही शहरी मानी जाती है।<br><b>सत्य:</b> बिना नगर पालिका के भी कोई स्थान <b>जनगणना नगर</b> कहलाता है यदि (1) जनसंख्या ≥ <b>5,000</b> हो, (2) घनत्व ≥ <b>400 व्यक्ति/वर्ग किमी</b> हो, और (3) कम से कम <b>75% पुरुष मुख्य कामगार</b> गैर-कृषि कार्यों में संलग्न हों।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Why Coastal Linear Settlements Spike Urban Statistics:</b> Along the Malabar and Konkan coasts, dense continuous settlements where fishing, trade, and services replace paddy farming automatically cross the Census Town threshold (≥400 density and ≥75% non-farm male labour)—explaining why Kerala jumped from 25.96% (2001) to 47.70% (2011) and ~81.4% in 2026 estimates, alongside Goa's tourism-and-port-driven coastal belt.",
+      "hi": "• <b>तटीय रेखीय बस्तियों से नगरीकरण में उछाल:</b> मालाबार और कोंकण तटों पर मत्स्य पालन, व्यापार व सेवा क्षेत्र से जुड़ी घनी सतत बस्तियाँ बिना किसी बड़े महानगर के ही जनगणना नगर के मानदंड (≥400 घनत्व और ≥75% गैर-कृषि पुरुष श्रम) पार कर लेती हैं; इसी कारण केरल 2001 (25.96%) से 2011 (47.70%) और 2026 अनुमान (~81.4%) तक तेजी से नगरीकृत हुआ, जैसा पर्यटन व बंदरगाह-आधारित गोवा में भी दिखता है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p45_3_3",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which is the most populous city in India?",
+      "hi": "भारत का सबसे अधिक जनसंख्या वाला शहर है-"
+    },
+    "options": {
+      "en": [
+        "Bangalore",
+        "Calcutta",
+        "Hyderabad",
+        "Madras"
+      ],
+      "hi": [
+        "बंगलौर",
+        "कलकत्ता",
+        "हैदराबाद",
+        "मद्रास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Urban Agglomeration (UA) vs City Proper:</b> In Indian Census geography, a <b>City Proper</b> measures population only within strict municipal limits, whereas an <b>Urban Agglomeration (UA)</b> captures the entire continuous metropolitan spread including suburbs and outgrowths.<br>• <b>Spatial Anchor & Asked-Option Justification:</b> Located along the <b>Hooghly River</b> (a western distributary of the Ganga) in West Bengal's lower delta, <b>Calcutta (now Kolkata)</b> ranked as the largest city/urban agglomeration among the four listed choices both when BPSC asked this question in <b>1994</b> (1991 Census: Kolkata UA ~1.10 crore) and under <b>Census 2011</b> (Kolkata UA: <b>1.41 crore</b>, 3rd overall in India after Mumbai UA and Delhi UA), ahead of Chennai, Bengaluru, and Hyderabad UAs.<br>• <b>Latest Official Update (2026–27):</b> As of 2027, <b>Census 2011</b> remains the latest completed decennial census in India (where Mumbai UA led at 1.84 crore, Delhi UA 2nd at 1.63 crore, and Kolkata UA 3rd at 1.41 crore). However, per 2026 urban demographic projections (World Population Review / metro-region estimates), <b>Delhi</b> has overtaken Mumbai as India's single most populous urban region (~23.4–35.5 million depending on metro/NCR boundary, ahead of Mumbai at ~21.8–22.5 million).",
+      "hi": "• <b>नगरीय संकुल (Urban Agglomeration) बनाम नगर निगम सीमा:</b> भारतीय जनगणना भूगोल में <b>नगर निगम क्षेत्र</b> केवल प्रशासनिक सीमा के भीतर की आबादी मापता है, जबकि <b>नगरीय संकुल (UA)</b> मुख्य शहर और उससे सटे उपनगरीय विस्तार सहित पूरे सतत शहरी क्षेत्र को दर्शाता है।<br>• <b>भौगोलिक स्थिति एवं विकल्प की पुष्टि:</b> पश्चिम बंगाल के निचले गंगा डेल्टा में <b>हुगली नदी</b> (गंगा की पश्चिमी वितरिका) के तट पर बसा <b>कलकत्ता (अब कोलकाता)</b> 1994 में पूछे गए इस प्रश्न (1991 की जनगणना: कोलकाता UA ~1.10 करोड़) और <b>जनगणना 2011</b> (कोलकाता UA: <b>1.41 करोड़</b>, भारत में मुंबई व दिल्ली के बाद तीसरा) दोनों के अनुसार दिए गए चारों विकल्पों में सर्वाधिक जनसंख्या वाला नगरीय संकुल था।<br>• <b>ताज़ा आधिकारिक आँकड़ा (2026–27):</b> 2027 तक <b>जनगणना 2011</b> ही भारत की अंतिम प्रकाशित दशकीय जनगणना है (जिसमें मुंबई UA 1.84 करोड़ के साथ प्रथम, दिल्ली UA 1.63 करोड़ द्वितीय और कोलकाता UA 1.41 करोड़ तृतीय था)। वहीं 2026 के नवीनतम शहरी अनुमानों (World Population Review) के अनुसार अब <b>दिल्ली</b> (~23.4 से 35.5 मिलियन, NCR/मेट्रो सीमा अनुसार) मुंबई (~21.8–22.5 मिलियन) को पीछे छोड़कर भारत का सबसे बड़ा शहरी क्षेत्र बन चुका है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Bangalore / Bengaluru):</b> Situated on the Mysore Plateau in Karnataka, Bengaluru UA stood at ~<b>85.0 lakh</b> in Census 2011 (5th in India), well behind Kolkata UA's 1.41 crore, even though BBMP municipal expansion pushed its city-proper count (~84.4 lakh) higher.<br>• <b>Option C (Hyderabad):</b> Located along the Musi River on the Deccan Plateau (Telangana), Hyderabad UA ranked <b>6th in India</b> in Census 2011 (~<b>77.5 lakh</b>), trailing Kolkata UA.<br>• <b>Option D (Madras / Chennai):</b> Located on the Coromandel Coast (Tamil Nadu), Chennai UA ranked <b>4th in India</b> in Census 2011 (~<b>86.9 lakh</b>), immediately behind Kolkata UA (3rd).",
+      "hi": "• <b>विकल्प A (बंगलौर / बेंगलुरु):</b> कर्नाटक में मैसूर पठार पर स्थित बेंगलुरु UA जनगणना 2011 में ~<b>85.0 लाख</b> आबादी के साथ 5वें स्थान पर था, जो कोलकाता UA (1.41 करोड़) से काफी पीछे है (हालांकि 2007 में नगर निगम सीमा विस्तार से इसके मुख्य शहर की आबादी बढ़ी)।<br>• <b>विकल्प C (हैदराबाद):</b> दक्कन पठार पर मूसी नदी के किनारे बसा हैदराबाद UA जनगणना 2011 में ~<b>77.5 लाख</b> आबादी के साथ <b>छठे स्थान</b> पर था।<br>• <b>विकल्प D (मद्रास / चेन्नई):</b> तमिलनाडु के कोरोमंडल तट पर स्थित चेन्नई UA जनगणना 2011 में ~<b>86.9 लाख</b> आबादी के साथ कोलकाता UA (तीसरा) के ठीक बाद <b>चौथे स्थान</b> पर था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Census 2011 Top Urban Agglomerations (UAs):</b> Mumbai UA (1.84 cr) > Delhi UA (1.63 cr) > Kolkata UA (1.41 cr) > Chennai UA (86.9 lakh) > Bengaluru UA (85.0 lakh) > Hyderabad UA (77.5 lakh).<br>• <b>River & Physiographic Anchors + Bihar Link:</b> Kolkata (Hooghly / Ganga Delta), Delhi (Yamuna), Mumbai (Salsette Island / Konkan), Hyderabad (Musi / Deccan), Chennai (Cooum–Adyar / Coromandel). In Bihar (Census 2011), <b>Patna</b> (along the Ganga) is the largest city/UA (~20.49 lakh UA), followed by Gaya and Bhagalpur.<br><b>Confusion Killer:</b><br>• <b>Urban Agglomeration Rank (2011)</b> (Mumbai > Delhi > Kolkata > Chennai > Bengaluru) vs <b>Municipal Corporation City-Proper Rank (2011)</b> (Mumbai 1.24 cr > Delhi 1.10 cr > Bengaluru 84.4 lakh > Hyderabad 67.3 lakh > Ahmedabad 55.8 lakh > Chennai 46.5 lakh > Kolkata 44.9 lakh—because Kolkata's core municipal area is compact at ~206 sq km).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Municipal Corporation Area vs Urban Agglomeration</b> [BPSC / CDS]<br><b>Myth:</b> Students confuse Kolkata's smaller municipal corporation count (7th in 2011) with its metropolitan rank and assume Bengaluru or Hyderabad has always been larger.<br><b>Reality:</b> Historically and in Census 2011 <b>Urban Agglomeration (UA)</b> rankings, <b>Kolkata (1.41 crore)</b> remained India's 3rd largest metro ahead of Chennai, Bengaluru, and Hyderabad.<br><b>Trap 2: Million-Plus Cities Count in Census 2011</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants recall the 2001 count of 35 million-plus cities instead of the 2011 count.<br><b>Reality:</b> Census 2011 recorded <b>53 million-plus Urban Agglomerations/Cities</b> across India (including <b>Patna</b> as Bihar's sole million-plus UA).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जनगणना 2011 के शीर्ष नगरीय संकुल (UA):</b> मुंबई UA (1.84 करोड़) > दिल्ली UA (1.63 करोड़) > कोलकाता UA (1.41 करोड़) > चेन्नई UA (86.9 लाख) > बेंगलुरु UA (85.0 लाख) > हैदराबाद UA (77.5 लाख)।<br>• <b>नदी/भू-आकृतिक स्थिति एवं बिहार संदर्भ:</b> कोलकाता (हुगली/गंगा डेल्टा), दिल्ली (यमुना), मुंबई (साल्सेट द्वीप/कोंकण), हैदराबाद (मूसी/दक्कन), चेन्नई (कोरोमंडल तट)। बिहार में (जनगणना 2011) गंगा तट पर बसा <b>पटना</b> (~20.49 लाख UA) सबसे बड़ा शहर एवं एकमात्र 'मिलियन-प्लस' संकुल है, जिसके बाद गया व भागलपुर हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नगरीय संकुल (UA) क्रम (2011)</b> (मुंबई > दिल्ली > कोलकाता > चेन्नई > बेंगलुरु) बनाम <b>नगर निगम सीमा क्रम (2011)</b> (मुंबई 1.24 करोड़ > दिल्ली 1.10 करोड़ > बेंगलुरु 84.4 लाख > हैदराबाद 67.3 लाख > अहमदाबाद 55.8 लाख > चेन्नई 46.5 लाख > कोलकाता 44.9 लाख—क्योंकि कोलकाता नगर निगम का क्षेत्रफल मात्र ~206 वर्ग किमी है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: नगर निगम सीमा बनाम नगरीय संकुल (UA)</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र कोलकाता नगर निगम की कम आबादी (2011 में 7वाँ स्थान) को देखकर बेंगलुरु या हैदराबाद को कोलकाता से बड़ा मान लेते हैं।<br><b>सत्य:</b> ऐतिहासिक रूप से और जनगणना 2011 के <b>नगरीय संकुल (UA)</b> क्रम में <b>कोलकाता (1.41 करोड़)</b> भारत का तीसरा सबसे बड़ा महानगर है, जो चेन्नई, बेंगलुरु और हैदराबाद से आगे है।<br><b>ट्रैप 2: 2011 में 10 लाख+ (Million-Plus) शहरों की संख्या</b> [BPSC / SSC]<br><b>भ्रम:</b> अभ्यर्थी 2001 की जनगणना के 35 शहरों को ही 2011 का आँकड़ा मान बैठते हैं।<br><b>सत्य:</b> जनगणना 2011 में भारत में कुल <b>53 मिलियन-प्लस नगरीय संकुल/शहर</b> थे, जिनमें बिहार से एकमात्र <b>पटना</b> शामिल था।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Why Hooghly Challenged Kolkata's Port Dominance:</b> Unlike Mumbai's deep natural harbour on the Arabian Sea, Kolkata is an inland riverine port ~203 km upstream from the Bay of Bengal on the silt-laden Hooghly distributary; heavy sedimentation forced the construction of the Farakka Barrage (commissioned 1975) to flush silt and keep the Kolkata–Haldia shipping channel navigable.",
+      "hi": "• <b>हुगली की गाद और फरक्का बैराज का भूगोल:</b> अरब सागर के गहरे प्राकृतिक बंदरगाह मुंबई के विपरीत, कोलकाता बंगाल की खाड़ी से ~203 किमी भीतर गाद-समृद्ध हुगली नदी पर स्थित नदी बंदरगाह है; भारी गाद जमाव से बंदरगाह को बचाने और जलमार्ग गहरा रखने के लिए ही 1975 में फरक्का बैराज का निर्माण किया गया था।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p45_5_1",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What was the world population in 10000 BC?",
+      "hi": "10000 ईसा पूर्व में विश्व की जनसंख्या कितनी थी?"
+    },
+    "options": {
+      "en": [
+        "2 million",
+        "3 million",
+        "4 million",
+        "5 million",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2 मिलियन",
+        "3 मिलियन",
+        "4 मिलियन",
+        "5 मिलियन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Prehistoric Demographic Estimation Defined:</b> Estimating human numbers around <b>10,000 BC</b> (the Mesolithic–Neolithic transition at the end of the Last Ice Age) relies on indirect archaeological proxies—settlement density, biome carrying capacity, and hunter-gatherer group sizes—rather than written census records.<br>• <b>Why Option E Applies (BPSC Multiple-Estimate Dispute):</b> Because no unified prehistoric census exists, authoritative historical demographers propose differing figures across the <b>1 to 10 million</b> range: <b>Keen Goldwick</b> estimated <b>2 million</b>, <b>Colin McEvedy & Richard Jones (1978)</b> and <b>Michael Kremer (1993)</b> estimated <b>4 million</b>, and <b>Edward Deevey (1960)</b> estimated ~<b>5.32 million</b>. Since multiple distinct options reflect valid published estimates with no single consensus value, BPSC treated this starred question under <b>Option E</b>.<br>• <b>Latest Official Update (2026–27):</b> Entering 2027, global population has surged past <b>8.23 billion (823 crore)</b> (December 31, 2026 global tally), with India projected at roughly <b>1.477 billion</b> in mid-2026 under UN World Population Prospects 2024. As of 2027, <b>Census 2011</b> (~1.21 billion) remains the latest completed decennial census in India, as the 2027 Census results are not yet released.",
+      "hi": "• <b>प्रागैतिहासिक जनसंख्या आकलन का अर्थ:</b> <b>10,000 ईसा पूर्व</b> (अंतिम हिमयुग की समाप्ति और मध्यपाषाण-नवपाषाण संक्रमण काल) की विश्व जनसंख्या का अनुमान लिखित जनगणना के बजाय पुरातात्विक बस्तियों के घनत्व, पारिस्थितिक वहन क्षमता और आखेटक-संग्राहक समूहों के आकार जैसे अप्रत्यक्ष साक्ष्यों पर आधारित होता है।<br>• <b>विकल्प E क्यों सही है (BPSC विवादित बहु-अनुमान प्रश्न):</b> किसी एक सर्वमान्य जनगणना के अभाव में प्रसिद्ध ऐतिहासिक जनसांख्यिकीविदों ने <b>10 लाख से 1 करोड़ (1–10 मिलियन)</b> के बीच अलग-अलग अनुमान दिए हैं—जैसे <b>कीन गोल्डविक</b> ने <b>2 मिलियन</b>, <b>मैकएवेडी एवं जोन्स (1978)</b> व <b>माइकल क्रेमर (1993)</b> ने <b>4 मिलियन</b>, तथा <b>एडवर्ड डीवी (1960)</b> ने ~<b>5.32 मिलियन</b> बताया। एक से अधिक विकल्प मान्य विद्वानों के अनुमानों से मेल खाने के कारण BPSC ने इस तारांकित प्रश्न में <b>विकल्प E</b> को सही माना।<br>• <b>ताज़ा आधिकारिक आँकड़ा (2026–27):</b> 2027 में प्रवेश करते समय विश्व की कुल जनसंख्या लगभग <b>8.23 बिलियन (823 करोड़)</b> के पार पहुँच चुकी है (31 दिसंबर 2026 के आँकड़े), जिसमें UN विश्व जनसंख्या संभावना 2024 के अनुसार 2026 के मध्य तक भारत की अनुमानित आबादी ~<b>1.477 बिलियन</b> है। 2027 तक <b>जनगणना 2011</b> (~121 करोड़) ही भारत की अंतिम प्रकाशित दशकीय जनगणना है, क्योंकि 2027 की जनगणना के परिणाम अभी जारी नहीं हुए हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (2 million):</b> Reflects one lower-end scholarly estimate (such as Keen Goldwick's ~2 million figure), but fails to represent a universal consensus.<br>• <b>Option B (3 million):</b> Lies inside the broad 1–10 million band estimated for early Holocene humans, yet is neither a uniquely agreed figure nor the sole textbook benchmark.<br>• <b>Option C (4 million):</b> Matches the widely cited McEvedy & Jones (1978) and Kremer (1993) estimate for 10,000 BC, making it valid in one model while conflicting with equally cited 2 million and 5 million figures.<br>• <b>Option D (5 million):</b> Approximates Edward Deevey's classic estimate (~5.32 million) and Jean-Noël Biraben's (~6 million), representing just one competing demographic model rather than an exclusive factual answer.",
+      "hi": "• <b>विकल्प A (2 मिलियन):</b> यह केवल एक निचले स्तर के विद्वान अनुमान (जैसे कीन गोल्डविक के ~2 मिलियन) को दर्शाता है, सर्वमान्य सत्य को नहीं।<br>• <b>विकल्प B (3 मिलियन):</b> यह प्रारंभिक होलोसीन मानव आबादी के 1–10 मिलियन के व्यापक दायरे में आता है, लेकिन यह न तो एकमात्र स्वीकृत मानक है और न ही सर्वसम्मत आँकड़ा।<br>• <b>विकल्प C (4 मिलियन):</b> यह मैकएवेडी एवं जोन्स (1978) तथा क्रेमर (1993) के प्रसिद्ध 4 मिलियन अनुमान से मेल खाता है, परंतु 2 मिलियन और 5 मिलियन जैसे अन्य प्रामाणिक अनुमानों के कारण अकेले सही नहीं ठहराया जा सकता।<br>• <b>विकल्प D (5 मिलियन):</b> यह एडवर्ड डीवी (~5.32 मिलियन) और बिरैबेन (~6 मिलियन) के अनुमानों के करीब है, जो विभिन्न प्रतिस्पर्धी मॉडलों में से केवल एक है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Global Population Milestones Across Eras:</b> 10,000 BC (Neolithic transition: ~1–10 million) → 1 AD (~170–300 million) → <b>1804</b> (1 billion) → <b>1927</b> (2 billion) → <b>1960</b> (3 billion) → <b>1974</b> (4 billion) → <b>1987</b> (5 billion) → <b>1999</b> (6 billion) → <b>2011</b> (7 billion) → <b>Nov 2022</b> (8 billion).<br>• <b>Demographic Transition Model (DTM):</b> Pre-1750 societies stayed in <b>Stage 1 (High Stationary)</b> with high birth rates offset by high death rates from famine and disease; industrialization, sanitation, and vaccines triggered <b>Stage 2 (Early Expanding)</b> exponential growth.<br><b>Confusion Killer:</b><br>• <b>10,000 BC (Neolithic Dawn)</b> (~1–10 million hunter-gatherers & early farmers) vs <b>1804 AD (First Billion)</b> (reached after ~300,000 years of <i>Homo sapiens</i> history, whereas adding the next 7 billion took barely ~220 years).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Multiple Scholarly Estimates Under BPSC Option E</b> [BPSC]<br><b>Myth:</b> Aspirants memorize one random coaching figure (such as 4 million or 5 million) for prehistoric population questions and ignore competing academic estimates.<br><b>Reality:</b> Whenever a question asks for an unrecorded prehistoric global metric with conflicting scholarly baselines (1–10 million range here), <b>Option E (None/More than one)</b> becomes decisive.<br><b>Trap 2: Doubling Time & Population Explosion Trigger</b> [BPSC / CDS]<br><b>Myth:</b> Students attribute the post-1800 population explosion primarily to rising birth rates.<br><b>Reality:</b> Birth rates remained historically high in Stage 1; the explosion occurred because <b>death rates fell sharply</b> due to agricultural surpluses, clean water, and medical breakthroughs.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विश्व जनसंख्या के प्रमुख पड़ाव:</b> 10,000 ईसा पूर्व (नवपाषाण काल: ~1–10 मिलियन) → 1 ईस्वी (~17–30 करोड़) → <b>1804</b> (1 अरब) → <b>1927</b> (2 अरब) → <b>1960</b> (3 अरब) → <b>1974</b> (4 अरब) → <b>1987</b> (5 अरब) → <b>1999</b> (6 अरब) → <b>2011</b> (7 अरब) → <b>नवंबर 2022</b> (8 अरब)।<br>• <b>जनसांख्यिकीय संक्रमण सिद्धांत (DTM):</b> 1750 से पूर्व के समाज <b>प्रथम अवस्था (उच्च स्थिर)</b> में थे, जहाँ उच्च जन्म दर को अकाल व महामारी से होने वाली उच्च मृत्यु दर संतुलित करती थी; औद्योगीकरण और चिकित्सा सुधारों ने <b>द्वितीय अवस्था</b> का तीव्र विस्फोट शुरू किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>10,000 ईसा पूर्व (नवपाषाण आरंभ)</b> (~10 लाख से 1 करोड़ मानव) बनाम <b>1804 ईस्वी (पहला 1 अरब)</b> (आधुनिक मानव को पहले 1 अरब तक पहुँचने में लगभग 3 लाख वर्ष लगे, जबकि अगले 7 अरब जुड़ने में केवल ~220 वर्ष लगे)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रागैतिहासिक आँकड़ों में BPSC का विकल्प E जाल</b> [BPSC]<br><b>भ्रम:</b> अभ्यर्थी प्रागैतिहासिक जनसंख्या के किसी एक कोचिंग आँकड़े (जैसे 4 मिलियन या 5 मिलियन) को रट लेते हैं और अन्य अकादमिक अनुमानों को अनदेखा कर देते हैं।<br><b>सत्य:</b> जहाँ लिखित अभिलेख नहीं हैं और प्रामाणिक विद्वानों के अनुमान अलग-अलग हैं (1–10 मिलियन का दायरा), वहाँ <b>विकल्प E (इनमें से कोई नहीं/एक से अधिक)</b> निर्णायक उत्तर बनता है।<br><b>ट्रैप 2: जनसंख्या विस्फोट का मुख्य कारण</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि 1800 के बाद जनसंख्या विस्फोट जन्म दर में अचानक उछाल के कारण हुआ।<br><b>सत्य:</b> प्रारंभिक अवस्था में जन्म दर पहले से ही उच्च थी; विस्फोट मुख्यतः कृषि अधिशेष, स्वच्छ पेयजल और टीकों से <b>मृत्यु दर में तीव्र गिरावट</b> के कारण हुआ।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Holocene Climate Trigger (~10,000 BC):</b> Around 11,700 years ago, the bitter Younger Dryas cold phase ended and Earth entered the warm, climatically stable <b>Holocene Epoch</b>, enabling independent plant and animal domestication across the Fertile Crescent, Yangtze Valley, and South Asia (including early Vindhyan–Belan and Mehrgarh horizons)—raising human carrying capacity more than a thousand-fold.",
+      "hi": "• <b>होलोसीन जलवायु परिवर्तन (~10,000 ईसा पूर्व):</b> लगभग 11,700 वर्ष पहले 'यंगर ड्रायस' नामक अत्यधिक ठंडा दौर समाप्त हुआ और पृथ्वी गर्म व स्थिर <b>होलोसीन युग</b> में प्रविष्ट हुई; इसी जलवायु स्थिरता ने उर्वर अर्धचंद्र (मेसोपोटामिया), यांग्त्ज़ी घाटी और दक्षिण एशिया (विंध्य-बेलन व मेहरगढ़ क्षेत्र) में कृषि क्रांति को संभव बनाकर पृथ्वी की मानव वहन क्षमता को हज़ार गुना बढ़ा दिया।"
+    },
+    "isStarred": true,
+    "subSubject": ""
+  },
+  {
+    "id": "gc_economics_p45_6_2",
+    "subject": "Economy",
+    "topic": "Poverty, Unemployment & Human Development (HDI)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "Which is the most populous country in the world?",
+      "hi": "विश्व में सर्वाधिक जनसंख्या वाला देश है-"
+    },
+    "options": {
+      "en": [
+        "India",
+        "America",
+        "China",
+        "Russia"
+      ],
+      "hi": [
+        "भारत",
+        "अमेरिका",
+        "चीन",
+        "रूस"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Demographic Population Rank:</b> Total population measures the absolute number of residents living within a sovereign territory at a given point in time, shaping labour supply, resource demand, and global demographic weight.<br>• <b>Historical Context vs Current Reality:</b> When BPSC asked this question in <b>1998</b>, China led the world and India ranked second; however, propelled by a younger age structure and sustained demographic momentum, <b>India</b> overtook China in April 2023 to claim the top rank.<br>• <b>Latest Official Update (2026–27):</b> According to 2026–27 global estimates (UN DESA / UNFPA), <b>India</b> remains the world's most populous country with approximately <b>1.46–1.48 billion</b> people (growing at ~0.87% annually), ahead of <b>China</b> at roughly <b>1.41 billion</b> (declining at -0.22%). As of 2027, <b>Census 2011</b> (which recorded India at 1.21 billion) remains the latest completed decennial census in India.",
+      "hi": "• <b>जनसांख्यिकीय जनसंख्या क्रम:</b> कुल जनसंख्या से तात्पर्य किसी निश्चित समय पर किसी देश की संप्रभु सीमाओं के भीतर निवास करने वाले कुल व्यक्तियों की संख्या से है, जो श्रम बल, संसाधन मांग और वैश्विक भार को निर्धारित करती है।<br>• <b>ऐतिहासिक संदर्भ बनाम वर्तमान स्थिति:</b> वर्ष <b>1998</b> में जब BPSC ने यह प्रश्न पूछा था, तब चीन प्रथम और भारत द्वितीय स्थान पर था; किंतु युवा आयु संरचना और जनसांख्यिकीय गति के कारण अप्रैल 2023 में <b>भारत</b> ने चीन को पीछे छोड़कर विश्व में पहला स्थान प्राप्त कर लिया।<br>• <b>ताज़ा आधिकारिक आँकड़ा (2026–27):</b> 2026–27 के वैश्विक अनुमानों (UN DESA / UNFPA) के अनुसार <b>भारत</b> लगभग <b>146 से 148 करोड़</b> (~1.46–1.48 बिलियन, वार्षिक वृद्धि ~0.87%) आबादी के साथ विश्व का सर्वाधिक जनसंख्या वाला देश बना हुआ है, जबकि <b>चीन</b> लगभग <b>141 करोड़</b> (गिरावट -0.22%) के साथ दूसरे स्थान पर है। 2027 तक <b>जनगणना 2011</b> (121.08 करोड़) ही भारत की अंतिम प्रकाशित दशकीय जनगणना है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (America / USA):</b> Located in North America, the United States ranks <b>3rd globally</b> in population (~340+ million), far below India and China, despite leading the world in nominal GDP.<br>• <b>Option C (China):</b> Located in East Asia, China held the top population rank until 2023 (~1.413 billion in 2026), but now ranks <b>2nd</b> due to rapid aging and negative natural growth following decades of strict birth-control policies.<br>• <b>Option D (Russia):</b> Spanning Eastern Europe and Northern Asia, Russia is the world's <b>largest country by land area</b> (~17.1 million sq km), yet ranks only <b>9th in population</b> (~144 million) due to vast sparsely inhabited Siberian taiga and tundra.",
+      "hi": "• <b>विकल्प B (अमेरिका):</b> उत्तरी अमेरिका महाद्वीप में स्थित संयुक्त राज्य अमेरिका जनसंख्या के मामले में विश्व में <b>तीसरे स्थान</b> (~34 करोड़+) पर है, जो भारत और चीन से काफी पीछे है, हालांकि नाममात्र GDP में यह शीर्ष पर है।<br>• <b>विकल्प C (चीन):</b> पूर्वी एशिया का यह देश 2023 तक विश्व में प्रथम था, किंतु दशकों की सख्त जनसंख्या नियंत्रण नीति और बढ़ती वृद्ध आबादी के कारण अब <b>दूसरे स्थान</b> (2026 में ~141.3 करोड़, ऋणात्मक वृद्धि) पर आ गया है।<br>• <b>विकल्प D (रूस):</b> पूर्वी यूरोप और उत्तरी एशिया में फैला रूस <b>क्षेत्रफल की दृष्टि से विश्व का सबसे बड़ा देश</b> (~1.71 करोड़ वर्ग किमी) है, लेकिन साइबेरिया के विरल आबाद क्षेत्रों के कारण जनसंख्या में यह केवल <b>9वें स्थान</b> (~14.4 करोड़) पर है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Global Population Hierarchy (2026–27):</b> India (~1.47B) > China (~1.41B) > USA (~345M) > Indonesia (~285M) > Pakistan (~255M). Together, Asia accounts for nearly 60% of the global population of ~8.23 billion.<br>• <b>Land-to-Population Imbalance & Bihar Linkage:</b> India holds roughly <b>17.5%–18% of humanity</b> on just <b>2.4% of global land area</b> (3.287 million sq km, 7th largest). Within India (Census 2011), <b>Bihar</b> ranks <b>3rd in total population</b> (~10.41 crore; 8.60% of India after UP and Maharashtra) and <b>1st in population density</b> (1,106 persons/sq km).<br><b>Confusion Killer:</b><br>• <b>Largest by Population</b> (India: ~1.47B, 7th in area) vs <b>Largest by Land Area</b> (Russia: ~17.1M sq km, 9th in population) vs <b>Most Densely Populated Major Nation</b> (Bangladesh > India among large nations; Monaco/Singapore among city-states).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Share of World Area vs Share of World Population</b> [BPSC / CDS]<br><b>Myth:</b> Candidates frequently swap India's 2.4% land-area share with its ~17.5%–18% population share or assume India ranks 5th or 6th in area.<br><b>Reality:</b> India is <b>7th largest by area</b> (Russia > Canada > China > USA > Brazil > Australia > India) with <b>2.4% of global land</b>, yet sustains nearly <b>one-sixth to one-fifth of the world's population</b>.<br><b>Trap 2: Most Populous State vs Most Densely Populated State in India</b> [BPSC]<br><b>Myth:</b> Aspirants equate Uttar Pradesh's top population rank with the highest population density.<br><b>Reality:</b> Per Census 2011, <b>Uttar Pradesh</b> has the highest total population (~19.98 crore), whereas <b>Bihar</b> holds the highest state population density (1,106 persons/sq km, ahead of West Bengal at 1,028).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वैश्विक जनसंख्या क्रम (2026–27):</b> भारत (~147 करोड़) > चीन (~141 करोड़) > अमेरिका (~34.5 करोड़) > इंडोनेशिया (~28.5 करोड़) > पाकिस्तान (~25.5 करोड़)। लगभग 823 करोड़ की वैश्विक आबादी का करीब 60% हिस्सा अकेले एशिया में निवास करता है।<br>• <b>भूमि-जनसंख्या अनुपात व बिहार संदर्भ:</b> भारत विश्व के मात्र <b>2.4% भू-भाग</b> (32.87 लाख वर्ग किमी, 7वाँ स्थान) पर विश्व की लगभग <b>17.5%–18% आबादी</b> धारण करता है। जनगणना 2011 के अनुसार <b>बिहार</b> कुल जनसंख्या में <b>तीसरे स्थान</b> (~10.41 करोड़; यूपी व महाराष्ट्र के बाद) और जनसंख्या घनत्व में <b>प्रथम स्थान</b> (1,106 व्यक्ति/वर्ग किमी) पर है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>जनसंख्या में सबसे बड़ा</b> (भारत: ~147 करोड़, क्षेत्रफल में 7वाँ) बनाम <b>क्षेत्रफल में सबसे बड़ा</b> (रूस: ~1.71 करोड़ वर्ग किमी, जनसंख्या में 9वाँ) बनाम <b>सर्वाधिक जनघनत्व वाले प्रमुख देश</b> (बड़े देशों में बांग्लादेश, छोटे नगर-राज्यों में मोनाको/सिंगापुर)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विश्व क्षेत्रफल बनाम विश्व जनसंख्या में भारत का हिस्सा</b> [BPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी भारत के 2.4% क्षेत्रफल और ~17.5%–18% जनसंख्या प्रतिशत को आपस में बदल देते हैं या भारत को क्षेत्रफल में 5वाँ/6ठा मान लेते हैं।<br><b>सत्य:</b> भारत क्षेत्रफल में <b>7वें स्थान</b> (रूस > कनाडा > चीन > अमेरिका > ब्राज़ील > ऑस्ट्रेलिया > भारत) पर है और <b>2.4% भूमि</b> पर दुनिया की लगभग <b>17.5%–18% आबादी</b> को आश्रय देता है।<br><b>ट्रैप 2: सर्वाधिक जनसंख्या वाला राज्य बनाम सर्वाधिक जनघनत्व वाला राज्य</b> [BPSC]<br><b>भ्रम:</b> छात्र उत्तर प्रदेश को ही जनसंख्या और जनघनत्व दोनों में प्रथम मान लेते हैं।<br><b>सत्य:</b> जनगणना 2011 के अनुसार कुल जनसंख्या में <b>उत्तर प्रदेश</b> (~19.98 करोड़) प्रथम है, जबकि राज्यों में सर्वाधिक जनसंख्या घनत्व <b>बिहार</b> (1,106 व्यक्ति/वर्ग किमी; पश्चिम बंगाल 1,028 से आगे) का है।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Demographic Momentum Behind India's #1 Rank:</b> Even though India's Total Fertility Rate (TFR) has fallen near replacement level (~2.0 children per woman), its median age (~28–29 years) is over a decade younger than China's (~39–40 years), meaning millions of young adults entering reproductive age keep total births higher for decades.<br>• <b>Alluvial Plains as Population Magnets:</b> The Indo-Gangetic-Brahmaputra alluvial basin—nourished by perennial Himalayan rivers and rich Pleistocene-Holocene silt—ranks among Earth's densest human habitats, hosting more people than the entire continent of Europe.",
+      "hi": "• <b>भारत के शीर्ष पर पहुँचने का जनसांख्यिकीय संवेग:</b> भारत की कुल प्रजनन दर (TFR) प्रतिस्थापन स्तर (~2.0) के पास पहुँचने के बावजूद भारत की औसत आयु (~28–29 वर्ष) चीन (~39–40 वर्ष) से एक दशक से अधिक कम है; प्रजनन आयु वर्ग में युवा आबादी अधिक होने से कुल आबादी में बढ़त जारी रही।<br>• <b>जलोढ़ मैदानों का आकर्षण:</b> हिमालयी सदाबहार नदियों की उपजाऊ मिट्टी से निर्मित सिंधु-गंगा-ब्रह्मपुत्र का मैदान पृथ्वी के सबसे घने बसे क्षेत्रों में शामिल है, जहाँ अकेले पूरे यूरोप महाद्वीप से अधिक जनसंख्या निवास करती है।"
+    },
+    "subSubject": ""
   }
 ];

@@ -1,9 +1,177 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
+    "id": "gc_geography_p38_5_5",
+    "subject": "Geography",
+    "topic": "Minerals, Energy & Industrial Regions",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "In which industry are the maximum number of people employed in India?",
+      "hi": "भारत में किस उद्योग में सर्वाधिक लोग कार्यरत हैं?"
+    },
+    "options": {
+      "en": [
+        "Jute industry",
+        "Iron and Steel industry",
+        "Textile industry",
+        "Sugar industry"
+      ],
+      "hi": [
+        "जूट उद्योग में",
+        "लोहा तथा इस्पात उद्योग में",
+        "कपड़ा उद्योग में",
+        "शक्कर उद्योग में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Employment Giant):</b> The Indian textile industry is the largest employment generator in the manufacturing sector after agriculture, providing direct employment to over 45 million people and millions more indirectly across spinning, weaving, and apparel production.<br>• <b>Mechanism / Key Facts:</b> It spans the entire value chain from fiber cultivation (cotton, jute, silk) to finished garments, holding a massive share in India's total export basket and contributing roughly 2 percent to the country's GDP.<br>• <b>Exam Application:</b> BPSC and State PCS frequently ask this as a direct economic geography question to test your knowledge of India's traditional labor-intensive industries versus capital-intensive sectors like iron and steel.",
+      "hi": "• <b>अवधारणा (रोजगार का विशाल केंद्र):</b> भारतीय कपड़ा उद्योग कृषि के बाद विनिर्माण क्षेत्र में सबसे बड़ा रोजगार प्रदाता है, जो प्रत्यक्ष रूप से 45 मिलियन से अधिक लोगों और कताई, बुनाई तथा परिधान निर्माण में अप्रत्यक्ष रूप से लाखों लोगों को रोजगार देता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह फाइबर की खेती (कपास, जूट, रेशम) से लेकर तैयार कपड़ों तक पूरी श्रृंखला को कवर करता है, भारत के कुल निर्यात में बड़ी हिस्सेदारी रखता है और देश के सकल घरेलू उत्पाद (GDP) में लगभग 2 प्रतिशत का योगदान देता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS इस प्रश्न को भारत के पारंपरिक श्रम-प्रधान उद्योगों और पूंजी-प्रधान क्षेत्रों (जैसे लोहा और इस्पात) के बीच अंतर परखने के लिए सीधे तौर पर पूछते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Jute industry):</b> While historically concentrated heavily in West Bengal along the Hooghly river basin, the jute industry employs only around 0.37 million workers directly, making it much smaller than the textile industry overall.<br>• <b>Option B (Iron and Steel industry):</b> A core capital-intensive and heavy industry requiring massive infrastructural investment, but it employs far fewer people compared to decentralized, labor-intensive sectors like textiles.<br>• <b>Option D (Sugar industry):</b> A major agro-based seasonal industry providing employment to around 5 million sugarcane farmers and factory workers, which is significantly lower than the nationwide workforce of the textile sector.",
+      "hi": "• <b>विकल्प A (जूट उद्योग):</b> हालांकि यह ऐतिहासिक रूप से हुगली नदी बेसिन के पास पश्चिम बंगाल में केंद्रित है, लेकिन जूट उद्योग प्रत्यक्ष रूप से केवल 0.37 मिलियन श्रमिकों को रोजगार देता है, जो कपड़ा उद्योग की कुल संख्या से बहुत कम है।<br>• <b>विकल्प B (लोहा तथा इस्पात उद्योग):</b> यह एक भारी और पूंजी-प्रधान उद्योग है जिसमें भारी बुनियादी ढांचा निवेश की आवश्यकता होती है, लेकिन कपड़ा जैसे विकेंद्रीकृत, श्रम-प्रधान क्षेत्रों की तुलना में इसमें काफी कम लोग कार्यरत हैं।<br>• <b>विकल्प C (कपड़ा उद्योग):</b> सही उत्तर।<br>• <b>विकल्प D (शक्कर उद्योग):</b> यह एक प्रमुख कृषि-आधारित मौसमी उद्योग है जो लगभग 5 मिलियन गन्ना किसानों और मिल श्रमिकों को रोजगार देता है, जो कपड़ा क्षेत्र के राष्ट्रव्यापी कार्यबल से काफी कम है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Second Largest Employment Provider:</b> In the overall industrial ecosystem, agriculture is India's largest livelihood source, but among industrial sectors, the textile and apparel industry stands supreme in job creation, particularly empowering women workers in rural and semi-urban belts.<br>• <b>Decentralized Sector (Handlooms & Powerlooms):</b> Unlike the steel sector which requires massive centralized plants, the textile sector includes handlooms, powerlooms, and mill sectors, allowing widespread grassroots participation.<br>• <b>Major Export Earner:</b> India is one of the world's largest producers of cotton and jute, and a leading exporter of textiles and garments globally, acting as a major foreign exchange earner.<br><b>Confusion Killer:</b><br>• <b>Textile Industry</b> (Largest employer in manufacturing / labor-intensive, spanning millions of artisans, weavers, and mill workers) vs <b>Iron and Steel Industry</b> (Core capital-intensive heavy industry with high output value and heavy machinery investment, but lower absolute headcounts).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Agriculture vs Manufacturing Employment Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume agriculture is an industry or that the iron and steel sector employs more people due to its heavy capital and media visibility.<br><b>Reality:</b> While agriculture is India's absolute largest employment sector overall, <i>within the secondary/industrial sector</i>, the textile industry holds the crown for maximum employment.<br><b>Trap 2: Jute vs Textile Dominance</b> [BPSC / SSC]<br><b>Myth:</b> Because West Bengal and Eastern India have a historically dense cluster of jute mills, candidates often overestimate jute's share in national industrial employment.<br><b>Reality:</b> Jute is regionally prominent in West Bengal, but nationwide aggregate employment is vastly dominated by the cotton and synthetic textile sector.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>दूसरा सबसे बड़ा रोजगार प्रदाता:</b> समग्र आर्थिक पारिस्थितिकी तंत्र में कृषि भारत का सबसे बड़ा आजीविका स्रोत है, लेकिन औद्योगिक क्षेत्रों में कपड़ा और परिधान उद्योग रोजगार सृजन में सर्वोपरि है, जो विशेष रूप से ग्रामीण और अर्ध-शहरी क्षेत्रों में महिला श्रमिकों को सशक्त बनाता है।<br>• <b>विकेंद्रीकृत क्षेत्र (हथकरघा और पावरलूम):</b> इस्पात क्षेत्र के विपरीत जिसके लिए विशाल केंद्रीय संयंत्रों की आवश्यकता होती है, कपड़ा क्षेत्र में हथकरघा, पावरलूम और मिल क्षेत्र शामिल हैं, जो व्यापक जमीनी स्तर की भागीदारी की अनुमति देते हैं।<br>• <b>प्रमुख निर्यातक:</b> भारत कपास और जूट के दुनिया के सबसे बड़े उत्पादकों में से एक है, और वैश्विक स्तर पर वस्त्र और परिधानों का एक प्रमुख निर्यातक है, जो विदेशी मुद्रा अर्जित करने में महत्वपूर्ण भूमिका निभाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कपड़ा उद्योग</b> (विनिर्माण क्षेत्र में सबसे बड़ा नियोक्ता / श्रम-प्रधान, जिसमें लाखों कारीगर, बुनकर और मिल श्रमिक शामिल हैं) बनाम <b>लोहा तथा इस्पात उद्योग</b> (प्रमुख पूंजी-प्रधान भारी उद्योग जिसमें उच्च उत्पादन मूल्य और भारी मशीनरी निवेश होता है, लेकिन कुल कार्यबल कम होता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कृषि बनाम विनिर्माण रोजगार भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि कृषि एक उद्योग है या भारी पूंजी और मीडिया दृश्यता के कारण लोहा और इस्पात क्षेत्र अधिक लोगों को रोजगार देता है।<br><b>सत्य:</b> हालांकि कृषि कुल मिलाकर भारत का सबसे बड़ा रोजगार क्षेत्र है, लेकिन <i>द्वितीयक/औद्योगिक क्षेत्र के भीतर</i>, कपड़ा उद्योग अधिकतम रोजगार के मामले में शीर्ष पर है।<br><b>Trap 2: जूट बनाम कपड़ा प्रभुत्व</b> [BPSC / SSC]<br><b>भ्रम:</b> चूंकि पश्चिम बंगाल और पूर्वी भारत में जूट मिलों का ऐतिहासिक रूप से घना क्लस्टर है, उम्मीदवार अक्सर राष्ट्रीय औद्योगिक रोजगार में जूट की हिस्सेदारी को अधिक आंक लेते हैं।<br><b>सत्य:</b> जूट पश्चिम बंगाल में क्षेत्रीय रूप से प्रमुख है, लेकिन देशव्यापी कुल रोजगार पर कपास और सिंथेटिक कपड़ा क्षेत्र का भारी वर्चस्व है।"
+    },
+    "didYouKnow": {
+      "en": "The Indian textile heritage dates back to the Indus Valley Civilization, where cotton traces have been discovered at archaeological sites like Mehrgarh and Mohenjodaro. Today, India is one of the rare nations capable of producing every single fiber type commercially available, ranging from natural cotton, silk, and wool to advanced synthetics.",
+      "hi": "भारत की वस्त्र विरासत सिंधु घाटी सभ्यता के समय से चली आ रही है, जहाँ मेहरगढ़ और मोहनजोदड़ो जैसे पुरातात्विक स्थलों पर कपास के निशान खोजे गए हैं। आज, भारत उन दुर्लभ देशों में से एक है जो प्राकृतिक कपास, रेशम और ऊन से लेकर उन्नत सिंथेटिक तक व्यावसायिक रूप से उपलब्ध हर एक फाइबर प्रकार का उत्पादन करने में सक्षम है।"
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p38_6_6",
+    "subject": "Geography",
+    "topic": "Minerals, Energy & Industrial Regions",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which is the oldest large-scale industry in India?",
+      "hi": "भारत में सबसे प्राचीन बृहत-स्तरीय उद्योग है-"
+    },
+    "options": {
+      "en": [
+        "Iron and Steel",
+        "Jute",
+        "Cotton",
+        "Paper"
+      ],
+      "hi": [
+        "लोहा एवं इस्पात",
+        "पटसन",
+        "कपास",
+        "कागज"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Historical Roots):</b> The cotton textile industry is the oldest large-scale industry in India, rooted deeply in traditional handloom weaving and later transitioning to modern mechanization during the British colonial era.<br>• <b>Mechanism / Key Facts:</b> The first modern cotton mill in India was established in 1818 at Fort Gloster near Kolkata, though it failed. The true industrial breakthrough came with the successful establishment of the Bombay Spinning and Weaving Co. in 1854 by Cowasji Nanabhoy Davar in Mumbai.<br>• <b>Exam Application:</b> Mumbai (formerly Bombay) became known as the 'Cottonopolis of India' due to favorable humid climate, port facilities, and proximity to black cotton soil (Regur) of the Deccan plateau, a recurring PYQ point in BPSC and SSC exams.",
+      "hi": "• <b>अवधारणा (ऐतिहासिक जड़ें):</b> सूती वस्त्र उद्योग भारत का सबसे पुराना वृहत-स्तरीय (large-scale) उद्योग है, जिसकी जड़ें पारंपरिक हथकरघा बुनाई में हैं और बाद में ब्रिटिश औपनिवेशिक काल के दौरान यह आधुनिक मशीनीकरण में बदला।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारत की पहली आधुनिक सूती मिल 1818 में कोलकाता के पास फोर्ट ग्लास्टर में स्थापित हुई थी, जो असफल रही। वास्तविक औद्योगिक सफलता 1854 में मुंबई में कावासजी नानाभॉय दावर द्वारा 'बॉम्बे स्पिनिंग एंड वीविंग कंपनी' की स्थापना के साथ मिली।<br>• <b>परीक्षा अनुप्रयोग:</b> मुंबई (तत्कालीन बॉम्बे) को अनुकूल आर्द्र जलवायु, बंदरगाह सुविधाओं और दक्कन के पठार की काली कपासी मिट्टी (रेगुर) की निकटता के कारण 'भारत का कॉटनोपोलिस' कहा जाता है, जो BPSC और SSC परीक्षाओं का एक बार-बार पूछा जाने वाला तथ्य है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Iron and Steel):</b> The modern iron and steel industry in India began later with the establishment of the Tata Iron and Steel Company (TISCO) in Jamshedpur in 1907, making it younger than the cotton textile industry. PYQ tests the founding year (1907) and location (Sakchi/Jamshedpur).<br>• <b>Option B (Jute):</b> The modern jute industry began in 1855 with the first mill set up at Rishra near Kolkata on the banks of the Hooghly River, which is later than the initial attempts and establishment of the cotton industry.<br>• <b>Option D (Paper):</b> The modern paper industry in India took formal shape much later with the Bally Mill established near Kolkata in 1867, making it a relatively younger large-scale sector compared to cotton.",
+      "hi": "• <b>विकल्प A (लोहा एवं इस्पात):</b> भारत में आधुनिक लोहा और इस्पात उद्योग की शुरुआत बाद में 1907 में जमशेदपुर में टाटा आयरन एंड स्टील कंपनी (TISCO) की स्थापना के साथ हुई, जो सूती वस्त्र उद्योग से नया है। PYQ में स्थापना वर्ष (1907) और स्थान (साकची/जमशेदपुर) पूछा जाता है।<br>• <b>विकल्प B (पटसन):</b> आधुनिक पटसन उद्योग की शुरुआत 1855 में हुगली नदी के तट पर कोलकाता के पास रिशरा में पहली मिल की स्थापना के साथ हुई थी, जो सूती उद्योग की शुरुआती स्थापना से बाद की है।<br>• <b>विकल्प D (कागज):</b> भारत में आधुनिक कागज उद्योग ने 1867 में कोलकाता के पास स्थापित बाली मिल के साथ काफी बाद में मूर्त रूप लिया, जो कपास की तुलना में एक अपेक्षाकृत नया वृहत-स्तरीय क्षेत्र है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Decentralized Nature:</b> Unlike the iron and steel industry which is strictly localized near raw material and mineral belts (Chota Nagpur plateau), the cotton textile industry is both agro-based and widely dispersed across states like Maharashtra, Gujarat, Tamil Nadu, and Uttar Pradesh.<br>• <b>Employment Generation:</b> The textile sector is the second-largest employment provider in India after agriculture, supporting millions of rural and urban workers, particularly women.<br>• <b>Handloom vs Mill Sector:</b> The Indian textile sector is uniquely divided into organized mill sectors, powerloom sectors, and handloom sectors, with the handloom sector enjoying statutory protection under the Handlooms (Reservation of Articles for Production) Act.<br><b>Confusion Killer:</b><br>• <b>Oldest Large-Scale Industry (Cotton)</b> vs <b>Oldest Plantation Industry (Tea - started in Assam in 1835 by the British)</b> vs <b>Largest Foreign Exchange Earning Traditional Industry (Jute / Handicrafts historically)</b>. Students often confuse 'large-scale manufacturing' with 'plantation' or 'mineral' industries.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Cotton Mill Ever vs First Successful Modern Mill</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants mark 1854 (Mumbai) as the absolute inception of any cotton mill in India.<br><b>Reality:</b> While 1854 marked the first <i>successful</i> commercial modern mill, the very <i>first</i> attempt happened in 1818 at Fort Gloster (Kolkata), though it failed commercially.<br><b>Trap 2: Agro-based Industry Localization Trap</b> [CDS / NDA]<br><b>Myth:</b> Students assume cotton mills are strictly set up only where cotton is grown.<br><b>Reality:</b> Due to the non-weight-losing nature of raw cotton and high humidity helping yarn spinning without snapping, mills flourished in coastal/humid regions like Mumbai and Ahmedabad even when raw cotton had to be transported.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विकेंद्रीकृत प्रकृति:</b> खनिज और कच्चे माल के पास सख्ती से केंद्रित रहने वाले लोहा-इस्पात उद्योग (छोटा नागपुर पठार) के विपरीत, सूती वस्त्र उद्योग कृषि-आधारित है और महाराष्ट्र, गुजरात, तमिलनाडु और उत्तर प्रदेश जैसे राज्यों में फैला हुआ है।<br>• <b>रोज़गार सृजन:</b> कपड़ा क्षेत्र कृषि के बाद भारत में दूसरा सबसे बड़ा रोज़गार प्रदाता है, जो लाखों ग्रामीण और शहरी श्रमिकों, विशेषकर महिलाओं को सहायता प्रदान करता है।<br>• <b>हथकरघा बनाम मिल क्षेत्र:</b> भारतीय कपड़ा क्षेत्र संगठित मिल क्षेत्र, पावरलूम क्षेत्र और हथकरघा क्षेत्र में विभाजित है, जिसमें हथकरघा क्षेत्र को हथकरघा (उत्पादन के लिए वस्तुओं का आरक्षण) अधिनियम के तहत वैधानिक संरक्षण प्राप्त है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सबसे पुराना वृहत-स्तरीय उद्योग (कपास/सूती वस्त्र)</b> बनाम <b>सबसे पुराना बागान उद्योग (चाय - अंग्रेजों द्वारा 1835 में असम में शुरू किया गया)</b>। छात्र 'वृहत-स्तरीय विनिर्माण' और 'बागान या खनिज' उद्योगों के बीच भ्रमित हो जाते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहली सूती मिल बनाम पहली सफल आधुनिक मिल</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र 1854 (मुंबई) को भारत में किसी भी सूती मिल की पूर्ण शुरुआत मानते हैं।<br><b>सत्य:</b> हालांकि 1854 पहली <i>सफल</i> व्यावसायिक आधुनिक मिल थी, लेकिन सबसे पहला <i>प्रयास</i> 1818 में फोर्ट ग्लास्टर (कोलकाता) में हुआ था, जो व्यावसायिक रूप से विफल रहा था।<br><b>ट्रैप 2: कृषि-आधारित उद्योग का स्थानीयकरण</b> [CDS / NDA]<br><b>भ्रम:</b> छात्र मान लेते हैं कि सूती मिलें केवल वहीं स्थापित होती हैं जहाँ कपास उगाई जाती है।<br><b>सत्य:</b> कच्चे कपास के वजन में कमी न आने वाले (non-weight-losing) स्वभाव और उच्च आर्द्रता (humidity) के कारण धागा टूटने से बचता है, इसलिए मुंबई और अहमदाबाद जैसे तटीय/आर्द्र क्षेत्रों में मिलें फलीं-फूलीं, भले ही कच्चा कपास दूर से लाना पड़े।"
+    },
+    "didYouKnow": {
+      "en": "Long before British colonial mechanization, ancient India was the world's undisputed textile superpower, exporting legendary fabrics like Dacca Muslin—so finely woven that a full 50-meter bolt could pass effortlessly through a standard finger ring—making the textile industry the backbone of India's ancient economy.",
+      "hi": "ब्रिटिश औपनिवेशिक मशीनीकरण से बहुत पहले, प्राचीन भारत दुनिया महाशक्ति था और ढाका मलमल जैसे प्रसिद्ध वस्त्रों का निर्यात करता था—जो इतने बारीक बुने होते थे कि 50 मीटर लंबी मलमल की साड़ी आसानी से एक अंगूठी के अंदर से निकल सकती थी।"
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "bpsc_aso_43",
+    "subject": "Geography",
+    "topic": "Minerals, Energy & Industrial Regions",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Pyrolusite, Psilomelane, and Braunite are ores of which mineral?",
+      "hi": "पाइरोलुसाइट, साइलोमेलेन और ब्रूनाइट निम्नलिखित खनिज के अयस्क हैं:"
+    },
+    "options": {
+      "en": [
+        "Iron Ore",
+        "Copper",
+        "Bauxite",
+        "Manganese"
+      ],
+      "hi": [
+        "लौह अयस्क",
+        "तांबा",
+        "बॉक्साइट",
+        "मैंगनीज"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Pyrolusite, Psilomelane, and Braunite are major ores of Manganese.",
+      "hi": "ये सभी मैंगनीज (Manganese) के प्रमुख अयस्क हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Manganese Ores):</b> Manganese is a crucial transition metal with the atomic number 25, heavily used in metallurgical and chemical industries. Pyrolusite, Psilomelane, and Braunite are its primary and most commercially viable economic oxide ores.<br>• <b>Mechanism / Key Facts:</b> Pyrolusite is chemically manganese dioxide (MnO₂), serving as the principal ore with high manganese content; Psilomelane is a hydrous barium-manganese oxide; and Braunite is a complex manganese silicate. Together, these minerals supply the manganese required for producing ferromanganese and silicomanganese alloys.<br>• <b>Exam Application:</b> BPSC, SSC, and Railway exams repeatedly ask matching questions on metal-ore pairs. Manganese is indispensable in steel manufacturing because it acts as a deoxidizer, removes sulfur, and enhances toughness and tensile strength.",
+      "hi": "• <b>अवधारणा (मैंगनीज अयस्क):</b> मैंगनीज परमाणु क्रमांक 25 वाली एक महत्वपूर्ण संक्रमण धातु है, जिसका उपयोग धातु विज्ञान और रासायनिक उद्योगों में बड़े पैमाने पर होता है। पाइरोलुसाइट, साइलोमेलेन और ब्रूनाइट इसके प्रमुख और सबसे महत्वपूर्ण व्यावसायिक ऑक्साइड अयस्क हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> पाइरोलुसाइट रासायनिक रूप से मैंगनीज डाइऑक्साइड (MnO₂) है जो मुख्य अयस्क के रूप में कार्य करता है; साइलोमेलेन एक जलयुक्त बेरियम-मैंगनीज ऑक्साइड है; और ब्रूनाइट एक जटिल मैंगनीज सिलिकेट है। ये सभी खनिज मिलकर फेरोमैंगनीज और सिलिकोमैंगनीज मिश्र धातु बनाने के लिए आवश्यक मैंगनीज प्रदान करते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC और रेलवे परीक्षाओं में धातु-अयस्क युग्मों पर बार-बार सवाल पूछे जाते हैं। मैंगनीज इस्पात (स्टील) निर्माण में अनिवार्य है क्योंकि यह डीऑक्सीडाइज़र के रूप में कार्य करता है, सल्फर को हटाता है और मजबूती तथा तन्यता बढ़ाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Iron Ore):</b> Iron ores include Hematite (Fe₂O₃), Magnetite (Fe₃O₄), Limonite, and Siderite. They are distinct iron oxides/carbonates, not manganese ores.<br>• <b>Option B (Copper):</b> Copper ores include Chalcopyrite (CuFeS₂), Malachite, Cuprite, and Azurite. Copper extraction focuses on sulfide and carbonate minerals.<br>• <b>Option C (Bauxite):</b> Bauxite (Al₂O₃·nH₂O) is the primary hydrous aluminum oxide ore, completely distinct in chemical composition from manganese ores.",
+      "hi": "• <b>विकल्प A (लौह अयस्क):</b> लौह अयस्क में हेमेटाइट (Fe₂O₃), मैग्नेटाइट (Fe₃O₄), लिमोनाइट और सिडेराइट शामिल हैं। ये अलग आयरन ऑक्साइड/कार्बोनेट हैं, मैंगनीज अयस्क नहीं।<br>• <b>विकल्प B (तांबा):</b> तांबे के अयस्क में चालकोपाइराइट (CuFeS₂), मैलाचाइट, क्यूप्राइट और एज़ूरााइट शामिल हैं। तांबा निष्कर्षण सल्फाइड और कार्बोनेट खनिजों पर केंद्रित होता है।<br>• <b>विकल्प C (बॉक्साइट):</b> बॉक्साइट (Al₂O₃·nH₂O) मुख्य जलयुक्त एल्युमिनियम ऑक्साइड अयस्क है, जो रासायनिक संरचना में मैंगनीज अयस्क से पूरी तरह भिन्न है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Major Industrial Use:</b> Over 90% of global manganese consumption is in the steel industry for desulfurization, deoxidation, and alloying to prevent brittleness.<br>• <b>Geographical Distribution in India:</b> Odisha is the leading producer of manganese in India, followed by Maharashtra, Madhya Pradesh, and Karnataka. Globally, South Africa, Gabon, and Australia hold the largest reserves.<br>• <b>Battery Manufacturing:</b> Pyrolusite (MnO₂) is extensively utilized as a depolarizer in dry cell batteries to prevent the accumulation of hydrogen gas.<br><b>Confusion Killer:</b><br>• <b>Pyrolusite (MnO₂) vs Psilomelane (Hydrated Ba-Mn oxide) vs Braunite (Mn silicate):</b> While all three are principal manganese ores, Pyrolusite is an anhydrous dioxide containing up to 63% Mn, whereas Braunite contains silicon and Psilomelane contains barium.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Pyrolusite with Pyrite</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse Pyrolusite (a manganese ore) with Pyrite (FeS₂, commonly known as 'Fool's Gold').<br><b>Reality:</b> Pyrolusite is a dark brown/black manganese oxide used in steel and batteries, whereas Pyrite is an iron sulfide with a brass-yellow metallic luster known as fool's gold.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रमुख औद्योगिक उपयोग:</b> वैश्विक मैंगनीज खपत का 90% से अधिक हिस्सा स्टील उद्योग में डीसल्फराइजेशन, डीऑक्सीडेशन और भंगुरता रोकने के लिए मिश्र धातु बनाने में होता है।<br>• <b>भारत में भौगोलिक वितरण:</b> भारत में ओडिशा मैंगनीज का सबसे बड़ा उत्पादक है, उसके बाद महाराष्ट्र, मध्य प्रदेश और कर्नाटक का स्थान है। वैश्विक स्तर पर दक्षिण अफ्रीका, गैबोन और ऑस्ट्रेलिया के पास सबसे बड़े भंडार हैं।<br>• <b>बैटरियों का निर्माण:</b> पाइरोलुसाइट (MnO₂) का उपयोग ड्राई सेल बैटरी में हाइड्रोजन गैस के संचय को रोकने के लिए डीपोलराइज़र के रूप में बड़े पैमाने पर किया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पाइरोलुसाइट (MnO₂) बनाम साइलोमेलेन (जलयुक्त Ba-Mn ऑक्साइड) बनाम ब्रूनाइट (Mn सिलिकेट):</b> हालांकि तीनों प्रमुख मैंगनीज अयस्क हैं, पाइरोलुसाइट एक निर्जल डाइऑक्साइड है जिसमें 63% तक Mn होता है, जबकि ब्रूनाइट में सिलिकॉन और साइलोमेलेन में बेरियम होता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पाइरोलुसाइट और पाइराइट में भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र पाइरोलुसाइट (मैंगनीज अयस्क) को पाइराइट (FeS₂, जिसे आमतौर पर 'मूर्खों का सोना' या Fool's Gold कहा जाता है) समझ लेते हैं।<br><b>सत्य:</b> पाइरोलुसाइट एक गहरे भूरे/काले रंग का मैंगनीज ऑक्साइड है जिसका उपयोग स्टील और बैटरी में होता है, जबकि पाइराइट पीतल जैसी पीले धात्विक चमक वाला आयरन सल्फाइड है।"
+    },
+    "didYouKnow": {
+      "en": "Manganese gets its name from the region of Magnesia in Greece, which also gave names to magnesium and magnetite. Without manganese, modern high-strength structural steel used in skyscrapers, bridges, and railways would crack easily under heavy loads.",
+      "hi": "मैंगनीज का नाम ग्रीस के मैग्नेशिया क्षेत्र से पड़ा है, जिसने मैग्नीशियम और मैग्नेटाइट को भी नाम दिया था। मैंगनीज के बिना, गगनचुंबी इमारतों, पुलों और रेलवे में इस्तेमाल होने वाला आधुनिक उच्च-शक्ति वाला संरचनात्मक स्टील भारी भार के तहत आसानी से चटक जाएगा।"
+    },
+    "subSubject": "Indian"
+  },
+  {
     "id": "bpsc_aso_57",
     "subject": "Geography",
-    "topic": "Bihar Geography",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -62,7 +230,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aso_78",
     "subject": "Geography",
-    "topic": "Bihar Physiography",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -121,7 +289,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aso_81",
     "subject": "Geography",
-    "topic": "Bihar Wildlife & Sanctuaries",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -180,7 +348,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aso_89",
     "subject": "Geography",
-    "topic": "Bihar Census 2011",
+    "topic": "Census, Population & Tribes of India",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -239,7 +407,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aso_117",
     "subject": "Geography",
-    "topic": "Bihar Census 2011",
+    "topic": "Census, Population & Tribes of India",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -298,7 +466,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_15",
     "subject": "Geography",
-    "topic": "Indian States & Symbols",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -352,7 +520,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_16",
     "subject": "Geography",
-    "topic": "Himalayan Peaks",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -406,7 +574,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_17",
     "subject": "Geography",
-    "topic": "Biosphere Reserves of India",
+    "topic": "National Parks, Biosphere & Wildlife Sanctuaries",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -460,7 +628,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_21",
     "subject": "Geography",
-    "topic": "Agriculture in Bihar",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -514,7 +682,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_22",
     "subject": "Geography",
-    "topic": "Floods & Rivers of Bihar",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -568,7 +736,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_64",
     "subject": "Geography",
-    "topic": "Organic Farming in India",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -622,7 +790,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_66",
     "subject": "Geography",
-    "topic": "Bihar Agriculture & Economy",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -676,7 +844,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_1",
     "subject": "Geography",
-    "topic": "Inter-State River Disputes",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -730,7 +898,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_8",
     "subject": "Geography",
-    "topic": "Bihar Forest Cover",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -784,7 +952,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_13",
     "subject": "Geography",
-    "topic": "Waterfalls of India",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -838,7 +1006,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_17",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -892,7 +1060,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_22",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -946,7 +1114,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_31",
     "subject": "Geography",
-    "topic": "National Parks & Wildlife",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1000,7 +1168,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_37",
     "subject": "Geography",
-    "topic": "Indian Geography (Passes)",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1054,7 +1222,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_43",
     "subject": "Geography",
-    "topic": "Bihar Rivers",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1162,7 +1330,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_54",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1216,7 +1384,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_76",
     "subject": "Geography",
-    "topic": "Indian Islands",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1270,7 +1438,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_81",
     "subject": "Geography",
-    "topic": "Indian Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1324,7 +1492,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_87",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1378,7 +1546,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_91",
     "subject": "Geography",
-    "topic": "Ramsar Wetlands of Bihar",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1432,7 +1600,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "q_1796741744223_96",
     "subject": "Geography",
-    "topic": "Tropic of Cancer in India",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1486,7 +1654,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_57",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1543,7 +1711,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_58",
     "subject": "Geography",
-    "topic": "Bihar Agriculture",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1600,7 +1768,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_60",
     "subject": "Geography",
-    "topic": "Indian Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1657,7 +1825,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_61",
     "subject": "Geography",
-    "topic": "Forest & Wildlife Conservation",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1714,7 +1882,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_62",
     "subject": "Geography",
-    "topic": "Bihar Industries",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1771,7 +1939,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_1",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1825,7 +1993,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_2",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1879,7 +2047,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_3",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1933,7 +2101,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_4",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1987,7 +2155,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_5",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2041,7 +2209,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_6",
     "subject": "Geography",
-    "topic": "Indian Desert (Thar)",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2095,7 +2263,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_7",
     "subject": "Geography",
-    "topic": "Rivers of Bihar",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2149,7 +2317,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_8",
     "subject": "Geography",
-    "topic": "Bihar Administrative Geography",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2203,7 +2371,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_9",
     "subject": "Geography",
-    "topic": "Bihar Physiography & Extent",
+    "topic": "Bihar Geography (Rivers, Soils, Districts & Parks)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2257,7 +2425,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_10",
     "subject": "Geography",
-    "topic": "Himalayan Valleys (Duns)",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2311,7 +2479,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_54",
     "subject": "Geography",
-    "topic": "Bihar Census 2011",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2365,7 +2533,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aedo_p3_2026_55",
     "subject": "Geography",
-    "topic": "Bihar Agriculture & Cropping Pattern",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2417,119 +2585,9 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
     "subSubject": "Indian"
   },
   {
-    "id": "bpsc_aedo_p3_2026_84",
-    "subject": "Geography",
-    "topic": "Structure of the Atmosphere",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-III",
-      "date": "20 Apr 2026",
-      "shift": "Series Q"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-III",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Series Q",
-    "q": {
-      "en": "Consider the following statements:\n1. The Troposphere contains almost all weather phenomena.\n2. The Stratosphere is mostly free of clouds and has the ozone layer.\n3. The Mesosphere protects Earth by burning meteoroids.\nWhich statement(s) is/are correct?",
-      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. क्षोभमंडल (Troposphere) में लगभग सभी मौसमी घटनाएँ होती हैं।\n2. समतापमंडल (Stratosphere) अधिकांशतः बादलों से मुक्त होता है और इसमें ओज़ोन परत होती है।\n3. मध्यमंडल (Mesosphere) उल्कापिंडों को जलाकर पृथ्वी की रक्षा करता है।\nकौन-सा/से कथन सही है/हैं?"
-    },
-    "options": {
-      "en": [
-        "1 and 2 only",
-        "2 only",
-        "1 and 3 only",
-        "1, 2 and 3"
-      ],
-      "hi": [
-        "केवल 1 और 2",
-        "केवल 2",
-        "केवल 1 और 3",
-        "1, 2 और 3"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The atmosphere is divided into layers based on temperature profiles. All three statements accurately describe the fundamental characteristics of the lower atmospheric layers.<br>• <b>Mechanism / Key Facts:</b> The Troposphere holds 75-80% of atmospheric mass and all water vapor, driving weather. The Stratosphere is stable, ideal for jet aircraft, and contains the ozone layer (O₃) which absorbs harmful UV radiation. The Mesosphere is the coldest layer, where friction with the thin air causes incoming meteoroids to burn up.<br>• <b>Exam Application:</b> These facts are foundational for BPSC and state PCS geography. Questions often test the 'Normal Lapse Rate' in the troposphere (6.5°C per km) and the specific altitude ranges of these layers.",
-      "hi": "• <b>अवधारणा:</b> वायुमंडल को तापमान के आधार पर विभिन्न परतों में विभाजित किया गया है। तीनों कथन वायुमंडल की निचली परतों की मूलभूत विशेषताओं का सटीक वर्णन करते हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> क्षोभमंडल में वायुमंडल का 75-80% द्रव्यमान और सभी जलवाष्प होते हैं, जो मौसम को नियंत्रित करते हैं। समतापमंडल स्थिर है, जेट विमानों के लिए आदर्श है, और इसमें ओज़ोन परत (O₃) होती है जो हानिकारक UV विकिरण को सोखती है। मध्यमंडल सबसे ठंडी परत है, जहाँ घर्षण के कारण उल्कापिंड जल जाते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> ये तथ्य BPSC और राज्य PCS भूगोल के लिए आधारभूत हैं। अक्सर क्षोभमंडल में 'सामान्य ह्रास दर' (6.5°C प्रति किमी) और इन परतों की विशिष्ट ऊँचाई पर प्रश्न पूछे जाते हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (1 and 2 only):</b> Incorrect because it ignores statement 3, which is a scientifically established fact regarding the Mesosphere's role in meteoroid incineration.<br>• <b>Option B (2 only):</b> Incorrect as it fails to acknowledge the critical roles of the Troposphere in weather and the Mesosphere in planetary protection.<br>• <b>Option C (1 and 3 only):</b> Incorrect as it omits the Stratosphere's essential role in hosting the ozone layer, which is a standard NCERT fact.",
-      "hi": "• <b>विकल्प A (केवल 1 और 2):</b> गलत है क्योंकि यह कथन 3 की उपेक्षा करता है, जो मध्यमंडल द्वारा उल्कापिंडों को जलाने के वैज्ञानिक तथ्य को सही बताता है।<br>• <b>विकल्प B (केवल 2):</b> गलत है क्योंकि यह मौसम में क्षोभमंडल की भूमिका और पृथ्वी की सुरक्षा में मध्यमंडल की भूमिका को स्वीकार नहीं करता है।<br>• <b>विकल्प C (केवल 1 और 3):</b> गलत है क्योंकि यह ओज़ोन परत के लिए समतापमंडल की अनिवार्य भूमिका को छोड़ देता है, जो एक मानक NCERT तथ्य है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Troposphere (Weather Layer):</b> Extends up to 18km at the equator and 8km at poles; temperature drops with height. It is the only layer where life-sustaining weather occurs.<br>• <b>Stratosphere (Ozone Layer):</b> Contains the 'Ozonosphere' (15-35km). It is stable and lacks turbulence, making it the preferred path for commercial jet aircraft.<br>• <b>Mesosphere (Meteor Shield):</b> Extends up to 80km. It is the coldest layer of the atmosphere, with temperatures dropping to -90°C.<br><b>Confusion Killer:</b><br>• <b>Troposphere vs Stratosphere:</b> Troposphere is turbulent (weather) and cools with height; Stratosphere is calm (no weather) and warms with height due to UV absorption by ozone.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Temperature Trend Confusion</b> [BPSC / CDS]<br><b>Myth:</b> Students assume temperature always decreases with altitude.<br><b>Reality:</b> Temperature decreases in Troposphere and Mesosphere, but <b>increases</b> in Stratosphere (due to ozone) and Thermosphere (due to solar radiation).<br><b>Trap 2: Jet Stream Location</b> [BPSC / SSC]<br><b>Myth:</b> Students think Jet Streams are in the Stratosphere.<br><b>Reality:</b> Jet Streams are strong, narrow air currents found in the upper levels of the <b>Troposphere</b> near the tropopause.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>क्षोभमंडल (मौसम परत):</b> भूमध्य रेखा पर 18 किमी और ध्रुवों पर 8 किमी तक फैली है; ऊँचाई के साथ तापमान गिरता है। यह एकमात्र परत है जहाँ जीवन-रक्षक मौसम होता है।<br>• <b>समतापमंडल (ओज़ोन परत):</b> इसमें 'ओज़ोनोस्फीयर' (15-35 किमी) है। यह स्थिर है और इसमें विक्षोभ नहीं होता, इसलिए यह व्यावसायिक जेट विमानों के लिए पसंदीदा मार्ग है।<br>• <b>मध्यमंडल (उल्का ढाल):</b> 80 किमी तक फैली है। यह वायुमंडल की सबसे ठंडी परत है, जहाँ तापमान -90°C तक गिर जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>क्षोभमंडल बनाम समतापमंडल:</b> क्षोभमंडल अशांत (मौसम) है और ऊँचाई के साथ ठंडा होता है; समतापमंडल शांत (बिना मौसम) है और ओज़ोन द्वारा UV अवशोषण के कारण ऊँचाई के साथ गर्म होता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: तापमान प्रवृत्ति का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि ऊँचाई के साथ तापमान हमेशा घटता है।<br><b>सत्य:</b> तापमान क्षोभमंडल और मध्यमंडल में घटता है, लेकिन समतापमंडल (ओज़ोन के कारण) और तापमंडल (सौर विकिरण के कारण) में <b>बढ़ता</b> है।<br><b>ट्रैप 2: जेट स्ट्रीम की स्थिति</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि जेट स्ट्रीम समतापमंडल में होती है।<br><b>सत्य:</b> जेट स्ट्रीम तेज़, संकरी हवा की धाराएँ हैं जो <b>क्षोभमंडल</b> के ऊपरी स्तरों में क्षोभसीमा (tropopause) के पास पाई जाती हैं।"
-    },
-    "didYouKnow": {
-      "en": "The 'Normal Lapse Rate' of 6.5°C per kilometer is only applicable in the Troposphere. Beyond this, in the Stratosphere, the temperature actually increases with altitude because ozone molecules absorb high-energy ultraviolet radiation from the sun, converting it into heat.",
-      "hi": "6.5°C प्रति किलोमीटर की 'सामान्य ह्रास दर' केवल क्षोभमंडल में लागू होती है। इसके बाद, समतापमंडल में ऊँचाई के साथ तापमान वास्तव में बढ़ता है क्योंकि ओज़ोन के अणु सूर्य से आने वाले उच्च-ऊर्जा पराबैंगनी विकिरण को अवशोषित करके उसे गर्मी में बदल देते हैं।"
-    },
-    "subSubject": "Indian"
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p64_8_1",
-    "subject": "Geography",
-    "topic": "Organic Farming in India",
-    "source": {
-      "exam": "65th BPSC",
-      "stage": "Re-Exam Preliminary",
-      "date": "2020",
-      "shift": ""
-    },
-    "exams": [
-      "65th BPSC"
-    ],
-    "stage": "Re-Exam Preliminary",
-    "difficulty": "Easy",
-    "year": "2020",
-    "shift": "",
-    "q": {
-      "en": "Organic farming is a system of farming in which:",
-      "hi": "कार्बनिक कृषि एक ऐसी कृषि प्रणाली है जिसमें -"
-    },
-    "options": {
-      "en": [
-        "Chemicals as fertilizers, herbicides, and pesticides are used to the maximum extent",
-        "Organic manures, recycled farm wastes, and bioagents are used to the minimum extent",
-        "Organic manures, recycled farm wastes, and bioagents are used to the maximum extent",
-        "Two or more crops are grown simultaneously in the same field",
-        "None of the above / More than one of the above"
-      ],
-      "hi": [
-        "उर्वरकों, शाकनाशियों तथा पीड़कनाशियों के रूप में रसायनों का अधिकतम प्रयोग किया जाता है",
-        "कार्बनिक खादों, पुनर्चक्रित फार्म अपशिष्टों तथा जैवकारकों का अल्पतम मात्रा में प्रयोग किया जाता है",
-        "कार्बनिक खादों, पुनर्चक्रित फार्म अपशिष्टों तथा जैवकारकों का अधिकतम मात्रा में प्रयोग किया जाता है",
-        "दो अथवा दो से अधिक फसलों को एक ही खेत में एक साथ उगाते हैं",
-        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Organic farming is an integrated agricultural system designed to sustain soil health, ecosystems, and human well-being by completely avoiding synthetic inputs.<br>• <b>Mechanism / Key Facts:</b> It mandates the maximum utilization of natural resources such as organic manures (farmyard manure, vermicompost), recycled farm wastes (crop residues), and biological pest control agents (bioagents like Trichoderma and neem-based preparations) instead of toxic factory-made chemicals.<br>• <b>Exam Application:</b> BPSC and State PCS exams frequently test this definition to distinguish sustainable agriculture from conventional chemical-intensive farming, highlighting the core principle of ecological balance.",
-      "hi": "• <b>अवधारणा:</b> कार्बनिक कृषि (जैविक खेती) एक एकीकृत कृषि प्रणाली है जो सिंथेटिक रासायनिक इनपुट से पूरी तरह बचते हुए मिट्टी के स्वास्थ्य, पारिस्थितिकी तंत्र और मानव कल्याण को बनाए रखने के लिए डिज़ाइन की गई है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह जहरीले रासायनिक उर्वरकों के बजाय प्राकृतिक संसाधनों जैसे कि कार्बनिक खाद (गोबर की खाद, वर्मीकम्पोस्ट), पुनर्चक्रित फार्म अपशिष्ट (फसल के अवशेष), और जैविक कीट नियंत्रण एजेंटों (जैविक कारक जैसे ट्राइकोडर्मा और नीम आधारित तैयारी) के अधिकतम उपयोग को अनिवार्य बनाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाएं पारंपरिक रासायनिक-प्रधान खेती से टिकाऊ कृषि को अलग करने के लिए अक्सर इस परिभाषा का परीक्षण करती हैं, जो पारिस्थितिक संतुलन के मुख्य सिद्धांत पर जोर देती है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Chemicals maximum):</b> Completely incorrect as organic farming strictly prohibits or minimizes synthetic chemical fertilizers, herbicides, and pesticides to prevent soil toxicity and groundwater pollution.<br>• <b>Option B (Organic manures minimum):</b> Factually flawed because organic farming relies on the <i>maximum</i>, not minimum, application of organic manures, green manures, and recycled crop wastes.<br>• <b>Option D (Two or more crops simultaneously):</b> This describes <b>Intercropping</b> or Mixed Cropping, which is a good agricultural practice but not the exclusive definition of organic farming.<br>• <b>Option E (None of the above / More than one of the above):</b> Incorrect because Option C is singly and precisely correct, eliminating the need to choose multiple or none.",
-      "hi": "• <b>विकल्प A (रसायन अधिकतम):</b> पूरी तरह से गलत है क्योंकि कार्बनिक कृषि मिट्टी की विषाक्तता और भूजल प्रदूषण को रोकने के लिए सिंथेटिक रासायनिक उर्वरकों, शाकनाशियों और कीटनाशकों को सख्ती से प्रतिबंधित या न्यूनतम करती है।<br>• <b>विकल्प B (कार्बनिक खाद अल्पतम):</b> तथ्यात्मक रूप से त्रुटिपूर्ण है क्योंकि कार्बनिक खेती कार्बनिक खादों, हरी खादों और पुनर्चक्रित फसल अवशेषों के न्यूनतम नहीं बल्कि <i>अधिकतम</i> अनुप्रयोग पर निर्भर करती है।<br>• <b>विकल्प D (एक साथ दो या अधिक फसलें):</b> यह <b>अंतरसस्यन (Intercropping)</b> या मिश्रित खेती का वर्णन करता है, जो एक अच्छी कृषि पद्धति है लेकिन जैविक खेती की एकमात्र परिभाषा नहीं है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/एक से अधिक):</b> गलत है क्योंकि विकल्प C अकेले और सटीक रूप से सही है, जिससे एकाधिक या कोई नहीं चुनने की आवश्यकता समाप्त हो जाती है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Zero Synthetic Inputs:</b> Organic farming prohibits GMOs, synthetic nitrogen fertilizers, and chemical pesticides, substituting them with rock phosphate, bone meal, and bio-pesticides like Bt (<i>Bacillus thuringiensis</i>).<br>• <b>Sikkim Benchmark:</b> In 2016, Sikkim became the world's first fully organic state, eliminating chemical fertilizers and setting a national benchmark evaluated frequently in competitive exams.<br>• <b>Soil Microbiome Enhancement:</b> By using organic matter, earthworms and beneficial microbes multiply rapidly, restoring humus and enhancing water-holding capacity.<br><b>Confusion Killer:</b><br>• <b>Organic Farming</b> (Focuses on avoiding synthetic chemicals and maximizing organic manures and bioagents) vs <b>Precision Farming</b> (Focuses on technology like GPS, IoT, and sensors to optimize input usage) vs <b>Zero Budget Natural Farming / ZBNF</b> (Focuses on Jeevamrutha and Beejamrutha, eliminating purchased inputs entirely without relying on commercial organic fertilizers).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Organic Farming Equals Zero Yield Drop</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants assume organic farming immediately matches or exceeds conventional yields from the first year.<br><b>Reality:</b> There is typically a transitional phase (conversion period of 2-3 years) where crop yields temporarily decline before soil biology fully recovers and stabilizes.<br><b>Trap 2: Biofertilizers Contain Live Microbes vs Chemical Fertilizers</b> [SSC / RRB NTPC]<br><b>Myth:</b> Students confuse biofertilizers (like Rhizobium, Azotobacter, PSB) with chemical NPK fertilizers.<br><b>Reality:</b> Biofertilizers are living or latent cellular organisms that enrich nutrient quality through biological nitrogen fixation and phosphate solubilization, not direct chemical dissolution.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>शून्य सिंथेटिक इनपुट:</b> कार्बनिक खेती जीएमओ (GMOs), सिंथेटिक नाइट्रोजन उर्वरकों और रासायनिक कीटनाशकों को प्रतिबंधित करती है, और उनकी जगह रॉक फॉस्फेट, बोन मील और बीटी (<i>Bacillus thuringiensis</i>) जैसे जैव-कीटनाशकों का उपयोग करती है।<br>• <b>सिक्किम मानक:</b> 2016 में सिक्किम दुनिया का पहला पूरी तरह से जैविक राज्य बन गया, जिसने रासायनिक उर्वरकों को समाप्त कर दिया और एक राष्ट्रीय मानक स्थापित किया जिसका प्रतियोगी परीक्षाओं में अक्सर मूल्यांकन किया जाता है।<br>• <b>मृदा माइक्रोबायोम संवर्धन:</b> कार्बनिक पदार्थों के उपयोग से केंचुए और लाभकारी सूक्ष्मजीव तेजी से बढ़ते हैं, जिससे ह्यूमस की बहाفي और जल-धारण क्षमता में सुधार होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कार्बनिक कृषि</b> (सिंथेटिक रसायनों से बचने और जैविक खादों व जैव-कारकों को अधिकतम करने पर जोर) बनाम <b>परिशुद्ध कृषि / Precision Farming</b> (इनपुट उपयोग को अनुकूलित करने के लिए जीपीएस, आईओटी और सेंसर जैसी तकनीक पर जोर) बनाम <b>शून्य बजट प्राकृतिक खेती / ZBNF</b> (जीवामृता और बीजामृता पर ध्यान केंद्रित करती है, व्यावसायिक जैविक उर्वरकों पर निर्भर रहे बिना खरीदे गए इनपुट को पूरी तरह समाप्त करती है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: जैविक खेती में उपज में कोई गिरावट नहीं आती</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि जैविक खेती पहले साल से ही पारंपरिक पैदावार के बराबर या उससे अधिक उपज देती है।<br><b>सत्य:</b> आमतौर पर एक संक्रमणकालीन चरण (2-3 साल की रूपांतरण अवधि) होता है जहाँ मिट्टी की जीव विज्ञान के पूरी तरह से ठीक होने और स्थिर होने से पहले फसल की पैदावार अस्थायी रूप से कम हो जाती है।<br><b>Trap 2: जैव उर्वरक बनाम रासायनिक उर्वरक</b> [SSC / RRB NTPC]<br><b>भ्रम:</b> छात्र जैव उर्वरकों (जैसे राइजोबियम, एजोटोबैक्टर, PSB) को रासायनिक NPK उर्वरकों के साथ भ्रमित करते हैं।<br><b>सत्य:</b> जैव उर्वरक जीवित या सुप्त कोशिकीय जीव होते हैं जो जैविक नाइट्रोजन स्थिरीकरण और फॉस्फेट घुलनशीलता के माध्यम से पोषण गुणवत्ता को समृद्ध करते हैं, न कि प्रत्यक्ष रासायनिक विघटन से।"
-    },
-    "didYouKnow": {
-      "en": "The term 'Organic Farming' was coined in 1940 by Lord Northbourne in his book 'Look to the Land', laying the philosophical foundation for sustainable agriculture that views the farm as a living organism rather than a machine.",
-      "hi": "कार्बनिक कृषि (Organic Farming) शब्द की रचना सबसे पहले 1940 में लॉर्ड नॉर्थबर्न ने अपनी पुस्तक 'लुक टू द लैंड' में की थी, जिसने टिकाऊ कृषि के लिए दार्शनिक आधार रखा जो खेत को एक मशीन के बजाय एक जीवित जीव के रूप में देखता है।"
-    },
-    "subSubject": "Indian"
-  },
-  {
     "id": "gc_geography_p1_1_1",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2585,7 +2643,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p1_2_1",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC BAO",
       "stage": "BAO",
@@ -2639,7 +2697,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p1_3_2",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2693,7 +2751,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p1_4_3",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -2749,7 +2807,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p1_5_1",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "TRE-3",
@@ -2805,7 +2863,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p1_6_2",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "TRE-3",
@@ -2859,65 +2917,9 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
     "subSubject": "Indian"
   },
   {
-    "id": "gc_geography_p1_7_3",
-    "subject": "Geography",
-    "topic": "Indian States & Maps",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2001",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2001",
-    "shift": "",
-    "q": {
-      "en": "The difference between Indian Standard Time (IST) and Greenwich Mean Time (GMT) is found to be-",
-      "hi": "भारतीय मानक समय (IST) एवं ग्रीनविच माध्य समय (GMT) में अंतर पाया जाता है-"
-    },
-    "options": {
-      "en": [
-        "+ 4 hours",
-        "+ 5 hours",
-        "- 5 hours",
-        "- 4 hours",
-        "None of the above [BPSC Starred (*) — Flawed Options]"
-      ],
-      "hi": [
-        "+ 4 घंटे",
-        "+ 5 घंटे",
-        "- 5 घंटे",
-        "- 4 घंटे",
-        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
-      ]
-    },
-    "correct": 4,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Standard time is calculated using longitudes based on Earth's rotation rate: 360° rotation occurs over 24 hours, meaning 15° longitude equals 1 hour, or 1° equals 4 minutes.<br>• <b>Mechanism / Key Facts:</b> India's Standard Meridian is 82°30' E (82.5° E), located near Mirzapur (UP). The time difference from Greenwich Mean Time (GMT / UTC 0°) is calculated as: 82.5° × 4 minutes = 330 minutes = +5 hours 30 minutes.<br>• <b>Exam Application:</b> Because the given options listed whole hours (+4, +5, -5, -4) and omitted the exact '+5 hours 30 minutes', BPSC marked Option E ('None of the above') as the correct choice due to option flaw.",
-      "hi": "• <b>अवधारणा:</b> मानक समय देशांतर रेखाओं के आधार पर पृथ्वी घूर्णन दर से निकाला जाता है: पृथ्वी 24 घंटे में 360° घूमती है, अर्थात 15° देशांतर = 1 घंटा, या 1° = 4 मिनट।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारत का मानक देशांतर 82°30' पूर्वी (82.5° E) है, जो मिर्जापुर (यूपी) से गुजरता है। ग्रीनविच समय (GMT 0°) से अंतर: 82.5° × 4 मिनट = 330 मिनट = +5 घंटे 30 मिनट।<br>• <b>परीक्षा अनुप्रयोग:</b> दिए गए विकल्पों में केवल पूर्णांक घंटे (+4, +5, -5, -4) थे और सही समय (+5 घंटे 30 मिनट) गायब था, इसलिए BPSC ने त्रुटिपूर्ण विकल्पों के कारण 'उपर्युक्त में से कोई नहीं' (विकल्प E) सही उत्तर माना।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (+ 4 hours):</b> Incorrect calculation corresponding to 60° E longitude (e.g., Gulf Standard Time GMT+4).<br>• <b>Option B (+ 5 hours):</b> Incomplete answer that omits the additional 30 minutes (corresponds to Pakistan Standard Time GMT+5).<br>• <b>Option C (- 5 hours):</b> Incorrect sign and magnitude; a minus sign indicates places west of Greenwich (e.g., US Eastern Time).<br>• <b>Option D (- 4 hours):</b> Incorrect sign and magnitude; represents time zones west of GMT (e.g., Atlantic Standard Time).<br>• <b>Option E (None of the above):</b> Correct because IST is exactly +5 hours 30 minutes ahead of GMT, which was not present in options A-D.",
-      "hi": "• <b>विकल्प A (+ 4 घंटे):</b> गलत गणना, जो 60° पूर्वी देशांतर (जैसे संयुक्त अरब अमीरात का समय GMT+4) को दर्शाती है।<br>• <b>विकल्प B (+ 5 घंटे):</b> अधूरा उत्तर, जो 30 मिनट के अतिरिक्त समय को छोड़ देता है (यह पाकिस्तान का समय GMT+5 है)।<br>• <b>विकल्प C (- 5 घंटे):</b> गलत चिह्न और मान; ऋण चिह्न ग्रीनविच के पश्चिम के देशों को दर्शाता है (जैसे अमरीका का समय)।<br>• <b>विकल्प D (- 4 घंटे):</b> गलत चिह्न और मान; यह भी ग्रीनविच के पश्चिम का समय दर्शाता है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> सही उत्तर है क्योंकि भारतीय मानक समय (IST) ग्रीनविच से सटीक +5 घंटे 30 मिनट आगे है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Longitude Time Calculation Rule:</b> Moving East of Greenwich adds time (+4 mins per degree); moving West subtracts time (-4 mins per degree).<br>• <b>Indian Standard Meridian (82°30' E):</b> Passes through <b>5 Indian States</b>: Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, and Andhra Pradesh.<br><b>Confusion Killer:</b><br>• <b>IST (+5:30)</b> vs <b>Pakistan Standard Time (+5:00)</b> vs <b>Bangladesh Standard Time (+6:00)</b> vs <b>Chaibagaan Time</b> (Informal tea garden time zone in Assam, 1 hour ahead of IST).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Omission of 30 Minutes</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students pick '+5 hours' in haste, forgetting that 82.5° × 4 mins equals exactly 330 mins (+5 hours 30 mins).<br><b>Reality:</b> IST is <b>+5 hours 30 minutes</b> ahead of GMT/UTC, not +5 hours.<br><b>Trap 2: States passing through 82°30' E Meridian</b> [BPSC / CDS]<br><b>Myth:</b> Telangana or Bihar lies on the Standard Meridian.<br><b>Reality:</b> 82°30' E passes through exactly 5 states: UP, MP, Chhattisgarh, Odisha, AP. It does <b>NOT</b> pass through Telangana or Bihar.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>देशांतर समय गणना नियम:</b> ग्रीनविच से पूर्व जाने पर समय जुड़ता है (+4 मिनट प्रति डिग्री); पश्चिम जाने पर घटता है (-4 मिनट प्रति डिग्री)।<br>• <b>भारतीय मानक देशांतर (82°30' E):</b> यह <b>5 राज्यों</b> से होकर गुजरता है: उत्तर प्रदेश, मध्य प्रदेश, छत्तीसगढ़, ओडिशा और आंध्र प्रदेश।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>IST (+5:30)</b> बनाम <b>पाकिस्तान मानक समय (+5:00)</b> बनाम <b>बांग्लादेश मानक समय (+6:00)</b> बनाम <b>चाय बागान समय</b> (असम के चाय बागानों का अनौपचारिक समय, IST से 1 घंटा आगे)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 30 मिनट को भूल जाना</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> जल्दबाजी में छात्र '+5 घंटे' चुन लेते हैं और यह भूल जाते हैं कि 82.5° × 4 मिनट = 330 मिनट (+5 घंटे 30 मिनट) होता है।<br><b>सत्य:</b> IST ग्रीनविच से <b>+5 घंटे 30 मिनट</b> आगे है, न कि केवल +5 घंटे।<br><b>ट्रैप 2: 82°30' E देशांतर रेखा वाले राज्य</b> [BPSC / CDS]<br><b>भ्रम:</b> तेलंगाना या बिहार से होकर मानक रेखा गुजरती है।<br><b>सत्य:</b> यह केवल 5 राज्यों (यूपी, एमपी, छत्तीसगढ़, ओडिशा, आंध्र प्रदेश) से गुजरती है। यह तेलंगाना या बिहार से <b>नहीं</b> गुजरती।"
-    },
-    "didYouKnow": {
-      "en": "Mirzapur in Uttar Pradesh was chosen as the reference point for Indian Standard Time because the 82°30' E longitude line passes right through its clock tower, providing a central longitude for uniform nation-wide timekeeping.",
-      "hi": "उत्तर प्रदेश के मिर्जापुर को भारतीय मानक समय के संदर्भ बिंदु के रूप में चुना गया था क्योंकि 82°30' पूर्वी देशांतर रेखा इसके घंटाघर के ठीक ऊपर से गुजरती है।"
-    },
-    "subSubject": "Indian"
-  },
-  {
     "id": "gc_geography_p2_1_4",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2971,7 +2973,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p2_2_1",
     "subject": "Geography",
-    "topic": "Countries & Capitals",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -3027,7 +3029,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p2_3_2",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3083,7 +3085,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p2_4_3",
     "subject": "Geography",
-    "topic": "Countries & Capitals",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher",
@@ -3139,7 +3141,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p2_5_4",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher / Headmaster",
@@ -3195,7 +3197,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p2_6_1",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -3251,7 +3253,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p3_1_3",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -3307,7 +3309,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p3_2_4",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -3363,7 +3365,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p3_3_5",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher",
@@ -3419,7 +3421,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p3_4_1",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -3473,7 +3475,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p3_5_2",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -3529,7 +3531,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p3_6_3",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -3583,7 +3585,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p4_1_4",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3639,7 +3641,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p4_2_5",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "",
@@ -3695,7 +3697,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p4_3_6",
     "subject": "Geography",
-    "topic": "Himalayan Peaks",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3751,7 +3753,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p4_4_7",
     "subject": "Geography",
-    "topic": "Indian Geography (Passes)",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -3807,7 +3809,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p4_5_8",
     "subject": "Geography",
-    "topic": "Indian Geography (Passes)",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -3863,7 +3865,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p4_6_9",
     "subject": "Geography",
-    "topic": "Indian Geography (Passes)",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -3919,7 +3921,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p4_7_1",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3975,7 +3977,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p4_8_2",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4031,7 +4033,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p5_1_3",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4085,7 +4087,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p5_2_4",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Pre",
@@ -4141,7 +4143,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p5_3_5",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4195,7 +4197,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p5_4_6",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4249,7 +4251,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p5_5_7",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4303,7 +4305,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p5_6_1",
     "subject": "Geography",
-    "topic": "Himalayan Peaks",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -4357,7 +4359,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p5_7_2",
     "subject": "Geography",
-    "topic": "Himalayan Peaks",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -4413,7 +4415,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p5_8_3",
     "subject": "Geography",
-    "topic": "Himalayan Peaks",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC BAO",
       "stage": "",
@@ -4467,7 +4469,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p6_1_1",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4521,7 +4523,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p6_2_2",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC BAO",
       "stage": "",
@@ -4573,65 +4575,9 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
     "subSubject": "Indian"
   },
   {
-    "id": "gc_geography_p6_3_3",
-    "subject": "Geography",
-    "topic": "Himalayan Physiography",
-    "source": {
-      "exam": "BPSC TRE 2.0",
-      "stage": "School Teacher/Headmaster",
-      "date": "09.12.2023",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC TRE 2.0"
-    ],
-    "stage": "School Teacher/Headmaster",
-    "difficulty": "Moderate",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "Which of the following regions has the lowest snow line?",
-      "hi": "निम्नलिखित क्षेत्रों में से किसकी न्यून हिम रेखा है?"
-    },
-    "options": {
-      "en": [
-        "Equatorial region",
-        "Himalayan region",
-        "Alps region",
-        "More than one of the above",
-        "None of the above"
-      ],
-      "hi": [
-        "भूमध्यरेखीय क्षेत्र",
-        "हिमालयी क्षेत्र",
-        "आल्प्स क्षेत्र",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept (Snow Line):</b> The snow line is the lower boundary or altitude limit of permanent snow cover, above which snow never completely melts throughout the year.<br>• <b>Factors Controlling Snow Line:</b> Latitude, continentality, and aspect dictate the snow line. Due to high insolation, the snow line is highest near the equator (around 5,500 meters) and gradually decreases as latitude increases toward the poles.<br>• <b>Application to Alps:</b> Among the standard choices provided in comparative geography, the <b>Alps region</b> (located at a higher latitude in Europe, around 45°N) experiences a significantly lower snow line (approx. 2,700–3,000 meters) compared to the inner Himalayas or equatorial mountains, owing to cooler ambient temperatures and higher precipitation.",
-      "hi": "• <b>अवधारणा (हिम रेखा):</b> हिम रेखा वह निचली सीमा या ऊँचाई है जिसके ऊपर वर्ष भर बर्फ हमेशा बनी रहती है और पूरी तरह नहीं पिघलती है।<br>• <b>नियंत्रित करने वाले कारक:</b> अक्षांश, महाद्वीपीयता और ढलान हिम रेखा को तय करते हैं। उच्च सूर्यताप के कारण भूमध्य रेखा के पास हिम रेखा सबसे ऊँची (लगभग 5,500 मीटर) होती है और ध्रुवों की ओर अक्षांश बढ़ने पर घटती जाती है।<br>• <b>आल्प्स पर अनुप्रयोग:</b> भूगोल के मानक विकल्पों में <b>आल्प्स क्षेत्र</b> (यूरोप में लगभग 45° उत्तरी अक्षांश पर स्थित) का तापमान कम होने और अधिक वर्षा होने के कारण हिमालय या भूमध्यरेखीय क्षेत्रों की तुलना में हिम रेखा काफी नीची (लगभग 2,700 से 3,000 मीटर) होती है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Equatorial region):</b> The equatorial region receives direct, intense vertical sunlight year-round, resulting in very high temperatures and causing the snow line to be at its highest elevation globally (about 5,500 meters).<br>• <b>Option B (Himalayan region):</b> Located closer to the subtropics (~28°N to 36°N), the Himalayas experience intense summer heating and monsoon influences that push the snow line higher (approx. 4,500–5,000 meters on the southern slopes) compared to temperate mountain ranges.<br>• <b>Option D (More than one of the above):</b> Incorrect because only one specific option represents the lowest snow line among the given geographical regions.<br>• <b>Option E (None of the above):</b> Incorrect since the Alps region correctly answers the geographical principle.",
-      "hi": "• <b>विकल्प A (भूमध्यरेखीय क्षेत्र):</b> भूमध्यरेखीय क्षेत्र को साल भर सीधी और तेज धूप मिलती है, जिससे तापमान बहुत अधिक रहता है और यहाँ हिम रेखा दुनिया में सबसे ऊँचाई (लगभग 5,500 मीटर) पर होती है।<br>• <b>विकल्प B (हिमालयी क्षेत्र):</b> उपोष्णकटिबंधीय क्षेत्रों (~28°N से 36°N) के करीब स्थित होने के कारण, हिमालय में गर्मियों में तेज धूप और मानसूनी प्रभाव होते हैं जो समशीतोष्ण पर्वत श्रृंखलाओं की तुलना में हिम रेखा को ऊँचा (लगभग 4,500 से 5,000 मीटर दक्षिण ढलानों पर) धकेलते हैं।<br>• <b>विकल्प C (आल्प्स क्षेत्र):</b> उच्च अक्षांश और ठंडी जलवायु के कारण सही उत्तर है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि दिए गए क्षेत्रों में से केवल एक ही सही उत्तर है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि आल्प्स क्षेत्र सही उत्तर है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Latitude Gradient:</b> The snow line altitude varies inversely with latitude; it is highest at the tropics (not equator, due to dryness) and lowest near the poles and high-latitude temperate ranges like the Alps.<br>• <b>Precipitation Impact:</b> Heavy snowfall lowers the snow line because thick accumulation takes longer to melt, whereas arid mountains have a much higher snow line due to high sublimation and melting rates.<br><b>Confusion Killer:</b><br>• <b>Equatorial High Snow Line</b> (~5,500m due to extreme solar radiation) vs <b>Himalayan Medium Snow Line</b> (~4,500m–5,000m due to subtropical latitude and continental warmth) vs <b>Alps Low Snow Line</b> (~2,700m–3,000m due to higher temperate latitude and maritime-alpine moisture).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Equator vs Higher Latitudes</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants assume that because the poles are coldest, the equator must have the lowest snow line due to cold altitude.<br><b>Reality:</b> The highest snow lines occur in the subtropical arid mountains (like the Andes and Himalayas) due to intense aridity and heat, while higher temperate latitudes like the Alps feature a much lower snow line.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अक्षांश प्रवणता:</b> हिम रेखा की ऊँचाई अक्षांश के व्युत्क्रमानुपाती होती है; यह उष्णकटिबंधीय शुष्क पर्वतों पर सबसे ऊँची और ध्रुवों तथा आल्प्स जैसी उच्च-अक्षांश समशीतोष्ण श्रेणियों के पास सबसे नीची होती है।<br>• <b>वर्षा का प्रभाव:</b> भारी बर्फबारी हिम रेखा को नीचे लाती है क्योंकि मोटी बर्फ को पिघलने में अधिक समय लगता है, जबकि शुष्क पहाड़ों में उच्च वाष्पीकरण और पिघलाव के कारण हिम रेखा बहुत ऊँची होती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>भूमध्यरेखीय उच्च हिम रेखा</b> (~5,500 मीटर अत्यधिक सौर विकिरण के कारण) बनाम <b>हिमालयी मध्यम हिम रेखा</b> (~4,500–5,000 मीटर) बनाम <b>आल्प्स निम्न हिम रेखा</b> (~2,700–3,000 मीटर उच्च अक्षांश और नमी के कारण)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: भूमध्य रेखा बनाम उच्च अक्षांश</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि चूँकि ध्रुव सबसे ठंडे हैं, इसलिए भूमध्य रेखा पर ऊँचाई के कारण हिम रेखा सबसे कम होगी।<br><b>सत्य:</b> सबसे ऊँची हिम रेखाएँ उपोष्णकटिबंधीय शुष्क पहाड़ों (जैसे एंडीज और हिमालय) में अत्यधिक गर्मी के कारण होती हैं, जबकि आल्प्स जैसे उच्च अक्षांशों पर हिम रेखा काफी नीचे होती है।"
-    },
-    "didYouKnow": {
-      "en": "The altitude of the snow line is not fixed even on the same mountain; the poleward-facing side (shadow side) of a mountain in the Northern Hemisphere always has a significantly lower snow line than the sunward-facing (equator-facing) side due to lesser solar insolation.",
-      "hi": "हिम रेखा की ऊँचाई एक ही पर्वत पर भी स्थिर नहीं होती है; उत्तरी गोलार्ध में पर्वत का उत्तर की ओर (छाया की ओर) मुख वाला हिस्सा कम धूप मिलने के कारण दक्षिण की ओर मुख वाले हिस्से की तुलना में हमेशा काफी नीची हिम रेखा रखता है।"
-    },
-    "subSubject": "Indian"
-  },
-  {
     "id": "gc_geography_p6_4_4",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC Re-Exam",
       "stage": "Pre",
@@ -4687,7 +4633,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p6_5_5",
     "subject": "Geography",
-    "topic": "Indian Geography (Passes)",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (9th-10th)",
@@ -4743,7 +4689,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p6_6_1",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4799,7 +4745,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p6_7_2",
     "subject": "Geography",
-    "topic": "Bihar Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC Re-Exam",
       "stage": "Pre",
@@ -4855,7 +4801,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p7_1_3",
     "subject": "Geography",
-    "topic": "Himalayan Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4911,7 +4857,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p7_2_4",
     "subject": "Geography",
-    "topic": "Peninsular Mountain Ranges",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "11th-12th",
@@ -4967,7 +4913,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p7_3_1",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5023,7 +4969,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p7_4_2",
     "subject": "Geography",
-    "topic": "Indian Islands",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -5079,7 +5025,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p7_5_1",
     "subject": "Geography",
-    "topic": "Indian Islands",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5135,7 +5081,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p7_6_2",
     "subject": "Geography",
-    "topic": "Indian Islands",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5191,7 +5137,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p7_7_3",
     "subject": "Geography",
-    "topic": "Indian Islands",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5247,7 +5193,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p7_8_4",
     "subject": "Geography",
-    "topic": "Indian Islands",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5303,7 +5249,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_1_1",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5357,7 +5303,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_2_2",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5411,7 +5357,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_3_3",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5465,7 +5411,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_4_4",
     "subject": "Geography",
-    "topic": "Bihar Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5519,7 +5465,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_5_5",
     "subject": "Geography",
-    "topic": "Bihar Physiography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5573,7 +5519,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_6_6",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5627,7 +5573,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_7_7",
     "subject": "Geography",
-    "topic": "Indian Islands",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5681,7 +5627,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_8_8",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5735,7 +5681,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_9_9",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5789,7 +5735,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p8_10_10",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5843,7 +5789,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p9_1_11",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -5897,117 +5843,9 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
     "subSubject": "Indian"
   },
   {
-    "id": "gc_geography_p9_2_12",
-    "subject": "Geography",
-    "topic": "Countries & Capitals",
-    "source": {
-      "exam": "45th BPSC",
-      "stage": "Pre",
-      "date": "2001",
-      "shift": ""
-    },
-    "exams": [
-      "45th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2001",
-    "shift": "",
-    "q": {
-      "en": "Which of the following is the capital of Gujarat?<br>(a) Godhra<br>(b) Vadodara<br>(c) Gandhinagar<br>(d) Ahmedabad",
-      "hi": "गुजरात की राजधानी कौन-सी है?<br>(a) गोधरा<br>(b) बड़ौदा<br>(c) गांधीनगर<br>(d) अहमदाबाद"
-    },
-    "options": {
-      "en": [
-        "Godhra",
-        "Vadodara",
-        "Gandhinagar",
-        "Ahmedabad"
-      ],
-      "hi": [
-        "गोधरा",
-        "बड़ौदा",
-        "गांधीनगर",
-        "अहमदाबाद"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Gandhinagar is the planned administrative capital of the Indian state of Gujarat, situated on the western bank of the Sabarmati River.<br>• <b>Mechanism / Key Facts:</b> Named in honor of Mahatma Gandhi, the city was meticulously planned in the late 1960s and early 1970s by chief architects H.K. Mewada and Prakash M. Apte, dividing it into self-contained residential sectors arranged in a grid system with wide tree-lined avenues.<br>• <b>Exam Application:</b> In state-level examinations like BPSC, SSC, and RRB, questions frequently test state capitals where students mistakenly confuse the commercial or historical hub (such as Ahmedabad) with the official administrative capital.",
-      "hi": "• <b>अवधारणा:</b> गांधीनगर भारतीय राज्य गुजरात की नियोजित प्रशासनिक राजधानी है, जो साबरमती नदी के पश्चिमी तट पर स्थित है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> महात्मा गांधी के सम्मान में नामित इस शहर की योजना 1960 के दशक के उत्तरार्ध और 1970 के दशक के प्रारंभ में मुख्य वास्तुकारों एच.के. मेवाड़ा और प्रकाश एम. आप्टे द्वारा बनाई गई थी, जिसमें चौड़ी वृक्ष-पंक्तिबद्ध सड़कों के साथ ग्रिड प्रणाली में व्यवस्थित स्व-निहित आवासीय क्षेत्र शामिल हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC और RRB जैसी राज्य-स्तरीय परीक्षाओं में, ऐसे प्रश्न बार-बार पूछे जाते हैं जहाँ छात्र वाणिज्यिक या ऐतिहासिक केंद्र (जैसे अहमदाबाद) को आधिकारिक प्रशासनिक राजधानी समझ लेते हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Godhra):</b> Godhra is a historical city and the administrative headquarters of the Panchmahal district in Gujarat, internationally and nationally infamous for the tragic 2002 Godhra train burning incident, but it has never served as the state capital.<br>• <b>Option B (Vadodara):</b> Vadodara (formerly Baroda) is the cultural capital of Gujarat, renowned for the Laxmi Vilas Palace and Maharaja Sayajirao University, and previously served as the capital of the princely State of Baroda ruled by the Gaekwads, but it is not the state capital today.<br>• <b>Option D (Ahmedabad):</b> Ahmedabad is the largest city, premier financial hub, and former capital of Gujarat (from 1960 until the capital was officially shifted to Gandhinagar in 1970), frequently tricking aspirants who confuse economic/former status with the current administrative seat.",
-      "hi": "• <b>विकल्प A (गोधरा):</b> गोधरा गुजरात के पंचमहल जिले का एक ऐतिहासिक शहर और प्रशासनिक मुख्यालय है, जो 2002 की दुखद गोधरा ट्रेन अग्निकांड की घटना के लिए कुख्यात है, लेकिन यह कभी राज्य की राजधानी नहीं रहा है।<br>• <b>विकल्प B (बड़ौदा):</b> वडोदरा (पूर्व में बड़ौदा) गुजरात की सांस्कृतिक राजधानी है, जो लक्ष्मी विलास पैलेस और महाराजा सयाजीराव विश्वविद्यालय के लिए प्रसिद्ध है, और पहले गायकवाड़ शासकों की रियासत बड़ौदा की राजधानी थी, लेकिन यह आज राज्य की राजधानी नहीं है।<br>• <b>विकल्प D (अहमदाबाद):</b> अहमदाबाद गुजरात का सबसे बड़ा शहर, प्रमुख वित्तीय केंद्र और पूर्व राजधानी (1960 से 1970 में गांधीनगर में राजधानी आधिकारिक रूप से स्थानांतरित होने तक) है, जो अक्सर उन परीक्षार्थियों को भ्रमित करता है जो आर्थिक या पूर्व स्थिति को वर्तमान प्रशासनिक सीट मान लेते हैं।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Planned Capitals of India:</b> Gandhinagar is one of India's few planned capital cities, alongside Chandigarh (shared capital of Punjab and Haryana), Bhubaneswar (capital of Odisha, designed by Otto Königsberger), and New Raipur (Atal Nagar, the new administrative capital of Chhattisgarh).<br>• <b>River Geographies of Gujarat Cities:</b> Gandhinagar and Ahmedabad both lie along the banks of the Sabarmati River, whereas Surat is situated on the banks of the Tapti (Tapi) River and Vadodara lies along the Vishwamitri River.<br>• <b>Capital Transition Timeline:</b> When the bilingual state of Bombay was bifurcated into Gujarat and Maharashtra on May 1, 1960, Ahmedabad initially served as Gujarat's capital; however, construction of the planned city of Gandhinagar began in 1965, and the capital functions were fully shifted there by 1970.<br><b>Confusion Killer:</b><br>• <b>Administrative Capital vs Commercial Capital:</b> Gandhinagar is the political and administrative seat housing the Gujarat Legislative Assembly (Vidhan Sabha) and Secretariat, whereas Ahmedabad is the financial engine, textile hub ('Manchester of India'), and UNESCO World Heritage City.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Ahmedabad vs Gandhinagar Capital Confusion</b> [BPSC / SSC CGL]<br><b>Myth:</b> Since Ahmedabad is the largest metropolis with the highest economic output and international airport in Gujarat, students assume it must be the current capital.<br><b>Reality:</b> Ahmedabad was the temporary capital from 1960 to 1970, but <b>Gandhinagar</b> is the permanent, purpose-built administrative capital.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारत की नियोजित राजधानियाँ:</b> गांधीनगर भारत की कुछ नियोजित राजधानियों में से एक है, साथ ही चंडीगढ़ (पंजाब और हरियाणा की संयुक्त राजधानी), भुवनेश्वर (ओडिशा की राजधानी, जिसे ओटो कोनिग्सबर्ग ने डिजाइन किया था), और नया रायपुर (अटल नगर, छत्तीसगढ़ की नई प्रशासनिक राजधानी) इसके अन्य उदाहरण हैं।<br>• <b>गुजरात के शहरों की नदी भूगोल:</b> गांधीनगर और अहमदाबाद दोनों साबरमती नदी के तट पर स्थित हैं, जबकि सूरत ताप्ती (तापी) नदी के तट पर और वडोदरा विश्वामित्री नदी के किनारे स्थित है।<br>• <b>राजधानी परिवर्तन समयरेखा:</b> 1 मई 1960 को द्विभाषी बॉम्बे राज्य के गुजरात और महाराष्ट्र में विभाजन पर, अहमदाबाद ने शुरू में गुजरात की राजधानी के रूप में कार्य किया; हालाँकि, नियोजित शहर गांधीनगर का निर्माण 1965 में शुरू हुआ और 1970 तक राजधानी के कार्य वहाँ पूरी तरह से स्थानांतरित कर दिए गए।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रशासनिक राजधानी बनाम वाणिज्यिक राजधानी:</b> गांधीनगर राजनीतिक और प्रशासनिक सीट है जहाँ गुजरात विधान सभा और सचिवालय स्थित हैं, जबकि अहमदाबाद वित्तीय इंजन, वस्त्र केंद्र ('भारत का मैनचेस्टर') और यूनेस्को विश्व धरोहर शहर है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अहमदाबाद बनाम गांधीनगर राजधानी भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> चूँकि अहमदाबाद गुजरात का सबसे बड़ा महानगर है जिसका आर्थिक उत्पादन और अंतरराष्ट्रीय हवाई अड्डा सबसे अधिक है, छात्र मान लेते हैं कि यह वर्तमान राजधानी होनी चाहिए।<br><b>सत्य:</b> अहमदाबाद 1960 से 1970 तक अस्थायी राजधानी था, लेकिन <b>गांधीनगर</b> स्थायी, उद्देश्य-निर्मित प्रशासनिक राजधानी है।"
-    },
-    "didYouKnow": {
-      "en": "Gandhinagar is globally recognized as one of the greenest capital cities in Asia, boasting over 30 million trees, earning it the endearing moniker 'Green City' alongside its distinction as India's first fully computer-governed telecommunication network city.",
-      "hi": "गांधीनगर को वैश्विक स्तर पर एशिया के सबसे हरे-भरे राजधानी शहरों में से एक के रूप में मान्यता प्राप्त है, जिसमें 30 मिलियन से अधिक पेड़ हैं, जो इसे भारत के पहले पूरी तरह से कंप्यूटर-शासित दूरसञ्चार नेटवर्क शहर होने के साथ-साथ 'ग्रीन सिटी' का उपनाम दिलाते हैं।"
-    },
-    "subSubject": "Indian"
-  },
-  {
-    "id": "gc_geography_p9_3_13",
-    "subject": "Geography",
-    "topic": "Countries & Capitals",
-    "source": {
-      "exam": "45th BPSC",
-      "stage": "Pre",
-      "date": "2001",
-      "shift": ""
-    },
-    "exams": [
-      "45th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2001",
-    "shift": "",
-    "q": {
-      "en": "Which of the following is the capital of Rajasthan?<br>(a) Jaipur<br>(b) Udaipur<br>(c) Jodhpur<br>(d) Ajmer",
-      "hi": "राजस्थान की राजधानी कौन-सी है?<br>(a) जयपुर<br>(b) उदयपुर<br>(c) जोधपुर<br>(d) अजमेर"
-    },
-    "options": {
-      "en": [
-        "Jaipur",
-        "Udaipur",
-        "Jodhpur",
-        "Ajmer"
-      ],
-      "hi": [
-        "जयपुर",
-        "उदयपुर",
-        "जोधपुर",
-        "अजमेर"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Jaipur is the official capital and largest city of the Indian state of Rajasthan, functioning as the administrative, financial, and cultural hub of the region.<br>• <b>Mechanism / Key Facts:</b> Founded on November 18, 1727, by Maharaja Sawai Jai Singh II, the ruler of Amer, Jaipur was meticulously planned according to Indian Vastushastra under the supervision of architect Vidyadhar Bhattacharya. It is globally renowned as the 'Pink City' due to the distinctive terracotta pink color applied to its buildings to welcome Prince Albert Edward of Wales in 1876.<br>• <b>Exam Application:</b> In competitive exams like BPSC, SSC, and RRB, questions on state capitals and foundation years frequently appear. Furthermore, Jaipur's historic walled city was inscribed as a UNESCO World Heritage Site in 2019, making it a high-yield factual anchor.",
-      "hi": "• <b>अवधारणा:</b> जयपुर भारतीय राज्य राजस्थान की आधिकारिक राजधानी और सबसे बड़ा शहर है, जो इस क्षेत्र के प्रशासनिक, वित्तीय और सांस्कृतिक केंद्र के रूप में कार्य करता है。<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> आमेर के शासक महाराजा सवाई जय सिंह द्वितीय द्वारा 18 नवंबर 1727 को स्थापित, जयपुर को वास्तुकार विद्याधर भट्टाचार्य की देखरेख में भारतीय वास्तुशास्त्र के अनुसार योजनाबद्ध तरीके से बसाया गया था। 1876 में वेल्स के राजकुमार अल्बर्ट एडवर्ड के स्वागत के लिए इसकी इमारतों पर टेराकोटा गुलाबी रंग किए जाने के कारण इसे विश्व स्तर पर 'गुलाबी शहर' (Pink City) के रूप में जाना जाता है。<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC और RRB जैसी प्रतियोगी परीक्षाओं में राज्यों की राजधानियों और स्थापना वर्षों से जुड़े प्रश्न बार-बार पूछे जाते हैं। इसके अलावा, जयपुर के ऐतिहासिक दीवार वाले शहर को 2019 में यूनेस्को विश्व धरोहर स्थल (UNESCO World Heritage Site) घोषित किया गया था, जो इसे एक अत्यंत महत्वपूर्ण तथ्य बनाता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Udaipur):</b> Founded by Maharana Udai Singh II in 1559, Udaipur serves as the administrative headquarters of the Udaipur district and is famously known as the 'City of Lakes' or 'Venice of the East', but it is not the state capital.<br>• <b>Option C (Jodhpur):</b> Founded in 1459 by Rao Jodha, Jodhpur is the second-largest city in Rajasthan, known as the 'Blue City' or 'Sun City' due to its blue-painted houses around the Mehrangarh Fort, but it is not the capital.<br>• <b>Option D (Ajmer):</b> Founded by Raja Ajaypal Chauhan in the 7th century, Ajmer is a historic city famous for the Dargah Sharif of Khwaja Moinuddin Chishti and the Ana Sagar Lake, but it holds no capital status.",
-      "hi": "• <b>विकल्प B (उदयपुर):</b> महाराणा उदय सिंह द्वितीय द्वारा 1559 में स्थापित, उदयपुर उदयपुर जिले का प्रशासनिक मुख्यालय है और इसे 'झीलों का शहर' या 'पूर्व का वेनेजुएला/वेनिस' कहा जाता है, लेकिन यह राज्य की राजधानी नहीं है।<br>• <b>विकल्प C (जोधपुर):</b> राव जोधा द्वारा 1459 में स्थापित, जोधपुर राजस्थान का दूसरा सबसे बड़ा शहर है, जो मेहरगढ़ किले के पास नीले रंग के घरों के कारण 'ब्लू सिटी' या 'सूर्य नगरी' के रूप में जाना जाता है, किंतु यह राजधानी नहीं है।<br>• <b>विकल्प D (अजमेर):</b> 7वीं शताब्दी में राजा अजयपाल चौहान द्वारा स्थापित, अजमेर ख्वाजा मोइनुद्दीन चिश्ती की दरगाह और आना सागर झील के लिए प्रसिद्ध एक ऐतिहासिक शहर है, लेकिन इसकी कोई राजधानी स्थिति नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Planned Urban Design:</b> Jaipur is celebrated as India's earliest planned city, structured on a grid gridiron system divided into nine rectangular blocks (Chokris) symbolizing the nine Navagrahas.<br>• <b>UNESCO Recognition:</b> In July 2019, the Historic City of Jaipur joined the list of UNESCO World Heritage Sites, becoming the second city in India after Ahmedabad to receive this status.<br>• <b>Golden Triangle Tourist Circuit:</b> Along with Delhi and Agra, Jaipur forms the globally famous 'Golden Triangle' tourist circuit, driving significant economic activity in northern India.<br><b>Confusion Killer:</b><br>• <b>Jaipur</b> (Capital and largest city, planned by Vidyadhar Bhattacharya in 1727) vs <b>Udaipur</b> (Historic lake city founded by Maharana Udai Singh II in 1559) vs <b>Jodhpur</b> (Fort city founded by Rao Jodha in 1459)—aspirants often confuse cultural tourist hubs with official administrative capitals.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Capital vs Largest Historic Tourist Hub</b> [BPSC / SSC]<br><b>Myth:</b> Students often mistake prominent cultural or tourist hubs like Udaipur, Jodhpur, or Ajmer as the capital of Rajasthan due to their historical prominence.<br><b>Reality:</b> While Udaipur and Jodhpur possess immense historical and architectural weight, <b>Jaipur</b> remains the sole official capital and largest urban agglomeration of the state.<br><b>Trap 2: Foundation Attribution Trap</b> [State PCS / RRB]<br><b>Myth:</b> Aspirants frequently confuse the founder of Jaipur (Sawai Jai Singh II) with the founder of Jodhpur (Rao Jodha) or Udaipur (Maharana Udai Singh II).<br><b>Reality:</b> Maharaja Sawai Jai Singh II founded Jaipur in the 18th century, long after the medieval founding dates of Mewar (Udaipur) and Marwar (Jodhpur).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>नियोजित शहरी डिजाइन:</b> जयपुर को भारत का सबसे पहला सुनियोजित शहर माना जाता है, जो नौ आयताकार ब्लॉकों (चौकड़ियों) में ग्रिड प्रणाली पर आधारित है जो नौ ग्रहों (नवग्रहों) का प्रतीक है।<br>• <b>यूनेस्को मान्यता:</b> जुलाई 2019 में, जयपुर के ऐतिहासिक शहर को यूनेस्को की विश्व धरोहर स्थलों की सूची में शामिल किया गया, जिससे यह अहमदाबाद के बाद यह दर्जा पाने वाला भारत का दूसरा शहर बन गया।<br>• <b>गोल्डन ट्रायंगल पर्यटन सर्किट:</b> दिल्ली और आगरा के साथ, जयपुर विश्व प्रसिद्ध 'गोल्डन ट्रायंगल' पर्यटन सर्किट का निर्माण करता है, जो उत्तर भारत में महत्वपूर्ण आर्थिक गतिविधि को बढ़ावा देता है。<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>जयपुर</b> (राजधानी और सबसे बड़ा शहर, विद्याधर भट्टाचार्य द्वारा 1727 में योजनाबद्ध) बनाम <b>उदयपुर</b> (महाराणा उदय सिंह द्वितीय द्वारा 1559 में स्थापित ऐतिहासिक झील शहर) बनाम <b>जोधपुर</b> (राव जोधा द्वारा 1459 में स्थापित किला शहर)—छात्र अक्सर सांस्कृतिक पर्यटन केंद्रों को आधिकारिक प्रशासनिक राजधानियों से भ्रमित कर देते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राजधानी बनाम सबसे बड़ा ऐतिहासिक पर्यटन केंद्र</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र ऐतिहासिक महत्व के कारण उदयपुर, जोधपुर या अजमेर जैसे प्रमुख सांस्कृतिक केंद्रों को राजस्थान की राजधानी मान लेते हैं।<br><b>सत्य:</b> हालांकि उदयपुर और जोधपुर का ऐतिहासिक और वास्तुकला की दृष्टि से बहुत बड़ा वजन है, फिर भी <b>जयपुर</b> ही राज्य की एकमात्र आधिकारिक राजधानी और सबसे बड़ा शहरी समूह है।<br><b>ट्रैप 2: संस्थापक का नाम बदलने का भ्रम</b> [State PCS / RRB]<br><b>भ्रम:</b> उम्मीदवार अक्सर जयपुर के संस्थापक (सवाई जय सिंह द्वितीय) को जोधपुर के संस्थापक (राव जोधा) या उदयपुर के संस्थापक (महाराणा उदय सिंह द्वितीय) से मिला देते हैं।<br><b>सत्य:</b> महाराजा सवाई जय सिंह द्वितीय ने 18वीं शताब्दी में जयपुर की स्थापना की थी, जो मेवाड़ (उदयपुर) और मारवार (जोधपुर) की मध्यकालीन स्थापना तिथियों के काफी बाद का है।"
-    },
-    "didYouKnow": {
-      "en": "Jaipur's original street planning was executed on a revolutionary nine-grid square mandala pattern, aligning with ancient Vedic architectural treatises to ensure maximum ventilation, defense, and economic segregation by trade guilds.",
-      "hi": "जयपुर की मूल सड़क की योजना एक क्रांतिकारी नौ-ग्रिड वर्ग मंडल पैटर्न पर क्रियान्वित की गई थी, जो व्यापार संघों द्वारा अधिकतम वेंटिलेशन, रक्षा और आर्थिक अलगाव सुनिश्चित करने के लिए प्राचीन वैदिक वास्तुशिल्प ग्रंथों के साथ संरेखित थी।"
-    },
-    "subSubject": "Indian"
-  },
-  {
     "id": "gc_geography_p9_4_14",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "70th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -6061,7 +5899,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p9_5_15",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -6115,7 +5953,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p9_6_1",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Pre",
@@ -6171,7 +6009,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p9_7_2",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -6225,7 +6063,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p9_8_3",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -6279,7 +6117,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p9_9_4",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -6333,7 +6171,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p9_10_5",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -6387,7 +6225,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p10_1_6",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6441,7 +6279,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p10_2_7",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6497,7 +6335,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p10_3_8",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "BPSC",
       "stage": "Pre Re-Exam",
@@ -6553,7 +6391,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p10_4_9",
     "subject": "Geography",
-    "topic": "Human Settlements",
+    "topic": "Census, Population & Tribes of India",
     "source": {
       "exam": "BPSC",
       "stage": "CDPO Pre",
@@ -6609,7 +6447,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p10_5_1",
     "subject": "Geography",
-    "topic": "Bihar Rivers",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6665,7 +6503,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p10_6_2",
     "subject": "Geography",
-    "topic": "Bihar Rivers",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6719,7 +6557,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p10_7_3",
     "subject": "Geography",
-    "topic": "Bihar Rivers",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6773,7 +6611,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p10_8_4",
     "subject": "Geography",
-    "topic": "Bihar Rivers",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6829,7 +6667,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p11_1_5",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6883,7 +6721,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p11_2_6",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6939,7 +6777,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p11_3_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (9th-10th)",
@@ -6995,7 +6833,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p13_4_3",
     "subject": "Geography",
-    "topic": "Indian Islands",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7049,7 +6887,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p11_5_3",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7103,7 +6941,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p11_6_4",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7157,7 +6995,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p11_7_5",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7211,7 +7049,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p11_8_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7265,7 +7103,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p12_1_2",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7321,7 +7159,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p12_2_3",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7375,7 +7213,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p12_3_4",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7429,7 +7267,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p12_4_5",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7485,7 +7323,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p12_5_6",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7541,7 +7379,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p12_6_7",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "",
@@ -7595,7 +7433,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p12_7_8",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7649,7 +7487,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p12_8_9",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7705,7 +7543,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p13_1_10",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -7759,7 +7597,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p13_2_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -7815,7 +7653,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p13_3_2",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -7871,7 +7709,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p13_5_4",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Pre",
@@ -7927,7 +7765,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p13_6_5",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -7981,7 +7819,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p13_7_6",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -8037,7 +7875,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p14_1_7",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8091,7 +7929,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p14_2_8",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8145,7 +7983,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p14_3_9",
     "subject": "Geography",
-    "topic": "Inter-State River Disputes",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8199,7 +8037,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p14_4_10",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "",
@@ -8253,7 +8091,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p14_5_11",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "",
@@ -8309,7 +8147,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p14_6_12",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "",
@@ -8365,7 +8203,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p15_1_13",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -8419,7 +8257,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p15_2_14",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -8475,7 +8313,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p15_3_15",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Pre",
@@ -8529,7 +8367,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p15_4_16",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -8583,7 +8421,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p15_5_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -8637,7 +8475,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p15_6_2",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -8691,7 +8529,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p15_7_3",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Pre",
@@ -8747,7 +8585,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p15_8_4",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -8801,7 +8639,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p16_1_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -8855,7 +8693,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p16_2_2",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -8909,7 +8747,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p16_3_3",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -8963,7 +8801,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p16_4_4",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (9th-10th)",
@@ -9019,7 +8857,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p16_5_5",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -9073,7 +8911,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p16_6_6",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -10011,7 +9849,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p19_1_7",
     "subject": "Geography",
-    "topic": "Indian Physiography",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "11th-12th",
@@ -10121,63 +9959,9 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
     "subSubject": "Indian"
   },
   {
-    "id": "gc_geography_p19_3_2",
-    "subject": "Geography",
-    "topic": "Natural Vegetation of India",
-    "source": {
-      "exam": "47th BPSC",
-      "stage": "Pre",
-      "date": "2005",
-      "shift": ""
-    },
-    "exams": [
-      "47th BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Hard",
-    "year": "2005",
-    "shift": "",
-    "q": {
-      "en": "Match<br>List-I (Natural Disasters) with<br>List-II (Regions) and select the correct answer using the code given below:<br>List-I (Natural Disasters) -<br>List-II (Regions)<br>A. Flood - 1. Himalayan Foothills<br>B. Earthquake -<br>2. Jharkhand and Northern Odisha<br>C. Drought -<br>3. Plains of Uttar Pradesh and Bihar<br>D. Cyclone -<br>4. Central-Eastern India",
-      "hi": "सूची-I (प्राकृतिक आपदाओं) को<br>सूची-II (प्रदेशों) से सुमेलित कीजिए तथा सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए-<br>सूची-I (प्राकृतिक आपदाएं) -<br>सूची-II (प्रदेश)<br>A. बाढ़ - 1. हिमालय का गिरिपद क्षेत्र<br>B. भूकंप -<br>2. झारखंड तथा उत्तरी ओडिशा<br>C. सूखा -<br>3. उत्तर प्रदेश तथा बिहार के मैदान<br>D. चक्रवात -<br>4. मध्य-पूर्वी भारत"
-    },
-    "options": {
-      "en": [
-        "A-3, B-1, C-2, D-4",
-        "A-3, B-1, C-4, D-2",
-        "A-2, B-3, C-1, D-4",
-        "A-4, B-2, C-3, D-1"
-      ],
-      "hi": [
-        "A-3, B-1, C-2, D-4",
-        "A-3, B-1, C-4, D-2",
-        "A-2, B-3, C-1, D-4",
-        "A-4, B-2, C-3, D-1"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Disaster vulnerability in India is spatially distributed based on tectonic plate boundaries, river drainage basins, monsoon rainfall variability, and coastal exposure.<br>• <b>Mechanism / Pair Matching:</b><br>- <b>Flood → Plains of UP & Bihar (3):</b> Siltation and heavy monsoon discharge in Ganga, Kosi ('Sorrow of Bihar'), and Gandak rivers.<br>- <b>Earthquake → Himalayan Foothills (1):</b> Active plate tectonics along the Main Boundary Thrust (MBT) between colliding Indian and Eurasian plates (Seismic Zone V/IV).<br>- <b>Drought → Central-Eastern India (4):</b> High rainfall variability and rain-shadow plateau pockets.<br>- <b>Cyclone → Jharkhand & Northern Odisha (2):</b> Tropical cyclonic storms originating in Bay of Bengal landfall on Odisha coast and impact adjoining Jharkhand.<br>• <b>Exam Application:</b> The exact matching sequence is A-3, B-1, C-4, D-2, making Option B the correct code in the 47th BPSC 2005 paper.",
-      "hi": "• <b>अवधारणा:</b> भारत में प्राकृतिक आपदाओं की संवेदनशीलता विवर्तनिकी प्लेट सीमाओं, नदी अपवाह द्रोणियों, मानसूनी वर्षा की परिवर्तनशीलता और तटीय स्थिति के आधार पर क्षेत्रीय रूप से विभाजित है।<br>• <b>प्रक्रिया / सुमेलित विवरण:</b><br>- <b>बाढ़ → उत्तर प्रदेश तथा बिहार के मैदान (3):</b> गंगा, कोसी ('बिहार का शोक') और गंडक नदियों में अत्यधिक गाद व मानसूनी जल भराव।<br>- <b>भूकंप → हिमालय का गिरिपद क्षेत्र (1):</b> भारतीय और यूरेशियाई प्लेटों के टकराव के कारण मुख्य सीमा भ्रंश (MBT) के साथ अत्यधिक सक्रिय विवर्तनिकी क्षेत्र (Seismic Zone V/IV)।<br>- <b>सूखा → मध्य-पूर्वी भारत (4):</b> मानसूनी वर्षा की अनिश्चितता और पठारी वर्षा-छाया क्षेत्र।<br>- <b>चक्रवात → झारखंड तथा उत्तरी ओडिशा (2):</b> बंगाल की खाड़ी में उठने वाले उष्णकटिबंधीय चक्रवात ओडिशा तट से टकराकर निकटवर्ती झारखंड को प्रभावित करते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> सही सुमेलन क्रम A-3, B-1, C-4, D-2 है, जिससे 47वीं BPSC 2005 परीक्षा में विकल्प B सही उत्तर बनता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (A-3, B-1, C-2, D-4):</b> Incorrect because it misassigns Drought to Jharkhand/Odisha (2) and Cyclone to Central-Eastern India (4)—cyclones primarily hit coastal states like Odisha rather than inland Central India.<br>• <b>Option C (A-2, B-3, C-1, D-4):</b> Incorrect because it pairs Flood with Jharkhand/Odisha (2) and Earthquake with UP/Bihar plains (3), ignoring the major seismic belt in the Himalayan foothills.<br>• <b>Option D (A-4, B-2, C-3, D-1):</b> Incorrect because it matches Flood with Central-Eastern India (4) and Earthquake with Jharkhand (2), completely distorting established disaster vulnerability zones.",
-      "hi": "• <b>विकल्प A (A-3, B-1, C-2, D-4):</b> गलत है क्योंकि यह सूखे को झारखंड/ओडिशा (2) और चक्रवात को मध्य-पूर्वी भारत (4) से जोड़ता है—चक्रवात मुख्यतः तटीय राज्यों (ओडिशा) को प्रभावित करते हैं, न कि आंतरिक मध्य भारत को।<br>• <b>विकल्प C (A-2, B-3, C-1, D-4):</b> गलत है क्योंकि यह बाढ़ को झारखंड/ओडिशा और भूकंप को यूपी/बिहार के मैदान से मिलाता है, जो हिमालयी गिरिपद के मुख्य भूकंपीय क्षेत्र की उपेक्षा करता है।<br>• <b>विकल्प D (A-4, B-2, C-3, D-1):</b> गलत है क्योंकि यह बाढ़ को मध्य-पूर्वी भारत और भूकंप को झारखंड से मिलाता है, जो स्थापित प्राकृतिक आपदा क्षेत्रों को पूरी तरह गलत दर्शाता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Seismic Zones of India:</b> India is divided into 4 Seismic Zones (Zone II, III, IV, V). Zone V is the highest risk zone covering Himalayas, North-East India, Kutch (Gujarat), and Andaman & Nicobar.<br>• <b>Disaster Management Authority (NDMA):</b> Statutory body created under Disaster Management Act 2005, chaired by the <b>Prime Minister</b> (SDMA is chaired by Chief Minister).<br><b>Confusion Killer:</b><br>• <b>East Coast vs West Coast Cyclones:</b><br>- Bay of Bengal (East Coast): Receives 80% of North Indian Ocean tropical cyclones due to high sea surface temperatures and remnant typhoons from the West Pacific.<br>- Arabian Sea (West Coast): Historically fewer cyclones, but frequency is increasing due to global warming.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Seismic Zone Numbering Trap</b> [BPSC / SSC]<br><b>Myth:</b> Students assume Seismic Zone I exists as the lowest risk zone.<br><b>Reality:</b> BIS (Bureau of Indian Standards) revised the seismic map, <b>eliminating Zone I</b>. The zones are now Zone II (low risk), Zone III (moderate), Zone IV (severe), and Zone V (very severe).<br><b>Trap 2: Kosi River Drainage & Floods Trap</b> [BPSC / State PCS]<br><b>Myth:</b> Assuming Bihar floods are solely caused by heavy local rainfall in plains.<br><b>Reality:</b> Major Bihar rivers (Kosi, Gandak) originate in the high Himalayas of Nepal. Heavy rainfall in Nepal upper catchments combined with massive silt deposition causes sudden downstream avulsion (channel shifting) and catastrophic floods in Bihar.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारत के भूकंपीय ज़ोन:</b> भारत को 4 भूकंपीय ज़ोन (Zone II, III, IV, V) में बाँटा गया है। ज़ोन V सर्वाधिक जोखिम वाला क्षेत्र है जिसमें हिमालय, उत्तर-पूर्व भारत, कच्छ (गुजरात) और अंडमान-निकोबार शामिल हैं।<br>• <b>राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA):</b> आपदा प्रबंधन अधिनियम 2005 के तहत गठित वैधानिक निकाय, जिसके अध्यक्ष <b>प्रधानमंत्री</b> होते हैं (SDMA के अध्यक्ष मुख्यमंत्री होते हैं)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पूर्वी तट बनाम पश्चिमी तट चक्रवात:</b><br>- बंगाल की खाड़ी (पूर्वी तट): उच्च समुद्री सतह तापमान के कारण उत्तर हिंद महासागर के 80% चक्रवात यहीं आते हैं (ओडिशा, आंध्र, बंगाल प्रभावित)।<br>- अरब सागर (पश्चिमी तट): ऐतिहासिक रूप से कम चक्रवात आते हैं, परंतु ग्लोबल वार्मिंग के कारण हाल के वर्षों में संख्या बढ़ रही है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: भूकंपीय ज़ोन संख्यांकन ट्रैप</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र मानते हैं कि सबसे कम जोखिम वाला क्षेत्र 'ज़ोन I' (Zone I) है।<br><b>सत्य:</b> भारतीय मानक ब्यूरो (BIS) ने भूकंपीय मानचित्र को संशोधित कर <b>ज़ोन I को समाप्त कर दिया</b> है। अब केवल ज़ोन II (कम), ज़ोन III (मध्यम), ज़ोन IV (उच्च), और ज़ोन V (अत्यधिक उच्च) ही अस्तित्व में हैं।<br><b>ट्रैप 2: कोसी नदी अपवाह एवं बाढ़ ट्रैप</b> [BPSC / State PCS]<br><b>भ्रम:</b> यह मानना कि बिहार की बाढ़ केवल मैदानों में होने वाली स्थानीय वर्षा के कारण आती है।<br><b>सत्य:</b> बिहार की मुख्य नदियाँ (कोसी, गंडक) नेपाल के उच्च हिमालय से निकलती हैं। नेपाल के ऊपरी जलग्रहण क्षेत्रों में भारी वर्षा और भारी मात्रा में गाद जमा होने से नदियाँ अचानक अपना मार्ग बदलती हैं (Avulsion), जिससे मैदानों में भीषण बाढ़ आती है।"
-    },
-    "didYouKnow": {
-      "en": "The Kosi River is known as the 'Sorrow of Bihar' because it has shifted its course over 120 km westward during the last 250 years, leaving behind vast tracts of sandy, infertile, flood-ravaged land!",
-      "hi": "कोसी नदी को 'बिहार का शोक' कहा जाता है क्योंकि पिछले 250 वर्षों में इसने अपना मार्ग 120 किमी से अधिक पश्चिम की ओर बदला है, जिससे व्यापक कृषि भूमि रेत और बाढ़ के मलबे में तब्दील हो गई है!"
-    },
-    "subSubject": "Indian"
-  },
-  {
     "id": "gc_geography_p19_5_1",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "9th-10th",
@@ -10233,7 +10017,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_1_2",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -10289,7 +10073,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_2_3",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -10343,7 +10127,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_3_4",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -10397,7 +10181,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_4_1",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -10453,7 +10237,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_5_2",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -10507,7 +10291,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_6_3",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -10561,7 +10345,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_7_1",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -10617,7 +10401,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_8_2",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10673,7 +10457,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_9_3",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -10727,7 +10511,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p20_10_4",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -10783,7 +10567,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p21_1_5",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher/Headmaster",
@@ -10839,7 +10623,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p21_2_6",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -10893,7 +10677,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p21_4_1",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC",
       "stage": "40th Pre",
@@ -10947,7 +10731,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p21_5_2",
     "subject": "Geography",
-    "topic": "Indian Soils",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC",
       "stage": "39th Pre",
@@ -11001,7 +10785,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p21_7_2",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11057,7 +10841,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p22_1_3",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11111,7 +10895,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p22_2_4",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -11167,7 +10951,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p22_3_5",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -11223,7 +11007,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p22_4_6",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -11279,7 +11063,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p22_5_7",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -11335,7 +11119,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p22_6_8",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -11389,7 +11173,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p22_7_9",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -11443,7 +11227,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p22_8_10",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11499,7 +11283,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p23_1_11",
     "subject": "Geography",
-    "topic": "Bihar Forest Cover",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -11555,7 +11339,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p23_2_12",
     "subject": "Geography",
-    "topic": "Natural Vegetation of India",
+    "topic": "Soils & Natural Vegetation (Forests)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -11611,7 +11395,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p23_3_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -11667,7 +11451,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p23_4_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -11723,7 +11507,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p23_5_3",
     "subject": "Geography",
-    "topic": "Indian Desert (Thar)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11779,7 +11563,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p23_6_4",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -11835,7 +11619,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p23_7_5",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -11891,7 +11675,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p24_1_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -11945,7 +11729,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p24_2_2",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -11999,7 +11783,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p24_3_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -12053,7 +11837,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p24_4_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -12107,7 +11891,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p24_5_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -12161,7 +11945,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p24_6_1",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -12215,7 +11999,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p24_7_2",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -12269,7 +12053,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p25_1_1",
     "subject": "Geography",
-    "topic": "Bihar Rivers",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12325,7 +12109,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p25_2_2",
     "subject": "Geography",
-    "topic": "Indian Drainage System",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "66th Re-Exam (Pre)",
@@ -12381,7 +12165,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p25_3_3",
     "subject": "Geography",
-    "topic": "Inter-State River Disputes",
+    "topic": "Indian Drainage System (Rivers, Lakes & Waterfalls)",
     "source": {
       "exam": "BPSC",
       "stage": "Teacher (9th-10th)",
@@ -12437,7 +12221,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p25_4_1",
     "subject": "Geography",
-    "topic": "Bihar Agriculture & Cropping Pattern",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "43rd (Pre)",
@@ -12491,7 +12275,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p25_5_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "64th (Pre)",
@@ -12547,7 +12331,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p25_6_1",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "64th (Pre)",
@@ -12603,7 +12387,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p25_7_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "TRE 3.0",
@@ -12659,7 +12443,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p26_1_3",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12713,7 +12497,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p26_2_4",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12767,7 +12551,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p26_3_5",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12821,7 +12605,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p26_4_6",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12875,7 +12659,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p26_5_7",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12929,7 +12713,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p26_6_1",
     "subject": "Geography",
-    "topic": "Bihar Agriculture & Cropping Pattern",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12985,7 +12769,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p26_7_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13039,7 +12823,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p27_1_3",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13093,7 +12877,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p27_2_4",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13147,7 +12931,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p27_3_5",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13201,7 +12985,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p27_4_1",
     "subject": "Geography",
-    "topic": "Bihar Agriculture & Cropping Pattern",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13255,7 +13039,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p27_5_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13309,7 +13093,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p27_6_3",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13365,7 +13149,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p27_7_4",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13419,7 +13203,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p27_8_5",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13475,7 +13259,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p28_1_6",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -13531,7 +13315,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p28_2_1",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -13587,7 +13371,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p28_3_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -13643,7 +13427,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p28_4_1",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -13697,7 +13481,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p28_5_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -13751,7 +13535,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p28_6_3",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13807,7 +13591,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p29_1_1",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13861,7 +13645,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p29_2_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13917,7 +13701,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p29_3_1",
     "subject": "Geography",
-    "topic": "Bihar Agriculture",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13973,7 +13757,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p29_4_1",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14029,7 +13813,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p29_5_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14083,7 +13867,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p29_6_3",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14137,7 +13921,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p30_1_1",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -14191,7 +13975,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p30_2_2",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -14247,7 +14031,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p30_3_3",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -14301,7 +14085,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p30_4_4",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher/Headmaster",
@@ -14357,7 +14141,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p30_5_5",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher (9th-10th)",
@@ -14413,7 +14197,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p31_2_7",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BSSC",
       "stage": "School Teacher/Headmaster",
@@ -14469,7 +14253,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p31_3_8",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -14525,7 +14309,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p31_4_9",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14581,7 +14365,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p31_5_10",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14635,7 +14419,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p31_6_1",
     "subject": "Geography",
-    "topic": "Bihar Wildlife & Sanctuaries",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam Pre",
@@ -14691,7 +14475,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p31_7_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14745,7 +14529,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p31_8_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam Pre",
@@ -14799,7 +14583,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p32_1_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14853,7 +14637,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p32_2_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14907,7 +14691,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p32_3_3",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14963,7 +14747,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p32_4_4",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15019,7 +14803,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p32_5_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15075,7 +14859,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p32_6_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15131,7 +14915,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p32_7_3",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15187,7 +14971,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p33_1_4",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15243,7 +15027,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p33_2_5",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15299,7 +15083,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p33_3_6",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "TRE 3.0",
@@ -15355,7 +15139,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p33_4_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15409,7 +15193,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p33_5_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15465,7 +15249,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p33_6_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15521,7 +15305,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p33_7_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15577,7 +15361,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_1_3",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15631,7 +15415,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_2_4",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15685,7 +15469,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_3_5",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15739,7 +15523,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_4_6",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15793,7 +15577,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_5_7",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15849,7 +15633,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_6_8",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15905,7 +15689,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_7_9",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15959,7 +15743,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_8_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16013,7 +15797,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p34_9_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16067,7 +15851,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p35_1_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -16123,7 +15907,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p35_2_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher",
@@ -16179,7 +15963,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p35_3_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -16235,7 +16019,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p35_4_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -16291,7 +16075,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p35_5_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Pre",
@@ -16347,7 +16131,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p36_1_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16403,7 +16187,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p36_2_3",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16457,7 +16241,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p36_3_4",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16511,7 +16295,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p36_4_5",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16567,7 +16351,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p37_2_8",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -16621,7 +16405,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p37_3_9",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16677,7 +16461,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p37_4_1",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16731,7 +16515,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p37_5_2",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16785,7 +16569,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p37_6_3",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -16841,7 +16625,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p37_7_4",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16897,7 +16681,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p37_8_5",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -16951,7 +16735,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p38_1_1",
     "subject": "Geography",
-    "topic": "Minerals & Resources of India",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -17005,7 +16789,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p38_2_2",
     "subject": "Geography",
-    "topic": "Bihar Industries",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -17061,7 +16845,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p38_3_3",
     "subject": "Geography",
-    "topic": "Bihar Industries",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "60th to 62nd BPSC",
       "stage": "Pre",
@@ -17117,7 +16901,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p38_4_4",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -17171,7 +16955,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p38_7_7",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -17225,7 +17009,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p39_1_8",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -17281,7 +17065,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p39_2_9",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17335,7 +17119,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p39_3_10",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17389,7 +17173,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p39_4_11",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17445,7 +17229,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p39_5_12",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17501,7 +17285,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p39_6_13",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -17555,7 +17339,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p39_7_14",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17611,7 +17395,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p39_8_15",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17667,7 +17451,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p40_1_16",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17721,7 +17505,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p40_2_1",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17775,7 +17559,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p40_3_2",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17831,7 +17615,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p40_4_3",
     "subject": "Geography",
-    "topic": "Indian Geography (Passes)",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17885,7 +17669,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p40_5_4",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17941,7 +17725,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p40_6_5",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -17997,7 +17781,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p40_7_6",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18051,7 +17835,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p41_1_1",
     "subject": "Geography",
-    "topic": "Indian Railways",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18105,7 +17889,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p41_2_2",
     "subject": "Geography",
-    "topic": "Indian Railways",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18159,7 +17943,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p41_3_3",
     "subject": "Geography",
-    "topic": "Indian Railways",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18213,7 +17997,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p41_4_4",
     "subject": "Geography",
-    "topic": "Indian Railways",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18267,7 +18051,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p41_5_5",
     "subject": "Geography",
-    "topic": "Indian Railways",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18321,7 +18105,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p41_6_1",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -18377,7 +18161,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p41_7_2",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18431,7 +18215,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p41_8_3",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18485,7 +18269,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p42_1_4",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18541,7 +18325,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p42_2_5",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18597,7 +18381,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p42_3_6",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18653,7 +18437,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p42_4_7",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18709,7 +18493,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p42_5_8",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -18765,7 +18549,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p42_6_9",
     "subject": "Geography",
-    "topic": "Infrastructure & Economic Concepts",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher",
@@ -18821,7 +18605,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p42_7_1",
     "subject": "Geography",
-    "topic": "Indian Geography (Passes)",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18877,7 +18661,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p43_1_2",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18933,7 +18717,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p43_2_3",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Transport, Ports & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -18987,7 +18771,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p43_3_4",
     "subject": "Geography",
-    "topic": "Indian Geography (Passes)",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -19043,7 +18827,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p43_4_5",
     "subject": "Geography",
-    "topic": "Indian States & Maps",
+    "topic": "India: Size, Location, Borders & Coastline",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -19099,7 +18883,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p43_5_6",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -19155,7 +18939,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p43_6_7",
     "subject": "Geography",
-    "topic": "Indian Agriculture (Revolutions)",
+    "topic": "Indian Agriculture, Crops & Irrigation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -19209,7 +18993,7 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "gc_geography_p43_7_8",
     "subject": "Geography",
-    "topic": "Indian Industries & Latitudes",
+    "topic": "Minerals, Energy & Industrial Regions",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -19257,6 +19041,226 @@ window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
     "didYouKnow": {
       "en": "The original 'Silicon Valley' is located in the southern San Francisco Bay Area of California, named due to the high concentration of silicon chip innovators. When Indian software giants and multinational R&D labs flooded Bangalore in the late 20th century, economists adopted the term to describe India's techno-metropolis.",
       "hi": "मूल 'सिलिकॉन घाटी' कैलिफोर्निया के दक्षिणी सैन फ्रांसिस्को खाड़ी क्षेत्र में स्थित है, जिसका नाम सिलिकॉन चिप नवप्रवर्तकों की उच्च सांद्रता के कारण पड़ा था। जब 20वीं सदी के अंत में भारतीय सॉफ्टवेयर दिग्गजों और बहुराष्ट्रीय आरएंडडी प्रयोगशालाओं ने बंगलौर में बाढ़ ला दी, तो अर्थशास्त्रियों ने भारत के इस तकनीकी महानगर का वर्णन करने के लिए इस शब्द को अपनाया।"
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_8_9",
+    "subject": "Geography",
+    "topic": "Census, Population & Tribes of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The language which is spoken by the second largest number of speakers in India after Hindi is-",
+      "hi": "वह भाषा जो भारत में हिंदी के बाद वक्ताओं की दूसरी सबसे अधिक संख्या द्वारा बोली जाती है, वह है-"
+    },
+    "options": {
+      "en": [
+        "Marathi",
+        "Tamil",
+        "Telugu",
+        "Urdu",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "मराठी",
+        "तमिल",
+        "तेलुगू",
+        "उर्दू",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Linguistic Diversity & Census Data:</b> Linguistic diversity refers to the spectrum of official mother tongues enumerated during decennial national population censuses in India.<br>• <b>Bengali as Second Largest Language:</b> According to both the 1991 Census and the latest official Census 2011, <b>Bengali (Bangla)</b> is the second most spoken language in India after Hindi, spoken by 8.03% of the population (~9.72 crore speakers).<br>• <b>Flawed Options PYQ Context:</b> In this 1992 BPSC question, Bengali was omitted from the four options (Marathi, Tamil, Telugu, Urdu). Therefore,<br>• <b>Option E (None of the above)</b> is the correct choice.",
+      "hi": "• <b>भाषाई विविधता व जनगणना डेटा:</b> भाषाई विविधता से तात्पर्य दस वर्ष में आयोजित आधिकारिक जनगणना के दौरान दर्ज भारत की मातृभाषाओं के समूह से है।<br>• <b>दूसरी सबसे बड़ी भाषा के रूप में बंगाली:</b> जनगणना 1991 और नवीनतम जनगणना 2011 दोनों के अनुसार, भारत में हिंदी के बाद <b>बंगाली (बांग्ला)</b> दूसरी सबसे अधिक बोली जाने वाली भाषा है, जिसे 8.03% आबादी (~9.72 करोड़ लोग) बोलती है।<br>• <b>त्रुटिपूर्ण विकल्प व उत्तर:</b> BPSC 1992 के इस प्रश्न में दिए गए मुख्य विकल्पों (मराठी, तमिल, तेलुगू, उर्दू) में बंगाली गायब थी। अतः<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं)</b> सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Marathi):</b> Incorrect because Marathi ranks as India's 3rd most spoken language (6.86% speakers; ~8.30 crore), not the 2nd.<br>• <b>Option B (Tamil):</b> Incorrect because Tamil ranks 5th overall (5.70% speakers; ~6.90 crore) in India.<br>• <b>Option C (Telugu):</b> Incorrect because Telugu ranks as the 4th most spoken language (6.70% speakers; ~8.11 crore).<br>• <b>Option D (Urdu):</b> Incorrect because Urdu ranks 7th in India (4.19% speakers; ~5.07 crore).",
+      "hi": "• <b>विकल्प A (मराठी):</b> गलत है क्योंकि मराठी भारत में तीसरी सबसे अधिक बोली जाने वाली भाषा है (6.86% वक्ता; ~8.30 करोड़), दूसरी नहीं।<br>• <b>विकल्प B (तमिल):</b> गलत है क्योंकि तमिल भारत में 5वें स्थान पर है (5.70% वक्ता; ~6.90 करोड़)।<br>• <b>विकल्प C (तेलुगू):</b> गलत है क्योंकि तेलुगू भारत में चौथी सबसे अधिक बोली जाने वाली भाषा है (6.70% वक्ता; ~8.11 करोड़)।<br>• <b>विकल्प D (उर्दू):</b> गलत है क्योंकि उर्दू भारत में 7वें स्थान पर आती है (4.19% वक्ता; ~5.07 करोड़)।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Top Spoken Languages (Census 2011):</b> 1. Hindi (43.63%), 2. Bengali (8.03%), 3. Marathi (6.86%), 4. Telugu (6.70%), 5. Tamil (5.70%).<br>• <b>8th Schedule Status:</b> The 8th Schedule of the Constitution currently recognizes 22 official languages (originally 14; 21st Amendment added Sindhi; 71st added Konkani, Manipuri, Nepali; 92nd added Bodo, Dogri, Maithili, Santhali).<br>• <b>Bihar Languages:</b> Maithili is the only regional language of Bihar included in the 8th Schedule (via the 92nd Constitutional Amendment Act, 2003).<br><b>Confusion Killer:</b><br>• <b>2nd Most Spoken in India</b> = Bengali (Bangla — 8.03%) vs <b>3rd Most Spoken in India</b> = Marathi (6.86%) vs <b>4th Most Spoken in India</b> = Telugu (6.70%). Note: Older textbooks often listed Telugu as #2, but Marathi overtook Telugu in Census 2011.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Outdated Telugu vs Marathi Ranking Trap</b> [BPSC / SSC CGL]<br><b>Myth:</b> Older NCERT/GK books stated Telugu was the 2nd or 3rd most spoken language.<br><b>Reality:</b> Census 2011 confirmed Bengali is #2, Marathi is #3, and Telugu moved to #4.<br><b>Trap 2: Classical Language vs 8th Schedule Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Confusing the 22 8th Schedule languages with Classical Languages.<br><b>Reality:</b> India has 11 Classical Languages (Tamil, Sanskrit, Telugu, Kannada, Malayalam, Odia, Marathi, Pali, Prakrit, Assamese, Bengali), distinct from the broader 8th Schedule list.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>शीर्ष बोली जाने वाली भाषाएँ (जनगणना 2011):</b> 1. हिंदी (43.63%), 2. बंगाली (8.03%), 3. मराठी (6.86%), 4. तेलुगू (6.70%), 5. तमिल (5.70%)।<br>• <b>8वीं अनुसूची की स्थिति:</b> संविधान की 8वीं अनुसूची में वर्तमान में 22 आधिकारिक भाषाएँ हैं (मूलतः 14; 21वें संशोधन से सिंधी; 71वें से कोंकणी, मणिपुरी, नेपाली; 92वें से बोडो, डोगरी, मैथिली, संथाली जुड़ीं)।<br>• <b>बिहार की भाषाएँ:</b> मैथिली बिहार की एकमात्र क्षेत्रीय भाषा है जो 8वीं अनुसूची में शामिल है (92वें संविधान संशोधन, 2003 द्वारा)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>भारत में दूसरी सबसे बड़ी भाषा</b> = बंगाली (8.03%) बनाम <b>तीसरी सबसे बड़ी भाषा</b> = मराठी (6.86%) बनाम <b>चौथी सबसे बड़ी भाषा</b> = तेलुगू (6.70%)। ध्यान दें: पुरानी पुस्तकों में तेलुगू को दूसरे/तीसरे स्थान पर दिखाया जाता था, लेकिन 2011 में मराठी ने तेलुगू को पीछे छोड़ दिया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: तेलुगू बनाम मराठी रैंकिंग का पुराना डेटा</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> पुरानी सामान्य ज्ञान पुस्तकों के आधार पर तेलुगू को भारत की दूसरी सबसे बड़ी भाषा मानना।<br><b>सत्य:</b> जनगणना 2011 के अनुसार बंगाली नंबर-2, मराठी नंबर-3 और तेलुगू नंबर-4 पर है।<br><b>ट्रैप 2: शास्त्रीय भाषा (Classical Language) बनाम 8वीं अनुसूची</b> [BPSC / UPSC]<br><b>भ्रम:</b> 8वीं अनुसूची की 22 भाषाओं को शास्त्रीय भाषाओं के साथ मिला देना।<br><b>सत्य:</b> भारत में 11 शास्त्रीय भाषाएँ (तमिल, संस्कृत, तेलुगू, कन्नड़, मलयालम, ओडिया, मराठी, पाली, प्राकृत, असमिया, बंगाली) हैं, जो 8वीं अनुसूची से अलग एक विशिष्ट श्रेणी हैं।"
+    },
+    "didYouKnow": {
+      "en": "Bengali is not only the second most spoken language in India, but it is also the official language of Bangladesh and the 7th most spoken language globally, with over 270 million native and second-language speakers worldwide.",
+      "hi": "बंगाली न केवल भारत की दूसरी सबसे बड़ी भाषा है, बल्कि यह बांग्लादेश की राष्ट्रभाषा भी है और विश्व स्तर पर 27 करोड़ से अधिक वक्ताओं के साथ दुनिया की 7वीं सबसे अधिक बोली जाने वाली भाषा है।"
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_9_10",
+    "subject": "Geography",
+    "topic": "Minerals, Energy & Industrial Regions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a Technopolis?",
+      "hi": "निम्नलिखित में से कौन एक टेक्नोपोलिस है?"
+    },
+    "options": {
+      "en": [
+        "Silicon Valley",
+        "London",
+        "Paris",
+        "Moscow"
+      ],
+      "hi": [
+        "सिलिकॉन वैली",
+        "लंदन",
+        "पेरिस",
+        "मास्को"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept (Technopolis Definition):</b> A Technopolis refers to high-technology industrial regions or clusters that are regionally concentrated, highly specialized, interlinked with research institutions, and functionally self-reliant.<br>• <b>Silicon Valley as the Ultimate Prototype:</b> Located in the San Francisco Bay Area of California, Silicon Valley is globally recognized as the pioneer and quintessential example of a Technopolis, housing massive semiconductor, software, and internet giants backed by elite universities like Stanford.<br>• <b>Exam Application:</b> In BPSC and other competitive exams, questions on modern industrial clusters frequently test the distinction between traditional manufacturing belts (e.g., Ruhr Valley) and emerging knowledge-based high-tech concentrations like Silicon Valley.",
+      "hi": "• <b>अवधारणा (टेक्नोपोलिस की परिभाषा):</b> टेक्नोपोलिस उन उच्च-प्रौद्योगिकी (High-tech) औद्योगिक क्षेत्रों या समूहों को कहा जाता है जो क्षेत्रीय रूप से केंद्रित, अत्यधिक विशिष्ट, अनुसंधान संस्थानों से जुड़े और कार्यात्मक रूप से आत्मनिर्भर होते हैं。<br>• <b>सिलिकॉन वैली आदर्श उदाहरण के रूप में:</b> कैलिफोर्निया की सैन फ्रांसिस्को बे एरिया में स्थित सिलिकॉन वैली को विश्व स्तर पर टेक्नोपोलिस का अग्रदूत और सर्वोत्कृष्ट उदाहरण माना जाता है, जहाँ स्टैनफोर्ड जैसे प्रतिष्ठित विश्वविद्यालयों के समर्थन से विशाल अर्धचालक (Semiconductor), सॉफ्टवेयर और इंटरनेट दिग्गज स्थित हैं。<br>• <b>परीक्षा अनुप्रयोग:</b> बीपीएससी और अन्य प्रतियोगी परीक्षाओं में आधुनिक औद्योगिक समूहों पर पूछे जाने वाले प्रश्नों में पारंपरिक विनिर्माण क्षेत्रों (जैसे रूर घाटी) और उभरते हुए ज्ञान-आधारित उच्च-तकनीक केंद्रों (जैसे सिलिकॉन वैली) के बीच अंतर अक्सर पूछा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (London):</b> London is a historic global financial, commercial, and political metropolis rather than a specialized high-tech manufacturing or research technopolis.<br>• <b>Option C (Paris):</b> Paris is a major primate city, cultural capital, and diversified administrative-industrial hub of France, not classified primarily as a dedicated technopolis.<br>• <b>Option D (Moscow):</b> Moscow is the political, administrative, and heavy-industrial powerhouse of Russia, historically driven by state-planned metallurgy, aerospace, and defense rather than being a textbook regional technopolis.",
+      "hi": "• <b>विकल्प B (लंदन):</b> लंदन एक विशिष्ट उच्च-तकनीक विनिर्माण या अनुसंधान टेक्नोपोलिस होने के बजाय एक ऐतिहासिक वैश्विक वित्तीय, वाणिज्यिक और राजनीतिक महानगर है।<br>• <b>विकल्प C (पेरिस):</b> पेरिस फ्रांस का एक प्रमुख प्रमुख शहर (Primate City), सांस्कृतिक राजधानी और विविध प्रशासनिक-औद्योगिक केंद्र है, जिसे मुख्य रूप से समर्पित टेक्नोपोलिस के रूप में वर्गीकृत नहीं किया जाता है।<br>• <b>विकल्प D (मास्को):</b> मास्को रूस का राजनीतिक, प्रशासनिक और भारी-औद्योगिक पावरहाउस है, जो पाठ्यपुस्तक आधारित क्षेत्रीय टेक्नोपोलिस होने के बजाय ऐतिहासिक रूप से राज्य-नियोजित धातु विज्ञान, एयरोस्पेस और रक्षा उद्योगों से संचालित है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Footloose vs High-Tech Industries:</b> Technopolises often feature 'footloose industries' that can locate in a wide variety of places because they are not dependent on specific raw materials, relying instead on component parts that can be shipped easily.<br>• <b>Agglomeration Economies:</b> Silicon Valley thrives on agglomeration economies—the benefits that firms obtain by locating near each other (knowledge spillovers, specialized labor pool, venture capital access).<br>• <b>Global Counterparts:</b> Other notable technopolises include Tsukuba Science City in Japan and Bangalore (Bengaluru) in India, which is termed the Silicon Valley of India.<br><b>Confusion Killer:</b><br>• <b>Technopolis</b> (High-tech research and manufacturing clusters like Silicon Valley) vs <b>Ruhr Valley</b> (Traditional coal, iron, and steel heavy manufacturing industrial region in Germany) vs <b>Metropolis</b> (A large densely populated economic and cultural urban center like London or New York).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Capital City Confusions</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants assume that major global capital cities like London or Paris must also be designated technopolises due to their advanced economies.<br><b>Reality:</b> Capital cities are administrative and financial metropolises, whereas a technopolis specifically denotes a specialized hub driven by high-tech research, universities, and electronics/IT innovation.<br><b>Trap 2: India's Silicon Valley vs Global Technopolis</b> [BPSC / RRB]<br><b>Myth:</b> Students confuse general IT software export parks with designated multi-disciplinary technopolises.<br><b>Reality:</b> While Bengaluru is India's Silicon Valley, the literal global benchmark term 'Technopolis' specifically points to regions like Silicon Valley, California, characterized by close university-industry synergy.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>फुटलूज बनाम उच्च-तकनीक उद्योग:</b> टेक्नोपोलिस में अक्सर 'फुटलूज उद्योग' होते हैं जो विभिन्न स्थानों पर स्थापित हो सकते हैं क्योंकि वे विशिष्ट कच्चे माल पर निर्भर नहीं होते, बल्कि आसानी से भेजे जाने वाले घटकों पर निर्भर करते हैं।<br>• <b>एग्लोमरेेशन इकोनॉमीज़ (समूह अर्थव्यवस्थाएँ):</b> सिलिकॉन वैली समूह अर्थव्यवस्थाओं पर पनपती है—वे लाभ जो कंपनियाँ एक-दूसरे के पास स्थित होने पर प्राप्त करती हैं (ज्ञान प्रसार, विशेष श्रम पूल, उद्यम पूंजी तक पहुँच)।<br>• <b>वैश्विक समकक्ष:</b> अन्य उल्लेखनीय टेक्नोपोलिस में जापान की त्सुकूबा साइंस सिटी और भारत में बैंगलोर (बेंगलुरु) शामिल हैं, जिसे भारत की सिलिकॉन वैली कहा जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>टेक्नोपोलिस</b> (उच्च-तकनीक अनुसंधान और विनिर्माण समूह जैसे सिलिकॉन वैली) बनाम <b>रूर घाटी</b> (जर्मनी में पारंपरिक कोयला, लोहा और इस्पात भारी विनिर्माण औद्योगिक क्षेत्र) बनाम <b>महानगर (Metropolis)</b> (लंदन या न्यूयॉर्क जैसा एक बड़ा घनी आबादी वाला आर्थिक और सांस्कृतिक शहरी केंद्र)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राजधानी शहरों का भ्रम</b> [BPSC / UPSC]<br><b>Myth:</b> आकांक्षी यह मान लेते हैं कि लंदन या पेरिस जैसे प्रमुख वैश्विक राजधानी शहर अपनी उन्नत अर्थव्यवस्थाओं के कारण टेक्नोपोलिस भी होने चाहिए।<br><b>सत्य:</b> राजधानी शहर प्रशासनिक और वित्तीय महानगर होते हैं, जबकि टेक्नोपोलिस विशेष रूप से उच्च-तकनीक अनुसंधान, विश्वविद्यालयों और इलेक्ट्रॉनिक्स/आईटी नवाचार से संचालित केंद्र को दर्शाता है।<br><b>ट्रैप 2: भारत की सिलिकॉन वैली बनाम वैश्विक टेक्नोपोलिस</b> [BPSC / RRB]<br><b>Myth:</b> छात्र सामान्य आईटी सॉफ्टवेयर निर्यात पार्कों को नामित बहु-विषयक टेक्नोपोलिस के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> जबकि बेंगलुरु भारत की सिलिकॉन वैली है, शाब्दिक वैश्विक बेंचमार्क शब्द 'टेक्नोपोलिस' विशेष रूप से कैलिफोर्निया की सिलिकॉन वैली जैसे क्षेत्रों को इंगित करता है, जो करीबी विश्वविद्यालय-उद्योग तालमेल की विशेषता रखते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Silicon Valley' was coined in 1971 by journalist Don Hoefler to describe the region's high concentration of semiconductor companies using silicon as a base material—ironically transforming an orchard-filled agricultural valley into the world's digital epicenter.",
+      "hi": "1971 में पत्रकार डॉन होएफ़र द्वारा 'सिलिकॉन वैली' शब्द गढ़ा गया था, जो आधार सामग्री के रूप में सिलिकॉन का उपयोग करने वाली सेमीकंडक्टर कंपनियों की उच्च सांद्रता का वर्णन करने के लिए था—जिसने विडंबना यह है कि बागों से भरी कृषि घाटी को दुनिया का डिजिटल केंद्र बना दिया।"
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p50_3_1",
+    "subject": "Geography",
+    "topic": "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "71st Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "71st Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "There are two volcanic islands in the Indian territory:",
+      "hi": "भारतीय क्षेत्र में दो ज्वालामुखी द्वीप है :"
+    },
+    "options": {
+      "en": [
+        "Kavaratti and New Moore",
+        "Bitra and Kavaratti",
+        "Pamban and Barren",
+        "Narcondam and Barren"
+      ],
+      "hi": [
+        "कावारत्ती एवं न्यु मूर",
+        "बितरा एवं कावारत्ती",
+        "पम्बन एवं बैरन",
+        "नारकोण्डम एवं बैरन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Volcanic islands are formed by the accumulation of lava and volcanic materials erupted from the seafloor. In the Indian territory, these are located in the Andaman and Nicobar archipelago.<br>• <b>Mechanism / Key Facts:</b> Barren Island is India's only confirmed <b>active volcano</b>, located in the Andaman Sea, which last erupted in 2017 and continues to show activity. Narcondam Island is a <b>dormant (extinct) volcano</b> located further north in the Andaman Sea, which has not shown eruptive activity in recent geological history.<br>• <b>Exam Application:</b> These islands are critical for India's maritime security and Exclusive Economic Zone (EEZ). UPSC and BPSC frequently test the distinction between the 'active' status of Barren and the 'dormant' status of Narcondam.",
+      "hi": "• <b>अवधारणा:</b> ज्वालामुखी द्वीप समुद्र तल से निकले लावा और ज्वालामुखी पदार्थों के जमाव से बनते हैं। भारतीय क्षेत्र में ये अंडमान और निकोबार द्वीप समूह में स्थित हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> बैरन द्वीप भारत का एकमात्र सक्रिय ज्वालामुखी है, जो अंडमान सागर में स्थित है और जिसमें 2017 में अंतिम बार विस्फोट हुआ था। नारकोण्डम द्वीप एक सुप्त (dormant) ज्वालामुखी है जो उत्तर में स्थित है और हाल के भूवैज्ञानिक इतिहास में इसमें कोई विस्फोट नहीं हुआ है।<br>• <b>परीक्षा अनुप्रयोग:</b> ये द्वीप भारत की समुद्री सुरक्षा और अनन्य आर्थिक क्षेत्र (EEZ) के लिए महत्वपूर्ण हैं। BPSC और UPSC अक्सर बैरन की 'सक्रिय' स्थिति और नारकोण्डम की 'सुप्त' स्थिति के बीच अंतर पर प्रश्न पूछते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Kavaratti and New Moore):</b> Kavaratti is a coral atoll (Lakshadweep capital), not volcanic. New Moore was a disputed island in the Bay of Bengal that disappeared due to sea-level rise.<br>• <b>Option B (Bitra and Kavaratti):</b> Both are coral islands belonging to the Lakshadweep group, formed by calcium carbonate skeletons of polyps, not volcanic activity.<br>• <b>Option C (Pamban and Barren):</b> While Barren is volcanic, Pamban (Rameswaram Island) is a continental island located between India and Sri Lanka, formed by tectonic and sedimentary processes.",
+      "hi": "• <b>विकल्प A (कावारत्ती एवं न्यु मूर):</b> कावारत्ती एक प्रवाल (coral) द्वीप है (लक्षद्वीप की राजधानी), ज्वालामुखी नहीं। न्यु मूर बंगाल की खाड़ी में एक विवादित द्वीप था जो समुद्र के स्तर में वृद्धि के कारण डूब गया।<br>• <b>विकल्प B (बितरा एवं कावारत्ती):</b> ये दोनों लक्षद्वीप समूह के प्रवाल द्वीप हैं, जो पॉलिप्स के कैल्शियम कार्बोनेट कंकाल से बने हैं, न कि ज्वालामुखी गतिविधि से।<br>• <b>विकल्प C (पम्बन एवं बैरन):</b> हालांकि बैरन ज्वालामुखी है, पम्बन (रामेश्वरम द्वीप) भारत और श्रीलंका के बीच स्थित एक महाद्वीपीय द्वीप है, जो विवर्तनिक और अवसादी प्रक्रियाओं से बना है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Barren Island:</b> Located in the Andaman Sea, it is the only active volcano in South Asia. It is part of the volcanic arc formed by the subduction of the Indian Plate under the Burma Plate.<br>• <b>Narcondam Island:</b> A dormant volcanic island located north of the Barren Island. It is a UNESCO World Heritage site candidate and is famous for the endemic Narcondam Hornbill.<br>• <b>Geological Context:</b> Both islands lie on the volcanic arc that extends from Sumatra to Myanmar.<br><b>Confusion Killer:</b><br>• <b>Active Volcano (Barren)</b> vs <b>Dormant Volcano (Narcondam)</b>: Active means it has erupted in recent history and may erupt again; Dormant means it has not erupted for a long time but still has the potential to erupt.<br><b>Examiner's Trap Zone:</b><br>• <b>Trap 1: Volcanic vs Coral Islands</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse Lakshadweep (Coral) with Andaman & Nicobar (Volcanic/Tectonic).<br><b>Reality:</b> Lakshadweep is formed by coral reefs (atolls), whereas Andaman & Nicobar are largely volcanic and tectonic in origin.<br>• <b>Trap 2: Location of Narcondam</b> [BPSC / NDA]<br><b>Myth:</b> Assuming all volcanic islands are in the Nicobar group.<br><b>Reality:</b> Both Barren and Narcondam are part of the Andaman group, not the Nicobar group.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>बैरन द्वीप:</b> अंडमान सागर में स्थित, यह दक्षिण एशिया का एकमात्र सक्रिय ज्वालामुखी है। यह भारतीय प्लेट के बर्मा प्लेट के नीचे धंसने से बनी ज्वालामुखी चाप का हिस्सा है।<br>• <b>नारकोण्डम द्वीप:</b> बैरन द्वीप के उत्तर में स्थित एक सुप्त ज्वालामुखी द्वीप। यह यूनेस्को विश्व धरोहर स्थल का उम्मीदवार है और स्थानिक नारकोण्डम हॉर्नबिल पक्षी के लिए प्रसिद्ध है।<br>• <b>भूवैज्ञानिक संदर्भ:</b> दोनों द्वीप उस ज्वालामुखी चाप पर स्थित हैं जो सुमात्रा से म्यांमार तक फैली है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सक्रिय ज्वालामुखी (बैरन)</b> बनाम <b>सुप्त ज्वालामुखी (नारकोण्डम)</b>: सक्रिय का अर्थ है हाल के इतिहास में विस्फोट हुआ है और फिर हो सकता है; सुप्त का अर्थ है लंबे समय से विस्फोट नहीं हुआ है लेकिन भविष्य में संभावना है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br>• <b>ट्रैप 1: ज्वालामुखी बनाम प्रवाल द्वीप</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर लक्षद्वीप (प्रवाल) और अंडमान-निकोबार (ज्वालामुखी/विवर्तनिक) में भ्रमित हो जाते हैं।<br><b>सत्य:</b> लक्षद्वीप प्रवाल भित्तियों (एटोल) से बना है, जबकि अंडमान और निकोबार मुख्य रूप से ज्वालामुखी और विवर्तनिक मूल के हैं।<br>• <b>ट्रैप 2: नारकोण्डम की स्थिति</b> [BPSC / NDA]<br><b>भ्रम:</b> यह मान लेना कि सभी ज्वालामुखी द्वीप निकोबार समूह में हैं।<br><b>सत्य:</b> बैरन और नारकोण्डम दोनों अंडमान समूह का हिस्सा हैं, निकोबार का नहीं।"
+    },
+    "didYouKnow": {
+      "en": "The name 'Barren' literally refers to the island's lack of vegetation due to its volcanic nature. Interestingly, the Narcondam Island is home to the Narcondam Hornbill, a bird species found nowhere else on Earth, making it a critical site for biodiversity conservation.",
+      "hi": "बैरन नाम का शाब्दिक अर्थ है 'बंजर', जो इसकी ज्वालामुखी प्रकृति के कारण वनस्पति की कमी को दर्शाता है। दिलचस्प बात यह है कि नारकोण्डम द्वीप 'नारकोण्डम हॉर्नबिल' का घर है, जो एक ऐसी पक्षी प्रजाति है जो पृथ्वी पर कहीं और नहीं पाई जाती, जिससे यह जैव विविधता संरक्षण के लिए एक महत्वपूर्ण स्थल बन जाता है।"
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p21_6_1",
+    "subject": "Geography",
+    "topic": "Soils & Natural Vegetation (Forests)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "71st Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "71st Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "According to the India State of Forest Report 2023 (ISFR 2023):<br>1. The total forest and tree cover of the country is 15% of the geographical area.<br>2. The top three states with the largest Recorded Forest Area (RFA) are Jharkhand, Andaman and Nicobar, and Manipur.<br>3. The highest tree cover is found in Maharashtra state, followed by Rajasthan and Uttar Pradesh.<br>Which of the above is/are correct?",
+      "hi": "भारत वन स्थिति रिपोर्ट 2023 (ISFR 2023) के अनुसार:<br>1. देश का कुल वन और वृक्ष आवरण देश के भौगोलिक क्षेत्र का 15% है।<br>2. सबसे बड़े दर्ज वन क्षेत्र (आरएफए) वाले शीर्ष तीन राज्य झारखंड, अंडमान और निकोबार और मणिपुर हैं।<br>3. सबसे अधिक वृक्षावरण महाराष्ट्र राज्य में पाया गया है और उसके बाद राजस्थान और उत्तर प्रदेश का स्थान है।<br>उपर्युक्त में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2",
+        "2 and 3",
+        "Only 3",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1 और 2",
+        "2 और 3",
+        "केवल 3",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Tree Cover (ISFR Definition):</b> Tree cover refers to isolated tree patches, orchards, and linear plantations smaller than 1 hectare located outside official Recorded Forest Areas (RFA).<br>• <b>Verification of Statements:</b> Statement 3 is correct because Maharashtra leads India in tree cover, followed by Rajasthan and Uttar Pradesh.<br>• <b>Analysis of Incorrect Statements:</b> Statement 1 is false because India's total forest and tree cover is <b>24.62%</b> (not 15%). Statement 2 is false because the top three states by Recorded Forest Area (RFA) are Madhya Pradesh, Arunachal Pradesh, and Chhattisgarh (not Jharkhand, A&N, Manipur).",
+      "hi": "• <b>वृक्षावरण (ISFR परिभाषा):</b> वृक्षावरण (Tree Cover) से तात्पर्य दर्ज वन क्षेत्र (RFA) के बाहर स्थित 1 हेक्टेयर से छोटे बिखरे हुए वृक्षों, बागों और पंक्तिबद्ध वृक्षारोपण से है।<br>• <b>कथनों का सत्यापन:</b> कथन 3 पूर्णतः सही है क्योंकि महाराष्ट्र भारत में सर्वाधिक वृक्षावरण वाला राज्य है, जिसके बाद राजस्थान और उत्तर प्रदेश का स्थान है।<br>• <b>गलत कथनों का विश्लेषण:</b> कथन 1 असत्य है क्योंकि भारत का कुल वन और वृक्षावरण भौगोलिक क्षेत्र का <b>24.62%</b> है (15% नहीं)। कथन 2 असत्य है क्योंकि दर्ज वन क्षेत्र (RFA) वाले शीर्ष तीन राज्य मध्य प्रदेश, अरुणाचल प्रदेश और छत्तीसगढ़ हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1 and 2):</b> Incorrect because Statement 1 gives a false percentage (15% vs actual 24.62%) and Statement 2 incorrectly names Jharkhand and Manipur instead of Madhya Pradesh and Arunachal Pradesh.<br>• <b>Option B (2 and 3):</b> Incorrect because Statement 2 is factually incorrect regarding the top Recorded Forest Area states.<br>• <b>Option D (More than one of the above):</b> Incorrect because only Statement 3 is correct.<br>• <b>Option E (None of the above):</b> Incorrect because Statement 3 is factually correct.",
+      "hi": "• <b>विकल्प A (1 और 2):</b> गलत है क्योंकि कथन 1 गलत प्रतिशत (15% के बजाय वास्तविक 24.62%) देता है और कथन 2 मध्य प्रदेश के स्थान पर झारखंड व मणिपुर को गलत तरीके से दर्शाता है।<br>• <b>विकल्प B (2 और 3):</b> गलत है क्योंकि दर्ज वन क्षेत्र वाले राज्यों से संबंधित कथन 2 तथ्यात्मक रूप से गलत है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि केवल कथन 3 सही है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि कथन 3 पूर्णतः सही है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Total Forest & Tree Cover:</b> 24.62% of India's geographic area (Forest Cover = 21.71%, Tree Cover = 2.91%). National Forest Policy target is 33%.<br>• <b>Largest Forest Cover State (Area-wise):</b> Madhya Pradesh > Arunachal Pradesh > Chhattisgarh.<br>• <b>Highest Forest Cover (% of Area):</b> Mizoram (84.53%) > Arunachal Pradesh > Meghalaya.<br><b>Confusion Killer:</b><br>• <b>Tree Cover</b> (Maharashtra #1 — patches <1 ha outside RFA) vs <b>Forest Cover by Area</b> (Madhya Pradesh #1 — canopy density >10% over ≥1 ha) vs <b>Forest Cover by Percentage</b> (Mizoram #1 — forest area relative to total state territory).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Tree Cover vs Forest Cover Ranking Trap</b> [BPSC / CDS]<br><b>Myth:</b> Candidates apply Madhya Pradesh's #1 ranking in Forest Cover to Tree Cover as well.<br><b>Reality:</b> <b>Maharashtra</b> ranks #1 in Tree Cover, whereas <b>Madhya Pradesh</b> ranks #1 in Forest Cover by area.<br><b>Trap 2: Recorded Forest Area (RFA) vs Actual Forest Cover</b> [BPSC / NDA]<br><b>Myth:</b> Assuming RFA (lands recorded as forest in government registers) equals actual green forest canopy on satellite maps.<br><b>Reality:</b> RFA is a legal land status designation, while Forest Cover is physical canopy detected via satellite sensors.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कुल वन व वृक्षावरण:</b> भारत के भौगोलिक क्षेत्र का 24.62% (वनावरण = 21.71%, वृक्षावरण = 2.91%)। राष्ट्रीय वन नीति का लक्ष्य 33% है।<br>• <b>क्षेत्रफल के अनुसार सर्वाधिक वनावरण:</b> मध्य प्रदेश > अरुणाचल प्रदेश > छत्तीसगढ़।<br>• <b>प्रतिशत के अनुसार सर्वाधिक वनावरण:</b> मिजोरम (84.53%) > अरुणाचल प्रदेश > मेघालय।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>वृक्षावरण</b> (महाराष्ट्र #1 — RFA के बाहर <1 हेक्टेयर पैच) बनाम <b>क्षेत्रफल अनुसार वनावरण</b> (मध्य प्रदेश #1 — ≥1 हेक्टेयर में कैनोपी सघनता >10%) बनाम <b>प्रतिशत अनुसार वनावरण</b> (मिजोरम #1 — राज्य के कुल क्षेत्रफल के सापेक्ष वन)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वृक्षावरण बनाम वनावरण रैंकिंग ट्रैप</b> [BPSC / CDS]<br><b>भ्रम:</b> मध्य प्रदेश की वनावरण में नंबर-1 रैंक को वृक्षावरण पर भी लागू कर देना।<br><b>सत्य:</b> वृक्षावरण (Tree Cover) में <b>महाराष्ट्र</b> नंबर-1 है, जबकि क्षेत्रफल अनुसार वनावरण (Forest Cover) में <b>मध्य प्रदेश</b> नंबर-1 है।<br><b>ट्रैप 2: दर्ज वन क्षेत्र (RFA) बनाम वास्तविक वनावरण</b> [BPSC / NDA]<br><b>भ्रम:</b> दर्ज वन क्षेत्र (RFA) और उपग्रह मानचित्र द्वारा दर्ज हरे वनावरण को एक ही समझना।<br><b>सत्य:</b> RFA एक कानूनी भूमि स्थिति है, जबकि वनावरण (Forest Cover) सैटेलाइट डेटा द्वारा मापी गई वास्तविक हरियाली है।"
+    },
+    "didYouKnow": {
+      "en": "The India State of Forest Report (ISFR) is published biennially (every 2 years) by the Forest Survey of India (FSI), Dehradun, using remote sensing data from Indian Remote Sensing satellites like ResourceSat-2.",
+      "hi": "भारत वन स्थिति रिपोर्ट (ISFR) भारतीय वन सर्वेक्षण (FSI), देहरादून द्वारा भारतीय सुदूर संवेदी उपग्रहों (जैसे रिसोर्ससैट-2) के डेटा का उपयोग करके हर 2 साल (द्विवार्षिक) में प्रकाशित की जाती है।"
     },
     "subSubject": "Indian"
   }

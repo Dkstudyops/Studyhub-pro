@@ -1,9 +1,1011 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_6_14",
+    "subject": "Science",
+    "topic": "Human Diseases, Immunity & Vaccines",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The 'AVAHAN' program established by the Bill and Melinda Gates Foundation in India is working for the prevention of which of the following?",
+      "hi": "‘बिल तथा मेलिंडा गेट्‌स फाउंडेशन’ द्वारा स्थापित भारत के लिए कार्यक्रम 'AVAHAN' किसके प्रतिरोध के लिए कार्यरत है?"
+    },
+    "options": {
+      "en": [
+        "Dengue",
+        "Polio",
+        "HIV/AIDS",
+        "Filariasis"
+      ],
+      "hi": [
+        "डेंगू",
+        "पोलियो",
+        "एच.आई.वी./एड्स",
+        "फाइलेरिया"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Targeted Health Intervention:</b> A structured public health program focused on high-risk transmission networks to prevent the community-wide spread of infectious diseases.<br>• <b>The Avahan Program:</b> Launched in <b>2003</b> by the <b>Bill & Melinda Gates Foundation</b> with an initial commitment of over 338 million, <b>Project Avahan</b> (meaning 'A Call to Action') was an initiative specifically dedicated to the prevention of <b>HIV/AIDS</b> in India.<br>• <b>Core Coverage & Transition:</b> The initiative operated across six high-prevalence states—Andhra Pradesh, Karnataka, Maharashtra, Tamil Nadu, Manipur, and Nagaland—saturating prevention services among vulnerable populations (female sex workers, high-risk men, and injecting drug users) before being phased into India's National AIDS Control Organisation (NACO) by 2014.",
+      "hi": "• <b>लक्षित स्वास्थ्य हस्तक्षेप (Targeted Intervention):</b> संक्रामक रोगों के व्यापक प्रसार को रोकने के लिए उच्च जोखिम वाले संवेदनशील समूहों पर केंद्रित एक सुनियोजित जन-स्वास्थ्य कार्यक्रम।<br>• <b>'आवाहन' (Avahan) परियोजना:</b> वर्ष <b>2003</b> में बिल एंड मेलिंडा गेट्स फाउंडेशन द्वारा लगभग 338 मिलियन डॉलर के वित्तपोषण से शुरू की गई 'आवाहन' परियोजना भारत में विशेष रूप से <b>एच.आई.वी./एड्स (HIV/AIDS)</b> की रोकथाम के लिए समर्पित थी।<br>• <b>कार्यक्षेत्र और हस्तांतरण:</b> इस कार्यक्रम ने छह उच्च-प्रसार वाले राज्यों (आंध्र प्रदेश, कर्नाटक, महाराष्ट्र, तमिलनाडु, मणिपुर और नागालैंड) में उच्च जोखिम वाले समूहों पर ध्यान केंद्रित किया और वर्ष 2014 तक इसे पूरी तरह भारत सरकार के राष्ट्रीय एड्स नियंत्रण संगठन (NACO) को सौंप दिया गया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Dengue):</b> An acute mosquito-borne arboviral infection transmitted primarily by <i>Aedes aegypti</i>; its prevention is managed directly under India's National Center for Vector Borne Diseases Control (NCVBDC), not Avahan.<br>• <b>Option B (Polio):</b> An infectious enteroviral disease attacking the central nervous system; targeted by the Government of India's Pulse Polio Programme launched in 1995, leading to WHO certification of India as polio-free in March 2014.<br>• <b>Option D (Filariasis):</b> Lymphatic filariasis (elephantiasis) is caused by the nematode worm <i>Wuchereria bancrofti</i> and transmitted by <i>Culex</i> mosquitoes, tackled nationwide through Mass Drug Administration (DEC and albendazole) under the NCVBDC.",
+      "hi": "• <b>विकल्प A (डेंगू):</b> यह <i>Aedes aegypti</i> मच्छर द्वारा फैलने वाला एक वायरल रोग है, जिसका प्रबंधन भारत सरकार के राष्ट्रीय वेक्टर जनित रोग नियंत्रण केंद्र (NCVBDC) द्वारा किया जाता है, न कि 'आवाहन' द्वारा।<br>• <b>विकल्प B (पोलियो):</b> यह पोलियो वायरस जनित रोग है जो तंत्रिका तंत्र को प्रभावित करता है; इसे 1995 में शुरू किए गए 'पल्स पोलियो कार्यक्रम' द्वारा समाप्त किया गया और भारत को मार्च 2014 में पोलियो-मुक्त प्रमाणित किया गया।<br>• <b>विकल्प D (फाइलेरिया):</b> यह <i>Culex</i> मच्छर द्वारा संचरित <i>Wuchereria bancrofti</i> परजीवी कृमि के कारण होता है, जिसे NCVBDC के तहत डाई-एथिलकार्बामैज़ीन (DEC) और एल्बेंडाजोल की सामूहिक खुराक से नियंत्रित किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>NACO Establishment:</b> The National AIDS Control Organisation (NACO) was set up in 1992 under the Ministry of Health and Family Welfare to lead the National AIDS Control Programme (NACP).<br>• <b>Diagnostic Testing:</b> The standard preliminary screening test for HIV antibodies is <b>ELISA</b> (Enzyme-Linked Immunosorbent Assay); confirmatory testing is traditionally performed using the <b>Western Blot test</b> (or nucleic acid RT-PCR testing).<br>• <b>Target CD4 Cells:</b> HIV specifically infects and destroys CD4⁺ T-helper lymphocytes, crippling cell-mediated immunity.<br><b>Confusion Killer:</b><br>• <b>Project Avahan</b> (BMGF-funded HIV/AIDS intervention in 6 states) vs <b>Pulse Polio</b> (Government-led oral polio immunization) vs <b>Mission Indradhanush</b> (Universal immunization drive against 12 vaccine-preventable diseases).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: HIV Diagnostic Test vs Disease Identification</b> [BPSC / State PCS / SSC CGL]<br><b>Myth:</b> Aspirants confuse diagnostic tests across infectious diseases, associating the Widal test or Mantoux test with HIV.<br><b>Reality:</b> <b>ELISA and Western Blot</b> are specific to <b>HIV</b>; the <b>Widal test</b> is for <b>Typhoid</b> (<i>Salmonella typhi</i>), and the <b>Mantoux tuberculin skin test</b> is for <b>Tuberculosis</b> (<i>Mycobacterium tuberculosis</i>).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>NACO की स्थापना:</b> राष्ट्रीय एड्स नियंत्रण संगठन (NACO) की स्थापना 1992 में स्वास्थ्य एवं परिवार कल्याण मंत्रालय के तहत राष्ट्रीय एड्स नियंत्रण कार्यक्रम (NACP) चलाने के लिए की गई थी।<br>• <b>नैदानिक परीक्षण:</b> एच.आई.वी. की प्राथमिक जांच के लिए <b>एलिसा (ELISA)</b> टेस्ट किया जाता है, जबकि इसकी पुष्टि के लिए <b>वेस्टर्न ब्लॉट (Western Blot)</b> टेस्ट किया जाता है।<br>• <b>CD4 कोशिकाएं:</b> एच.आई.वी. वायरस मुख्य रूप से प्रतिरक्षा प्रणाली की CD4⁺ टी-सहायक (T-helper) कोशिकाओं को नष्ट करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रोजेक्ट 'आवाहन'</b> (गेट्स फाउंडेशन द्वारा 6 राज्यों में HIV/AIDS रोकथाम) बनाम <b>पल्स पोलियो</b> (सरकारी पोलियो उन्मूलन अभियान) बनाम <b>मिशन इंद्रधनुष</b> (12 टीका-निवारणीय रोगों के लिए सार्वभौमिक टीकाकरण)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: रोग और संबंधित नैदानिक परीक्षण</b> [BPSC / State PCS / SSC CGL]<br><b>भ्रम:</b> छात्र विडाल टेस्ट या मंटौक्स टेस्ट को एच.आई.वी. से जोड़कर भ्रमित हो जाते हैं।<br><b>सत्य:</b> <b>एलिसा (ELISA) और वेस्टर्न ब्लॉट</b> <b>एच.आई.वी.</b> के लिए हैं; <b>विडाल टेस्ट</b> <b>टाइफाइड</b> के लिए है और <b>मंटौक्स टेस्ट</b> <b>तपेदिक (टीबी)</b> की जांच के लिए है।"
+    },
+    "didYouKnow": {
+      "en": "Epidemiological studies published in <i>The Lancet</i> revealed that Project Avahan averted an estimated 600,000 new HIV infections across India, serving as a textbook global case study in transitioning a philanthropic venture entirely into national public health infrastructure.",
+      "hi": "प्रसिद्ध चिकित्सा पत्रिका <i>द लैंसेट</i> के अनुसार, 'आवाहन' परियोजना के हस्तक्षेप से भारत में लगभग 6 लाख नए एच.आई.वी. संक्रमणों को रोका गया, जो किसी वैश्विक परोपकारी स्वास्थ्य परियोजना के राष्ट्रीय स्वास्थ्य तंत्र में सफल विलय का विश्व प्रसिद्ध उदाहरण बना।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p65_2_3",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The use of pesticides leads to the improvement of-",
+      "hi": "कीटनाशी के उपयोग से उन्‍नति होती है-"
+    },
+    "options": {
+      "en": [
+        "Health",
+        "Economy",
+        "Home",
+        "Roads",
+        "None of the above"
+      ],
+      "hi": [
+        "स्वास्थ्य की",
+        "अर्थनीति की",
+        "गृह की",
+        "सड़क की",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Pesticides are chemical substances or biological agents used to kill, repel, or control pests (insects, weeds, fungi) that destroy crops. By protecting crops from damage and severe infestation, pesticides directly increase agricultural output and farmer incomes, driving rural economic growth.<br>• <b>Mechanism / Key Facts:</b> Agricultural productivity is a major contributor to a nation's Gross Domestic Product (GDP). Enhanced crop yields ensure surplus grain production, boosting agricultural trade, food processing industries, and export revenues, which strengthen the overall macroeconomy.<br>• <b>Exam Application:</b> In BPSC and State PCS economic surveys, agricultural inputs such as high-yielding variety (HYV) seeds, fertilizers, and pesticides are classified under primary sector investments that accelerate rural economic development and poverty alleviation.",
+      "hi": "• <b>अवधारणा:</b> कीटनाशी (Pesticides) ऐसे रासायनिक पदार्थ या जैविक एजेंट होते हैं जिनका उपयोग फसलों को नष्ट करने वाले कीटों, खरपतवारों और कवक को मारने या नियंत्रित करने के लिए किया जाता है। फसलों को नुकसान से बचाकर कीटनाशी कृषि उत्पादन और किसानों की आय में सीधे वृद्धि करते हैं, जिससे ग्रामीण अर्थव्यवस्था को बढ़ावा मिलता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कृषि उत्पादकता किसी देश के सकल घरेलू उत्पाद (GDP) में एक प्रमुख योगदानकर्ता है। उन्नत फसल उत्पादन यह सुनिश्चित करता है कि खाद्यान्न का अधिशेष हो, जिससे कृषि व्यापार, खाद्य प्रसंस्करण उद्योग और निर्यात राजस्व में वृद्धि होती है और संपूर्ण व्यापक अर्थव्यवस्था मजबूत होती है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS की आर्थिक समीक्षाओं में, उच्च उपज देने वाली किस्म (HYV) के बीज, उर्वरक और कीटनाशकों जैसे कृषि इनपुट को प्राथमिक क्षेत्र के निवेश के रूप में वर्गीकृत किया जाता है जो ग्रामीण आर्थिक विकास और गरीबी उन्मूलन को गति देते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Health):</b> Incorrect because excessive and indiscriminate use of chemical pesticides leads to toxic chemical residues in food chains, water contamination, and severe health hazards (such as cancers and neurological disorders) for humans and animals rather than improving health.<br>• <b>Option C (Home):</b> Incorrect because pesticides are agricultural and industrial input chemicals applied in crop fields or vector control programs, not domestic consumer goods meant for improving housing or home management.<br>• <b>Option D (Roads):</b> Incorrect because roads are part of public infrastructure and civil engineering transport networks built using bitumen, concrete, and aggregates, which have no direct link to agricultural pest control chemicals.<br>• <b>Option E (None of the above):</b> Incorrect because Option B (Economy) is the correct answer. In BPSC exams, this option is only chosen when multiple options are correct or none is correct.",
+      "hi": "• <b>विकल्प A (स्वास्थ्य):</b> गलत है क्योंकि रासायनिक कीटनाशकों के अत्यधिक और अंधाधुंध उपयोग से खाद्य श्रृंखलाओं में विषैले रासायनिक अवशेष, जल संदूषण और मनुष्यों व जानवरों के लिए गंभीर स्वास्थ्य खतरे (जैसे कैंसर और तंत्रिका संबंधी विकार) उत्पन्न होते हैं, न कि स्वास्थ्य में सुधार होता है।<br>• <b>विकल्प C (गृह):</b> गलत है क्योंकि कीटनाशी कृषि और औद्योगिक इनपुट रसायन हैं जिनका उपयोग खेतों या वेक्टर नियंत्रण कार्यक्रमों में किया जाता है, न कि गृह सुधार या घरेलू प्रबंधन के लिए उपयोग की जाने वाली घरेलू उपभोक्ता वस्तुएँ।<br>• <b>विकल्प D (सड़क):</b> गलत है क्योंकि सड़कें सार्वजनिक बुनियादी ढांचे और सिविल इंजीनियरिंग परिवहन नेटवर्क का हिस्सा हैं जिन्हें बिटुमेन, कंक्रीट और एग्रीगेट से बनाया जाता है, जिनका कृषि कीट नियंत्रण रसायनों से कोई सीधा संबंध नहीं है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि विकल्प B (अर्थनीति की) सही उत्तर है। BPSC परीक्षाओं में इस विकल्प को तभी चुना जाता है जब एक से अधिक विकल्प सही हों या कोई भी सही न हो।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Role of Agricultural Inputs:</b> Inputs like fertilizers (NPK), quality seeds, irrigation, and pesticides are vital for transforming subsistence farming into commercial agriculture, thereby lifting rural purchasing power.<br>• <b>Economic Multiplier Effect:</b> Agricultural growth generates demand for storage facilities, cold chains, transport logistics, and rural banking, stimulating secondary and tertiary economic sectors.<br>• <b>BPSC Economic Trend:</b> BPSC frequently tests the relationship between primary sector productivity, agro-industries, and state GDP growth during economic and rural development planning.<br><b>Confusion Killer:</b><br>• <b>Direct Agricultural Benefit (Economy)</b> vs <b>Direct Environmental/Health Hazard:</b> While pesticides boost immediate agricultural economy and crop output (+), their bioaccumulation and biomagnification in food webs cause severe environmental degradation and long-term health risks (-).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Pesticide Impact Scope</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants often link pesticides to public health improvement or vector eradication under general welfare schemes.<br><b>Reality:</b> In standard competitive exams, pesticide use is strictly tied to macroeconomic agricultural output and rural economy unless specifically asked in the context of disease vector control (like mosquitoes for malaria).<br><b>Trap 2: Positive vs Negative Economic Balance</b> [State PCS]<br><b>Myth:</b> Students assume higher pesticide usage indefinitely sustains maximum economic growth.<br><b>Reality:</b> Beyond an optimal threshold, chemical overuse causes soil toxicity, pest resistance (super-pests), and massive crop failure, eventually harming the rural economy.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कृषि इनपुट की भूमिका:</b> उर्वरक (NPK), गुणवत्ता वाले बीज, सिंचाई और कीटनाशक निर्वाह खेती को व्यावसायिक कृषि में बदलने के लिए महत्वपूर्ण हैं, जिससे ग्रामीण क्रय शक्ति बढ़ती है।<br>• <b>आर्थिक गुणक प्रभाव (Multiplier Effect):</b> कृषि विकास से भंडारण सुविधाओं, कोल्ड चेन, परिवहन लॉजिस्टिक्स और ग्रामीण बैंकिंग की मांग पैदा होती है, जो द्वितीयक और तृतीयक आर्थिक क्षेत्रों को प्रोत्साहित करती है।<br>• <b>BPSC आर्थिक रुझान:</b> BPSC अक्सर आर्थिक और ग्रामीण विकास योजना के दौरान प्राथमिक क्षेत्र की उत्पादकता, कृषि-उद्योगों और राज्य की GDP वृद्धि के बीच के संबंध का परीक्षण करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रत्यक्ष कृषि लाभ (अर्थनीति)</b> बनाम <b>प्रत्यक्ष पर्यावरणीय/स्वास्थ्य खतरा:</b> जबकि कीटनाशक तत्काल कृषि अर्थव्यवस्था और फसल उत्पादन को बढ़ावा देते हैं (+), खाद्य श्रृंखलाओं में उनका जैव-संचयन (Bioaccumulation) और बायोमैग्निफिकेशन गंभीर पर्यावरणीय क्षरण और दीर्घकालिक स्वास्थ्य जोखिम पैदा करता (-)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कीटनाशक प्रभाव का दायरा</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर सामान्य कल्याण योजनाओं के तहत कीटनाशकों को जनस्वास्थ्य सुधार या वेक्टर उन्मूलन से जोड़ देते हैं।<br><b>सत्य:</b> मानक प्रतियोगी परीक्षाओं में, कीटनाशक के उपयोग को सख्ती से व्यापक आर्थिक कृषि उत्पादन और ग्रामीण अर्थव्यवस्था से जोड़ा जाता है, जब तक कि मलेरिया के लिए मच्छरों जैसे रोग वेक्टर नियंत्रण के संदर्भ में विशेष रूप से न पूछा जाए।<br><b>ट्रैप 2: सकारात्मक बनाम नकारात्मक आर्थिक संतुलन</b> [State PCS]<br><b>Myth:</b> छात्र यह मान लेते हैं कि अधिक कीटनाशक उपयोग अनिश्चितकाल तक अधिकतम आर्थिक विकास को बनाए रखता है।<br><b>सत्य:</b> एक इष्टतम सीमा से परे, रसायनों के अत्यधिक उपयोग से मिट्टी की विषाक्तता, कीट प्रतिरोध (सुपर-पेस्ट) और भारी फसल की विफलता होती है, जिससे अंततः ग्रामीण अर्थव्यवस्था को नुकसान पहुंचता है।"
+    },
+    "didYouKnow": {
+      "en": "The widespread introduction of synthetic pesticides like DDT during the mid-20th century Green Revolution drastically curbed crop losses from pests, temporarily preventing mass famines worldwide and securing national grain self-sufficiency before environmental bioaccumulation concerns came to light.",
+      "hi": "बीसवीं सदी के मध्य में हरित क्रांति के दौरान डीडीटी (DDT) जैसे सिंथेटिक कीटनाशकों के व्यापक परिचय ने कीटों से होने वाले फसल नुकसान पर काफी हद तक अंकुश लगाया, जिससे पर्यावरणीय जैव-संचयन संबंधी चिंताएं सामने आने से पहले दुनिया भर में बड़े पैमाने पर पड़ने वाले अकालों को अस्थायी रूप से रोका गया और राष्ट्रीय खाद्यान्न आत्मनिर्भरता सुरक्षित हुई।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_e1",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Kerala is just the place for you if you love variety. There is something here to please everyone. You are sure to fall in love with the serene beauty of Kerala's magical backwaters. When you have experienced that, you can sample the excitement of Kerala's bustling cities or retreat into the villages to see at first-hand how time can stand still. Better still, take a trip to the spice gardens in the hills, to inhale the fragrance of fresh cardamoms. If that makes your tastebuds tingle and fills you with dreams of food, you need not worry. Kerala's cuisine is known for its spicy hot flavours. The coconut and the spices give the food - especially the seafood - a pungency that is enhanced by tamarind. Your meal would be incomplete without appam, rasam, fish curry and some delicious payasam. To wash it down, sip the naturally refreshing water of a tender coconut. And when you have had your fill, move into the markets to shop for gold, handicrafts, spices, cashew nuts and coffee. Bargain-hunters will never have a problem since English is spoken and understood everywhere in Kerala.\n\nE-1. Why is Kerala just the place for you if you love variety?",
+      "hi": "गद्यांश: यदि आपको विविधता पसंद है तो केरल आपके लिए एकदम सही जगह है। यहाँ हर किसी को खुश करने के लिए कुछ न कुछ है। केरल के जादुई बैकवॉटर्स की शांत सुंदरता से आपको ज़रूर प्यार हो जाएगा। इसका अनुभव लेने के बाद आप केरल के चहल-पहल भरे शहरों का रोमांच चख सकते हैं, या गाँवों में जाकर अपनी आँखों से देख सकते हैं कि समय कैसे ठहर जाता है। इससे भी बेहतर, पहाड़ियों में मसालों के बागानों की यात्रा करें और ताज़ा इलायची की खुशबू लें। यदि इससे आपकी स्वाद-कलिकाएँ जाग उठें और आप खाने के सपने देखने लगें, तो चिंता न करें। केरल का भोजन अपने तीखे-मसालेदार स्वाद के लिए जाना जाता है। नारियल और मसाले भोजन को, विशेषकर समुद्री भोजन को, एक तीखापन देते हैं जिसे इमली और बढ़ा देती है। अप्पम, रसम, फिश करी और स्वादिष्ट पायसम के बिना आपका भोजन अधूरा रहेगा। इसे पचाने के लिए कोमल नारियल का स्वाभाविक रूप से ताज़गी देने वाला पानी पिएँ। और जब आपका पेट भर जाए, तो बाज़ारों में जाकर सोना, हस्तशिल्प, मसाले, काजू और कॉफ़ी खरीदें। मोलभाव करने वालों को कभी कोई समस्या नहीं होगी क्योंकि केरल में हर जगह अंग्रेज़ी बोली और समझी जाती है।\n\nE-1. यदि आपको विविधता पसंद है तो केरल आपके लिए एकदम सही जगह क्यों है?"
+    },
+    "options": {
+      "en": [
+        "There is something here to please everyone",
+        "Kerala has magical backwaters",
+        "Kerala is very boring",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "यहाँ हर किसी को खुश करने के लिए कुछ न कुछ है",
+        "केरल में जादुई बैकवॉटर्स हैं",
+        "केरल बहुत उबाऊ है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "The passage states directly: 'There is something here to please everyone.' (Backwaters are only one example of the variety.)",
+      "hi": "गद्यांश में सीधे कहा गया है कि यहाँ हर किसी को खुश करने के लिए कुछ न कुछ है। (बैकवॉटर्स विविधता का केवल एक उदाहरण हैं।)"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_e2",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Kerala is just the place for you if you love variety. There is something here to please everyone. You are sure to fall in love with the serene beauty of Kerala's magical backwaters. When you have experienced that, you can sample the excitement of Kerala's bustling cities or retreat into the villages to see at first-hand how time can stand still. Better still, take a trip to the spice gardens in the hills, to inhale the fragrance of fresh cardamoms. If that makes your tastebuds tingle and fills you with dreams of food, you need not worry. Kerala's cuisine is known for its spicy hot flavours. The coconut and the spices give the food - especially the seafood - a pungency that is enhanced by tamarind. Your meal would be incomplete without appam, rasam, fish curry and some delicious payasam. To wash it down, sip the naturally refreshing water of a tender coconut. And when you have had your fill, move into the markets to shop for gold, handicrafts, spices, cashew nuts and coffee. Bargain-hunters will never have a problem since English is spoken and understood everywhere in Kerala.\n\nE-2. Why should you take a trip to the spice gardens in the hills?",
+      "hi": "गद्यांश: यदि आपको विविधता पसंद है तो केरल आपके लिए एकदम सही जगह है। यहाँ हर किसी को खुश करने के लिए कुछ न कुछ है। केरल के जादुई बैकवॉटर्स की शांत सुंदरता से आपको ज़रूर प्यार हो जाएगा। इसका अनुभव लेने के बाद आप केरल के चहल-पहल भरे शहरों का रोमांच चख सकते हैं, या गाँवों में जाकर अपनी आँखों से देख सकते हैं कि समय कैसे ठहर जाता है। इससे भी बेहतर, पहाड़ियों में मसालों के बागानों की यात्रा करें और ताज़ा इलायची की खुशबू लें। यदि इससे आपकी स्वाद-कलिकाएँ जाग उठें और आप खाने के सपने देखने लगें, तो चिंता न करें। केरल का भोजन अपने तीखे-मसालेदार स्वाद के लिए जाना जाता है। नारियल और मसाले भोजन को, विशेषकर समुद्री भोजन को, एक तीखापन देते हैं जिसे इमली और बढ़ा देती है। अप्पम, रसम, फिश करी और स्वादिष्ट पायसम के बिना आपका भोजन अधूरा रहेगा। इसे पचाने के लिए कोमल नारियल का स्वाभाविक रूप से ताज़गी देने वाला पानी पिएँ। और जब आपका पेट भर जाए, तो बाज़ारों में जाकर सोना, हस्तशिल्प, मसाले, काजू और कॉफ़ी खरीदें। मोलभाव करने वालों को कभी कोई समस्या नहीं होगी क्योंकि केरल में हर जगह अंग्रेज़ी बोली और समझी जाती है।\n\nE-2. आपको पहाड़ियों में मसालों के बागानों की यात्रा क्यों करनी चाहिए?"
+    },
+    "options": {
+      "en": [
+        "To count the spices that are grown there",
+        "To buy some spices",
+        "To inhale the fragrance of fresh cardamoms",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वहाँ उगाए जाने वाले मसालों को गिनने के लिए",
+        "कुछ मसाले खरीदने के लिए",
+        "ताज़ा इलायची की खुशबू लेने के लिए",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "The passage says to visit the spice gardens 'to inhale the fragrance of fresh cardamoms'.",
+      "hi": "गद्यांश के अनुसार मसालों के बागानों में ताज़ा इलायची की खुशबू लेने के लिए जाना चाहिए।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_e3",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Kerala is just the place for you if you love variety. There is something here to please everyone. You are sure to fall in love with the serene beauty of Kerala's magical backwaters. When you have experienced that, you can sample the excitement of Kerala's bustling cities or retreat into the villages to see at first-hand how time can stand still. Better still, take a trip to the spice gardens in the hills, to inhale the fragrance of fresh cardamoms. If that makes your tastebuds tingle and fills you with dreams of food, you need not worry. Kerala's cuisine is known for its spicy hot flavours. The coconut and the spices give the food - especially the seafood - a pungency that is enhanced by tamarind. Your meal would be incomplete without appam, rasam, fish curry and some delicious payasam. To wash it down, sip the naturally refreshing water of a tender coconut. And when you have had your fill, move into the markets to shop for gold, handicrafts, spices, cashew nuts and coffee. Bargain-hunters will never have a problem since English is spoken and understood everywhere in Kerala.\n\nE-3. What is Kerala's cuisine known for?",
+      "hi": "गद्यांश: यदि आपको विविधता पसंद है तो केरल आपके लिए एकदम सही जगह है। यहाँ हर किसी को खुश करने के लिए कुछ न कुछ है। केरल के जादुई बैकवॉटर्स की शांत सुंदरता से आपको ज़रूर प्यार हो जाएगा। इसका अनुभव लेने के बाद आप केरल के चहल-पहल भरे शहरों का रोमांच चख सकते हैं, या गाँवों में जाकर अपनी आँखों से देख सकते हैं कि समय कैसे ठहर जाता है। इससे भी बेहतर, पहाड़ियों में मसालों के बागानों की यात्रा करें और ताज़ा इलायची की खुशबू लें। यदि इससे आपकी स्वाद-कलिकाएँ जाग उठें और आप खाने के सपने देखने लगें, तो चिंता न करें। केरल का भोजन अपने तीखे-मसालेदार स्वाद के लिए जाना जाता है। नारियल और मसाले भोजन को, विशेषकर समुद्री भोजन को, एक तीखापन देते हैं जिसे इमली और बढ़ा देती है। अप्पम, रसम, फिश करी और स्वादिष्ट पायसम के बिना आपका भोजन अधूरा रहेगा। इसे पचाने के लिए कोमल नारियल का स्वाभाविक रूप से ताज़गी देने वाला पानी पिएँ। और जब आपका पेट भर जाए, तो बाज़ारों में जाकर सोना, हस्तशिल्प, मसाले, काजू और कॉफ़ी खरीदें। मोलभाव करने वालों को कभी कोई समस्या नहीं होगी क्योंकि केरल में हर जगह अंग्रेज़ी बोली और समझी जाती है।\n\nE-3. केरल का भोजन किसके लिए जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "For its bad taste",
+        "For being bland",
+        "For its spicy hot flavours",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अपने खराब स्वाद के लिए",
+        "फीका होने के लिए",
+        "अपने तीखे-मसालेदार स्वाद के लिए",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Kerala's cuisine is known for its spicy hot flavours.",
+      "hi": "केरल का भोजन अपने तीखे-मसालेदार स्वाद के लिए जाना जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_e4",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Kerala is just the place for you if you love variety. There is something here to please everyone. You are sure to fall in love with the serene beauty of Kerala's magical backwaters. When you have experienced that, you can sample the excitement of Kerala's bustling cities or retreat into the villages to see at first-hand how time can stand still. Better still, take a trip to the spice gardens in the hills, to inhale the fragrance of fresh cardamoms. If that makes your tastebuds tingle and fills you with dreams of food, you need not worry. Kerala's cuisine is known for its spicy hot flavours. The coconut and the spices give the food - especially the seafood - a pungency that is enhanced by tamarind. Your meal would be incomplete without appam, rasam, fish curry and some delicious payasam. To wash it down, sip the naturally refreshing water of a tender coconut. And when you have had your fill, move into the markets to shop for gold, handicrafts, spices, cashew nuts and coffee. Bargain-hunters will never have a problem since English is spoken and understood everywhere in Kerala.\n\nE-4. What gives sea food its pungency?",
+      "hi": "गद्यांश: यदि आपको विविधता पसंद है तो केरल आपके लिए एकदम सही जगह है। यहाँ हर किसी को खुश करने के लिए कुछ न कुछ है। केरल के जादुई बैकवॉटर्स की शांत सुंदरता से आपको ज़रूर प्यार हो जाएगा। इसका अनुभव लेने के बाद आप केरल के चहल-पहल भरे शहरों का रोमांच चख सकते हैं, या गाँवों में जाकर अपनी आँखों से देख सकते हैं कि समय कैसे ठहर जाता है। इससे भी बेहतर, पहाड़ियों में मसालों के बागानों की यात्रा करें और ताज़ा इलायची की खुशबू लें। यदि इससे आपकी स्वाद-कलिकाएँ जाग उठें और आप खाने के सपने देखने लगें, तो चिंता न करें। केरल का भोजन अपने तीखे-मसालेदार स्वाद के लिए जाना जाता है। नारियल और मसाले भोजन को, विशेषकर समुद्री भोजन को, एक तीखापन देते हैं जिसे इमली और बढ़ा देती है। अप्पम, रसम, फिश करी और स्वादिष्ट पायसम के बिना आपका भोजन अधूरा रहेगा। इसे पचाने के लिए कोमल नारियल का स्वाभाविक रूप से ताज़गी देने वाला पानी पिएँ। और जब आपका पेट भर जाए, तो बाज़ारों में जाकर सोना, हस्तशिल्प, मसाले, काजू और कॉफ़ी खरीदें। मोलभाव करने वालों को कभी कोई समस्या नहीं होगी क्योंकि केरल में हर जगह अंग्रेज़ी बोली और समझी जाती है।\n\nE-4. समुद्री भोजन को तीखापन किससे मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Coconut and spices",
+        "Coconut & spices enhanced by tamarind",
+        "Addition of cocacola",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नारियल और मसालों से",
+        "नारियल और मसालों से, जिसे इमली बढ़ाती है",
+        "कोकाकोला मिलाने से",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Coconut and spices give the pungency, and tamarind enhances it. Options A and B are both consistent with the passage, so 'More than one of the above'. (Verify with the official answer key.)",
+      "hi": "नारियल और मसाले तीखापन देते हैं और इमली उसे बढ़ाती है। विकल्प A और B दोनों गद्यांश से मेल खाते हैं, इसलिए उत्तर 'उपर्युक्त में से एक से अधिक'। (आधिकारिक उत्तर-कुंजी से मिलान कर लें।)"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_e5",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Kerala is just the place for you if you love variety. There is something here to please everyone. You are sure to fall in love with the serene beauty of Kerala's magical backwaters. When you have experienced that, you can sample the excitement of Kerala's bustling cities or retreat into the villages to see at first-hand how time can stand still. Better still, take a trip to the spice gardens in the hills, to inhale the fragrance of fresh cardamoms. If that makes your tastebuds tingle and fills you with dreams of food, you need not worry. Kerala's cuisine is known for its spicy hot flavours. The coconut and the spices give the food - especially the seafood - a pungency that is enhanced by tamarind. Your meal would be incomplete without appam, rasam, fish curry and some delicious payasam. To wash it down, sip the naturally refreshing water of a tender coconut. And when you have had your fill, move into the markets to shop for gold, handicrafts, spices, cashew nuts and coffee. Bargain-hunters will never have a problem since English is spoken and understood everywhere in Kerala.\n\nE-5. Why would foreign bargain-hunter visitors never face a problem in Kerala?",
+      "hi": "गद्यांश: यदि आपको विविधता पसंद है तो केरल आपके लिए एकदम सही जगह है। यहाँ हर किसी को खुश करने के लिए कुछ न कुछ है। केरल के जादुई बैकवॉटर्स की शांत सुंदरता से आपको ज़रूर प्यार हो जाएगा। इसका अनुभव लेने के बाद आप केरल के चहल-पहल भरे शहरों का रोमांच चख सकते हैं, या गाँवों में जाकर अपनी आँखों से देख सकते हैं कि समय कैसे ठहर जाता है। इससे भी बेहतर, पहाड़ियों में मसालों के बागानों की यात्रा करें और ताज़ा इलायची की खुशबू लें। यदि इससे आपकी स्वाद-कलिकाएँ जाग उठें और आप खाने के सपने देखने लगें, तो चिंता न करें। केरल का भोजन अपने तीखे-मसालेदार स्वाद के लिए जाना जाता है। नारियल और मसाले भोजन को, विशेषकर समुद्री भोजन को, एक तीखापन देते हैं जिसे इमली और बढ़ा देती है। अप्पम, रसम, फिश करी और स्वादिष्ट पायसम के बिना आपका भोजन अधूरा रहेगा। इसे पचाने के लिए कोमल नारियल का स्वाभाविक रूप से ताज़गी देने वाला पानी पिएँ। और जब आपका पेट भर जाए, तो बाज़ारों में जाकर सोना, हस्तशिल्प, मसाले, काजू और कॉफ़ी खरीदें। मोलभाव करने वालों को कभी कोई समस्या नहीं होगी क्योंकि केरल में हर जगह अंग्रेज़ी बोली और समझी जाती है।\n\nE-5. केरल में विदेशी मोलभाव करने वाले पर्यटकों को कभी समस्या क्यों नहीं होगी?"
+    },
+    "options": {
+      "en": [
+        "Many foreign languages are spoken in Kerala",
+        "Hindi is the language of communication in the cities of Kerala",
+        "English is spoken and understood everywhere in Kerala",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केरल में कई विदेशी भाषाएँ बोली जाती हैं",
+        "केरल के शहरों में हिंदी संवाद की भाषा है",
+        "केरल में हर जगह अंग्रेज़ी बोली और समझी जाती है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Bargain-hunters never have a problem since English is spoken and understood everywhere in Kerala.",
+      "hi": "मोलभाव करने वालों को समस्या नहीं होती क्योंकि केरल में हर जगह अंग्रेज़ी बोली और समझी जाती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_e6",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "E-6. Fill in the blank with a suitable article: If you reach _____ Airport on time, you will catch the flight.",
+      "hi": "E-6. उचित आर्टिकल से रिक्त स्थान भरिए: If you reach _____ Airport on time, you will catch the flight. (यदि आप समय पर ___ हवाई अड्डे पहुँचते हैं, तो आप उड़ान पकड़ लेंगे।)"
+    },
+    "options": {
+      "en": [
+        "a",
+        "an",
+        "the",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "a",
+        "an",
+        "the",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "'The' is used because a specific, known airport is meant (the airport you are travelling from).",
+      "hi": "यहाँ किसी विशिष्ट, ज्ञात हवाई अड्डे की बात है, इसलिए 'the' का प्रयोग होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_e7",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "E-7. Fill in the blank with a suitable article: You should go for ____ early morning walk.",
+      "hi": "E-7. उचित आर्टिकल से रिक्त स्थान भरिए: You should go for ____ early morning walk. (आपको ___ सुबह-सुबह की सैर के लिए जाना चाहिए।)"
+    },
+    "options": {
+      "en": [
+        "the",
+        "a",
+        "an",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "the",
+        "a",
+        "an",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "'Early' begins with a vowel sound (/ɜː/), so 'an' is used: 'an early morning walk'.",
+      "hi": "'Early' का उच्चारण स्वर-ध्वनि (/ɜː/) से शुरू होता है, इसलिए 'an' आएगा: 'an early morning walk'।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_e8",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "E-8. If 30th April is Tuesday, what day of the week would be 10th May?",
+      "hi": "E-8. यदि 30 अप्रैल मंगलवार है, तो 10 मई को सप्ताह का कौन-सा दिन होगा?"
+    },
+    "options": {
+      "en": [
+        "Monday",
+        "Thursday",
+        "Saturday",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सोमवार",
+        "गुरुवार",
+        "शनिवार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "explanation": {
+      "en": "30 April to 10 May = 10 days later. 10 mod 7 = 3, so Tuesday + 3 = Friday. Friday is not among A, B, C, hence 'None of the above'.",
+      "hi": "30 अप्रैल से 10 मई तक 10 दिन का अंतर है। 10 mod 7 = 3, इसलिए मंगलवार + 3 = शुक्रवार। शुक्रवार विकल्प A, B, C में नहीं है, अतः 'उपर्युक्त में से कोई नहीं'।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_8_1",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam Preliminary",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam Preliminary",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Organic farming is a system of farming in which:",
+      "hi": "कार्बनिक कृषि एक ऐसी कृषि प्रणाली है जिसमें -"
+    },
+    "options": {
+      "en": [
+        "Chemicals as fertilizers, herbicides, and pesticides are used to the maximum extent",
+        "Organic manures, recycled farm wastes, and bioagents are used to the minimum extent",
+        "Organic manures, recycled farm wastes, and bioagents are used to the maximum extent",
+        "Two or more crops are grown simultaneously in the same field",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "उर्वरकों, शाकनाशियों तथा पीड़कनाशियों के रूप में रसायनों का अधिकतम प्रयोग किया जाता है",
+        "कार्बनिक खादों, पुनर्चक्रित फार्म अपशिष्टों तथा जैवकारकों का अल्पतम मात्रा में प्रयोग किया जाता है",
+        "कार्बनिक खादों, पुनर्चक्रित फार्म अपशिष्टों तथा जैवकारकों का अधिकतम मात्रा में प्रयोग किया जाता है",
+        "दो अथवा दो से अधिक फसलों को एक ही खेत में एक साथ उगाते हैं",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Organic farming is an integrated agricultural system designed to sustain soil health, ecosystems, and human well-being by completely avoiding synthetic inputs.<br>• <b>Mechanism / Key Facts:</b> It mandates the maximum utilization of natural resources such as organic manures (farmyard manure, vermicompost), recycled farm wastes (crop residues), and biological pest control agents (bioagents like Trichoderma and neem-based preparations) instead of toxic factory-made chemicals.<br>• <b>Exam Application:</b> BPSC and State PCS exams frequently test this definition to distinguish sustainable agriculture from conventional chemical-intensive farming, highlighting the core principle of ecological balance.",
+      "hi": "• <b>अवधारणा:</b> कार्बनिक कृषि (जैविक खेती) एक एकीकृत कृषि प्रणाली है जो सिंथेटिक रासायनिक इनपुट से पूरी तरह बचते हुए मिट्टी के स्वास्थ्य, पारिस्थितिकी तंत्र और मानव कल्याण को बनाए रखने के लिए डिज़ाइन की गई है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह जहरीले रासायनिक उर्वरकों के बजाय प्राकृतिक संसाधनों जैसे कि कार्बनिक खाद (गोबर की खाद, वर्मीकम्पोस्ट), पुनर्चक्रित फार्म अपशिष्ट (फसल के अवशेष), और जैविक कीट नियंत्रण एजेंटों (जैविक कारक जैसे ट्राइकोडर्मा और नीम आधारित तैयारी) के अधिकतम उपयोग को अनिवार्य बनाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाएं पारंपरिक रासायनिक-प्रधान खेती से टिकाऊ कृषि को अलग करने के लिए अक्सर इस परिभाषा का परीक्षण करती हैं, जो पारिस्थितिक संतुलन के मुख्य सिद्धांत पर जोर देती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Chemicals maximum):</b> Completely incorrect as organic farming strictly prohibits or minimizes synthetic chemical fertilizers, herbicides, and pesticides to prevent soil toxicity and groundwater pollution.<br>• <b>Option B (Organic manures minimum):</b> Factually flawed because organic farming relies on the <i>maximum</i>, not minimum, application of organic manures, green manures, and recycled crop wastes.<br>• <b>Option D (Two or more crops simultaneously):</b> This describes <b>Intercropping</b> or Mixed Cropping, which is a good agricultural practice but not the exclusive definition of organic farming.<br>• <b>Option E (None of the above / More than one of the above):</b> Incorrect because Option C is singly and precisely correct, eliminating the need to choose multiple or none.",
+      "hi": "• <b>विकल्प A (रसायन अधिकतम):</b> पूरी तरह से गलत है क्योंकि कार्बनिक कृषि मिट्टी की विषाक्तता और भूजल प्रदूषण को रोकने के लिए सिंथेटिक रासायनिक उर्वरकों, शाकनाशियों और कीटनाशकों को सख्ती से प्रतिबंधित या न्यूनतम करती है।<br>• <b>विकल्प B (कार्बनिक खाद अल्पतम):</b> तथ्यात्मक रूप से त्रुटिपूर्ण है क्योंकि कार्बनिक खेती कार्बनिक खादों, हरी खादों और पुनर्चक्रित फसल अवशेषों के न्यूनतम नहीं बल्कि <i>अधिकतम</i> अनुप्रयोग पर निर्भर करती है।<br>• <b>विकल्प D (एक साथ दो या अधिक फसलें):</b> यह <b>अंतरसस्यन (Intercropping)</b> या मिश्रित खेती का वर्णन करता है, जो एक अच्छी कृषि पद्धति है लेकिन जैविक खेती की एकमात्र परिभाषा नहीं है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/एक से अधिक):</b> गलत है क्योंकि विकल्प C अकेले और सटीक रूप से सही है, जिससे एकाधिक या कोई नहीं चुनने की आवश्यकता समाप्त हो जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Zero Synthetic Inputs:</b> Organic farming prohibits GMOs, synthetic nitrogen fertilizers, and chemical pesticides, substituting them with rock phosphate, bone meal, and bio-pesticides like Bt (<i>Bacillus thuringiensis</i>).<br>• <b>Sikkim Benchmark:</b> In 2016, Sikkim became the world's first fully organic state, eliminating chemical fertilizers and setting a national benchmark evaluated frequently in competitive exams.<br>• <b>Soil Microbiome Enhancement:</b> By using organic matter, earthworms and beneficial microbes multiply rapidly, restoring humus and enhancing water-holding capacity.<br><b>Confusion Killer:</b><br>• <b>Organic Farming</b> (Focuses on avoiding synthetic chemicals and maximizing organic manures and bioagents) vs <b>Precision Farming</b> (Focuses on technology like GPS, IoT, and sensors to optimize input usage) vs <b>Zero Budget Natural Farming / ZBNF</b> (Focuses on Jeevamrutha and Beejamrutha, eliminating purchased inputs entirely without relying on commercial organic fertilizers).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Organic Farming Equals Zero Yield Drop</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants assume organic farming immediately matches or exceeds conventional yields from the first year.<br><b>Reality:</b> There is typically a transitional phase (conversion period of 2-3 years) where crop yields temporarily decline before soil biology fully recovers and stabilizes.<br><b>Trap 2: Biofertilizers Contain Live Microbes vs Chemical Fertilizers</b> [SSC / RRB NTPC]<br><b>Myth:</b> Students confuse biofertilizers (like Rhizobium, Azotobacter, PSB) with chemical NPK fertilizers.<br><b>Reality:</b> Biofertilizers are living or latent cellular organisms that enrich nutrient quality through biological nitrogen fixation and phosphate solubilization, not direct chemical dissolution.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>शून्य सिंथेटिक इनपुट:</b> कार्बनिक खेती जीएमओ (GMOs), सिंथेटिक नाइट्रोजन उर्वरकों और रासायनिक कीटनाशकों को प्रतिबंधित करती है, और उनकी जगह रॉक फॉस्फेट, बोन मील और बीटी (<i>Bacillus thuringiensis</i>) जैसे जैव-कीटनाशकों का उपयोग करती है।<br>• <b>सिक्किम मानक:</b> 2016 में सिक्किम दुनिया का पहला पूरी तरह से जैविक राज्य बन गया, जिसने रासायनिक उर्वरकों को समाप्त कर दिया और एक राष्ट्रीय मानक स्थापित किया जिसका प्रतियोगी परीक्षाओं में अक्सर मूल्यांकन किया जाता है।<br>• <b>मृदा माइक्रोबायोम संवर्धन:</b> कार्बनिक पदार्थों के उपयोग से केंचुए और लाभकारी सूक्ष्मजीव तेजी से बढ़ते हैं, जिससे ह्यूमस की बहाفي और जल-धारण क्षमता में सुधार होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कार्बनिक कृषि</b> (सिंथेटिक रसायनों से बचने और जैविक खादों व जैव-कारकों को अधिकतम करने पर जोर) बनाम <b>परिशुद्ध कृषि / Precision Farming</b> (इनपुट उपयोग को अनुकूलित करने के लिए जीपीएस, आईओटी और सेंसर जैसी तकनीक पर जोर) बनाम <b>शून्य बजट प्राकृतिक खेती / ZBNF</b> (जीवामृता और बीजामृता पर ध्यान केंद्रित करती है, व्यावसायिक जैविक उर्वरकों पर निर्भर रहे बिना खरीदे गए इनपुट को पूरी तरह समाप्त करती है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: जैविक खेती में उपज में कोई गिरावट नहीं आती</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि जैविक खेती पहले साल से ही पारंपरिक पैदावार के बराबर या उससे अधिक उपज देती है।<br><b>सत्य:</b> आमतौर पर एक संक्रमणकालीन चरण (2-3 साल की रूपांतरण अवधि) होता है जहाँ मिट्टी की जीव विज्ञान के पूरी तरह से ठीक होने और स्थिर होने से पहले फसल की पैदावार अस्थायी रूप से कम हो जाती है।<br><b>Trap 2: जैव उर्वरक बनाम रासायनिक उर्वरक</b> [SSC / RRB NTPC]<br><b>भ्रम:</b> छात्र जैव उर्वरकों (जैसे राइजोबियम, एजोटोबैक्टर, PSB) को रासायनिक NPK उर्वरकों के साथ भ्रमित करते हैं।<br><b>सत्य:</b> जैव उर्वरक जीवित या सुप्त कोशिकीय जीव होते हैं जो जैविक नाइट्रोजन स्थिरीकरण और फॉस्फेट घुलनशीलता के माध्यम से पोषण गुणवत्ता को समृद्ध करते हैं, न कि प्रत्यक्ष रासायनिक विघटन से।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Organic Farming' was coined in 1940 by Lord Northbourne in his book 'Look to the Land', laying the philosophical foundation for sustainable agriculture that views the farm as a living organism rather than a machine.",
+      "hi": "कार्बनिक कृषि (Organic Farming) शब्द की रचना सबसे पहले 1940 में लॉर्ड नॉर्थबर्न ने अपनी पुस्तक 'लुक टू द लैंड' में की थी, जिसने टिकाऊ कृषि के लिए दार्शनिक आधार रखा जो खेत को एक मशीन के बजाय एक जीवित जीव के रूप में देखता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h9",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Ratan and Ajay were students of the same school. Ratan was poor and Ajay was rich. Though poor, Ratan was sharp in studies. All the teachers were pleased with his behaviour. In contrast, Ajay was very naughty. Instead of studying, he took more interest in playing and mischief. Ratan and Ajay were close friends. Therefore Ratan used to advise Ajay to become a good student. Ajay did not listen to the teachers. Once, getting angry with Ratan, Ajay was running away. Ratan ran after him and tried to stop him. Just then he fell under a motor car.\n\nH-9. Why did Ratan try to stop Ajay by running after him?",
+      "hi": "गद्यांश: रतन और अजय एक ही स्कूल के छात्र थे। रतन गरीब था और अजय धनी। रतन गरीब होकर भी पढ़ने में तेज था। सभी शिक्षक उसके व्यवहार से प्रसन्न रहते थे। इसके विपरीत अजय बहुत नटखट था। पढ़ने के बदले खेलने-कूदने और बदमाशी में अधिक मन लगाता था। रतन और अजय दिली दोस्त थे। इसलिए रतन अजय को अच्छा छात्र बनने के लिए सलाह देता था। अजय शिक्षकों की बात नहीं मानता था। एक बार रतन से नाराज होकर अजय भाग रहा था। रतन ने दौड़कर अजय को रोकना चाहा। इतने ही में एक मोटर के नीचे वह गिर गया।\n\nH-9. रतन ने दौड़कर अजय को क्यों रोकना चाहा?"
+    },
+    "options": {
+      "en": [
+        "Ratan loved Ajay",
+        "Ratan and Ajay studied in the same school",
+        "Once, angry with Ratan, Ajay was running away",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "रतन अजय से प्यार करता था",
+        "रतन और अजय एक ही स्कूल में पढ़ते थे",
+        "एक बार रतन से नाराज होकर अजय भाग रहा था",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "The passage says Ajay was running away after getting angry with Ratan, and Ratan ran to stop him.",
+      "hi": "गद्यांश के अनुसार अजय रतन से नाराज होकर भाग रहा था, इसीलिए रतन ने दौड़कर उसे रोकना चाहा।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h10",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Ratan and Ajay were students of the same school. Ratan was poor and Ajay was rich. Though poor, Ratan was sharp in studies. All the teachers were pleased with his behaviour. In contrast, Ajay was very naughty. Instead of studying, he took more interest in playing and mischief. Ratan and Ajay were close friends. Therefore Ratan used to advise Ajay to become a good student. Ajay did not listen to the teachers. Once, getting angry with Ratan, Ajay was running away. Ratan ran after him and tried to stop him. Just then he fell under a motor car.\n\nH-10. Why did Ratan advise Ajay to become a good student?",
+      "hi": "गद्यांश: रतन और अजय एक ही स्कूल के छात्र थे। रतन गरीब था और अजय धनी। रतन गरीब होकर भी पढ़ने में तेज था। सभी शिक्षक उसके व्यवहार से प्रसन्न रहते थे। इसके विपरीत अजय बहुत नटखट था। पढ़ने के बदले खेलने-कूदने और बदमाशी में अधिक मन लगाता था। रतन और अजय दिली दोस्त थे। इसलिए रतन अजय को अच्छा छात्र बनने के लिए सलाह देता था। अजय शिक्षकों की बात नहीं मानता था। एक बार रतन से नाराज होकर अजय भाग रहा था। रतन ने दौड़कर अजय को रोकना चाहा। इतने ही में एक मोटर के नीचे वह गिर गया।\n\nH-10. रतन अजय को अच्छा छात्र बनने के लिए क्यों सलाह देता था?"
+    },
+    "options": {
+      "en": [
+        "Because they were close friends",
+        "Because they studied in one school",
+        "Because they were brothers",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दिली दोस्त होने के कारण",
+        "एक स्कूल में पढ़ने के कारण",
+        "भाई होने के कारण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "'Ratan and Ajay were close friends. Therefore Ratan advised him.'",
+      "hi": "'रतन और अजय दिली दोस्त थे, इसलिए रतन उसे सलाह देता था।'"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h11",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Ratan and Ajay were students of the same school. Ratan was poor and Ajay was rich. Though poor, Ratan was sharp in studies. All the teachers were pleased with his behaviour. In contrast, Ajay was very naughty. Instead of studying, he took more interest in playing and mischief. Ratan and Ajay were close friends. Therefore Ratan used to advise Ajay to become a good student. Ajay did not listen to the teachers. Once, getting angry with Ratan, Ajay was running away. Ratan ran after him and tried to stop him. Just then he fell under a motor car.\n\nH-11. What kind of student was Ratan?",
+      "hi": "गद्यांश: रतन और अजय एक ही स्कूल के छात्र थे। रतन गरीब था और अजय धनी। रतन गरीब होकर भी पढ़ने में तेज था। सभी शिक्षक उसके व्यवहार से प्रसन्न रहते थे। इसके विपरीत अजय बहुत नटखट था। पढ़ने के बदले खेलने-कूदने और बदमाशी में अधिक मन लगाता था। रतन और अजय दिली दोस्त थे। इसलिए रतन अजय को अच्छा छात्र बनने के लिए सलाह देता था। अजय शिक्षकों की बात नहीं मानता था। एक बार रतन से नाराज होकर अजय भाग रहा था। रतन ने दौड़कर अजय को रोकना चाहा। इतने ही में एक मोटर के नीचे वह गिर गया।\n\nH-11. रतन कैसा छात्र था?"
+    },
+    "options": {
+      "en": [
+        "Poor",
+        "Sharp in studies",
+        "Sensible",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गरीब",
+        "पढ़ने में तेज",
+        "समझदार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "The passage says Ratan was poor and also sharp in studies, so both A and B are correct.",
+      "hi": "गद्यांश में रतन को गरीब तथा पढ़ने में तेज दोनों बताया गया है, इसलिए A और B दोनों सही हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h12",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Ratan and Ajay were students of the same school. Ratan was poor and Ajay was rich. Though poor, Ratan was sharp in studies. All the teachers were pleased with his behaviour. In contrast, Ajay was very naughty. Instead of studying, he took more interest in playing and mischief. Ratan and Ajay were close friends. Therefore Ratan used to advise Ajay to become a good student. Ajay did not listen to the teachers. Once, getting angry with Ratan, Ajay was running away. Ratan ran after him and tried to stop him. Just then he fell under a motor car.\n\nH-12. What were Ratan and Ajay to each other?",
+      "hi": "गद्यांश: रतन और अजय एक ही स्कूल के छात्र थे। रतन गरीब था और अजय धनी। रतन गरीब होकर भी पढ़ने में तेज था। सभी शिक्षक उसके व्यवहार से प्रसन्न रहते थे। इसके विपरीत अजय बहुत नटखट था। पढ़ने के बदले खेलने-कूदने और बदमाशी में अधिक मन लगाता था। रतन और अजय दिली दोस्त थे। इसलिए रतन अजय को अच्छा छात्र बनने के लिए सलाह देता था। अजय शिक्षकों की बात नहीं मानता था। एक बार रतन से नाराज होकर अजय भाग रहा था। रतन ने दौड़कर अजय को रोकना चाहा। इतने ही में एक मोटर के नीचे वह गिर गया।\n\nH-12. रतन और अजय आपस में क्या थे?"
+    },
+    "options": {
+      "en": [
+        "Friends",
+        "Close friends",
+        "Brothers",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दोस्त",
+        "दिली दोस्त",
+        "भाई",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "They were close friends, which also means friends; A and B both hold. (Verify with the official answer key.)",
+      "hi": "वे दिली दोस्त थे, जो दोस्त भी हैं; इसलिए A और B दोनों सही हैं। (आधिकारिक उत्तर-कुंजी से मिलान कर लें।)"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h13",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Ratan and Ajay were students of the same school. Ratan was poor and Ajay was rich. Though poor, Ratan was sharp in studies. All the teachers were pleased with his behaviour. In contrast, Ajay was very naughty. Instead of studying, he took more interest in playing and mischief. Ratan and Ajay were close friends. Therefore Ratan used to advise Ajay to become a good student. Ajay did not listen to the teachers. Once, getting angry with Ratan, Ajay was running away. Ratan ran after him and tried to stop him. Just then he fell under a motor car.\n\nH-13. Why were all the teachers pleased with Ratan?",
+      "hi": "गद्यांश: रतन और अजय एक ही स्कूल के छात्र थे। रतन गरीब था और अजय धनी। रतन गरीब होकर भी पढ़ने में तेज था। सभी शिक्षक उसके व्यवहार से प्रसन्न रहते थे। इसके विपरीत अजय बहुत नटखट था। पढ़ने के बदले खेलने-कूदने और बदमाशी में अधिक मन लगाता था। रतन और अजय दिली दोस्त थे। इसलिए रतन अजय को अच्छा छात्र बनने के लिए सलाह देता था। अजय शिक्षकों की बात नहीं मानता था। एक बार रतन से नाराज होकर अजय भाग रहा था। रतन ने दौड़कर अजय को रोकना चाहा। इतने ही में एक मोटर के नीचे वह गिर गया।\n\nH-13. सभी शिक्षक रतन से क्यों प्रसन्न रहते थे?"
+    },
+    "options": {
+      "en": [
+        "Because of Ratan's poverty",
+        "Because Ratan was hard-working",
+        "Because of Ratan's behaviour",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "रतन की निर्धनता के कारण",
+        "रतन के परिश्रमी होने के कारण",
+        "रतन के व्यवहार के कारण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "'All the teachers were pleased with his behaviour.'",
+      "hi": "'सभी शिक्षक उसके व्यवहार से प्रसन्न रहते थे।'"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h14",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Ratan and Ajay were students of the same school. Ratan was poor and Ajay was rich. Though poor, Ratan was sharp in studies. All the teachers were pleased with his behaviour. In contrast, Ajay was very naughty. Instead of studying, he took more interest in playing and mischief. Ratan and Ajay were close friends. Therefore Ratan used to advise Ajay to become a good student. Ajay did not listen to the teachers. Once, getting angry with Ratan, Ajay was running away. Ratan ran after him and tried to stop him. Just then he fell under a motor car.\n\nH-14. What did Ajay take more interest in?",
+      "hi": "गद्यांश: रतन और अजय एक ही स्कूल के छात्र थे। रतन गरीब था और अजय धनी। रतन गरीब होकर भी पढ़ने में तेज था। सभी शिक्षक उसके व्यवहार से प्रसन्न रहते थे। इसके विपरीत अजय बहुत नटखट था। पढ़ने के बदले खेलने-कूदने और बदमाशी में अधिक मन लगाता था। रतन और अजय दिली दोस्त थे। इसलिए रतन अजय को अच्छा छात्र बनने के लिए सलाह देता था। अजय शिक्षकों की बात नहीं मानता था। एक बार रतन से नाराज होकर अजय भाग रहा था। रतन ने दौड़कर अजय को रोकना चाहा। इतने ही में एक मोटर के नीचे वह गिर गया।\n\nH-14. अजय किस काम में अधिक मन लगाता था?"
+    },
+    "options": {
+      "en": [
+        "Quarrelling",
+        "Studying",
+        "Running",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "झगड़ने में",
+        "पढ़ने में",
+        "दौड़ने में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "explanation": {
+      "en": "Ajay took more interest in playing and mischief; none of A, B, C states this.",
+      "hi": "अजय खेलने-कूदने और बदमाशी में अधिक मन लगाता था; यह विकल्प A, B, C में नहीं है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h15",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Shivaji was one of the great heroes of India. His aim was even higher than that of Maharana Pratap. He was successful in his endeavours. He was not merely a hero but also a good statesman. He filled the people with the feeling of one nation and established the Maratha state. Though a staunch Hindu, he respected the religion and culture of others. Because of his good qualities everyone respected him. We should learn lessons from his life.\n\nH-15. Besides being a hero, what else was Shivaji?",
+      "hi": "गद्यांश: शिवाजी भारत के महान् वीरों में से एक थे। उनका उद्देश्य महाराणा प्रताप के उद्देश्य से भी उच्च था। वे अपने कार्यों में सफल रहे। वे केवल वीर ही नहीं, बल्कि एक अच्छे राजनीतिज्ञ भी थे। उन्होंने लोगों में एक राष्ट्र की भावना भर दी और मराठा राज्य की स्थापना की। वे कट्टर हिन्दू थे तो भी दूसरे के धर्म और संस्कृति का आदर करते थे। उनके अच्छे गुणों के कारण सभी लोग उनका आदर करते थे। हम लोगों को उनके जीवन से शिक्षा लेनी चाहिए।\n\nH-15. शिवाजी वीर होने के साथ और क्या थे?"
+    },
+    "options": {
+      "en": [
+        "A good statesman",
+        "An excellent thinker",
+        "A skilled emperor",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एक अच्छे राजनीतिज्ञ",
+        "श्रेष्ठ विचारक",
+        "कुशल सम्राट",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "'He was not merely a hero but also a good statesman.'",
+      "hi": "'वे केवल वीर ही नहीं, बल्कि एक अच्छे राजनीतिज्ञ भी थे।'"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h16",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Shivaji was one of the great heroes of India. His aim was even higher than that of Maharana Pratap. He was successful in his endeavours. He was not merely a hero but also a good statesman. He filled the people with the feeling of one nation and established the Maratha state. Though a staunch Hindu, he respected the religion and culture of others. Because of his good qualities everyone respected him. We should learn lessons from his life.\n\nH-16. What feeling did Shivaji instill in the people?",
+      "hi": "गद्यांश: शिवाजी भारत के महान् वीरों में से एक थे। उनका उद्देश्य महाराणा प्रताप के उद्देश्य से भी उच्च था। वे अपने कार्यों में सफल रहे। वे केवल वीर ही नहीं, बल्कि एक अच्छे राजनीतिज्ञ भी थे। उन्होंने लोगों में एक राष्ट्र की भावना भर दी और मराठा राज्य की स्थापना की। वे कट्टर हिन्दू थे तो भी दूसरे के धर्म और संस्कृति का आदर करते थे। उनके अच्छे गुणों के कारण सभी लोग उनका आदर करते थे। हम लोगों को उनके जीवन से शिक्षा लेनी चाहिए।\n\nH-16. शिवाजी ने लोगों में कौन सी भावना भर दी?"
+    },
+    "options": {
+      "en": [
+        "Of Hindutva",
+        "Of one nation",
+        "Of bravery",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "हिन्दुत्व की",
+        "एक राष्ट्र की",
+        "वीरता की",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "He filled the people with the feeling of 'one nation' (ek rashtra).",
+      "hi": "उन्होंने लोगों में 'एक राष्ट्र' की भावना भर दी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h17",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Shivaji was one of the great heroes of India. His aim was even higher than that of Maharana Pratap. He was successful in his endeavours. He was not merely a hero but also a good statesman. He filled the people with the feeling of one nation and established the Maratha state. Though a staunch Hindu, he respected the religion and culture of others. Because of his good qualities everyone respected him. We should learn lessons from his life.\n\nH-17. Who was Shivaji?",
+      "hi": "गद्यांश: शिवाजी भारत के महान् वीरों में से एक थे। उनका उद्देश्य महाराणा प्रताप के उद्देश्य से भी उच्च था। वे अपने कार्यों में सफल रहे। वे केवल वीर ही नहीं, बल्कि एक अच्छे राजनीतिज्ञ भी थे। उन्होंने लोगों में एक राष्ट्र की भावना भर दी और मराठा राज्य की स्थापना की। वे कट्टर हिन्दू थे तो भी दूसरे के धर्म और संस्कृति का आदर करते थे। उनके अच्छे गुणों के कारण सभी लोग उनका आदर करते थे। हम लोगों को उनके जीवन से शिक्षा लेनी चाहिए।\n\nH-17. शिवाजी कौन थे?"
+    },
+    "options": {
+      "en": [
+        "A valiant warrior of India",
+        "One of the great heroes of India",
+        "The great emperor of India",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भारत का पराक्रमी योद्धा",
+        "भारत के महान् वीरों में से एक",
+        "भारत का महान् सम्राट्",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "The passage's first line: 'Shivaji was one of the great heroes of India.'",
+      "hi": "गद्यांश की पहली पंक्ति: 'शिवाजी भारत के महान् वीरों में से एक थे।'"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h18",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Shivaji was one of the great heroes of India. His aim was even higher than that of Maharana Pratap. He was successful in his endeavours. He was not merely a hero but also a good statesman. He filled the people with the feeling of one nation and established the Maratha state. Though a staunch Hindu, he respected the religion and culture of others. Because of his good qualities everyone respected him. We should learn lessons from his life.\n\nH-18. Why did people respect Shivaji?",
+      "hi": "गद्यांश: शिवाजी भारत के महान् वीरों में से एक थे। उनका उद्देश्य महाराणा प्रताप के उद्देश्य से भी उच्च था। वे अपने कार्यों में सफल रहे। वे केवल वीर ही नहीं, बल्कि एक अच्छे राजनीतिज्ञ भी थे। उन्होंने लोगों में एक राष्ट्र की भावना भर दी और मराठा राज्य की स्थापना की। वे कट्टर हिन्दू थे तो भी दूसरे के धर्म और संस्कृति का आदर करते थे। उनके अच्छे गुणों के कारण सभी लोग उनका आदर करते थे। हम लोगों को उनके जीवन से शिक्षा लेनी चाहिए।\n\nH-18. लोग शिवाजी का आदर क्यों करते थे?"
+    },
+    "options": {
+      "en": [
+        "Because of his bravery",
+        "Because he was a staunch Hindu",
+        "Because of his good qualities",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "उनकी वीरता के कारण",
+        "कट्टर हिन्दू होने के कारण",
+        "उनके अच्छे गुणों के कारण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "'Because of his good qualities everyone respected him.'",
+      "hi": "'उनके अच्छे गुणों के कारण सभी लोग उनका आदर करते थे।'"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h19",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Shivaji was one of the great heroes of India. His aim was even higher than that of Maharana Pratap. He was successful in his endeavours. He was not merely a hero but also a good statesman. He filled the people with the feeling of one nation and established the Maratha state. Though a staunch Hindu, he respected the religion and culture of others. Because of his good qualities everyone respected him. We should learn lessons from his life.\n\nH-19. Among these, the meaning of the word 'Rajneetigya' (politician/statesman) is –",
+      "hi": "गद्यांश: शिवाजी भारत के महान् वीरों में से एक थे। उनका उद्देश्य महाराणा प्रताप के उद्देश्य से भी उच्च था। वे अपने कार्यों में सफल रहे। वे केवल वीर ही नहीं, बल्कि एक अच्छे राजनीतिज्ञ भी थे। उन्होंने लोगों में एक राष्ट्र की भावना भर दी और मराठा राज्य की स्थापना की। वे कट्टर हिन्दू थे तो भी दूसरे के धर्म और संस्कृति का आदर करते थे। उनके अच्छे गुणों के कारण सभी लोग उनका आदर करते थे। हम लोगों को उनके जीवन से शिक्षा लेनी चाहिए।\n\nH-19. इनमें 'राजनीतिज्ञ' शब्द का अर्थ है –"
+    },
+    "options": {
+      "en": [
+        "The policy by which a state is run",
+        "The policy by which governance is run",
+        "Policy related to politics",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वह नीति जिससे राज्य का संचालन होता है",
+        "वह नीति जिससे शासन का संचालन होता है",
+        "राजनीति से सम्बन्धित नीति",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Options A and B both describe the same idea (running the state/governance), so 'More than one of the above'. (Verify with the official answer key.)",
+      "hi": "विकल्प A और B दोनों एक ही भाव (राज्य/शासन का संचालन) बताते हैं, इसलिए 'उपर्युक्त में से एक से अधिक'। (आधिकारिक उत्तर-कुंजी से मिलान कर लें।)"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h20",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "Passage: Shivaji was one of the great heroes of India. His aim was even higher than that of Maharana Pratap. He was successful in his endeavours. He was not merely a hero but also a good statesman. He filled the people with the feeling of one nation and established the Maratha state. Though a staunch Hindu, he respected the religion and culture of others. Because of his good qualities everyone respected him. We should learn lessons from his life.\n\nH-20. Among these, the title of the unseen passage is –",
+      "hi": "गद्यांश: शिवाजी भारत के महान् वीरों में से एक थे। उनका उद्देश्य महाराणा प्रताप के उद्देश्य से भी उच्च था। वे अपने कार्यों में सफल रहे। वे केवल वीर ही नहीं, बल्कि एक अच्छे राजनीतिज्ञ भी थे। उन्होंने लोगों में एक राष्ट्र की भावना भर दी और मराठा राज्य की स्थापना की। वे कट्टर हिन्दू थे तो भी दूसरे के धर्म और संस्कृति का आदर करते थे। उनके अच्छे गुणों के कारण सभी लोग उनका आदर करते थे। हम लोगों को उनके जीवन से शिक्षा लेनी चाहिए।\n\nH-20. इनमें अपठित गद्यांश का शीर्षक है –"
+    },
+    "options": {
+      "en": [
+        "Shivaji's national consciousness",
+        "The life of Shivaji",
+        "The valour of Shivaji",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "शिवाजी की राष्ट्रीय चेतना",
+        "शिवाजी का जीवन",
+        "शिवाजी का पराक्रम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "The passage covers his heroism, statesmanship, qualities and ends with learning from 'his life', so 'The life of Shivaji' fits best.",
+      "hi": "गद्यांश में उनकी वीरता, राजनीति-कौशल और गुणों का वर्णन है तथा अंत में 'उनके जीवन' से शिक्षा लेने को कहा गया है, इसलिए 'शिवाजी का जीवन' सबसे उपयुक्त शीर्षक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h21",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-21. Among these, the proper noun (Vyaktivachak Sangya) is –",
+      "hi": "H-21. इनमें व्यक्तिवाचक संज्ञा है –"
+    },
+    "options": {
+      "en": [
+        "River (nadi)",
+        "Ganga",
+        "Brahmaputra",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नदी",
+        "गंगा",
+        "ब्रह्मपुत्र",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "'Nadi' is a common noun; 'Ganga' and 'Brahmaputra' are names of specific rivers, i.e. proper nouns. So B and C.",
+      "hi": "'नदी' जातिवाचक संज्ञा है; 'गंगा' और 'ब्रह्मपुत्र' विशिष्ट नाम होने से व्यक्तिवाचक संज्ञाएँ हैं। अतः B और C।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "tre3_chem_h22",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Written Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Set-E",
+    "q": {
+      "en": "H-22. Among these, the first-person pronoun (Uttam Purush Sarvanam) is –",
+      "hi": "H-22. इनमें उत्तमपुरुष सर्वनाम है –"
+    },
+    "options": {
+      "en": [
+        "Main (I)",
+        "Tu (you, informal)",
+        "Vah (he/she/that)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मैं",
+        "तू",
+        "वह",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "'Main' (I) is first person; 'tu' is second person; 'vah' is third person.",
+      "hi": "'मैं' उत्तमपुरुष है; 'तू' मध्यमपुरुष और 'वह' अन्यपुरुष सर्वनाम है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
     "id": "bpsc_aso_59",
     "subject": "Science",
-    "topic": "Plant Hormones",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -63,7 +1065,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aso_88",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -122,7 +1124,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aso_99",
     "subject": "Science",
-    "topic": "Plant Physiology",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -181,7 +1183,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aso_113",
     "subject": "Science",
-    "topic": "Plant Kingdom",
+    "topic": "Classification & Diversity of Living Organisms",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -241,7 +1243,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aso_124",
     "subject": "Science",
-    "topic": "Medicinal Plants",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -301,7 +1303,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aso_130",
     "subject": "Science",
-    "topic": "Human Immunity",
+    "topic": "Human Circulatory & Respiratory Systems",
     "exams": [
       "BPSC",
       "BPSC ASO"
@@ -360,7 +1362,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aso_137",
     "subject": "Science",
-    "topic": "Human Blood",
+    "topic": "Human Circulatory & Respiratory Systems",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -420,7 +1422,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aso_138",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -480,7 +1482,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_1",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -534,7 +1536,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_2",
     "subject": "Science",
-    "topic": "Cellular Respiration",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -588,7 +1590,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_7",
     "subject": "Science",
-    "topic": "Human Genetics & Evolution",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -642,7 +1644,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_8",
     "subject": "Science",
-    "topic": "Indian Scientists & Biotechnology",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -696,7 +1698,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_10",
     "subject": "Science",
-    "topic": "Cellular Respiration (ATP Synthesis)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -748,65 +1750,9 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "subSubject": "Biology"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p55_8_10",
-    "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2020",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2020",
-    "shift": "",
-    "q": {
-      "en": "Which of the following is the sweetest sugar?",
-      "hi": "निम्न में सबसे मीठी चीनी है-"
-    },
-    "options": {
-      "en": [
-        "Fructose",
-        "Glucose",
-        "Maltose",
-        "Sucrose",
-        "None of the above/More than one of the above"
-      ],
-      "hi": [
-        "फ्रक्टोज",
-        "ग्लूकोज",
-        "माल्टोज",
-        "सुक्रोज",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Fructose (fruit sugar) is a simple monosaccharide and holds the title of the naturally occurring carbohydrate with the highest perceived sweetness.<br>• <b>Mechanism / Key Facts:</b> On the relative sweetness scale (where sucrose is set at 100), fructose scores around 170 to 180, making it significantly sweeter than sucrose, glucose (approx. 74), and maltose (approx. 33).<br>• <b>Exam Application:</b> Commonly found abundantly in honey, tree fruits, and root vegetables, it is frequently tested in BPSC and SSC examinations as the sweetest natural sugar.",
-      "hi": "• <b>अवधारणा:</b> फ्रक्टोज (जिसे फल शर्करा या फ्रूट शुगर भी कहते हैं) एक सरल मोनोसैकराइड है और यह प्राकृतिक रूप से पाई जाने वाली सबसे मीठी कार्बोहाइड्रेट शर्करा है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सापेक्ष मिठास के पैमाने पर (जहाँ सुक्रोज को 100 माना जाता है), फ्रक्टोज का स्कोर लगभग 170 से 180 होता है, जो इसे सुक्रोज, ग्लूकोज (लगभग 74) और माल्टोज (लगभग 33) की तुलना में बहुत अधिक मीठा बनाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्राकृतिक रूप से फलों, शहद और जड़ वाली सब्जियों में प्रचुर मात्रा में पाया जाता है और BPSC तथा SSC परीक्षाओं में सबसे मीठी प्राकृतिक चीनी के रूप में बार-बार पूछा जाता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Glucose):</b> Also known as blood sugar or dextrose, it is a monosaccharide that provides instant cellular energy but is much less sweet than fructose.<br>• <b>Option C (Maltose):</b> A disaccharide composed of two glucose molecules (malt sugar), found in germinating grains like barley, with a relatively low sweetness profile.<br>• <b>Option D (Sucrose):</b> Common table sugar composed of glucose and fructose; while it serves as the baseline standard for measuring sweetness (score of 100), it is less sweet than pure fructose.<br>• <b>Option E (None of the above/More than one of the above):</b> Incorrect because Fructose is a single, clearly correct distinct option among the choices provided.",
-      "hi": "• <b>विकल्प B (ग्लूकोज):</b> इसे ब्लड शुगर या डेक्सट्रोज भी कहते हैं। यह एक मोनोसैकराइड है जो कोशिकाओं को त्वरित ऊर्जा प्रदान करता है, लेकिन इसकी मिठास फ्रक्टोज से काफी कम होती है।<br>• <b>विकल्प C (माल्टोज):</b> यह दो ग्लूकोज अणुओं से मिलकर बना एक डिसैकराइड (माल्ट शुगर) है, जो अंकुरित अनाजों जैसे जौ में पाया जाता है और इसकी मिठास बहुत कम होती है।<br>• <b>विकल्प D (सुक्रोज):</b> यह ग्लूकोज और फ्रक्टोज से मिलकर बनी सामान्य टेबल शुगर है; हालांकि मिठास मापने का मानक (100 स्कोर) यही है, लेकिन यह शुद्ध फ्रक्टोज से कम मीठी होती है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि फ्रक्टोज अपने आप में एकमात्र और सही स्पष्ट विकल्प है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Monosaccharide Classification:</b> Fructose, glucose, and galactose are simple single-unit sugars (monosaccharides) that cannot be further hydrolyzed into simpler carbohydrates.<br>• <b>High-Fructose Corn Syrup (HFCS):</b> Industrially processed corn syrup where enzymatic conversion turns glucose into fructose, widely used in commercial beverages for enhanced sweetness.<br>• <b>Metabolic Destination:</b> Unlike glucose, which is directly utilized by all body cells under insulin regulation, fructose is primarily metabolized by the liver.<br><b>Confusion Killer:</b><br>• <b>Fructose</b> (Sweetest natural sugar, score ~170, found in honey/fruits) vs <b>Sucrose</b> (Table sugar, disaccharide of glucose + fructose, score 100) vs <b>Glucose</b> (Blood sugar, primary cellular fuel, score ~74).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Artificial Sweeteners vs Natural Sugars</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students often confuse fructose (natural sugar) with artificial sweeteners like aspartame or saccharin, assuming artificial compounds are the absolute sweetest.<br><b>Reality:</b> While artificial sweeteners like saccharin or sucralose are hundreds of times sweeter than sucrose, <i>fructose</i> remains the undisputed champion among <b>natural nutritive sugars</b>.<br><b>Trap 2: Table Sugar Components</b> [RRB NTPC / CDS]<br><b>Myth:</b> Aspirants mistakenly think sucrose is a monosaccharide or that it is sweeter than fructose.<br><b>Reality:</b> Sucrose is a <i>disaccharide</i> made of glucose and fructose linked together, and it is intermediate in sweetness compared to pure fructose.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मोनोसैकराइड वर्गीकरण:</b> फ्रक्टोज, ग्लूकोज और गैलक्टोज सरल एकल-इकाई शर्करा (मोनोसैकराइड) हैं जिन्हें सरल कार्बोहाइड्रेट में और अधिक जल-अपघटित (hydrolyzed) नहीं किया जा सकता है।<br>• <b>हाई-फ्रक्टोज कॉर्न सिरप (HFCS):</b> यह औद्योगिक रूप से संसाधित मकई का सिरप है जहाँ एंजाइमी परिवर्तन द्वारा ग्लूकोज को फ्रक्टोज में बदला जाता है, जिसका उपयोग व्यावसायिक पेय पदार्थों में अधिक मिठास के लिए किया जाता है।<br>• <b>चयपचयी गंतव्य:</b> ग्लूकोज के विपरीत, जिसका उपयोग इंसुलिन के नियमन के तहत शरीर की सभी कोशिकाएं सीधे करती हैं, फ्रक्टोज का चयापचय मुख्य रूप से यकृत (Liver) द्वारा किया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>फ्रक्टोज</b> (सबसे मीठी प्राकृतिक शर्करा, स्कोर ~170, शहद/फलों में) बनाम <b>सुक्रोज</b> (टेबल शुगर, ग्लूकोज + फ्रक्टोज का डिसैकराइड, स्कोर 100) बनाम <b>ग्लूकोज</b> (ब्लड शुगर, प्राथमिक ईंधन, स्कोर ~74)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कृत्रिम मिठास बनाम प्राकृतिक शर्करा</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र अक्सर फ्रक्टोज (प्राकृतिक शर्करा) को एस्पार्टेम या सैकरिन जैसे कृत्रिम स्वीट न्टर्स से मिला देते हैं, यह मानकर कि कृत्रिम यौगिक ही सबसे मीठे होते हैं।<br><b>सत्य:</b> हालांकि सैकरिन या सुक्रालोज़ जैसे कृत्रिम स्वीटनर सुक्रोज से सैकड़ों गुना अधिक मीठे होते हैं, फिर भी <i>फ्रक्टोज</i> <b>प्राकृतिक पोषक शर्कराओं</b> में सबसे मीठी होती है।<br><b>ट्रैप 2: टेबल शुगर के घटक</b> [RRB NTPC / CDS]<br><b>भ्रम:</b> अभ्यर्थी गलती से सोचते हैं कि सुक्रोज एक मोनोसैकराइड है या यह फ्रक्टोज से अधिक मीठी है।<br><b>सत्य:</b> सुक्रोज ग्लूकोज और फ्रक्टोज से मिलकर बना एक <i>डिसैकराइड</i> है, और इसकी मिठास शुद्ध फ्रक्टोज से कम होती है।"
-    },
-    "didYouKnow": {
-      "en": "Fructose is the only sugar that can be absorbed directly into the bloodstream through the intestinal walls without needing prior breakdown by digestive enzymes, utilizing specialized transport proteins (GLUT5).",
-      "hi": "फ्रक्टोज एकमात्र ऐसी शर्करा है जो पाचन एंजाइमों द्वारा पूर्व-अपघटन की आवश्यकता के बिना विशेष परिवहन प्रोटीन (GLUT5) का उपयोग करके आंत की दीवारों के माध्यम से सीधे रक्त aliran में अवशोषित हो सकती है।"
-    },
-    "subSubject": "Biology"
-  },
-  {
     "id": "q_1796741744223_3",
     "subject": "Science",
-    "topic": "Plant Transport",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -860,7 +1806,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "q_1796741744223_28",
     "subject": "Science",
-    "topic": "Human Diseases & Immunity",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -914,7 +1860,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "q_1796741744223_38",
     "subject": "Science",
-    "topic": "Vitamins & Deficiency Diseases",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -968,7 +1914,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "q_1796741744223_42",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1022,7 +1968,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "q_1796741744223_51",
     "subject": "Science",
-    "topic": "Human Blood & Circulation",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1076,7 +2022,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "q_1796741744223_67",
     "subject": "Science",
-    "topic": "Human Endocrine System",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1130,7 +2076,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "q_1796741744223_86",
     "subject": "Science",
-    "topic": "Human Nervous System",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1184,7 +2130,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "q_1796741744223_97",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1238,7 +2184,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_44",
     "subject": "Science",
-    "topic": "Plant Reproduction",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1296,7 +2242,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_56",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Branches of Biology",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1347,64 +2293,10 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     }
   },
   {
-    "id": "bpsc_aedo_p3_2026_69",
-    "subject": "Science",
-    "subSubject": "Biology",
-    "topic": "Biotechnology (CRISPR Gene Editing)",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-III",
-      "date": "20 Apr 2026",
-      "shift": "Series Q"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-III",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Series Q",
-    "q": {
-      "en": "CRISPR is a technology of:",
-      "hi": "CRISPR निम्नलिखित में से किसकी एक तकनीक है?"
-    },
-    "options": {
-      "en": [
-        "Gene editing",
-        "Laser binding",
-        "Colour mixing",
-        "Road safety"
-      ],
-      "hi": [
-        "जीन संपादन (Gene editing)",
-        "लेज़र बाइंडिंग",
-        "रंग मिश्रण",
-        "सड़क सुरक्षा"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Concept (CRISPR-Cas9):</b> CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) is a revolutionary gene-editing technology that functions as 'molecular scissors' to precisely cut and modify DNA sequences within a living organism.<br>• <b>Mechanism:</b> The system uses a guide RNA (gRNA) to navigate to a specific target sequence in the genome, where the Cas9 nuclease enzyme creates a double-strand break, allowing scientists to delete, replace, or insert genetic material with high accuracy.<br>• <b>Exam Application:</b> Originally discovered as a bacterial immune defense mechanism against bacteriophage viruses, it is now the gold standard in biotechnology for treating genetic disorders, improving crop resilience, and conducting advanced genomic research.",
-      "hi": "• <b>अवधारणा (CRISPR-Cas9):</b> CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) एक क्रांतिकारी जीन-संपादन तकनीक है जो जीवित जीवों के भीतर DNA अनुक्रमों को सटीक रूप से काटने और संशोधित करने के लिए 'आणविक कैंची' (molecular scissors) के रूप में कार्य करती है।<br>• <b>प्रक्रिया:</b> यह प्रणाली एक गाइड RNA (gRNA) का उपयोग करती है जो जीनोम में एक विशिष्ट लक्ष्य अनुक्रम तक पहुँचती है, जहाँ Cas9 न्यूक्लिएज एंजाइम DNA के दोनों स्ट्रैंड्स को काटता है, जिससे वैज्ञानिक उच्च सटीकता के साथ आनुवंशिक सामग्री को हटाने, बदलने या सम्मिलित करने में सक्षम होते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> मूल रूप से बैक्टीरिया द्वारा बैक्टीरियोफेज वायरस के खिलाफ एक प्रतिरक्षा रक्षा तंत्र के रूप में खोजी गई, यह तकनीक अब आनुवंशिक विकारों के उपचार, फसलों की उत्पादकता बढ़ाने और उन्नत जीनोमिक अनुसंधान के लिए जैव प्रौद्योगिकी में स्वर्ण मानक है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Laser binding):</b> This is a non-biological physical process related to optics or material science, having no connection to genetic engineering or DNA manipulation.<br>• <b>Option C (Colour mixing):</b> This refers to additive or subtractive color theory in physics or art, which is entirely unrelated to the molecular biology of gene editing.<br>• <b>Option D (Road safety):</b> This pertains to traffic engineering and public safety regulations, which is a completely different field from biotechnology and molecular genetics.",
-      "hi": "• <b>विकल्प B (लेज़र बाइंडिंग):</b> यह प्रकाशिकी (optics) या सामग्री विज्ञान से संबंधित एक गैर-जैविक भौतिक प्रक्रिया है, जिसका आनुवंशिक इंजीनियरिंग या DNA हेरफेर से कोई संबंध नहीं है।<br>• <b>विकल्प C (रंग मिश्रण):</b> यह भौतिकी या कला में योगात्मक या घटाव रंग सिद्धांत को संदर्भित करता है, जो जीन संपादन के आणविक जीव विज्ञान से पूरी तरह से असंबंधित है।<br>• <b>विकल्प D (सड़क सुरक्षा):</b> यह यातायात इंजीनियरिंग और सार्वजनिक सुरक्षा नियमों से संबंधित है, जो जैव प्रौद्योगिकी और आणविक आनुवंशिकी से पूरी तरह अलग क्षेत्र है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>CRISPR Components:</b> It consists of two main parts: the Cas9 enzyme (the cutter) and the guide RNA (the GPS that tells Cas9 where to cut).<br>• <b>Bacterial Origin:</b> Bacteria use CRISPR to store snippets of viral DNA, allowing them to recognize and destroy the same virus if it attacks again—a natural 'memory' system.<br>• <b>Nobel Recognition:</b> Emmanuelle Charpentier and Jennifer Doudna were awarded the 2020 Nobel Prize in Chemistry for developing this method.<br><b>Confusion Killer:</b><br>• <b>CRISPR vs. Traditional GMO:</b> Traditional GMOs often involve inserting foreign DNA randomly into a genome (transgenic), whereas CRISPR allows for precise, targeted editing of the organism's own existing DNA without necessarily adding foreign genes.<br><b>Examiner's Trap Zone:</b><br>• <b>Trap 1: CRISPR as a 'Cure' vs 'Tool'</b> [BPSC / UPSC]<br><b>Myth:</b> Students often think CRISPR is a medicine itself.<br><b>Reality:</b> CRISPR is a <i>tool</i> or <i>platform</i> used to edit genes; it is not a drug, but a technology that enables gene therapy.<br>• <b>Trap 2: Cas9 is the only enzyme</b> [CDS / NDA]<br><b>Myth:</b> Assuming Cas9 is the only enzyme used in CRISPR.<br><b>Reality:</b> While Cas9 is the most common, other nucleases like Cas12 and Cas13 are also used for different types of DNA/RNA targeting.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>CRISPR के घटक:</b> इसमें दो मुख्य भाग होते हैं: Cas9 एंजाइम (काटने वाला) और गाइड RNA (GPS जो Cas9 को बताता है कि कहाँ काटना है)।<br>• <b>बैक्टीरियल उत्पत्ति:</b> बैक्टीरिया वायरस के DNA के टुकड़ों को स्टोर करने के लिए CRISPR का उपयोग करते हैं, जिससे वे उसी वायरस को पहचानने और नष्ट करने में सक्षम होते हैं—यह एक प्राकृतिक 'मेमोरी' सिस्टम है।<br>• <b>नोबेल सम्मान:</b> इमैनुएल चार्पेंटियर और जेनिफर डौडना को इस पद्धति को विकसित करने के लिए 2020 का रसायन विज्ञान का नोबेल पुरस्कार मिला।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>CRISPR बनाम पारंपरिक GMO:</b> पारंपरिक GMO में अक्सर जीनोम में विदेशी DNA को यादृच्छिक रूप से डाला जाता है (ट्रांसजेनिक), जबकि CRISPR जीव के अपने मौजूदा DNA को सटीक रूप से संपादित करने की अनुमति देता है, बिना विदेशी जीन डाले।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br>• <b>ट्रैप 1: CRISPR एक 'इलाज' बनाम 'उपकरण'</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि CRISPR स्वयं एक दवा है।<br><b>सत्य:</b> CRISPR जीन को संपादित करने के लिए उपयोग किया जाने वाला एक <i>उपकरण</i> या <i>प्लेटफ़ॉर्म</i> है; यह कोई दवा नहीं है, बल्कि एक तकनीक है जो जीन थेरेपी को सक्षम बनाती है।<br>• <b>ट्रैप 2: Cas9 ही एकमात्र एंजाइम है</b> [CDS / NDA]<br><b>भ्रम:</b> यह मान लेना कि CRISPR में केवल Cas9 एंजाइम का उपयोग होता है।<br><b>सत्य:</b> हालाँकि Cas9 सबसे आम है, लेकिन Cas12 और Cas13 जैसे अन्य न्यूक्लिएज का उपयोग भी विभिन्न प्रकार के DNA/RNA लक्ष्यीकरण के लिए किया जाता है।"
-    },
-    "didYouKnow": {
-      "en": "The CRISPR system was inspired by the adaptive immune system of bacteria. When a bacterium survives a viral attack, it saves a piece of the virus's DNA in its own genome to 'remember' the enemy, effectively creating a biological vaccination record.",
-      "hi": "CRISPR प्रणाली बैक्टीरिया की अनुकूली प्रतिरक्षा प्रणाली (adaptive immune system) से प्रेरित थी। जब कोई बैक्टीरिया वायरल हमले से बच जाता है, तो वह दुश्मन को 'याद' रखने के लिए वायरस के DNA का एक टुकड़ा अपने जीनोम में सहेज लेता है, जो प्रभावी रूप से एक जैविक टीकाकरण रिकॉर्ड बनाता है।"
-    }
-  },
-  {
     "id": "bpsc_aedo_p3_2026_86",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1458,7 +2350,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_88",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Molecular Biology (DNA Replication)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1512,7 +2404,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_89",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Plant Kingdom (Gymnosperms)",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1566,7 +2458,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_90",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Plant Morphology (Seed Dispersal)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1674,7 +2566,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_92",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "History of Botany & Pioneers",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1728,7 +2620,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_93",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Plant Tissue Culture & Biotechnology",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1782,7 +2674,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_94",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Economic Botany & Environment",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1836,7 +2728,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_95",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Human Health & Diseases (Zoonoses)",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1890,7 +2782,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_96",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Immunology (Antibodies & Allergy)",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1944,7 +2836,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_97",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Genetics (Mendelian Inheritance)",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1998,7 +2890,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_98",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Molecular Biology (DNA Double Helix)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2052,7 +2944,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_99",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Genetics (Chromosomal Theory & Linkage)",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2106,7 +2998,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_100",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Evolution & Ecology (Adaptation)",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2159,7 +3051,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p35_7_25",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (9th-10th)",
@@ -2215,7 +3107,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p40_7_9",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -2269,63 +3161,9 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "subSubject": "Biology"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p47_5_4",
-    "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
-    "source": {
-      "exam": "71st BPSC",
-      "stage": "Pre",
-      "date": "2025",
-      "shift": ""
-    },
-    "exams": [
-      "71st BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2025",
-    "shift": "",
-    "q": {
-      "en": "Which compound is used in contraceptive pills?",
-      "hi": "गर्भनिरोधक गोलियों में किस यौगिक का उपयोग किया जाता है?"
-    },
-    "options": {
-      "en": [
-        "Cholecalciferol",
-        "Levonorgestrel",
-        "Venlafaxine",
-        "Cetirizine"
-      ],
-      "hi": [
-        "कोलेकैल्सीफेरोल",
-        "लेवोनोर्गेस्ट्रेल",
-        "वैनलाफ्लेक्सिन",
-        "सेट्रीजीन"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Levonorgestrel is a synthetic progestogen (a type of progestin) that mimics the natural hormone progesterone, which is essential for regulating the menstrual cycle and maintaining pregnancy.<br>• <b>Mechanism:</b> It works primarily by preventing ovulation (the release of an egg from the ovary), thickening cervical mucus to block sperm, and altering the uterine lining to prevent implantation of a fertilized egg.<br>• <b>Exam Application:</b> It is the active ingredient in many oral contraceptive pills and is the standard 'emergency contraceptive' (morning-after pill) used to prevent pregnancy after unprotected intercourse.",
-      "hi": "• <b>अवधारणा:</b> लेवोनोर्गेस्ट्रेल एक सिंथेटिक प्रोजेस्टोजन (प्रोजेस्टिन का एक प्रकार) है जो प्राकृतिक हार्मोन प्रोजेस्टेरोन की नकल करता है, जो मासिक धर्म चक्र को नियंत्रित करने और गर्भावस्था बनाए रखने के लिए आवश्यक है।<br>• <b>प्रक्रिया:</b> यह मुख्य रूप से ओव्यूलेशन (अंडाशय से अंडे का निकलना) को रोककर, शुक्राणु को रोकने के लिए गर्भाशय ग्रीवा के बलगम को गाढ़ा करके और निषेचित अंडे के आरोपण को रोकने के लिए गर्भाशय की परत को बदलकर काम करता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह कई मौखिक गर्भनिरोधक गोलियों में सक्रिय घटक है और असुरक्षित संभोग के बाद गर्भावस्था को रोकने के लिए उपयोग की जाने वाली मानक 'आपातकालीन गर्भनिरोधक' (मॉर्निंग-आफ्टर पिल) है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Cholecalciferol):</b> This is Vitamin D3, essential for calcium absorption and bone health. It has no role in hormonal contraception.<br>• <b>Option C (Venlafaxine):</b> This is an SNRI (Serotonin-Norepinephrine Reuptake Inhibitor) antidepressant used to treat major depressive disorder and anxiety, not for birth control.<br>• <b>Option D (Cetirizine):</b> This is a second-generation antihistamine used to treat allergic rhinitis and hives; it does not affect reproductive hormones.",
-      "hi": "• <b>विकल्प A (कोलेकैल्सीफेरोल):</b> यह विटामिन D3 है, जो कैल्शियम अवशोषण और हड्डियों के स्वास्थ्य के लिए आवश्यक है। इसका हार्मोनल गर्भनिरोधक में कोई भूमिका नहीं है।<br>• <b>विकल्प C (वैनलाफ्लेक्सिन):</b> यह एक SNRI (सेरोटोनिन-नॉरपेनेफ्रिन रीअपटेक इनहिबिटर) एंटीडिप्रेसेंट है जिसका उपयोग प्रमुख अवसादग्रस्तता विकार और चिंता के इलाज के लिए किया जाता है, न कि गर्भनिरोधक के लिए।<br>• <b>विकल्प D (सेट्रीजीन):</b> यह दूसरी पीढ़ी की एंटीहिस्टामाइन है जिसका उपयोग एलर्जिक राइनाइटिस और पित्ती के इलाज के लिए किया जाता है; यह प्रजनन हार्मोन को प्रभावित नहीं करती है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Hormonal Contraception:</b> Most birth control pills use a combination of estrogen and progestin (like Levonorgestrel) or progestin-only to suppress the HPO (Hypothalamic-Pituitary-Ovarian) axis.<br>• <b>Emergency Contraception:</b> Levonorgestrel is effective only if taken within 72 hours of unprotected intercourse; it is not an abortifacient (it does not terminate an existing pregnancy).<br><b>Confusion Killer:</b><br>• <b>Levonorgestrel</b> (Hormonal contraceptive) vs <b>Mifepristone</b> (Abortion pill/RU-486). Mifepristone blocks progesterone receptors to terminate an established pregnancy, whereas Levonorgestrel prevents the pregnancy from occurring in the first place.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Contraceptive vs Abortifacient</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse emergency pills with abortion pills.<br><b>Reality:</b> Emergency pills (Levonorgestrel) prevent ovulation/fertilization (pre-conception), while abortion pills (Mifepristone/Misoprostol) terminate a pregnancy (post-conception).<br><b>Trap 2: Vitamin vs Hormone</b> [RRB / SSC]<br><b>Myth:</b> Confusing chemical names of vitamins (like Cholecalciferol) with synthetic hormones.<br><b>Reality:</b> Always check the suffix; '-sterol' or '-gestrel' usually indicates a steroid/hormone derivative, while '-calciferol' indicates a Vitamin D derivative.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>हार्मोनल गर्भनिरोधक:</b> अधिकांश गर्भनिरोधक गोलियां HPO (हाइपोथैलेमिक-पिट्यूटरी-ओवेरियन) अक्ष को दबाने के लिए एस्ट्रोजन और प्रोजेस्टिन (जैसे लेवोनोर्गेस्ट्रेल) के संयोजन या केवल प्रोजेस्टिन का उपयोग करती हैं।<br>• <b>आपातकालीन गर्भनिरोधक:</b> लेवोनोर्गेस्ट्रेल केवल असुरक्षित संभोग के 72 घंटों के भीतर लेने पर प्रभावी है; यह गर्भपात कराने वाली दवा (Abortifacient) नहीं है (यह मौजूदा गर्भावस्था को समाप्त नहीं करती है)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लेवोनोर्गेस्ट्रेल</b> (हार्मोनल गर्भनिरोधक) बनाम <b>मिफेप्रिस्टोन</b> (गर्भपात की गोली/RU-486)। मिफेप्रिस्टोन स्थापित गर्भावस्था को समाप्त करने के लिए प्रोजेस्टेरोन रिसेप्टर्स को ब्लॉक करता है, जबकि लेवोनोर्गेस्ट्रेल गर्भावस्था को होने से ही रोकता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: गर्भनिरोधक बनाम गर्भपात दवा</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर आपातकालीन गोलियों को गर्भपात की गोलियों के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> आपातकालीन गोलियां (लेवोनोर्गेस्ट्रेल) ओव्यूलेशन/निषेचन को रोकती हैं (गर्भाधान से पहले), जबकि गर्भपात की गोलियां (मिफेप्रिस्टोन/मिसोप्रोस्टोल) गर्भावस्था को समाप्त करती हैं (गर्भाधान के बाद)।<br><b>ट्रैप 2: विटामिन बनाम हार्मोन</b> [RRB / SSC]<br><b>भ्रम:</b> विटामिन के रासायनिक नामों (जैसे कोलेकैल्सीफेरोल) को सिंथेटिक हार्मोन के साथ भ्रमित करना।<br><b>सत्य:</b> हमेशा प्रत्यय (suffix) देखें; '-स्टेरॉल' या '-गेस्ट्रेल' आमतौर पर स्टेरॉयड/हार्मोन व्युत्पन्न को इंगित करता है, जबकि '-कैल्सीफेरोल' विटामिन D व्युत्पन्न को इंगित करता है।"
-    },
-    "didYouKnow": {
-      "en": "The development of the oral contraceptive pill in the 1950s, led by Gregory Pincus, is considered one of the most significant medical breakthroughs of the 20th century. It fundamentally changed social structures and women's participation in the workforce globally.",
-      "hi": "1950 के दशक में ग्रेगरी पिंकस के नेतृत्व में मौखिक गर्भनिरोधक गोली का विकास 20वीं सदी की सबसे महत्वपूर्ण चिकित्सा सफलताओं में से एक माना जाता है। इसने वैश्विक स्तर पर सामाजिक संरचनाओं और कार्यबल में महिलाओं की भागीदारी को मौलिक रूप से बदल दिया।"
-    },
-    "subSubject": "Biology"
-  },
-  {
     "id": "bpsc_ghatnachakra_science_p06_98_p52_3_1",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (9th-10th)",
@@ -2381,7 +3219,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p54_7_2",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -2437,7 +3275,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p55_4_6",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -2493,7 +3331,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p55_5_7",
     "subject": "Science",
-    "topic": "Cellular Respiration",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2547,7 +3385,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p55_6_8",
     "subject": "Science",
-    "topic": "Cellular Respiration",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2603,7 +3441,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p55_7_9",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2659,7 +3497,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p55_9_11",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2713,7 +3551,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p59_1_1",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2767,7 +3605,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p59_2_2",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher (11th-12th)",
@@ -2823,7 +3661,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p59_3_3",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -2879,7 +3717,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p59_4_4",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher/Headmaster",
@@ -2935,7 +3773,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p59_5_5",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -2991,7 +3829,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p59_6_6",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -3045,7 +3883,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p59_7_7",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -3101,7 +3939,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p59_8_8",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -3157,7 +3995,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p60_1_1",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -3213,7 +4051,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p61_1_2",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -3269,7 +4107,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p61_2_3",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -3325,7 +4163,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p61_3_4",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -3381,7 +4219,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p61_4_5",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -3437,7 +4275,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p61_5_6",
     "subject": "Science",
-    "topic": "Algae & Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC Assistant",
       "stage": "Pre",
@@ -3493,7 +4331,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p61_6_7",
     "subject": "Science",
-    "topic": "Algae & Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3549,7 +4387,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p61_7_8",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -3605,7 +4443,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p61_8_9",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -3661,7 +4499,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_1_10",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "67th BPSC Re-Exam (Pre)",
@@ -3717,7 +4555,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_2_11",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC",
       "stage": "56th to 59th BPSC (Pre)",
@@ -3771,7 +4609,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_3_12",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "67th BPSC Re-Exam (Pre)",
@@ -3827,7 +4665,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_4_13",
     "subject": "Science",
-    "topic": "Cellular Respiration",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "39th BPSC (Pre)",
@@ -3881,7 +4719,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_5_14",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "39th BPSC (Pre)",
@@ -3935,7 +4773,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_6_15",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "40th BPSC (Pre)",
@@ -3989,7 +4827,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_7_16",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC BAO",
@@ -4043,7 +4881,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_8_17",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 1.0",
@@ -4099,7 +4937,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p62_9_1",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC (Pre)",
@@ -4153,7 +4991,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p63_1_2",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4209,7 +5047,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p63_2_3",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4265,7 +5103,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p63_3_4",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -4319,7 +5157,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p63_4_5",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -4375,7 +5213,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p63_5_6",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -4431,7 +5269,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p63_6_7",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher",
@@ -4487,7 +5325,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p64_1_1",
     "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "71st BPSC",
       "stage": "Preliminary",
@@ -4541,7 +5379,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p64_2_2",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Preliminary",
@@ -4595,7 +5433,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p64_3_3",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "68th BPSC",
       "stage": "Preliminary",
@@ -4651,7 +5489,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p64_4_4",
     "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "64th BPSC",
       "stage": "Preliminary",
@@ -4707,7 +5545,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p64_5_5",
     "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "69th BPSC",
       "stage": "Preliminary",
@@ -4761,7 +5599,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p64_6_6",
     "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC",
       "stage": "Preliminary",
@@ -4817,7 +5655,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p64_7_7",
     "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Preliminary",
@@ -4871,7 +5709,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p65_1_2",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Pre",
@@ -4927,7 +5765,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p65_3_1",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -4983,7 +5821,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p65_4_2",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -5039,7 +5877,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p65_5_3",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -5093,7 +5931,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p65_6_4",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Pre",
@@ -5149,7 +5987,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p65_7_5",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -5205,7 +6043,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p66_1_6",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5259,7 +6097,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p66_2_7",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5313,7 +6151,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p66_3_8",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5367,7 +6205,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p66_4_9",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5423,7 +6261,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p66_5_10",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5477,7 +6315,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p66_6_11",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5531,7 +6369,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p66_7_12",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -5585,7 +6423,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p66_8_13",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5641,7 +6479,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p67_1_14",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5697,7 +6535,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p67_2_15",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5753,7 +6591,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p67_3_16",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -5807,7 +6645,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p67_4_1",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -5863,7 +6701,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p67_5_2",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -5919,7 +6757,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p67_6_3",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -5975,7 +6813,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p67_7_4",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -6031,7 +6869,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p67_8_5",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -6087,7 +6925,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p68_1_6",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher/Headmaster",
@@ -6143,7 +6981,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p68_3_8",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "66th BPSC (Pre)",
@@ -6199,7 +7037,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p68_4_9",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher",
@@ -6255,7 +7093,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p68_5_10",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC (Pre)",
@@ -6311,7 +7149,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p68_6_11",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "School Teacher",
@@ -6367,7 +7205,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p68_7_12",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "69th BPSC (Pre)",
@@ -6423,7 +7261,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p69_1_1",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6479,7 +7317,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p69_2_2",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6535,7 +7373,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p69_3_3",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -6589,7 +7427,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p69_4_4",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6645,7 +7483,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p69_5_5",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6701,7 +7539,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p69_6_6",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6757,7 +7595,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p70_1_9",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6813,7 +7651,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p69_8_8",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6869,7 +7707,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p70_2_10",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6923,7 +7761,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p70_3_11",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Auditor",
@@ -6977,7 +7815,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p70_4_12",
     "subject": "Science",
-    "topic": "Biomolecules (Amino Acids)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7033,7 +7871,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p70_5_13",
     "subject": "Science",
-    "topic": "Biomolecules (Amino Acids)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7089,7 +7927,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p70_6_14",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7143,7 +7981,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p70_7_15",
     "subject": "Science",
-    "topic": "Biomolecules (Amino Acids)",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7197,7 +8035,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p70_8_16",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "CDPO Pre",
@@ -7253,7 +8091,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p71_1_17",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7307,7 +8145,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p71_3_19",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7363,7 +8201,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p71_4_20",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7419,7 +8257,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p71_5_21",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7475,7 +8313,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p71_6_22",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7529,7 +8367,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p71_7_23",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -7583,7 +8421,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p71_8_24",
     "subject": "Science",
-    "topic": "Algae & Botany",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7639,7 +8477,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p72_1_1",
     "subject": "Science",
-    "topic": "Cellular Respiration",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -7695,7 +8533,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p72_2_2",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7751,7 +8589,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p72_3_3",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (11th-12th)",
@@ -7807,7 +8645,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p72_4_4",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7863,7 +8701,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p72_5_5",
     "subject": "Science",
-    "topic": "Cellular Respiration",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher",
@@ -7919,7 +8757,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p72_6_6",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -7975,7 +8813,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p73_1_2",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8029,7 +8867,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p73_2_3",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8085,7 +8923,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p73_3_4",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8139,7 +8977,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p73_4_5",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -8195,7 +9033,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p73_5_6",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -8249,7 +9087,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p73_6_7",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -8303,63 +9141,9 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "subSubject": "Biology"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p73_7_8",
-    "subject": "Science",
-    "topic": "Cell Biology",
-    "source": {
-      "exam": "48th to 52nd BPSC",
-      "stage": "Pre",
-      "date": "2008",
-      "shift": ""
-    },
-    "exams": [
-      "48th to 52nd BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2008",
-    "shift": "",
-    "q": {
-      "en": "Which of these is the instrument for measuring blood pressure?",
-      "hi": "इनमें से रक्त दाब का मापक यंत्र कौन-सा है?"
-    },
-    "options": {
-      "en": [
-        "Spherometer",
-        "Anemometer",
-        "Sphygmomanometer",
-        "Ammeter"
-      ],
-      "hi": [
-        "स्फेरोमीटर",
-        "अनिमोमीटर",
-        "स्फिग्मोमैनोमीटर",
-        "एम मीटर"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept (Blood Pressure Measurement):</b> A sphygmomanometer is a specialized medical instrument used to measure arterial blood pressure, which is expressed in millimeters of mercury (mmHg) and recorded as two values: systolic (heart contracting) over diastolic (heart resting).<br>• <b>Mechanism & Components:</b> The standard manual device includes an inflatable rubber cuff to temporarily stop blood flow, a pressure bulb or pump, a valve to release air, and a manometer column (mercury or aneroid dial) that visually displays the pressure exerted against artery walls.<br>• <b>Exam Application:</b> Frequently featured in BPSC, SSC, and RRB general science sections, standard human blood pressure is clinically established at 120/80 mmHg, where 120 represents systolic peak and 80 represents diastolic minimum.",
-      "hi": "• <b>अवधारणा (रक्तचाप मापन):</b> स्फिग्मोमैनोमीटर एक विशेष चिकित्सीय उपकरण है जिसका उपयोग धमनी के रक्तचाप को मापने के लिए किया जाता है, जिसे पारे के मिलीमीटर (mmHg) में व्यक्त किया जाता है और दो मानों के रूप में दर्ज किया जाता है: सिस्टोलिक (हृदय का संकुचन) और डायस्टोलिक (हृदय का विश्राम)।<br>• <b>क्रियाविधि और घटक:</b> मानक मैनुअल उपकरण में रक्त प्रवाह को अस्थायी रूप से रोकने के लिए एक इनफ्लेबबल रबर कफ, एक प्रेशर बल्ब या पंप, हवा छोड़ने के लिए एक वाल्व और एक मैनोमीटर कॉलम (पारा या एनरोइड डायल) शामिल होता है जो धमनी की दीवारों पर पड़ने वाले दबाव को दृश्य रूप से प्रदर्शित करता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC और RRB सामान्य विज्ञान खंडों में बार-बार पूछे जाने वाले इस प्रश्न के अनुसार, मानक मानव रक्तचाप नैदानिक रूप से 120/80 mmHg पर निर्धारित होता है, जहाँ 120 सिस्टोलिक शिखर को और 80 डायस्टोलिक न्यूनतम को दर्शाता है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Spherometer):</b> Used to measure the radius of curvature of spherical surfaces like lenses and glass plates. <b>PYQ Context:</b> Often confused in physics optics questions.<br>• <b>Option B (Anemometer):</b> Used to measure the speed, direction, and pressure of wind or atmospheric gas flow in meteorology. <b>PYQ Context:</b> Frequently tested under geography and environmental instruments.<br>• <b>Option D (Ammeter):</b> An electrical instrument used to measure electric current flowing in a circuit, always connected in series. <b>PYQ Context:</b> Core electricity topic in SSC and railway exams.",
-      "hi": "• <b>विकल्प A (स्फेरोमीटर):</b> इसका उपयोग लेंस और कांच की प्लेटों जैसी गोलाकार सतहों की वक्रता त्रिज्या को मापने के लिए किया जाता है। <b>PYQ संदर्भ:</b> भौतिकी प्रकाशिकी के प्रश्नों में अक्सर भ्रमित करता है।<br>• <b>विकल्प B (अनिमोमीटर):</b> मौसम विज्ञान में हवा की गति, दिशा और दबाव या वायुमंडलीय गैस प्रवाह को मापने के लिए उपयोग किया जाता है। <b>PYQ संदर्भ:</b> भूगोल और पर्यावरण उपकरणों के तहत बार-बार परीक्षण किया जाता है।<br>• <b>विकल्प D (एम मीटर / अमीटर):</b> सर्किट में बहने वाली विद्युत धारा को मापने के लिए प्रयुक्त एक विद्युत उपकरण, जिसे हमेशा श्रृंखला (Series) में जोड़ा जाता है। <b>PYQ संदर्भ:</b> SSC और रेलवे परीक्षाओं में विद्युत का मुख्य विषय।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Invention of Sphygmomanometer:</b> The modern mercury sphygmomanometer was invented by the Italian physician Scipione Riva-Rocci in 1896, and later expanded by Nikolai Korotkoff who discovered the tapping sounds (Korotkoff sounds) used with a stethoscope.<br>• <b>Hypertension vs Hypotension:</b> Sustained resting blood pressure above 140/90 mmHg is clinically termed hypertension (high blood pressure), whereas readings persistently below 90/60 mmHg indicate hypotension (low blood pressure).<br>• <b>Vital Scientific Instruments:</b> Barometer measures atmospheric pressure, Lactometer measures milk purity, and Altimeter measures altitude.<br><b>Confusion Killer:</b><br>• <b>Sphygmomanometer</b> (measures arterial blood pressure) vs <b>Barometer</b> (measures atmospheric pressure) vs <b>Manometer</b> (measures gas pressure in a contained system) — students frequently mix up sphygmomanometer and manometer due to similar name suffixes.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sphygmomanometer vs Barometer Confusion</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants mistakenly choose Barometer when asked about fluid/blood pressure in physiological contexts.<br><b>Reality:</b> Barometer is strictly restricted to measuring atmospheric pressure outdoors or in weather stations, while Sphygmomanometer handles human biological blood pressure.<br><b>Trap 2: Unit of Measurement Trick</b> [RRB NTPC / NDA]<br><b>Myth:</b> Students assume blood pressure is measured in Pascals or Newtons per square meter because it is a pressure metric.<br><b>Reality:</b> Clinical medicine and examination standards universally require blood pressure values in <b>millimeters of mercury (mmHg)</b>.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>स्फिग्मोमैनोमीटर का आविष्कार:</b> आधुनिक पारे के स्फिग्मोमैनोमीटर का आविष्कार 1896 में इतालवी चिकित्सक सिपियोन रीवा-रोच्ची द्वारा किया गया था, और बाद में निकोलाई कोरोटकोव द्वारा इसका विस्तार किया गया जिन्होंने स्टेथोस्कोप के साथ उपयोग की जाने वाली टपकी ध्वनियों (कोरोटकोव ध्वनियों) की खोज की थी।<br>• <b>उच्च रक्तचाप बनाम निम्न रक्तचाप:</b> 140/90 mmHg से ऊपर निरंतर विश्राम रक्तचाप को चिकित्सकीय रूप से हाइपरटेंशन (उच्च रक्तचाप) कहा जाता है, जबकि लगातार 90/60 mmHg से कम रीडिंग हाइपोटेंशन (निम्न रक्तचाप) को दर्शाती है।<br>• <b>महत्वपूर्ण वैज्ञानिक उपकरण:</b> बैरोमीटर वायुमंडलीय दबाव को मापता है, लैक्टोमीटर दूध की शुद्धता को मापता है, और अल्टीमीटर ऊंचाई को मापता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>स्फिग्मोमैनोमीटर</b> (धमनी रक्तचाप मापता है) बनाम <b>बैरोमीटर</b> (वायुमंडलीय दबाव मापता है) बनाम <b>मैनोमीटर</b> (बंद प्रणाली में गैस के दबाव को मापता है) — छात्र नाम के समान प्रत्यय के कारण स्फिग्मोमैनोमीटर और मैनोमीटर में अक्सर भ्रमित होते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्फिग्मोमैनोमीटर बनाम बैरोमीटर भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> जब शारीरिक संदर्भों में तरल/रक्तचाप के बारे में पूछा जाता है तो उम्मीदवार गलती से बैरोमीटर चुन लेते हैं।<br><b>सत्य:</b> बैरोमीटर कड़ाई से बाहर या मौसम केंद्रों पर वायुमंडलीय दबाव को मापने तक सीमित है, जबकि स्फिग्मोमैनोमीटर मानव जैविक रक्तचाप को संभालता है।<br><b>ट्रैप 2: मापन इकाई की चाल</b> [RRB NTPC / NDA]<br><b>भ्रम:</b> छात्रों का मानना है कि रक्तचाप को पास्कल या न्यूटन प्रति वर्ग मीटर में मापा जाता है क्योंकि यह एक दबाव मीट्रिक है।<br><b>सत्य:</b> नैदानिक चिकित्सा और परीक्षा मानक सार्वभौमिक रूप से रक्तचाप के मूल्यों को <b>पारे के मिलीमीटर (mmHg)</b> में मांगते हैं।"
-    },
-    "didYouKnow": {
-      "en": "Before the invention of the safe clinical sphygmomanometer, measuring blood pressure directly in animals and humans during the 18th century required inserting a hollow glass tube directly into an open artery, which connected to a tall vertical glass column to watch the blood rise!",
-      "hi": "सुरक्षित नैदानिक स्फिग्मोमैनोमीटर के आविष्कार से पहले, 18वीं शताब्दी के दौरान जानवरों और मनुष्यों में सीधे रक्तचाप मापने के लिए एक खुली धमनी में सीधे एक खोखली कांच की नली डालनी पड़ती थी, जो रक्त को ऊपर उठते देखने के लिए एक लंबी ऊर्ध्वाधर कांच की कॉलम से जुड़ी होती थी।"
-    },
-    "subSubject": "Biology"
-  },
-  {
     "id": "bpsc_ghatnachakra_science_p06_98_p73_8_9",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -8415,7 +9199,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_1_10",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "66th BPSC Re-Exam (Pre)",
@@ -8471,7 +9255,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_2_11",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC Re-Exam (Pre)",
@@ -8525,7 +9309,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_3_12",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "67th BPSC (Pre)",
@@ -8581,7 +9365,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_4_13",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "40th BPSC (Pre)",
@@ -8635,7 +9419,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_5_14",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "47th BPSC (Pre)",
@@ -8689,7 +9473,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_6_15",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "44th BPSC (Pre)",
@@ -8743,7 +9527,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_7_16",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC (Pre)",
@@ -8797,7 +9581,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_8_17",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 3.0",
@@ -8853,7 +9637,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p74_9_18",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 2.0",
@@ -8909,7 +9693,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p75_1_19",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (11th-12th)",
@@ -8965,7 +9749,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p75_2_20",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher/Headmaster",
@@ -9021,7 +9805,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p76_1_4",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9075,7 +9859,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p76_2_5",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher Exam",
@@ -9131,7 +9915,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p76_3_6",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "69th Pre",
@@ -9185,7 +9969,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p76_4_7",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9239,7 +10023,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p76_5_1",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "71st Pre",
@@ -9293,7 +10077,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p76_6_2",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "46th Pre",
@@ -9347,7 +10131,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p76_7_3",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "63rd Pre",
@@ -9403,7 +10187,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p77_1_4",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "44th BPSC (Pre)",
@@ -9457,7 +10241,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p77_2_5",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "66th BPSC Re-Exam (Pre)",
@@ -9513,7 +10297,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p77_3_6",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC (Pre)",
@@ -9569,7 +10353,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p77_4_7",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "65th BPSC (Pre)",
@@ -9625,7 +10409,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p77_5_8",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "45th BPSC (Pre)",
@@ -9679,7 +10463,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p77_6_9",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "67th BPSC (Pre)",
@@ -9735,7 +10519,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p77_7_10",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "53rd to 55th BPSC (Pre)",
@@ -9789,7 +10573,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p77_8_11",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC",
       "stage": "66th BPSC (Pre)",
@@ -9845,7 +10629,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_1_2",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9899,7 +10683,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_2_3",
     "subject": "Science",
-    "topic": "Asexual Reproduction",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9953,7 +10737,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_3_4",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10007,7 +10791,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_4_1",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10061,7 +10845,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_5_2",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10117,7 +10901,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_6_3",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10171,7 +10955,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_7_4",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10227,7 +11011,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_8_5",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10281,7 +11065,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p78_9_6",
     "subject": "Science",
-    "topic": "Cellular Respiration (ATP Synthesis)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10337,7 +11121,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p79_1_7",
     "subject": "Science",
-    "topic": "Cellular Respiration (ATP Synthesis)",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -10393,7 +11177,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p79_2_8",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -10449,7 +11233,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p79_3_9",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -10505,7 +11289,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p79_4_10",
     "subject": "Science",
-    "topic": "Algae & Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -10561,7 +11345,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p79_5_11",
     "subject": "Science",
-    "topic": "Algae & Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -10617,7 +11401,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p79_6_12",
     "subject": "Science",
-    "topic": "Cell Biology (Cell Organelles)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -10673,7 +11457,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p79_7_13",
     "subject": "Science",
-    "topic": "Algae & Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -10729,7 +11513,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p82_7_20",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -10785,7 +11569,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p80_2_2",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10841,7 +11625,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p80_3_3",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10897,7 +11681,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p80_4_4",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -10953,7 +11737,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p80_5_5",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11009,7 +11793,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p80_6_6",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11065,7 +11849,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p80_7_7",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11121,7 +11905,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p81_1_8",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -11175,7 +11959,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p81_2_9",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -11231,7 +12015,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p81_3_10",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -11287,7 +12071,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p81_4_11",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -11343,7 +12127,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p81_5_12",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -11399,7 +12183,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p81_6_13",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -11453,7 +12237,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p82_1_14",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Class 9th-10th",
@@ -11509,7 +12293,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p82_2_15",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Class 9th-10th",
@@ -11565,7 +12349,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p82_3_16",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "66th BPSC",
       "stage": "Prelims",
@@ -11621,7 +12405,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p82_4_17",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher",
@@ -11677,7 +12461,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p82_5_18",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher",
@@ -11733,7 +12517,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p82_6_19",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC BAO",
       "stage": "",
@@ -11787,7 +12571,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p82_8_1",
     "subject": "Science",
-    "topic": "Asexual Reproduction",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "39th BPSC",
       "stage": "Prelims",
@@ -11841,7 +12625,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_1_2",
     "subject": "Science",
-    "topic": "Asexual Reproduction",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11895,7 +12679,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_2_3",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11951,7 +12735,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_3_4",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12005,7 +12789,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_4_5",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "CDPO (Pre)",
@@ -12061,7 +12845,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_5_6",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12117,7 +12901,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_6_1",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12171,7 +12955,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_7_2",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12227,7 +13011,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_8_3",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12281,7 +13065,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p83_9_4",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -12335,7 +13119,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_1_5",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12389,7 +13173,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_2_6",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -12445,7 +13229,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_3_7",
     "subject": "Science",
-    "topic": "Biomolecules (Carbohydrates)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -12499,7 +13283,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_4_8",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -12553,7 +13337,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p84_7_11",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12609,7 +13393,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p85_2_15",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12665,7 +13449,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p85_3_16",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12721,7 +13505,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p85_4_17",
     "subject": "Science",
-    "topic": "Biomolecules (Amino Acids)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12777,7 +13561,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p85_5_18",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12831,63 +13615,9 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "subSubject": "Biology"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p85_6_19",
-    "subject": "Science",
-    "topic": "Botany",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2023",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2023",
-    "shift": "",
-    "q": {
-      "en": "Match List-I with List-II and select the correct answer using the codes given below: List-I (Fabric) List-II (Origin) A. Linen 1. Coconut plant B. Coir 2. Flax plant C. Mohair 3. Duck and Goose feathers D. Down 4. Angora goat",
-      "hi": "सूची-I को सूची-II से सुमेलित कीजिए - सूची-I (कपड़ा) सूची-II (उत्पत्ति) A. लिनेन 1. नारियल का पौधा B. जटा (कॉयर) 2. सन का पौधा C. मोहायर 3. बत्तख और गीज के पंख D. डाउन 4. अंगोरा बकरी"
-    },
-    "options": {
-      "en": [
-        "A-4, B-1, C-3, D-2",
-        "A-1, B-3, C-2, D-4",
-        "A-4, B-3, C-1, D-2",
-        "A-2, B-1, C-4, D-3"
-      ],
-      "hi": [
-        "A-4, B-1, C-3, D-2",
-        "A-1, B-3, C-2, D-4",
-        "A-4, B-3, C-1, D-2",
-        "A-2, B-1, C-4, D-3"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Commercial natural textile fibers are derived either from plant cellular structures (stem/bast, seed hair, fruit husk) or animal proteins (hair/fleece, silk cocoons, bird feathers). Matching each correctly gives <b>A-2, B-1, C-4, D-3</b>.<br>• <b>Mechanism / Key Facts:</b> <b>A. Linen (2)</b> is a plant bast (phloem stem) fiber extracted from the <b>Flax plant</b> (<i>Linum usitatissimum</i>); <b>B. Coir (1)</b> is a coarse plant fiber from the fibrous mesocarp (husk) of the <b>Coconut plant</b> (<i>Cocos nucifera</i>); <b>C. Mohair (4)</b> is a high-lustre animal protein wool produced from the hair of the <b>Angora goat</b>; <b>D. Down (3)</b> refers to the soft layer of thermal insulating feathers found beneath the tough outer feathers of <b>Ducks and Geese</b>.<br>• <b>Exam Application:</b> Correct pairing A-2, B-1, C-4, D-3 aligns precisely with<br>• <b>Option D</b>.",
-      "hi": "• <b>अवधारणा:</b> वाणिज्यिक प्राकृतिक रेशे या तो पादप संरचनाओं (तना, बीज, फल) से या जंतु प्रोटीन (ऊन, बाल, पंख) से प्राप्त होते हैं। सही सुमेल करने पर <b>A-2, B-1, C-4, D-3</b> प्राप्त होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> <b>A. लिनेन (2)</b> <b>सन (Flax) के पौधे</b> के तने (Phloem/Bast) से प्राप्त पादप रेशा है; <b>B. कॉयर (1)</b> <b>नारियल के पौधे</b> के बाहरी छिलके (Mesocarp) से प्राप्त रेशा है; <b>C. मोहायर (4)</b> <b>अंगोरा बकरी</b> के बालों से प्राप्त चमकदार जंतु ऊन है; <b>D. डाउन (3)</b> <b>बत्तख और गीज</b> के बाहरी पंखों के नीचे पाए जाने वाले अत्यधिक मुलायम व गर्म पंख हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> सही सुमेलन A-2, B-1, C-4, D-3 केवल<br>• <b>विकल्प D</b> में दिया गया है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (A-4, B-1, C-3, D-2):</b> Incorrect. Mismatches Linen to Angora goat and Down to Flax plant.<br>• <b>Option B (A-1, B-3, C-2, D-4):</b> Incorrect. Erroneously maps Linen to Coconut plant and Coir to Duck/Goose feathers.<br>• <b>Option C (A-4, B-3, C-1, D-2):</b> Incorrect. Incorrectly matches Linen with Angora goat and Coir with bird feathers.",
-      "hi": "• <b>विकल्प A (A-4, B-1, C-3, D-2):</b> गलत। इसमें लिनेन को अंगोरा बकरी से और डाउन को सन के पौधे से गलत मिलाया गया है।<br>• <b>विकल्प B (A-1, B-3, C-2, D-4):</b> गलत। इसमें लिनेन को नारियल और कॉयर को बत्तख के पंखों से गलत सुमेलित किया गया है।<br>• <b>विकल्प C (A-4, B-3, C-1, D-2):</b> गलत। इसमें लिनेन को अंगोरा बकरी तथा कॉयर को पंखों से मिलाया गया है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Plant Fibers (Cellulose):</b> Bast/Stem Fibers (Linen/Flax, Jute, Hemp); Seed Fibers (Cotton); Fruit Fibers (Coir from Coconut).<br>• <b>Animal Fibers (Protein):</b> Fleece/Hair (Mohair from Angora Goat; Cashmere from Changthangi Goat; Angora Wool from Angora Rabbit; Merino Wool from Sheep); Plumage (Down feathers from Geese/Ducks); Secretion (Silk from <i>Bombyx mori</i> caterpillar).<br><b>Confusion Killer:</b><br>• <b>Mohair vs Angora Wool vs Cashmere:</b> Mohair comes from the <b>Angora Goat</b>; Angora Wool comes from the <b>Angora Rabbit</b>; Cashmere comes from the <b>Changthangi/Pashmina Goat</b> of Ladakh.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Angora Goat vs Angora Rabbit</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students assume Angora Wool and Mohair are from the same animal.<br><b>Reality:</b> Mohair comes strictly from the <b>Angora Goat</b>, while Angora Wool comes from the <b>Angora Rabbit</b>.<br><b>Trap 2: Plant Part Origin of Fibers</b> [BPSC / CDS]<br><b>Myth:</b> Believing all plant fibers originate from seeds.<br><b>Reality:</b> Cotton is a seed hair fiber, Jute and Linen are bast (stem phloem) fibers, and Coir is a fruit wall (mesocarp) fiber.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पादप रेशे (सेलुलोज़):</b> तना/बास्ट रेशा (लिनेन/सन, जूट, सनपट); बीज रेशा (कपास); फल रेशा (नारियल का कॉयर)।<br>• <b>जंतु रेशे (प्रोटीन):</b> बाल/ऊन (अंगोरा बकरी से मोहायर; लद्दाखी बकरी से पश्मीना/कैशमीयर; अंगोरा खरगोश से अंगोरा ऊन; भेड़ से मेरिनो ऊन); पंख (बत्तख/गीज से डाउन पंख); स्राव (रेशम कीट से रेशम)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मोहायर बनाम अंगोरा ऊन बनाम पश्मीना:</b> मोहायर <b>अंगोरा बकरी</b> से मिलता है; अंगोरा ऊन <b>अंगोरा खरगोश</b> से मिलता है; पश्मीना/कैशमीयर <b>चांगथांगी/पश्मीना बकरी</b> से मिलता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अंगोरा बकरी बनाम अंगोरा खरगोश</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र मान लेते हैं कि मोहायर और अंगोरा ऊन एक ही जीव से मिलते हैं।<br><b>सत्य:</b> मोहायर <b>अंगोरा बकरी</b> के बालों से बनता है, जबकि अंगोरा ऊन <b>अंगोरा खरगोश</b> के रोएँ से बनता है।<br><b>ट्रैप 2: पादप रेशा उत्पत्ति का भाग</b> [BPSC / CDS]<br><b>भ्रम:</b> सभी पादप रेशों को बीज से उत्पन्न मानना।<br><b>सत्य:</b> कपास बीज का रेशा (Seed hair) है, जूट और लिनेन तने के फ्लोएम (Bast fiber) हैं, तथा कॉयर फल की मध्यभित्ति (Mesocarp) का रेशा है।"
-    },
-    "didYouKnow": {
-      "en": "Linen is one of the oldest manufactured textiles in human history, dating back over 30,000 years; ancient Egyptians used linen wrappers for mummies because of its extraordinary breathability, tensile strength, and natural resistance to decay.",
-      "hi": "लिनेन मानव इतिहास के सबसे पुराने कपड़ों में से एक है (30,000 से अधिक वर्ष पुराना); प्राचीन मिस्रवासी ममी को लपेटने के लिए लिनेन का उपयोग करते थे क्योंकि यह रेशा अत्यधिक मजबूत, सांस लेने योग्य और सड़ांध-रोधी होता है।"
-    },
-    "subSubject": "Biology"
-  },
-  {
     "id": "bpsc_ghatnachakra_science_p06_98_p85_7_1",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12943,7 +13673,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_1_2",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -12999,7 +13729,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_2_3",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -13053,7 +13783,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_3_4",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -13107,7 +13837,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_4_5",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -13163,7 +13893,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_5_6",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13219,7 +13949,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_6_1",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -13273,7 +14003,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_7_2",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13329,7 +14059,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_8_3",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -13383,7 +14113,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p86_9_4",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -13439,7 +14169,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p87_1_5",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC",
       "stage": "67th BPSC (Pre)",
@@ -13495,7 +14225,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p87_2_6",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "40th BPSC (Pre)",
@@ -13551,7 +14281,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p87_3_1",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC School Teacher",
@@ -13607,7 +14337,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p87_4_1",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC Re-Exam (Pre)",
@@ -13661,7 +14391,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p87_5_2",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "68th BPSC (Pre)",
@@ -13717,7 +14447,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p88_1_3",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13771,7 +14501,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p88_2_4",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -13827,7 +14557,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p88_3_5",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13881,7 +14611,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p88_4_6",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -13935,7 +14665,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p88_5_1",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -13991,7 +14721,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p88_6_2",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -14045,7 +14775,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p89_1_4",
     "subject": "Science",
-    "topic": "Human Evolution & Prehistory",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14099,7 +14829,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p89_3_6",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14155,7 +14885,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p89_4_7",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Teacher (11th-12th)",
@@ -14211,7 +14941,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p89_5_8",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14265,7 +14995,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p90_1_1",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -14321,7 +15051,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p90_2_2",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -14377,7 +15107,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p90_4_4",
     "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -14433,7 +15163,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p90_5_5",
     "subject": "Science",
-    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -14489,7 +15219,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p90_6_6",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Pre",
@@ -14545,7 +15275,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p90_7_7",
     "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
+    "topic": "Cell Biology, Tissues & Biomolecules",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -14601,7 +15331,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p91_1_2",
     "subject": "Science",
-    "topic": "Biomolecules & Nucleic Acids",
+    "topic": "Genetics, Heredity & Evolution",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14657,7 +15387,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p91_2_3",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Circulatory & Respiratory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14711,7 +15441,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p91_4_5",
     "subject": "Science",
-    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14765,7 +15495,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p91_5_6",
     "subject": "Science",
-    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14819,7 +15549,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p91_6_7",
     "subject": "Science",
-    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14873,7 +15603,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p91_7_8",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14929,7 +15659,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p92_1_9",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -14983,7 +15713,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p92_2_10",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -15039,7 +15769,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p92_3_11",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15095,7 +15825,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p92_4_12",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15149,7 +15879,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p92_5_13",
     "subject": "Science",
-    "topic": "Nobel Prize & Science",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15205,7 +15935,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p92_8_16",
     "subject": "Science",
-    "topic": "Cell Biology",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15259,7 +15989,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_1_17",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Ecology, Agriculture & Applied Biology",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15313,7 +16043,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_2_18",
     "subject": "Science",
-    "topic": "Biomolecules (Vitamins)",
+    "topic": "Human Diseases, Immunity & Vaccines",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -15367,7 +16097,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_5_21",
     "subject": "Science",
-    "topic": "Biological Classification",
+    "topic": "Classification & Diversity of Living Organisms",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -15421,7 +16151,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_6_22",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15477,7 +16207,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_9_25",
     "subject": "Science",
-    "topic": "Botany",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -15533,7 +16263,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_10_26",
     "subject": "Science",
-    "topic": "Branches of Biology",
+    "topic": "Biotechnology & Microorganisms",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -15587,7 +16317,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_11_27",
     "subject": "Science",
-    "topic": "Botany (Plant Hormones)",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher",
@@ -15637,6 +16367,1315 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "didYouKnow": {
       "en": "The Maryland Mammoth tobacco plant that sparked the discovery of photoperiodism baffled breeders because it grew 10 to 15 feet tall all summer in Maryland fields without producing a single flower. Only when Garner and Allard shifted it into a greenhouse in winter—and later placed summer plants inside dark wooden boxes each afternoon—did it burst into bloom, proving day length rather than temperature or soil richness controlled flowering.",
       "hi": "प्रदीप्तिकालिता की खोज का कारण बना 'मेरीलैंड मैमथ' तंबाकू का पौधा प्रजनकों के लिए रहस्य बन गया था क्योंकि वह मेरीलैंड के खेतों में पूरी गर्मी 10 से 15 फीट ऊँचा बढ़ता रहा, लेकिन एक भी फूल नहीं आया। जब गार्नर और एलार्ड ने उसे सर्दियों में ग्रीनहाउस में रखा—और बाद में गर्मियों में हर दोपहर पौधे को अंधेरे लकड़ी के डिब्बे से ढक दिया—तो वह तुरंत फूलों से भर गया, जिससे सिद्ध हुआ कि पुष्पन तापमान या मिट्टी से नहीं बल्कि दिन की लंबाई से नियंत्रित होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_51",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "In Angiosperms, Xylem is composed of:",
+      "hi": "एंजियोस्पर्म में, जाइलम का निर्माण किनके द्वारा होता है?"
+    },
+    "options": {
+      "en": [
+        "Sieve elements and tracheids",
+        "Vessels and fibers",
+        "Tracheids, vessels, and fibers",
+        "Fibers and tracheids"
+      ],
+      "hi": [
+        "छलनी तत्व और वाहिनिकाएँ",
+        "वाहिकाएँ और रेशे",
+        "वाहिनिकाएँ, वाहिकाएँ और रेशे",
+        "रेशे और वाहिनिकाएँ"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Angiosperm xylem consists of tracheids, vessels, xylem fibers, and xylem parenchyma.",
+      "hi": "एंजियोस्पर्म जाइलम वाहिनिकाओं, वाहिकाओं और रेशों से बना होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Xylem is a complex permanent vascular tissue responsible for the unidirectional conduction of water and dissolved mineral nutrients from the roots upward to the aerial parts of plants.<br>• <b>Mechanism / Key Facts:</b> In Angiosperms (flowering plants), the xylem is fully developed and comprises four distinct elements: <b>Tracheids</b>, <b>Vessels (Tracheae)</b>, <b>Xylem Fibers</b> (sclerenchyma providing mechanical rigidity), and <b>Xylem Parenchyma</b> (living cells storing food).<br>• Option C correctly captures the primary conducting and mechanical components listed.<br>• <b>Exam Application:</b> BPSC and other state PCS exams frequently test the exact cellular makeup of vascular bundles. Remember that Gymnosperms and Pteridophytes typically lack true vessels in their xylem, making vessels a defining hallmark feature of Angiosperms.",
+      "hi": "• <b>अवधारणा:</b> जाइलम एक जटिल स्थायी संवहन ऊतक है जो पौधों में जड़ों से ऊपरी भागों (वायवीय अंगों) तक पानी और घुले हुए खनिज पोषक तत्वों के एकदिशीय (unidirectional) परिवहन के लिए उत्तरदायी होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> एंजियोस्पर्म (फूल वाले पौधे) में जाइलम पूर्ण विकसित होता है और इसमें चार मुख्य घटक होते हैं: <b>वाहिनिकाएँ (Tracheids)</b>, <b>वाहिकाएँ (Vessels)</b>, <b>जाइलम रेशे (Xylem Fibers)</b> (जो यांत्रिक मजबूती देते हैं), और <b>जाइलम पैरेन्काइमा</b> (जो भोजन संचित करते हैं)।<br>• विकल्प C में दिए गए घटक इसके मुख्य भाग हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और अन्य राज्य लोक सेवा आयोग अक्सर संवहन बंडलों की cellular बनावट पर प्रश्न पूछते हैं। याद रखें कि जिम्नोस्पर्म (अनावृतबीजी) में आमतौर पर सच्ची वाहिकाएँ (vessels) नहीं पाई जाती हैं, इसलिए वाहिकाओं की उपस्थिति एंजियोस्पर्म की एक प्रमुख विशेषता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Sieve elements and tracheids):</b> Incorrect because sieve elements (sieve tubes and companion cells) belong to the <b>phloem</b> tissue, which is responsible for food transport, whereas tracheids belong to xylem.<br>• <b>Option B (Vessels and fibers):</b> Incorrect because it lists only two components and omits tracheids, presenting an incomplete picture of angiosperm xylem anatomy.<br>• <b>Option D (Fibers and tracheids):</b> Incorrect because it completely leaves out vessels, which are a major water-conducting channel characteristic of angiosperm xylem.",
+      "hi": "• <b>विकल्प A (छलनी तत्व और वाहिनिकाएँ):</b> गलत है क्योंकि छलनी तत्व (Sieve elements) वास्तव में <b>फ्लोएम (Phloem)</b> ऊतक का हिस्सा होते हैं जो भोजन के परिवहन का काम करता है, जबकि जाइलम का संबंध जल संवहन से है।<br>• <b>विकल्प B (वाहिकाएँ और रेशे):</b> गलत है क्योंकि यह केवल दो घटकों को सूचीबद्ध करता है और वाहिनिकाओं (tracheids) को छोड़ देता है, जिससे जाइलम की संरचना अधूरी रह जाती है।<br>• <b>विकल्प D (रेशे और वाहिनिकाएँ):</b> गलत है क्योंकि यह वाहिकाओं (vessels) को पूरी तरह से छोड़ देता है, जो कि एंजियोस्पर्म जाइलम का एक मुख्य जल-संचालन मार्ग है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Four Components of Xylem:</b> Angiosperm xylem consists of tracheids (dead, tapered cells), vessels (tube-like dead cells stacked end-to-end), xylem fibers (dead, thick-walled for support), and xylem parenchyma (the only living cells storing starch/fat).<br>• <b>Unidirectional vs Bidirectional Flow:</b> Xylem transport is strictly unidirectional (roots to leaves), driven chiefly by transpiration pull and root pressure, whereas phloem transport is bidirectional (source to sink).<br>• <b>Gymnosperm Exception:</b> Unlike angiosperms, gymnosperm xylem lacks true vessels and companion cells; their water conduction is carried out solely by tracheids.<br><b>Confusion Killer:</b><br>• <b>Xylem</b> (conduction of water and minerals upwards, dead components dominate like vessels and tracheids) vs <b>Phloem</b> (conduction of organic food prepared by leaves, living components dominate like sieve tubes and companion cells).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Living vs Dead Cells in Xylem</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants assume all cells making up the xylem tissue are dead because they transport water.<br><b>Reality:</b> While tracheids, vessels, and fibers are dead at maturity, <b>Xylem Parenchyma</b> consists of living cells whose primary function is carbohydrate and fat storage.<br><b>Trap 2: Gymnosperm Vessel Presence</b> [BPSC / SSC]<br><b>Myth:</b> Students often believe all vascular plants possess identical water-conducting channels.<br><b>Reality:</b> Gymnosperms (like <i>Pinus</i> or <i>Cycas</i>) do not possess true vessels or wood fibers in their xylem; they rely entirely on tracheids for water transport.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जाइलम के चार घटक:</b> एंजियोस्पर्म जाइलम में वाहिनिकाएँ (मृत, नुकीली कोशिकाएं), वाहिकाएँ (नलिकाकार मृत कोशिकाएं), जाइलम रेशे (मजबूती देने वाली मृत कोशिकाएं) और जाइलम पैरेन्काइमा (केवल एकमात्र जीवित कोशिका जो भोजन संचित करती है) होते हैं।<br>• <b>एकदिशीय बनाम उभयमुखी प्रवाह:</b> जाइलम में परिवहन हमेशा जड़ से पत्तियों की ओर एकदिशीय होता है (वाष्पोत्सर्जन खिंचाव द्वारा), जबकि फ्लोएम में परिवहन द्वि-दिशीय (स्रोत से गंतव्य) होता है।<br>• <b>जिम्नोस्पर्म अपवाद:</b> एंजियोस्पर्म के विपरीत, जिम्नोस्पर्म के जाइलम में सच्ची वाहिकाएँ नहीं होती हैं; उनमें जल संवहन केवल वाहिनिकाओं (tracheids) द्वारा होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>जाइलम</b> (जल और खनिजों का ऊपर की ओर परिवहन, मृत घटक जैसे वाहिकाएँ और वाहिनिकाएँ प्रमुख) बनाम <b>फ्लोएम</b> (पत्तियों द्वारा बनाए गए भोजन का परिवहन, जीवित घटक जैसे छलनी नलिकाएं प्रमुख)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: जाइलम में जीवित और मृत कोशिकाओं का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि जाइलम ऊतक की सभी कोशिकाएं मृत होती हैं क्योंकि वे पानी का परिवहन करती हैं।<br><b>सत्य:</b> हालांकि वाहिनिकाएँ, वाहिकाएँ और रेशे परिपक्वता पर मृत होते हैं, लेकिन <b>जाइलम पैरेन्काइमा</b> जीवित कोशिकाएँ होती हैं जो भोजन और वसा का संचयन करती हैं।<br><b>ट्रैप 2: जिम्नोस्पर्म में वाहिकाओं की उपस्थिति</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्रों को लगता है कि सभी संवहन पौधों में पानी ले जाने वाली नलिकाएँ एक जैसी होती हैं।<br><b>सत्य:</b> जिम्नोस्पर्म (जैसे चीड़ या साइकस) के जाइलम में सच्ची वाहिकाएँ (Vessels) या जाइलम फाइबर्स नहीं होते; वे जल परिवहन के लिए पूरी तरह वाहिनिकाओं पर निर्भर रहते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The oldest living trees on Earth, such as the bristlecone pines that have lived for over 4,800 years, transport hundreds of gallons of water through their ancient xylem networks without a single traditional leaf-bearing branch remaining alive on large portions of their trunk!",
+      "hi": "पृथ्वी पर सबसे लंबे समय तक जीवित रहने वाले पेड़, जैसे कि 4,800 वर्षों से अधिक पुराने ब्रिसलकोन पाइन, अपने पुराने जाइलम नेटवर्क के माध्यम से सैकड़ों गैलन पानी का परिवहन करते हैं, जबकि उनके तने के बड़े हिस्सों पर एक भी पारंपरिक पत्ती वाली शाखा जीवित नहीं रहती है!"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_80",
+    "subject": "Science",
+    "topic": "Classification & Diversity of Living Organisms",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Nymph is the young stage of which insect?",
+      "hi": "निम्फ किस कीट की युवा अवस्था है?"
+    },
+    "options": {
+      "en": [
+        "Butterfly",
+        "Cockroach",
+        "Beetle",
+        "Housefly"
+      ],
+      "hi": [
+        "तितली",
+        "तिलचट्टा",
+        "भृंग",
+        "घरेलू मक्खी"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "Nymph is the immature form of a cockroach.",
+      "hi": "निम्फ तिलचट्टे की युवा अवस्था है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Incomplete / Paurometabolous Metamorphosis):</b> A nymph is the juvenile, sexually immature stage in insects that undergo incomplete (gradual) metamorphosis—consisting of three stages: Egg → Nymph → Adult, with no pupal stage.<br>• <b>Mechanism / Key Facts:</b> In the cockroach (<i>Periplaneta americana</i>), the newly hatched nymph resembles a miniature wingless adult with compound eyes and chewing mouthparts, and grows through approximately 13 moults (ecdysis) regulated by ecdysone hormone before developing functional wings.<br>• <b>Exam Application:</b> Whenever an insect undergoes 3-stage development without a caterpillar/maggot or pupa—such as cockroaches, grasshoppers, locusts, or bedbugs—its young stage is specifically termed a nymph.",
+      "hi": "• <b>अवधारणा (अपूर्ण / पॉरोमेटाबोलस कायांतरण):</b> निम्फ उन कीटों की अपरिपक्व युवा अवस्था है जिनमें अपूर्ण (क्रमिक) कायांतरण होता है—इसमें केवल तीन चरण (अंडा → निम्फ → वयस्क) होते हैं और प्यूपा (कोया) अवस्था अनुपस्थित होती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> तिलचट्टे (<i>Periplaneta americana</i>) में अंडे से निकला निम्फ देखने में छोटे पंखहीन वयस्क जैसा होता है; यह एकडाइसोन हार्मोन से नियंत्रित लगभग 13 निर्मोक (Moulting) से गुजरकर पूर्ण पंख वाला वयस्क बनता है।<br>• <b>परीक्षा अनुप्रयोग:</b> तिलचट्टा, टिड्डा, खटमल और दीमक जैसे 3-चरणीय विकास वाले कीटों की युवा अवस्था को ही निम्फ कहा जाता है, न कि तितली या मक्खी जैसे 4-चरणीय कीटों को।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Butterfly):</b> Undergoes complete (holometabolous) metamorphosis (Egg → Larva → Pupa → Adult); its feeding larval stage is called a <b>Caterpillar</b> and its resting pupal stage is a <b>Chrysalis</b>.<br>• <b>Option C (Beetle):</b> Undergoes complete 4-stage metamorphosis; its soft, C-shaped soil-dwelling larval stage is specifically known as a <b>Grub</b> (PYQ example: White grub pest).<br>• <b>Option D (Housefly):</b> Undergoes complete metamorphosis (<i>Musca domestica</i>); its legless, worm-like larval stage found in decaying organic matter is called a <b>Maggot</b>.",
+      "hi": "• <b>विकल्प A (तितली):</b> इसमें पूर्ण (होलोमेटाबोलस) कायांतरण (अंडा → लार्वा → प्यूपा → वयस्क) होता है; इसके लार्वा को <b>कैटरपिलर (इल्ली)</b> और प्यूपा को <b>क्राइसैलिस</b> कहते हैं।<br>• <b>विकल्प C (भृंग / बीटल):</b> इसमें भी पूर्ण 4-चरणीय कायांतरण होता है; इसके C-आकार के लार्वा को <b>ग्रब (Grub)</b> कहा जाता है (PYQ उदाहरण: फसल हानिकारक व्हाइट ग्रब)।<br>• <b>विकल्प D (घरेलू मक्खी):</b> इसमें पूर्ण कायांतरण होता है; सड़े-गले कार्बनिक पदार्थों में पाए जाने वाले इसके पैर-रहित लार्वा को <b>मैगट (Maggot)</b> कहा जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three Types of Insect Development:</b> (1) <b>Ametabolous</b> (No metamorphosis: Egg → Young → Adult; e.g., Silverfish <i>Lepisma</i>), (2) <b>Hemimetabolous / Paurometabolous</b> (Incomplete: Egg → Nymph → Adult; e.g., Cockroach, Grasshopper, Locust, Termite), and (3) <b>Holometabolous</b> (Complete: Egg → Larva → Pupa → Adult; e.g., Butterfly, Moth, Housefly, Mosquito, Beetle, Honeybee).<br>• <b>Hormonal Control of Moulting:</b> In insects, <b>Ecdysone</b> (from prothoracic glands) triggers moulting, while <b>Juvenile Hormone</b> (from corpora allata) keeps the insect in the nymphal/larval state; its drop permits final adult transformation.<br>• <b>Aquatic Nymphs (Naiads):</b> Insects with terrestrial adults but aquatic juveniles—such as Dragonflies, Damselflies, and Mayflies—have an aquatic nymph with tracheal gills called a <b>Naiad</b>.<br><b>Confusion Killer:</b><br>• <b>Nymph</b> (resembles adult, no pupa stage, develops wing pads gradually; e.g., Cockroach, Grasshopper) vs <b>Larva</b> (completely different body form from adult, always followed by a dormant Pupa stage; e.g., Caterpillar of Butterfly, Maggot of Housefly, Wriggler of Mosquito).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Wing Pads in Penultimate Cockroach Nymph</b> [BPSC / NEET / NDA]<br><b>Myth:</b> Students believe cockroach nymphs either have full wings early on or have zero wing structures until the final adult stage.<br><b>Reality:</b> Per NCERT biology, the <b>next-to-last (penultimate) nymphal stage</b> of a cockroach develops <b>wing pads</b>, whereas full functional wings appear <b>only in the adult cockroach</b> after the ~13th moult.<br><b>Trap 2: Insect Larva Name Matching Trap</b> [SSC / RRB / BPSC]<br><b>Myth:</b> Aspirants assume all winged insects start as larvae or confuse maggot, grub, and wriggler.<br><b>Reality:</b> Only holometabolous insects have larvae—<b>Caterpillar</b> (Butterfly/Silkworm), <b>Maggot</b> (Housefly), <b>Grub</b> (Beetle/Honeybee), and <b>Wriggler</b> (Mosquito larva; pupa is <b>Tumbler</b>)—while Cockroach and Grasshopper skip larva and pupa altogether.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कीटों में विकास के तीन प्रकार:</b> (1) <b>अकायांतरण (Ametabolous):</b> अंडा → शिशु → वयस्क (जैसे सिल्वरफिश <i>Lepisma</i>), (2) <b>अपूर्ण कायांतरण:</b> अंडा → निम्फ → वयस्क (जैसे तिलचट्टा, टिड्डा, दीमक), तथा (3) <b>पूर्ण कायांतरण:</b> अंडा → लार्वा → प्यूपा → वयस्क (जैसे तितली, मक्खी, मच्छर, भृंग, मधुमक्खी)।<br>• <b>हार्मोनल नियंत्रण:</b> कीटों में प्रोथोरेसिक ग्रंथि से स्रावित <b>एकडाइसोन</b> हार्मोन निर्मोक (Moulting) कराता है, जबकि कॉर्पोरा एलाटा का <b>जुवेनाइल हार्मोन</b> लार्वा/निम्फ अवस्था को बनाए रखता है।<br>• <b>जलीय निम्फ (Naiad):</b> ड्रैगनफ्लाई और मेफ्लाई जैसे कीटों के जलीय निम्फ में श्वसन के लिए गिल्स होते हैं और इन्हें <b>नायड (Naiad)</b> कहते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>निम्फ</b> (वयस्क जैसा दिखता है, प्यूपा अवस्था नहीं होती, धीरे-धीरे पंख विकसित होते हैं; जैसे तिलचट्टा, टिड्डा) बनाम <b>लार्वा</b> (वयस्क से बिल्कुल भिन्न शरीर, जिसके बाद प्यूपा अवस्था अनिवार्य है; जैसे तितली का कैटरपिलर, मक्खी का मैगट, मच्छर का रिग्लर)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: तिलचट्टे के निम्फ में पंख-कलिका (Wing Pads)</b> [BPSC / NDA]<br><b>भ्रम:</b> छात्र मानते हैं कि तिलचट्टे के निम्फ में या तो शुरू से पंख होते हैं या वयस्क बनने तक पंख का कोई अंश नहीं होता।<br><b>सत्य:</b> NCERT के अनुसार तिलचट्टे की <b>अंतिम से ठीक पहले वाली निम्फ अवस्था</b> में <b>पंख-कलिका (Wing pads)</b> आ जाती हैं, जबकि पूर्ण क्रियाशील पंख केवल ~13वें निर्मोक के बाद <b>वयस्क में</b> ही बनते हैं।<br><b>ट्रैप 2: कीट लार्वा के विशेष नामों का मिलान</b> [SSC / RRB / BPSC]<br><b>भ्रम:</b> छात्र सभी पंख वाले कीटों में लार्वा मान लेते हैं या मैगट, ग्रब और रिग्लर में उलझ जाते हैं।<br><b>सत्य:</b> <b>कैटरपिलर</b> (तितली/रेशम कीट), <b>मैगट</b> (मक्खी), <b>ग्रब</b> (भृंग/मधुमक्खी) और <b>रिग्लर</b> (मच्छर लार्वा; प्यूपा = <b>टम्बलर</b>) पूर्ण कायांतरण वाले लार्वा हैं, जबकि तिलचट्टा व टिड्डा में लार्वा व प्यूपा दोनों नहीं होते।"
+    },
+    "didYouKnow": {
+      "en": "Unlike humans whose skeleton grows internally, a cockroach's tough chitinous exoskeleton cannot stretch—so a nymph must literally split open and crawl out of its old skin about 13 times just to grow bigger. Even more astonishing, the central nervous system of a cockroach is spread across segmental ganglia along its ventral nerve cord, which is why a decapitated cockroach can survive for days before starving!",
+      "hi": "मनुष्यों के आंतरिक कंकाल के विपरीत, तिलचट्टे का कठोर काइटिनयुक्त बाह्य कंकाल बढ़ नहीं सकता—इसलिए एक निम्फ को आकार बढ़ाने के लिए अपनी पुरानी त्वचा को फाड़कर लगभग 13 बार बाहर निकलना (निर्मोक) पड़ता है। इसके अलावा तिलचट्टे का तंत्रिका तंत्र पूरे शरीर की अधर तंत्रिका रज्जु (Ventral nerve cord) में फैला होता है, जिस कारण सिर कटने के बाद भी यह कई दिनों तक जीवित रह सकता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_6",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Assertion (A): Sieve tube elements in phloem are living cells but lack nuclei at maturity.\nReason (R): Companion cells control the metabolic activities of sieve tube elements through occluding junctions, ensuring the continuous pressure gradient necessary for phloem loading and unloading of sugars.",
+      "hi": "अभिकथन (A): फ्लोएम में चालनी नलिका तत्व जीवित कोशिकाएँ होती हैं, लेकिन परिपक्व होने पर इनमें केन्द्रक नहीं होते।\nकारण (R): सहचर कोशिकाएँ, अवरोधी संधियों (occluding junctions) के माध्यम से चालनी नलिका तत्वों की उपापचयी गतिविधियों को नियंत्रित करती हैं, जिससे फ्लोएम में शर्करा के लदान और उतराई के लिए निरंतर दाब प्रवणता सुनिश्चित होती है।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+        "(A) is correct but (R) is not correct",
+        "Both (A) and (R) are not correct",
+        "None of the above"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+        "(A) सही है लेकिन (R) सही नहीं है",
+        "(A) और (R) दोनों सही नहीं हैं",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Assertion (A) is factually correct because mature sieve tube elements retain a plasma membrane and cytoplasm (making them living) but lose their nucleus, Golgi apparatus, and ribosomes during maturation to reduce resistance to sap flow. Reason (R) is incorrect because companion cells regulate sieve tube elements through cytoplasmic channels called <b>plasmodesmata</b>, not occluding (tight) junctions.<br>• <b>Mechanism / Key Facts:</b> Occluding junctions (tight junctions) are specialized cell junction complexes found exclusively in animal epithelial tissues to seal intercellular spaces and prevent solute leakage across membranes. Plant cell walls do not feature occluding junctions; instead, plants rely on plasmodesmata (microscopic channels traversing cell walls) for symplastic transport and metabolic coordination between companion cells and sieve tube members.<br>• <b>Exam Application:</b> In BPSC and State PCS biology questions, examiners frequently swap plant intercellular transport structures (plasmodesmata) with animal intercellular junctions (occluding junctions, desmosomes, or gap junctions) to create deceptive assertion-reason traps.",
+      "hi": "• <b>अवधारणा:</b> अभिकथन (A) पूर्णतः सही है क्योंकि परिपक्व चालनी नलिका तत्व (sieve tube elements) में जीवद्रव्य और प्लाज्मा झिल्ली बनी रहती है (जिससे ये जीवित कोशिकाएँ हैं), लेकिन परिपक्वता पर केन्द्रक नष्ट हो जाता है ताकि शर्करा प्रवाह में बाधा न आए। कारण (R) असत्य है क्योंकि सहचर कोशिकाएँ (companion cells) चालनी तत्वों की उपापचयी क्रियाओं को <b>प्लास्मोडेस्माता</b> (जीवद्रव्य तंतु) के माध्यम से नियंत्रित करती हैं, न कि अवरोधी संधियों (occluding junctions) द्वारा।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अवरोधी संधियाँ (Tight/Occluding junctions) केवल प्राणी उपकला ऊतकों (animal epithelial tissues) में पाई जाती हैं जो कोशिकाओं के बीच रिसाव को रोकती हैं। पादप कोशिकाओं में कोशिका भित्ति होने के कारण अवरोधी संधियाँ नहीं होतीं; इसके बजाय पौधे <b>प्लास्मोडेस्माता</b> का उपयोग करके सहचर कोशिकाओं से चालनी नलिका में पोषक तत्वों का आदान-प्रदान और दाब प्रवणता नियंत्रित करते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS में पादप ऊतक विज्ञान के प्रश्नों में, आयोग अक्सर पादप संरचनाओं (प्लास्मोडेस्माता) को जंतु संधियों (अवरोधी संधियाँ/गैप जंक्शन) से बदलकर भ्रम पैदा करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Both (A) and (R) are correct and (R) is correct explanation):</b> Incorrect because Reason (R) wrongly asserts that plant cells use occluding (tight) junctions, which are animal tissue structures, whereas plant transport relies on plasmodesmata.<br>• <b>Option C (Both (A) and (R) are not correct):</b> Incorrect because Assertion (A) is completely true—sieve tube elements are indeed living enucleated cells at maturity supported by nucleated companion cells.<br>• <b>Option D (None of the above):</b> Incorrect because Option B correctly identifies that Assertion (A) is true while Reason (R) is false.",
+      "hi": "• <b>विकल्प A ((A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है):</b> गलत है क्योंकि कारण (R) यह गलत दावा करता है कि पादप कोशिकाएँ अवरोधी संधियों (occluding junctions) का उपयोग करती हैं, जबकि यह प्राणी ऊतक की संरचना है और पौधे प्लास्मोडेस्माता का उपयोग करते हैं।<br>• <b>विकल्प C ((A) और (R) दोनों सही नहीं हैं):</b> गलत है क्योंकि अभिकथन (A) पूरी तरह से सत्य है—चालनी नलिका तत्व वास्तव में परिपक्व होने पर केन्द्रकरहित लेकिन जीवित कोशिकाएँ होती हैं।<br>• <b>विकल्प D (उपरोक्त में से कोई नहीं):</b> गलत है क्योंकि विकल्प B सही ढंग से पहचान करता है कि अभिकथन (A) सत्य है और कारण (R) असत्य है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Enucleated Living Cells in Biology:</b> Sieve tube elements in plants and mature Red Blood Cells (RBCs/Erythrocytes) in mammals are classic examples of living cells that lack a nucleus at maturity.<br>• <b>Gymnosperm vs Angiosperm Phloem:</b> Angiosperms have sieve tubes and companion cells (derived from the same mother cell); Gymnosperms lack sieve tubes and companion cells, possessing <b>sieve cells</b> and <b>albuminous cells</b> instead.<br>• <b>Pressure Flow Hypothesis (Münch):</b> Sugar is actively loaded into sieve tubes at the source (leaves), lowering water potential and drawing water in by osmosis to build high turgor pressure that drives mass flow toward sinks (roots/fruits).<br><b>Confusion Killer:</b><br>• <b>Plasmodesmata (Plants) vs Gap Junctions (Animals) vs Tight/Occluding Junctions (Animals):</b> Plasmodesmata cross cell walls for plant symplastic communication; Gap junctions allow direct ionic/metabolic transfer between animal cells; Tight/Occluding junctions seal animal epithelial layers against fluid leakage.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sieve Tube Elements are Dead vs Living</b> [BPSC / CDS]<br><b>Myth:</b> Students assume that because sieve tubes lack nuclei, they are dead cells like xylem vessels and tracheids.<br><b>Reality:</b> Sieve tube elements are <b>LIVING</b> cells (retaining cytoplasm and plasma membrane); only xylem tracheids, vessels, xylem fibres, and phloem fibres (sclerenchyma) are dead at maturity.<br><b>Trap 2: Gymnosperm Phloem Composition Trap</b> [BPSC / State PCS]<br><b>Myth:</b> Gymnosperms have the exact same phloem components as angiosperms.<br><b>Reality:</b> Gymnosperms <b>lack</b> sieve tubes and companion cells; they contain sieve cells and albuminous cells (Strasburger cells) instead.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>केन्द्रकरहित जीवित कोशिकाएँ:</b> पादपों में चालनी नलिका तत्व (sieve tube elements) और स्तनधारियों में परिपक्व लाल रक्त कोशिकाएँ (RBCs) ऐसी जीवित कोशिकाएँ हैं जिनमें परिपक्वता पर केन्द्रक नहीं होता।<br>• <b>जिम्नोस्पर्म बनाम एंजियोस्पर्म फ्लोएम:</b> आवृतबीजी (Angiosperms) में चालनी नलिकाएँ और सहचर कोशिकाएँ होती हैं; अनावृतबीजी (Gymnosperms) में इनका अभाव होता है, और उनकी जगह <b>चालनी कोशिकाएँ (sieve cells)</b> और <b>एल्ब्यूमिनस कोशिकाएँ</b> होती हैं।<br>• <b>दाब प्रवाह परिकल्पना (Münch Hypothesis):</b> शर्करा को पत्तियों (स्रोत) पर फ्लोएम में सक्रिय रूप से लोड किया जाता है, जिससे परासरण द्वारा जल अंदर आता है और उच्च स्फीति दाब बनता है जो भोजन को जड़ों/फलों (सिंक) की ओर धकेलता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्लास्मोडेस्माता (पादप) बनाम गैप जंक्शन (प्राणी) बनाम अवरोधी संधियाँ (प्राणी):</b> प्लास्मोडेस्माता पादप कोशिका भित्ति के पार संवाद बनाते हैं; गैप जंक्शन प्राणी कोशिकाओं में आयनिक हस्तांतरण की अनुमति देते हैं; अवरोधी संधियाँ (Tight junctions) प्राणी उपकला में रिसाव रोकती हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: चालनी नलिका जीवित है या मृत?</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि केन्द्रक न होने के कारण चालनी नलिकाएँ ज़ाइलम वाहिकाओं की तरह मृत कोशिकाएँ हैं।<br><b>सत्य:</b> चालनी नलिकाएँ <b>जीवित</b> कोशिकाएँ हैं (इनमें जीवद्रव्य और झिल्ली होती है); केवल ज़ाइलम वाहिकाएँ, वाहिनीकी, ज़ाइलम रेशे और फ्लोएम रेशे परिपक्वता पर मृत होते हैं।<br><b>ट्रैप 2: जिम्नोस्पर्म फ्लोएम संरचना का भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> जिम्नोस्पर्म में एंजियोस्पर्म की तरह ही चालनी नलिकाएँ और सहचर कोशिकाएँ होती हैं।<br><b>सत्य:</b> जिम्नोस्पर्म में चालनी नलिकाओं और सहचर कोशिकाओं का <b>अभाव</b> होता है; उनके स्थान पर चालनी कोशिकाएँ और एल्ब्यूमिनस कोशिकाएँ पाई जाती हैं।"
+    },
+    "didYouKnow": {
+      "en": "Sieve tube elements possess specialized callose carbohydrate polymers that rapidly plug damaged sieve plates during injury, acting like a cellular biological band-aid to prevent precious phloem sap leakage.",
+      "hi": "चालनी नलिका तत्वों में 'कैलोस' (Callose) नामक विशेष कार्बोहाइड्रेट बहुलक पाया जाता है, जो पौधे के घायल होने पर चालनी पट्टिकाओं के छिद्रों को तुरंत सील कर देता है ताकि फ्लोएम रस का रिसाव रोका जा सके।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_58",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Assertion (A): Recently introduced 'Urea Gold' combines urea with sulphur, minimizing wastage and enhancing plant nutrient uptake.\nReason (R): Many soils in India are deficient in organic carbon, macronutrients and essential micronutrients.",
+      "hi": "अभिकथन (A): हाल ही में प्रस्तुत 'यूरिया गोल्ड' यूरिया को सल्फर के साथ मिश्रित करता है, जिससे बर्बादी कम होती है और पौधों द्वारा पोषक तत्वों का अवशोषण बढ़ता है।\nकारण (R): भारत में कई प्रकार की मिट्टी में जैविक कार्बन, प्रमुख पोषक तत्व और आवश्यक सूक्ष्म पोषक तत्व (जैसे बोरॉन, आयरन और सल्फर) की कमी है।"
+    },
+    "options": {
+      "en": [
+        "(R) is correct but (A) is not correct",
+        "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+        "(A) is correct but (R) is not correct",
+        "Both (A) and (R) are correct and (R) is the correct explanation of (A)"
+      ],
+      "hi": [
+        "(R) सही है लेकिन (A) सही नहीं है",
+        "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) सही है लेकिन (R) सही नहीं है",
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Urea Gold):</b> 'Urea Gold' is a specialized, sulphur-coated urea fertilizer introduced to address multiple nutrient deficiencies in Indian soils while drastically improving nitrogen-use efficiency and plant uptake.<br>• <b>Mechanism / Key Facts:</b> When standard urea is applied, nitrogen is released rapidly, leading to heavy losses via leaching and volatilization. Coating urea with sulphur (Sulphur-Coated Urea) ensures a slow, controlled release of nitrogen, while simultaneously supplying essential sulphur directly to the crop.<br>• <b>Exam Application:</b> Both assertion (A) and reason (R) are factually accurate, and (R) provides the exact structural justification (soil nutrient depletion) that necessitated the introduction of Urea Gold by the government.",
+      "hi": "• <b>अवधारणा (यूरिया गोल्ड):</b> 'यूरिया गोल्ड' एक विशेष सल्फर-लेपित यूरिया उर्वरक है जिसे भारतीय मिट्टी की कई पोषक तत्वों की कमी को दूर करने के साथ-साथ नाइट्रोजन उपयोग दक्षता और पौधों द्वारा अवशोषण को बढ़ाने के लिए लॉन्च किया गया है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सामान्य यूरिया डालने पर नाइट्रोजन बहुत तेजी से निकलती है, जिससे लीचिंग और वाष्पीकरण द्वारा भारी बर्बादी होती है। यूरिया को सल्फर से लेपित (Sulphur-Coated Urea) करने से नाइट्रोजन का धीमा और नियंत्रित विमोचन होता है, और साथ ही पौधों को आवश्यक सल्फर भी मिलता है।<br>• <b>परीक्षा अनुप्रयोग:</b> अभिकथन (A) और कारण (R) दोनों तथ्यात्मक रूप से सही हैं, और कारण (R) उस वास्तविक मिट्टी की पोषक तत्वों की कमी (आधार) को स्पष्ट करता है जिसके कारण सरकार को यूरिया गोल्ड पेश करना पड़ा।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A ((R) is correct but (A) is not correct):</b> Incorrect because Assertion (A) is entirely true; Urea Gold indeed combines urea with sulphur to reduce wastage and improve nutrient uptake.<br>• <b>Option B (Both correct but (R) is not the correct explanation):</b> Incorrect because soil deficiency in nutrients (R) is the direct root cause and scientific justification for why Sulphur-Coated Urea (A) was formulated and deployed.<br>• <b>Option C ((A) is correct but (R) is not correct):</b> Incorrect because Indian soils are indeed widely deficient in organic carbon, macronutrients, and secondary/micronutrients like sulphur, zinc, and boron, making (R) fully correct.",
+      "hi": "• <b>विकल्प A ((R) सही है लेकिन (A) सही नहीं है):</b> यह गलत है क्योंकि अभिकथन (A) पूरी तरह सत्य है; यूरिया गोल्ड वास्तव में बर्बादी रोकने और अवशोषण बढ़ाने के लिए यूरिया को सल्फर के साथ मिलाता है।<br>• <b>विकल्प B (दोनों सही हैं लेकिन (R) सही व्याख्या नहीं है):</b> यह गलत है क्योंकि मिट्टी में पोषक तत्वों की कमी (R) ही वह मुख्य कारण है जिसके चलते सल्फर-लेपित यूरिया (A) को विकसित और उपयोग किया गया।<br>• <b>विकल्प C ((A) सही है लेकिन (R) सही नहीं है):</b> यह गलत है क्योंकि भारतीय मिट्टी में जैविक कार्बन, प्रमुख पोषक तत्व और सल्फर जैसे सूक्ष्म/द्वितीयक पोषक तत्वों की व्यापक कमी पाई जाती है, इसलिए (R) भी पूरी तरह सत्य है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Sulphur Coated Urea (SCU):</b> It acts as a slow-release fertilizer. The sulphur coating dissolves gradually over weeks, preventing the sudden flushing of nitrogen into groundwater and reducing ammonia gas volatilization.<br>• <b>Indian Soil Profile:</b> Over 40-50% of Indian agricultural soils tested under the Soil Health Card scheme exhibit deficiencies in available Sulphur (S), in addition to widespread Zinc (Zn) and organic carbon deficits.<br>• <b>Crop Specific Benefits:</b> Sulphur-coated urea is particularly beneficial for oilseeds (mustard, groundnut, soybean) and pulses which have a high physiological demand for sulphur to synthesize essential amino acids.<br><b>Confusion Killer:</b><br>• <b>Neem-Coated Urea</b> (coated with neem oil to slow down nitrification via urease inhibition and curb black-market diversion for industrial chemical use) vs <b>Urea Gold / Sulphur-Coated Urea</b> (coated with sulphur to deliver both slow-release nitrogen and correct widespread sulphur deficiency in Indian soils).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sulphur as a Pesticide vs Plant Nutrient</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants assume sulphur is merely a soil conditioner or minor pesticide without recognizing it as a primary macronutrient / secondary nutrient critical for protein and oil synthesis in crops.<br><b>Reality:</b> Sulphur is classified alongside nitrogen, phosphorus, and potassium as an essential yield-limiting nutrient for oilseed and pulse cultivation in sulphur-deficient regions.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सल्फर-लेपित यूरिया (SCU):</b> यह एक धीमी गति से पोषक तत्व छोड़ने वाला उर्वरक है। सल्फर की परत हफ़्तों में धीरे-धीरे घुलती है, जिससे भूजल में नाइट्रोजन के बहने (Leaching) और अमोनिया गैस बनने (Volatilization) से बर्बादी रुकती है।<br>• <b>भारतीय मृदा प्रोफाइल:</b> सॉइल हेल्थ कार्ड योजना के तहत परीक्षण की गई 40-50% से अधिक भारतीय कृषि मिट्टियों में उपलब्ध सल्फर (S) के साथ-साथ जस्ता (Zn) और जैविक कार्बन की भारी कमी पाई गई है।<br>• <b>फसलों के लिए लाभ:</b> सल्फर-लेपित यूरिया विशेष रूप से तिलहनी फसलों (सरसों, मूंगफली, सोयाबीन) और दालों के लिए अत्यधिक उपयोगी है जिन्हें आवश्यक अमीनो एसिड बनाने के लिए सल्फर की अधिक आवश्यकता होती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नीम-लेपित यूरिया</b> (नाइट्रीकरण की गति धीमी करने और औद्योगिक उपयोग के लिए यूरिया की कालाबाजारी रोकने हेतु नीम के तेल की परत) बनाम <b>यूरिया गोल्ड / सल्फर-लेपित यूरिया</b> (धीमी गति से नाइट्रोजन देने और भारतीय मिट्टी में सल्फर की कमी दूर करने हेतु सल्फर की परत)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सल्फर को केवल कीटनाशक मानना बनाम आवश्यक पोषक तत्व</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि सल्फर केवल एक मृदा कंडीशनर या कीटनाशक है, जबकि वे इसे प्रोटीन और तेल संश्लेषण के लिए जरूरी एक प्रमुख द्वितीयक पोषक तत्व के रूप में नहीं पहचानते।<br><b>सत्य:</b> सल्फर को नाइट्रोजन, फॉस्फोरस और पोटेशियम के साथ-साथ तिलहन और दलहन उत्पादन के लिए एक अनिवार्य सीमाकारी (Yield-limiting) पोषक तत्व माना गया है।"
+    },
+    "didYouKnow": {
+      "en": "Urea Gold was officially launched by the Prime Minister of India in Rajasthan in July 2023. It represents a revolutionary shift in Indian agricultural input policy—moving away from merely subsidizing high-volume bulk fertilizers toward smart, multi-nutrient coated fertilizers designed to fix regional micronutrient starvation.",
+      "hi": "यूरिया गोल्ड को जुलाई 2023 में राजस्थान में भारत के प्रधानमंत्री द्वारा आधिकारिक तौर पर लॉन्च किया गया था। यह भारतीय कृषि नीति में एक क्रांतिकारी बदलाव का प्रतीक है—जिसमें केवल अधिक मात्रा वाले उर्वरकों पर सब्सिडी देने के बजाय क्षेत्रीय सूक्ष्म पोषक तत्वों की कमी को दूर करने के लिए स्मार्ट, बहु-पोषक तत्व लेपित उर्वरकों पर ध्यान केंद्रित किया जा रहा है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "q_1796741744223_74",
+    "subject": "Science",
+    "topic": "Cell Biology, Tissues & Biomolecules",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The pyrimidine ring structure having two carbonyl (C=O) groups at positions 2 and 4 without a methyl group at position 5 represents which nitrogenous base?",
+      "hi": "2 और 4 स्थान पर दो कार्बोनिल (C=O) समूहों वाली पाइरीमिडीन वलय संरचना (जिसमें 5वें स्थान पर मिथाइल समूह नहीं है) किस नाइट्रोजनी क्षारक की है?"
+    },
+    "options": {
+      "en": [
+        "Adenine",
+        "Uracil",
+        "Thymine",
+        "Cytosine"
+      ],
+      "hi": [
+        "एडेनीन (Adenine)",
+        "यूरेसिल (Uracil)",
+        "थाइमीन (Thymine)",
+        "साइटोसीन (Cytosine)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Uracil is a pyrimidine nitrogenous base found exclusively in RNA, characterized by a six-membered heterocyclic ring containing two nitrogen atoms at positions 1 and 3.<br>• <b>Mechanism / Key Facts:</b> Chemically, Uracil is 2,4-dioxypyrimidine. It possesses carbonyl (C=O) groups at both the 2nd and 4th positions of the pyrimidine ring and lacks any substituent at the 5th position.<br>• <b>Exam Application:</b> In molecular biology questions, Uracil is distinguished from Thymine by the absence of a methyl (-CH₃) group at the C-5 position. Thymine is essentially 5-methyluracil.",
+      "hi": "• <b>अवधारणा:</b> यूरेसिल एक पाइरीमिडीन नाइट्रोजनी क्षारक है जो विशेष रूप से RNA में पाया जाता है, जिसकी संरचना में 1 और 3 स्थान पर दो नाइट्रोजन परमाणुओं वाली छह-सदस्यीय हेट्रोसायक्लिक वलय होती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> रासायनिक रूप से, यूरेसिल 2,4-डाइऑक्सीपाइरीमिडीन है। इसमें पाइरीमिडीन वलय के दूसरे और चौथे स्थान पर कार्बोनिल (C=O) समूह होते हैं और 5वें स्थान पर कोई प्रतिस्थापी (substituent) नहीं होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> आणविक जीव विज्ञान के प्रश्नों में, यूरेसिल को थाइमीन से C-5 स्थिति पर मिथाइल (-CH₃) समूह की अनुपस्थिति द्वारा पहचाना जाता है। थाइमीन वास्तव में 5-मिथाइल यूरेसिल है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Adenine):</b> This is a purine base (double-ring structure), not a pyrimidine. It contains an amino group (-NH₂) at the 6th position and no carbonyl groups.<br>• <b>Option C (Thymine):</b> This is 5-methyluracil. It has the same 2,4-dioxypyrimidine structure as Uracil but contains a methyl (-CH₃) group at the 5th position.<br>• <b>Option D (Cytosine):</b> This is a pyrimidine base that has an amino group (-NH₂) at the 4th position and a carbonyl group at the 2nd position, not two carbonyl groups.",
+      "hi": "• <b>विकल्प A (एडेनीन):</b> यह एक प्यूरीन क्षारक (दोहरी वलय संरचना) है, पाइरीमिडीन नहीं। इसमें 6वें स्थान पर एक अमीनो समूह (-NH₂) होता है और कोई कार्बोनिल समूह नहीं होता है।<br>• <b>विकल्प C (थाइमीन):</b> यह 5-मिथाइल यूरेसिल है। इसकी संरचना यूरेसिल जैसी ही (2,4-डाइऑक्सीपाइरीमिडीन) होती है, लेकिन इसमें 5वें स्थान पर एक मिथाइल (-CH₃) समूह जुड़ा होता है।<br>• <b>विकल्प D (साइटोसीन):</b> यह एक पाइरीमिडीन क्षारक है जिसमें 4थे स्थान पर एक अमीनो समूह (-NH₂) और दूसरे स्थान पर एक कार्बोनिल समूह होता है, न कि दो कार्बोनिल समूह।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Pyrimidine vs Purine:</b> Pyrimidines (Cytosine, Thymine, Uracil) are single-ring structures, while Purines (Adenine, Guanine) are double-ring structures.<br>• <b>RNA vs DNA Bases:</b> RNA contains Uracil instead of Thymine. DNA contains Thymine instead of Uracil.<br>• <b>Structural Logic:</b> Cytosine has an amino group at C-4; Uracil has a carbonyl at C-4; Thymine has a carbonyl at C-4 and a methyl at C-5.<br><b>Confusion Killer:</b><br>• <b>Uracil vs Thymine:</b> Both are 2,4-dioxypyrimidines. The only difference is the 5-methyl group present in Thymine. This methyl group makes DNA more stable than RNA, as it protects the genetic code from mutations.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Uracil in DNA' Myth</b> [BPSC / CDS]<br><b>Myth:</b> Students often think Uracil is completely absent in DNA.<br><b>Reality:</b> While not a standard base, Uracil can appear in DNA as a result of the spontaneous deamination of Cytosine, which the cell's repair machinery must constantly fix.<br><b>Trap 2: Carbonyl Position Confusion</b> [SSC / RRB]<br><b>Myth:</b> Confusing the positions of functional groups in pyrimidines.<br><b>Reality:</b> Always remember the numbering starts from the nitrogen at the bottom and proceeds clockwise; positions 2 and 4 are the standard sites for carbonyls in Uracil.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पाइरीमिडीन बनाम प्यूरीन:</b> पाइरीमिडीन (साइटोसीन, थाइमीन, यूरेसिल) एकल-वलय संरचनाएं हैं, जबकि प्यूरीन (एडेनीन, ग्वानिन) दोहरी-वलय संरचनाएं हैं।<br>• <b>RNA बनाम DNA क्षारक:</b> RNA में थाइमीन के स्थान पर यूरेसिल होता है। DNA में यूरेसिल के स्थान पर थाइमीन होता है।<br>• <b>संरचनात्मक तर्क:</b> साइटोसीन में C-4 पर अमीनो समूह होता है; यूरेसिल में C-4 पर कार्बोनिल होता है; थाइमीन में C-4 पर कार्बोनिल और C-5 पर मिथाइल होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>यूरेसिल बनाम थाइमीन:</b> दोनों 2,4-डाइऑक्सीपाइरीमिडीन हैं। एकमात्र अंतर थाइमीन में मौजूद 5-मिथाइल समूह है। यह मिथाइल समूह DNA को RNA की तुलना में अधिक स्थिर बनाता है, क्योंकि यह आनुवंशिक कोड को उत्परिवर्तन (mutations) से बचाता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'DNA में यूरेसिल' का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि DNA में यूरेसिल पूरी तरह अनुपस्थित होता है।<br><b>सत्य:</b> हालांकि यह मानक क्षारक नहीं है, लेकिन साइटोसीन के सहज डीमिनेशन (deamination) के परिणामस्वरूप DNA में यूरेसिल दिखाई दे सकता है, जिसे कोशिका की मरम्मत प्रणाली को लगातार ठीक करना पड़ता है।<br><b>ट्रैप 2: कार्बोनिल स्थिति का भ्रम</b> [SSC / RRB]<br><b>भ्रम:</b> पाइरीमिडीन में कार्यात्मक समूहों की स्थिति को लेकर भ्रमित होना।<br><b>सत्य:</b> हमेशा याद रखें कि अंकन नीचे स्थित नाइट्रोजन से शुरू होता है और घड़ी की दिशा में चलता है; स्थान 2 और 4 यूरेसिल में कार्बोनिल के लिए मानक स्थान हैं।"
+    },
+    "didYouKnow": {
+      "en": "The presence of a methyl group in Thymine (5-methyluracil) is a key evolutionary adaptation that distinguishes DNA from RNA. By using Thymine instead of Uracil, DNA can easily detect and repair the accidental conversion of Cytosine to Uracil, which occurs due to natural chemical degradation.",
+      "hi": "थाइमीन (5-मिथाइल यूरेसिल) में मिथाइल समूह की उपस्थिति एक महत्वपूर्ण विकासवादी अनुकूलन है जो DNA को RNA से अलग करता है। यूरेसिल के बजाय थाइमीन का उपयोग करके, DNA साइटोसीन के यूरेसिल में आकस्मिक रूपांतरण का पता लगा सकता है और उसे ठीक कर सकता है, जो प्राकृतिक रासायनिक क्षरण के कारण होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_149",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following vitamins are fat soluble?",
+      "hi": "निम्नलिखित में से कौन-से विटामिन वसा में घुलनशील (Fat soluble) हैं?"
+    },
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin C",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "विटामिन A",
+        "विटामिन D",
+        "विटामिन C",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamins are organic micro-nutrients essential for normal physiological functions. They are categorized based on solubility into <b>fat-soluble vitamins</b> (soluble in lipids, stored in the liver and adipose tissues) and <b>water-soluble vitamins</b> (excreted rapidly in urine, requiring daily dietary intake).<br>• <b>Mechanism / Key Facts:</b> Fat-soluble vitamins include <b>Vitamins A, D, E, and K</b> (remembered by the mnemonic <b>KEDA</b>). Chemical names: Vitamin A (Retinol), Vitamin D (Calciferol), Vitamin E (Tocopherol), Vitamin K (Phylloquinone). Both Vitamin A (Option A) and Vitamin D (Option B) are fat-soluble. Vitamin C (Ascorbic acid) and B-complex vitamins are water-soluble.<br>• <b>Exam Application:</b> Since both Vitamin A and Vitamin D are fat-soluble vitamins, Option D ('More than one of the above') is the correct choice.",
+      "hi": "• <b>अवधारणा:</b> विटामिन सूक्ष्म मात्रा में आवश्यक कार्बनिक यौगिक हैं। घुलनशीलता के आधार पर इन्हें दो वर्गों में बांटा गया है: <b>वसा में घुलनशील (Fat-soluble)</b> (जो यकृत और वसा ऊतकों में संचित रहते हैं) और <b>जल में घुलनशील (Water-soluble)</b> (जो मूत्र के साथ उत्सर्जित हो जाते हैं)।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> वसा में घुलनशील विटामिन <b>A, D, E और K</b> (सूत्र: <b>KEDA</b>) हैं। रासायनिक नाम: विटामिन A (रेटिनॉल), विटामिन D (कैल्सीफेरॉल), विटामिन E (टोकोफेरॉल), विटामिन K (फाइलोक्विनोन)। यहाँ <b>विटामिन A (विकल्प A)</b> और <b>विटामिन D (विकल्प B)</b> दोनों वसा में घुलनशील हैं। विटामिन C (एस्कॉर्बिक एसिड) जल में घुलनशील होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> चूंकि विटामिन A और विटामिन D दोनों ही वसा में घुलनशील विटामिन हैं, इसलिए सही उत्तर विकल्प D ('उपर्युक्त में से एक से अधिक') है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Vitamin A):</b> Vitamin A (Retinol) is indeed a fat-soluble vitamin (deficiency causes Night Blindness and Xerophthalmia), but selecting A alone misses Vitamin D.<br>• <b>Option B (Vitamin D):</b> Vitamin D (Calciferol) is indeed a fat-soluble vitamin synthesized in skin via sunlight exposure (deficiency causes Rickets and Osteomalacia), but selecting B alone misses Vitamin A.<br>• <b>Option C (Vitamin C):</b> Vitamin C (Ascorbic acid) is a <b>water-soluble</b> vitamin (deficiency causes Scurvy). Being water-soluble, excess Vitamin C is excreted in urine and cannot be stored in body fat.<br>• <b>Option E (None of the above):</b> Incorrect because options A and B are fat-soluble vitamins, making Option D the correct answer.",
+      "hi": "• <b>विकल्प A (विटामिन A):</b> विटामिन A (रेटिनॉल) वसा में घुलनशील है (इसकी कमी से रतौंधी व ज़ेरोफ्थैल्मिया होता है), परंतु केवल A चुनने से विटामिन D छूट जाता है।<br>• <b>विकल्प B (विटामिन D):</b> विटामिन D (कैल्सीफेरॉल) वसा में घुलनशील है (धूप से त्वचा में बनता है, कमी से रिकेट्स व ऑस्टियोमलेशिया होता है), परंतु केवल B चुनने से विटामिन A छूट जाता है।<br>• <b>विकल्प C (विटामिन C):</b> विटामिन C (एस्कॉर्बिक एसिड) <b>जल में घुलनशील</b> विटामिन है (कमी से स्कर्वी होता है)। जल में घुलनशील होने के कारण यह मूत्र द्वारा बाहर निकल जाता है और शरीर में संचित नहीं रहता।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है, क्योंकि विकल्प A और B दोनों वसा में घुलनशील हैं, जिससे सही उत्तर D बनता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Fat-Soluble Vitamins (KEDA):</b> A (Retinol - Night blindness), D (Calciferol - Rickets/Osteomalacia), E (Tocopherol - Infertility/Hemolytic anemia), K (Phylloquinone - Delayed blood clotting). Stored in liver & adipose tissues.<br>• <b>Water-Soluble Vitamins (B & C):</b> B1 (Thiamine - Beriberi), B2 (Riboflavin - Ariboflavinosis), B3 (Niacin - Pellagra), B6 (Pyridoxine), B9 (Folic acid - Anemia), B12 (Cobalamin - Pernicious anemia), C (Ascorbic acid - Scurvy). Excreted via kidneys.<br>• <b>Metal Element in Vitamin B12:</b> Vitamin B12 (Cyanocobalamin) contains <b>Cobalt (Co)</b> at its center.<br><b>Confusion Killer:</b><br>• <b>Fat-Soluble (KEDA)</b> vs <b>Water-Soluble (B-Complex & C)</b>. Note that Vitamin B12, despite being water-soluble, is stored in the liver for several years, unlike other water-soluble vitamins.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Vitamin B12 Storage Exception</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Candidates assume ALL water-soluble vitamins are immediately excreted daily and zero water-soluble vitamins can be stored in the liver.<br><b>Reality:</b> <b>Vitamin B12 (Cobalamin)</b> is water-soluble, yet the liver stores enough B12 to supply the body for 3 to 5 years!<br><b>Trap 2: Vitamin Synthesis in Human Body</b> [BPSC / CDS]<br><b>Myth:</b> Human body cannot synthesize ANY vitamin internally.<br><b>Reality:</b> <b>Vitamin D</b> is synthesized in skin cells exposed to UV-B sunlight, <b>Vitamin K</b> & <b>B12</b> are synthesized by gut bacteria (<i>E. coli</i>), and <b>Niacin (B3)</b> can be synthesized from Tryptophan.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वसा में घुलनशील (KEDA):</b> A (रेटिनॉल - रतौंधी), D (कैल्सीफेरॉल - रिकेट्स), E (टोकोफेरॉल - जनन क्षमता में कमी), K (फाइलोक्विनोन - रक्त थक्का जमने में देरी)। यकृत और वसा ऊतकों में संचित रहते हैं।<br>• <b>जल में घुलनशील (B और C):</b> B1 (थायमिन - बेरीबेरी), B2 (राइबोफ्लेविन), B3 (नायसिन - पेलाग्रा), B6 (पाइरिडॉक्सिन), B9 (फॉलिक एसिड - एनीमिया), B12 (कोबालामिन - घातक एनीमिया), C (एस्कॉर्बिक एसिड - स्कर्वी)।<br>• <b>विटामिन B12 में धातु:</b> विटामिन B12 (साइनोकोबालामिन) के केंद्र में <b>कोबाल्ट (Co)</b> धातु मौजूद होती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>वसा में घुलनशील (KEDA)</b> बनाम <b>जल में घुलनशील (B-कॉम्प्लेक्स व C)</b>। ध्यान दें कि विटामिन B12 जल में घुलनशील होने के बावजूद यकृत (Liver) में 3 से 5 वर्षों तक संचित रह सकता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विटामिन B12 का संचय अपवाद</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> छात्र मानते हैं कि कोई भी जल में घुलनशील विटामिन यकृत में संचित नहीं हो सकता और सब प्रतिदिन उत्सर्जित हो जाते हैं।<br><b>सत्य:</b> <b>विटामिन B12 (कोबालामिन)</b> जल में घुलनशील होने के बावजूद यकृत में कई वर्षों के लिए संचित रहता है।<br><b>ट्रैप 2: मानव शरीर में विटामिन का संश्लेषण</b> [BPSC / CDS]<br><b>भ्रम:</b> मानव शरीर किसी भी विटामिन का निर्माण स्वयं नहीं कर सकता।<br><b>सत्य:</b> <b>विटामिन D</b> धूप से त्वचा में बनता है, <b>विटामिन K व B12</b> आंत के जीवाणु (<i>E. coli</i>) बनाते हैं, तथा <b>नायसिन (B3)</b> ट्रिप्टोफैन अमीनो अम्ल से बन सकता है।"
+    },
+    "didYouKnow": {
+      "en": "Polar bear liver contains insanely concentrated levels of Vitamin A (a fat-soluble vitamin). Arctic explorers who ate polar bear liver suffered from hypervitaminosis A—a toxic overdose causing peeling skin, liver damage, and even death!",
+      "hi": "ध्रुवीय भालू (Polar bear) के यकृत में विटामिन A का अत्यधिक उच्च सांद्रण होता है। आर्क्टिक खोजकर्ताओं ने जब भालू का यकृत खाया, तो वे 'हाइपरविटामिनोसिस A' के शिकार हो गए—विटामिन A के अत्यधिक ज़हर से त्वचा छिलने लगी और मौत तक हो गई!"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_2_18",
+    "subject": "Science",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The chemical name of Vitamin 'C' is-",
+      "hi": "विटामिन 'C' का रासायनिक नाम है-"
+    },
+    "options": {
+      "en": [
+        "Ascorbic acid",
+        "Thiamine",
+        "Citric acid",
+        "Tartaric acid"
+      ],
+      "hi": [
+        "ऐस्कॉर्बिक अम्ल",
+        "थायमीन",
+        "साइट्रिक अम्ल",
+        "टार्टरिक अम्ल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamin C is chemically known as <b>Ascorbic Acid</b>. It is a water-soluble vitamin essential for the synthesis of collagen, which is the structural protein found in skin, tendons, and blood vessels.<br>• <b>Mechanism / Key Facts:</b> It functions as a powerful <b>antioxidant</b>, protecting cells from oxidative stress caused by free radicals. It also enhances the absorption of non-heme iron (iron from plant sources) in the human digestive tract.<br>• <b>Exam Application:</b> Deficiency of Vitamin C leads to <b>Scurvy</b>, characterized by bleeding gums and poor wound healing. It is highly heat-sensitive and is easily destroyed during cooking, a frequent point of inquiry in BPSC and SSC exams.",
+      "hi": "• <b>अवधारणा:</b> विटामिन C को रासायनिक रूप से <b>ऐस्कॉर्बिक अम्ल</b> के रूप में जाना जाता है। यह एक जल-में-घुलनशील विटामिन है जो कोलेजन के संश्लेषण के लिए आवश्यक है, जो त्वचा, टेंडन और रक्त वाहिकाओं में पाया जाने वाला संरचनात्मक प्रोटीन है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह एक शक्तिशाली <b>एंटीऑक्सीडेंट</b> के रूप में कार्य करता है, जो मुक्त कणों (free radicals) के कारण होने वाले ऑक्सीडेटिव तनाव से कोशिकाओं की रक्षा करता है। यह पाचन तंत्र में गैर-हीम आयरन (पौधों से प्राप्त आयरन) के अवशोषण को भी बढ़ाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> विटामिन C की कमी से <b>स्कर्वी</b> रोग होता है, जिसमें मसूड़ों से खून आना और घाव भरने में देरी होती है। यह ऊष्मा के प्रति अत्यधिक संवेदनशील है और खाना पकाने के दौरान आसानी से नष्ट हो जाता है, जो BPSC और SSC परीक्षाओं में अक्सर पूछा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Thiamine):</b> This is the chemical name for <b>Vitamin B1</b>. Its deficiency causes Beri-Beri, a disease affecting the nervous system and heart.<br>• <b>Option C (Citric acid):</b> This is a weak organic acid found naturally in citrus fruits like lemons and oranges. It is not a vitamin but a common food preservative and flavoring agent.<br>• <b>Option D (Tartaric acid):</b> This is an organic acid found in grapes and tamarind. It is commonly used in baking powder and as an acidulant in food products, not a vitamin.",
+      "hi": "• <b>विकल्प B (थायमीन):</b> यह <b>विटामिन B1</b> का रासायनिक नाम है। इसकी कमी से बेरी-बेरी रोग होता है, जो तंत्रिका तंत्र और हृदय को प्रभावित करता है।<br>• <b>विकल्प C (साइट्रिक अम्ल):</b> यह नींबू और संतरे जैसे खट्टे फलों में प्राकृतिक रूप से पाया जाने वाला एक कमजोर कार्बनिक अम्ल है। यह विटामिन नहीं है, बल्कि एक सामान्य खाद्य परिरक्षक और स्वाद बढ़ाने वाला एजेंट है।<br>• <b>विकल्प D (टार्टरिक अम्ल):</b> यह अंगूर और इमली में पाया जाने वाला एक कार्बनिक अम्ल है। इसका उपयोग आमतौर पर बेकिंग पाउडर में और खाद्य उत्पादों में अम्लता बढ़ाने के लिए किया जाता है, यह विटामिन नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Water-Soluble Nature:</b> Vitamin C is not stored in the body; excess amounts are excreted through urine, requiring daily dietary intake.<br>• <b>Collagen Synthesis:</b> It is the primary cofactor for enzymes that stabilize collagen fibers, making it vital for skin integrity.<br>• <b>Heat Sensitivity:</b> Being thermolabile, it degrades rapidly when exposed to high temperatures, unlike fat-soluble vitamins (A, D, E, K).<br><b>Confusion Killer:</b><br>• <b>Ascorbic Acid (Vitamin C)</b> vs <b>Citric Acid (Organic Acid)</b>: While both are acidic and found in citrus fruits, Ascorbic Acid is a vital nutrient (Vitamin) required for metabolic processes, whereas Citric Acid is a metabolic intermediate and food additive.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Vitamin C in Cooking</b> [BPSC / CDS]<br><b>Myth:</b> Students believe boiling vegetables retains Vitamin C.<br><b>Reality:</b> Vitamin C is highly unstable; boiling or overcooking destroys it completely. It is best consumed in raw or lightly steamed forms.<br><b>Trap 2: Ascorbic Acid vs Citric Acid Source</b> [SSC / RRB]<br><b>Myth:</b> Assuming all sour fruits contain only Citric Acid.<br><b>Reality:</b> While citrus fruits contain both, Amla (Indian Gooseberry) is one of the richest natural sources of Ascorbic Acid, not just Citric Acid.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जल-में-घुलनशील प्रकृति:</b> विटामिन C शरीर में जमा नहीं होता है; अतिरिक्त मात्रा मूत्र के माध्यम से बाहर निकल जाती है, इसलिए इसे दैनिक आहार में लेना आवश्यक है।<br>• <b>कोलेजन संश्लेषण:</b> यह उन एंजाइमों के लिए प्राथमिक को-फैक्टर है जो कोलेजन फाइबर को स्थिर करते हैं, जिससे यह त्वचा के स्वास्थ्य के लिए महत्वपूर्ण हो जाता है।<br>• <b>ऊष्मा संवेदनशीलता:</b> ऊष्मा के प्रति संवेदनशील होने के कारण, यह उच्च तापमान पर तेजी से नष्ट हो जाता है, वसा में घुलनशील विटामिन (A, D, E, K) के विपरीत।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>ऐस्कॉर्बिक अम्ल (विटामिन C)</b> बनाम <b>साइट्रिक अम्ल (कार्बनिक अम्ल)</b>: हालांकि दोनों अम्लीय हैं और खट्टे फलों में पाए जाते हैं, ऐस्कॉर्बिक अम्ल एक महत्वपूर्ण पोषक तत्व (विटामिन) है जो चयापचय प्रक्रियाओं के लिए आवश्यक है, जबकि साइट्रिक अम्ल एक चयापचय मध्यवर्ती और खाद्य योज्य है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: खाना पकाने में विटामिन C</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि सब्जियों को उबालने से विटामिन C बना रहता है।<br><b>सत्य:</b> विटामिन C अत्यधिक अस्थिर है; उबालने या अधिक पकाने से यह पूरी तरह नष्ट हो जाता है। इसे कच्चा या हल्का भाप में पकाकर खाना सबसे अच्छा है।<br><b>ट्रैप 2: ऐस्कॉर्बिक अम्ल बनाम साइट्रिक अम्ल का स्रोत</b> [SSC / RRB]<br><b>भ्रम:</b> यह मान लेना कि सभी खट्टे फलों में केवल साइट्रिक अम्ल होता है।<br><b>सत्य:</b> हालांकि खट्टे फलों में दोनों हो सकते हैं, लेकिन आंवला ऐस्कॉर्बिक अम्ल के सबसे समृद्ध प्राकृतिक स्रोतों में से एक है, न कि केवल साइट्रिक अम्ल का।"
+    },
+    "didYouKnow": {
+      "en": "During the Age of Discovery, sailors suffered from Scurvy due to the lack of fresh produce on long voyages. It was eventually discovered that consuming citrus fruits cured the disease, leading the British Navy to mandate lime juice for sailors, earning them the nickname 'Limeys'.",
+      "hi": "खोज के युग (Age of Discovery) के दौरान, लंबी समुद्री यात्राओं पर ताजे फलों की कमी के कारण नाविक स्कर्वी रोग से पीड़ित हो जाते थे। अंततः यह पता चला कि खट्टे फलों का सेवन इस बीमारी को ठीक करता है, जिसके बाद ब्रिटिश नौसेना ने नाविकों के लिए नींबू का रस अनिवार्य कर दिया, जिससे उन्हें 'लाइमीज़' (Limeys) उपनाम मिला।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_37",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Pollination in flowers without petals generally takes place by:",
+      "hi": "बिना पंखुड़ियों वाले फूलों का परागण होता है:"
+    },
+    "options": {
+      "en": [
+        "Insects",
+        "Butterflies",
+        "Birds",
+        "Wind"
+      ],
+      "hi": [
+        "कीटों द्वारा",
+        "तितलियों द्वारा",
+        "पक्षियों द्वारा",
+        "हवा द्वारा"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Wind-pollinated flowers lack colorful petals as they do not need to attract insects.",
+      "hi": "बिना पंखुड़ियों वाले फूलों का परागण हवा द्वारा होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Flowers lacking bright, showy petals (corolla), nectar, and scent cannot attract biotic vectors such as insects, butterflies, or birds. Therefore, they rely on abiotic wind pollination, scientifically termed <b>Anemophily</b>.<br>• <b>Mechanism / Key Facts:</b> Anemophilous flowers save metabolic energy on petals and perfume, instead investing in pollen output and wind-catching geometry. They produce enormous quantities of small, smooth, dry, and non-sticky lightweight pollen grains; their stamens are well-exposed with versatile (freely swinging) anthers so breezes easily shake pollen loose, while their stigmas are large, hairy, or feathery (plumose) to trap airborne grains. Usually, they contain a single ovule in each ovary and pack numerous flowers together into an inflorescence.<br>• <b>Exam Application:</b> Classic NCERT and BPSC/CDS/SSC examples of wind-pollinated plants include grasses, <b>maize (corn)</b>, wheat, rice, sugarcane, bamboo, coconut, date palm, and gymnosperms like pine (<i>Pinus</i>). The hanging silky tassels on a corn cob are actually long feathery stigmas and styles engineered to catch wind-blown pollen.",
+      "hi": "• <b>अवधारणा:</b> जिन फूलों में चमकीली व आकर्षक पंखुड़ियाँ (दलपुंज), मकरंद (Nectar) और सुगंध नहीं होती, वे कीटों, तितलियों या पक्षियों जैसे जैविक परागकों को आकर्षित नहीं कर सकते। इसीलिए उनमें अजैविक वायु-परागण होता है, जिसे वैज्ञानिक भाषा में <b>एनेमोफिली (Anemophily)</b> कहा जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> ऐसे फूल पंखुड़ियों और सुगंध पर ऊर्जा खर्च करने के बजाय भारी संख्या में हल्के, छोटे, चिकने, शुष्क और गैर-चिपचिपे परागकण बनाते हैं। इनके पुंकेसर बाहर निकले रहते हैं तथा परागकोष मुक्तदोली (हवा में आसानी से झूलने वाले) होते हैं ताकि हल्की हवा से भी परागकण फैल सकें। वहीं इनके वर्तिकाग्र (Stigma) बड़े, रोएँदार या पंखनुमा (Feathery) होते हैं ताकि उड़ते परागकणों को आसानी से पकड़ सकें। सामान्यतः प्रत्येक अंडाशय में एक ही बीजांड होता है और अनेक फूल मिलकर पुष्पक्रम बनाते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> NCERT तथा BPSC/CDS/SSC में वायु-परागण के प्रमुख उदाहरण घास, <b>मक्का</b>, गेहूँ, धान, गन्ना, बाँस, नारियल, खजूर और चीड़ (<i>Pinus</i>) पूछे जाते हैं। मक्के के भुट्टे से बाहर लटकने वाले रेशमी बाल वास्तव में लंबे पंखनुमा वर्तिकाग्र व वर्तिका होते हैं जो हवा से परागकण पकड़ते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Insects / Entomophily):</b> Incorrect because insect-pollinated flowers rely on large, brightly colored petals, pleasant fragrance, abundant nectar, and sticky/spiny pollen grains that cling to insect bodies (e.g., mustard, rose, marigold, <i>Salvia</i>).<br>• <b>Option B (Butterflies / Psychophily):</b> Incorrect because butterfly pollination is a subtype of insect pollination requiring brightly colored (red, orange, yellow, pink) flowers with flat landing platforms and sweet nectar hidden inside narrow tubular petals suited to a butterfly's coiled proboscis (e.g., <i>Lantana</i>, hibiscus, milkweed).<br>• <b>Option C (Birds / Ornithophily):</b> Incorrect because bird-pollinated flowers possess large, sturdy, tubular or funnel-shaped bright red/orange petals and rich watery nectar (usually odorless since birds have a weak sense of smell), such as silk cotton (<i>Bombax</i>), bottlebrush, and flame of the forest (<i>Butea</i>).",
+      "hi": "• <b>विकल्प A (कीटों द्वारा / Entomophily):</b> गलत है क्योंकि कीट-परागित फूलों में बड़ी और चमकीली पंखुड़ियाँ, मीठी सुगंध, मकरंद तथा चिपचिपे या काँटेदार परागकण होते हैं जो कीटों के शरीर से चिपक जाते हैं (उदाहरण: सरसों, गुलाब, गेंदा, <i>Salvia</i>)।<br>• <b>विकल्प B (तितलियों द्वारा / Psychophily):</b> गलत है क्योंकि यह कीट-परागण की विशेष श्रेणी है; ऐसे फूल चटक रंगों (लाल, नारंगी, पीला, गुलाबी) वाले, समतल बैठने की सतह और पतली नलिकाकार पंखुड़ियों वाले होते हैं जिनके भीतर मकरंद रहता है ताकि तितली की मुड़ी हुई सूँड उस तक पहुँच सके (उदाहरण: <i>Lantana</i>, गुड़हल)।<br>• <b>विकल्प C (पक्षियों द्वारा / Ornithophily):</b> गलत है क्योंकि पक्षी-परागित फूल बड़े, मज़बूत, कीप या नलिका आकार के चमकीले लाल-नारंगी रंग के होते हैं और उनमें भरपूर पतला मकरंद होता है; ये प्रायः गंधहीन होते हैं क्योंकि पक्षियों की सूँघने की क्षमता कमज़ोर होती है (उदाहरण: सेमल/<i>Bombax</i>, बॉटलब्रश, पलाश/<i>Butea</i>)।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Complete Pollination Terminology Matrix:</b> Abiotic agents are <b>Anemophily</b> (wind — maize, wheat, rice, grasses) and <b>Hydrophily</b> (water — rare, restricted to about 30 mostly monocot genera such as <i>Vallisneria</i>, <i>Hydrilla</i>, and marine seagrass <i>Zostera</i>). Biotic agents include <b>Entomophily</b> (insects), <b>Ornithophily</b> (birds), <b>Chiropterophily</b> (bats — large, dull-white, strongly scented nocturnal flowers like baobab and sausage tree/<i>Kigelia</i>), and <b>Malacophily</b> (snails/slugs).<br>• <b>Hydrophily Protection Feature:</b> In most water-pollinated species (like <i>Zostera</i> and <i>Vallisneria</i>), long ribbon-like or floating pollen grains are shielded from wetting by a protective <b>mucilaginous covering</b> (slimy layer), in sharp contrast to dry, powdery wind-pollinated pollen.<br>• <b>Maize Cob Tassel Rule:</b> The silky strands emerging from a maize cob are NOT petals or stamens; NCERT specifically highlights that they are the <b>stigmas and styles</b> waving in the breeze to capture airborne pollen.<br><b>Confusion Killer:</b><br>• <b>Anemophily</b> (wind pollination — petals absent/dull, dry light pollen, feathery stigma; e.g., grasses, maize, pine) vs <b>Hydrophily</b> (water pollination — pollen has mucilaginous coat; e.g., <i>Vallisneria</i>, <i>Hydrilla</i>, <i>Zostera</i>) vs <b>Entomophily</b> (insect pollination — colorful petals, nectar, scent, sticky pollen; e.g., mustard, sunflower, <i>Salvia</i>).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Not Every Aquatic Plant Uses Water Pollination!</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Students automatically assume that plants growing in ponds—like Water Hyacinth (<i>Eichhornia</i>) and Water Lily (<i>Nymphaea</i>)—are pollinated by water.<br><b>Reality:</b> In both <b>Water Hyacinth</b> and <b>Water Lily</b>, the flowers rise above the water surface and are pollinated by <b>insects or wind</b>, just like typical land plants! True water pollination (hydrophily) occurs only in submerged or surface-contact aquatic genera such as <i>Vallisneria</i>, <i>Hydrilla</i>, and <i>Zostera</i>.<br><b>Trap 2: Feathery Grass Structures Are Stigmas, Not Petals</b> [SSC / RRB / BPSC]<br><b>Myth:</b> Aspirants confuse the delicate feathery tufts visible on grasses or corn cobs with petals meant to attract tiny insects.<br><b>Reality:</b> Those feathery tufts are exposed <b>stigmas</b> specialized to comb wind-borne pollen out of moving air. Similarly, pine pollen carries tiny air-sac wings for buoyant flight, NOT for attracting pollinators.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>परागण के सभी प्रकारों की संपूर्ण तालिका:</b> अजैविक माध्यमों में <b>एनेमोफिली</b> (वायु — मक्का, गेहूँ, धान, घास) और <b>हाइड्रोफिली</b> (जल — अत्यंत दुर्लभ, लगभग 30 वंश जैसे <i>Vallisneria</i>, <i>Hydrilla</i> व समुद्री घास <i>Zostera</i>) आते हैं। जैविक माध्यमों में <b>एंटोमोफिली</b> (कीट), <b>ऑर्निथोफिली</b> (पक्षी), <b>काइरोप्टेरोफिली</b> (चमगादड़ — रात में खिलने वाले बड़े, फीके सफ़ेद व तेज़ गंध वाले फूल जैसे बाओबाब व <i>Kigelia</i>) और <b>मैलेकोफिली</b> (घोंघे) प्रमुख हैं।<br>• <b>जल-परागण में सुरक्षा आवरण:</b> अधिकांश जल-परागित पौधों (जैसे <i>Zostera</i> व <i>Vallisneria</i>) के परागकणों को पानी में सड़ने/गीला होने से बचाने के लिए उन पर एक <b>म्यूसिलेजिनस (श्लेष्मिक) आवरण</b> चढ़ा रहता है, जबकि वायु-परागित परागकण शुष्क और हल्के होते हैं।<br>• <b>मक्के के बाल (Tassels) का नियम:</b> मक्के के भुट्टे से निकलने वाले रेशमी धागे पंखुड़ियाँ या पुंकेसर नहीं होते; NCERT के अनुसार ये वास्तव में <b>वर्तिकाग्र और वर्तिका (Stigma & Style)</b> हैं जो हवा में उड़ते परागकण पकड़ने का काम करते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>एनेमोफिली</b> (वायु-परागण — पंखुड़ियाँ अनुपस्थित/फीकी, शुष्क हल्के पराग, पंखनुमा वर्तिकाग्र; जैसे घास, मक्का, चीड़) बनाम <b>हाइड्रोफिली</b> (जल-परागण — पराग पर श्लेष्मिक परत; जैसे <i>Vallisneria</i>, <i>Hydrilla</i>, <i>Zostera</i>) बनाम <b>एंटोमोफिली</b> (कीट-परागण — रंगीन पंखुड़ियाँ, मकरंद, सुगंध, चिपचिपे पराग; जैसे सरसों, सूरजमुखी, <i>Salvia</i>)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सभी जलीय पौधों में जल-परागण नहीं होता!</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र मान लेते हैं कि पानी में उगने वाले हर पौधे—जैसे जलकुंभी (<i>Eichhornia</i>) और कुमुदिनी/वॉटर लिली (<i>Nymphaea</i>)—का परागण पानी से होता है।<br><b>सत्य:</b> <b>जलकुंभी</b> और <b>वॉटर लिली</b> दोनों के फूल पानी की सतह से ऊपर निकलते हैं और इनका परागण स्थलीय पौधों की तरह <b>कीटों या हवा</b> द्वारा होता है। सच्चा जल-परागण (हाइड्रोफिली) केवल <i>Vallisneria</i>, <i>Hydrilla</i> और <i>Zostera</i> जैसे पौधों में होता है।<br><b>ट्रैप 2: घास के पंखनुमा हिस्से पंखुड़ियाँ नहीं, वर्तिकाग्र होते हैं</b> [SSC / RRB / BPSC]<br><b>भ्रम:</b> छात्र घास या मक्के के भुट्टे पर दिखने वाले महीन रोएँदार हिस्सों को कीट आकर्षित करने वाली पंखुड़ियाँ समझ लेते हैं।<br><b>सत्य:</b> वे बाहर निकले हुए <b>वर्तिकाग्र (Stigma)</b> होते हैं जो बहती हवा से परागकण छानते हैं। इसी प्रकार चीड़ (<i>Pinus</i>) के परागकणों में छोटे वायु-पंख हवा में तैरने के लिए होते हैं, कीट आकर्षित करने के लिए नहीं।"
+    },
+    "didYouKnow": {
+      "en": "Every spring across Himalayan pine forests, wind-pollinated pine trees (<i>Pinus</i>) release billions of tiny yellow, air-sac-winged pollen grains simultaneously, forming dense golden dust clouds known as <b>'Sulphur Shower'</b>—a favorite CDS/BPSC/SSC science fact. Because wind pollination leaves fertilization largely to chance, a single maize plant can shed up to 2–5 million pollen grains just to ensure a few hundred kernels develop on a cob.",
+      "hi": "हर वसंत में हिमालय के चीड़ वनों में वायु-परागित चीड़ (<i>Pinus</i>) के पेड़ एक साथ अरबों पीले, पंखयुक्त हल्के परागकण हवा में छोड़ते हैं, जिससे सुनहरे बादलों जैसी वर्षा दिखती है जिसे <b>'सल्फर शावर' (Sulphur Shower)</b> कहा जाता है—यह CDS/BPSC/SSC का एक प्रसिद्ध तथ्य है। चूँकि वायु-परागण संयोग पर आधारित होता है, इसलिए एक अकेला मक्के का पौधा एक भुट्टे के कुछ सौ दाने बनाने हेतु लगभग 20 से 50 लाख परागकण छोड़ देता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_45",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB Group D"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "The edible part of a coconut is:",
+      "hi": "नारियल का खाद्य भाग है:"
+    },
+    "options": {
+      "en": [
+        "Embryo",
+        "Pericarp",
+        "Endosperm",
+        "Cotyledon"
+      ],
+      "hi": [
+        "भ्रूण",
+        "फलभित्ति",
+        "भ्रूणपोष",
+        "बीजपत्री"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "The edible kernel and water of coconut constitute the Endosperm.",
+      "hi": "नारियल का खाने योग्य भाग भ्रूणपोष (Endosperm) होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Endosperm):</b> In botany, the edible part of a coconut (<i>Cocos nucifera</i>) is the nutrient-rich nutritive tissue known as the <b>endosperm</b>, which develops from the primary endosperm nucleus (PEN) following double fertilization.<br>• <b>Dual Forms in Coconut:</b> The coconut endosperm is unique because it exists in two forms: a liquid <b>free-nuclear endosperm</b> (the refreshing coconut water rich in cytokinins, sugars, and minerals) and a solid cellular <b>cellular endosperm</b> (the white kernel or pulp rich in fats and oils).<br>• <b>Exam Application:</b> BPSC, SSC, and UPSC frequently test this exact fruit anatomy because coconut is botanically classified as a <b>drupe</b> (stone fruit) with a fibrous mesocarp, where students often wrongly mistake the fibrous outer layer or the stony endocarp for the edible portion.",
+      "hi": "• <b>अवधारणा (भ्रूणपोष):</b> वनस्पति विज्ञान में, नारियल (<i>Cocos nucifera</i>) का खाने योग्य भाग पोषक तत्वों से भरपूर ऊतक होता है जिसे <b>भ्रूणपोष (Endosperm)</b> कहा जाता है, जो द्विविषेषण (double fertilization) के बाद प्राथमिक भ्रूणपोष केंद्रक (PEN) से विकसित होता है।<br>• <b>नारियल में दो रूप:</b> नारियल का भ्रूणपोष अनोखा है क्योंकि यह दो रूपों में मौजूद होता है: तरल <b>मुक्त-केंद्रकीय भ्रूणपोष</b> (साइटोकिनीन, शर्करा और खनिजों से भरपूर ताज़ा नारियल पानी) और ठोस <b>कोशिकीय भ्रूणपोष</b> (वसा और तेल से भरपूर सफेद गिरी या गूदा)।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC और UPSC अक्सर इस सटीक फल की शारीरिक रचना का परीक्षण करते हैं क्योंकि नारियल को वनस्पति रूप से एक रेशेदार मेसोकार्प वाले <b>ड्रूप (अष्ठफल)</b> फल के रूप में वर्गीकृत किया गया है, जहाँ छात्र अक्सर रेशेदार बाहरी परत या पथरीले एंडोकार्प को खाने योग्य हिस्सा मान लेते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Embryo):</b> The embryo is the miniature plant inside the seed containing the radicle and plumule, not the bulk edible tissue of the coconut.<br>• <b>Option B (Pericarp):</b> The pericarp is the outer fruit wall divided into exocarp (skin), mesocarp (the fibrous coir used to make ropes and mats), and endocarp (the hard shell protecting the seed).<br>• <b>Option D (Cotyledon):</b> Cotyledons are seed leaves that store food in legumes like peas and beans, whereas in coconut, the massive food-storage tissue is entirely the endosperm.",
+      "hi": "• <b>विकल्प A (भ्रूण):</b> भ्रूण बीज के अंदर का छोटा पौधा होता है जिसमें मूलांकुर और प्रांकुर होते हैं, न कि नारियल का मुख्य खाने योग्य ऊतक।<br>• <b>विकल्प B (फलभित्ति):</b> फलभित्ति फल की बाहरी दीवार है जो एक्सोकार्प (छिलका), मेसोकार्प (रस्से और चटाई बनाने में इस्तेमाल होने वाला रेशेदार जटा) और एंडोकार्प (बीज की रक्षा करने वाला कठोर खोल) में विभाजित होती है।<br>• <b>विकल्प C (भ्रूणपोष):</b> (यह सही उत्तर है - नारियल का खाद्य भाग भ्रूणपोष है)।<br>• <b>विकल्प D (बीजपत्री / कॉटीलेडन):</b> बीजपत्री वे बीज पत्र हैं जो मटर और सेम जैसे फलीदार पौधों में भोजन संग्रहीत करते हैं, जबकि नारियल में विशाल खाद्य-भंडारण ऊतक पूरी तरह से भ्रूणपोष होता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Botanical Fruit Classification:</b> Coconut is not a true nut in botanical terms; it is a <b>drupe</b> (like a peach, mango, or plum) featuring a fibrous husk (mesocarp) and a hard woody endocarp enclosing the single seed.<br>• <b>Liquid Endosperm Wonder:</b> Coconut water is one of the richest natural sources of plant growth hormones called <b>cytokinins</b> (specifically zeatin), which stimulate cell division and plant tissue culture growth.<br>• <b>Seed Germination:</b> The germinating eye of the coconut lies directly opposite the embryo embedded in the endosperm, utilizing the stored lipids and sugars during early seedling growth.<br><b>Confusion Killer:</b><br>• <b>Coconut (Endosperm)</b> vs <b>Apple & Pear (Thalamus/Receptacle)</b> vs <b>Banana (Mesocarp & Endocarp)</b> vs <b>Litchi (Aril)</b>. Aspirants often confuse the edible parts of different fruits; while coconut is eaten as endosperm, litchi's juicy edible part is the fleshy <b>aril</b> growing from the base of the ovule.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Coconut Nut vs True Botanical Nut</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Students assume coconut is a true botanical 'nut' because of its hard shell and commercial name.<br><b>Reality:</b> Botanically, a nut is a dry, one-seeded fruit with a hard woody wall (like an acorn or hazelnut), whereas coconut is a <b>drupe</b>.<br><b>Trap 2: Coconut Water Free-Nuclear State</b> [BPSC / NDA]<br><b>Myth:</b> Aspirants think coconut water is liquid sap drawn directly from the roots of the palm tree.<br><b>Reality:</b> Coconut water is actually a <b>free-nuclear endosperm</b> where nuclear divisions occur without immediate cell wall formation during early fruit development.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वानस्पतिक फल वर्गीकरण:</b> नारियल वानस्पतिक रूप से वास्तविक नट नहीं है; यह एक <b>ड्रूप (अष्ठफल)</b> है (जैसे आड़ू, आम या बेर) जिसमें रेशेदार छिलका (मेसोकार्प) और एकल बीज को घेरने वाला एक कठोर लकड़ी जैसा एंडोकार्प होता है।<br>• <b>तरल भ्रूणपोष चमत्कार:</b> नारियल पानी पादप वृद्धि हार्मोन जिन्हें <b>साइटोकिनीन</b> (विशेष रूप से ज़िएटिन) कहा जाता है, का सबसे समृद्ध प्राकृतिक स्रोतों में से एक है, जो कोशिका विभाजन और पादप ऊतक संवर्धन वृद्धि को उत्तेजित करता है।<br>• <b>बीज अंकुरण:</b> नारियल की आँख भ्रूणपोष में अंतर्निहित भ्रूण के ठीक विपरीत स्थित होती है, जो शुरुआती अंकुर वृद्धि के दौरान संग्रहीत लिपिड और शर्करा का उपयोग करती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नारियल (भ्रूणपोष)</b> बनाम <b>सेब और नाशपाती (थैलेमस/पुष्पासन)</b> बनाम <b>केला (मेसोकार्प और एंडोकार्प)</b> बनाम <b>लीची (एरिल/बीजचोल)</b>। छात्र अक्सर विभिन्न फलों के खाने योग्य भागों में भ्रमित हो जाते हैं; जबकि नारियल को भ्रूणपोष के रूप में खाया जाता है, लीची का रसदार खाने योग्य भाग बीजांड के आधार से बढ़ने वाला मांसल <b>एरिल</b> होता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: नारियल नट बनाम वास्तविक वानस्पतिक नट</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> छात्र अपने कठोर खोल और व्यावसायिक नाम के कारण यह मान लेते हैं कि नारियल एक वास्तविक वानस्पतिक 'नट' है।<br><b>सत्य:</b> वानस्पतिक रूप से, एक नट कठोर लकड़ी की दीवार वाला सूखा, एक-बीज वाला फल होता है (जैसे शाहबलूत या हेज़लनट), जबकि नारियल एक <b>ड्रूप (अष्ठफल)</b> है।<br><b>ट्रैप 2: नारियल पानी की मुक्त-केंद्रकीय अवस्था</b> [BPSC / NDA]<br><b>भ्रम:</b> उम्मीदवारों को लगता है कि नारियल पानी ताड़ के पेड़ की जड़ों से सीधे खींचा गया तरल रस है।<br><b>सत्य:</b> नारियल पानी वास्तव में एक <b>मुक्त-केंद्रकीय भ्रूणपोष (free-nuclear endosperm)</b> है जहाँ प्रारंभिक फल विकास के दौरान तत्काल कोशिका भित्ति निर्माण के बिना केंद्रकीय विभाजन होता है।"
+    },
+    "didYouKnow": {
+      "en": "During World War II and the Pacific War, military doctors faced severe shortages of intravenous saline solutions and successfully used sterile coconut water straight from green coconuts as an emergency short-term intravenous fluid replacement due to its identical electrolyte and osmotic pressure balance.",
+      "hi": "द्वितीय विश्व युद्ध और प्रशांत युद्ध के दौरान, सैन्य डॉक्टरों को अंतःशिरा सलाइन (saline) घोल की भारी कमी का सामना करना पड़ा और इसके इलेक्ट्रोलाइट और ऑस्मोटिक दबाव संतुलन के समान होने के कारण हरे नारियल से सीधे आने वाले स्टेराइल नारियल पानी को आपातकालीन अल्पकालिक अंतःशिरा द्रव प्रतिस्थापन के रूप में सफलतापूर्वक उपयोग किया।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_102",
+    "subject": "Science",
+    "topic": "Classification & Diversity of Living Organisms",
+    "exams": [
+      "BPSC",
+      "BPSC ASO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Find the INCORRECT statement for Algae:",
+      "hi": "शैवाल के लिए गलत कथन खोजें:"
+    },
+    "options": {
+      "en": [
+        "Algin is produced by algae",
+        "Agar-agar is obtained from Gracilaria",
+        "Mannitol is a food reserve of red algae",
+        "Chlorella is used as space food"
+      ],
+      "hi": [
+        "एल्गिन शैवाल द्वारा निर्मित होता है",
+        "'अगर अगर' ग्रेसिलेरिया से उत्पन्न होता है",
+        "मैनिटोल लाल शैवाल का एक खाद्य भंडार है",
+        "क्लोरेला का उपयोग अंतरिक्ष भोजन में किया जाता है"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Mannitol and laminarin are stored food in Brown algae (Phaeophyceae), whereas Red algae store Floridean starch.",
+      "hi": "मैनिटोल भूरे शैवाल (Phaeophyceae) का संचित भोजन है, लाल शैवाल का नहीं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mannitol is an alcoholic sugar derivative that serves as a primary stored carbohydrate reserve in <b>brown algae (Phaeophyceae)</b>, not in red algae.<br>• <b>Mechanism / Key Facts:</b> Red algae (Rhodophyceae) store their photosynthetic reserves as <b>Floridean starch</b>, which chemically resembles amylopectin and glycogen in structure. Brown algae store food as complex carbohydrates like <b>Laminarin and Mannitol</b>.<br>• <b>Exam Application:</b> BPSC, NEET, and SSC frequently test algal classification based on cell wall composition (cellulose + algin in brown algae vs cellulose + pectin + polysulphate esters in red algae) and photosynthetic pigments (Fucoxanthin in brown vs r-Phycoerythrin in red).",
+      "hi": "• <b>अवधारणा:</b> मैनिटोल एक अल्कोहल आधारित शर्करा यौगिक है जो <b>भूरे शैवाल (Phaeophyceae)</b> का मुख्य संचित खाद्य भंडार है, न कि लाल शैवाल का।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> लाल शैवाल (Rhodophyceae) अपना भोजन <b>फ़्लोरिडियन स्टार्च</b> के रूप में संचित करते हैं, जिसकी संरचना एमाइलोपेक्टिन और ग्लाइकोजन जैसी होती है। भूरे शैवाल अपना भोजन <b>लैमिनेरिन और मैनिटोल</b> के रूप में सहेजते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, NEET और SSC की परीक्षाओं में शैवाल का वर्गीकरण (जैसे भूरे शैवाल में फ्यूकोज़ैंथिन वर्णक तथा लाल शैवाल में r-फ़ाइकोएरिथ्रिन वर्णक) पर आधारित प्रश्न बार-बार पूछे जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Algin is produced by algae):</b> Statement is correct. Hydrocolloids like algin (alginate) are extracted from brown algae (e.g., <i>Laminaria</i>, <i>Sargassum</i>) and are widely used as thickening agents in food and pharmaceuticals.<br>• <b>Option B (Agar-agar is obtained from Gracilaria):</b> Statement is correct. Agar-agar is a gel-forming hydrocolloid extracted from red algae like <i>Gracilaria</i> and <i>Gelidium</i>, essential for tissue culture and solidifying culture media.<br>• <b>Option D (Chlorella is used as space food):</b> Statement is correct. <i>Chlorella</i> and <i>Spirulina</i> are unicellular green algae rich in proteins (50-60%) and are taken by astronauts as dietary supplements in space missions.",
+      "hi": "• <b>विकल्प A (एल्गिन शैवाल द्वारा निर्मित होता है):</b> यह कथन सत्य है। एल्गिन एक हाइड्रोकोलॉइड है जो भूरे शैवाल (जैसे <i>Laminaria</i>) की कोशिका भित्ति से प्राप्त होता है और खाद्य प्रसंस्करण में उपयोग होता है।<br>• <b>विकल्प B ('अगर अगर' ग्रेसिलेरिया से उत्पन्न होता है):</b> यह कथन सत्य है। अगर-अगर (Agar-agar) लाल शैवाल जैसे <i>Gracilaria</i> और <i>Gelidium</i> से निकाला जाता है, जिसका उपयोग बायोटेक लैब और जेली बनाने में होता है।<br>• <b>विकल्प D (क्लोरेला का उपयोग अंतरिक्ष भोजन में किया जाता है):</b> यह कथन सत्य है। <i>Chlorella</i> एक एककोशिकीय हरा शैवाल है जो प्रोटीन और विटामिन से भरपूर होता है, जिसे अंतरिक्ष यात्री भोजन के रूप में उपयोग करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chlorophyceae (Green Algae):</b> Major pigment is Chlorophyll a and b; stored food is Starch; cell wall made of Cellulose.<br>• <b>Phaeophyceae (Brown Algae):</b> Major pigments are Chlorophyll a, c and Fucoxanthin; stored food is Laminarin and Mannitol; cell wall made of Cellulose and Algin.<br>• <b>Rhodophyceae (Red Algae):</b> Major pigments are Chlorophyll a, d and r-Phycoerythrin; stored food is Floridean Starch; cell wall contains Cellulose, Pectin, and Polysulphate esters.<br><b>Confusion Killer:</b><br>• <b>Mannitol & Laminarin</b> (Brown Algae stored food) vs <b>Floridean Starch</b> (Red Algae stored food) vs <b>True Starch</b> (Green Algae & Higher Plants stored food).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Agar-Agar and Algin Source Trap</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Students often swap the algal origins, assuming Algin comes from Red Algae and Agar-Agar from Brown Algae.<br><b>Reality:</b> <b>Agar-Agar and Carrageenan</b> are extracted from <b>Red Algae</b> (<i>Gelidium</i>, <i>Gracilaria</i>), whereas <b>Algin</b> is extracted from <b>Brown Algae</b> (<i>Laminaria</i>, <i>Sargassum</i>).<br><b>Trap 2: Iodine Extraction Source</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Believing Iodine is extracted from red algae or unicellular green algae.<br><b>Reality:</b> Commercial iodine is extracted abundantly from marine <b>Brown Algae</b> (Kelp / <i>Laminaria</i>).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>क्लोरोफ़ाइसी (हरा शैवाल):</b> मुख्य वर्णक क्लोरोफ़िल a और b; संचित भोजन स्टार्च; कोशिका भित्ति सेल्यूलोज़ की बनी होती है।<br>• <b>फ़ियोफ़ाइसी (भूरा शैवाल):</b> मुख्य वर्णक क्लोरोफ़िल a, c और फ्यूकोज़ैंथिन; संचित भोजन लैमिनेरिन और मैनिटोल; कोशिका भित्ति सेल्यूलोज़ और एल्गिन की बनी होती है।<br>• <b>रोडोफ़ाइसी (लाल शैवाल):</b> मुख्य वर्णक क्लोरोफ़िल a, d और r-फ़ाइकोएरिथ्रिन; संचित भोजन फ़्लोरिडियन स्टार्च; कोशिका भित्ति सेल्यूलोज़, पेक्टिन व पॉलीसल्फ़ेट एस्टर की बनी होती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मैनिटोल और लैमिनेरिन</b> (भूरे शैवाल का संचित भोजन) बनाम <b>फ़्लोरिडियन स्टार्च</b> (लाल शैवाल का संचित भोजन) बनाम <b>वास्तविक स्टार्च</b> (हरे शैवाल व पौधों का भोजन)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'अगर-अगर' और एल्गिन का स्रोत भ्रम</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> छात्र अक्सर मान लेते हैं कि एल्गिन लाल शैवाल से और अगर-अगर भूरे शैवाल से मिलता है।<br><b>सत्य:</b> <b>अगर-अगर (Agar-agar) और कैरागीनन</b> केवल <b>लाल शैवाल</b> (<i>Gracilaria</i>, <i>Gelidium</i>) से मिलते हैं, जबकि <b>एल्गिन</b> <b>भूरे शैवाल</b> से मिलता है।<br><b>ट्रैप 2: आयोडीन का व्यावसायिक स्रोत</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> यह सोचना कि आयोडीन लाल या हरे शैवाल से प्राप्त होता है।<br><b>सत्य:</b> आयोडीन मुख्य रूप से समुद्री <b>भूरे शैवाल (केल्प / <i>Laminaria</i>)</b> से निकाला जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The brown seaweed <i>Sargassum</i> forms floating mats so vast in the North Atlantic Ocean that an entire region, the Sargasso Sea, is named after it—and it is the only sea in the world that has no coastline!",
+      "hi": "उत्तरी अटलांटिक महासागर में <i>Sargassum</i> नामक भूरे शैवाल के इतने विशाल तैरते हुए मैदान हैं कि उस पूरे समुद्री क्षेत्र का नाम 'सरगासो सागर' रखा गया है—और यह दुनिया का एकमात्र ऐसा सागर है जिसकी कोई तटरेखा नहीं है!"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_106",
+    "subject": "Science",
+    "topic": "Human Nervous, Endocrine & Excretory Systems",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Glycogen is mainly stored in which human organs?",
+      "hi": "ग्लाइकोजन मुख्यतः मानव के किन अंगों में संग्रहित होता है?"
+    },
+    "options": {
+      "en": [
+        "Kidneys and lungs",
+        "Liver and muscles",
+        "Skin and bones",
+        "Brain and spinal cord"
+      ],
+      "hi": [
+        "गुर्दे और फेफड़े",
+        "यकृत और मांसपेशियाँ",
+        "त्वचा और हड्डियाँ",
+        "मस्तिष्क और मेरुरज्जु"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "Excess glucose in humans is stored as glycogen primarily in the liver and skeletal muscles.",
+      "hi": "मानव शरीर में ग्लाइकोजन मुख्यतः यकृत (Liver) और मांसपेशियों में संग्रहित होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Glycogen is a branched polymer of glucose (animal starch) that serves as the primary short-term energy storage molecule in humans.<br>• <b>Mechanism / Key Facts:</b> High blood glucose triggers insulin secretion from pancreas beta-cells, initiating <b>glycogenesis</b> to store glucose as glycogen. The <b>liver</b> stores ~100g of glycogen (used to maintain blood glucose levels during fasting), while <b>skeletal muscles</b> store ~400g (used locally for muscle contraction energy).<br>• <b>Exam Application:</b> Frequently targeted in BPSC and SSC exams regarding metabolic pathways (glycogenesis, glycogenolysis), pancreatic hormones (insulin vs glucagon), and organ functions.",
+      "hi": "• <b>अवधारणा:</b> ग्लाइकोजन ग्लूकोज का एक बहुशाखित बहुलक (जंतु स्टार्च) है जो मानव शरीर में ऊर्जा के त्वरित और अल्पकालिक भंडारण का मुख्य माध्यम है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भोजन के बाद रक्त में ग्लूकोज बढ़ने पर इंसुलिन हार्मोन <b>ग्लाइकोजेनेसिस</b> प्रक्रिया शुरू करता है। <b>यकृत (Liver)</b> लगभग 100 ग्राम ग्लाइकोजन संचित करता है (जो पूरे शरीर में शर्करा स्तर बनाए रखता है), जबकि <b>कंकाल मांसपेशियाँ (Muscles)</b> लगभग 400 ग्राम ग्लाइकोजन संचित करती हैं (जो केवल मांसपेशियों की गतिविधि में काम आता है)।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC और RRB में उपापचयी प्रक्रियाओं (ग्लाइकोजेनेसिस व ग्लाइकोजीनोलीसिस) और अग्न्याशय के हार्मोन (इंसुलिन व ग्लुकागोन) पर आधारित प्रश्न बार-बार आते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Kidneys and lungs):</b> Lungs function in gas exchange (O₂/CO₂), and kidneys filter metabolic waste (urea); neither serves as a main glycogen storage organ.<br>• <b>Option C (Skin and bones):</b> Skin acts as a protective epithelial barrier and site of vitamin D synthesis, while bones store minerals like Calcium and Phosphorus (hydroxyapatite), not glycogen.<br>• <b>Option D (Brain and spinal cord):</b> The central nervous system depends on a continuous supply of circulating blood glucose (via GLUT1 transporters) and stores virtually zero glycogen reserve.",
+      "hi": "• <b>विकल्प A (गुर्दे और फेफड़े):</b> फेफड़े गैसों के विनिमय (O₂/CO₂) का काम करते हैं और गुर्दे अपशिष्ट पदार्थों को छानते हैं; ये ग्लाइकोजन के मुख्य संचायक अंग नहीं हैं।<br>• <b>विकल्प C (त्वचा और हड्डियाँ):</b> त्वचा सुरक्षात्मक आवरण है तथा हड्डियाँ कैल्शियम और फ़ॉस्फ़ोरस खनिजों का संचय करती हैं, ग्लाइकोजन का नहीं।<br>• <b>विकल्प D (मस्तिष्क और मेरुरज्जु):</b> केंद्रीय तंत्रिका तंत्र लगातार रक्त में बहने वाले ग्लूकोज पर निर्भर रहता है और इसमें ग्लाइकोजन का नगण्य संचय होता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Glycogenesis:</b> Conversion of excess glucose into glycogen stimulated by <b>Insulin</b> (produced by beta-cells of Islets of Langerhans).<br>• <b>Glycogenolysis:</b> Breakdown of stored glycogen into glucose-6-phosphate or glucose stimulated by <b>Glucagon</b> (alpha-cells) and <b>Epinephrine</b> (adrenaline).<br>• <b>Muscle Glycogen Limitation:</b> Skeletal muscle lacks the enzyme <b>Glucose-6-phosphatase</b>, meaning muscle glycogen cannot directly release free glucose into the bloodstream; it is strictly used by the muscle cell itself via glycolysis.<br><b>Confusion Killer:</b><br>• <b>Liver Glycogen</b> (Maintains systemic blood glucose for the entire body; lasts ~12-18 hours of fasting) vs <b>Muscle Glycogen</b> (Used strictly for local muscle work; cannot release free glucose into blood) vs <b>Adipose Tissue</b> (Stores long-term energy as Triglycerides/fats).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Muscle Glycogen Cannot Raise Blood Sugar</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Candidates assume muscle glycogen breaks down during fasting to raise blood sugar level.<br><b>Reality:</b> Only <b>liver glycogen</b> can raise blood glucose levels because muscles lack <i>Glucose-6-phosphatase</i> enzyme.<br><b>Trap 2: Animal Starch Identity</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Confusing plant storage polysaccharide (Starch/Amylose) with animal storage polysaccharide.<br><b>Reality:</b> <b>Glycogen</b> is called 'Animal Starch' because its structure is similar to amylopectin but much more highly branched.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ग्लाइकोजेनेसिस:</b> <b>इंसुलिन</b> (अग्न्याशय की बीटा-कोशिकाओं से स्रावित) के प्रभाव में ग्लूकोज का ग्लाइकोजन में बदलना।<br>• <b>ग्लाइकोजीनोलीसिस:</b> <b>ग्लुकागोन</b> (अल्फ़ा-कोशिकाओं से) और <b>एड्रेनालिन</b> के प्रभाव में संचित ग्लाइकोजन का पुनः ग्लूकोज में टूटना।<br>• <b>मांसपेशी ग्लाइकोजन की सीमा:</b> मांसपेशियों की कोशिकाओं में <b>ग्लूकोज-6-फ़ॉस्फ़ेटेज़</b> एंजाइम नहीं होता, इसलिए मांसपेशी का ग्लाइकोजन रक्त में ग्लूकोज मुक्त नहीं कर सकता।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>यकृत ग्लाइकोजन</b> (पूरे शरीर के रक्त शर्करा को नियंत्रित करता है) बनाम <b>मांसपेशी ग्लाइकोजन</b> (केवल मांसपेशी के स्थानीय कार्य के लिए प्रयुक्त) बनाम <b>वसा ऊतक (Adipose Tissue)</b> (दीर्घकालिक वसा भंडारण)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मांसपेशी ग्लाइकोजन रक्त शर्करा नहीं बढ़ाता</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र सोचते हैं कि उपवास के दौरान मांसपेशियों में जमा ग्लाइकोजन टूटकर रक्त शर्करा बढ़ाता है।<br><b>सत्य:</b> केवल <b>यकृत (Liver) का ग्लाइकोजन</b> ही रक्त शर्करा बढ़ा सकता है क्योंकि मांसपेशियों में <i>ग्लूकोज-6-फ़ॉस्फ़ेटेज़</i> एंजाइम अनुपस्थित होता है।<br><b>ट्रैप 2: 'जंतु स्टार्च' (Animal Starch) का नाम</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> पौधों के संचित भोजन (स्टार्च) और जंतुओं के संचित भोजन में भ्रम होना।<br><b>सत्य:</b> <b>ग्लाइकोजन</b> को ही 'जंतु स्टार्च' कहा जाता है क्योंकि इसकी संरचना पौधों के एमाइलोपेक्टिन से अत्यधिक मिलती-जुलती और अत्यधिक शाखित होती है।"
+    },
+    "didYouKnow": {
+      "en": "While plant starch is stored as separate amylose and amylopectin granules, glycogen in animal liver cells forms dense, rose-like clusters called 'alpha-rosettes' visible clearly under electron microscopes!",
+      "hi": "जबकि पौधों में स्टार्च अलग-अलग कणों में जमा होता है, जंतुओं की यकृत कोशिकाओं में ग्लाइकोजन गुलाब के फूल की तरह घने गुच्छों में जमा होता है जिन्हें इलेक्ट्रॉन माइक्रोस्कोप के नीचे 'अल्फ़ा-रोज़ेट्स' (Alpha-rosettes) कहा जाता है!"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_115",
+    "subject": "Science",
+    "topic": "Biotechnology & Microorganisms",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Who discovered the process of Fermentation?",
+      "hi": "किण्वन प्रक्रिया की खोज किसने की?"
+    },
+    "options": {
+      "en": [
+        "Joseph Lister",
+        "Ernst Haeckel",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "hi": [
+        "जोसेफ लिस्टर",
+        "अर्नस्ट हेकेल",
+        "लुई पाश्चर",
+        "रॉबर्ट कोच"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Louis Pasteur discovered fermentation in 1857.",
+      "hi": "लुई पाश्चर ने किण्वन (Fermentation) प्रक्रिया की खोज की थी।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fermentation is an anaerobic biochemical breakdown of organic substrates (such as carbohydrates into alcohol or organic acids) discovered as a biological process in 1857 by the French chemist and microbiologist <b>Louis Pasteur</b>.<br>• <b>Mechanism / Key Facts:</b> Pasteur conclusively proved that fermentation is not purely chemical decay (as claimed by Justus von Liebig) but a metabolic activity driven by living microorganisms, famously stating that <i>'fermentation is life without air'</i>.<br>• <b>Exam Application:</b> Pasteur's research also established that yeast converts sugars into ethanol and CO₂ in brewing, whereas contamination by lactic acid bacteria turns wine sour, leading directly to the invention of <b>pasteurization</b>.",
+      "hi": "• <b>अवधारणा:</b> किण्वन (Fermentation) एक अवायवीय (anaerobic) जैव-रासायनिक प्रक्रिया है जिसमें सूक्ष्मजीव शर्करा को अल्कोहल या कार्बनिक अम्लों में बदलते हैं; इसे एक जैविक प्रक्रिया के रूप में 1857 में फ्रांसीसी वैज्ञानिक <b>लुई पाश्चर</b> ने खोजा था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> पाश्चर ने साबित किया कि किण्वन कोई रासायनिक अपघटन नहीं है (जैसा कि लिबिग का मानना था), बल्कि यह जीवित सूक्ष्मजीवों (यीस्ट) द्वारा की जाने वाली उपापचयी क्रिया है; उन्होंने इसे <i>'बिना हवा का जीवन'</i> कहा।<br>• <b>परीक्षा अनुप्रयोग:</b> पाश्चर के शोध ने सिद्ध किया कि यीस्ट शर्करा को एथिल अल्कोहल और CO₂ में बदलता है, जबकि लैक्टिक बैक्टीरिया के संक्रमण से शराब खट्टी हो जाती है; इसी शोध से आगे चलकर <b>पाश्चुरीकरण (Pasteurization)</b> तकनीक का जन्म हुआ।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Joseph Lister):</b> Wrong; British surgeon Joseph Lister is celebrated as the Father of Antiseptic Surgery for introducing carbolic acid (phenol) to sterilize surgical instruments and wounds.<br>• <b>Option B (Ernst Haeckel):</b> Wrong; German zoologist Ernst Haeckel coined the terms 'Ecology' (1866), 'Phylum', and 'Protista', and formulated the biogenetic law ('ontogeny recapitulates phylogeny').<br>• <b>Option D (Robert Koch):</b> Wrong; Robert Koch founded modern bacteriology by isolating causative agents of anthrax, tuberculosis (<i>Mycobacterium tuberculosis</i>), and cholera, formulating Koch's Postulates.",
+      "hi": "• <b>विकल्प A (जोसेफ लिस्टर):</b> गलत है; ब्रिटिश सर्जन जोसेफ लिस्टर को 'एंटीसेप्टिक सर्जरी का जनक' कहा जाता है, जिन्होंने शल्य चिकित्सा उपकरणों और घावों को रोगाणुरहित करने के लिए कार्बोलिक एसिड (फ़ीनॉल) का प्रयोग शुरू किया था।<br>• <b>विकल्प B (अर्नस्ट हेकेल):</b> गलत है; जर्मन जीवविज्ञानी अर्नस्ट हेकेल ने 1866 में 'इकोलॉजी' (पारिस्थितिकी), 'फाइलम' और 'प्रोटिस्टा' शब्द दिए तथा पुनरावर्तन सिद्धांत प्रस्तुत किया।<br>• <b>विकल्प D (रॉबर्ट कोच):</b> गलत है; रॉबर्ट कोच आधुनिक जीवाणु विज्ञान के जनक हैं, जिन्होंने तपेदिक (टीबी), हैजा और एंथ्रेक्स के जीवाणुओं की खोज की और 'कोच के नियम' (Koch's Postulates) प्रतिपादित किए।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Key Types of Fermentation:</b> Alcoholic fermentation (carried out by yeast, converting glucose into ethanol + CO₂) and Lactic acid fermentation (carried out by <i>Lactobacillus</i> in curd and in human muscle cells during strenuous exercise).<br>• <b>Zymase Enzyme Discovery:</b> Eduard Buchner discovered in 1897 that cell-free yeast extracts containing the enzyme complex <b>zymase</b> can perform fermentation without living cells, winning the 1907 Nobel Prize.<br>• <b>Pasteur's Other Milestones:</b> Disproved spontaneous generation using swan-neck flasks, developed the rabies and anthrax vaccines, and introduced pasteurization.<br><b>Confusion Killer:</b><br>• <b>Discovery of Fermentation as a biological process:</b> Louis Pasteur (1857) vs <b>Cell-free Fermentation (Zymase enzyme):</b> Eduard Buchner (1897) vs <b>Father of Bacteriology:</b> Robert Koch.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Pasteur vs Buchner in Enzyme Fermentation Questions</b> [BPSC / CDS / SSC CGL]<br><b>Myth:</b> Attributing the discovery of fermentation enzymes (zymase) to Pasteur.<br><b>Reality:</b> Pasteur proved living yeast is required for natural fermentation; Eduard Buchner later proved that yeast's enzyme extract (<b>zymase</b>) can ferment sugar even in a cell-free environment.<br><b>Trap 2: Muscle Cramps Mechanism</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Believing muscle fatigue and cramps during sudden sprint running are caused by alcohol formation.<br><b>Reality:</b> Anaerobic respiration in human striated muscles produces <b>lactic acid</b> (not ethanol), lowering intracellular pH and triggering cramps.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>किण्वन के मुख्य प्रकार:</b> अल्कोहॉलीय किण्वन (यीस्ट द्वारा ग्लूकोज को एथेनॉल + CO₂ में बदलना) और लैक्टिक अम्ल किण्वन (दही में <i>लैक्टोबैसिलस</i> द्वारा और अत्यधिक व्यायाम के दौरान मानव मांसपेशियों में)।<br>• <b>जाइमेस एंजाइम की खोज:</b> एडुआर्ड बुखनर ने 1897 में सिद्ध किया कि यीस्ट के अर्क में मौजूद <b>जाइमेस (Zymase)</b> एंजाइम जीवित कोशिका के बिना भी किण्वन कर सकता है (1907 का नोबेल पुरस्कार)।<br>• <b>पाश्चर की अन्य ऐतिहासिक खोजें:</b> स्वतः जननवाद (Spontaneous Generation) का खंडन, रेबीज और एंथ्रेक्स के टीकों का विकास, तथा पाश्चुरीकरण विधि का आविष्कार।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>किण्वन प्रक्रिया (जीवित यीस्ट द्वारा):</b> लुई पाश्चर (1857) बनाम <b>कोशिका-मुक्त किण्वन (जाइमेस एंजाइम):</b> एडुआर्ड बुखनर (1897) बनाम <b>जीवाणु विज्ञान के जनक:</b> रॉबर्ट कोच।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पाश्चर बनाम बुखनर का अंतर</b> [BPSC / CDS / SSC CGL]<br><b>भ्रम:</b> किण्वन एंजाइम (जाइमेस) की खोज का श्रेय भी लुई पाश्चर को दे देना।<br><b>सत्य:</b> पाश्चर ने साबित किया कि प्राकृतिक किण्वन जीवित सूक्ष्मजीवों से होता है; जबकि एडुआर्ड बुखनर ने दिखाया कि जीवित कोशिका के बिना केवल एंजाइम (जाइमेस) भी किण्वन कर सकता है।<br><b>ट्रैप 2: मांसपेशियों में ऐंठन का कारण</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> अत्यधिक दौड़ने पर मांसपेशियों में थकान अल्कोहल बनने से होती है।<br><b>सत्य:</b> मानव कंकाल की मांसपेशियों में अवायवीय श्वसन से <b>लैक्टिक अम्ल</b> जमा होता है (अल्कोहल नहीं), जिससे ऐंठन और दर्द होता है।"
+    },
+    "didYouKnow": {
+      "en": "Louis Pasteur was initially hired by French industrialist M. Bigo in 1856 to investigate why vats of beetroot alcohol were turning into sour beetroot vinegar—a commercial crisis that led directly to Pasteur identifying lactic acid bacteria and unraveling the secret of fermentation.",
+      "hi": "1856 में फ्रांसीसी उद्योगपति एम. बिगो ने लुई पाश्चर को यह पता लगाने का काम सौंपा था कि चुकंदर से बनने वाली शराब खट्टी होकर सिरके में क्यों बदल रही थी—इसी औद्योगिक समस्या को सुलझाते हुए पाश्चर ने लैक्टिक बैक्टीरिया और किण्वन के रहस्य की खोज की।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_139",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "exams": [
+      "BPSC",
+      "BPSC ASO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which of the following is a primary treatment for water pollution (sewage)?",
+      "hi": "जल प्रदूषण के लिए निम्नलिखित में से कौन-सा प्राथमिक उपचार है?"
+    },
+    "options": {
+      "en": [
+        "Activated sludge method",
+        "Removal of nitrates",
+        "Trickling filter method",
+        "Sedimentation"
+      ],
+      "hi": [
+        "स्लज विधि",
+        "नाइट्रेट्स का निष्कासन",
+        "ट्रिकलिंग फिल्टर विधि",
+        "तलछट प्रक्रिया (Sedimentation)"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Primary sewage treatment involves physical removal of particles through filtration and sedimentation.",
+      "hi": "तलछट प्रक्रिया (Sedimentation) अपशिष्ट जल के प्राथमिक उपचार का हिस्सा है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Primary Sewage Treatment):</b> Primary treatment is the initial, purely <b>physical (mechanical)</b> stage of wastewater purification that separates floating and settleable solids from raw sewage without using microbes or chemicals, making<br>• <b>Option D (Sedimentation)</b> correct.<br>• <b>Mechanism / Key Facts:</b> According to NCERT Class 12 Biology, primary treatment involves two sequential physical steps: first, <b>Sequential Filtration</b> through wire-mesh screens removes large floating debris (plastics, rags); second, <b>Grit Removal & Sedimentation</b> in settling tanks allows heavy soil, sand, and small pebbles to sink to the bottom by gravity as <b>primary sludge</b>, while the upper liquid flows out as <b>primary effluent</b>.<br>• <b>Exam Application:</b> Primary treatment removes roughly 50–60% of suspended solids and about 25–35% of Biochemical Oxygen Demand (BOD), preparing the effluent for aerobic biological digestion in the secondary stage.",
+      "hi": "• <b>अवधारणा (प्राथमिक वाहित मल उपचार):</b> प्राथमिक उपचार अपशिष्ट जल शुद्धिकरण का पहला, पूर्णतः <b>भौतिक (यांत्रिक)</b> चरण है जिसमें बिना किसी सूक्ष्मजीव या रसायन के केवल तैरते और भारी ठोस कणों को अलग किया जाता है; अतः<br>• <b>विकल्प D (तलछट प्रक्रिया / Sedimentation)</b> सही है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> NCERT जीवविज्ञान के अनुसार इसमें दो क्रमिक भौतिक चरण होते हैं: पहला, <b>क्रमिक निस्यंदन (Filtration)</b> जिसमें जालियों से प्लास्टिक व कचरा छनता है; दूसरा, <b>अवसादन (Sedimentation)</b> जिसमें गुरुत्वाकर्षण से मिट्टी, रेत और छोटे कंकड़ टैंक की तली में <b>प्राथमिक आपंक (Primary Sludge)</b> के रूप में बैठ जाते हैं, और ऊपर का द्रव <b>प्राथमिक बहिःस्राव (Primary Effluent)</b> कहलाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> प्राथमिक उपचार से लगभग 50–60% निलंबित ठोस और 25–35% BOD (जैविक ऑक्सीजन माँग) कम हो जाती है, जिसके बाद जल को द्वितीयक जैविक उपचार में भेजा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Activated sludge method):</b> This is a <b>secondary (biological)</b> treatment where aerobic bacteria and fungi form 'flocs' inside aeration tanks to digest organic matter and sharply cut BOD; settled flocs form activated sludge.<br>• <b>Option B (Removal of nitrates):</b> Removing dissolved nutrients like nitrates and phosphates (to prevent eutrophication) along with heavy metals or pathogens is a <b>tertiary (advanced chemical/biological)</b> treatment.<br>• <b>Option C (Trickling filter method):</b> This is a <b>secondary (biological)</b> treatment in which primary effluent is sprayed over a bed of rocks or plastic media coated with a microbial biofilm that aerobically decomposes organic waste.",
+      "hi": "• <b>विकल्प A (सक्रियित स्लज विधि):</b> यह एक <b>द्वितीयक (जैविक)</b> उपचार है जहाँ वातन टैंक (Aeration Tank) में वायवीय जीवाणु व कवक 'ऊर्णक' (Flocs) बनाकर कार्बनिक कचरा पचाते हैं और BOD घटाते हैं।<br>• <b>विकल्प B (नाइट्रेट्स का निष्कासन):</b> जल से घुले हुए नाइट्रेट्स, फॉस्फेट्स (जो सुपोषण/Eutrophication बढ़ाते हैं) तथा भारी धातुओं को हटाना <b>तृतीयक (उन्नत रासायनिक/जैविक)</b> उपचार का हिस्सा है।<br>• <b>विकल्प C (ट्रिकलिंग फिल्टर विधि):</b> यह भी एक <b>द्वितीयक (जैविक)</b> उपचार है जिसमें पत्थरों या माध्यम के बिस्तर पर बनी सूक्ष्मजीवी परत (Biofilm) के ऊपर प्राथमिक बहिःस्राव को छिड़ककर जैविक अपघटन किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three Stages of Sewage Treatment Plant (STP):</b> (1) <b>Primary (Physical):</b> Screening, grit chamber, and sedimentation → removes debris and grit; (2) <b>Secondary (Biological):</b> Aeration tanks (flocs), activated sludge, trickling filters, oxidation ponds → removes dissolved organic matter and reduces BOD; (3) <b>Tertiary (Chemical/Advanced):</b> Nitrates/phosphates removal, RO, chlorination, UV/ozone disinfection → makes water reusable or safe for release.<br>• <b>Anaerobic Sludge Digester & Biogas:</b> In secondary treatment, excess activated sludge is pumped into anaerobic sludge digesters where methanogenic bacteria digest flocs and produce <b>biogas</b> (CH₄, H₂S, CO₂).<br><b>Confusion Killer:</b><br>• <b>BOD vs COD:</b> <b>BOD (Biochemical Oxygen Demand)</b> measures oxygen required by <b>microbes</b> to decompose biodegradable organic waste (tested over 5 days at 20 °C); <b>COD (Chemical Oxygen Demand)</b> uses strong chemical oxidants (K₂Cr₂O₇) to measure total biodegradable plus non-biodegradable oxidizable matter, so <b>COD is always ≥ BOD</b>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Primary Sludge vs Activated Sludge</b> [BPSC / NEET / CDS]<br><b>Myth:</b> Students mix up primary sludge and activated sludge, thinking both are formed by bacteria.<br><b>Reality:</b> <b>Primary sludge</b> consists purely of settled physical solids (grit, soil, pebbles) from primary sedimentation, whereas <b>activated sludge</b> consists of living microbial flocs settled after secondary aeration.<br><b>Trap 2: High BOD vs Dissolved Oxygen (DO)</b> [BPSC / SSC]<br><b>Myth:</b> High BOD means high oxygen availability in river water.<br><b>Reality:</b> High BOD indicates <b>heavy organic pollution</b> and causes <b>low Dissolved Oxygen (DO)</b>—leading to fish death, as clean river water typically has BOD < 5 mg/L.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वाहित मल उपचार के तीन चरण:</b> (1) <b>प्राथमिक (भौतिक):</b> छनाई, ग्रिट चैंबर व अवसादन → ठोस कचरा व रेत अलग; (2) <b>द्वितीयक (जैविक):</b> वातन टैंक (Flocs), सक्रियित स्लज, ट्रिकलिंग फ़िल्टर → कार्बनिक पदार्थों का अपघटन और BOD में भारी कमी; (3) <b>तृतीयक (रासायनिक/उन्नत):</b> नाइट्रेट/फॉस्फेट हटाना, क्लोरीनीकरण, UV/ओज़ोन द्वारा रोगाणुनाशन।<br>• <b>अवायवीय आपंक संपाचित्र (Anaerobic Sludge Digester):</b> द्वितीयक उपचार से बचा सक्रियित स्लज बंद टैंकों में भेजा जाता है जहाँ अवायवीय जीवाणु इसे पचाकर <b>बायोगैस</b> (CH₄, H₂S, CO₂) बनाते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>BOD बनाम COD:</b> <b>BOD</b> केवल जैव-अपघटनीय (Biodegradable) कचरे को पचाने में सूक्ष्मजीवों द्वारा ली गई ऑक्सीजन है (मानक जाँच: 20 °C पर 5 दिन), जबकि <b>COD</b> प्रबल रसायन (K₂Cr₂O₇) द्वारा जैव-अपघटनीय और गैर-अपघटनीय दोनों कचरे का माप है; इसलिए <b>COD हमेशा ≥ BOD</b> होता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्राथमिक स्लज बनाम सक्रियित स्लज</b> [BPSC / NEET / CDS]<br><b>भ्रम:</b> छात्र दोनों प्रकार के स्लज को जीवाणुओं से बना मान लेते हैं।<br><b>सत्य:</b> <b>प्राथमिक स्लज</b> केवल भौतिक रूप से बैठी मिट्टी, रेत और कंकड़ का जमाव है, जबकि <b>सक्रियित स्लज</b> द्वितीयक वातन के बाद तली में बैठे जीवित सूक्ष्मजीवी ऊर्णकों (Flocs) का समूह है।<br><b>ट्रैप 2: उच्च BOD का गलत अर्थ</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र उच्च BOD को नदी में अधिक घुली ऑक्सीजन (DO) का संकेत समझ लेते हैं।<br><b>सत्य:</b> उच्च BOD का अर्थ <b>अधिक कार्बनिक प्रदूषण</b> और पानी में <b>घटती हुई घुली ऑक्सीजन (DO)</b> है, जिससे मछलियाँ मरने लगती हैं।"
+    },
+    "didYouKnow": {
+      "en": "The Activated Sludge Process was invented in 1914 by British engineers Edward Ardern and William T. Lockett in Manchester—and instead of patenting it commercially, they published it openly for public health. Combined with India's Ganga Action Plan (1985) and Namami Gange, modern STPs measure success using the drop in BOD and faecal coliform counts.",
+      "hi": "सक्रियित स्लज विधि का आविष्कार 1914 में मैनचेस्टर (ब्रिटेन) के इंजीनियरों एडवर्ड आर्डेन और विलियम टी. लॉकेट ने किया था, और उन्होंने जन-स्वास्थ्य के हित में इसका पेटेंट कराए बिना इसे सार्वजनिक कर दिया। भारत में गंगा एक्शन प्लान (1985) और नमामि गंगे के तहत आधुनिक सीवेज ट्रीटमेंट प्लांटों की सफलता BOD और फीकल कॉलीफॉर्म जीवाणुओं की संख्या में कमी से मापी जाती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_3",
+    "subject": "Science",
+    "topic": "Ecology, Agriculture & Applied Biology",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The realized niche of an organism is:",
+      "hi": "किसी जीव का वास्तविक निकेत (Realized niche) है:"
+    },
+    "options": {
+      "en": [
+        "the life pattern that the organism actually assumes",
+        "the habitat of a species within a community resulting from clumping",
+        "the habitat that exists in nature as opposed to the ideal",
+        "the area a species can occupy in the face of exploitive competition"
+      ],
+      "hi": [
+        "जीव द्वारा वास्तव में अपनाई गई जीवन पद्धति",
+        "समूहीकरण से उत्पन्न समुदाय के भीतर किसी प्रजाति का आवास",
+        "आदर्श के विपरीत प्रकृति में विद्यमान आवास",
+        "वह क्षेत्र जहाँ कोई प्रजाति शोषणकारी प्रतिस्पर्धा के दौरान कब्ज़ा कर सकती है"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In ecology, an organism's <b>niche</b> is not merely where it lives, but its complete functional role and lifestyle—what it eats, when it is active, what abiotic range it tolerates, and how it interacts with other species. While the <i>fundamental niche</i> is the theoretical maximum role possible without rivals, the <b>realized niche</b> is the actual life pattern the organism assumes in nature (Option A).<br>• <b>Mechanism / Key Facts:</b> Under real field conditions, biotic constraints—primarily <b>interspecific competition</b>, <b>predation</b>, <b>parasitism</b>, and mutualisms—prevent a species from exploiting its entire physiological tolerance range. Consequently, the realized niche is typically a narrower, actual subset of the fundamental niche, reflecting real resource use, timing, and microhabitat occupation.<br>• <b>Exam Application:</b> In BPSC/State PCS ecology MCQs, eliminate choices that reduce 'niche' strictly to physical space ('habitat', 'area') or a single mechanism ('clumping', 'only exploitative competition'); select the choice that captures the organism's <b>actual lived ecological pattern</b>.",
+      "hi": "• <b>अवधारणा:</b> पारिस्थितिकी में किसी जीव का <b>निकेत (Niche)</b> केवल उसके रहने का स्थान नहीं है, बल्कि उसकी संपूर्ण कार्यात्मक भूमिका और जीवन पद्धति है—वह क्या खाता है, कब सक्रिय रहता है, किन अजैविक परिस्थितियों को सहता है और अन्य जीवों से कैसे अंतःक्रिया करता है। जहाँ <i>मौलिक निकेत (Fundamental Niche)</i> प्रतिस्पर्धा-रहित सैद्धांतिक अधिकतम सीमा है, वहीं <b>वास्तविक निकेत (Realized Niche)</b> प्रकृति में जीव द्वारा वास्तव में अपनाई गई जीवन पद्धति है (विकल्प A)।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> वास्तविक प्राकृतिक परिवेश में जैविक दबाव—विशेषकर <b>अंतरजातीय प्रतिस्पर्धा</b>, <b>परभक्षण (Predation)</b> और <b>परजीविता</b>—किसी प्रजाति को अपनी संपूर्ण सैद्धांतिक सहनशीलता सीमा का उपयोग करने से रोकते हैं। इसी कारण वास्तविक निकेत प्रायः मौलिक निकेत से छोटा होता है और वास्तविक संसाधन उपयोग तथा सूक्ष्म आवास को दर्शाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC/राज्य PCS के पारिस्थितिकी प्रश्नों में उन विकल्पों को हटा दें जो 'निकेत' को केवल भौतिक स्थान ('आवास', 'क्षेत्र') या केवल एक कारक ('समूहीकरण', 'केवल शोषणकारी प्रतिस्पर्धा') तक सीमित करते हैं; सही उत्तर सदैव जीव की <b>वास्तविक पारिस्थितिक भूमिका / जीवन पद्धति</b> होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (the habitat of a species within a community resulting from clumping):</b> Incorrect because 'clumping' describes a population's spatial <b>dispersion pattern</b> (clumped/aggregated, uniform, or random—e.g., wolf packs or herding ungulates), not its ecological niche or functional role.<br>• <b>Option C (the habitat that exists in nature as opposed to the ideal):</b> Incorrect because it confuses <b>niche</b> with <b>habitat</b>. A habitat is merely the physical address (e.g., pond or forest floor) where organisms live, whereas a realized niche encompasses the actual multidimensional life pattern, trophic role, and resource interactions—not just the physical habitat.<br>• <b>Option D (the area a species can occupy in the face of exploitive competition):</b> Incorrect because it narrows the definition both spatially (only an 'area') and causally (only 'exploitative competition', where species indirectly deplete a shared resource). In reality, a realized niche includes all functional behaviours and is shaped by interference competition, predation, disease, and mutualism too.",
+      "hi": "• <b>विकल्प B (समूहीकरण से उत्पन्न समुदाय के भीतर किसी प्रजाति का आवास):</b> गलत है क्योंकि 'समूहीकरण' (clumping) किसी समष्टि के स्थानिक <b>वितरण प्रतिरूप</b> (समूहित, एकसमान या यादृच्छिक—जैसे भेड़ियों के झुंड) को दर्शाता है, न कि पारिस्थितिक निकेत को।<br>• <b>विकल्प C (आदर्श के विपरीत प्रकृति में विद्यमान आवास):</b> गलत है क्योंकि यह <b>निकेत (Niche)</b> और <b>आवास (Habitat)</b> को एक ही मान लेता है। आवास केवल जीव का भौतिक पता (जैसे तालाब या जंगल का तल) है, जबकि वास्तविक निकेत उसकी संपूर्ण जीवन पद्धति, पोषण भूमिका और संसाधन उपयोग को समेटता है।<br>• <b>विकल्प D (वह क्षेत्र जहाँ कोई प्रजाति शोषणकारी प्रतिस्पर्धा के दौरान कब्ज़ा कर सकती है):</b> गलत है क्योंकि यह परिभाषा को केवल एक 'क्षेत्र' और केवल एक कारक ('शोषणकारी प्रतिस्पर्धा') तक सीमित कर देता है; वास्तविक निकेत परभक्षण, हस्तक्षेप प्रतिस्पर्धा, रोग और सहजीवन जैसे सभी जैविक कारकों से आकार पाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Gause's Competitive Exclusion Principle:</b> Proposed by G. F. Gause using <i>Paramecium aurelia</i> and <i>P. caudatum</i>, it states that two species competing for the exact same limiting resources cannot coexist indefinitely in the same niche—one outcompetes the other unless they differentiate their niches.<br>• <b>Resource Partitioning (Coexistence Strategy):</b> Species avoid competitive exclusion by dividing a shared resource along time, space, or food type—for example, MacArthur showed five species of North American warblers feeding in distinct height zones and branch layers of the same spruce tree.<br>• <b>Character Displacement:</b> When closely related species coexist in the same region (sympatry), natural selection exaggerates morphological differences (such as beak sizes in Darwin's finches in the Galápagos) to reduce niche overlap and competition.<br><b>Confusion Killer:</b><br>• <b>Habitat</b> (physical address where a species lives—e.g., coral reef or canopy) vs <b>Fundamental Niche</b> (full theoretical n-dimensional role and environmental range without rivals/predators) vs <b>Realized Niche</b> (smaller actual role/life pattern occupied in real ecosystems under competition and predation).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Treating Niche and Habitat as Synonyms</b> [BPSC / CDS / UPSC]<br><b>Myth:</b> Students often define ecological niche simply as the physical place where an organism lives.<br><b>Reality:</b> One habitat (e.g., a banyan tree) hosts dozens of species—ants, hornbills, epiphytes, squirrels—each performing a unique <b>niche</b> (profession/functional role). The classic exam analogy: 'Habitat is the address; Niche is the profession.'<br><b>Trap 2: Classic Barnacle Experiment Misinterpretation</b> [State PCS / CDS / Science Special]<br><b>Myth:</b> Aspirants assume an absent species from a lower zone simply cannot physiologically survive there.<br><b>Reality:</b> In Joseph Connell's rocky-shore experiment, the barnacle <i>Chthamalus</i> can survive in lower intertidal zones (fundamental niche), but the faster-growing competitor <i>Balanus</i> crowds it out, restricting <i>Chthamalus</i> to the upper rock zone (realized niche).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>गॉज़ का प्रतिस्पर्धी बहिष्करण सिद्धांत (Gause's Principle):</b> G. F. गॉज़ ने <i>पैरामीशियम ऑरेलिया</i> और <i>P. कॉडेटम</i> पर प्रयोग करके सिद्ध किया कि बिल्कुल समान सीमित संसाधनों के लिए प्रतिस्पर्धा करने वाली दो प्रजातियाँ एक ही निकेत में अनिश्चित काल तक साथ नहीं रह सकतीं—एक दूसरी को विस्थापित कर देती है।<br>• <b>संसाधन विभाजन (Resource Partitioning):</b> प्रजातियाँ प्रतिस्पर्धा से बचने के लिए भोजन के समय, स्थान या प्रकार को बाँट लेती हैं—जैसे मैकआर्थर ने दिखाया कि पाँच प्रकार के वार्बलर पक्षी एक ही स्प्रूस वृक्ष की अलग-अलग ऊँचाई और शाखाओं पर भोजन खोजकर साथ रहते हैं।<br>• <b>लक्षण विस्थापन (Character Displacement):</b> जब दो संबंधित प्रजातियाँ एक ही क्षेत्र (सिम्पैट्री) में रहती हैं, तो प्राकृतिक वरण उनके शारीरिक अंतर (जैसे गैलापागोस द्वीप की डार्विन फिंच पक्षियों की चोंच का आकार) को बढ़ा देता है ताकि निकेत ओवरलैप घटे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>आवास (Habitat)</b> (जीव का भौतिक पता—जैसे जंगल या प्रवाल भित्ति) बनाम <b>मौलिक निकेत (Fundamental Niche)</b> (प्रतिस्पर्धा/परभक्षण की अनुपस्थिति में सैद्धांतिक अधिकतम भूमिका) बनाम <b>वास्तविक निकेत (Realized Niche)</b> (जैविक दबावों के कारण प्रकृति में अपनाई गई सीमित वास्तविक जीवन पद्धति)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: निकेत और आवास को पर्यायवाची समझना</b> [BPSC / CDS / UPSC]<br><b>भ्रम:</b> छात्र अक्सर पारिस्थितिक निकेत को केवल उस भौतिक स्थान से जोड़ देते हैं जहाँ कोई जीव रहता है।<br><b>सत्य:</b> एक ही आवास (जैसे बरगद का पेड़) में चींटियाँ, पक्षी, ऑर्किड और गिलहरी साथ रहते हैं, पर सबका <b>निकेत</b> (कार्य/व्यवसाय) अलग होता है। सटीक परीक्षा सूत्र: 'आवास पता है, निकेत व्यवसाय है।'<br><b>ट्रैप 2: बार्नेकल प्रयोग की गलत व्याख्या</b> [State PCS / CDS / Science Special]<br><b>भ्रम:</b> छात्र मान लेते हैं कि निचले क्षेत्र से अनुपस्थित प्रजाति वहाँ के भौतिक तापमान/नमी को सहन नहीं कर सकती।<br><b>सत्य:</b> जोसेफ कॉनेल के चट्टानी-तट प्रयोग में <i>Chthamalus</i> बार्नेकल निचले ज्वारीय क्षेत्र में भी जीवित रह सकता है (मौलिक निकेत), किंतु बड़े प्रतिस्पर्धी <i>Balanus</i> द्वारा हटा दिए जाने से वह केवल ऊपरी क्षेत्र (वास्तविक निकेत) तक सीमित हो जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'niche' was first used ecologically by Joseph Grinnell (1917) for a bird's microhabitat and refined by Charles Elton (1927) around its food-web role; finally, G. Evelyn Hutchinson (1957) unified both ideas as an 'n-dimensional hypervolume' plotted across temperature, pH, prey size, and dozens of resource axes. That explains why even a slight climate shift can shrink a species' fundamental niche before competitors ever enter the picture.",
+      "hi": "पारिस्थितिकी में 'निकेत' शब्द का उपयोग सबसे पहले जोसेफ ग्रिनेल (1917) ने सूक्ष्म आवास के रूप में और फिर चार्ल्स एल्टन (1927) ने खाद्य-जाल की भूमिका के रूप में किया था। बाद में G. एवलिन हचिंसन (1957) ने इसे तापमान, pH और शिकार के आकार जैसे अनेक कारकों से बने 'n-आयामी हाइपरवॉल्यूम' (n-dimensional hypervolume) के रूप में परिभाषित किया—इसीलिए जलवायु में छोटा बदलाव भी प्रतिस्पर्धियों के आने से पहले ही किसी प्रजाति के मौलिक निकेत को सिकोड़ सकता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "q_1796741744223_10",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Assertion (A): Transpiration helps in the ascent of sap.\nReason (R): Transpiration increases osmotic pressure in roots.",
+      "hi": "कथन (A): वाष्पोत्सर्जन रसारोहण (Ascent of sap) में सहायक होता है।\nकारण (R): वाष्पोत्सर्जन जड़ों में परासरण दाब बढ़ाता है।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+        "(A) is false but (R) is true",
+        "(A) is true but (R) is false"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) गलत है लेकिन (R) सही है",
+        "(A) सही है लेकिन (R) गलत है"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Transpiration & Ascent of Sap):</b> Transpiration is the loss of water in the form of water vapour from the aerial parts of plants (leaves/stomata). This creates a continuous negative suction pressure or tension in the xylem vessels, known as the transpiration pull, which drives the ascent of sap (upward movement of water and dissolved minerals from roots to the top of tall trees).<br>• <b>Mechanism (Cohesion-Tension Theory):</b> Proposed by Dixon and Joly, this theory explains that water molecules have high tensile strength due to hydrogen bonding (cohesion) and adhesion to xylem walls, allowing them to be pulled upward like a continuous rope without breaking.<br>• <b>Exam Application:</b> Statement (A) is completely correct because transpiration pull is the primary physical force responsible for water transport in tall plants like Eucalyptus and Redwoods, whereas Reason (R) is scientifically inaccurate.",
+      "hi": "• <b>अवधारणा (वाष्पोत्सर्जन और रसारोहण):</b> वाष्पोत्सर्जन पौधों के वायवीय भागों (पत्तियों/रंध्रों) से जल वाष्प के रूप में पानी का उड़ना है। इससे जाइलम वाहिकाओं में एक निरंतर ऋणात्मक खिंचाव दाब (तनाव) उत्पन्न होता है, जिसे वाष्पोत्सर्जन खिंचाव कहते हैं, जो रसारोहण (जड़ों से पानी और खनिजों का ऊपर चढ़ना) में सहायक है।<br>• <b>प्रक्रिया (संसंजन-तनाव सिद्धांत):</b> डिक्सन और जोली द्वारा प्रतिपादित इस सिद्धांत के अनुसार, जल अणुओं के बीच हाइड्रोजन आबंध (संसंजन) और जाइलम दीवारों से आकर्षण (आसंजन) के कारण उच्च तन्य शक्ति होती है, जिससे वे बिना टूटे एक रस्सी की तरह ऊपर खिंचते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> कथन (A) पूरी तरह सही है क्योंकि यूकेलिप्टस जैसे लंबे पेड़ों में पानी चढ़ाने के लिए वाष्पोत्सर्जन खिंचाव मुख्य बल है, जबकि कारण (R) वैज्ञानिक रूप से अशुद्ध है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Both (A) and (R) are true and (R) is correct explanation):</b> Incorrect because Reason (R) is scientifically false; transpiration does not increase osmotic pressure in roots.<br>• <b>Option B (Both (A) and (R) are true but (R) is not correct explanation):</b> Incorrect since Reason (R) is a completely false statement.<br>• <b>Option C ((A) is false but (R) is true):</b> Incorrect because Assertion (A) is an established scientific fact verified in plant physiology, whereas Reason (R) is wrong.",
+      "hi": "• <b>विकल्प A (दोनों सही हैं और सही व्याख्या है):</b> गलत है क्योंकि कारण (R) वैज्ञानिक रूप से असत्य है; वाष्पोत्सर्जन जड़ों में परासरण दाब नहीं बढ़ाता है।<br>• <b>विकल्प B (दोनों सही हैं लेकिन सही व्याख्या नहीं है):</b> गलत है क्योंकि कारण (R) स्वयं एक असत्य कथन है।<br>• <b>विकल्प C ((A) गलत है लेकिन (R) सही है):</b> गलत है क्योंकि कथन (A) पादप शरीर क्रिया विज्ञान (Plant Physiology) का एक स्थापित वैज्ञानिक सत्य है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Root Pressure vs Transpiration Pull:</b> Root pressure provides a positive push active at night or in low-height plants when transpiration is low, whereas transpiration pull is a negative suction force dominating during daytime in tall trees.<br>• <b>Guttation:</b> The loss of liquid water through hydathodes (special pore margins of leaves) driven by root pressure during early morning or humid conditions, often confused with dew or transpiration.<br>• <b>Stomatal Regulation:</b> Potassium ion (K+) influx and efflux mechanism proposed by Earnest Münch and refined by subsequent botanists regulates the opening and closing of stomata, directly controlling transpiration rate.<br><b>Confusion Killer:</b><br>• <b>Transpiration Pull</b> (Negative pressure generated in leaves due to evaporation, operating via tension-cohesion, dominant in tall trees) vs <b>Root Pressure</b> (Positive hydrostatic pressure generated in roots due to active ion uptake, dominant in small herbaceous plants and night/early morning).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Origin of Osmotic Pressure in Roots</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Students assume that water loss from leaves via transpiration somehow pulls ions directly, instantly raising root osmotic pressure.<br><b>Reality:</b> Root osmotic pressure is primarily maintained by active absorption of mineral ions from the soil into the root xylem independently, whereas transpiration creates physical <i>tension</i> (negative pressure potential), not osmotic pressure in roots.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मूल दाब बनाम वाष्पोत्सर्जन खिंचाव:</b> मूल दाब एक सकारात्मक धकेलने वाला बल है जो रात में या छोटे पौधों में सक्रिय होता है, जबकि वाष्पोत्सर्जन खिंचाव दिन के समय लंबे पेड़ों में काम करने वाला ऋणात्मक खिंचाव बल है।<br>• <b>बिंदुस्राव (Guttation):</b> सुबह के समय या उच्च आर्द्रता में हाइड्रथोड्स (जलछिद्रों) के माध्यम से तरल रूप में पानी का बाहर निकलना मूल दाब के कारण होता है, जिसे अक्सर ओस समझ लिया जाता है।<br>• <b>रंध्र नियमन (Stomatal Regulation):</b> पोटैशियम आयन (K+) का अंतःप्रवाह और बहिःप्रवाह रंध्रों के खुलने और बंद होने को नियंत्रित करता है, जो वाष्पोत्सर्जन दर को सीधे तय करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>वाष्पोत्सर्जन खिंचाव</b> (पत्तियों से वाष्पीकरण के कारण उत्पन्न ऋणात्मक तनाव, लंबे पेड़ों में प्रभावी) बनाम <b>मूल दाब</b> (जड़ों द्वारा खनिजों के सक्रिय अवशोषण से उत्पन्न धनात्मक दाब, छोटे पौधों व रात में प्रभावी)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: जड़ों में परासरण दाब का स्रोत</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र सोचते हैं कि पत्तियों से वाष्पोत्सर्जन होने से जड़ों में अपने आप परासरण दाब बढ़ जाता है।<br><b>सत्य:</b> जड़ों में परासरण दाब मिट्टी से खनिजों के सक्रिय अवशोषण द्वारा नियंत्रित होता है, जबकि वाष्पोत्सर्जन केवल जाइलम में ऋणात्मक तनाव (खिंचाव) पैदा करता है, परासरण दाब नहीं।"
+    },
+    "didYouKnow": {
+      "en": "Water can climb up a giant Redwood tree towering over 100 meters high without a single mechanical pump, relying entirely on the microscopic molecular cohesion of water molecules and solar-driven transpiration pull.",
+      "hi": "100 मीटर से अधिक ऊंचे विशाल रेडवुड पेड़ में पानी बिना किसी यांत्रिक पंप के सीधे ऊपर चढ़ जाता है, जो पूरी तरह से पानी के अणुओं के बीच के आणविक संकोचन और सौर-संचालित वाष्पोत्सर्जन खिंचाव पर निर्भर करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "q_1796741744223_21",
+    "subject": "Science",
+    "topic": "Human Digestive System & Nutrition (Vitamins & Minerals)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Bile juice is produced by which organ in the human body?",
+      "hi": "मानव शरीर में पित्त रस (Bile juice) किस अंग द्वारा उत्पादित होता है?"
+    },
+    "options": {
+      "en": [
+        "Gall bladder",
+        "Liver",
+        "Pancreas",
+        "Stomach"
+      ],
+      "hi": [
+        "पित्ताशय (Gall bladder)",
+        "यकृत (Liver)",
+        "अग्न्याशय (Pancreas)",
+        "आमाशय (Stomach)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Bile Production):</b> Bile juice is a digestive fluid synthesized exclusively by the hepatocytes (liver cells). It is essential for the emulsification of fats, breaking down large fat globules into smaller droplets to increase the surface area for lipase enzymes to act upon.<br>• <b>Mechanism / Key Facts:</b> The liver produces bile continuously, which then travels through the hepatic ducts. While the liver is the site of production, it does not store bile; it secretes it into the bile duct system, which leads to the gall bladder for storage and concentration.<br>• <b>Exam Application:</b> In BPSC and other state PCS exams, candidates often confuse the site of production (Liver) with the site of storage (Gall bladder). Always remember: Liver = Factory (Production), Gall bladder = Warehouse (Storage/Concentration).",
+      "hi": "• <b>अवधारणा (पित्त उत्पादन):</b> पित्त रस एक पाचक द्रव है जिसे विशेष रूप से यकृत (Liver) की कोशिकाओं (Hepatocytes) द्वारा संश्लेषित किया जाता है। यह वसा के पायसीकरण (Emulsification) के लिए आवश्यक है, जो वसा की बड़ी बूंदों को छोटी बूंदों में तोड़ता है ताकि लाइपेज एंजाइम उन पर प्रभावी ढंग से कार्य कर सकें।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यकृत लगातार पित्त का उत्पादन करता है, जो यकृत नलिकाओं (Hepatic ducts) के माध्यम से आगे बढ़ता है। यकृत उत्पादन का स्थान है, लेकिन यह पित्त को संग्रहीत नहीं करता; यह इसे पित्त नली प्रणाली में स्रावित करता है, जो इसे भंडारण और सांद्रण के लिए पित्ताशय (Gall bladder) तक पहुँचाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और अन्य राज्य PCS परीक्षाओं में, उम्मीदवार अक्सर उत्पादन स्थल (यकृत) और भंडारण स्थल (पित्ताशय) के बीच भ्रमित हो जाते हैं। हमेशा याद रखें: यकृत = फैक्ट्री (उत्पादन), पित्ताशय = गोदाम (भंडारण/सांद्रण)।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Gall bladder):</b> It is a storage organ, not a production organ. It stores and concentrates bile produced by the liver. <b>PYQ Fact:</b> Removal of the gall bladder (cholecystectomy) does not stop bile production, but affects the ability to digest high-fat meals.<br>• <b>Option C (Pancreas):</b> It produces pancreatic juice containing enzymes like trypsin, amylase, and lipase, but not bile. <b>PYQ Fact:</b> It is a heterocrine gland (both endocrine and exocrine).<br>• <b>Option D (Stomach):</b> It secretes gastric juice (HCl, pepsin, mucus) for protein digestion, not bile. <b>PYQ Fact:</b> The stomach is the site of initial protein digestion, not fat emulsification.",
+      "hi": "• <b>विकल्प A (पित्ताशय):</b> यह एक भंडारण अंग है, उत्पादन अंग नहीं। यह यकृत द्वारा उत्पादित पित्त को संग्रहीत और सांद्रित करता है। <b>PYQ तथ्य:</b> पित्ताशय को हटाने (Cholecystectomy) से पित्त का उत्पादन नहीं रुकता, लेकिन उच्च वसा वाले भोजन को पचाने की क्षमता प्रभावित होती है।<br>• <b>विकल्प C (अग्न्याशय):</b> यह अग्न्याशय रस का उत्पादन करता है जिसमें ट्रिप्सिन, एमाइलेज और लाइपेज जैसे एंजाइम होते हैं, पित्त नहीं। <b>PYQ तथ्य:</b> यह एक मिश्रित ग्रंथि (अंतःस्रावी और बहिःस्रावी दोनों) है।<br>• <b>विकल्प D (आमाशय):</b> यह प्रोटीन पाचन के लिए जठर रस (HCl, पेप्सिन, श्लेष्मा) स्रावित करता है, पित्त नहीं। <b>PYQ तथ्य:</b> आमाशय प्रोटीन पाचन का प्रारंभिक स्थल है, वसा पायसीकरण का नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Liver Function:</b> The liver is the body's largest internal gland, performing over 500 functions, including detoxification, urea cycle, glycogen storage, and bile production.<br>• <b>Bile Composition:</b> Bile contains bile salts (sodium glycocholate/taurocholate), bile pigments (bilirubin/biliverdin), cholesterol, and phospholipids, but <b>no digestive enzymes</b>.<br>• <b>Bilirubin Significance:</b> Bilirubin is a waste product from the breakdown of old red blood cells; its accumulation in the blood causes jaundice.<br><b>Confusion Killer:</b><br>• <b>Production vs Storage:</b> Liver produces bile (factory) vs Gall bladder stores/concentrates bile (warehouse). If the bile duct is blocked (e.g., gallstones), bile cannot reach the intestine, leading to fat malabsorption and jaundice.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Bile contains enzymes</b> [BPSC / SSC]<br><b>Myth:</b> Students assume bile is a digestive juice, so it must contain enzymes.<br><b>Reality:</b> Bile contains <b>zero enzymes</b>. It aids digestion purely through the physical process of emulsification (detergent-like action).<br><b>Trap 2: Liver vs Pancreas Secretions</b> [CDS / NDA]<br><b>Myth:</b> Confusing bile (liver) with pancreatic juice (pancreas).<br><b>Reality:</b> Pancreatic juice is rich in enzymes (trypsin, lipase, amylase), whereas bile is rich in salts and pigments.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>यकृत कार्य:</b> यकृत शरीर की सबसे बड़ी आंतरिक ग्रंथि है, जो विषहरण (Detoxification), यूरिया चक्र, ग्लाइकोजन भंडारण और पित्त उत्पादन सहित 500 से अधिक कार्य करती है।<br>• <b>पित्त संरचना:</b> पित्त में पित्त लवण (सोडियम ग्लाइकोकोलेट/टौरोकोलेट), पित्त वर्णक (बिलीरुबिन/बिलीवर्डीन), कोलेस्ट्रॉल और फॉस्फोलिपिड्स होते हैं, लेकिन <b>कोई पाचक एंजाइम नहीं</b> होता।<br>• <b>बिलीरुबिन का महत्व:</b> बिलीरुबिन पुरानी लाल रक्त कोशिकाओं के टूटने से बना एक अपशिष्ट उत्पाद है; रक्त में इसका संचय पीलिया (Jaundice) का कारण बनता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>उत्पादन बनाम भंडारण:</b> यकृत पित्त बनाता है (फैक्ट्री) बनाम पित्ताशय पित्त को संग्रहीत/सांद्रित करता है (गोदाम)। यदि पित्त नली अवरुद्ध हो जाए (जैसे पित्त की पथरी), तो पित्त आंत तक नहीं पहुँच पाता, जिससे वसा का अवशोषण नहीं हो पाता और पीलिया हो सकता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पित्त में एंजाइम होते हैं</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र मानते हैं कि पित्त एक पाचक रस है, इसलिए इसमें एंजाइम होने चाहिए।<br><b>सत्य:</b> पित्त में <b>शून्य एंजाइम</b> होते हैं। यह केवल पायसीकरण (डिटर्जेंट जैसी क्रिया) की भौतिक प्रक्रिया के माध्यम से पाचन में सहायता करता है।<br><b>ट्रैप 2: यकृत बनाम अग्न्याशय स्राव</b> [CDS / NDA]<br><b>भ्रम:</b> पित्त (यकृत) और अग्न्याशय रस (अग्न्याशय) को मिला देना।<br><b>सत्य:</b> अग्न्याशय रस एंजाइमों (ट्रिप्सिन, लाइपेज, एमाइलेज) से भरपूर होता है, जबकि पित्त लवणों और वर्णकों से भरपूर होता है।"
+    },
+    "didYouKnow": {
+      "en": "The liver is the only internal organ capable of natural regeneration; even if up to 75% of the liver is removed, it can grow back to its full size within weeks. This unique biological property is why living-donor liver transplants are possible.",
+      "hi": "यकृत एकमात्र आंतरिक अंग है जिसमें प्राकृतिक पुनरुत्पादन (Regeneration) की क्षमता होती है; यदि यकृत का 75% हिस्सा भी निकाल दिया जाए, तो यह कुछ ही हफ्तों में अपने पूर्ण आकार में वापस आ सकता है। इसी अनूठी जैविक विशेषता के कारण जीवित-दाता यकृत प्रत्यारोपण (Living-donor liver transplants) संभव हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_43",
+    "subject": "Science",
+    "topic": "Human Skeletal, Muscular & Reproductive Systems",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is NOT a part of the female reproductive system in human beings?",
+      "hi": "निम्नलिखित में से कौन मादा जनन तंत्र का भाग नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Ovary",
+        "Uterus",
+        "Vas deferens",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अंडाशय",
+        "गर्भाशय",
+        "शुक्रवाहिका (Vas deferens)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Male vs Female Reproductive Organs):</b> Human reproduction depends on distinct male and female organ systems. The <b>vas deferens (sperm duct)</b> is strictly a part of the <b>male</b> reproductive system, which is why it is the correct answer to which option is NOT part of the female system.<br>• <b>Mechanism / Key Facts:</b> In males, sperm are produced in the paired <b>testes</b>, stored and matured in the <b>epididymis</b>, and carried upward by the muscular tube called the <b>vas deferens</b> to join the duct from the seminal vesicle before opening into the <b>urethra</b> (the common passage for urine and semen).<br>• <b>Exam Application:</b> A classic high-yield distinction in BPSC, SSC, and CDS is matching organs and sterilization methods to the right sex: the female system consists of <b>ovaries, fallopian tubes (oviducts), uterus, cervix, and vagina</b>, whereas the male system includes <b>testes, epididymis, vas deferens, prostate, seminal vesicles, bulbourethral glands, and urethra</b>.",
+      "hi": "• <b>अवधारणा (नर बनाम मादा जनन तंत्र):</b> मनुष्य में नर और मादा जनन तंत्र अलग-अलग अंगों से बने होते हैं। <b>शुक्रवाहिका (Vas deferens)</b> केवल <b>नर</b> जनन तंत्र का भाग है, इसलिए यह मादा जनन तंत्र से संबंधित नहीं है और यही सही उत्तर है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> नर में शुक्राणु <b>वृषण (Testes)</b> में बनते हैं, <b>अधिवृषण (Epididymis)</b> में परिपक्व व संचित होते हैं और फिर एक पेशीय नली <b>शुक्रवाहिका (Vas deferens)</b> से होकर शुक्राशय की नली से जुड़ते हुए <b>मूत्रमार्ग (Urethra)</b> तक पहुँचते हैं (मूत्रमार्ग मूत्र और वीर्य दोनों का साझा मार्ग है)।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC और CDS में अंगों तथा नसबंदी विधियों का सही मिलान बार-बार पूछा जाता है: मादा जनन तंत्र में <b>अंडाशय, डिंबवाहिनी (Fallopian tube), गर्भाशय, गर्भाशय ग्रीवा और योनि</b> शामिल हैं, जबकि नर तंत्र में <b>वृषण, अधिवृषण, शुक्रवाहिका, प्रोस्टेट, शुक्राशय और मूत्रमार्ग</b> आते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Ovary):</b> Wrong because the ovary IS the <b>primary female sex organ</b> (paired). It produces female gametes (<b>ova/eggs</b>) and secretes female hormones <b>estrogen</b> and <b>progesterone</b>.<br>• <b>Option B (Uterus):</b> Wrong because the uterus (womb) IS a major hollow, pear-shaped muscular organ of the <b>female reproductive system</b> where the fertilized embryo implants and develops into a fetus; the <b>placenta</b> forms on its wall.<br>• <b>Option D (More than one of the above):</b> Does not apply here because only one option (Vas deferens) lies outside the female reproductive system; both ovary and uterus are core female organs.<br>• <b>Option E (None of the above):</b> Does not apply here because Option C (Vas deferens) clearly belongs to the male reproductive system.",
+      "hi": "• <b>विकल्प A (अंडाशय):</b> गलत, क्योंकि अंडाशय <b>मादा का प्राथमिक जनन अंग</b> (एक जोड़ी) है। यह मादा युग्मक (<b>अंडाणु/Egg</b>) बनाता है तथा <b>एस्ट्रोजन</b> और <b>प्रोजेस्टेरोन</b> हार्मोन स्रावित करता है।<br>• <b>विकल्प B (गर्भाशय):</b> गलत, क्योंकि गर्भाशय (Uterus) <b>मादा जनन तंत्र</b> का प्रमुख खोखला, नाशपाती के आकार का पेशीय अंग है, जहाँ निषेचित भ्रूण का आरोपण और विकास होता है तथा जिसकी दीवार पर <b>अपरा (Placenta)</b> बनता है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> लागू नहीं होता, क्योंकि दिए गए विकल्पों में केवल एक ही अंग (शुक्रवाहिका) मादा जनन तंत्र से बाहर का है; अंडाशय और गर्भाशय दोनों मादा अंग हैं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> लागू नहीं होता, क्योंकि विकल्प C (शुक्रवाहिका) स्पष्ट रूप से नर जनन तंत्र का भाग है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Primary vs Accessory Sex Organs:</b> Primary sex organs (gonads) produce gametes and hormones—<b>Testes</b> in males (sperm + testosterone) and <b>Ovaries</b> in females (ova + estrogen, progesterone). All ducts and glands like vas deferens, epididymis, prostate, fallopian tubes, and uterus are accessory organs.<br>• <b>Pathway of Sperm (Male):</b> Seminiferous tubules (in testis) → Rete testis → Vasa efferentia → <b>Epididymis</b> (storage & maturation) → <b>Vas deferens</b> → Ejaculatory duct → <b>Urethra</b>.<br>• <b>Surgical Sterilization:</b> <b>Vasectomy</b> cuts and ties the <b>vas deferens</b> in males; <b>Tubectomy</b> cuts and ties the <b>fallopian tubes (oviducts)</b> in females. Both block gamete transport permanently without stopping hormone secretion.<br><b>Confusion Killer:</b><br>• <b>Vas deferens</b> (transports <i>sperm</i> in males; cut in <b>Vasectomy</b>) vs <b>Fallopian tube / Oviduct</b> (transports <i>ovum</i> and is the site of fertilization in females; cut in <b>Tubectomy</b>) vs <b>Ureter</b> (transports <i>urine</i> from kidney to urinary bladder in <i>both</i> sexes — often confused with urethra/vas deferens!).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Site of Fertilization vs Site of Implantation</b> [BPSC / SSC / CDS]<br><b>Myth:</b> Students routinely assume human fertilization takes place inside the uterus (womb).<br><b>Reality:</b> Fertilization (fusion of sperm and ovum) actually occurs in the <b>fallopian tube / oviduct</b> (specifically its wider <b>ampullary region</b>). The resulting zygote divides into a blastocyst and later implants in the wall of the <b>uterus</b>.<br><b>Trap 2: Vasectomy Stops Testosterone or Semen Volume?</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Many aspirants believe cutting the vas deferens halts testosterone production or stops semen ejaculation completely.<br><b>Reality:</b> Testosterone travels directly through the <b>bloodstream</b>, so male hormones stay normal, and over 90% of semen volume comes from the <b>seminal vesicles and prostate gland</b>—vasectomy only removes sperm cells from the ejaculate.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्राथमिक बनाम सहायक जनन अंग:</b> प्राथमिक जनन अंग (जनद) युग्मक और हार्मोन बनाते हैं—नर में <b>वृषण</b> (शुक्राणु + टेस्टोस्टेरोन) और मादा में <b>अंडाशय</b> (अंडाणु + एस्ट्रोजन, प्रोजेस्टेरोन)। शेष सभी नलिकाएँ व ग्रंथियाँ (शुक्रवाहिका, अधिवृषण, प्रोस्टेट, डिंबवाहिनी, गर्भाशय) सहायक जनन अंग हैं।<br>• <b>शुक्राणु का मार्ग (नर):</b> शुक्रजनन नलिका (वृषण में) → वृषण जालिका → शुक्रवाहिकाएँ (Vasa efferentia) → <b>अधिवृषण</b> (परिपक्वन व भंडारण) → <b>शुक्रवाहिका (Vas deferens)</b> → स्खलन वाहिनी → <b>मूत्रमार्ग (Urethra)</b>।<br>• <b>स्थायी नसबंदी:</b> नर में <b>वासेक्टॉमी (Vasectomy)</b> के अंतर्गत <b>शुक्रवाहिका</b> को काटा व बाँधा जाता है, जबकि मादा में <b>ट्यूबेक्टॉमी (Tubectomy)</b> के अंतर्गत <b>डिंबवाहिनी (Fallopian tube)</b> को काटा व बाँधा जाता है। दोनों में हार्मोन स्राव सामान्य रहता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शुक्रवाहिका / Vas deferens</b> (नर में <i>शुक्राणु</i> ले जाती है; <b>वासेक्टॉमी</b> में कटती है) बनाम <b>डिंबवाहिनी / Fallopian tube</b> (मादा में <i>अंडाणु</i> ले जाती है और यहीं निषेचन होता है; <b>ट्यूबेक्टॉमी</b> में कटती है) बनाम <b>मूत्रवाहिनी / Ureter</b> (<i>दोनों</i> लिंगों में वृक्क से मूत्राशय तक <i>मूत्र</i> ले जाती है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: निषेचन का स्थान बनाम आरोपण का स्थान</b> [BPSC / SSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर मान लेते हैं कि मनुष्य में निषेचन (Fertilization) गर्भाशय (Uterus) में होता है।<br><b>सत्य:</b> शुक्राणु और अंडाणु का निषेचन <b>डिंबवाहिनी (Fallopian tube / Oviduct)</b> के चौड़े भाग (<b>एम्पुला</b>) में होता है। निषेचित भ्रूण (ब्लास्टोसिस्ट) बाद में <b>गर्भाशय</b> की दीवार में आरोपित होकर बढ़ता है।<br><b>ट्रैप 2: वासेक्टॉमी से टेस्टोस्टेरोन या वीर्य का बनना रुक जाता है?</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र समझते हैं कि शुक्रवाहिका काटने से पुरुष हार्मोन बनना या स्खलन बंद हो जाता है।<br><b>सत्य:</b> टेस्टोस्टेरोन सीधे <b>रक्तप्रवाह</b> में जाता है इसलिए वह सामान्य रहता है, और वीर्य का 90% से अधिक तरल भाग <b>शुक्राशय व प्रोस्टेट ग्रंथि</b> बनाती हैं—वासेक्टॉमी केवल वीर्य में शुक्राणुओं का आना रोकती है।"
+    },
+    "didYouKnow": {
+      "en": "The human testes sit outside the abdominal cavity inside the scrotum because normal spermatogenesis requires a temperature <b>2 to 2.5°C lower</b> than the core body temperature (37°C). Living sperm were first observed in 1677 by Dutch microscopist Antonie van Leeuwenhoek—and in humans, it is the father's sperm (carrying either an X or a Y chromosome), not the mother's ovum (always X), that biologically determines the sex of the child.",
+      "hi": "मनुष्य के वृषण उदर गुहा से बाहर वृषणकोश (Scrotum) में स्थित होते हैं क्योंकि सामान्य शुक्राणु निर्माण के लिए शरीर के आंतरिक तापमान (37°C) से <b>2 से 2.5°C कम</b> तापमान आवश्यक होता है। जीवित शुक्राणुओं को सबसे पहले 1677 में डच वैज्ञानिक एंटनी वॉन ल्यूवेनहॉक ने सूक्ष्मदर्शी से देखा था—और यह भी एक प्रमुख परीक्षा तथ्य है कि बच्चे का लिंग निर्धारण माता के अंडाणु (सदैव X) से नहीं, बल्कि पिता के शुक्राणु (X या Y गुणसूत्र) से होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_45",
+    "subject": "Science",
+    "topic": "Biotechnology & Microorganisms",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Asexual reproduction takes place through budding in:",
+      "hi": "अलैंगिक जनन मुकुलन (Budding) द्वारा होता है:"
+    },
+    "options": {
+      "en": [
+        "Amoeba",
+        "Yeast",
+        "Plasmodium",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अमीबा में",
+        "यीस्ट में",
+        "प्लाज्मोडियम में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Budding / Asexual Reproduction):</b> <b>Budding</b> is an asexual mode of reproduction (single parent, no gamete fusion) in which a small bulb-like outgrowth called a <b>bud</b> develops at one site on the parent body, grows by repeated cell division, and eventually detaches as a genetically identical new individual. <b>Yeast</b> reproduces this way.<br>• <b>Mechanism / Key Facts:</b> Yeast (<i>Saccharomyces cerevisiae</i>) is a <b>unicellular fungus</b>. During budding, its nucleus divides mitotically and one daughter nucleus migrates into the tiny cytoplasmic bud; under favorable nutrient conditions (sugar water), buds may form repeatedly before separating, producing temporary <b>chains of yeast cells</b>.<br>• <b>Exam Application:</b> Besides <b>Yeast</b>, the other flagship NCERT and BPSC example of budding is <b>Hydra</b> (a multicellular freshwater cnidarian), where regenerative cells build a miniature tentacled bud on the parent stalk before detaching.",
+      "hi": "• <b>अवधारणा (मुकुलन / अलैंगिक जनन):</b> <b>मुकुलन (Budding)</b> अलैंगिक जनन की वह विधि है (एकल जनक, युग्मक संलयन नहीं) जिसमें जनक शरीर पर एक छोटा उभार या <b>मुकुल (Bud)</b> निकलता है, कोशिका विभाजन से बढ़ता है और अंत में अलग होकर आनुवंशिक रूप से समान नया जीव बन जाता है। <b>यीस्ट (Yeast)</b> इसी विधि से जनन करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यीस्ट (<i>Saccharomyces cerevisiae</i>) एक <b>एककोशिकीय कवक</b> है। मुकुलन के दौरान इसका केंद्रक समसूत्री विभाजन से बँटता है और एक संतति केंद्रक छोटे कोशिकाद्रव्यीय उभार (मुकुल) में चला जाता है; अनुकूल पोषक परिस्थितियों (चीनी के घोल) में कई मुकुल एक साथ बनकर <b>यीस्ट कोशिकाओं की श्रृंखला</b> बना देते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> <b>यीस्ट</b> के अलावा मुकुलन का दूसरा सबसे महत्वपूर्ण NCERT व BPSC उदाहरण <b>हाइड्रा (Hydra)</b> (एक बहुकोशिकीय जलीय जीव) है, जिसमें पुनर्जननशील कोशिकाएँ जनक शरीर पर एक छोटा मुकुल बनाती हैं जो विकसित होकर अलग हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Amoeba):</b> Wrong because Amoeba reproduces asexually by <b>binary fission</b>, where a single parent cell splits equally into two daughter cells along <i>any plane</i>. <b>PYQ Contrast:</b> <i>Leishmania</i> (causes Kala-azar) also uses binary fission, but strictly in a definite longitudinal orientation due to its whip-like flagellum.<br>• <b>Option C (Plasmodium):</b> Wrong because Plasmodium (the protozoan parasite that causes <b>malaria</b>) reproduces asexually by <b>multiple fission</b>—inside a protective cyst or host cell, its nucleus divides repeatedly to form <b>many daughter cells simultaneously</b>.<br>• <b>Option D (More than one of the above):</b> Does not apply here because Amoeba uses binary fission and Plasmodium uses multiple fission; only Yeast reproduces by budding.<br>• <b>Option E (None of the above):</b> Does not apply here because Option B (Yeast) is the textbook example of budding.",
+      "hi": "• <b>विकल्प A (अमीबा में):</b> गलत, क्योंकि अमीबा <b>द्विखंडन (Binary Fission)</b> द्वारा जनन करता है, जिसमें एक जनक कोशिका <i>किसी भी तल</i> से दो समान संतति कोशिकाओं में बँट जाती है। <b>PYQ तुलना:</b> कालाजार फैलाने वाला <i>लीशमैनिया (Leishmania)</i> भी द्विखंडन करता है, लेकिन अपने चाबुकनुमा फ्लैजेलम के कारण एक निश्चित अनुदैर्ध्य तल में ही विभाजित होता है।<br>• <b>विकल्प C (प्लाज्मोडियम में):</b> गलत, क्योंकि <b>मलेरिया</b> फैलाने वाला प्रोटोजोआ परजीवी प्लाज्मोडियम <b>बहुखंडन (Multiple Fission)</b> द्वारा जनन करता है—इस विधि में एक ही कोशिका एक साथ अनेक बार विभाजित होकर <b>कई संतति कोशिकाएँ</b> बनाती है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> लागू नहीं होता, क्योंकि अमीबा द्विखंडन और प्लाज्मोडियम बहुखंडन से जनन करते हैं; केवल यीस्ट ही मुकुलन से जनन करता है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> लागू नहीं होता, क्योंकि विकल्प B (यीस्ट) मुकुलन का मानक पाठ्यपुस्तक उदाहरण है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Complete Asexual Reproduction Chart (NCERT High-Yield):</b> <b>Binary Fission</b> → Amoeba (any plane), <i>Leishmania</i> (fixed longitudinal plane), <i>Paramecium</i>; <b>Multiple Fission</b> → <i>Plasmodium</i>; <b>Budding</b> → Yeast, <i>Hydra</i>; <b>Fragmentation</b> → <i>Spirogyra</i> (filamentous green alga); <b>Regeneration</b> → <i>Planaria</i>, <i>Hydra</i>; <b>Spore Formation</b> → <i>Rhizopus</i> (bread mould); <b>Vegetative Propagation</b> → Potato (stem tuber/eyes), Ginger (rhizome), <i>Bryophyllum</i> (leaf buds).<br>• <b>Economic Role of Yeast:</b> Yeast carries out <b>anaerobic respiration (alcoholic fermentation)</b>, breaking glucose into <b>ethanol + CO₂ + small amount of energy</b> (used in brewing alcohol and making bread dough soft and spongy due to CO₂ gas).<br><b>Confusion Killer:</b><br>• <b>Fragmentation</b> (<i>Spirogyra</i> breaks naturally into pieces and each matures into a filament) vs <b>Regeneration</b> (<i>Planaria/Hydra</i> regrows a full body from a cut piece via specialized stem cells; not a normal mode of deliberate reproduction) vs <b>Budding</b> (<i>Yeast/Hydra</i> forms a new outward <b>bud</b> before detaching). Note: <i>Hydra</i> displays both budding and regeneration.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Yeast is a Unicellular FUNGUS, Not a Bacterium</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Because yeast is single-celled and used in fermentation (like <i>Lactobacillus</i>), students classify it as a bacterium or prokaryotic cell.<br><b>Reality:</b> <b>Yeast</b> (<i>Saccharomyces cerevisiae</i>) is a <b>eukaryotic unicellular fungus</b> (having a true membrane-bound nucleus), unlike <i>Lactobacillus</i> (prokaryotic bacterium that converts milk lactose into lactic acid). Most other fungi (<i>Rhizopus</i>, mushrooms) are multicellular.<br><b>Trap 2: Binary Fission vs Budding (Equal vs Unequal Division)</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Aspirants treat both binary fission and budding as identical cell-splitting processes.<br><b>Reality:</b> In <b>binary fission</b> (Amoeba), the parent cell identity disappears as it splits into two nearly equal halves. In <b>budding</b> (Yeast), division is <b>unequal</b>: the smaller bud pinches off while the larger <b>parent cell retains its identity</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अलैंगिक जनन की पूरी सूची (NCERT महत्वपूर्ण):</b> <b>द्विखंडन</b> → अमीबा (किसी भी तल से), <i>लीशमैनिया</i> (निश्चित तल से), <i>पैरामीशियम</i>; <b>बहुखंडन</b> → <i>प्लाज्मोडियम</i>; <b>मुकुलन</b> → यीस्ट, <i>हाइड्रा</i>; <b>खंडन (Fragmentation)</b> → <i>स्पाइरोगाइरा</i> (तंतुमय हरा शैवाल); <b>पुनर्जनन (Regeneration)</b> → <i>प्लेनेरिया</i>, <i>हाइड्रा</i>; <b>बीजाणु समासंघ (Spore Formation)</b> → <i>राइज़ोपस</i> (ब्रेड मोल्ड); <b>कायिक प्रवर्धन</b> → आलू (तना/कंद की आँखें), अदरक (प्रकंद), <i>ब्रायोफिलम</i> (पत्ती के किनारे कलियाँ)।<br>• <b>यीस्ट का औद्योगिक उपयोग:</b> यीस्ट <b>अवायवीय श्वसन (ऐल्कोहॉलीय किण्वन)</b> करता है और ग्लूकोज़ को <b>इथेनॉल + CO₂ + अल्प ऊर्जा</b> में तोड़ता है—इसी CO₂ गैस से ब्रेड/केक फूलकर स्पंजी बनता है और इथेनॉल का उपयोग शराब उद्योग में होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>खंडन / Fragmentation</b> (<i>स्पाइरोगाइरा</i> प्राकृतिक रूप से टुकड़ों में टूटकर नए तंतु बनाता है) बनाम <b>पुनर्जनन / Regeneration</b> (<i>प्लेनेरिया/हाइड्रा</i> कटे हुए भाग से विशेष कोशिकाओं द्वारा पूरा शरीर फिर से बना लेता है) बनाम <b>मुकुलन / Budding</b> (<i>यीस्ट/हाइड्रा</i> शरीर के बाहर एक <b>मुकुल</b> बनाता है जो विकसित होकर अलग होता है)। ध्यान दें: <i>हाइड्रा</i> मुकुलन और पुनर्जनन दोनों दर्शाता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: यीस्ट एककोशिकीय 'कवक' है, जीवाणु नहीं</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> एककोशिकीय होने और किण्वन में काम आने के कारण छात्र यीस्ट को <i>लैक्टोबैसिलस</i> की तरह जीवाणु (प्रोकैरियोटिक) मान लेते हैं।<br><b>सत्य:</b> <b>यीस्ट</b> (<i>Saccharomyces cerevisiae</i>) एक <b>यूकैरियोटिक एककोशिकीय कवक</b> है (इसमें स्पष्ट केंद्रक झिल्ली होती है), जबकि <i>लैक्टोबैसिलस</i> प्रोकैरियोटिक जीवाणु है जो दूध को दही (लैक्टिक अम्ल) में बदलता है। अन्य अधिकांश कवक (<i>राइज़ोपस</i>, मशरूम) बहुकोशिकीय होते हैं।<br><b>ट्रैप 2: द्विखंडन बनाम मुकुलन (समान बनाम असमान विभाजन)</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र द्विखंडन और मुकुलन दोनों को एक जैसा कोशिका विभाजन समझ लेते हैं।<br><b>सत्य:</b> <b>द्विखंडन</b> (अमीबा) में जनक कोशिका दो लगभग बराबर हिस्सों में बँटकर अपनी मूल पहचान खो देती है, जबकि <b>मुकुलन</b> (यीस्ट) में विभाजन <b>असमान</b> होता है—छोटा मुकुल अलग होता है और बड़ी <b>जनक कोशिका की पहचान बनी रहती है</b>।"
+    },
+    "didYouKnow": {
+      "en": "In 1857, French chemist <b>Louis Pasteur</b> proved that yeast is a living microorganism responsible for alcoholic fermentation (not just a dead chemical catalyst). Later, in 1996, baker's yeast (<i>Saccharomyces cerevisiae</i>) became the <b>first eukaryotic organism to have its entire genome sequenced</b>—making it one of modern biology's most valuable model organisms for studying human cell division and cancer.",
+      "hi": "1857 में फ़्रांसीसी रसायनज्ञ <b>लुई पाश्चर</b> ने सिद्ध किया था कि ऐल्कोहॉलीय किण्वन किसी निर्जीव रासायनिक अभिक्रिया से नहीं बल्कि जीवित <b>यीस्ट</b> सूक्ष्मजीव से होता है। आगे चलकर 1996 में बेकर यीस्ट (<i>Saccharomyces cerevisiae</i>) <b>पूरा जीनोम अनुक्रमित (Sequenced) होने वाला पहला यूकैरियोटिक जीव</b> बना, जिसने मानव कोशिका विभाजन और कैंसर के शोध में क्रांतिकारी योगदान दिया।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_111",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "The point at which the rate of photosynthesis equals the rate of respiration is called:",
+      "hi": "वह बिंदु जहाँ प्रकाश संश्लेषण की दर श्वसन की दर के बराबर होती है, कहलाता है:"
+    },
+    "options": {
+      "en": [
+        "Equivalence point",
+        "Photosynthetic quotient",
+        "Compensation point",
+        "Respiratory quotient"
+      ],
+      "hi": [
+        "तुल्यता बिंदु",
+        "प्रकाश संश्लेषण भागफल",
+        "क्षतिपूर्ति बिंदु (Compensation point)",
+        "श्वसन भागफल"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "At the light compensation point, CO2 uptake in photosynthesis equals CO2 release in respiration.",
+      "hi": "जिस बिंदु पर प्रकाश संश्लेषण और श्वसन की दर बराबर होती है, उसे क्षतिपूर्ति बिंदु (Compensation point) कहते हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The <b>Compensation Point</b> is the specific physiological state (usually achieved under low light intensity at dawn and dusk) where the rate of photosynthesis (which consumes CO₂ and generates O₂) exactly matches the rate of cellular respiration (which consumes O₂ and releases CO₂).<br>• <b>Mechanism / Key Facts:</b> At this point, there is <b>zero net gaseous exchange</b> between the photosynthetic plant tissue and the surrounding atmosphere (Net CO₂ uptake = 0 and Net O₂ release = 0). The plant utilizes all the CO₂ liberated during respiration directly for carbon fixation in the Calvin cycle, and all the O₂ produced during photolysis of water in photosynthesis is completely consumed by mitochondrial respiration.<br>• <b>Exam Application:</b> There are two types tested in plant physiology: the <b>Light Compensation Point</b> (typically 2.5 to 100 µmol photons/m²/s, much lower in shade-adapted 'sciophytes' than in sun-adapted 'heliophytes') and the <b>CO₂ Compensation Point</b> (which is extremely low in C₄ plants at 0–10 ppm due to PEP carboxylase, compared to 40–100 ppm in C₃ plants due to RuBisCO oxygenation).",
+      "hi": "• <b>अवधारणा:</b> <b>क्षतिपूर्ति बिंदु (Compensation Point)</b> पौधे की वह विशिष्ट शारीरिक स्थिति है (जो सामान्यतः भोर या गोधूलि के मंद प्रकाश में होती है), जहाँ प्रकाश संश्लेषण की दर (जो CO₂ ग्रहण करती है और O₂ छोड़ती है) कोशिकीय श्वसन की दर (जो O₂ ग्रहण करती है और CO₂ छोड़ती है) के ठीक बराबर हो जाती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस बिंदु पर पौधे और बाह्य वायुमंडल के बीच <b>गैसों का शुद्ध विनिमय शून्य</b> होता है (Net CO₂ अवशोषण = 0 तथा Net O₂ उत्सर्जन = 0)। श्वसन में निकली पूरी CO₂ प्रकाश संश्लेषण द्वारा उपयोग कर ली जाती है, और प्रकाश संश्लेषण में जल के प्रकाश-अपघटन से बनी पूरी O₂ श्वसन में काम आ जाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> प्रतियोगी परीक्षाओं में दो प्रकार पूछे जाते हैं: <b>प्रकाश क्षतिपूर्ति बिंदु</b> (छायाप्रिय 'सायोफाइट्स' में सूर्यप्रिय 'हेलियोफाइट्स' की तुलना में बहुत कम होता है) तथा <b>CO₂ क्षतिपूर्ति बिंदु</b> (C₄ पौधों में केवल 0–10 ppm होता है क्योंकि PEP कार्बोक्सिलेज बहुत दक्ष है, जबकि C₃ पौधों में यह 40–100 ppm होता है)।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Equivalence point):</b> Incorrect because the equivalence point is a classical concept in analytical chemistry titrations representing the stoichiometric neutralization point where moles of acid equal moles of base, having no biological connection to gas exchange in leaves.<br>• <b>Option B (Photosynthetic quotient):</b> Incorrect because the photosynthetic quotient is the ratio of moles of oxygen liberated to moles of carbon dioxide absorbed during photosynthesis (PQ = O₂ released / CO₂ absorbed), normally close to 1.0 to 1.2, not a balance point of rates.<br>• <b>Option D (Respiratory quotient):</b> Incorrect because the Respiratory Quotient (RQ) is the ratio of the volume of CO₂ evolved to the volume of O₂ consumed in respiration (RQ = CO₂ evolved / O₂ consumed), which varies by substrate (1.0 for carbohydrates, ~0.7 for fats, ~0.9 for proteins, and >1 for organic acids).",
+      "hi": "• <b>विकल्प A (तुल्यता बिंदु):</b> गलत है क्योंकि तुल्यता बिंदु (Equivalence point) विश्लेषणात्मक रसायन विज्ञान में अनुमापन (Titration) का वह बिंदु है जहाँ अम्ल और क्षार के रासायनिक तुल्यांक बराबर होते हैं; इसका वनस्पति विज्ञान से कोई संबंध नहीं है।<br>• <b>विकल्प B (प्रकाश संश्लेषण भागफल):</b> गलत है क्योंकि प्रकाश संश्लेषण भागफल (PQ) प्रकाश संश्लेषण में मुक्त O₂ और अवशोषित CO₂ के आयतनों का अनुपात (O₂ / CO₂) है, यह दोनों प्रक्रियाओं की दरों के संतुलन का बिंदु नहीं है।<br>• <b>विकल्प D (श्वसन भागफल):</b> गलत है क्योंकि श्वसन भागफल (Respiratory Quotient - RQ) श्वसन में निष्कासित CO₂ और प्रयुक्त O₂ का आयतन अनुपात (CO₂ / O₂) होता है (कार्बोहाइड्रेट के लिए 1.0, वसा के लिए ~0.7, प्रोटीन के लिए ~0.9 और कार्बनिक अम्लों के लिए 1 से अधिक)।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Daily Dynamic:</b> Compensation points occur twice daily under natural field conditions—once during sunrise (dawn) and once during sunset (dusk). At these moments, net dry matter accumulation (biomass gain) is zero.<br>• <b>C₃ vs C₄ CO₂ Compensation Point:</b> C₄ plants (maize, sugarcane, sorghum) have a CO₂ compensation point of <b>0–10 ppm</b> because PEP carboxylase has high affinity for CO₂ and cannot bind oxygen, preventing photorespiration. C₃ plants (wheat, rice) have a higher CO₂ compensation point of <b>40–100 ppm</b> because RuBisCO wastes energy in photorespiration at low CO₂ levels.<br>• <b>Sciophytes vs Heliophytes:</b> Shade-loving plants (sciophytes) reach their light compensation point at far lower light intensities than sun-loving plants (heliophytes), allowing them to survive on dimly lit forest floors.<br><b>Confusion Killer:</b><br>• <b>Compensation Point</b> (Rate of Photosynthesis = Rate of Respiration; Net gas exchange = 0) vs <b>Respiratory Quotient (RQ)</b> (Volume of CO₂ released ÷ Volume of O₂ absorbed during cellular respiration) vs <b>Photosynthetic Quotient (PQ)</b> (Volume of O₂ released ÷ Volume of CO₂ absorbed).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Zero Photosynthesis vs Zero Net Exchange</b> [BPSC / CDS / NDA]<br><b>Myth:</b> At the compensation point, photosynthesis and respiration completely stop.<br><b>Reality:</b> Both biochemical processes operate actively at identical speeds; only the <i>net</i> accumulation of carbohydrates and <i>net</i> external gas exchange become zero.<br><b>Trap 2: C₃ vs C₄ Compensation Threshold Trap</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants often assume C₃ plants have a lower CO₂ compensation point because they are more ancient and common.<br><b>Reality:</b> C₄ plants have a dramatically <i>lower</i> CO₂ compensation point (near zero: 0–10 ppm) because PEP carboxylase operates efficiently even at trace carbon dioxide concentrations where C₃ plants starve.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>दैनिक चक्र:</b> प्राकृतिक परिस्थितियों में क्षतिपूर्ति बिंदु दिन में दो बार आता है—एक बार प्रातःकाल (सूर्योदय) और एक बार सायंकाल (सूर्यास्त)। इस समय पौधे का शुद्ध शुष्क भार (बायोमास वृद्धि) शून्य होता है।<br>• <b>C₃ बनाम C₄ पौधों का CO₂ क्षतिपूर्ति बिंदु:</b> C₄ पौधों (मक्का, गन्ना) का CO₂ क्षतिपूर्ति बिंदु बहुत कम (<b>0–10 ppm</b>) होता है क्योंकि PEP कार्बोक्सिलेज कम CO₂ पर भी बहुत सक्रिय रहता है और प्रकाशीय श्वसन नहीं होता। C₃ पौधों (गेहूँ, चावल) का CO₂ क्षतिपूर्ति बिंदु <b>40–100 ppm</b> होता है।<br>• <b>छायाप्रिय बनाम सूर्यप्रिय पौधे:</b> सायोफाइट्स (छायाप्रिय) पौधे बहुत कम प्रकाश तीव्रता पर ही अपना प्रकाश क्षतिपूर्ति बिंदु प्राप्त कर लेते हैं, जिससे वे घने जंगलों के नीचे भी जीवित रह पाते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>क्षतिपूर्ति बिंदु (Compensation Point):</b> प्रकाश संश्लेषण की दर = श्वसन की दर (शुद्ध गैस विनिमय = 0) बनाम <b>श्वसन भागफल (RQ):</b> श्वसन में निष्कासित CO₂ ÷ प्रयुक्त O₂ बनाम <b>प्रकाश संश्लेषण भागफल (PQ):</b> प्रकाश संश्लेषण में मुक्त O₂ ÷ अवशोषित CO₂।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'प्रक्रिया रुक जाने' का भ्रम</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र समझते हैं कि क्षतिपूर्ति बिंदु पर प्रकाश संश्लेषण और श्वसन पूरी तरह बंद हो जाते हैं।<br><b>सत्य:</b> दोनों प्रक्रियाएं पूरी गति से चलती रहती हैं, बस दोनों की दरें बराबर हो जाती हैं जिससे <i>शुद्ध</i> विनिमय और <i>शुद्ध</i> बायोमास संचय शून्य होता है।<br><b>ट्रैप 2: C₃ और C₄ क्षतिपूर्ति मान में भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र C₃ पौधों को सामान्य मानकर उनका CO₂ क्षतिपूर्ति बिंदु कम मान लेते हैं।<br><b>सत्य:</b> C₄ पौधों का CO₂ क्षतिपूर्ति बिंदु अत्यधिक <i>कम</i> (0–10 ppm) होता है क्योंकि PEP कार्बोक्सिलेज एंजाइम CO₂ के प्रति असाधारण आकर्षण रखता है।"
+    },
+    "didYouKnow": {
+      "en": "If a plant is kept continuously at its compensation point in a growth chamber, it will eventually exhaust its stored starch reserves and die of starvation, because growth and reproduction require net positive photosynthetic gain over 24-hour dark respiration.",
+      "hi": "यदि किसी जीवित पौधे को प्रयोगशाला में लगातार उसके क्षतिपूर्ति बिंदु पर रखा जाए, तो वह अपने संचित स्टार्च को खर्च करके अंततः भुखमरी से मर जाएगा, क्योंकि नई पत्तियों और तनों के निर्माण के लिए 24 घंटे के श्वसन से अधिक शुद्ध प्रकाश संश्लेषण आवश्यक होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aso_134",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "What is the role of RuBisCO enzyme in photosynthesis?",
+      "hi": "प्रकाश संश्लेषण में रुबिस्को (RuBisCO) एंजाइम की क्या भूमिका है?"
+    },
+    "options": {
+      "en": [
+        "Controls opening and closing of stomata",
+        "Catalyzes splitting of water molecules",
+        "Involved in electron transport chain for ATP",
+        "Fixes carbon dioxide to produce carbohydrates"
+      ],
+      "hi": [
+        "यह गैसीय विनिमय के लिए रंध्रों के खुलने और बंद होने को नियंत्रित करता है",
+        "यह ऑक्सीजन उत्पन्न करने के लिए जल अणुओं के विखंडन को उत्प्रेरित करता है",
+        "यह एटीपी उत्पन्न करने के लिए इलेक्ट्रॉन परिवहन श्रृंखला में शामिल होता है",
+        "यह कार्बोहाइड्रेट बनाने के लिए कार्बन डाइऑक्साइड को स्थिर करता है"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "RuBisCO catalyzes the first major step of carbon fixation in the Calvin cycle.",
+      "hi": "रुबिस्को कैल्विन चक्र में कार्बन डाइऑक्साइड को स्थिर करके कार्बोहाइड्रेट बनाने में मदद करता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> <b>RuBisCO</b> (full form: <i>Ribulose-1,5-bisphosphate carboxylase-oxygenase</i>) is the key photosynthetic enzyme located in the <b>stroma</b> of chloroplasts. It drives the primary carbon-fixing reaction of the <b>Calvin Cycle (dark reaction)</b>, converting inorganic atmospheric CO₂ into organic molecules that build carbohydrates like glucose.<br>• <b>Mechanism / Key Facts:</b> RuBisCO requires <b>Mg²⁺ (Magnesium)</b> ions for activation and catalyzes <b>carboxylation</b>—binding 1 molecule of CO₂ (1C) to 1 molecule of the 5-carbon acceptor sugar <b>RuBP (Ribulose-1,5-bisphosphate)</b>. This forms an unstable 6-carbon intermediate that immediately splits into <b>two molecules of 3-PGA (3-phosphoglyceric acid, a 3-carbon compound)</b>, which are then reduced using ATP and NADPH from the light reaction to synthesize carbohydrates.<br>• <b>Exam Application:</b> Because its first stable product is a 3-carbon compound (3-PGA), the Calvin cycle is called the <b>C₃ cycle</b>. RuBisCO is famously known as the <b>most abundant enzyme/protein in the biosphere</b>, making it a staple fact in BPSC, SSC, RRB, and NDA biology questions.",
+      "hi": "• <b>अवधारणा:</b> <b>रुबिस्को (RuBisCO)</b> (पूरा नाम: <i>Ribulose-1,5-bisphosphate carboxylase-oxygenase</i>) हरितलवक के <b>स्ट्रोमा (Stroma)</b> में पाया जाने वाला प्रमुख एंजाइम है। यह <b>कैल्विन चक्र (अप्रकाशीय अभिक्रिया)</b> के पहले चरण में वायुमंडलीय CO₂ को स्थिर करके ग्लूकोज़ जैसे कार्बोहाइड्रेट बनाने की शुरुआत करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सक्रिय होने के लिए इसे <b>Mg²⁺ (मैग्नीशियम)</b> आयन की आवश्यकता होती है। यह <b>कार्बोक्सिलीकरण</b> क्रिया करता है—1 अणु CO₂ (1C) को 5-कार्बन शर्करा <b>RuBP</b> के साथ जोड़कर एक अस्थिर 6-कार्बन यौगिक बनाता है, जो तुरंत टूटकर <b>3-PGA (3-फॉस्फोग्लिसरिक अम्ल, 3-कार्बन यौगिक)</b> के दो अणु देता है; आगे प्रकाशीय अभिक्रिया से मिले ATP व NADPH की मदद से ये कार्बोहाइड्रेट में बदलते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> पहला स्थायी उत्पाद 3-कार्बन का (3-PGA) होने के कारण कैल्विन चक्र को <b>C₃ चक्र</b> कहते हैं। रुबिस्को <b>पृथ्वी/जैवमंडल में सबसे प्रचुर मात्रा में पाया जाने वाला प्रोटीन (एंजाइम)</b> है—यह BPSC, SSC और RRB का एक अत्यंत महत्वपूर्ण प्रश्न है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Controls opening and closing of stomata):</b> Incorrect because stomatal movement is regulated by specialized bean-shaped <b>guard cells</b> changing their turgor pressure through active K⁺ ion transport and osmotic water flow. <b>PYQ Fact:</b> The plant hormone <b>Abscisic Acid (ABA)</b> triggers stomatal closure during drought stress.<br>• <b>Option B (Catalyzes splitting of water molecules):</b> Incorrect because photolysis of water (2H₂O → 4H⁺ + O₂ + 4e⁻) takes place inside the thylakoid lumen during the light reaction, catalyzed by the <b>Oxygen-Evolving Complex (OEC)</b> containing <b>Manganese (Mn) and Calcium (Ca)</b> ions attached to <b>Photosystem II (PS II)</b>.<br>• <b>Option C (Involved in electron transport chain for ATP):</b> Incorrect because photosynthetic electron transport and photophosphorylation occur across the <b>thylakoid membrane</b> via carriers like Plastoquinone, Cytochrome b₆f complex, Plastocyanin, Ferredoxin, and the <b>ATP synthase (CF₀–CF₁)</b> enzyme—not RuBisCO, which works in the stroma.",
+      "hi": "• <b>विकल्प A (रंध्रों के खुलने और बंद होने को नियंत्रित करता है):</b> यह गलत है क्योंकि रंध्रों का खुलना-बंद होना <b>द्वार कोशिकाओं (Guard Cells)</b> के स्फीत दाब (Turgor Pressure) से नियंत्रित होता है, जो K⁺ आयनों के आवागमन और परासरण जल गति से बदलता है। <b>PYQ तथ्य:</b> सूखे के समय <b>एब्सिसिक अम्ल (ABA)</b> हार्मोन रंध्र बंद करवाता है।<br>• <b>विकल्प B (जल अणुओं के विखंडन को उत्प्रेरित करता है):</b> यह गलत है क्योंकि जल का प्रकाश-अपघटन (2H₂O → 4H⁺ + O₂ + 4e⁻) प्रकाशीय अभिक्रिया में थाइलाकोइड गुहा के भीतर <b>फोटोसिस्टम II (PS II)</b> से जुड़े <b>ऑक्सीजन-इवॉल्विंग कॉम्प्लेक्स (Mn व Ca आयन युक्त)</b> द्वारा होता है।<br>• <b>विकल्प C (एटीपी हेतु इलेक्ट्रॉन परिवहन श्रृंखला में शामिल होता है):</b> यह गलत है क्योंकि इलेक्ट्रॉन परिवहन और ATP निर्माण (फोटोफॉस्फोरिलेशन) <b>थाइलाकोइड झिल्ली</b> में प्लास्टोक्विनोन, साइटोक्रोम b₆f, प्लास्टोसायनिन, फेरेडॉक्सिन और <b>ATP सिंथेज़</b> द्वारा होता है, जबकि रुबिस्को स्ट्रोमा में कार्य करता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Light Reaction vs Calvin Cycle Sites:</b> Light reaction occurs in the <b>grana (thylakoid membranes)</b>, splits H₂O to release O₂, and generates <b>ATP + NADPH</b>. The Calvin Cycle (dark reaction) occurs in the <b>stroma</b>, using that ATP + NADPH plus RuBisCO to fix CO₂ into sugars (1 glucose needs <b>6 CO₂, 18 ATP, and 12 NADPH</b>).<br>• <b>Dual Nature & Photorespiration:</b> The '-O' in RuBisCO stands for <b>oxygenase</b>. When O₂ levels exceed CO₂ (such as in hot, dry weather when stomata close), RuBisCO binds O₂ instead of CO₂—triggering <b>photorespiration</b>, a wasteful pathway in C₃ plants that releases CO₂ and consumes ATP without making sugar.<br>• <b>C₄ Adaptation (Kranz Anatomy):</b> Tropical C₄ plants like <b>maize, sugarcane, and sorghum</b> avoid photorespiration by using <b>PEP carboxylase</b> (which has zero affinity for O₂) for initial CO₂ fixation in mesophyll cells, while confining RuBisCO inside CO₂-rich bundle-sheath cells.<br><b>Confusion Killer:</b><br>• <b>RuBisCO</b> (primary CO₂ fixer in <b>C₃ plants</b>; stroma; binds 5C RuBP to make 3C 3-PGA; suffers photorespiration; needs Mg²⁺) vs <b>PEP Carboxylase (PEPcase)</b> (initial CO₂ fixer in <b>C₄ plants</b>; mesophyll cytoplasm; binds 3C PEP to make 4C oxaloacetic acid; no photorespiration).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Does the 'Dark Reaction' Happen Only at Night?</b> [BPSC / NDA / RRB]<br><b>Myth:</b> Students take the label 'dark reaction' literally and assume the Calvin cycle stops in sunlight and runs only in darkness.<br><b>Reality:</b> It is called 'dark' (light-independent) only because it does not require photons <i>directly</i>; in practice, it operates mainly during the <b>daytime</b> because it continuously depends on ATP and NADPH supplied by the light reaction.<br><b>Trap 2: First Stable Product in C₃ vs C₄ Plants</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants assume RuBisCO is the very first CO₂-fixing enzyme in every flowering plant, including sugarcane and maize.<br><b>Reality:</b> Only C₃ plants (wheat, rice, pea) use RuBisCO for primary CO₂ fixation into <b>3-PGA (3C)</b>; C₄ plants (maize, sugarcane, sorghum) first fix CO₂ with <b>PEPcase</b> into <b>Oxaloacetic Acid / OAA (4C)</b> and hand it off to RuBisCO later inside bundle-sheath cells.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रकाशीय बनाम अप्रकाशीय अभिक्रिया के स्थल:</b> प्रकाशीय अभिक्रिया <b>ग्राना (थाइलाकोइड झिल्ली)</b> में होकर H₂O तोड़कर O₂, <b>ATP व NADPH</b> बनाती है। कैल्विन चक्र (अप्रकाशीय अभिक्रिया) <b>स्ट्रोमा</b> में इन ATP व NADPH तथा रुबिस्को की सहायता से CO₂ को शर्करा में बदलता है (1 ग्लूकोज़ हेतु <b>6 CO₂, 18 ATP और 12 NADPH</b> आवश्यक)।<br>• <b>द्वैध स्वभाव और प्रकाश-श्वसन (Photorespiration):</b> रुबिस्को के नाम में 'O' का अर्थ <b>ऑक्सीजिनेज़</b> है। तेज़ गर्मी व सूखे में रंध्र बंद होने पर जब CO₂ कम और O₂ अधिक होती है, तो यह O₂ से जुड़ जाता है—इससे C₃ पौधों में <b>प्रकाश-श्वसन</b> होता है, जो बिना शर्करा बनाए ATP खर्च करता है।<br>• <b>C₄ अनुकूलन (क्रांज शरीर-रचना):</b> <b>मक्का, गन्ना और ज्वार</b> जैसे C₄ पौधे पर्णमध्योतक कोशिकाओं में <b>PEP कार्बोक्सिलेज़</b> (जिसकी O₂ से कोई बंधुता नहीं होती) द्वारा प्रारंभिक CO₂ स्थिरीकरण कर प्रकाश-श्वसन से बचते हैं, जबकि रुबिस्को को बंडल-शीथ कोशिकाओं में सुरक्षित रखते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>रुबिस्को</b> (<b>C₃ पौधों</b> में प्राथमिक CO₂ स्थिरक; स्ट्रोमा; 5C RuBP से जुड़कर 3C 3-PGA बनाता है; प्रकाश-श्वसन करता है; Mg²⁺ आवश्यक) बनाम <b>PEP कार्बोक्सिलेज़</b> (<b>C₄ पौधों</b> में प्राथमिक स्थिरक; पर्णमध्योतक कोशिकाद्रव्य; 3C PEP से जुड़कर 4C ऑक्ज़ैलोएसिटिक अम्ल बनाता है; प्रकाश-श्वसन नहीं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्या 'अप्रकाशीय अभिक्रिया' केवल रात में होती है?</b> [BPSC / NDA / RRB]<br><b>भ्रम:</b> छात्र 'डार्क रिएक्शन' नाम पढ़कर मान लेते हैं कि कैल्विन चक्र केवल रात के अंधेरे में चलता है।<br><b>सत्य:</b> इसे प्रकाश-स्वतंत्र केवल इसलिए कहते हैं क्योंकि इसमें सीधे फोटॉन की आवश्यकता नहीं होती; वास्तव में यह मुख्यतः <b>दिन में</b> चलता है क्योंकि इसे प्रकाशीय अभिक्रिया से लगातार मिलने वाले ATP व NADPH चाहिए।<br><b>ट्रैप 2: C₃ बनाम C₄ पौधों का प्रथम स्थायी उत्पाद</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मान लेते हैं कि गन्ना और मक्का सहित सभी पौधों में प्रथम CO₂ स्थिरक एंजाइम रुबिस्को ही है।<br><b>सत्य:</b> केवल C₃ पौधे (गेहूँ, चावल, मटर) पहले रुबिस्को से <b>3-PGA (3C)</b> बनाते हैं; C₄ पौधे (मक्का, गन्ना, ज्वार) पहले <b>PEPcase</b> द्वारा <b>ऑक्ज़ैलोएसिटिक अम्ल (4C)</b> बनाते हैं और बाद में बंडल-शीथ कोशिकाओं में रुबिस्को का उपयोग करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "RuBisCO is famously sluggish—a single active site fixes only about 3 molecules of CO₂ per second, compared to tens of thousands for typical metabolic enzymes. To overcome this bottleneck, plants pack leaves with enormous amounts of RuBisCO, making it up to 50% of all soluble leaf protein and the single most abundant protein on Earth.",
+      "hi": "रुबिस्को एक अत्यंत धीमा एंजाइम है—इसका एक सक्रिय स्थल प्रति सेकंड केवल लगभग 3 CO₂ अणु ही स्थिर कर पाता है, जबकि सामान्य एंजाइम हजारों अभिक्रियाएँ कर देते हैं। इस कमी की भरपाई के लिए पौधे अपनी पत्तियों में इसकी भारी मात्रा जमा कर लेते हैं; यही कारण है कि यह पत्तियों के कुल घुलनशील प्रोटीन का लगभग 50% और पृथ्वी पर सबसे प्रचुर प्रोटीन है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_4",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "If we shine green light on a tree, the tree will:",
+      "hi": "यदि हम किसी वृक्ष पर हरा प्रकाश डालें, तो वृक्ष होगा:"
+    },
+    "options": {
+      "en": [
+        "will camouflage in the light",
+        "appear darker",
+        "appear the same as before",
+        "appear brighter"
+      ],
+      "hi": [
+        "प्रकाश में छिप जाएगा",
+        "अधिक गहरा दिखाई देगा",
+        "पहले जैसा ही दिखाई देगा",
+        "अधिक चमकीला दिखाई देगा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The perceived colour of an opaque object depends on the wavelengths of light it <b>reflects</b> back to the observer's eye, not the ones it absorbs. Because green tree leaves reflect green light strongly, shining green light onto a green tree sends green light back to the eye—so the tree continues to <b>appear the same as before</b> (green) (Option C).<br>• <b>Mechanism / Key Facts:</b> Green leaves contain photosynthetic pigments—chiefly <b>chlorophyll <i>a</i> and chlorophyll <i>b</i></b>—embedded in chloroplasts. Under white sunlight (VIBGYOR), chlorophyll strongly absorbs <b>blue (~430–450 nm)</b> and <b>red (~640–680 nm)</b> wavelengths to drive photosynthesis, while reflecting <b>green (~500–570 nm)</b> wavelengths. When pure green light strikes the leaves, it is likewise reflected rather than absorbed.<br>• <b>Exam Application:</b> Use the quick two-step colour rule in BPSC/SSC/RRB optics questions: (1) same-colour light on an opaque object → reflects that colour (appears the same colour); (2) different/complementary-colour light that the object absorbs (e.g., red or blue light on green leaves) → absorbs light and reflects almost nothing (appears <b>black / dark</b>).",
+      "hi": "• <b>अवधारणा:</b> किसी अपारदर्शी वस्तु का दिखाई देने वाला रंग इस बात पर निर्भर करता है कि वह प्रकाश की किन तरंगदैर्ध्यों को आँख की ओर <b>परावर्तित</b> करती है, न कि उन्हें जो वह अवशोषित करती है। चूँकि हरे वृक्ष की पत्तियाँ हरे प्रकाश को प्रबल रूप से परावर्तित करती हैं, इसलिए उन पर हरा प्रकाश डालने पर हरा प्रकाश ही वापस आँख तक पहुँचता है—अर्थात् वृक्ष <b>पहले जैसा ही (हरा) दिखाई देगा</b> (विकल्प C)।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> हरी पत्तियों के क्लोरोप्लास्ट में मुख्य रूप से <b>क्लोरोफिल <i>a</i> और क्लोरोफिल <i>b</i></b> वर्णक होते हैं। सूर्य के श्वेत प्रकाश (VIBGYOR) में से क्लोरोफिल प्रकाश-संश्लेषण के लिए <b>नीली (~430–450 nm)</b> और <b>लाल (~640–680 nm)</b> तरंगदैर्ध्य को अवशोषित करता है, जबकि <b>हरी (~500–570 nm)</b> तरंगदैर्ध्य को परावर्तित करता है। शुद्ध हरा प्रकाश पड़ने पर भी वही परावर्तित होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC/SSC/RRB के प्रकाशिकी प्रश्नों में दो-चरणीय सूत्र याद रखें: (1) वस्तु के समान रंग का प्रकाश → वही रंग परावर्तित (रंग पूर्ववत्); (2) अवशोषित होने वाले भिन्न रंग का प्रकाश (जैसे हरी पत्तियों पर लाल या नीला प्रकाश) → कोई परावर्तन नहीं (वस्तु <b>काली / गहरी</b> दिखती है)।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (will camouflage in the light):</b> Incorrect because camouflage is a biological survival adaptation in which an organism's body colour or pattern blends against its background habitat (e.g., stick insects, chameleons, arctic foxes)—not a reflection effect of shining green light on stationary tree leaves.<br>• <b>Option B (appear darker):</b> Incorrect because green leaves appear darker or nearly black only when illuminated by wavelengths that chlorophyll <b>absorbs</b>—such as <b>red</b> or <b>blue</b> monochromatic light (classic PYQ: green grass or a red rose viewed in complementary-coloured light appears black). Green light is reflected, not absorbed.<br>• <b>Option D (appear brighter):</b> Incorrect because an ordinary opaque green leaf cannot emit extra light beyond the green light incident upon it (unlike fluorescent materials), nor does switching to green illumination turn the reflected colour brighter/white; it simply continues reflecting green and looks the same green colour.",
+      "hi": "• <b>विकल्प A (प्रकाश में छिप जाएगा):</b> गलत है क्योंकि छलावरण (camouflage) एक जैविक अनुकूलन है जिसमें किसी जीव का रंग या पैटर्न अपनी पृष्ठभूमि से घुलमिल जाता है (जैसे लीफ इंसेक्ट, गिरगिट, आर्कटिक लोमड़ी), न कि वृक्ष पर हरा प्रकाश डालने से उत्पन्न कोई प्रकाशिकी प्रभाव।<br>• <b>विकल्प B (अधिक गहरा दिखाई देगा):</b> गलत है क्योंकि हरी पत्तियाँ गहरी या लगभग काली केवल तब दिखती हैं जब उन पर क्लोरोफिल द्वारा <b>अवशोषित</b> होने वाला प्रकाश—जैसे <b>लाल</b> या <b>नीला</b> प्रकाश—डाला जाए (क्लासिक PYQ: पूरक रंग के प्रकाश में हरी घास या लाल गुलाब काला दिखता है)। हरा प्रकाश तो परावर्तित होता है।<br>• <b>विकल्प D (अधिक चमकीला दिखाई देगा):</b> गलत है क्योंकि सामान्य अपारदर्शी पत्ती अपने ऊपर पड़ने वाले प्रकाश से अधिक प्रकाश उत्सर्जित नहीं कर सकती (प्रतिदीप्तिशील पदार्थों के विपरीत), न ही हरे प्रकाश में उसकी चमक/सफेदी बढ़ती है; वह केवल हरा रंग परावर्तित करके पहले जैसा ही हरा दिखता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Classic Complementary-Colour Matrix:</b> A <b>red rose</b> in red light looks red, in white light looks red, and in <b>green or blue light looks black</b> (its green leaves look green in green light but black in red light). A <b>white object</b> reflects all colours, taking on whichever monochromatic light shines on it; a <b>black object</b> absorbs all colours and stays black.<br>• <b>Action Spectrum vs Absorption Spectrum:</b> Because chlorophyll absorbs mainly blue and red light and reflects green, the rate of photosynthesis is <b>highest in red and blue light</b> and <b>lowest in green light</b> (Engelmann's prism experiment with <i>Cladophora</i> algae first demonstrated this).<br>• <b>Additive vs Subtractive Colour Mixing:</b> Mixing lights (TV/computer screens) is <b>additive</b> with primary colours <b>Red, Green, Blue (RGB)</b> summing to white (Red + Green = Yellow; Red + Blue = Magenta; Green + Blue = Cyan). Mixing inks/paints is <b>subtractive</b> with primary colours Cyan, Magenta, Yellow (CMY).<br><b>Confusion Killer:</b><br>• <b>Object in White Light</b> (shows its own reflected colour) vs <b>Object in Same-Colour Light</b> (green tree in green light → reflects green → looks green / unchanged) vs <b>Object in Absorbed-Colour Light</b> (green tree in red light, or red rose in green light → absorbs incident light → looks <b>black</b>) vs <b>Transparent Filter Rule</b> (a red glass filter transmits red and blocks green/blue, so a green leaf viewed through red glass looks black).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: 'Red Rose in Green Light Looks Yellow or Brown'</b> [BPSC / RRB NTPC / SSC]<br><b>Myth:</b> Students mistakenly apply additive RGB mixing (Red + Green = Yellow) to reflected light off a solid object.<br><b>Reality:</b> Additive mixing applies only when two light beams combine on a white screen or directly in the eye. A red rose petal <b>absorbs</b> green light and reflects almost nothing back, so it appears <b>black</b>.<br><b>Trap 2: Photosynthesis Efficiency in Green Light</b> [CDS / NDA / BPSC]<br><b>Myth:</b> Aspirants assume leaves are green because chlorophyll absorbs green light strongly.<br><b>Reality:</b> Leaves look green precisely because chlorophyll <b>reflects green light</b> instead of using it; green light is the <b>least effective</b> wavelength for photosynthesis (red and blue drive peak oxygen output).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>क्लासिक पूरक-रंग तालिका:</b> एक <b>लाल गुलाब</b> लाल व श्वेत प्रकाश में लाल, किंतु <b>हरे या नीले प्रकाश में काला</b> दिखाई देता है (जबकि उसकी हरी पत्तियाँ हरे प्रकाश में हरी और लाल प्रकाश में काली दिखती हैं)। <b>श्वेत वस्तु</b> सभी रंग परावर्तित करती है इसलिए उसी रंग की दिखती है जो उस पर डाला जाए, जबकि <b>काली वस्तु</b> सभी रंग सोखकर काली ही रहती है।<br>• <b>प्रकाश-संश्लेषण की सक्रियता:</b> क्लोरोफिल द्वारा लाल व नीले प्रकाश के सर्वाधिक अवशोषण के कारण प्रकाश-संश्लेषण की दर <b>लाल और नीले प्रकाश में अधिकतम</b> तथा <b>हरे प्रकाश में न्यूनतम</b> होती है (एंगेलमैन ने <i>क्लैडोफोरा</i> शैवाल और प्रिज्म प्रयोग से इसे प्रमाणित किया था)।<br>• <b>योगात्मक बनाम व्यवकलात्मक रंग मिश्रण:</b> प्रकाश किरणों का मिश्रण (TV/मोबाइल स्क्रीन) <b>योगात्मक (Additive)</b> है जिसके प्राथमिक रंग <b>लाल, हरा, नीला (RGB)</b> मिलकर श्वेत प्रकाश बनाते हैं (लाल+हरा = पीला; लाल+नीला = मैजेंटा; हरा+नीला = सियान)। पेंट/स्याही का मिश्रण <b>व्यवकलात्मक (Subtractive)</b> है जिसके प्राथमिक रंग सियान, मैजेंटा, पीला (CMY) होते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>श्वेत प्रकाश में वस्तु</b> (अपना परावर्तित रंग दिखाती है) बनाम <b>समान रंग के प्रकाश में</b> (हरे प्रकाश में हरा पेड़ → हरा ही दिखता है) बनाम <b>अवशोषित रंग के प्रकाश में</b> (लाल प्रकाश में हरा पेड़ या हरे प्रकाश में लाल गुलाब → प्रकाश अवशोषित → <b>काला</b> दिखता है) बनाम <b>रंगीन काँच/फ़िल्टर</b> (लाल काँच से देखने पर हरी पत्ती काली दिखती है क्योंकि लाल काँच हरा प्रकाश रोक लेता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'हरे प्रकाश में लाल गुलाब पीला या भूरा दिखेगा'</b> [BPSC / RRB NTPC / SSC]<br><b>भ्रम:</b> छात्र ठोस वस्तु से परावर्तन में भी प्रकाश के योगात्मक RGB नियम (लाल + हरा = पीला) लगा देते हैं।<br><b>सत्य:</b> RGB योग केवल तब होता है जब लाल और हरी प्रकाश किरणें एक साथ श्वेत पर्दे या आँख पर पड़ें। लाल गुलाब हरे प्रकाश को <b>अवशोषित</b> कर लेता है, इसलिए वह <b>काला</b> दिखाई देता है।<br><b>ट्रैप 2: हरे प्रकाश में प्रकाश-संश्लेषण की दर</b> [CDS / NDA / BPSC]<br><b>भ्रम:</b> कई छात्र सोचते हैं कि पत्तियाँ हरी इसलिए हैं क्योंकि क्लोरोफिल हरे प्रकाश को सर्वाधिक सोखता है।<br><b>सत्य:</b> पत्तियाँ हरी इसलिए दिखती हैं क्योंकि वे <b>हरे प्रकाश को परावर्तित</b> करती हैं; प्रकाश-संश्लेषण हरे प्रकाश में <b>न्यूनतम</b> और लाल व नीले प्रकाश में अधिकतम होता है।"
+    },
+    "didYouKnow": {
+      "en": "Surgeons wear green or bluish-green scrubs in operating theatres partly because green is the exact complementary colour of red blood—staring continuously at bright red fatigues the eye's red cone receptors, causing distracting greenish afterimages on white cloth, which green scrubs neutralize. Meanwhile, some deep-sea plants and red algae (<i>Rhodophyta</i>) carry extra phycobilin pigments (phycoerythrin) so they can capture blue-green light that penetrates deepest underwater, far beyond where red light is absorbed.",
+      "hi": "ऑपरेशन थिएटर में सर्जन हरे या नीले-हरे रंग के कपड़े इसलिए पहनते हैं क्योंकि हरा रंग लाल रक्त का सटीक पूरक (complementary) रंग है—लगातार चमकदार लाल रंग देखने से आँख के लाल शंकु (cone) ग्राही थक जाते हैं और सफेद कपड़े पर हरे रंग के भ्रामक धब्बे (afterimages) दिखते हैं, जिन्हें हरा कपड़ा शांत कर देता है। वहीं गहरे समुद्र में पाई जाने वाली लाल शैवाल (रोडोफाइटा) में फाइकोएरिथ्रिन वर्णक होता है, जिसकी मदद से वे गहरे पानी तक पहुँचने वाले नीले-हरे प्रकाश को भी अवशोषित करके प्रकाश-संश्लेषण कर लेती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_5",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "In the Z-scheme of photosynthesis, which of the following electron flow combinations are NOT correct?\n(i) P680 → PQA → PQB → Cyt b6f → Pheo → PC → P700\n(ii) P700 → A0 → A1 → FeSx → FeSA → FeSB → Fd\n(iii) P680 → Pheo → PQA → PQB → Cyt b6f → PC → P700\n(iv) P700 → A1 → A0 → FeSA → FeSB → FeSx → Fd",
+      "hi": "प्रकाश संश्लेषण की Z-योजना में, निम्नलिखित में से कौन-से इलेक्ट्रॉन प्रवाह संयोजन सही नहीं हैं?\n(i) P680 → PQA → PQB → Cyt b6f → Pheo → PC → P700\n(ii) P700 → A0 → A1 → FeSx → FeSA → FeSB → Fd\n(iii) P680 → Pheo → PQA → PQB → Cyt b6f → PC → P700\n(iv) P700 → A1 → A0 → FeSA → FeSB → FeSx → Fd"
+    },
+    "options": {
+      "en": [
+        "(iii) and (iv)",
+        "(i) and (iv)",
+        "(ii) and (iii)",
+        "(i) and (ii)"
+      ],
+      "hi": [
+        "(iii) और (iv)",
+        "(i) और (iv)",
+        "(ii) और (iii)",
+        "(i) और (ii)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Z-scheme represents non-cyclic photophosphorylation where excited electrons flow unidirectionally from Photosystem II (PSII, P680) to Photosystem I (PSI, P700) and ultimately to NADP⁺. The question asks for the <b>INCORRECT</b> electron flow sequences, making combinations (i) and (iv) the required correct choice.<br>• <b>Mechanism / Key Facts:</b> In PSII, P680 transfers electrons to Pheophytin (Pheo) first, which then passes them to Plastoquinone (PQA → PQB), Cytochrome b6f, Plastocyanin (PC), and finally P700. Thus, sequence (i) is wrong because Pheo is placed after Cyt b6f. In PSI, P700 transfers electrons to primary acceptor A₀ (chlorophyll monomer), then A₁ (phylloquinone), then Iron-Sulphur centers (FeSₓ → FeS₳ → FeS₈), and finally Ferredoxin (Fd). Thus, sequence (iv) is wrong because it inverts A₀/A₁ and FeSₓ.<br>• <b>Exam Application:</b> BPSC frequently tests electron acceptor sequences in light reactions; recognizing that Pheophytin is the primary acceptor of PSII and A₀ is the primary acceptor of PSI directly solves complex Z-scheme questions.",
+      "hi": "• <b>अवधारणा:</b> प्रकाश संश्लेषण की Z-योजना अचक्रीय फोटोफॉस्फोरीलीकरण को दर्शाती है जहाँ इलेक्ट्रॉन फोटोसिस्टम II (P680) से फोटोसिस्टम I (P700) और अंततः NADP⁺ तक प्रवाहित होते हैं। प्रश्न में <b>गलत</b> संयोजनों को पूछा गया है, जिससे (i) और (iv) सही उत्तर विकल्प (B) बनाते हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> PSII में, उत्तेजित P680 सबसे पहले फियोफाइटिन (Pheo) को इलेक्ट्रॉन देता है, जो बाद में प्लास्टोक्विनोन (PQA → PQB), साइटोक्रोम b6f, प्लास्टोसायनिन (PC) और P700 में जाते हैं। इसलिए (i) गलत है क्योंकि Pheo को Cyt b6f के बाद दिखाया गया है। PSI में, P700 इलेक्ट्रॉन A₀ को देता है, फिर A₁ (फाइलोक्विनोन), फिर FeS केंद्र (FeSₓ → FeS₳ → FeS₈), और अंत में फेरेडॉक्सिन (Fd) को। इसलिए (iv) में क्रम उल्टा होने के कारण यह गलत है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाओं में Z-योजना के इलेक्ट्रॉन ग्राहक अनुक्रम से सवाल बार-बार आते हैं; यह याद रखना कि PSII का पहला इलेक्ट्रॉन ग्राही फियोफाइटिन और PSI का पहला ग्राही A₀ होता है, इस तरह के कठिन प्रश्नों को हल करने की कुंजी है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A ((iii) and (iv)):</b> Combination (iii) is a 100% correct electron flow sequence for PSII to PSI (P680 → Pheo → PQA → PQB → Cyt b6f → PC → P700), so selecting it as an incorrect flow is wrong.<br>• <b>Option C ((ii) and (iii)):</b> Both combination (ii) (P700 → A0 → A1 → FeSx → FeSA → FeSB → Fd) and combination (iii) are scientifically correct flows of PSI and PSII respectively, so they are not incorrect sequences.<br>• <b>Option D ((i) and (ii)):</b> Combination (ii) is entirely correct for PSI electron transport, so pairing it with (i) does not fulfill the requirement of choosing both incorrect statements.",
+      "hi": "• <b>विकल्प A ((iii) और (iv)):</b> संयोजन (iii) PSII से PSI तक का 100% सही इलेक्ट्रॉन प्रवाह क्रम है (P680 → Pheo → PQA → PQB → Cyt b6f → PC → P700), इसलिए इसे गलत मानना अनुचित है।<br>• <b>विकल्प C ((ii) और (iii)):</b> संयोजन (ii) और (iii) दोनों क्रमशः PSI तथा PSII के सही और मान्य इलेक्ट्रॉन प्रवाह क्रम हैं, इसलिए इन्हें गलत संयोजन के रूप में नहीं चुना जा सकता।<br>• <b>विकल्प D ((i) और (ii)):</b> संयोजन (ii) PSI का पूरी तरह सही इलेक्ट्रॉन स्थानांतरण क्रम दिखाता है, इसलिए इसे (i) के साथ जोड़ना प्रश्न की आवश्यकता को पूरा नहीं करता।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>PSII Primary Electron Acceptor:</b> Pheophytin (a chlorophyll-a molecule lacking central Mg²⁺ ion) directly accepts electrons from excited P680 reaction center.<br>• <b>PSI Primary Electron Acceptor:</b> A₀ (a specialized monomeric chlorophyll-a molecule) acts as the immediate electron acceptor for excited P700, followed by phylloquinone (A₁).<br>• <b>Mobile Electron Carriers:</b> Plastoquinone (lipid-soluble, inside thylakoid membrane) and Plastocyanin (water-soluble copper-containing protein, inside thylakoid lumen) mediate inter-complex transport.<br><b>Confusion Killer:</b><br>• <b>Plastocyanin (PC) vs Plastoquinone (PQ):</b> Plastoquinone (PQ) carries electrons from PSII to Cyt b6f (lipid-soluble hydroquinone carrier), whereas Plastocyanin (PC) is a copper-containing soluble protein that transfers electrons from Cyt b6f to P700 in PSI.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing PSII vs PSI Primary Acceptors</b> [BPSC / CDS]<br><b>Myth:</b> Students often believe Cyt b6f or Ferredoxin is the very first electron acceptor in PSII.<br><b>Reality:</b> Pheophytin is the immediate primary electron acceptor of PSII (P680), whereas A₀ is the primary acceptor of PSI (P700); Ferredoxin operates only at the very end of PSI.<br><b>Trap 2: Cyclic vs Non-cyclic Photophosphorylation Output</b> [BPSC / NEET]<br><b>Myth:</b> Cyclic photophosphorylation produces both ATP and NADPH.<br><b>Reality:</b> Cyclic flow involves only PSI (P700) and produces ONLY ATP (no NADPH and no O₂ evolution via water splitting).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>PSII प्राथमिक इलेक्ट्रॉन ग्राही:</b> फियोफाइटिन (Mg²⁺ रहित क्लोरोफिल-a) उत्तेजित P680 केंद्र से सीधे इलेक्ट्रॉन ग्रहण करता है।<br>• <b>PSI प्राथमिक इलेक्ट्रॉन ग्राही:</b> A₀ (क्लोरोफिल-a का विशेष एकलक) उत्तेजित P700 से इलेक्ट्रॉन प्राप्त करता है, जिसके बाद फाइलोक्विनोन (A₁) आता है।<br>• <b>गतिशील इलेक्ट्रॉन वाहक:</b> प्लास्टोक्विनोन (वसा-घुलनशील, थायलेकोइड झिल्ली में) और प्लास्टोसायनिन (तांबा-युक्त जल-घुलनशील प्रोटीन, थायलेकोइड ल्यूमेन में) परिसंचरण संभालते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्लास्टोसायनिन (PC) बनाम प्लास्टोक्विनोन (PQ):</b> प्लास्टोक्विनोन (PQ) PSII से Cyt b6f को इलेक्ट्रॉन पहुँचाता है (वसा-घुलनशील झिल्ली वाहक), जबकि प्लास्टोसायनिन (PC) तांबा-युक्त घुलनशील प्रोटीन है जो Cyt b6f से P700 को इलेक्ट्रॉन देता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: PSII और PSI के प्राथमिक ग्राहियों में भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि Cyt b6f या फेरेडॉक्सिन PSII का पहला इलेक्ट्रॉन ग्राही है।<br><b>सत्य:</b> फियोफाइटिन PSII (P680) का प्राथमिक ग्राही है, जबकि A₀ PSI (P700) का पहला ग्राही है; फेरेडॉक्सिन केवल PSI के अंत में NADPH निर्माण में कार्य करता है।<br><b>ट्रैप 2: चक्रीय बनाम अचक्रीय फोटोफॉस्फोरीलीकरण का उत्पाद</b> [BPSC / NEET]<br><b>भ्रम:</b> चक्रीय फोटोफॉस्फोरीलीकरण में ATP और NADPH दोनों बनते हैं।<br><b>सत्य:</b> चक्रीय प्रवाह में केवल PSI शामिल होता है और इसमें केवल ATP बनता है (कोई NADPH नहीं बनता और जल का प्रकाश-अपघटन/O₂ उत्सर्जन नहीं होता)।"
+    },
+    "didYouKnow": {
+      "en": "The 'Z' shape of the Z-scheme is named after its graphical representation when oxidation-reduction potentials are plotted vertically on an energy scale, first conceived by Robert Hill and Fay Bendall in 1960.",
+      "hi": "प्रकाश संश्लेषण की Z-योजना का नाम 'Z' इसलिए पड़ा क्योंकि जब रेडॉक्स विभव (oxidation-reduction potential) को ऊर्जा पैमाने पर लंबवत प्लॉट किया जाता है, तो इलेक्ट्रॉन प्रवाह का चित्र 'Z' जैसा दिखता है, जिसकी परिकल्पना 1960 में रॉबर्ट हिल और फे बेंडॉल ने की थी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "q_1796741744223_9",
+    "subject": "Science",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following is the primary pigment involved in photosynthesis?",
+      "hi": "निम्नलिखित में से कौन-सा प्रकाश संश्लेषण में शामिल प्राथमिक वर्णक (Primary Pigment) है?"
+    },
+    "options": {
+      "en": [
+        "Chlorophyll a",
+        "Chlorophyll b",
+        "Carotene",
+        "Xanthophyll"
+      ],
+      "hi": [
+        "क्लोरोफिल-a",
+        "क्लोरोफिल-b",
+        "कैरोटीन",
+        "ज़ैंथोफिल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept (Primary Pigment):</b> Chlorophyll a is designated as the primary photosynthetic pigment because it is the essential molecule directly responsible for converting light energy into chemical energy during the light-dependent reactions.<br>• <b>Mechanism & Reaction Centres:</b> It forms the core reaction centres (known as P680 in Photosystem II and P700 in Photosystem I), where electrons are excited by photon absorption and passed down the electron transport chain to produce ATP and NADPH.<br>• <b>Exam Application:</b> In competitive exams like BPSC and CDS, chlorophyll a is universally recognized as the chief pigment present in all oxygenic photosynthetic organisms (plants, algae, and cyanobacteria), whereas others act merely as accessory pigments.",
+      "hi": "• <b>अवधारणा (प्राथमिक वर्णक):</b> क्लोरोफिल-a को प्राथमिक प्रकाश संश्लेषक वर्णक माना जाता है क्योंकि यह प्रकाश-आश्रित प्रतिक्रियाओं के दौरान प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलने के लिए सीधे उत्तरदायी आवश्यक अणु है।<br>• <b>प्रक्रिया और प्रतिक्रिया केंद्र:</b> यह मुख्य प्रतिक्रिया केंद्रों (फोटोसिस्टम II में P680 और फोटोसिस्टम I में P700 के रूप में ज्ञात) का निर्माण करता है, जहाँ फोटॉन के अवशोषण से इलेक्ट्रॉन उत्तेजित होते हैं और ATP व NADPH बनाने के लिए इलेक्ट्रॉन परिवहन श्रृंखला में आगे बढ़ते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और CDS जैसी प्रतियोगी परीक्षाओं में, क्लोरोफिल-a को सार्वभौमिक रूप से सभी ऑक्सीजन-उत्पादक प्रकाश संश्लेषक जीवों (पौधों, शैवाल और सायनोबैक्टीरिया) में मौजूद मुख्य वर्णक के रूप में मान्यता प्राप्त है, जबकि अन्य केवल सहायक वर्णक के रूप में कार्य करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Chlorophyll b):</b> It is an accessory pigment that absorbs light and transfers its energy to chlorophyll a, broadening the spectrum of light a plant can use, but it cannot initiate the primary photochemical act on its own.<br>• <b>Option C (Carotene):</b> A subclass of carotenoids (orange-red accessory pigments) that absorbs blue-green light and protects chlorophyll molecules from photo-oxidation and oxidative damage caused by excess light.<br>• <b>Option D (Xanthophyll):</b> An oxygenated carotenoid (yellow pigment) acting as an accessory light-harvesting pigment and playing a vital role in the xanthophyll cycle for thermal dissipation of excess solar energy.",
+      "hi": "• <b>विकल्प B (क्लोरोफिल-b):</b> यह एक सहायक वर्णक है जो प्रकाश को अवशोषित करता है और अपनी ऊर्जा को क्लोरोफिल-a को स्थानांतरित करता है, जिससे पौधे द्वारा उपयोग किए जा सकने वाले प्रकाश का स्पेक्ट्रम विस्तृत होता है, लेकिन यह अकेले प्राथमिक फोटोकैमिकल कार्य शुरू नहीं कर सकता है।<br>• <b>विकल्प C (कैरोटीन):</b> कैरोटीनॉयड (नारंगी-लाल सहायक वर्णक) का एक उपवर्ग जो नीले-हरे प्रकाश को अवशोषित करता है और क्लोरोफिल के अणुओं को अत्यधिक प्रकाश के कारण होने वाली फोटो-ऑक्सीकरण और ऑक्सीडेटिव क्षति से बचाता है।<br>• <b>विकल्प D (ज़ैंथोफिल):</b> एक ऑक्सीजन युक्त कैरोटीनॉयड (पीला वर्णक) जो एक सहायक प्रकाश-संचयन वर्णक के रूप में कार्य करता है और अतिरिक्त सौर ऊर्जा के थर्मल अपव्यय के लिए ज़ैंथोफिल चक्र में महत्वपूर्ण भूमिका निभाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Absorption Spectrum Peak:</b> Chlorophyll a shows maximum absorption in the blue and red regions of the visible light spectrum while reflecting green light, which explains why leaves appear green.<br>• <b>Molecular Structure:</b> Chlorophyll a contains a porphyrin ring (head) with a central magnesium (Mg) atom and a long hydrophobic phytol tail (hydrocarbon chain) that anchors it to the thylakoid membrane.<br>• <b>Accessory Pigments Role:</b> Chlorophyll b, carotenes, and xanthophylls form the antenna complex; they capture light energy and pass it efficiently via resonance transfer to chlorophyll a.<br><b>Confusion Killer:</b><br>• <b>Primary Pigment (Chlorophyll a)</b> (directly drives the photochemical conversion of light to chemical energy at reaction centres) vs <b>Accessory Pigments (Chlorophyll b, Carotenoids)</b> (only capture light and protect the primary pigment from excessive photo-destruction, without driving the core reaction themselves).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Action Spectrum vs Absorption Spectrum</b> [BPSC / NDA]<br><b>Myth:</b> Students assume the rate of photosynthesis is highest where chlorophyll absorption is lowest, or confuse the absorption graph with the action spectrum graph.<br><b>Reality:</b> The action spectrum of photosynthesis (measuring O₂ evolution at different wavelengths) closely matches the absorption spectrum of chlorophyll a and b, showing peaks in blue and red light.<br><b>Trap 2: Magnesium vs Iron in Pigment Structure</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants frequently confuse the metallic ion present at the centre of the chlorophyll ring with the metal present in hemoglobin.<br><b>Reality:</b> Chlorophyll contains a <b>Magnesium (Mg)</b> ion at the centre of its porphyrin ring, whereas Hemoglobin contains an <b>Iron (Fe)</b> ion at the centre of its heme group.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अवशोषण स्पेक्ट्रम शिखर:</b> क्लोरोफिल-a दृश्य प्रकाश स्पेक्ट्रम के नीले और लाल क्षेत्रों में अधिकतम अवशोषण दिखाता है जबकि हरे प्रकाश को परावर्तित करता है, यही कारण है कि पत्तियाँ हरी दिखाई देती हैं।<br>• <b>आणविक संरचना:</b> क्लोरोफिल-a में एक केंद्रीय मैग्नीशियम (Mg) परमाणु के साथ एक पोरफाइरीन रिंग (शीर्ष) और एक लंबी हाइड्रोफोबिक फाइटोल पूंछ (हाइड्रोकार्बन श्रृंखला) होती है जो इसे थायलाकोइड झिल्ली से जोड़ती है।<br>• <b>सहायक वर्णक भूमिका:</b> क्लोरोफिल-b, कैरोटीन और ज़ैंथोफिल एंटीना कॉम्प्लेक्स बनाते हैं; वे प्रकाश ऊर्जा को कैप्चर करते हैं और अनुनाद हस्तांतरण के माध्यम से इसे कुशलतापूर्वक क्लोरोफिल-a तक पहुंचाते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्राथमिक वर्णक (क्लोरोफिल-a)</b> (प्रतिक्रिया केंद्रों पर प्रकाश को रासायनिक ऊर्जा में फोटोकैमिकल रूपांतरण को सीधे संचालित करता है) बनाम <b>सहायक वर्णक (क्लोरोफिल-b, कैरोटीनॉयड)</b> (केवल प्रकाश को कैप्चर करते हैं और मुख्य प्रतिक्रिया को संचालित किए बिना प्राथमिक वर्णक को अत्यधिक फोटो-विनाश से बचाते हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: एक्शन स्पेक्ट्रम बनाम अवशोषण स्पेक्ट्रम</b> [BPSC / NDA]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि प्रकाश संश्लेषण की दर वहां सबसे अधिक होती है जहाँ क्लोरोफिल का अवशोषण सबसे कम होता है, या वे अवशोषण ग्राफ को एक्शन स्पेक्ट्रम ग्राफ के साथ भ्रमित कर लेते हैं।<br><b>सत्य:</b> प्रकाश संश्लेषण का एक्शन स्पेक्ट्रम (विभिन्न तरंग दैर्ध्य पर O₂ विकास को मापना) क्लोरोफिल-a और b के अवशोषण स्पेक्ट्रम से मेल खाता है, जो नीले और लाल प्रकाश में शिखर दिखाता है।<br><b>ट्रैप 2: वर्णक संरचना में मैग्नीशियम बनाम आयरन</b> [BPSC / SSC]<br><b>भ्रम:</b> आकांक्षी अक्सर क्लोरोफिल रिंग के केंद्र में मौजूद धातु आयन को हीमोग्लोबिन में मौजूद धातु के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> क्लोरोफिल की पोरफाइरीन रिंग के केंद्र में <b>मैग्नीशियम (Mg)</b> आयन होता है, जबकि हीमोग्लोबिन के हीम समूह के केंद्र में <b>आयरन (Fe)</b> आयन होता है।"
+    },
+    "didYouKnow": {
+      "en": "Chlorophyll molecules fluoresce a deep blood-red color when exposed to ultraviolet or blue light in an alcohol solution because the energy can no longer be driven into photosynthesis and is re-emitted as longer-wavelength light.",
+      "hi": "अल्कोहल के घोल में पराबैंगनी या नीले प्रकाश के संपर्क में आने पर क्लोरोफिल के अणु गहरे खून जैसे लाल रंग में चमकते हैं (Fluoresce करते हैं) क्योंकि ऊर्जा अब प्रकाश संश्लेषण में संचालित नहीं हो सकती है और लंबी तरंग दैर्ध्य वाले प्रकाश के रूप में पुनः उत्सर्जित होती है।"
     },
     "subSubject": "Biology"
   }

@@ -1,9 +1,507 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["polity_2.js"] = [
   {
+    "id": "gc_polity_p51_2_31",
+    "subject": "Polity",
+    "topic": "Panchayati Raj & Urban Local Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>Decentralization was done after the 73rd Amendment:<br>1. Of decision-making powers<br>2. Of the entire system<br>3. Of judicial powers<br>4. Of administrative powers<br>Which of the above statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:<br>73वें संशोधन के बाद विकेंद्रीकरण किया गया:<br>1. निर्णय लेने की शक्तियों का<br>2. पूर्ण व्यवस्था का<br>3. न्यायिक शक्तियों का<br>4. प्रशासनिक शक्तियों का<br>उपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 2, 3 and 4",
+        "Only 1, 2 and 3",
+        "Only 1, 2 and 4",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल 2, 3 और 4",
+        "केवल 1, 2 और 3",
+        "केवल 1, 2 और 4",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Democratic Decentralization:</b> The process of transferring decision-making authority, administrative control, and systemic governance responsibility from central and state authorities to elected local self-governing bodies.<br>• <b>Scope under the 73rd Amendment:</b> The 73rd Constitutional Amendment Act, 1992 inserted Part IX (Articles 243 to 243O) and the 11th Schedule (29 functional subjects), decentralizing decision-making powers, local administrative execution, and overall local self-governance.<br>• <b>Exclusion of Judicial Powers:</b> India operates under a single integrated judicial hierarchy (Supreme Court to High Courts and Subordinate Courts). Constitutional judicial powers were not decentralized to Panchayats under Part IX (bodies like Nyaya Panchayats are statutory entities created by state-specific legislation, not constitutional judicial organs). Thus, statements 1, 2, and 4 are correct.",
+      "hi": "• <b>लोकतांत्रिक विकेंद्रीकरण:</b> केंद्रीय और राज्य अधिकारियों से निर्णय लेने के अधिकार, प्रशासनिक नियंत्रण और संपूर्ण शासन व्यवस्था की जिम्मेदारी को स्थानीय स्वशासी निकायों को सौंपने की प्रक्रिया को विकेंद्रीकरण कहते हैं।<br>• <b>73वें संशोधन के तहत दायरा:</b> 73वें संविधान संशोधन अधिनियम, 1992 ने संविधान में भाग IX (अनुच्छेद 243 से 243O) और 11वीं अनुसूची (29 कार्यात्मक विषय) जोड़कर निर्णय लेने की शक्तियों, प्रशासनिक शक्तियों और पूर्ण स्थानीय व्यवस्था का विकेंद्रीकरण किया।<br>• <b>न्यायिक शक्तियों का अपवाद:</b> भारत में एकल एकीकृत न्यायपालिका की व्यवस्था है। भाग IX के तहत पंचायतों को संवैधानिक न्यायिक शक्तियाँ हस्तांतरित नहीं की गईं (न्याय पंचायतें राज्यों के अलग कानूनों या ग्राम न्यायालय अधिनियम 2008 से बनती हैं, न कि 73वें संशोधन द्वारा)। इसलिए कथन 1, 2 और 4 सही हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Only 2, 3 and 4):</b> Incorrect because statement 3 (judicial powers) is wrong, while statement 1 (decision-making powers) is omitted.<br>• <b>Option B (Only 1, 2 and 3):</b> Incorrect because statement 3 (judicial powers) is wrong, while statement 4 (administrative powers devolved under Article 243G) is omitted.<br>• <b>Option D (More than one of the above):</b> Incorrect because Option C (Only 1, 2 and 4) is the single precise combination of correct statements.<br>• <b>Option E (None of the above):</b> Incorrect because Option C correctly identifies statements 1, 2, and 4.",
+      "hi": "• <b>विकल्प A (केवल 2, 3 और 4):</b> गलत है क्योंकि कथन 3 (न्यायिक शक्तियाँ) गलत है और कथन 1 (निर्णय लेने की शक्तियों) को छोड़ दिया गया है।<br>• <b>विकल्प B (केवल 1, 2 और 3):</b> गलत है क्योंकि कथन 3 (न्यायिक शक्तियाँ) गलत है और कथन 4 (अनुच्छेद 243G के तहत प्रशासनिक शक्तियाँ) छोड़ दिया गया है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि विकल्प C (केवल 1, 2 और 4) सही कथनों का एकमात्र सटीक संयोजन है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि विकल्प C में कथन 1, 2 और 4 की पहचान सही की गई है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 243G & 11th Schedule:</b> Empowers State Legislatures to endow Panchayats with powers and authority to execute 29 subjects ranging from agriculture to social welfare.<br>• <b>Three-Tier Structure:</b> Mandates Gram Panchayat at the village level, Panchayat Samiti at the intermediate/block level, and Zilla Parishad at the district level.<br><b>Confusion Killer:</b><br>• <b>Administrative & Political Devolution</b> (73rd Amendment - Part IX constitutional mandate over 29 subjects) vs <b>Judicial Devolution</b> (Non-existent under Part IX; judicial power remains strictly within India's unified court system).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Judicial Powers Devolved to Panchayats</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants assume Panchayats received constitutional judicial powers along with administrative responsibilities.<br><b>Reality:</b> Article 243G devolves powers to prepare plans for economic development and social justice, but judicial functions remain under the unified judiciary.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 243G और 11वीं अनुसूची:</b> राज्य विधानमंडलों को पंचायतों को कृषि से लेकर समाज कल्याण तक 29 विषयों को लागू करने की शक्तियां देने का अधिकार देता है।<br>• <b>त्रि-स्तरीय संरचना:</b> ग्राम स्तर पर ग्राम पंचायत, मध्यवर्ती (ब्लॉक) स्तर पर पंचायत समिति और जिला स्तर पर जिला परिषद अनिवार्य करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्रशासनिक व राजनीतिक विकेंद्रीकरण</b> (73वां संशोधन - 29 विषयों पर भाग IX का संवैधानिक जनादेश) बनाम <b>न्यायिक विकेंद्रीकरण</b> (भाग IX में शून्य; न्यायिक शक्तियाँ भारत की एकीकृत अदालत प्रणाली के पास ही हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पंचायतों को न्यायिक शक्तियां मिलने का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मानते हैं कि पंचायतों को प्रशासनिक दायित्वों के साथ-साथ संवैधानिक न्यायिक शक्तियाँ भी दी गईं।<br><b>सत्य:</b> अनुच्छेद 243G आर्थिक विकास और सामाजिक न्याय की योजनाएँ बनाने की शक्ति देता है, परंतु न्यायिक कार्य एकीकृत न्यायपालिका के अंतर्गत ही रहते हैं।"
+    },
+    "didYouKnow": {
+      "en": "While some states have statutory 'Nyaya Panchayats' for minor civil and petty criminal matters, these operate under separate state laws or the Gram Nyayalayas Act, 2008, completely outside Part IX of the Constitution.",
+      "hi": "हालांकि कुछ राज्यों में छोटे दीवानी और आपराधिक मामलों के लिए 'न्याय पंचायतें' मौजूद हैं, लेकिन वे 2008 के ग्राम न्यायालय अधिनियम या राज्य कानूनों के तहत काम करती हैं, जो संविधान के भाग IX से पूरी तरह अलग हैं।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p51_3_32",
+    "subject": "Polity",
+    "topic": "Panchayati Raj & Urban Local Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "In which state is there no Panchayat system?",
+      "hi": "किस राज्य में पंचायत व्यवस्था नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Nagaland",
+        "Mizoram",
+        "Meghalaya",
+        "Kerala",
+        "More than one of the above"
+      ],
+      "hi": [
+        "नगालैंड",
+        "मिजोरम",
+        "मेघालय",
+        "केरल",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Under <b>Article 243M</b> of the Constitution of India, the provisions of Part IX (The Panchayats) do not apply to certain northeastern states and tribal tracts, which instead preserve their traditional tribal village councils or autonomous governance systems.<br>• <b>Mechanism / Key Facts:</b> Part IX is expressly inapplicable to the entire states of <b>Nagaland, Meghalaya, and Mizoram</b>, as well as the hill areas of Manipur (where district councils exist) and the scheduled areas under the Fifth Schedule (unless extended via PESA Act, 1996). In Nagaland, traditional Village Councils function under the Nagaland Village and Area Councils Act, 1978; Meghalaya relies on traditional Durbar Shnongs and Sixth Schedule Autonomous District Councils; and Mizoram operates under Village Councils established under regional autonomous frameworks.<br>• <b>Exam Application:</b> Because three states in the options (Nagaland, Mizoram, and Meghalaya) do not have the standard Part IX Panchayati Raj system, multiple options are correct, making <b>More than one of the above</b> the locked, indisputable BPSC answer.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान के <b>अनुच्छेद 243M</b> के तहत, भाग IX (पंचायतें) के प्रावधान कुछ पूर्वोत्तर राज्यों और जनजातीय क्षेत्रों पर लागू नहीं होते हैं, ताकि उनकी पारंपरिक जनजातीय ग्राम परिषदों और स्वशासन प्रणालियों की रक्षा की जा सके।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भाग IX पूर्ण रूप से <b>नगालैंड, मेघालय और मिजोरम</b> राज्यों में लागू नहीं है। इसके अतिरिक्त, यह मणिपुर के उन पहाड़ी क्षेत्रों में जहां जिला परिषदें हैं तथा पश्चिम बंगाल के दार्जिलिंग गोरखा हिल काउंसिल क्षेत्र में भी लागू नहीं होता। नगालैंड में पारंपरिक ग्राम परिषदें (Village Councils) काम करती हैं, मेघालय में पारंपरिक 'दरबार श्नोंग' व छठी अनुसूची की स्वायत्त परिषदें हैं, और मिजोरम में ग्राम परिषदें संचालित होती हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> चूंकि दिए गए विकल्पों में से तीन राज्य (नगालैंड, मिजोरम और मेघालय) पंचायती राज व्यवस्था (भाग IX) से बाहर हैं, इसलिए एक से अधिक विकल्प सही होने के कारण <b>उपर्युक्त में से एक से अधिक</b> BPSC की आधिकारिक कुंजी के अनुसार पूर्णतः सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Nagaland):</b> Incorrect as a standalone choice because while Nagaland lacks Part IX Panchayats and functions through traditional Village Councils, Meghalaya and Mizoram also share this exact exemption.<br>• <b>Option B (Mizoram):</b> Incorrect as a standalone choice because Mizoram also has no Part IX Panchayati Raj structure (governed by local Village Councils under Sixth Schedule influence), making it one of three such states listed.<br>• <b>Option C (Meghalaya):</b> Incorrect as a standalone choice because Meghalaya similarly lacks Part IX Panchayats and relies on traditional grassroots Durbars alongside Autonomous District Councils.<br>• <b>Option D (Kerala):</b> Factually incorrect because Kerala possesses a vibrant, constitutional three-tier Panchayati Raj system (Grama, Block, and District Panchayats) renowned nationwide for high fiscal decentralization under the People's Plan Campaign.",
+      "hi": "• <b>विकल्प A (नगालैंड):</b> एकल विकल्प के रूप में गलत है क्योंकि नगालैंड में भाग IX वाली पंचायतें नहीं हैं, लेकिन यह छूट मेघालय और मिजोरम पर भी समान रूप से लागू होती है।<br>• <b>विकल्प B (मिजोरम):</b> एकल विकल्प के रूप में गलत है क्योंकि मिजोरम में भी अनुच्छेद 243M के तहत सामान्य त्रिस्तरीय पंचायत व्यवस्था नहीं है, बल्कि पारंपरिक ग्राम परिषदें हैं।<br>• <b>विकल्प C (मेघालय):</b> एकल विकल्प के रूप में गलत है क्योंकि मेघालय में भी 73वें संशोधन वाली पंचायतें नहीं हैं और वहाँ खासी, जयंतिया व गारो हिल्स स्वायत्त जिला परिषदें कार्य करती हैं।<br>• <b>विकल्प D (केरल):</b> तथ्यात्मक रूप से गलत है क्योंकि केरल में त्रिस्तरीय पंचायती राज प्रणाली (ग्राम, ब्लॉक और जिला पंचायत) अत्यंत सक्रिय और वित्तीय रूप से सबसे अधिक विकेंद्रीकृत प्रणालियों में से एक है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 243M Exceptions:</b> Part IX does not apply to Nagaland, Meghalaya, Mizoram, the hill areas of Manipur with District Councils, and the Darjeeling Gorkha Hill Council area of West Bengal.<br>• <b>PESA Act, 1992 Extension:</b> The Provisions of the Panchayats (Extension to Scheduled Areas) Act, 1996 extends modified Part IX provisions to Fifth Schedule tribal areas across 10 states (Andhra Pradesh, Telangana, Jharkhand, Gujarat, Himachal Pradesh, Maharashtra, MP, Chhattisgarh, Odisha, Rajasthan).<br>• <b>Special Exemption for J&K:</b> Historically exempted under Article 370; post-2019 reorganization, the Jammu and Kashmir Panchayati Raj Act, 1989 aligns with the constitutional framework.<br><b>Confusion Killer:</b><br>• <b>States with NO Panchayati Raj at all:</b> Nagaland, Meghalaya, Mizoram (3 states) + Union Territory of Delhi (only UT without Panchayats).<br>• <b>States with Two-Tier Panchayats:</b> States having a population not exceeding 20 lakhs (e.g., Goa, Sikkim) are exempted by Article 243B(2) from constituting the intermediate (Panchayat Samiti) level.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Fifth Schedule States with Non-Panchayat States</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants often think states like Jharkhand or Odisha have no Panchayati Raj institutions because they have large tribal populations.<br><b>Reality:</b> Fifth Schedule areas do have Panchayati Raj, governed via the <b>PESA Act, 1996</b>, where Gram Sabhas hold supreme natural resource powers. Only <b>Nagaland, Meghalaya, and Mizoram</b> are completely exempt from Part IX under Article 243M.<br><b>Trap 2: The Delhi Union Territory Pitfall</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students assume all Union Territories follow the standard Panchayat system.<br><b>Reality:</b> The <b>National Capital Territory of Delhi</b> is the only Union Territory in India that has no Panchayati Raj system, having abolished rural panchayats under the Delhi Panchayat Raj Act provisions as urbanization expanded.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 243M के अपवाद:</b> संविधान का भाग IX नगालैंड, मेघालय, मिजोरम, मणिपुर के पहाड़ी क्षेत्रों (जहाँ जिला परिषदें हैं) और पश्चिम बंगाल के दार्जिलिंग क्षेत्र पर लागू नहीं होता है।<br>• <b>पेसा अधिनियम (PESA Act, 1996):</b> 1996 का यह अधिनियम भाग IX के प्रावधानों को 10 राज्यों के 5वीं अनुसूची वाले जनजातीय क्षेत्रों में ग्राम सभाओं को विशेष अधिकार देकर विस्तारित करता है।<br>• <b>एकमात्र केंद्र शासित प्रदेश:</b> राष्ट्रीय राजधानी क्षेत्र दिल्ली भारत का एकमात्र ऐसा केंद्र शासित प्रदेश है जहाँ कोई पंचायती राज व्यवस्था अस्तित्व में नहीं है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पंचायत विहीन राज्य:</b> नगालैंड, मेघालय, मिजोरम (3 राज्य) तथा केंद्र शासित प्रदेशों में दिल्ली।<br>• <b>द्विस्तरीय पंचायत छूट:</b> अनुच्छेद 243B(2) के अनुसार 20 लाख से कम जनसंख्या वाले राज्यों (जैसे गोवा, सिक्किम) को मध्यवर्ती (प्रखंड/ब्लॉक) स्तर पर पंचायत न बनाने की छूट प्राप्त है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 5वीं अनुसूची के राज्यों और 243M छूट वाले राज्यों में भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि झारखंड, ओडिशा या छत्तीसगढ़ में जनजातीय आबादी होने के कारण पंचायत व्यवस्था नहीं है।<br><b>सत्य:</b> 5वीं अनुसूची वाले 10 राज्यों में पंचायतें लागू हैं, जिन्हें <b>पेसा कानून (PESA Act, 1996)</b> द्वारा संचालित किया जाता है। केवल <b>नगालैंड, मेघालय और मिजोरम</b> ही अनुच्छेद 243M के तहत भाग IX से पूरी तरह बाहर हैं।<br><b>ट्रैप 2: दिल्ली केंद्र शासित प्रदेश का जाल</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि सभी केंद्र शासित प्रदेशों में ग्राम पंचायतें होती हैं।<br><b>सत्य:</b> <b>दिल्ली (NCT of Delhi)</b> देश का एकमात्र ऐसा केंद्र शासित प्रदेश है जहाँ पूर्ण शहरीकरण के कारण कोई पंचायती राज व्यवस्था नहीं है।"
+    },
+    "didYouKnow": {
+      "en": "In Nagaland, local democracy is governed by traditional village bodies recognized under Article 371A of the Constitution, which bars Parliament from legislating on Naga customary laws and religious or social practices without the State Assembly's explicit concurrence.",
+      "hi": "नगालैंड में स्थानीय स्वशासन संविधान के अनुच्छेद 371A के तहत संरक्षित है, जो संसद को नगा पारंपरिक कानूनों, धार्मिक प्रथाओं और भूमि अधिकारों में राज्य विधानसभा की सहमति के बिना हस्तक्षेप करने से पूरी तरह रोकता है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p51_4_33",
+    "subject": "Polity",
+    "topic": "Panchayati Raj & Urban Local Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "In which political institution in India are seats reserved for women?",
+      "hi": "भारत में महिलाओं के लिए किस राजनीतिक संस्था में स्थान आरक्षित है?"
+    },
+    "options": {
+      "en": [
+        "Panchayati Raj",
+        "State Legislative Assembly",
+        "Rajya Sabha",
+        "Lok Sabha",
+        "More than one of the above"
+      ],
+      "hi": [
+        "पंचायती राज",
+        "राज्य विधानसभा",
+        "राज्य सभा",
+        "लोक सभा",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept (73rd Amendment):</b> The 73rd Constitutional Amendment Act, 1992, introduced Article 243D, which mandates a minimum of one-third (33%) reservation for women in Panchayati Raj institutions (PRIs) at all three levels: Gram Panchayat, Panchayat Samiti, and Zila Parishad.<br>• <b>Mechanism / Key Facts:</b> This reservation applies to both the total number of seats to be filled by direct election and the offices of Chairpersons at all levels. The reservation is also extended to SCs and STs in proportion to their population.<br>• <b>Exam Application:</b> While the Constitution mandates 33%, many Indian states (including Bihar, which was the first to do so) have legislated to increase this reservation to 50% for women in PRIs, making it a high-yield fact for BPSC.",
+      "hi": "• <b>अवधारणा (73वां संशोधन):</b> 73वें संवैधानिक संशोधन अधिनियम, 1992 ने अनुच्छेद 243D पेश किया, जो पंचायती राज संस्थाओं (PRIs) के तीनों स्तरों—ग्राम पंचायत, पंचायत समिति और जिला परिषद—पर महिलाओं के लिए न्यूनतम एक-तिहाई (33%) आरक्षण अनिवार्य करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह आरक्षण प्रत्यक्ष चुनाव द्वारा भरी जाने वाली कुल सीटों और सभी स्तरों पर अध्यक्षों के कार्यालयों दोनों पर लागू होता है। यह आरक्षण अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के लिए उनकी जनसंख्या के अनुपात में भी विस्तारित है।<br>• <b>परीक्षा अनुप्रयोग:</b> हालांकि संविधान 33% अनिवार्य करता है, लेकिन भारत के कई राज्यों (बिहार सहित, जिसने ऐसा करने वाला पहला राज्य होने का गौरव प्राप्त किया) ने PRIs में महिलाओं के लिए इस आरक्षण को बढ़ाकर 50% कर दिया है, जो BPSC के लिए एक अत्यंत महत्वपूर्ण तथ्य है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (State Legislative Assembly):</b> Currently, there is no constitutional reservation for women in State Legislative Assemblies. The Women's Reservation Bill (Nari Shakti Vandan Adhiniyam) has been passed to provide 33% reservation in Lok Sabha and State Assemblies, but it is yet to be fully implemented.<br>• <b>Option C (Rajya Sabha):</b> There is no reservation for women in the Rajya Sabha. Seats are allocated based on the population of states, and members are elected by the elected members of State Legislative Assemblies.<br>• <b>Option D (Lok Sabha):</b> Similar to State Assemblies, there is no existing constitutional reservation for women in the Lok Sabha. The recent constitutional amendment for 33% reservation is pending implementation based on the delimitation process.<br>• <b>Option E (More than one of the above):</b> This is incorrect because, as of the date of the exam, reservation for women was only constitutionally mandated for Panchayati Raj institutions.",
+      "hi": "• <b>विकल्प B (राज्य विधानसभा):</b> वर्तमान में, राज्य विधानसभाओं में महिलाओं के लिए कोई संवैधानिक आरक्षण नहीं है। लोकसभा और राज्य विधानसभाओं में 33% आरक्षण प्रदान करने के लिए 'नारी शक्ति वंदन अधिनियम' पारित किया गया है, लेकिन इसे अभी पूरी तरह से लागू किया जाना बाकी है।<br>• <b>विकल्प C (राज्य सभा):</b> राज्य सभा में महिलाओं के लिए कोई आरक्षण नहीं है। सीटें राज्यों की जनसंख्या के आधार पर आवंटित की जाती हैं और सदस्य राज्य विधानसभाओं के निर्वाचित सदस्यों द्वारा चुने जाते हैं।<br>• <b>विकल्प D (लोक सभा):</b> राज्य विधानसभाओं की तरह, लोकसभा में भी महिलाओं के लिए कोई मौजूदा संवैधानिक आरक्षण नहीं है। 33% आरक्षण के लिए हालिया संवैधानिक संशोधन परिसीमन प्रक्रिया के आधार पर कार्यान्वयन के लिए लंबित है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि परीक्षा की तिथि तक, महिलाओं के लिए आरक्षण केवल पंचायती राज संस्थाओं के लिए ही संवैधानिक रूप से अनिवार्य था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Mandate:</b> Article 243D ensures women's representation in PRIs, while Article 243T ensures similar reservation in Urban Local Bodies (Municipalities).<br>• <b>Bihar's Leadership:</b> Bihar was the first state in India to provide 50% reservation for women in Panchayati Raj institutions, setting a precedent for other states.<br>• <b>Rotation Policy:</b> Seats reserved for women are rotated among different constituencies in the Panchayat, ensuring that the same seat is not reserved for women in every election cycle.<br><b>Confusion Killer:</b><br>• <b>Panchayati Raj (Mandatory) vs Lok Sabha/Assembly (Proposed):</b> Reservation in PRIs is a constitutional reality under the 73rd Amendment (1992). Reservation in Lok Sabha and State Assemblies is a recent legislative development (128th Amendment Bill) that requires delimitation and census data to become operational.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusion with 128th Amendment Bill</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume that because the Women's Reservation Bill is passed, it is already active in the Lok Sabha.<br><b>Reality:</b> The Nari Shakti Vandan Adhiniyam (128th Amendment) will only come into effect after the next Census and the subsequent delimitation exercise.<br><b>Trap 2: 33% vs 50% Reservation</b> [BPSC / SSC]<br><b>Myth:</b> Students think the Constitution mandates 50% reservation for women.<br><b>Reality:</b> The Constitution mandates a minimum of 33% (1/3rd); 50% is a state-level policy decision adopted by states like Bihar, Kerala, and Madhya Pradesh.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक जनादेश:</b> अनुच्छेद 243D PRIs में महिलाओं का प्रतिनिधित्व सुनिश्चित करता है, जबकि अनुच्छेद 243T शहरी स्थानीय निकायों (नगर पालिकाओं) में समान आरक्षण सुनिश्चित करता है।<br>• <b>बिहार का नेतृत्व:</b> बिहार भारत का पहला राज्य था जिसने पंचायती राज संस्थाओं में महिलाओं के लिए 50% आरक्षण प्रदान किया, जिसने अन्य राज्यों के लिए एक मिसाल कायम की।<br>• <b>रोटेशन नीति:</b> महिलाओं के लिए आरक्षित सीटें पंचायत के विभिन्न निर्वाचन क्षेत्रों के बीच रोटेट (बारी-बारी से) की जाती हैं, यह सुनिश्चित करते हुए कि प्रत्येक चुनाव चक्र में एक ही सीट आरक्षित न रहे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पंचायती राज (अनिवार्य) बनाम लोकसभा/विधानसभा (प्रस्तावित):</b> PRIs में आरक्षण 73वें संशोधन (1992) के तहत एक संवैधानिक वास्तविकता है। लोकसभा और राज्य विधानसभाओं में आरक्षण एक हालिया विधायी विकास (128वां संशोधन विधेयक) है जिसे लागू होने के लिए परिसीमन और जनगणना डेटा की आवश्यकता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 128वें संशोधन विधेयक के साथ भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि महिला आरक्षण विधेयक पारित हो गया है, इसलिए यह लोकसभा में पहले से ही सक्रिय है।<br><b>सत्य:</b> नारी शक्ति वंदन अधिनियम (128वां संशोधन) अगली जनगणना और उसके बाद के परिसीमन अभ्यास के बाद ही प्रभावी होगा।<br><b>ट्रैप 2: 33% बनाम 50% आरक्षण</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि संविधान महिलाओं के लिए 50% आरक्षण अनिवार्य करता है।<br><b>सत्य:</b> संविधान न्यूनतम 33% (एक-तिहाई) अनिवार्य करता है; 50% राज्य-स्तरीय नीतिगत निर्णय है जिसे बिहार, केरल और मध्य प्रदेश जैसे राज्यों ने अपनाया है।"
+    },
+    "didYouKnow": {
+      "en": "The 73rd Amendment is often called a 'silent revolution' because it brought over 1 million women into the political process at the grassroots level. This massive inclusion of women in local governance has been credited with improving the delivery of public services like water, sanitation, and primary education in rural India.",
+      "hi": "73वें संशोधन को अक्सर 'मूक क्रांति' कहा जाता है क्योंकि इसने जमीनी स्तर पर 10 लाख से अधिक महिलाओं को राजनीतिक प्रक्रिया में शामिल किया। स्थानीय शासन में महिलाओं के इस व्यापक समावेश को ग्रामीण भारत में पानी, स्वच्छता और प्राथमिक शिक्षा जैसी सार्वजनिक सेवाओं के वितरण में सुधार का श्रेय दिया जाता है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p51_5_34",
+    "subject": "Polity",
+    "topic": "Panchayati Raj & Urban Local Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which state/states have legalized 50% reservation for women in Panchayati Raj institutions?<br>I. Bihar<br>II. Uttarakhand<br>III. Madhya Pradesh<br>IV. Himachal Pradesh",
+      "hi": "किस राज्य/किन राज्यों ने पंचायती राज संस्थाओं में स्त्रियों के 50% आरक्षण को वैध किया है?<br>I. बिहार<br>II. उत्तराखंड<br>III. मध्य प्रदेश<br>IV. हिमाचल प्रदेश"
+    },
+    "options": {
+      "en": [
+        "Only III",
+        "Only II and III",
+        "II, III and IV",
+        "I, II, III and IV",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केवल III",
+        "केवल II व III",
+        "II, III व IV",
+        "I, II, III व IV",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The 73rd Constitutional Amendment Act mandates a minimum of 33% (one-third) reservation for women in Panchayati Raj Institutions (PRIs). However, states are empowered to increase this quota beyond 33% through state-level legislation.<br>• <b>Mechanism / Key Facts:</b> Bihar was the first state in India to provide 50% reservation for women in PRIs in 2006. Following this, several other states including Uttarakhand, Madhya Pradesh, and Himachal Pradesh also enacted laws to provide 50% reservation to ensure greater gender representation at the grassroots level.<br>• <b>Exam Application:</b> This question tests the knowledge of state-specific legislative initiatives that exceed the constitutional minimum. As of the current status, all four states listed (Bihar, Uttarakhand, Madhya Pradesh, and Himachal Pradesh) have implemented 50% reservation for women in their respective Panchayati Raj systems.",
+      "hi": "• <b>अवधारणा:</b> 73वां संविधान संशोधन अधिनियम पंचायती राज संस्थाओं (PRIs) में महिलाओं के लिए न्यूनतम 33% (एक-तिहाई) आरक्षण अनिवार्य करता है। हालाँकि, राज्यों को राज्य-स्तरीय कानून के माध्यम से इस कोटे को 33% से अधिक बढ़ाने का अधिकार है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> बिहार 2006 में पंचायती राज में महिलाओं को 50% आरक्षण देने वाला भारत का पहला राज्य बना। इसके बाद, उत्तराखंड, मध्य प्रदेश और हिमाचल प्रदेश सहित कई अन्य राज्यों ने भी जमीनी स्तर पर बेहतर लैंगिक प्रतिनिधित्व सुनिश्चित करने के लिए 50% आरक्षण का कानून लागू किया।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्रश्न उन राज्य-विशिष्ट विधायी पहलों के ज्ञान का परीक्षण करता है जो संवैधानिक न्यूनतम से अधिक हैं। वर्तमान स्थिति के अनुसार, सूचीबद्ध चारों राज्यों (बिहार, उत्तराखंड, मध्य प्रदेश और हिमाचल प्रदेश) ने अपनी पंचायती राज प्रणालियों में महिलाओं के लिए 50% आरक्षण लागू किया है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Only III):</b> Incorrect because it ignores Bihar, Uttarakhand, and Himachal Pradesh, which also implemented the 50% reservation policy.<br>• <b>Option B (Only II and III):</b> Incorrect because it excludes Bihar and Himachal Pradesh, both of which are pioneers in this policy implementation.<br>• <b>Option C (II, III and IV):</b> Incorrect because it misses Bihar, which was the first state to introduce this 50% reservation in 2006.<br>• <b>Option E (None/More than one):</b> Incorrect because option D correctly encompasses all states that have adopted the 50% reservation policy.",
+      "hi": "• <b>विकल्प A (केवल III):</b> गलत है क्योंकि यह बिहार, उत्तराखंड और हिमाचल प्रदेश की अनदेखी करता है, जिन्होंने भी 50% आरक्षण नीति लागू की है।<br>• <b>विकल्प B (केवल II व III):</b> गलत है क्योंकि यह बिहार और हिमाचल प्रदेश को छोड़ देता है, जो दोनों ही इस नीति के कार्यान्वयन में अग्रणी हैं।<br>• <b>विकल्प C (II, III व IV):</b> गलत है क्योंकि यह बिहार को छोड़ देता है, जो 2006 में यह 50% आरक्षण लागू करने वाला पहला राज्य था।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/एक से अधिक):</b> गलत है क्योंकि विकल्प D उन सभी राज्यों को सही ढंग से शामिल करता है जिन्होंने 50% आरक्षण नीति अपनाई है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Mandate:</b> Article 243D mandates that not less than one-third of the total number of seats to be filled by direct election in every Panchayat shall be reserved for women.<br>• <b>State Discretion:</b> The Constitution provides a floor (33%), not a ceiling; thus, states like Bihar, Kerala, and others have raised this to 50% to promote inclusive governance.<br>• <b>Impact:</b> Increased women's participation in PRIs has been linked to better focus on public goods like water, sanitation, and education at the village level.<br><b>Confusion Killer:</b><br>• <b>33% vs 50%:</b> 33% is the mandatory national minimum under the 73rd Amendment, while 50% is a state-specific policy choice adopted by several states to empower women further.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'First State' Myth</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the 50% reservation with the 33% mandate.<br><b>Reality:</b> Bihar was the first state to implement 50% reservation (2006), not the first to implement the 33% mandate (which is a constitutional requirement for all states).<br><b>Trap 2: Reservation in Parliament vs Panchayats</b> [CDS / SSC]<br><b>Myth:</b> Assuming 50% reservation applies to Lok Sabha/Vidhan Sabha.<br><b>Reality:</b> 50% reservation is currently specific to local bodies (PRIs/ULBs) in certain states; it does not apply to Parliament or State Assemblies (where the Women's Reservation Act, 2023, provides 33% reservation).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक जनादेश:</b> अनुच्छेद 243D यह अनिवार्य करता है कि प्रत्येक पंचायत में प्रत्यक्ष चुनाव द्वारा भरी जाने वाली कुल सीटों में से कम से कम एक-तिहाई सीटें महिलाओं के लिए आरक्षित होंगी।<br>• <b>राज्य का विवेक:</b> संविधान एक न्यूनतम सीमा (33%) प्रदान करता है, न कि अधिकतम सीमा; इसलिए बिहार, केरल आदि राज्यों ने इसे बढ़ाकर 50% कर दिया है ताकि समावेशी शासन को बढ़ावा मिल सके।<br>• <b>प्रभाव:</b> PRIs में महिलाओं की बढ़ती भागीदारी को ग्रामीण स्तर पर पानी, स्वच्छता और शिक्षा जैसी सार्वजनिक सुविधाओं पर बेहतर ध्यान देने से जोड़ा गया है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>33% बनाम 50%:</b> 33% 73वें संशोधन के तहत अनिवार्य राष्ट्रीय न्यूनतम है, जबकि 50% कई राज्यों द्वारा महिलाओं को और अधिक सशक्त बनाने के लिए अपनाया गया एक राज्य-विशिष्ट नीतिगत विकल्प है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'पहला राज्य' का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर 50% आरक्षण को 33% जनादेश के साथ मिला देते हैं।<br><b>सत्य:</b> बिहार 50% आरक्षण लागू करने वाला पहला राज्य था (2006), न कि 33% जनादेश लागू करने वाला (जो सभी राज्यों के लिए एक संवैधानिक आवश्यकता है)।<br><b>ट्रैप 2: संसद बनाम पंचायत में आरक्षण</b> [CDS / SSC]<br><b>भ्रम:</b> यह मान लेना कि 50% आरक्षण लोकसभा/विधानसभा पर लागू होता है।<br><b>सत्य:</b> 50% आरक्षण वर्तमान में कुछ राज्यों में स्थानीय निकायों (PRIs/ULBs) के लिए विशिष्ट है; यह संसद या राज्य विधानसभाओं पर लागू नहीं होता है (जहाँ महिला आरक्षण अधिनियम, 2023, 33% आरक्षण प्रदान करता है)।"
+    },
+    "didYouKnow": {
+      "en": "The 73rd Constitutional Amendment Act of 1992 is a landmark in Indian democracy, as it gave constitutional status to Panchayati Raj Institutions. This move was inspired by the Gandhian vision of 'Gram Swaraj', aiming to decentralize power to the lowest administrative unit.",
+      "hi": "1992 का 73वां संविधान संशोधन अधिनियम भारतीय लोकतंत्र में एक मील का पत्थर है, क्योंकि इसने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया। यह कदम 'ग्राम स्वराज' के गांधीवादी दृष्टिकोण से प्रेरित था, जिसका उद्देश्य शक्ति को सबसे निचली प्रशासनिक इकाई तक विकेंद्रीकृत करना था।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p51_6_35",
+    "subject": "Polity",
+    "topic": "Panchayati Raj & Urban Local Bodies",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which state governments had increased the reservation for women in local bodies to 50 percent by 2010?",
+      "hi": "किन राज्य सरकारों ने 2010 तक स्थानीय निकायों में महिलाओं का आरक्षण 50 प्रतिशत कर दिया है?"
+    },
+    "options": {
+      "en": [
+        "Bihar, Uttar Pradesh, Rajasthan",
+        "Bihar, Madhya Pradesh, Himachal Pradesh",
+        "Bihar, Madhya Pradesh, Kerala",
+        "Bihar, Himachal Pradesh, Uttar Pradesh"
+      ],
+      "hi": [
+        "बिहार, उत्तर प्रदेश, राजस्थान",
+        "बिहार, मध्य प्रदेश, हिमाचल प्रदेश",
+        "बिहार, मध्य प्रदेश, केरल",
+        "बिहार, हिमाचल प्रदेश, उत्तर प्रदेश"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The 73rd Constitutional Amendment Act (1992) mandated a minimum of 33% (one-third) reservation for women in Panchayati Raj Institutions (PRIs). However, states have the legislative power to increase this quota beyond the minimum requirement.<br>• <b>Mechanism / Key Facts:</b> By 2010, Bihar (under the Bihar Panchayat Raj Act, 2006) became the first state to implement 50% reservation for women in local bodies. Madhya Pradesh and Himachal Pradesh followed suit shortly after to ensure greater gender representation in grassroots democracy.<br>• <b>Exam Application:</b> This question is a classic BPSC factual query. While the 73rd Amendment sets the floor at 33%, the 50% threshold is a state-specific policy decision that has since been adopted by many other states (e.g., Uttarakhand, Chhattisgarh, and Maharashtra).",
+      "hi": "• <b>अवधारणा:</b> 73वें संविधान संशोधन अधिनियम (1992) ने पंचायती राज संस्थाओं (PRIs) में महिलाओं के लिए न्यूनतम 33% (एक-तिहाई) आरक्षण अनिवार्य किया। हालाँकि, राज्यों के पास इस कोटे को न्यूनतम आवश्यकता से अधिक बढ़ाने की विधायी शक्ति है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> 2010 तक, बिहार (बिहार पंचायत राज अधिनियम, 2006 के तहत) स्थानीय निकायों में महिलाओं के लिए 50% आरक्षण लागू करने वाला पहला राज्य बन गया। मध्य प्रदेश और हिमाचल प्रदेश ने भी जमीनी स्तर पर लोकतंत्र में अधिक लैंगिक प्रतिनिधित्व सुनिश्चित करने के लिए इसका अनुसरण किया।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्रश्न एक क्लासिक BPSC तथ्यात्मक प्रश्न है। जहाँ 73वां संशोधन 33% की न्यूनतम सीमा तय करता है, वहीं 50% का आंकड़ा राज्य-विशिष्ट नीतिगत निर्णय है जिसे बाद में उत्तराखंड, छत्तीसगढ़ और महाराष्ट्र जैसे कई अन्य राज्यों ने भी अपनाया है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Bihar, UP, Rajasthan):</b> While Bihar implemented 50%, Uttar Pradesh and Rajasthan did not reach the 50% mark for local body reservation by 2010.<br>• <b>Option C (Bihar, MP, Kerala):</b> Kerala is known for high literacy and decentralization, but it did not adopt the 50% reservation policy for women in local bodies by the 2010 cutoff.<br>• <b>Option D (Bihar, HP, UP):</b> Uttar Pradesh is incorrectly included here; while Bihar and Himachal Pradesh were early adopters, UP maintained the statutory 33% minimum during that period.",
+      "hi": "• <b>विकल्प A (बिहार, उत्तर प्रदेश, राजस्थान):</b> बिहार ने 50% लागू किया, लेकिन उत्तर प्रदेश और राजस्थान ने 2010 तक स्थानीय निकाय आरक्षण के लिए 50% का आंकड़ा नहीं छुआ था।<br>• <b>विकल्प C (बिहार, मध्य प्रदेश, केरल):</b> केरल उच्च साक्षरता और विकेंद्रीकरण के लिए जाना जाता है, लेकिन इसने 2010 की समय सीमा तक स्थानीय निकायों में महिलाओं के लिए 50% आरक्षण नीति नहीं अपनाई थी।<br>• <b>विकल्प D (बिहार, हिमाचल प्रदेश, उत्तर प्रदेश):</b> उत्तर प्रदेश को यहाँ गलत तरीके से शामिल किया गया है; जबकि बिहार और हिमाचल प्रदेश शुरुआती अपनाने वाले राज्य थे, उत्तर प्रदेश ने उस अवधि के दौरान वैधानिक 33% न्यूनतम सीमा ही बनाए रखी थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Mandate:</b> Article 243D of the Constitution mandates that not less than one-third of the total number of seats to be filled by direct election in every Panchayat shall be reserved for women.<br>• <b>State Discretion:</b> The Constitution provides a 'floor' (minimum) of 33%, but states are constitutionally permitted to provide a 'ceiling' higher than 33% through state-level legislation.<br>• <b>Evolution of Representation:</b> Increasing reservation to 50% is a policy tool to address the 'Sarpanch-Pati' syndrome and ensure women have a decisive voice in local planning and resource allocation.<br><b>Confusion Killer:</b><br>• <b>33% vs 50%:</b> 33% is the mandatory national minimum under the 73rd Amendment Act, whereas 50% is a progressive state-level policy adoption. Do not confuse the constitutional minimum with the state-specific maximum.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Mandatory vs Optional Reservation</b> [BPSC / UPSC]<br><b>Myth:</b> Students often think 50% reservation is a central law applicable to all states.<br><b>Reality:</b> 50% is NOT a central mandate; it is a state-specific legislative choice. The central law only mandates 33%.<br><b>Trap 2: Reservation in Parliament/Assembly</b> [CDS / SSC]<br><b>Myth:</b> Students confuse local body reservation with reservation in Parliament or State Assemblies.<br><b>Reality:</b> The 73rd/74th Amendments only mandate reservation for women in <b>Panchayats and Municipalities</b> (Local Bodies). Reservation for women in Lok Sabha and State Assemblies is governed by the Nari Shakti Vandan Adhiniyam (106th Amendment Act, 2023).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक जनादेश:</b> संविधान का अनुच्छेद 243D यह अनिवार्य करता है कि प्रत्येक पंचायत में प्रत्यक्ष चुनाव द्वारा भरी जाने वाली कुल सीटों का कम से कम एक-तिहाई महिलाओं के लिए आरक्षित होगा।<br>• <b>राज्य का विवेक:</b> संविधान 33% की 'न्यूनतम सीमा' (floor) प्रदान करता है, लेकिन राज्यों को राज्य-स्तरीय कानून के माध्यम से 33% से अधिक आरक्षण देने की संवैधानिक अनुमति है।<br>• <b>प्रतिनिधित्व का विकास:</b> आरक्षण को 50% तक बढ़ाना 'सरपंच-पति' सिंड्रोम को संबोधित करने और यह सुनिश्चित करने के लिए एक नीतिगत उपकरण है कि स्थानीय योजना और संसाधन आवंटन में महिलाओं की निर्णायक आवाज हो।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>33% बनाम 50%:</b> 33% 73वें संशोधन अधिनियम के तहत अनिवार्य राष्ट्रीय न्यूनतम है, जबकि 50% एक प्रगतिशील राज्य-स्तरीय नीति है। संवैधानिक न्यूनतम और राज्य-विशिष्ट अधिकतम के बीच भ्रमित न हों।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अनिवार्य बनाम वैकल्पिक आरक्षण</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि 50% आरक्षण सभी राज्यों पर लागू होने वाला एक केंद्रीय कानून है।<br><b>सत्य:</b> 50% कोई केंद्रीय जनादेश नहीं है; यह राज्य-विशिष्ट विधायी विकल्प है। केंद्रीय कानून केवल 33% अनिवार्य करता है।<br><b>ट्रैप 2: संसद/विधानसभा में आरक्षण</b> [CDS / SSC]<br><b>भ्रम:</b> छात्र स्थानीय निकाय आरक्षण को संसद या राज्य विधानसभाओं में आरक्षण के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> 73वें/74वें संशोधन केवल <b>पंचायतों और नगर पालिकाओं</b> (स्थानीय निकायों) में महिलाओं के लिए आरक्षण अनिवार्य करते हैं। लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए आरक्षण 'नारी शक्ति वंदन अधिनियम' (106वां संशोधन अधिनियम, 2023) द्वारा शासित है।"
+    },
+    "didYouKnow": {
+      "en": "Bihar was the first state in India to reserve 50% of seats for women in Panchayati Raj institutions through the Bihar Panchayat Raj Act, 2006. This bold move significantly altered the political landscape, leading to a surge in women's participation in rural governance and local decision-making processes.",
+      "hi": "बिहार भारत का पहला राज्य था जिसने बिहार पंचायत राज अधिनियम, 2006 के माध्यम से पंचायती राज संस्थाओं में महिलाओं के लिए 50% सीटें आरक्षित कीं। इस साहसिक कदम ने राजनीतिक परिदृश्य को काफी बदल दिया, जिससे ग्रामीण शासन और स्थानीय निर्णय लेने की प्रक्रियाओं में महिलाओं की भागीदारी में भारी वृद्धि हुई।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p52_1_36",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The statutory initiation of the 73rd Constitutional Amendment Act was started by which Constitutional Amendment Bill?",
+      "hi": "73वें संविधान संशोधन कानून की वैधानिक शुरुआत किस संविधान संशोधन बिल से हुई?"
+    },
+    "options": {
+      "en": [
+        "61st Constitutional Amendment Bill",
+        "62nd Constitutional Amendment Bill",
+        "63rd Constitutional Amendment Bill",
+        "64th Constitutional Amendment Bill",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "61वां संविधान संशोधन बिल",
+        "62वां संविधान संशोधन बिल",
+        "63वां संविधान संशोधन बिल",
+        "64वां संविधान संशोधन बिल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Statutory Initiation:</b> Refers to the first formal introduction of a Constitutional Amendment Bill in Parliament designed to give constitutional status and protection to Panchayati Raj institutions.<br>• <b>The 64th Amendment Bill (1989):</b> Prime Minister Rajiv Gandhi's government introduced the Constitution (64th Amendment) Bill in the Lok Sabha in July 1989, based on the recommendations of the L.M. Singhvi Committee (1986) and P.K. Thungon Committee (1988).<br>• <b>Legislative Journey:</b> Although passed by the Lok Sabha in August 1989, it failed to obtain the required two-thirds majority in the Rajya Sabha in October 1989 (falling short by 5 votes). This bill laid the statutory groundwork that eventually led to the enactment of the 73rd Amendment Act, 1992 under the P.V. Narasimha Rao government.",
+      "hi": "• <b>वैधानिक शुरुआत (Statutory Initiation):</b> पंचायती राज संस्थाओं को संवैधानिक दर्जा और संरक्षण देने के उद्देश्य से संसद में पेश किए गए पहले औपचारिक संविधान संशोधन विधेयक को वैधानिक शुरुआत कहा जाता है।<br>• <b>64वां संविधान संशोधन विधेयक (1989):</b> एल.एम. सिंघवी समिति (1986) और पी.के. थुंगन समिति (1988) की सिफारिशों पर राजीव गांधी सरकार ने जुलाई 1989 में लोकसभा में 64वां संविधान संशोधन विधेयक पेश किया था।<br>• <b>विधायी यात्रा:</b> अगस्त 1989 में लोकसभा द्वारा पारित होने के बावजूद, अक्टूबर 1989 में यह विधेयक राज्यसभा में आवश्यक दो-तिहाई बहुमत प्राप्त करने में असफल रहा (5 वोटों से चूक गया)। इसी विधेयक ने आगे चलकर पी.वी. नरसिम्हा राव सरकार के दौरान 73वें संशोधन अधिनियम, 1992 का आधार तैयार किया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (61st Constitutional Amendment Bill):</b> Enacted as the 61st Amendment Act, 1988, which lowered the voting age from 21 to 18 years for Lok Sabha and Assembly elections (Article 326).<br>• <b>Option B (62nd Constitutional Amendment Bill):</b> Enacted as the 62nd Amendment Act, 1989, which extended reservations for SCs/STs and Anglo-Indians in Parliament and Assemblies for another 10 years.<br>• <b>Option C (63rd Constitutional Amendment Bill):</b> Enacted as the 63rd Amendment Act, 1989, which repealed the 59th Amendment concerning emergency provisions in Punjab.<br>• <b>Option E (None of the above/More than one of the above):</b> Incorrect because Option D (64th Constitutional Amendment Bill) is the correct historical bill that started the statutory process.",
+      "hi": "• <b>विकल्प A (61वां संविधान संशोधन बिल):</b> यह 61वें संशोधन अधिनियम, 1988 के रूप में लागू हुआ, जिसने मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष की (अनुच्छेद 326)।<br>• <b>विकल्प B (62वां संविधान संशोधन बिल):</b> यह 62वें संशोधन अधिनियम, 1989 के रूप में पारित हुआ, जिसने SC/ST आरक्षण को अगले 10 वर्षों के लिए बढ़ाया।<br>• <b>विकल्प C (63वां संविधान संशोधन बिल):</b> यह 63वें संशोधन अधिनियम, 1989 के रूप में पारित हुआ, जिसने पंजाब में आपातकालीन प्रावधानों से जुड़े 59वें संशोधन को निरस्त किया।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि विकल्प D (64वां संविधान संशोधन बिल) ही वह ऐतिहासिक विधेयक है जिससे वैधानिक प्रक्रिया शुरू हुई।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Evolution Timeline:</b> 64th Bill (1989, Rajiv Gandhi - failed in RS) → 74th Bill (1990, V.P. Singh - lapsed due to LS dissolution) → 72nd Bill (1991, P.V. Narasimha Rao - passed as 73rd Amendment Act, 1992).<br>• <b>Effective Date:</b> The 73rd Amendment Act came into force on April 24, 1993, celebrated nationwide as National Panchayati Raj Day.<br><b>Confusion Killer:</b><br>• <b>Initial Attempt Bill</b> (64th Amendment Bill, 1989) vs <b>Enacting Bill Number</b> (72nd Amendment Bill, 1991) vs <b>Final Constitutional Act Title</b> (73rd Constitutional Amendment Act, 1992).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Bill Number vs Enacted Act Number</b> [66th BPSC / SSC]<br><b>Myth:</b> Aspirants assume the 73rd Amendment Act was introduced as the 73rd Constitutional Amendment Bill.<br><b>Reality:</b> The statutory initiation started with the 64th Bill (1989), while the bill that actually passed was the 72nd Constitutional Amendment Bill, which became the 73rd Amendment Act upon ratification.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विकास का घटनाक्रम:</b> 64वां बिल (1989, राजीव गांधी - राज्यसभा में विफल) → 74वां बिल (1990, वी.पी. सिंह - लोकसभा भंग होने से व्यपगत) → 72वां बिल (1991, नरसिम्हा राव - 73वें संशोधन अधिनियम 1992 के रूप में पारित)।<br>• <b>लागू होने की तिथि:</b> 73वां संशोधन अधिनियम 24 अप्रैल 1993 को लागू हुआ, जिसे प्रतिवर्ष 'राष्ट्रीय पंचायती राज दिवस' के रूप में मनाया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शुरुआती प्रयास वाला विधेयक</b> (64वां संशोधन बिल, 1989) बनाम <b>अधिनियमित करने वाला विधेयक</b> (72वां संशोधन बिल, 1991) बनाम <b>अंतिम संशोधन अधिनियम शीर्षक</b> (73वां संविधान संशोधन अधिनियम, 1992)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विधेयक संख्या और पारित अधिनियम संख्या में भ्रम</b> [66th BPSC / SSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि 73वां संशोधन अधिनियम 73वें विधेयक के रूप में ही पेश हुआ था।<br><b>सत्य:</b> वैधानिक शुरुआत 64वें बिल (1989) से हुई थी, जबकि जो बिल पारित हुआ वह 72वां संविधान संशोधन बिल था, जो राष्ट्रपति की सहमति के बाद 73वां संशोधन अधिनियम बना।"
+    },
+    "didYouKnow": {
+      "en": "The 64th Amendment Bill in 1989 fell short in the Rajya Sabha by just 5 votes because opposition parties argued it bypassed state governments by establishing direct Union-to-Panchayat links.",
+      "hi": "1989 में 64वां संशोधन विधेयक राज्यसभा में केवल 5 वोटों से गिर गया था क्योंकि विपक्षी दलों का तर्क था कि यह राज्यों को दरकिनार कर केंद्र और पंचायतों के बीच सीधा संबंध बना रहा है।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p52_2_37",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Through which constitutional amendment did Panchayati Raj institutions receive constitutional status?",
+      "hi": "किस संवैधानिक संशोधन के द्वारा पंचायती राज संस्थाओं को संवैधानिक स्तर प्राप्त हुआ?"
+    },
+    "options": {
+      "en": [
+        "73rd Amendment",
+        "71st Amendment",
+        "74th Amendment",
+        "None of the above"
+      ],
+      "hi": [
+        "73वां संशोधन",
+        "71वां संशोधन",
+        "74वां संशोधन",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Constitutional Status:</b> Granting an institution explicit protection under the Constitution ensures that its structural framework, regular elections, powers, and tenure do not depend on executive discretion or arbitrary state laws.<br>• <b>73rd Constitutional Amendment Act, 1992:</b> Passed by Parliament in December 1992 and enforced on April 24, 1993, this landmark legislation accorded constitutional status to Panchayati Raj Institutions (PRIs).<br>• <b>Constitutional Insertions:</b> It inserted <b>Part IX</b> (Articles 243 to 243O) titled 'The Panchayats' and added the <b>11th Schedule</b> listing 29 functional items transferred to rural local bodies.",
+      "hi": "• <b>संवैधानिक दर्जा (Constitutional Status):</b> किसी संस्था को संविधान के तहत प्रत्यक्ष दर्जा मिलने से उसकी संरचना, नियमित चुनाव और शक्तियाँ राज्यों की इच्छा या साधारण कानूनों पर निर्भर नहीं रहतीं।<br>• <b>73वां संविधान संशोधन अधिनियम, 1992:</b> दिसंबर 1992 में संसद द्वारा पारित और 24 अप्रैल 1993 को लागू इस ऐतिहासिक अधिनियम ने पंचायती राज संस्थाओं (PRIs) को संवैधानिक दर्जा प्रदान किया।<br>• <b>संवैधानिक बदलाव:</b> इसके तहत संविधान में <b>भाग IX</b> (अनुच्छेद 243 से 243O) जोड़ा गया जिसका शीर्षक 'पंचायतें' है, और 29 कार्यात्मक विषयों वाली <b>11वीं अनुसूची</b> जोड़ी गई।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (71st Amendment):</b> Passed in 1992, it included Konkani, Manipuri, and Nepali in the Eighth Schedule of the Constitution, raising the number of scheduled languages to 18.<br>• <b>Option C (74th Amendment):</b> Granted constitutional status to Urban Local Bodies (Municipalities) by inserting Part IX-A and the 12th Schedule (18 subjects), not rural Panchayati Raj.<br>• <b>Option D (None of the above):</b> Incorrect because Option A (73rd Amendment) is the exact factual answer.",
+      "hi": "• <b>विकल्प B (71वां संशोधन):</b> 1992 में पारित, इसने 8वीं अनुसूची में कोंकणी, मणिपुरी और नेपाली को शामिल किया, जिससे भाषाओं की संख्या 18 हो गई थी।<br>• <b>विकल्प C (74वां संशोधन):</b> इसने शहरी स्थानीय निकायों (नगरपालिकाओं) को संवैधानिक दर्जा दिया (भाग IX-A और 12वीं अनुसूची - 18 विषय), न कि ग्रामीण पंचायती राज को।<br>• <b>विकल्प D (इनमें से कोई नहीं):</b> गलत है क्योंकि विकल्प A (73वां संशोधन) सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Mandate Highlights:</b> 5-year tenure (Art 243E), elections within 6 months of dissolution, State Election Commission (Art 243K), and State Finance Commission every 5 years (Art 243I).<br>• <b>Women Reservation:</b> Article 243D(3) mandates not less than 1/3rd (33.3%) seats reserved for women (Bihar raised this to 50% in 2006).<br><b>Confusion Killer:</b><br>• <b>73rd Amendment</b> (Rural Local Self-Government / Panchayats / Part IX / 11th Schedule / 29 subjects) vs <b>74th Amendment</b> (Urban Local Self-Government / Municipalities / Part IX-A / 12th Schedule / 18 subjects).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Mandatory vs Discretionary Provisions</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants believe all 29 subjects under the 11th Schedule are automatically and uniformly transferred to Panchayats across India.<br><b>Reality:</b> Article 243G leaves the extent of devolution of powers and functional subjects to the statutory discretion of individual State Legislatures.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मुख्य प्रावधान:</b> 5 वर्ष का निश्चित कार्यकाल (अनुच्छेद 243E), भंग होने पर 6 महीने में चुनाव, राज्य निर्वाचन आयोग (अनुच्छेद 243K), और हर 5 साल में राज्य वित्त आयोग (अनुच्छेद 243I)।<br>• <b>महिला आरक्षण:</b> अनुच्छेद 243D(3) कम से कम 1/3 (33.3%) सीटें महिलाओं के लिए आरक्षित करता है (बिहार ने 2006 में इसे 50% किया)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>73वां संशोधन</b> (ग्रामीण स्थानीय स्वशासन / पंचायतें / भाग IX / 11वीं अनुसूची / 29 विषय) बनाम <b>74वां संशोधन</b> (शहरी स्थानीय स्वशासन / नगरपालिकाएं / भाग IX-A / 12वीं अनुसूची / 18 विषय)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अनिवार्य बनाम ऐच्छिक प्रावधानों का अंतर</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र मानते हैं कि 11वीं अनुसूची के सभी 29 विषय स्वतः ही पूरे भारत की पंचायतों को दे दिए गए हैं।<br><b>सत्य:</b> अनुच्छेद 243G के तहत इन 29 विषयों और शक्तियों का वास्तविक हस्तांतरण संबंधित राज्य विधानमंडलों के कानून बनाने के विवेक पर निर्भर करता है।"
+    },
+    "didYouKnow": {
+      "en": "In 2006, under the Bihar Panchayat Raj Act, 2006, Bihar became the first Indian state to grant 50% reservation for women in Panchayati Raj Institutions, paving the way for states like Madhya Pradesh and Himachal Pradesh.",
+      "hi": "बिहार पंचायत राज अधिनियम, 2006 के तहत बिहार 2006 में पंचायती राज संस्थाओं में महिलाओं को 50% आरक्षण देने वाला भारत का पहला राज्य बना था।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p52_3_38",
+    "subject": "Polity",
+    "topic": "Panchayati Raj & Urban Local Bodies",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "The 73rd Amendment of the Constitution is related to -",
+      "hi": "संविधान का 73वां संशोधन संबंधित है -"
+    },
+    "options": {
+      "en": [
+        "Impeachment of the President",
+        "Appointment of the Election Commission",
+        "Reservation of seats in educational institutions",
+        "Panchayati Raj system"
+      ],
+      "hi": [
+        "राष्ट्रपति पर महाभियोग से",
+        "चुनाव आयोग की नियुक्ति से",
+        "शैक्षणिक संस्थाओं में सीटों के आरक्षण से",
+        "पंचायती राज प्रणाली से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Panchayati Raj System:</b> A system of rural local self-government in India established to ensure democratic decentralization and citizen participation in village-level governance.<br>• <b>Direct Relationship:</b> The 73rd Constitutional Amendment Act, 1992 is directly related to the Panchayati Raj system.<br>• <b>Constitutional Framework:</b> It added Part IX (Articles 243 to 243O) and the 11th Schedule containing 29 subjects to provide a uniform constitutional basis for rural local bodies across all Indian states.",
+      "hi": "• <b>पंचायती राज प्रणाली:</b> भारत में ग्रामीण स्थानीय स्वशासन की एक प्रणाली, जिसे लोकतांत्रिक विकेंद्रीकरण और गाँव के स्तर पर जनभागीदारी सुनिश्चित करने के लिए स्थापित किया गया है।<br>• <b>सीधा संबंध:</b> 73वां संविधान संशोधन अधिनियम, 1992 सीधे पंचायती राज प्रणाली से संबंधित है।<br>• <b>संवैधानिक ढांचा:</b> इसने संविधान में भाग IX (अनुच्छेद 243 से 243O) और 29 विषयों वाली 11वीं अनुसूची जोड़कर भारत के सभी राज्यों में ग्रामीण निकायों को एक समान संवैधानिक आधार प्रदान किया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Impeachment of the President):</b> Governed by Article 61 of the Constitution for violation of the Constitution; completely unrelated to the 73rd Amendment.<br>• <b>Option B (Appointment of the Election Commission):</b> Governed by Article 324 of the Constitution (and the CEC & ECs Act, 2023); unrelated to local self-governance.<br>• <b>Option C (Reservation of seats in educational institutions):</b> Governed by Articles 15(4), 15(5) [93rd Amendment Act, 2005], and 15(6) [103rd Amendment Act, 2019 for EWS], not the 73rd Amendment.",
+      "hi": "• <b>विकल्प A (राष्ट्रपति पर महाभियोग से):</b> संविधान के उल्लंघन पर महाभियोग की प्रक्रिया अनुच्छेद 61 के तहत चलाई जाती है; इसका 73वें संशोधन से कोई संबंध नहीं है।<br>• <b>विकल्प B (चुनाव आयोग की नियुक्ति से):</b> निर्वाचन आयोग का गठन अनुच्छेद 324 के तहत होता है; इसका स्थानीय स्वशासन से संबंध नहीं है।<br>• <b>विकल्प C (शैक्षणिक संस्थाओं में सीटों के आरक्षण से):</b> शैक्षणिक संस्थानों में आरक्षण अनुच्छेद 15(4), 15(5) [93वां संशोधन] और 15(6) [103वां संशोधन] से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Anchor:</b> Article 40 in DPSP directed the State to organize Village Panchayats; the 73rd Amendment turned this non-justiciable directive into an enforceable constitutional duty.<br>• <b>Key Committees:</b> Balwant Rai Mehta (1957 - 3-tier recommendation), Ashok Mehta (1977 - 2-tier recommendation), G.V.K. Rao (1985), and L.M. Singhvi (1986 - constitutional status recommendation).<br><b>Confusion Killer:</b><br>• <b>Article 40 (DPSP)</b> (Directive to organize village panchayats) vs <b>73rd Amendment Act, 1992</b> (Part IX mandate establishing a 3-tier constitutional structure).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: 3-Tier System Mandate Exception</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants believe every state in India without exception must constitute all three tiers of Panchayati Raj.<br><b>Reality:</b> Under Article 243B(2), states having a population not exceeding 20 lakh (2 million) are exempt from establishing the intermediate (block) tier.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक आधार:</b> नीति निर्देशक तत्व के अनुच्छेद 40 में पंचायतों के गठन का निर्देश था; 73वें संशोधन ने इसे कानूनी रूप से बाध्यकारी संवैधानिक ढांचा दिया।<br>• <b>प्रमुख समितियां:</b> बलवंत राय मेहता (1957 - त्रि-स्तरीय प्रणाली), अशोक मेहता (1977 - द्वि-स्तरीय प्रणाली), जी.वी.के. राव (1985) और एल.एम. सिंघवी (1986 - संवैधानिक दर्जे की सिफारिश)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 40 (DPSP)</b> (ग्राम पंचायतों के गठन का केवल निर्देश) बनाम <b>73वां संशोधन अधिनियम, 1992</b> (भाग IX के तहत 3-स्तरीय संवैधानिक ढांचा लागू करना)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: त्रि-स्तरीय प्रणाली का अपवाद</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि भारत के प्रत्येक राज्य में तीनों स्तर की पंचायतें बनाना अनिवार्य है।<br><b>सत्य:</b> अनुच्छेद 243B(2) के अनुसार, जिन राज्यों की जनसंख्या 20 लाख से कम है, वे मध्यवर्ती (ब्लॉक) स्तर का गठन न करने के लिए स्वतंत्र हैं।"
+    },
+    "didYouKnow": {
+      "en": "Although Rajasthan (Nagaur district, Oct 2, 1959) was the first state to launch Panchayati Raj under the Balwant Rai Mehta framework, Madhya Pradesh was the first state to hold elections under the 73rd Constitutional Amendment Act in 1994.",
+      "hi": "हालांकि राजस्थान (नागौर, 2 अक्टूबर 1959) बलवंत राय मेहता मॉडल पर पंचायती राज शुरू करने वाला पहला राज्य था, लेकिन 73वें संशोधन के तहत चुनाव कराने वाला पहला राज्य 1994 में मध्य प्रदेश था।"
+    },
+    "subSubject": ""
+  },
+  {
+    "id": "gc_polity_p52_4_39",
+    "subject": "Polity",
+    "topic": "Panchayati Raj & Urban Local Bodies",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "At which level does a Panchayat Samiti operate a Panchayati Raj structure?",
+      "hi": "एक पंचायत समिति किस स्तर पर एक पंचायती राज संरचना का संचालन करती है?"
+    },
+    "options": {
+      "en": [
+        "Block-level body",
+        "District level",
+        "Gram Panchayat level",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ब्लॉक-स्तरीय निकाय",
+        "जिला स्तर",
+        "ग्राम पंचायत स्तर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Panchayat Samiti serves as the intermediate tier of the three-tier Panchayati Raj system established by the 73rd Constitutional Amendment Act, 1992.<br>• <b>Mechanism / Key Facts:</b> Under the Bihar Panchayati Raj Act, 2006, the structure is hierarchical: Gram Panchayat (Village level), Panchayat Samiti (Block/Intermediate level), and Zila Parishad (District level). The Panchayat Samiti acts as the vital link between the Gram Panchayat and the Zila Parishad.<br>• <b>Exam Application:</b> In BPSC exams, questions frequently test the hierarchy of local self-government. The Panchayat Samiti is responsible for implementing development schemes at the block level and supervising the Gram Panchayats within its jurisdiction.",
+      "hi": "• <b>अवधारणा:</b> पंचायत समिति 73वें संविधान संशोधन अधिनियम, 1992 द्वारा स्थापित त्रि-स्तरीय पंचायती राज व्यवस्था का मध्यवर्ती स्तर है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> बिहार पंचायती राज अधिनियम, 2006 के तहत, संरचना पदानुक्रमित है: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक/मध्यवर्ती स्तर), और जिला परिषद (जिला स्तर)। पंचायत समिति ग्राम पंचायत और जिला परिषद के बीच एक महत्वपूर्ण कड़ी के रूप में कार्य करती है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC परीक्षाओं में अक्सर स्थानीय स्वशासन के पदानुक्रम से प्रश्न पूछे जाते हैं। पंचायत समिति ब्लॉक स्तर पर विकास योजनाओं को लागू करने और अपने अधिकार क्षेत्र में आने वाली ग्राम पंचायतों की निगरानी के लिए जिम्मेदार है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (District level):</b> This corresponds to the Zila Parishad, which is the apex body of the Panchayati Raj system at the district level, not the Panchayat Samiti.<br>• <b>Option C (Gram Panchayat level):</b> This is the grassroots level of the Panchayati Raj system, headed by a Mukhiya, which is distinct from the block-level Panchayat Samiti.<br>• <b>Option D (More than one of the above):</b> Incorrect because the Panchayat Samiti is strictly defined as a block-level body under the Bihar Panchayati Raj Act, 2006.<br>• <b>Option E (None of the above):</b> Incorrect as the correct answer is clearly defined as the block-level body.",
+      "hi": "• <b>विकल्प B (जिला स्तर):</b> यह जिला परिषद के लिए है, जो जिला स्तर पर पंचायती राज प्रणाली की शीर्ष संस्था है, न कि पंचायत समिति।<br>• <b>विकल्प C (ग्राम पंचायत स्तर):</b> यह पंचायती राज प्रणाली का जमीनी स्तर है, जिसका नेतृत्व मुखिया करता है, जो ब्लॉक-स्तरीय पंचायत समिति से भिन्न है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है क्योंकि बिहार पंचायती राज अधिनियम, 2006 के तहत पंचायत समिति को स्पष्ट रूप से ब्लॉक-स्तरीय निकाय के रूप में परिभाषित किया गया है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है क्योंकि सही उत्तर स्पष्ट रूप से ब्लॉक-स्तरीय निकाय के रूप में परिभाषित है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Tier Structure:</b> The Balwant Rai Mehta Committee (1957) first recommended the three-tier structure: Gram Panchayat (Village), Panchayat Samiti (Block), and Zila Parishad (District).<br>• <b>Bihar Specifics:</b> The Bihar Panchayati Raj Act, 2006, mandates direct elections for the members of the Panchayat Samiti and the Pramukh is elected by the members of the Samiti.<br>• <b>Functions:</b> The Panchayat Samiti coordinates the activities of Gram Panchayats and acts as a conduit for funds from the State/Central government to the village level.<br><b>Confusion Killer:</b><br>• <b>Panchayat Samiti vs Zila Parishad:</b> Panchayat Samiti operates at the Block level (Intermediate), whereas Zila Parishad operates at the District level (Apex). The Zila Parishad coordinates the activities of all Panchayat Samitis in the district.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Block Development Officer (BDO) Role</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse the elected head (Pramukh) with the administrative head (BDO).<br><b>Reality:</b> The Pramukh is the elected representative (political head), while the BDO is the government-appointed executive officer who implements the decisions of the Panchayat Samiti.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>त्रि-स्तरीय संरचना:</b> बलवंत राय मेहता समिति (1957) ने सबसे पहले त्रि-स्तरीय संरचना की सिफारिश की थी: ग्राम पंचायत (गाँव), पंचायत समिति (ब्लॉक), और जिला परिषद (जिला)।<br>• <b>बिहार विशेष:</b> बिहार पंचायती राज अधिनियम, 2006 के तहत पंचायत समिति के सदस्यों का प्रत्यक्ष चुनाव होता है और प्रमुख का चुनाव समिति के सदस्यों द्वारा किया जाता है।<br>• <b>कार्य:</b> पंचायत समिति ग्राम पंचायतों की गतिविधियों का समन्वय करती है और राज्य/केंद्र सरकार से गाँव स्तर तक धन पहुँचाने का माध्यम बनती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पंचायत समिति बनाम जिला परिषद:</b> पंचायत समिति ब्लॉक स्तर (मध्यवर्ती) पर कार्य करती है, जबकि जिला परिषद जिला स्तर (शीर्ष) पर कार्य करती है। जिला परिषद जिले की सभी पंचायत समितियों की गतिविधियों का समन्वय करती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रखंड विकास पदाधिकारी (BDO) की भूमिका</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर निर्वाचित प्रमुख (राजनीतिक प्रमुख) और प्रशासनिक प्रमुख (BDO) के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> प्रमुख निर्वाचित प्रतिनिधि होता है, जबकि BDO सरकार द्वारा नियुक्त कार्यकारी अधिकारी होता है जो पंचायत समिति के निर्णयों को लागू करता है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Panchayat' historically refers to a council of five elders. The 73rd Constitutional Amendment Act gave these bodies constitutional status, making the three-tier system mandatory across India, except in states with a population below 20 lakhs.",
+      "hi": "'पंचायत' शब्द ऐतिहासिक रूप से पाँच बुजुर्गों की परिषद को संदर्भित करता है। 73वें संविधान संशोधन अधिनियम ने इन निकायों को संवैधानिक दर्जा दिया, जिससे 20 लाख से कम आबादी वाले राज्यों को छोड़कर पूरे भारत में त्रि-स्तरीय प्रणाली अनिवार्य हो गई।"
+    },
+    "subSubject": ""
+  },
+  {
     "id": "gc_polity_p52_5_40",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -51,12 +549,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The 73rd Constitutional Amendment Act, 1992, gave constitutional status to Panchayati Raj Institutions, making it mandatory for states to hold regular elections every five years. This was a landmark move to decentralize power, fulfilling the Gandhian dream of 'Gram Swaraj' (Village Self-rule).",
       "hi": "73वें संविधान संशोधन अधिनियम, 1992 ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया, जिससे राज्यों के लिए हर पांच साल में नियमित चुनाव कराना अनिवार्य हो गया। यह सत्ता के विकेंद्रीकरण की दिशा में एक ऐतिहासिक कदम था, जिसने 'ग्राम स्वराज' के गांधीवादी सपने को साकार किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p52_6_41",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -106,12 +605,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The State Finance Commission is a cornerstone of the 73rd and 74th Constitutional Amendment Acts, which aimed to make local bodies self-reliant. Before these amendments, local bodies were entirely dependent on state grants without a constitutional guarantee of periodic financial review.",
       "hi": "राज्य वित्त आयोग 73वें और 74वें संविधान संशोधन अधिनियमों की आधारशिला है, जिनका उद्देश्य स्थानीय निकायों को आत्मनिर्भर बनाना था। इन संशोधनों से पहले, स्थानीय निकाय आवधिक वित्तीय समीक्षा की संवैधानिक गारंटी के बिना पूरी तरह से राज्य के अनुदान पर निर्भर थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p52_7_42",
     "subject": "Polity",
-    "topic": "Finance Commission of India",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -159,12 +659,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The 73rd and 74th Constitutional Amendment Acts (1992) were landmark events that gave constitutional status to local bodies. Before these amendments, the financial dependence of Panchayats on state governments was absolute, leading to weak local governance; the creation of the State Finance Commission was a deliberate move to institutionalize fiscal federalism at the grassroots level.",
       "hi": "73वां और 74वां संविधान संशोधन अधिनियम (1992) ऐतिहासिक घटनाएँ थीं जिन्होंने स्थानीय निकायों को संवैधानिक दर्जा दिया। इन संशोधनों से पहले, पंचायतों की राज्य सरकारों पर वित्तीय निर्भरता पूर्ण थी, जिससे स्थानीय शासन कमजोर था; राज्य वित्त आयोग का निर्माण जमीनी स्तर पर राजकोषीय संघवाद को संस्थागत बनाने के लिए एक जानबूझकर उठाया गया कदम था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p53_1_43",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -214,12 +715,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Lord Ripon's famous Resolution of 18 May 1882 is hailed as the 'Magna Carta of Local Self-Government' in India, earning him the enduring title 'Father of Local Self-Government in India'.",
       "hi": "18 मई 1882 के लॉर्ड रिपन के प्रस्ताव को भारत में 'स्थानीय स्वशासन का मैग्ना कार्टा' कहा जाता है, इसी कारण लॉर्ड रिपन को 'भारत में स्थानीय स्वशासन का जनक' माना जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p53_2_44",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -269,12 +771,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The Community Development Programme launched in 1952 was modeled after the Nilokheri Pilot Project (created by S.K. Dey to rehabilitate partition refugees) and Albert Mayer's Etawah Pilot Project of 1948.",
       "hi": "1952 के सामुदायिक विकास कार्यक्रम का खाका एस.के. डे द्वारा विस्थापित शरणार्थियों के पुनर्वास के लिए शुरू किए गए 'नीलोखेड़ी प्रयोग' और अल्बर्ट मेयर के 1948 के 'इटावा पायलट प्रोजेक्ट' से प्रेरित था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p53_3_45",
     "subject": "Polity",
-    "topic": "Panchayati Raj",
+    "topic": "Panchayati Raj & Urban Local Bodies",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -324,7 +827,8 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Rajasthan was the first state in independent India to establish Panchayati Raj, inaugurated by Prime Minister Jawaharlal Nehru on October 2, 1959, in Nagaur district, followed by Andhra Pradesh in the same year.",
       "hi": "स्वतंत्र भारत में पंचायती राज व्यवस्था लागू करने वाला पहला राज्य राजस्थान था, जहाँ 2 अक्टूबर 1959 को प्रधानमंत्री जवाहरलाल नेहरू ने नागौर जिले में इसका उद्घाटन किया था। इसके तुरंत बाद आंध्र प्रदेश ने इसे लागू किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p53_4_1",
@@ -384,7 +888,7 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
   {
     "id": "gc_polity_p53_5_2",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -432,12 +936,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Originally, the 1950 Scheduled Castes order only recognized Hindu castes. Sikh castes were included in 1956 following recommendations by the Kaka Kalelkar Commission, and Neo-Buddhists were added in 1990 under the V.P. Singh government.",
       "hi": "मूल रूप से 1950 के अनुसूचित जाति आदेश में केवल हिंदू जातियों को शामिल किया गया था। 1956 में सिख जातियों और 1990 में (वी.पी. सिंह सरकार द्वारा) बौद्ध धर्म अपनाने वालों को भी इसमें जोड़ा गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p54_1_3",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -487,12 +992,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Kaka Saheb Kalelkar was a close associate of Mahatma Gandhi and was known as 'Savai Gandhi' (a quarter more than Gandhi). He was a prolific writer and a key figure in the promotion of Hindi as a national language in India.",
       "hi": "काका साहेब कालेलकर महात्मा गांधी के करीबी सहयोगी थे और उन्हें 'सवाई गांधी' (गांधी से सवा गुना) कहा जाता था। वे एक विपुल लेखक थे और भारत में हिंदी को राष्ट्रभाषा के रूप में बढ़ावा देने में एक प्रमुख व्यक्ति थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p54_2_4",
     "subject": "Polity",
-    "topic": "Indian Constitution (Schedules)",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -540,12 +1046,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The Lokur Committee was set up in 1965 under the chairmanship of B.N. Lokur to revise the lists of SCs and STs, and its five-fold criteria remain the gold standard for defining Scheduled Tribes in India today.",
       "hi": "बी.एन. लोकुर की अध्यक्षता में 1965 में गठित 'लोकुर समिति' ने अनुसूचित जनजातियों की पहचान के लिए 5 मापदंड दिए थे, जो आज भी भारत में जनजातीय दर्जा तय करने का प्रामाणिक आधार हैं।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p54_3_1",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -593,12 +1100,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Dr. A.P.J. Abdul Kalam, affectionately known as the 'People's President', firmly believed that judicial empowerment of rural citizens is a fundamental pillar of developed India (Vision 2020), inspiring the creation of mobile courts to eliminate geographical barriers to justice.",
       "hi": "डॉ. ए.पी.जे. अब्दुल कलाम, जिन्हें स्नेहपूर्वक 'जनता के राष्ट्रपति' कहा जाता है, का दृढ़ विश्वास था कि ग्रामीण नागरिकों का न्यायिक सशक्तिकरण विकसित भारत (विज़न 2020) का एक बुनियादी स्तंभ है, जिसने न्याय के लिए भौगोलिक बाधाओं को दूर करने हेतु चलित न्यायालयों की स्थापना को प्रेरित किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p54_4_2",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Judiciary (Supreme Court & High Courts)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -648,12 +1156,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "In the landmark 1979 case of <i>Hussainara Khatoon v. State of Bihar</i>, a PIL brought to light the shocking plight of thousands of undertrial prisoners languishing in Bihar jails for periods longer than the maximum sentence for their alleged crimes, leading to their mass release and establishing the fundamental right to a speedy trial.",
       "hi": "1979 के ऐतिहासिक मामले <i>हुसैनारा खातून बनाम बिहार राज्य</i> में, एक PIL ने बिहार की जेलों में अपने कथित अपराधों की अधिकतम सजा से भी अधिक समय से सड़ रहे हजारों विचाराधीन कैदियों की चौंकाने वाली स्थिति को उजागर किया, जिससे उनकी सामूहिक रिहाई हुई और त्वरित सुनवाई के मौलिक अधिकार की स्थापना हुई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p54_5_3",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Pre",
@@ -703,12 +1212,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The term 'Ombudsman' is of Scandinavian origin meaning 'legal representative of the people'. In India, the Administrative Reforms Commission first proposed this institution in 1966, but it took nearly half a century of political debates before the national Lokpal Act was enacted in 2013.",
       "hi": "शब्द 'लोकायुक्त' या 'ओम्बुड्समैन' (Ombudsman) स्कैंडिनेवियाई मूल का है जिसका अर्थ है 'जनता का कानूनी प्रतिनिधि'। भारत में प्रशासनिक सुधार आयोग ने पहली बार 1966 में इस संस्था का प्रस्ताव रखा था, लेकिन राष्ट्रीय लोकपाल अधिनियम के अधिनियमित होने में लगभग आधी शताब्दी की राजनीतिक बहस लग गई।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p54_6_4",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -758,12 +1268,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The famous distinction between policy and implementation was famously championed by early public administration scholars like Woodrow Wilson and Frank Goodnow, who argued that politics (the state's will) must be separated from administration (the routine execution of that will) to keep governance efficient and free from partisan corruption.",
       "hi": "नीति और कार्यान्वयन के बीच प्रसिद्ध भेद को वुड्रो विल्सन और फ्रैंक गुडनो जैसे शुरुआती लोक प्रशासन विद्वानों ने प्रमुखता से आगे बढ़ाया था, जिन्होंने तर्क दिया था कि शासन को कुशल और दलीय भ्रष्टाचार से मुक्त रखने के लिए राजनीति (राज्य की इच्छा) को प्रशासन (उस इच्छा के नियमित निष्पादन) से अलग रखा जाना चाहिए।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p55_1_5",
     "subject": "Polity",
-    "topic": "Parliamentary Procedures",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -811,12 +1322,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The term 'bureaucracy' was coined in the 18th century by French economist Vincent de Gournay, who humorously added '-cracy' (rule by) to 'bureau' (desk/office), literally creating the concept of 'government by desks'—which later became the backbone of modern administrative states globally.",
       "hi": "नौकरशाही ('bureaucracy') शब्द का पहली बार 18वीं शताब्दी में फ्रांसीसी अर्थशास्त्री विंसेंट डी गौर्ने द्वारा गढ़ा गया था, जिन्होंने 'ब्यूरो' (डेस्क/कार्यालय) में हास्यस्पद रूप से '-क्रacy' (शासन) जोड़ा, जिसका शाब्दिक अर्थ 'डेस्क द्वारा सरकार' है - जो बाद में वैश्विक स्तर पर आधुनिक प्रशासनिक राज्यों की रीढ़ बन गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p55_2_6",
     "subject": "Polity",
-    "topic": "Parliament",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -864,12 +1376,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "In the landmark *Kihoto Hollohan vs Zachillhu* case (1992), the Supreme Court upheld the constitutional validity of the Anti-Defection Law but struck down Paragraph 7, which previously attempted to exclude judicial review of the Speaker's decisions.",
       "hi": "ऐतिहासिक *किहोतो होलोहन बनाम ज़ाचिल्हू* मामले (1992) में, उच्चतम न्यायालय ने दल-बदल विरोधी कानून की संवैधानिक वैधता को बरकरार रखा, लेकिन पैरा 7 को रद्द कर दिया जो अध्यक्ष के फैसलों की न्यायिक समीक्षा को रोकने का प्रयास करता था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p55_3_7",
     "subject": "Polity",
-    "topic": "Constituent Assembly & Making of Constitution",
+    "topic": "Historical Background & Making of Constitution",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -917,12 +1430,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The first version of the Indian National Flag was hoisted by freedom fighter Sachindra Prasad Bose on 7 August 1906 in Calcutta, and the final tricolour design adopted in 1947 is legally protected under the Prevention of Insults to National Honour Act, 1971.",
       "hi": "भारतीय राष्ट्रीय ध्वज का पहला संस्करण स्वतंत्रता सेनानी सचिन्द्र प्रसाद बोस द्वारा 7 अगस्त 1906 को कलकत्ता में फहराया गया था, और 1947 में अपनाया गया अंतिम तिरंगा डिज़ाइन राष्ट्रीय गौरव अपमान निवारण अधिनियम, 1971 के तहत कानूनी रूप से संरक्षित है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p55_4_8",
     "subject": "Polity",
-    "topic": "Nature of the Indian Constitution",
+    "topic": "Salient Features, Preamble & Union Territory",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -972,12 +1486,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Constitutional scholar K.C. Wheare famously classified India as a 'Quasi-Federal' state, whereas Dr. B.R. Ambedkar asserted in the Constituent Assembly that the Constitution is federal in times of peace, but unitary in times of war or emergency.",
       "hi": "संवैधानिक विद्वान के.सी. व्हीयर ने भारत को 'अर्ध-संघात्मक' (Quasi-Federal) कहा था, जबकि डॉ. बी.आर. अम्बेडकर ने संविधान सभा में स्पष्ट किया था कि भारतीय संविधान सामान्य समय में संघात्मक है, परंतु युद्ध या आपातकाल के समय पूरी तरह एकात्मक हो जाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p55_5_9",
     "subject": "Polity",
-    "topic": "Parliamentary & Financial Functionaries",
+    "topic": "Union Executive (President, PM & Council of Ministers)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1025,12 +1540,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The Cabinet Committee on Security (CCS) in its current institutional avatar evolved to streamline top-level decision making, famously taking direct charge of India's historic nuclear weapon tests (Operation Smiling Buddha in 1974 and Pokhran-II in 1998) under the direct political leadership of the Prime Minister.",
       "hi": "मंत्रिमंडल सुरक्षा समिति (CCS) अपने वर्तमान संस्थागत स्वरूप में शीर्ष स्तर के निर्णय लेने की प्रक्रिया को सुव्यवस्थित करने के लिए विकसित हुई, जिसने प्रधानमंत्री के सीधे राजनीतिक नेतृत्व में भारत के ऐतिहासिक परमाणु हथियार परीक्षणों (1974 में ऑपरेशन स्माइलिंग बुद्धा और 1998 में पोखरण-II) का प्रत्यक्ष कार्यभार संभाला था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p55_6_10",
     "subject": "Polity",
-    "topic": "Constitutional Review Commissions",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1078,12 +1594,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Justice Leila Seth, who served as a prominent member of the J.S. Verma Committee, was not only the first woman judge of the Delhi High Court in 1978 but also the first woman in the Commonwealth to become the Chief Justice of a state High Court (Himachal Pradesh High Court in 1991), bringing profound legal acumen to the drafting of the 2013 women's safety report.",
       "hi": "न्यायमूर्ति लीला सेठ, जो जे. एस. वर्मा समिति की एक प्रमुख सदस्य थीं, न केवल 1978 में दिल्ली उच्च न्यायालय की पहली महिला न्यायाधीश थीं, बल्कि राष्ट्रमंडल (Commonwealth) में किसी राज्य के उच्च न्यायालय की मुख्य न्यायाधीश (1991 में हिमाचल प्रदेश उच्च न्यायालय) बनने वाली पहली महिला भी थीं, जिन्होंने 2013 की महिलाओं की सुरक्षा रिपोर्ट के प्रारूप तैयार करने में अपनी गहन कानूनी क्षमता का योगदान दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p55_7_11",
     "subject": "Polity",
-    "topic": "Constitutional Bodies (Election Commission)",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1131,12 +1648,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Justice J.S. Verma, who chaired the NHRC, was also famously known for authoring the landmark 2013 post-Nirbhaya Committee report that fundamentally overhauled India's criminal law laws regarding sexual assault and expedited the stringent Criminal Law (Amendment) Act, 2013.",
       "hi": "न्यायमूर्ति जे.एस. वर्मा, जिन्होंने एनएचआरसी की अध्यक्षता की थी, बहुचर्चित निर्भया कांड के बाद 2013 में गठित उस उच्च-स्तरीय समिति की रिपोर्ट के लिए भी जाने जाते हैं जिसने यौन उत्पीड़न से संबंधित भारत के आपराधिक कानूनों में भारी बदलाव किया और कड़े आपराधिक कानून (संशोधन) अधिनियम, 2013 को तेजी से लागू करवाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p56_2_13",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -1186,12 +1704,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "India is historically the largest cumulative contributor of troops to UN Peacekeeping, having provided over 275,000 troops across 50+ missions since 1950, including establishing the first all-female UN Police Unit in Liberia in 2007.",
       "hi": "भारत ऐतिहासिक रूप से संयुक्त राष्ट्र शांति सेना में सर्वाधिक सैन्य योगदान देने वाला देश है, जिसने 1950 से अब तक 50 से अधिक मिशनों में 2,75,000 से अधिक सैनिक भेजे हैं और 2007 में लाइबेरिया में पहली पूरी तरह से महिला UN पुलिस टुकड़ी तैनात की थी।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p56_3_14",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -1241,12 +1760,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "India was one of the original founding members of the United Nations, signing the Declaration by United Nations in Washington, D.C., on January 1, 1942—three and a half years before India gained formal political independence from British colonial rule.",
       "hi": "भारत संयुक्त राष्ट्र के मूल संस्थापक सदस्यों में से एक था, जिसने 1 जनवरी 1942 को वाशिंगटन डी.सी. में संयुक्त राष्ट्र घोषणापत्र पर हस्ताक्षर किए थे—यानी ब्रिटिश औपनिवेशिक शासन से औपचारिक राजनीतिक स्वतंत्रता मिलने से साढ़े तीन साल पहले।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p56_4_15",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -1296,12 +1816,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "India played a pioneering role in drafting the Universal Declaration of Human Rights (UDHR) through feminist diplomat Hansa Mehta, who successfully changed the phrase 'All men are born free and equal' in Article 1 to 'All human beings are born free and equal'—ensuring gender equality was embedded in foundational UN architecture.",
       "hi": "भारत ने नारीवादी राजनयिक हंसा मेहता के माध्यम से मानव अधिकारों की सार्वभौम घोषणा (UDHR) का मसौदा तैयार करने में अग्रणी भूमिका निभाई थी, जिन्होंने अनुच्छेद 1 में 'सभी पुरुष स्वतंत्र और समान पैदा हुए हैं' वाक्यांश को बदलकर 'सभी मनुष्य स्वतंत्र और समान पैदा हुए हैं' कर दिया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p56_5_16",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "53rd to 55th BPSC",
       "stage": "Pre",
@@ -1351,12 +1872,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The International Court of Justice is housed in the majestic Peace Palace, which was funded largely by a generous financial donation from American steel tycoon Andrew Carnegie in 1913, long before the United Nations was even conceived.",
       "hi": "अंतरराष्ट्रीय न्यायालय भव्य पीस पैलेस में स्थित है, जिसे 1913 में अमेरिकी इस्पात टाइकून एंड्रयू कार्नेगी के एक उदार वित्तीय दान से वित्तपोषित किया गया था, संयुक्त राष्ट्र की कल्पना होने से बहुत पहले।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p57_2_18",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1404,12 +1926,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Kofi Annan was the first Secretary-General to rise through the ranks of the United Nations staff, having worked for the UN system since 1962 before eventually leading the entire organization.",
       "hi": "कोफी अन्नान संयुक्त राष्ट्र के कर्मचारियों के बीच से उठकर इस पद तक पहुंचने वाले पहले महासचिव थे, जिन्होंने 1962 से संयुक्त राष्ट्र प्रणाली के लिए काम किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p57_3_19",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1457,12 +1980,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Boutros Boutros-Ghali came from a prominent Coptic Christian family in Egypt, and his grandfather, Boutros Ghali Pasha, served as the Prime Minister of Egypt in the early 20th century before being assassinated in 1910. This deep diplomatic lineage uniquely positioned him to navigate complex Middle Eastern and African geopolitics.",
       "hi": "बुतरस बुतरस-घाली मिस्र के एक प्रतिष्ठित कॉप्टिक ईसाई परिवार से ताल्लुक रखते थे, और उनके दादा, बुतरस घाली पाशा, 20वीं शताब्दी की शुरुआत में मिस्र के प्रधानमंत्री रहे थे, जिनकी 1910 में हत्या कर दी गई थी। इस समृद्ध कूटनीतिक पृष्ठभूमि ने उन्हें मध्य पूर्व और अफ्रीकी भू-राजनीति को संभालने में विशेष रूप से सक्षम बनाया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p57_4_20",
     "subject": "Polity",
-    "topic": "Constitutional Amendments",
+    "topic": "Constitutional Amendments, Schedules & Official Language",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1510,12 +2034,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "When the 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam) was enacted to grant 33% reservation to women in Lok Sabha and State Legislative Assemblies, it required ratification by at least half of the State Assemblies under Article 368 because it directly impacted state representation—and Bihar became the very first state in India to ratify it!",
       "hi": "जब महिलाओं को लोकसभा और राज्य विधानसभाओं में 33% आरक्षण देने वाला 106वाँ संविधान संशोधन अधिनियम, 2023 (नारी शक्ति वंदन अधिनियम) पारित हुआ, तो संसद में राज्यों के प्रतिनिधित्व को प्रभावित करने के कारण इसे अनुच्छेद 368 के तहत कम से कम आधे राज्यों के अनुसमर्थन की आवश्यकता पड़ी—और बिहार इसे अनुमोदित करने वाला देश का पहला राज्य बना!"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p57_5_21",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1563,12 +2088,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Amnesty International's iconic symbol—a burning candle wrapped in barbed wire—was inspired by the ancient Chinese proverb: 'Better to light a candle than to curse the darkness,' symbolizing hope in the face of human rights oppression.",
       "hi": "एमनेस्टी इंटरनेशनल का प्रतिष्ठित प्रतीक—कंटीले तारों से घिरी जलती हुई मोमबत्ती—प्राचीन चीनी कहावत 'अंधेरे को कोसने से बेहतर है कि एक दीया जलाया जाए' से प्रेरित था, जो मानवाधिकारों के उत्पीड़न के सामने आशा का प्रतीक है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p57_6_22",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1616,12 +2142,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Dr. N.R. Madhav Menon revolutionized Indian jurisprudence by drafting the case-method of teaching at NLSIU Bengaluru, which mirrored the rigorous clinical legal education model of Harvard Law School, permanently shifting Indian legal training from rote memorization to analytical problem-solving.",
       "hi": "डॉ. एन.आर. माधव मेनन ने बंगलुरू के NLSIU में केस-स्टडी शिक्षण पद्धति तैयार करके भारतीय न्यायशास्त्र में क्रांति ला दी, जिसने हावर्ड लॉ स्कूल के कठोर नैदानिक कानूनी शिक्षा मॉडल की तर्ज पर भारतीय कानूनी प्रशिक्षण को रटने की प्रवृत्ति से निकालकर विश्लेषणात्मक समस्या-समाधान की ओर स्थायी रूप से मोड़ दिया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p58_1_23",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1669,12 +2196,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Following the 1965 war, Prime Minister Lal Bahadur Shastri wanted a specialized force distinct from the regular state police and army to effectively manage international borders, prompting the creation of BSF with a modest budget and veteran leadership under K.F. Rustamji, which has now grown into the world's largest border guarding force.",
       "hi": "1965 के युद्ध के बाद प्रधानमंत्री लाल बहादुर शास्त्री चाहते थे कि अंतरराष्ट्रीय सीमाओं की प्रभावी सुरक्षा के लिए राज्य की पुलिस और नियमित सेना से अलग एक विशेष बल हो, जिसके परिणामस्वरूप के.एफ. रुस्तमजी के नेतृत्व में BSF की स्थापना की गई थी, जो आज दुनिया का सबसे बड़ा सीमा रक्षक बल बन चुका है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p58_2_24",
     "subject": "Polity",
-    "topic": "Constitutional Review Commissions",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1722,12 +2250,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The Constitution Review Commission under Justice Venkatachaliah famously recommended that the <b>Preamble</b> should incorporate a commitment to social solidarity and economic justice alongside fundamental duties enforcement, reflecting India's evolving constitutional jurisprudence.",
       "hi": "न्यायमूर्ति वेंकटचेलैय्या के नेतृत्व वाले संविधान समीक्षा आयोग ने प्रसिद्ध रूप से सिफारिश की थी कि मौलिक कर्तव्यों के प्रवर्तन के साथ-साथ <b>प्रस्तावना</b> में सामाजिक एकजुटता और आर्थिक न्याय के प्रति प्रतिबद्धता को शामिल किया जाना चाहिए, जो भारत के विकसित होते संवैधानिक न्यायशास्त्र को दर्शाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p58_3_25",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -1777,12 +2306,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Shri M.C. Setalvad served an unprecedented 13 continuous years as India's Attorney General from 1950 to 1963 and successfully represented India in major international tribunals, including the historic Kashmir dispute at the United Nations Security Council.",
       "hi": "श्री एम.सी. सेतलवाद ने 1950 से 1963 तक भारत के महान्यायवादी के रूप में रिकॉर्ड 13 लगातार वर्षों तक सेवा दी और संयुक्त राष्ट्र सुरक्षा परिषद में ऐतिहासिक कश्मीर विवाद सहित प्रमुख अंतरराष्ट्रीय न्यायाधिकरणों में भारत का सफलतापूर्वक प्रतिनिधित्व किया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p58_4_26",
     "subject": "Polity",
-    "topic": "Constitutional Bodies & Articles",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1832,12 +2362,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Public service commissions in India trace their earliest legislative roots back to the 1924 Lee Commission recommendations, which led to the establishment of the first Public Service Commission in October 1926 before evolving into the modern constitutional bodies under Articles 315 to 323.",
       "hi": "भारत में लोक सेवा आयोगों की शुरुआती विधाई जड़ें 1924 के ली आयोग (Lee Commission) की सिफारिशों से जुड़ी हैं, जिसके परिणामस्वरूप अक्टूबर 1926 में पहले लोक सेवा आयोग की स्थापना हुई थी, जो बाद में अनुच्छेद 315 से 323 के तहत आधुनिक संवैधानिक निकायों के रूप में विकसित हुआ।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p58_5_27",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1885,12 +2416,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "India played an instrumental role in framing South Africa's post-apartheid constitution: Indian legal luminary and Supreme Court advocate Fali S. Nariman was invited along with global experts to consult during the drafting of South Africa's landmark 1996 Bill of Rights.",
       "hi": "रंगभेद के बाद दक्षिण अफ्रीका के संविधान निर्माण में भारत की भी अहम भूमिका रही: भारतीय विधिवेत्ता और सुप्रीम कोर्ट के वरिष्ठ अधिवक्ता फली एस. नरीमन को दक्षिण अफ्रीका के 1996 के ऐतिहासिक अधिकार पत्र (Bill of Rights) के प्रारूपण में अंतरराष्ट्रीय सलाहकार के रूप में आमंत्रित किया गया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p58_6_28",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1938,12 +2470,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "UNESCO is world-famous for designating World Heritage Sites—such as the Taj Mahal, pyramids, and ancient ruins—protecting over 1,150 cultural and natural landmarks globally to preserve shared human history for future generations.",
       "hi": "यूनेस्को दुनिया भर में विश्व धरोहर स्थलों—जैसे ताजमहल, पिरामिड और प्राचीन खंडहरों—को नामित करने के लिए विश्व प्रसिद्ध है, जो भविष्य की पीढ़ियों के लिए साझा मानव इतिहास को संरक्षित करने के लिए वैश्विक स्तर पर 1,150 से अधिक सांस्कृतिक और प्राकृतिक स्थलों की रक्षा करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p58_7_29",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -1991,12 +2524,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Nepal was uniquely recognized worldwide as the only officially designated Hindu state in the modern era until its constitutional overhaul in 2007–2008, making it a fascinating case study of political transition from a sacred monarchy to a secular democratic republic.",
       "hi": "नेपाल को 2007-2008 के संवैधानिक बदलाव से पहले आधुनिक युग में दुनिया के एकमात्र आधिकारिक रूप से नामित हिंदू राज्य के रूप में विश्व स्तर पर अनूठी पहचान प्राप्त थी, जो एक पवित्र राजतंत्र से धर्मनिरपेक्ष लोकतांत्रिक गणराज्य में राजनीतिक संक्रमण का एक आकर्षक अध्ययन प्रस्तुत करता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p58_8_30",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -2044,12 +2578,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "The concept of SAARC was first officially floated by Bangladesh President Ziaur Rahman in November 1980, and despite persistent regional political tensions, it represents over 20% of the world's population, making it one of the most populous regional integration blocks on Earth.",
       "hi": "SAARC का विचार सबसे पहले नवंबर 1980 में बांग्लादेश के राष्ट्रपति जियाुर रहमान द्वारा आधिकारिक तौर पर प्रस्तुत किया गया था, और लगातार क्षेत्रीय राजनीतिक तनावों के बावजूद, यह दुनिया की 20% से अधिक आबादी का प्रतिनिधित्व करता है, जो इसे पृथ्वी पर सबसे अधिक आबादी वाले क्षेत्रीय एकीकरण ब्लॉकों में से एक बनाता है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p59_1_31",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -2097,12 +2632,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Rabindranath Tagore famously delivered lectures in Japan and the US during World War I warning that aggressive nationalism was a commercialized machinery of power that crushed individual humanity and destroyed fraternal bonds between world civilizations.",
       "hi": "रवींद्रनाथ टैगोर ने प्रथम विश्व युद्ध के दौरान जापान और अमेरिका में दिए अपने प्रसिद्ध व्याख्यानों में चेतावनी दी थी कि आक्रामक राष्ट्रवाद सत्ता की एक यांत्रिक मशीन है जो मानवीय मूल्यों को कुचलती है और विश्व सभ्यताओं के बीच बंधुत्व को नष्ट कर देती है।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p59_2_32",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -2152,12 +2688,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "When the League of Nations held its very first council meeting in Paris on January 16, 1920, the United States was conspicuously absent from its empty seat at the horseshoe-shaped table because the US Senate refused to join the organization its own president had engineered.",
       "hi": "जब 16 जनवरी 1920 को पेरिस में राष्ट्र संघ की पहली परिषद की बैठक हुई, तो घोड़े की नाल के आकार की मेज पर संयुक्त राज्य अमेरिका अपनी खाली सीट से स्पष्ट रूप से अनुपस्थित था क्योंकि अमेरिकी सीनेट ने उस संगठन में शामिल होने से इनकार कर दिया था जिसे उसके अपने राष्ट्रपति ने तैयार किया था।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p59_4_34",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -2205,12 +2742,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Article 27 of the UN Charter requires 'concurring votes of the permanent members' for substantive decisions, but the precedent that an abstention does NOT count as a veto was solidified during the 1950 Korean War resolution when the Soviet representative was boycotting council meetings.",
       "hi": "संयुक्त राष्ट्र चार्टर के अनुच्छेद 27 में महत्वपूर्ण निर्णयों के लिए 'स्थायी सदस्यों के सहमति मत' की आवश्यकता बताई गई है, लेकिन मतदान से अनुपस्थित रहने पर प्रस्ताव वीटो नहीं माना जाएगा, यह ऐतिहासिक नज़ीर 1950 के कोरियाई युद्ध प्रस्ताव के दौरान स्थापित हुई जब सोवियत प्रतिनिधि बैठकों का बहिष्कार कर रहे थे।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p59_5_35",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "48th to 52nd BPSC",
       "stage": "Pre",
@@ -2258,12 +2796,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "When the UN Charter was framed in 1945, the USSR initially held the seat, which Russia inherited in December 1991 without objection, and China's seat was held by the Taiwan-based Republic of China until UN General Assembly Resolution 2758 recognized Beijing in 1971.",
       "hi": "1945 में जब संयुक्त राष्ट्र चार्टर तैयार हुआ, तब सोवियत संघ को स्थायी सीट मिली थी, जिसे दिसंबर 1991 में सोवियत विघटन के बाद रूस ने बिना किसी आपत्ति के प्राप्त किया; वहीं चीन की सीट 1971 तक ताइवान (ROC) के पास थी, जिसे UNGA प्रस्ताव 2758 द्वारा बीजिंग को दिया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p59_6_36",
     "subject": "Polity",
-    "topic": "International Organizations & UNGA",
+    "topic": "Constitutional & Non-Constitutional Bodies",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -2313,12 +2852,13 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "During its August 2021 UNSC presidency, India became the first-ever Council president to formally chair an open debate on maritime security, resulting in a landmark Presidential Statement (PRST) addressing piracy, climate threats, and illegal trafficking.",
       "hi": "अगस्त 2021 में अपनी यूएनएससी अध्यक्षता के दौरान, भारत समुद्री सुरक्षा पर खुली बहस की औपचारिक अध्यक्षता करने वाला परिषद का पहला अध्यक्ष बना, जिसके परिणामस्वरूप समुद्री डकैती, जलवायु खतरों और अवैध तस्करी से निपटने के लिए एक ऐतिहासिक राष्ट्रपति वक्तव्य (PRST) जारी किया गया।"
-    }
+    },
+    "subSubject": ""
   },
   {
     "id": "gc_polity_p59_7_37",
     "subject": "Polity",
-    "topic": "Government Schemes",
+    "topic": "State Government (Governor, CM & Legislature)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "",
@@ -2368,6 +2908,7 @@ window.STUDYHUB_SHARDS["polity_2.js"] = [
     "didYouKnow": {
       "en": "Operation Barga was so remarkably successful that by the mid-1980s, over 1.4 million sharecroppers were officially registered, giving West Bengal one of the highest rates of agrarian security and completely transforming rural voting patterns for decades to come.",
       "hi": "ऑपरेशन बर्गा इतना अधिक सफल रहा कि 1980 के दशक के मध्य तक 14 लाख से अधिक बटाईदारों का आधिकारिक पंजीकरण हो चुका था, जिससे पश्चिम बंगाल कृषि सुरक्षा के मामले में अग्रणी राज्यों में शामिल हो गया और आने वाले दशकों तक ग्रामीण मतदान के पैटर्न पूरी तरह बदल गए।"
-    }
+    },
+    "subSubject": ""
   }
 ];

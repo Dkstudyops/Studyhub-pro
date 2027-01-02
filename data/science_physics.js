@@ -1,9 +1,398 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_7_8",
+    "subject": "Science",
+    "topic": "Units, Measurement & Scientific Instruments",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which of these is the instrument for measuring blood pressure?",
+      "hi": "इनमें से रक्त दाब का मापक यंत्र कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Spherometer",
+        "Anemometer",
+        "Sphygmomanometer",
+        "Ammeter"
+      ],
+      "hi": [
+        "स्फेरोमीटर",
+        "अनिमोमीटर",
+        "स्फिग्मोमैनोमीटर",
+        "एम मीटर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Blood Pressure Measurement):</b> A sphygmomanometer is a specialized medical instrument used to measure arterial blood pressure, which is expressed in millimeters of mercury (mmHg) and recorded as two values: systolic (heart contracting) over diastolic (heart resting).<br>• <b>Mechanism & Components:</b> The standard manual device includes an inflatable rubber cuff to temporarily stop blood flow, a pressure bulb or pump, a valve to release air, and a manometer column (mercury or aneroid dial) that visually displays the pressure exerted against artery walls.<br>• <b>Exam Application:</b> Frequently featured in BPSC, SSC, and RRB general science sections, standard human blood pressure is clinically established at 120/80 mmHg, where 120 represents systolic peak and 80 represents diastolic minimum.",
+      "hi": "• <b>अवधारणा (रक्तचाप मापन):</b> स्फिग्मोमैनोमीटर एक विशेष चिकित्सीय उपकरण है जिसका उपयोग धमनी के रक्तचाप को मापने के लिए किया जाता है, जिसे पारे के मिलीमीटर (mmHg) में व्यक्त किया जाता है और दो मानों के रूप में दर्ज किया जाता है: सिस्टोलिक (हृदय का संकुचन) और डायस्टोलिक (हृदय का विश्राम)।<br>• <b>क्रियाविधि और घटक:</b> मानक मैनुअल उपकरण में रक्त प्रवाह को अस्थायी रूप से रोकने के लिए एक इनफ्लेबबल रबर कफ, एक प्रेशर बल्ब या पंप, हवा छोड़ने के लिए एक वाल्व और एक मैनोमीटर कॉलम (पारा या एनरोइड डायल) शामिल होता है जो धमनी की दीवारों पर पड़ने वाले दबाव को दृश्य रूप से प्रदर्शित करता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, SSC और RRB सामान्य विज्ञान खंडों में बार-बार पूछे जाने वाले इस प्रश्न के अनुसार, मानक मानव रक्तचाप नैदानिक रूप से 120/80 mmHg पर निर्धारित होता है, जहाँ 120 सिस्टोलिक शिखर को और 80 डायस्टोलिक न्यूनतम को दर्शाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Spherometer):</b> Used to measure the radius of curvature of spherical surfaces like lenses and glass plates. <b>PYQ Context:</b> Often confused in physics optics questions.<br>• <b>Option B (Anemometer):</b> Used to measure the speed, direction, and pressure of wind or atmospheric gas flow in meteorology. <b>PYQ Context:</b> Frequently tested under geography and environmental instruments.<br>• <b>Option D (Ammeter):</b> An electrical instrument used to measure electric current flowing in a circuit, always connected in series. <b>PYQ Context:</b> Core electricity topic in SSC and railway exams.",
+      "hi": "• <b>विकल्प A (स्फेरोमीटर):</b> इसका उपयोग लेंस और कांच की प्लेटों जैसी गोलाकार सतहों की वक्रता त्रिज्या को मापने के लिए किया जाता है। <b>PYQ संदर्भ:</b> भौतिकी प्रकाशिकी के प्रश्नों में अक्सर भ्रमित करता है।<br>• <b>विकल्प B (अनिमोमीटर):</b> मौसम विज्ञान में हवा की गति, दिशा और दबाव या वायुमंडलीय गैस प्रवाह को मापने के लिए उपयोग किया जाता है। <b>PYQ संदर्भ:</b> भूगोल और पर्यावरण उपकरणों के तहत बार-बार परीक्षण किया जाता है।<br>• <b>विकल्प D (एम मीटर / अमीटर):</b> सर्किट में बहने वाली विद्युत धारा को मापने के लिए प्रयुक्त एक विद्युत उपकरण, जिसे हमेशा श्रृंखला (Series) में जोड़ा जाता है। <b>PYQ संदर्भ:</b> SSC और रेलवे परीक्षाओं में विद्युत का मुख्य विषय।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Invention of Sphygmomanometer:</b> The modern mercury sphygmomanometer was invented by the Italian physician Scipione Riva-Rocci in 1896, and later expanded by Nikolai Korotkoff who discovered the tapping sounds (Korotkoff sounds) used with a stethoscope.<br>• <b>Hypertension vs Hypotension:</b> Sustained resting blood pressure above 140/90 mmHg is clinically termed hypertension (high blood pressure), whereas readings persistently below 90/60 mmHg indicate hypotension (low blood pressure).<br>• <b>Vital Scientific Instruments:</b> Barometer measures atmospheric pressure, Lactometer measures milk purity, and Altimeter measures altitude.<br><b>Confusion Killer:</b><br>• <b>Sphygmomanometer</b> (measures arterial blood pressure) vs <b>Barometer</b> (measures atmospheric pressure) vs <b>Manometer</b> (measures gas pressure in a contained system) — students frequently mix up sphygmomanometer and manometer due to similar name suffixes.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sphygmomanometer vs Barometer Confusion</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants mistakenly choose Barometer when asked about fluid/blood pressure in physiological contexts.<br><b>Reality:</b> Barometer is strictly restricted to measuring atmospheric pressure outdoors or in weather stations, while Sphygmomanometer handles human biological blood pressure.<br><b>Trap 2: Unit of Measurement Trick</b> [RRB NTPC / NDA]<br><b>Myth:</b> Students assume blood pressure is measured in Pascals or Newtons per square meter because it is a pressure metric.<br><b>Reality:</b> Clinical medicine and examination standards universally require blood pressure values in <b>millimeters of mercury (mmHg)</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>स्फिग्मोमैनोमीटर का आविष्कार:</b> आधुनिक पारे के स्फिग्मोमैनोमीटर का आविष्कार 1896 में इतालवी चिकित्सक सिपियोन रीवा-रोच्ची द्वारा किया गया था, और बाद में निकोलाई कोरोटकोव द्वारा इसका विस्तार किया गया जिन्होंने स्टेथोस्कोप के साथ उपयोग की जाने वाली टपकी ध्वनियों (कोरोटकोव ध्वनियों) की खोज की थी।<br>• <b>उच्च रक्तचाप बनाम निम्न रक्तचाप:</b> 140/90 mmHg से ऊपर निरंतर विश्राम रक्तचाप को चिकित्सकीय रूप से हाइपरटेंशन (उच्च रक्तचाप) कहा जाता है, जबकि लगातार 90/60 mmHg से कम रीडिंग हाइपोटेंशन (निम्न रक्तचाप) को दर्शाती है।<br>• <b>महत्वपूर्ण वैज्ञानिक उपकरण:</b> बैरोमीटर वायुमंडलीय दबाव को मापता है, लैक्टोमीटर दूध की शुद्धता को मापता है, और अल्टीमीटर ऊंचाई को मापता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>स्फिग्मोमैनोमीटर</b> (धमनी रक्तचाप मापता है) बनाम <b>बैरोमीटर</b> (वायुमंडलीय दबाव मापता है) बनाम <b>मैनोमीटर</b> (बंद प्रणाली में गैस के दबाव को मापता है) — छात्र नाम के समान प्रत्यय के कारण स्फिग्मोमैनोमीटर और मैनोमीटर में अक्सर भ्रमित होते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्फिग्मोमैनोमीटर बनाम बैरोमीटर भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> जब शारीरिक संदर्भों में तरल/रक्तचाप के बारे में पूछा जाता है तो उम्मीदवार गलती से बैरोमीटर चुन लेते हैं।<br><b>सत्य:</b> बैरोमीटर कड़ाई से बाहर या मौसम केंद्रों पर वायुमंडलीय दबाव को मापने तक सीमित है, जबकि स्फिग्मोमैनोमीटर मानव जैविक रक्तचाप को संभालता है।<br><b>ट्रैप 2: मापन इकाई की चाल</b> [RRB NTPC / NDA]<br><b>भ्रम:</b> छात्रों का मानना है कि रक्तचाप को पास्कल या न्यूटन प्रति वर्ग मीटर में मापा जाता है क्योंकि यह एक दबाव मीट्रिक है।<br><b>सत्य:</b> नैदानिक चिकित्सा और परीक्षा मानक सार्वभौमिक रूप से रक्तचाप के मूल्यों को <b>पारे के मिलीमीटर (mmHg)</b> में मांगते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Before the invention of the safe clinical sphygmomanometer, measuring blood pressure directly in animals and humans during the 18th century required inserting a hollow glass tube directly into an open artery, which connected to a tall vertical glass column to watch the blood rise!",
+      "hi": "सुरक्षित नैदानिक स्फिग्मोमैनोमीटर के आविष्कार से पहले, 18वीं शताब्दी के दौरान जानवरों और मनुष्यों में सीधे रक्तचाप मापने के लिए एक खुली धमनी में सीधे एक खोखली कांच की नली डालनी पड़ती थी, जो रक्त को ऊपर उठते देखने के लिए एक लंबी ऊर्ध्वाधर कांच की कॉलम से जुड़ी होती थी।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_2_11",
+    "subject": "Science",
+    "topic": "Electricity & Magnetism",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following liquids is an insulator of electricity?",
+      "hi": "निम्नलिखित में से कौन-सा तरल बिजली का कुचालक है?"
+    },
+    "options": {
+      "en": [
+        "Lemon juice",
+        "Salt water",
+        "Orange juice",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "नींबू का रस",
+        "नमकीन पानी",
+        "संतरे का रस",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Electrical Conductivity in Liquids):</b> A liquid acts as a conductor only if it contains free ions (electrolytes) that can move and carry charge. Since lemon juice, salt water, and orange juice all contain dissolved ions, they are all conductors.<br>• <b>Mechanism:</b> Lemon juice and orange juice contain citric acid, which dissociates into ions (H⁺ and citrate ions) in water. Salt water (brine) contains Na⁺ and Cl⁻ ions. Because all provided options are conductors, none of them are insulators.<br>• <b>Exam Application:</b> In BPSC/State PCS exams, questions on conductivity often test the presence of electrolytes. Distilled water (pure H₂O) is a classic example of an insulator, whereas tap water or mineral water conducts electricity due to dissolved salts.",
+      "hi": "• <b>अवधारणा (तरल पदार्थों में विद्युत चालकता):</b> कोई भी तरल तभी विद्युत का सुचालक होता है जब उसमें मुक्त आयन (इलेक्ट्रोलाइट्स) मौजूद हों जो आवेश का प्रवाह कर सकें। चूंकि नींबू का रस, नमकीन पानी और संतरे का रस, तीनों में घुले हुए आयन होते हैं, इसलिए ये सभी सुचालक हैं।<br>• <b>प्रक्रिया:</b> नींबू और संतरे के रस में साइट्रिक एसिड होता है, जो पानी में घुलकर आयनों (H⁺ और साइट्रेट आयन) में टूट जाता है। नमकीन पानी में Na⁺ और Cl⁻ आयन होते हैं। चूंकि दिए गए सभी विकल्प सुचालक हैं, इसलिए इनमें से कोई भी कुचालक नहीं है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC/राज्य PCS परीक्षाओं में चालकता पर आधारित प्रश्न अक्सर इलेक्ट्रोलाइट्स की उपस्थिति की जाँच करते हैं। आसुत जल (शुद्ध H₂O) कुचालक का एक उत्कृष्ट उदाहरण है, जबकि नल का पानी या खनिज पानी घुले हुए लवणों के कारण बिजली का संचालन करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Lemon juice):</b> Contains citric acid which dissociates into ions, making it a good conductor of electricity.<br>• <b>Option B (Salt water):</b> Contains dissolved sodium chloride (NaCl) which splits into Na⁺ and Cl⁻ ions, making it an excellent electrolyte.<br>• <b>Option C (Orange juice):</b> Like lemon juice, it is acidic and contains dissolved ions, thus acting as a conductor.<br>• <b>Option E (More than one of the above):</b> This is incorrect because the question asks for an insulator, and none of the listed liquids qualify as insulators.",
+      "hi": "• <b>विकल्प A (नींबू का रस):</b> इसमें साइट्रिक एसिड होता है जो आयनों में टूट जाता है, जिससे यह बिजली का एक अच्छा सुचालक बन जाता है।<br>• <b>विकल्प B (नमकीन पानी):</b> इसमें घुला हुआ सोडियम क्लोराइड (NaCl) होता है जो Na⁺ और Cl⁻ आयनों में विभाजित हो जाता है, जिससे यह एक उत्कृष्ट इलेक्ट्रोलाइट बन जाता है।<br>• <b>विकल्प C (संतरे का रस):</b> नींबू के रस की तरह, यह भी अम्लीय है और इसमें घुले हुए आयन होते हैं, इसलिए यह एक सुचालक के रूप में कार्य करता है।<br>• <b>विकल्प E (उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि प्रश्न कुचालक के बारे में पूछ रहा है, और सूचीबद्ध तरल पदार्थों में से कोई भी कुचालक नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Conductivity Rule:</b> Pure water (distilled water) is a poor conductor (insulator) because it lacks free ions. However, adding even a small amount of salt, acid, or base makes it a strong conductor.<br>• <b>Electrolytes:</b> Substances that produce ions in solution are called electrolytes. Strong acids (HCl), strong bases (NaOH), and salts (NaCl) are strong electrolytes.<br>• <b>Non-Electrolytes:</b> Liquids like sugar solution, alcohol, or distilled water do not conduct electricity because they do not dissociate into ions.<br><b>Confusion Killer:</b><br>• <b>Distilled Water vs Tap Water:</b> Distilled water is an insulator (no ions). Tap water is a conductor (contains dissolved minerals/salts).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Pure Water' Myth</b> [BPSC / SSC]<br><b>Myth:</b> Students often think 'water' in general is a conductor.<br><b>Reality:</b> Pure water (distilled) is an insulator. It only conducts when impurities (ions) are added.<br><b>Trap 2: Acidic Juice vs Pure Acid</b> [CDS / NDA]<br><b>Myth:</b> Assuming organic acids like citric acid are weak and therefore don't conduct.<br><b>Reality:</b> Even weak acids provide enough ions to make the solution a conductor compared to pure water.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चालकता नियम:</b> शुद्ध पानी (आसुत जल) एक कुचालक है क्योंकि इसमें मुक्त आयन नहीं होते। हालाँकि, इसमें थोड़ी मात्रा में नमक, अम्ल या क्षार मिलाने से यह एक मजबूत सुचालक बन जाता है।<br>• <b>इलेक्ट्रोलाइट्स:</b> वे पदार्थ जो घोल में आयन उत्पन्न करते हैं, इलेक्ट्रोलाइट्स कहलाते हैं। मजबूत अम्ल (HCl), मजबूत क्षार (NaOH) और लवण (NaCl) मजबूत इलेक्ट्रोलाइट्स हैं।<br>• <b>गैर-इलेक्ट्रोलाइट्स:</b> चीनी का घोल, अल्कोहल या आसुत जल जैसे तरल बिजली का संचालन नहीं करते क्योंकि वे आयनों में नहीं टूटते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>आसुत जल बनाम नल का पानी:</b> आसुत जल एक कुचालक है (कोई आयन नहीं)। नल का पानी एक सुचालक है (इसमें घुले हुए खनिज/लवण होते हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'शुद्ध पानी' का भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि 'पानी' सामान्य रूप से सुचालक होता है।<br><b>सत्य:</b> शुद्ध पानी (आसुत) एक कुचालक है। यह केवल तभी संचालित होता है जब अशुद्धियाँ (आयन) मिलाई जाती हैं।<br><b>ट्रैप 2: अम्लीय रस बनाम शुद्ध अम्ल</b> [CDS / NDA]<br><b>भ्रम:</b> यह मान लेना कि साइट्रिक एसिड जैसे कार्बनिक अम्ल कमजोर होते हैं और इसलिए बिजली का संचालन नहीं करते।<br><b>सत्य:</b> कमजोर अम्ल भी शुद्ध पानी की तुलना में घोल को सुचालक बनाने के लिए पर्याप्त आयन प्रदान करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Did you know that the human body is a good conductor of electricity? This is because our body is composed of about 60-70% water containing various dissolved salts (electrolytes like sodium and potassium ions), which allow electrical impulses to travel through our nerves.",
+      "hi": "क्या आप जानते हैं कि मानव शरीर बिजली का एक अच्छा सुचालक है? ऐसा इसलिए है क्योंकि हमारा शरीर लगभग 60-70% पानी से बना है जिसमें विभिन्न घुले हुए लवण (सोडियम और पोटेशियम आयनों जैसे इलेक्ट्रोलाइट्स) होते हैं, जो विद्युत आवेगों को हमारी नसों के माध्यम से यात्रा करने की अनुमति देते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_2_3",
+    "subject": "Science",
+    "topic": "Work, Energy, Power & Properties of Matter",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Brass is formed by mixing one volume part of Zinc (density 7100 kg/m³) with two volume parts of Copper (density 8900 kg/m³). The density of brass is-",
+      "hi": "जस्ते से एक आयतन भाग (घनत्व 7100 किग्रा./मीटर³) को दो आयतन भाग तांबा (घनत्व 8900 किग्रा./मीटर³) से मिलाने पर पीतल बनता है। पीतल का घनत्व है-"
+    },
+    "options": {
+      "en": [
+        "8000 kg/m³",
+        "8300 kg/m³",
+        "9500 kg/m³",
+        "9800 kg/m³"
+      ],
+      "hi": [
+        "8000 किग्रा./मीटर³",
+        "8300 किग्रा./मीटर³",
+        "9500 किग्रा./मीटर³",
+        "9800 किग्रा./मीटर³"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Density is defined as mass per unit volume (Density = Mass ÷ Volume). When two or more substances are mixed without any volume contraction or expansion, the density of the mixture is calculated by dividing the total mass of all components by their total combined volume.<br>• <b>Mechanism / Key Facts:</b> Here, 1 volume part of Zinc (density 7100 kg/m³) gives a mass of 1 × 7100 = 7100 kg. Two volume parts of Copper (density 8900 kg/m³) give a mass of 2 × 8900 = 17800 kg. Total mass = 7100 + 17800 = 24900 kg, and total volume = 1 + 2 = 3 m³. Therefore, Density = 24900 kg ÷ 3 m³ = 8300 kg/m³.<br>• <b>Exam Application:</b> This numerical problem frequently appears in BPSC, CDS, and railway physics/chemistry sections to test basic concepts of weighted averages, density calculations, and alloy compositions. BPSC General Science section often repeats numericals based on mass, volume, and density formulas.",
+      "hi": "• <b>अवधारणा:</b> घनत्व को प्रति इकाई आयतन द्रव्यमान के रूप में परिभाषित किया जाता है (घनत्व = द्रव्यमान ÷ आयतन)। जब दो या दो से अधिक पदार्थों को बिना किसी आयतन संकुचन या फैलाव के मिलाया जाता है, तो मिश्रण का कुल घनत्व सभी घटकों के कुल द्रव्यमान को उनके कुल संयुक्त आयतन से भाग देकर निकाला जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यहाँ जस्ते (घनत्व 7100 किग्रा./मीटर³) का 1 आयतन भाग 1 × 7100 = 7100 किग्रा द्रव्यमान देता है। तांबे (घनत्व 8900 किग्रा./मीटर³) के 2 आयतन भाग 2 × 8900 = 17800 किग्रा द्रव्यमान देते हैं। कुल द्रव्यमान = 7100 + 17800 = 24900 किग्रा, और कुल आयतन = 1 + 2 = 3 मीटर³ है। इसलिए, घनत्व = 24900 किग्रा ÷ 3 मीटर³ = 8300 किग्रा./मीटर³।<br>• <b>परीक्षा अनुप्रयोग:</b> यह संख्यात्मक प्रश्न BPSC, CDS और रेलवे की भौतिकी/रसायन विज्ञान परीक्षाओं में घनत्व और भारित औसत की बुनियादी अवधारणाओं का परीक्षण करने के लिए अक्सर पूछा जाता है। BPSC सामान्य विज्ञान खंड में द्रव्यमान, आयतन और घनत्व के सूत्रों पर आधारित प्रश्न बार-बार दोहराए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (8000 kg/m³):</b> This value is incorrect because it underestimates the contribution of the denser copper component (8900 kg/m³) which constitutes two-thirds of the total volume.<br>• <b>Option C (9500 kg/m³):</b> This is wrong because 9500 kg/m³ exceeds the density of both constituent metals (Zinc is 7100 and Copper is 8900), and a mixture density must lie between the individual densities of its components.<br>• <b>Option D (9800 kg/m³):</b> This is incorrect as it is higher than the density of even pure copper (8900 kg/m³), which violates the physical law of weighted average mixtures.",
+      "hi": "• <b>विकल्प A (8000 किग्रा./मीटर³):</b> यह मान गलत है क्योंकि यह सघन तांबे के घटक (8900 किग्रा./मीटर³) के योगदान को कम आंकता है जो कुल आयतन का दो-तिहाई हिस्सा है।<br>• <b>विकल्प C (9500 किग्रा./मीटर³):</b> यह गलत है क्योंकि 9500 किग्रा./मीटर³ दोनों घटक धातुओं के घनत्व से अधिक है (जस्ता 7100 और तांबा 8900 है), और किसी मिश्रण का घनत्व उसके घटकों के व्यक्तिगत घनत्व के बीच होना चाहिए।<br>• <b>विकल्प D (9800 किग्रा./मीटर³):</b> यह गलत है क्योंकि यह शुद्ध तांबे (8900 किग्रा./मीटर³) के घनत्व से भी अधिक है, जो भारित औसत मिश्रण के भौतिक नियम का उल्लंघन करता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Brass Alloy Composition:</b> Brass is a metallic alloy composed primarily of <b>Copper (Cu)</b> and <b>Zinc (Zn)</b>, typically containing around 70% copper and 30% zinc, known for its corrosion resistance and golden appearance.<br>• <b>Density Formula for Mixtures:</b> When mixing substances by volume, always apply <i>Density = (m₁ + m₂) / (V₁ + V₂)</i> where mass <i>m = Density × Volume</i>.<br>• <b>Bounding Rule:</b> The density of any ideal physical mixture of two components always lies strictly between the lowest individual density and the highest individual density.<br><b>Confusion Killer:</b><br>• <b>Mixing by Volume</b> (used in this question: sum individual volumes to get total denominator) vs <b>Mixing by Mass</b> (where total mass is given and individual volumes are calculated as <i>Volume = Mass ÷ Density</i> to find total denominator).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Simple Arithmetic Average vs Weighted Average Trap</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants simply add 7100 and 8900 and divide by 2, getting an incorrect arithmetic mean of 8000 kg/m³.<br><b>Reality:</b> Since volumes are unequal (1 part zinc vs 2 parts copper), a <b>weighted average</b> based on total mass divided by total volume must be used.<br><b>Trap 2: Density Exceeding Individual Limits</b> [SSC / RRB NTPC]<br><b>Myth:</b> Students often fall for higher option choices assuming alloying magically creates a denser composite than its heaviest pure metal.<br><b>Reality:</b> The density of a non-reactive solid mixture cannot exceed the density of its heaviest pure component unless severe chemical compaction occurs.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पीतल मिश्र धातु की संरचना:</b> पीतल मुख्य रूप से <b>तांबा (Cu)</b> और <b>जस्ता (Zn)</b> से बनी एक धात्विक मिश्र धातु है, जिसमें आमतौर पर लगभग 70% तांबा और 30% जस्ता होता है, जो अपने संक्षारण प्रतिरोध और सुनहरे रूप के लिए जानी जाती है।<br>• <b>मिश्रण के लिए घनत्व का सूत्र:</b> आयतन के अनुसार पदार्थों को मिलाते समय हमेशा <i>घनत्व = (m₁ + m₂) ÷ (V₁ + V₂)</i> का उपयोग करें जहाँ द्रव्यमान <i>m = घनत्व × आयतन</i> होता है।<br>• <b>सीमा नियम:</b> दो घटकों के किसी भी आदर्श भौतिक मिश्रण का घनत्व हमेशा सबसे कम व्यक्तिगत घनत्व और सबसे अधिक व्यक्तिगत घनत्व के बीच ही होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>आयतन द्वारा मिलाना</b> (इस प्रश्न में प्रयुक्त: कुल हर प्राप्त करने के लिए व्यक्तिगत आयतन जोड़ें) बनाम <b>द्रव्यमान द्वारा मिलाना</b> (जहाँ कुल द्रव्यमान दिया जाता है और कुल हर खोजने के लिए व्यक्तिगत आयतन <i>आयतन = द्रव्यमान ÷ घनत्व</i> के रूप में निकाले जाते हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: साधारण अंकगणितीय औसत बनाम भारित औसत ट्रैप</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सीधे 7100 और 8900 को जोड़कर 2 से भाग दे देते हैं, जिससे 8000 किग्रा./मीटर³ का गलत अंकगणितीय माध्य आ जाता है।<br><b>सत्य:</b> चूंकि आयतन असमान हैं (1 भाग जस्ता बनाम 2 भाग तांबा), इसलिए कुल द्रव्यमान को कुल आयतन से विभाजित करने वाले <b>भारित औसत</b> का उपयोग किया जाना चाहिए।<br><b>Trap 2: व्यक्तिगत सीमा से अधिक घनत्व</b> [SSC / RRB NTPC]<br><b>भ्रम:</b> छात्र यह मानकर उच्च विकल्पों के झांसे में आ जाते हैं कि मिश्रधातु बनाने से उसकी सबसे भारी शुद्ध धातु से भी अधिक घना पदार्थ बन जाता है।<br><b>सत्य:</b> जब तक कोई तीव्र रासायनिक संकुचन न हो, किसी गैर-प्रतिक्रियाशील ठोस मिश्रण का घनत्व उसके सबसे भारी शुद्ध घटक के घनत्व से अधिक नहीं हो सकता।"
+    },
+    "didYouKnow": {
+      "en": "Brass has been used by human civilizations since prehistoric times—long before iron was discovered. Ancient artisans made it by melting copper ores with calamine (a zinc ore) without even knowing that zinc was a distinct chemical element!",
+      "hi": "मानव सभ्यताओं द्वारा लोहे की खोज से बहुत पहले, प्रागैतिहासिक काल से ही पीतल का उपयोग किया जा रहा है। प्राचीन कारीगर तांबे के अयस्क को कैलामाइन (जस्ते का एक अयस्क) के साथ पिघलाकर इसे बनाते थे, बिना यह जाने कि जस्ता एक अलग रासायनिक तत्व है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_aso_148",
+    "subject": "Science",
+    "topic": "Work, Energy, Power & Properties of Matter",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "RRB NTPC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Pressure has the same dimensions as that of:",
+      "hi": "दाब की वही आयाम (Dimensions) होती है जैसी कि ______ की होती है।"
+    },
+    "options": {
+      "en": [
+        "Energy per unit volume",
+        "Force",
+        "Energy",
+        "Force per unit volume"
+      ],
+      "hi": [
+        "ऊर्जा प्रति इकाई आयतन",
+        "बल",
+        "ऊर्जा",
+        "बल प्रति इकाई आयतन"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "Both Pressure (Force/Area) and Energy density (Energy/Volume) have the dimensional formula [M¹ L⁻¹ T⁻²].",
+      "hi": "दाब और ऊर्जा प्रति इकाई आयतन दोनों का विमीय सूत्र [M¹ L⁻¹ T⁻²] समान होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Dimensional Equivalence):</b> Dimensions express any derived physical quantity in powers of fundamental units Mass [M], Length [L], and Time [T]. <b>Pressure</b> and <b>Energy per unit volume (Energy Density)</b> are physically different concepts, yet both reduce to the exact same dimensional formula: <b>[M¹ L⁻¹ T⁻²]</b>.<br>• <b>Mechanism / Key Facts:</b> Pressure = Force ÷ Area = [M¹ L¹ T⁻²] ÷ [L²] = <b>[M¹ L⁻¹ T⁻²]</b>. Similarly, Energy (Work = Force × Displacement) has dimensions [M¹ L² T⁻²] and Volume has [L³], so Energy per unit volume = [M¹ L² T⁻²] ÷ [L³] = <b>[M¹ L⁻¹ T⁻²]</b>.<br>• <b>Exam Application:</b> By the Principle of Homogeneity of Dimensions, only quantities with identical dimensions can be added or equated—which is why in Bernoulli's equation (P + ½ρv² + ρgh = constant), static pressure P, kinetic energy per unit volume ½ρv², and potential energy per unit volume ρgh all share [M¹ L⁻¹ T⁻²] and SI unit Pascal (N/m² or J/m³).",
+      "hi": "• <b>अवधारणा (विमीय समानता):</b> किसी व्युत्पन्न भौतिक राशि को मूल राशियों द्रव्यमान [M], लंबाई [L] और समय [T] की घातों में व्यक्त करना विमीय सूत्र कहलाता है। <b>दाब</b> तथा <b>ऊर्जा प्रति इकाई आयतन (ऊर्जा घनत्व)</b> दोनों का विमीय सूत्र समान अर्थात् <b>[M¹ L⁻¹ T⁻²]</b> होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> दाब = बल ÷ क्षेत्रफल = [M¹ L¹ T⁻²] ÷ [L²] = <b>[M¹ L⁻¹ T⁻²]</b>। इसी प्रकार ऊर्जा (कार्य = बल × विस्थापन) की विमा [M¹ L² T⁻²] तथा आयतन की विमा [L³] होती है, अतः ऊर्जा प्रति इकाई आयतन = [M¹ L² T⁻²] ÷ [L³] = <b>[M¹ L⁻¹ T⁻²]</b>।<br>• <b>परीक्षा अनुप्रयोग:</b> विमीय समांगता के सिद्धांत (Principle of Homogeneity) के अनुसार केवल समान विमा वाली राशियाँ ही जोड़ी या बराबर की जा सकती हैं—इसी कारण बर्नूली समीकरण (P + ½ρv² + ρgh = नियतांक) के तीनों पदों की विमा [M¹ L⁻¹ T⁻²] और SI मात्रक पास्कल (N/m² या J/m³) समान होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Force):</b> Force = Mass × Acceleration, giving dimensions <b>[M¹ L¹ T⁻²]</b> and SI unit Newton (1 N = 10⁵ dyne); it lacks division by Area [L²] required for Pressure.<br>• <b>Option C (Energy):</b> Energy (Work = Force × Displacement) has dimensions <b>[M¹ L² T⁻²]</b> and SI unit Joule (1 J = 10⁷ erg); it must be divided by Volume [L³] to match Pressure.<br>• <b>Option D (Force per unit volume):</b> Force ÷ Volume = [M¹ L¹ T⁻²] ÷ [L³] = <b>[M¹ L⁻² T⁻²]</b> (SI unit: N/m³, representing Specific Weight = ρg), which differs from Pressure by a factor of [L⁻¹].",
+      "hi": "• <b>विकल्प B (बल):</b> बल = द्रव्यमान × त्वरण होता है, जिसकी विमा <b>[M¹ L¹ T⁻²]</b> और SI मात्रक न्यूटन (1 N = 10⁵ डाइन) है; दाब के लिए इसमें क्षेत्रफल [L²] से भाग होना आवश्यक है।<br>• <b>विकल्प C (ऊर्जा):</b> ऊर्जा (कार्य = बल × विस्थापन) की विमा <b>[M¹ L² T⁻²]</b> और SI मात्रक जूल (1 J = 10⁷ अर्ग) है; दाब के बराबर होने के लिए इसे आयतन [L³] से विभाजित करना होगा।<br>• <b>विकल्प D (बल प्रति इकाई आयतन):</b> बल ÷ आयतन = [M¹ L¹ T⁻²] ÷ [L³] = <b>[M¹ L⁻² T⁻²]</b> (SI मात्रक: N/m³, जो विशिष्ट भार ρg दर्शाता है), जो दाब से [L⁻¹] के गुणांक से भिन्न है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>The [M¹ L⁻¹ T⁻²] Family:</b> Pressure, Stress (Restoring Force/Area), all three Elastic Moduli (Young's Modulus Y, Bulk Modulus K, Rigidity Modulus η), and Energy Density (Energy/Volume) share identical dimensions [M¹ L⁻¹ T⁻²] and SI unit N/m² (Pascal).<br>• <b>Other Famous Same-Dimension Pairs:</b> (1) Work, Energy, and Torque → [M¹ L² T⁻²]; (2) Linear Momentum and Impulse → [M¹ L¹ T⁻¹]; (3) Angular Momentum and Planck's Constant (h) → [M¹ L² T⁻¹]; (4) Surface Tension and Spring Constant (k) → [M¹ L⁰ T⁻²].<br><b>Confusion Killer:</b><br>• <b>Pressure / Stress / Elastic Moduli / Energy Density</b> [M¹ L⁻¹ T⁻²] vs <b>Work / Energy / Torque</b> [M¹ L² T⁻²] vs <b>Force / Thrust / Weight</b> [M¹ L¹ T⁻²] vs <b>Surface Tension</b> (Force ÷ Length) [M¹ L⁰ T⁻²].<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Stress vs Strain Dimensions</b> [BPSC / NDA / CDS]<br><b>Myth:</b> Students treat Stress and Strain as having identical dimensions or assign length dimension [L] to Strain.<br><b>Reality:</b> Stress (Force/Area) has dimensions <b>[M¹ L⁻¹ T⁻²]</b>, whereas <b>Strain</b> (ΔL/L or ΔV/V) is a ratio of two identical quantities—so Strain is completely <b>dimensionless [M⁰ L⁰ T⁰] and unitless</b> (like Refractive Index, Specific Gravity, and Angle in radians).<br><b>Trap 2: Work vs Torque Unit & Vector Trap</b> [SSC / RRB / NDA]<br><b>Myth:</b> Since Work and Torque share the exact same dimensions [M¹ L² T⁻²], students assume both use the SI unit Joule and both are scalars.<br><b>Reality:</b> Work/Energy is a <b>scalar</b> measured in Joules, whereas Torque (r × F) is an <b>axial vector</b> whose SI unit is strictly expressed as <b>Newton-metre (N·m)</b>, not Joules.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>[M¹ L⁻¹ T⁻²] परिवार:</b> दाब, प्रतिबल (Stress = बल/क्षेत्रफल), तीनों प्रत्यास्थता गुणांक (यंग गुणांक Y, आयतन गुणांक K, दृढ़ता गुणांक η) तथा ऊर्जा घनत्व (ऊर्जा/आयतन) सभी की विमा [M¹ L⁻¹ T⁻²] और SI मात्रक N/m² (पास्कल) एक समान होती है।<br>• <b>अन्य प्रमुख समान-विमा युग्म:</b> (1) कार्य, ऊर्जा व बल आघूर्ण (Torque) → [M¹ L² T⁻²]; (2) रेखीय संवेग व आवेग → [M¹ L¹ T⁻¹]; (3) कोणीय संवेग व प्लांक नियतांक (h) → [M¹ L² T⁻¹]; (4) पृष्ठ तनाव व स्प्रिंग नियतांक (k) → [M¹ L⁰ T⁻²]।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>दाब / प्रतिबल / प्रत्यास्थता गुणांक / ऊर्जा घनत्व</b> [M¹ L⁻¹ T⁻²] बनाम <b>कार्य / ऊर्जा / बल आघूर्ण</b> [M¹ L² T⁻²] बनाम <b>बल / प्रणोद / भार</b> [M¹ L¹ T⁻²] बनाम <b>पृष्ठ तनाव</b> (बल ÷ लंबाई) [M¹ L⁰ T⁻²]।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रतिबल (Stress) बनाम विकृति (Strain) की विमा</b> [BPSC / NDA / CDS]<br><b>भ्रम:</b> छात्र प्रतिबल और विकृति दोनों की विमा समान मान लेते हैं या विकृति में लंबाई [L] की विमा जोड़ देते हैं।<br><b>सत्य:</b> प्रतिबल (बल/क्षेत्रफल) की विमा <b>[M¹ L⁻¹ T⁻²]</b> होती है, जबकि <b>विकृति (ΔL/L या ΔV/V)</b> दो समान राशियों का अनुपात होने के कारण पूर्णतः <b>विमाहीन [M⁰ L⁰ T⁰] और मात्रकहीन</b> होती है (जैसे अपवर्तनांक और आपेक्षिक घनत्व)।<br><b>ट्रैप 2: कार्य बनाम बल आघूर्ण का मात्रक व सदिश-अदिश ट्रैप</b> [SSC / RRB / NDA]<br><b>भ्रम:</b> कार्य व बल आघूर्ण की विमा [M¹ L² T⁻²] समान होने से छात्र दोनों को अदिश व जूल मात्रक वाला मान लेते हैं।<br><b>सत्य:</b> कार्य/ऊर्जा <b>अदिश (Scalar)</b> है जिसका मात्रक जूल है, जबकि बल आघूर्ण (r × F) एक <b>सदिश (Axial Vector)</b> है जिसका SI मात्रक <b>न्यूटन-मीटर (N·m)</b> लिखा जाता है, जूल नहीं।"
+    },
+    "didYouKnow": {
+      "en": "Because 1 Pascal (1 N/m²) equals 1 Joule per cubic metre, an atmospheric pressure of 1 bar (10⁵ Pa) represents 100 kilojoules of mechanical energy stored in every cubic metre of air—a principle discovered alongside Blaise Pascal's famous 1648 Puy de Dôme mountain barometer experiment proving air has weight and exerts pressure.",
+      "hi": "चूँकि 1 पास्कल (1 N/m²) का मान 1 जूल प्रति घन मीटर के बराबर होता है, इसलिए 1 बार (10⁵ Pa) वायुमंडलीय दाब का अर्थ हवा के प्रत्येक घन मीटर में संचित 100 किलोजूल यांत्रिक ऊर्जा है—इसी दाब सिद्धांत की पुष्टि ब्लेज़ पास्कल ने 1648 में पुय डे डोम पर्वत पर बैरोमीटर प्रयोग से की थी।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_90",
+    "subject": "Science",
+    "topic": "Electricity & Magnetism",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "A galvanometer can be converted into a voltmeter by connecting it with which of these?",
+      "hi": "एक गैल्वेनोमीटर को निम्न में से किसके साथ जोड़कर वोल्टमीटर में परिवर्तित किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Low resistance wire in series",
+        "Low resistance wire in parallel",
+        "High resistance wire in series",
+        "High resistance wire in parallel"
+      ],
+      "hi": [
+        "निम्न प्रतिरोध तार को श्रेणीक्रम में",
+        "निम्न प्रतिरोध तार को समानांतर में",
+        "उच्च प्रतिरोध तार को श्रेणीक्रम में",
+        "उच्च प्रतिरोध तार को समानांतर में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Voltmeter Conversion):</b> A voltmeter is a device used to measure the potential difference between two points in an electrical circuit and must always be connected in parallel.<br>• <b>Mechanism / Key Facts:</b> A moving-coil galvanometer is a sensitive device that deflects fully even with a very small current (<i>I_g</i>). To measure high voltages without drawing significant current from the circuit (which would alter the measured voltage), a very <b>high resistance (<i>R</i>)</b> is connected in <b>series</b> with the galvanometer.<br>• <b>Exam Application:</b> The total resistance of the resulting voltmeter becomes <i>R_v = G + R</i> (where <i>G</i> is galvanometer resistance). This high total resistance ensures minimal current flow during measurement. To convert it into an ammeter instead, a low resistance (shunt) is connected in parallel.",
+      "hi": "• <b>अवधारणा (वोल्टमीटर रूपांतरण):</b> वोल्टमीटर एक ऐसा उपकरण है जिसका उपयोग किसी विद्युत परिपथ में दो बिंदुओं के बीच विभवांतर (Potential Difference) मापने के लिए किया जाता है और इसे हमेशा समानांतर क्रम में जोड़ा जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> मूविंग-कॉइल गैल्वेनोमीटर एक बेहद संवेदनशील उपकरण है जो बहुत कम धारा (<i>I_g</i>) पर भी पूर्ण विक्षेप (Full-scale deflection) देता है। परिपथ से अत्यधिक धारा खींचे बिना उच्च वोल्टेज मापने के लिए (जो माप को प्रभावित कर सकता है), गैल्वेनोमीटर के साथ <b>श्रेणीक्रम (Series)</b> में एक बहुत <b>उच्च प्रतिरोध (High Resistance)</b> जोड़ा जाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> इस प्रकार बने वोल्टमीटर का कुल प्रतिरोध <i>R_v = G + R</i> हो जाता है (जहाँ <i>G</i> गैल्वेनोमीटर का प्रतिरोध है)। यह उच्च प्रतिरोध माप के दौरान न्यूनतम धारा प्रवाह सुनिश्चित करता है। इसके विपरीत, इसे अमीटर में बदलने के लिए एक निम्न प्रतिरोध (शंट) को समानांतर क्रम में जोड़ा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Low resistance wire in series):</b> Connecting a low resistance in series would increase the total resistance only slightly and fail to limit the high current needed to scale the galvanometer as a voltmeter safely.<br>• <b>Option B (Low resistance wire in parallel):</b> Connecting a low resistance (called a shunt) in parallel converts a galvanometer into an <b>ammeter</b>, not a voltmeter. <b>PYQ Example:</b> Used in ammeters to bypass a large portion of main circuit current.<br>• <b>Option D (High resistance wire in parallel):</b> Connecting a high resistance in parallel would bypass almost no current through the galvanometer branch, rendering the instrument non-functional for voltage detection.",
+      "hi": "• <b>विकल्प A (निम्न प्रतिरोध तार को श्रेणीक्रम में):</b> श्रेणीक्रम में निम्न प्रतिरोध जोड़ने से कुल प्रतिरोध में बहुत कम वृद्धि होगी और यह गैल्वेनोमीटर को सुरक्षित रूप से वोल्टमीटर के रूप में कार्य करने के लिए आवश्यक उच्च धारा को सीमित करने में विफल रहेगा।<br>• <b>विकल्प B (निम्न प्रतिरोध तार को समानांतर में):</b> समानांतर क्रम में निम्न प्रतिरोध (जिसे शंट कहा जाता है) जोड़ने से गैल्वेनोमीटर एक <b>अमीटर</b> में बदल जाता है, न कि वोल्टमीटर में। <b>PYQ उदाहरण:</b> मुख्य परिपथ धारा के अधिकांश भाग को बाईपास करने के लिए अमीटर में उपयोग किया जाता है।<br>• <b>विकल्प D (उच्च प्रतिरोध तार को समानांतर में):</b> समानांतर क्रम में उच्च प्रतिरोध जोड़ने से गैल्वेनोमीटर शाखा से लगभग कोई धारा प्रवाहित नहीं होगी, जिससे उपकरण वोल्टेज मापने के लिए निष्क्रिय हो जाएगा।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Ideal Voltmeter vs Ideal Ammeter:</b> An <b>ideal voltmeter</b> has <b>infinite resistance</b> so it draws zero current from the circuit, whereas an <b>ideal ammeter</b> has <b>zero resistance</b> so it causes no voltage drop across itself.<br>• <b>Mathematical Formula for Voltmeter:</b> The required series resistance <i>R</i> is calculated using Ohm's Law formula <i>R = (V / I_g) - G</i>, where <i>V</i> is the maximum voltage to be measured.<br>• <b>Circuit Connection Rule:</b> Voltmeter is always connected in <i>parallel</i> across the component, while an ammeter is always connected in <i>series</i> within the branch.<br><b>Confusion Killer:</b><br>• <b>Voltmeter Conversion</b> (High Resistance in <i>Series</i>) vs <b>Ammeter Conversion</b> (Low Resistance/Shunt in <i>Parallel</i>). Remember: Volts need high blocking resistance in series to drop potential, while Amperes need a low parallel bypass path to handle heavy current safely.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Series vs Parallel Shuffling</b> [BPSC / SSC CGL / NDA]<br><b>Myth:</b> Students often mix up whether the high resistance goes in series or parallel, thinking parallel shares voltage.<br><b>Reality:</b> In series combination, current remains the same and voltages add up, allowing a high series resistor to drop the bulk of the total measured voltage safely across itself.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>आदर्श वोल्टमीटर बनाम आदर्श अमीटर:</b> एक <b>आदर्श वोल्टमीटर</b> का प्रतिरोध <b>अनंत (Infinite)</b> होता है ताकि यह परिपथ से शून्य धारा खींचे, जबकि एक <b>आदर्श अमीटर</b> का प्रतिरोध <b>शून्य</b> होता है ताकि यह अपने पार कोई वोल्टेज ड्रॉप न करे।<br>• <b>वोल्टमीटर का गणितीय सूत्र:</b> आवश्यक श्रेणी प्रतिरोध <i>R</i> की गणना ओम के नियम <i>R = (V / I_g) - G</i> से की जाती है, जहाँ <i>V</i> अधिकतम मापने योग्य वोल्टेज है।<br>• <b>परिपथ संयोजन नियम:</b> वोल्टमीटर को हमेशा घटक के <i>सनांतर</i> जोड़ा जाता है, जबकि अमीटर को हमेशा शाखा में <i>श्रेणीक्रम</i> में जोड़ा जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>वोल्टमीटर रूपांतरण</b> (उच्च प्रतिरोध <i>श्रेणीक्रम</i> में) बनाम <b>अमीटर रूपांतरण</b> (निम्न प्रतिरोध/शंट <i>सनांतर</i> में)। याद रखें: वोल्ट को विभव कम करने के लिए श्रेणी में उच्च प्रतिरोध चाहिए, जबकि एम्पीयर को भारी धारा संभालने के लिए समानांतर बाईपास रास्ता चाहिए।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: श्रेणी और समानांतर का भ्रम</b> [BPSC / SSC CGL / NDA]<br><b>भ्रम:</b> छात्र अक्सर इस बात को लेकर भ्रमित होते हैं कि उच्च प्रतिरोध श्रेणी में लगेगा या समानांतर में, यह सोचकर कि समानांतर में वोल्टेज समान होता है।<br><b>सत्य:</b> श्रेणी संयोजन में धारा समान रहती है और वोल्टेज जुड़ जाते हैं, जिससे एक उच्च श्रेणी अवरोधक कुल मापे गए वोल्टेज के अधिकांश हिस्से को सुरक्षित रूप से अपने ऊपर गिरा (drop) सकता है।"
+    },
+    "didYouKnow": {
+      "en": "The moving-coil galvanometer relies on the magnetic torque experienced by a current-carrying coil placed in a magnetic field—a principle first practically harnessed by French physicist Jacques d'Arsonval in 1882, laying the foundation for all modern analog electrical measuring instruments.",
+      "hi": "मूविंग-कॉइल गैल्वेनोमीटर चुंबकीय क्षेत्र में रखी धारावाही कुंडली द्वारा अनुभव किए जाने वाले चुंबकीय बल आघूर्ण (Magnetic Torque) पर काम करता है—यह सिद्धांत सबसे पहले 1882 में फ्रांसीसी भौतिक विज्ञानी जैक्स डी'अर्सोनवल द्वारा व्यावहारिक रूप से उपयोग किया गया था, जिसने सभी आधुनिक एनालॉग विद्युत माप उपकरणों की नींव रखी।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_92",
+    "subject": "Science",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The significance of the Hubble constant is:",
+      "hi": "हब्बल स्थिरांक (Hubble constant) का महत्त्व है:"
+    },
+    "options": {
+      "en": [
+        "It calculates luminosity of galaxies",
+        "It determines the mass of Black Holes",
+        "It estimates the age of stars",
+        "It measures the rate of expansion of the universe"
+      ],
+      "hi": [
+        "यह आकाशगंगाओं की चमक की गणना करता है",
+        "यह ब्लैक होल का द्रव्यमान निर्धारित करता है",
+        "यह तारों की आयु का अनुमान लगाता है",
+        "यह ब्रह्मांड के विस्तार की दर को मापता है"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Hubble's Law):</b> The Hubble constant (H₀) is the fundamental cosmological parameter that quantifies the current rate of expansion of the universe, demonstrating that distant galaxies are receding from us at speeds proportional to their distance.<br>• <b>Mathematical Formulation:</b> Expressed by the equation <i>v = H₀d</i>, where <i>v</i> is the galaxy's recession velocity, <i>d</i> is its proper distance from Earth, and <i>H₀</i> is the expansion rate, commonly measured in kilometers per second per megaparsec (km/s/Mpc).<br>• <b>Cosmological Significance:</b> By running this expansion rate backwards in time, astronomers use the inverse of the Hubble constant (t ≈ 1/H₀) to estimate the age of the universe, currently calculated to be approximately 13.8 billion years.",
+      "hi": "• <b>अवधारणा (हब्बल का नियम):</b> हब्बल स्थिरांक (H₀) एक मूलभूत ब्रह्मांडीय पैरामीटर है जो ब्रह्मांड के विस्तार की वर्तमान दर को मापता है, जिससे यह सिद्ध होता है कि दूर की आकाशगंगाएँ अपनी दूरी के समानुपाती वेग से हमसे दूर जा रही हैं।<br>• <b>गणितीय सूत्र:</b> इसे समीकरण <i>v = H₀d</i> द्वारा व्यक्त किया जाता है, जहाँ <i>v</i> आकाशगंगा का दूर हटने का वेग है, <i>d</i> पृथ्वी से इसकी दूरी है, और <i>H₀</i> विस्तार दर है जिसे आमतौर पर किमी/सेकंड प्रति मेगापारसेक (km/s/Mpc) में मापा जाता है।<br>• <b>ब्रह्मांडीय महत्व:</b> इस विस्तार दर को समय में पीछे ले जाकर, खगोलविद हब्बल स्थिरांक के व्युत्क्रम (t ≈ 1/H₀) का उपयोग करके ब्रह्मांड की आयु का अनुमान लगाते हैं, जो वर्तमान में लगभग 13.8 अरब वर्ष आंकी गई है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (It calculates luminosity of galaxies):</b> Galaxy luminosity refers to the total amount of light and energy a galaxy emits per second, measured using standard candles like Cepheid variables or Type Ia supernovae, not the Hubble constant.<br>• <b>Option B (It determines the mass of Black Holes):</b> The mass of a black hole is determined through orbital dynamics of surrounding stars and gas clouds using Kepler's Third Law or gravitational lensing, completely independent of cosmological expansion.<br>• <b>Option C (It estimates the age of stars):</b> The age of stars is calculated by studying stellar evolution, main-sequence turnoff points in H-R diagrams, and radioactive dating (cosmochronology), whereas H₀ estimates the age of the entire universe.",
+      "hi": "• <b>विकल्प A (यह आकाशगंगाओं की चमक की गणना करता है):</b> आकाशगंगा की चमक (ल्यूमिनोसिटी) से तात्पर्य उसके द्वारा प्रति सेकंड उत्सर्जित कुल प्रकाश और ऊर्जा से है, जिसे सेफिड चर (Cepheid variables) या टाइप Ia सुपरनोवा जैसे मानक दीपकों का उपयोग करके मापा जाता है, न कि हब्बल स्थिरांक से।<br>• <b>विकल्प B (यह ब्लैक होल का द्रव्यमान निर्धारित करता है):</b> ब्लैक होल का द्रव्यमान केप्लर के तीसरे नियम या गुरुत्वाकर्षण लेंसिंग का उपयोग करके आसपास के तारों और गैस बादलों की कक्षीय गति के माध्यम से निर्धारित किया जाता है, जो ब्रह्मांडीय विस्तार से पूरी तरह स्वतंत्र है।<br>• <b>विकल्प C (यह तारों की आयु का अनुमान लगाता है):</b> तारों की आयु का हिसाब तारकीय विकास, एच-आर आरेख (H-R diagram) में मुख्य अनुक्रम टर्नऑफ बिंदुओं और रेडियोधर्मी डेटिंग द्वारा लगाया जाता है, जबकि H₀ पूरे ब्रह्मांड की आयु का अनुमान लगाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Edwin Hubble's Discovery (1929):</b> By analyzing the redshift of spectral lines in galactic light, Edwin Hubble proved that almost all galaxies are moving away from us, laying the observational foundation for the Big Bang theory.<br>• <b>Redshift and Doppler Effect:</b> The expansion of space stretches the wavelength of light traveling from distant galaxies towards the red end of the electromagnetic spectrum, known as cosmological redshift (z).<br>• <b>Hubble Tension:</b> A major modern crisis in cosmology is the discrepancy between H₀ values measured locally using supernovae (around 73 km/s/Mpc) versus values derived from the Cosmic Microwave Background radiation by the Planck satellite (around 67.4 km/s/Mpc).<br><b>Confusion Killer:</b><br>• <b>Hubble Constant (H₀)</b> (measures the global expansion rate of the entire universe, with units of km/s/Mpc) vs <b>Hubble Time (1/H₀)</b> (provides a rough order-of-magnitude estimate of the age of the universe) vs <b>Hubble Radius</b> (the boundary beyond which galaxies recede faster than the speed of light due to space expansion).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Local Expansion vs Galactic Bound Systems</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Students assume that because the universe is expanding, the Milky Way galaxy, the Solar System, and our bodies are also constantly expanding.<br><b>Reality:</b> Local gravitational bound systems (like galaxies, star clusters, and planets) are held together by strong local gravity and electromagnetic forces; cosmological expansion only occurs on vast intergalactic scales across empty space.<br><b>Trap 2: Expansion Center Fallacy</b> [BPSC / SSC CGL]<br><b>Myth:</b> Aspirants believe Earth or a specific galaxy is located at the absolute center of the universe from which everything is expanding outward.<br><b>Reality:</b> The universe has no center and no edge; from every single galaxy in the cosmos, all other galaxies appear to be moving away, following the isotropic and homogeneous principle of cosmology.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>एडविन हब्बल की खोज (1929):</b> गैलेक्टिक प्रकाश में स्पेक्ट्रल रेखाओं के रेडशिफ्ट का विश्लेषण करके, एडविन हब्बल ने साबित किया कि लगभग सभी आकाशगंगाएँ हमसे दूर जा रही हैं, जिसने बिग बैंग सिद्धांत की अवलोकन संबंधी नींव रखी।<br>• <b>रेडशिफ्ट और डॉपलर प्रभाव:</b> अंतरिक्ष का विस्तार दूर की आकाशगंगाओं से आने वाले प्रकाश के तरंग दैर्ध्य को विद्युत चुम्बकीय स्पेक्ट्रम के लाल छोर की ओर खींचता है, जिसे ब्रह्मांडीय रेडशिफ्ट (z) कहा जाता है।<br>• <b>हब्बल टेंशन (Hubble Tension):</b> ब्रह्मांड विज्ञान में एक बड़ा आधुनिक संकट सुपरनोवा का उपयोग करके स्थानीय रूप से मापे गए H₀ मान (लगभग 73 किमी/सेकंड/मेगापारसेक) और प्लैंक उपग्रह द्वारा कॉस्मिक माइक्रोवेव बैकग्राउंड विकिरण से प्राप्त मान (लगभग 67.4 किमी/सेकंड/मेगापारसेक) के बीच का अंतर है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>हब्बल स्थिरांक (H₀)</b> (पूरे ब्रह्मांड की वैश्विक विस्तार दर को मापता है, जिसकी इकाई किमी/सेकंड/मेगापारसेक है) बनाम <b>हब्बल समय (1/H₀)</b> (ब्रह्मांड की आयु का मोटा अनुमान देता है) बनाम <b>हब्बल त्रिज्या</b> (वह सीमा जिसके परे अंतरिक्ष के विस्तार के कारण आकाशगंगाएँ प्रकाश की गति से भी तेज गति से दूर हटती हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्थानीय विस्तार बनाम गुरुत्वाकर्षण से बंधे सिस्टम</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि चूँकि ब्रह्मांड फैल रहा है, इसलिए मिल्की वे आकाशगंगा, सौर मंडल और हमारे शरीर भी लगातार फैल रहे हैं।<br><b>सत्य:</b> स्थानीय गुरुत्वाकर्षण से बंधे सिस्टम (जैसे आकाशगंगाएँ, तारा समूह और ग्रह) मजबूत स्थानीय गुरुत्वाकर्षण और विद्युत चुम्बकीय बलों द्वारा एक साथ बंधे होते हैं; ब्रह्मांडीय विस्तार केवल खाली अंतरिक्ष के विशाल अंतर-आकाशगंगा पैमानों पर होता है।<br><b>ट्रैप 2: विस्तार का केंद्र भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> आकांक्षी मानते हैं कि पृथ्वी या कोई विशिष्ट आकाशगंगा ब्रह्मांड के बिल्कुल केंद्र में स्थित है जहाँ से सब कुछ बाहर की ओर फैल रहा है।<br><b>सत्य:</b> ब्रह्मांड का कोई केंद्र और कोई किनारा नहीं है; ब्रह्मांड की हर एक आकाशगंगा से, अन्य सभी आकाशगंगाएँ दूर जाती हुई प्रतीत होती हैं, जो ब्रह्मांड विज्ञान के समदैशिक (isotropic) और समरूप सिद्धांत का पालन करती हैं।"
+    },
+    "didYouKnow": {
+      "en": "Before Edwin Hubble proved the existence of other galaxies in the 1920s using the Hooker Telescope at Mount Wilson, most scientists firmly believed the Milky Way constituted the entire universe. The famous 'Great Debate' of 1920 between astronomers Harlow Shapley and Heber Curtis debated whether spiral nebulae were distant 'island universes' or nearby clouds of gas—a monumental question settled definitively by Hubble when he calculated the distance to the Andromeda Galaxy.",
+      "hi": "1920 के दशक में माउंट विल्सन पर हुकर टेलीस्कोप का उपयोग करके एडविन हब्बल द्वारा अन्य आकाशगंगाओं के अस्तित्व को साबित करने से पहले, अधिकांश वैज्ञानिकों का दृढ़ विश्वास था कि मिल्की वे ही पूरे ब्रह्मांड का निर्माण करता है। खगोलविदों हार्लो शेपले और हेबर कर्टिस के बीच 1920 की प्रसिद्ध 'महान बहस' में इस बात पर चर्चा हुई थी कि क्या सर्पिल नेबुला दूर के 'द्वीप ब्रह्मांड' थे या गैस के पास के बादल—एक ऐतिहासिक प्रश्न जिसे हब्बल ने एंड्रोमेडा आकाशगंगा की दूरी की गणना करके निश्चित रूप से हल कर दिया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_42",
+    "subject": "Science",
+    "topic": "Optics (Light, Mirrors & Lenses)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The human eye forms the image of an object at its:",
+      "hi": "मानव नेत्र जिस भाग पर किसी वस्तु का प्रतिबिंब बनाते हैं, वह है:"
+    },
+    "options": {
+      "en": [
+        "Cornea",
+        "Iris",
+        "Retina",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कॉर्निया",
+        "परितारिका (Iris)",
+        "दृष्टि पटल (Retina)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Retina):</b> The retina is the light-sensitive inner layer at the back of the eyeball that acts as a screen for the image formed by the eye lens.<br>• <b>Mechanism / Key Facts:</b> When light enters the eye, the cornea and the crystalline lens refract it to focus a real and inverted image onto the retina. The retina contains millions of photoreceptor cells called rods (for low-light vision) and cones (for color vision and high-acuity detail), which convert light energy into electrical signals sent to the brain via the optic nerve.<br>• <b>Exam Application:</b> In competitive exams, the retina is frequently tested as the 'screen' of the eye. It is the site where image formation occurs, and any defect in focusing light exactly on the retina leads to refractive errors like Myopia (nearsightedness) or Hypermetropia (farsightedness).",
+      "hi": "• <b>अवधारणा (दृष्टि पटल/रेटिना):</b> रेटिना नेत्रगोलक के पीछे स्थित प्रकाश-संवेदी आंतरिक परत है जो नेत्र लेंस द्वारा बनाए गए प्रतिबिंब के लिए एक स्क्रीन (पर्दे) के रूप में कार्य करती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> जब प्रकाश आँख में प्रवेश करता है, तो कॉर्निया और क्रिस्टलीय लेंस इसे अपवर्तित करके रेटिना पर एक वास्तविक और उल्टा प्रतिबिंब बनाते हैं। रेटिना में लाखों प्रकाश-संवेदी कोशिकाएं होती हैं जिन्हें रॉड्स (कम रोशनी में देखने के लिए) और कोन्स (रंग और स्पष्ट विवरण के लिए) कहा जाता है, जो प्रकाश ऊर्जा को विद्युत संकेतों में बदलकर ऑप्टिक तंत्रिका के माध्यम से मस्तिष्क तक भेजते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> प्रतियोगी परीक्षाओं में रेटिना को आँख के 'पर्दे' के रूप में बार-बार पूछा जाता है। यह वह स्थान है जहाँ प्रतिबिंब बनता है, और प्रकाश को ठीक रेटिना पर केंद्रित करने में कोई भी दोष मायोपिया (निकट दृष्टि दोष) या हाइपरमेट्रोपिया (दूर दृष्टि दोष) जैसी अपवर्तक त्रुटियों का कारण बनता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Cornea):</b> The cornea is the transparent front part of the eye that acts as the primary refractive element, bending light before it enters the pupil, but it is not where the final image is formed.<br>• <b>Option B (Iris):</b> The iris is the colored, muscular diaphragm that controls the size of the pupil and regulates the amount of light entering the eye; it does not form images.<br>• <b>Option D (More than one of the above):</b> This is incorrect because only the retina functions as the screen for image formation.<br>• <b>Option E (None of the above):</b> This is incorrect because the correct answer (Retina) is explicitly provided in the options.",
+      "hi": "• <b>विकल्प A (कॉर्निया):</b> कॉर्निया आँख का पारदर्शी अगला हिस्सा है जो प्राथमिक अपवर्तक तत्व के रूप में कार्य करता है, जो पुतली में प्रवेश करने से पहले प्रकाश को मोड़ता है, लेकिन यहाँ अंतिम प्रतिबिंब नहीं बनता है।<br>• <b>विकल्प B (परितारिका/Iris):</b> आइरिस रंगीन, मांसपेशियों वाला डायाफ्राम है जो पुतली के आकार को नियंत्रित करता है और आँख में प्रवेश करने वाले प्रकाश की मात्रा को विनियमित करता है; यह प्रतिबिंब नहीं बनाता है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> यह गलत है क्योंकि केवल रेटिना ही प्रतिबिंब निर्माण के लिए पर्दे के रूप में कार्य करता है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> यह गलत है क्योंकि सही उत्तर (रेटिना) विकल्पों में स्पष्ट रूप से दिया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Image Nature:</b> The image formed on the retina is always <b>real and inverted</b>. The brain interprets these signals to perceive the object as upright.<br>• <b>Blind Spot:</b> The point on the retina where the optic nerve exits the eye contains no photoreceptor cells, making it insensitive to light; this is known as the blind spot.<br>• <b>Fovea Centralis:</b> A small depression in the center of the retina that provides the sharpest, most detailed vision due to a high concentration of cone cells.<br><b>Confusion Killer:</b><br>• <b>Cornea vs. Iris vs. Retina:</b> Cornea = Window (refraction), Iris = Shutter (light control), Retina = Screen (image capture).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Real vs. Virtual Image</b> [BPSC / SSC]<br><b>Myth:</b> Students often think the eye forms an upright image because we see things upright.<br><b>Reality:</b> The eye lens (convex) always forms a <b>real and inverted</b> image on the retina; the brain performs the 'inversion' to make it appear upright.<br><b>Trap 2: Pupil vs. Iris Function</b> [CDS / NDA]<br><b>Myth:</b> Confusing the iris with the pupil.<br><b>Reality:</b> The <b>iris</b> is the muscle (the colored part), while the <b>pupil</b> is the hole/opening in the center of the iris through which light passes.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रतिबिंब की प्रकृति:</b> रेटिना पर बनने वाला प्रतिबिंब हमेशा <b>वास्तविक और उल्टा</b> होता है। मस्तिष्क इन संकेतों की व्याख्या करके वस्तु को सीधा दिखाता है।<br>• <b>ब्लाइंड स्पॉट:</b> रेटिना का वह बिंदु जहाँ से ऑप्टिक तंत्रिका आँख से बाहर निकलती है, वहाँ कोई प्रकाश-संवेदी कोशिका नहीं होती, इसलिए यह प्रकाश के प्रति असंवेदनशील होता है; इसे ब्लाइंड स्पॉट कहते हैं।<br>• <b>फोविया सेंट्रैलिस:</b> रेटिना के केंद्र में एक छोटा सा गड्ढा जो कोन्स कोशिकाओं की उच्च सांद्रता के कारण सबसे स्पष्ट और विस्तृत दृष्टि प्रदान करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>कॉर्निया बनाम आइरिस बनाम रेटिना:</b> कॉर्निया = खिड़की (अपवर्तन), आइरिस = शटर (प्रकाश नियंत्रण), रेटिना = स्क्रीन (प्रतिबिंब कैप्चर)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वास्तविक बनाम आभासी प्रतिबिंब</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि आँख सीधा प्रतिबिंब बनाती है क्योंकि हमें चीजें सीधी दिखती हैं।<br><b>सत्य:</b> नेत्र लेंस (उत्तल) हमेशा रेटिना पर <b>वास्तविक और उल्टा</b> प्रतिबिंब बनाता है; मस्तिष्क इसे सीधा दिखाने के लिए 'इनवर्जन' की प्रक्रिया करता है।<br><b>ट्रैप 2: पुतली बनाम आइरिस का कार्य</b> [CDS / NDA]<br><b>भ्रम:</b> आइरिस और पुतली (Pupil) के कार्यों में भ्रम।<br><b>सत्य:</b> <b>आइरिस</b> मांसपेशी है (रंगीन भाग), जबकि <b>पुतली</b> आइरिस के केंद्र में वह छेद/खिड़की है जिससे प्रकाश गुजरता है।"
+    },
+    "didYouKnow": {
+      "en": "The retina is actually an extension of the brain, not just a simple layer of tissue. It develops from the neural tube during embryonic growth, which is why it is technically considered part of the Central Nervous System (CNS).",
+      "hi": "रेटिना वास्तव में मस्तिष्क का ही एक विस्तार है, न कि केवल ऊतक की एक साधारण परत। यह भ्रूण के विकास के दौरान न्यूरल ट्यूब से विकसित होता है, यही कारण है कि इसे तकनीकी रूप से केंद्रीय तंत्रिका तंत्र (CNS) का हिस्सा माना जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
     "id": "bpsc_aso_25",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -63,7 +452,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aso_58",
     "subject": "Science",
-    "topic": "Electromagnetism",
+    "topic": "Electricity & Magnetism",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -124,7 +513,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aso_61",
     "subject": "Science",
-    "topic": "Magnetism",
+    "topic": "Electricity & Magnetism",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -184,7 +573,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aso_71",
     "subject": "Science",
-    "topic": "Electricity",
+    "topic": "Electricity & Magnetism",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -244,7 +633,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aso_74",
     "subject": "Science",
-    "topic": "Electromagnetic Spectrum",
+    "topic": "Electricity & Magnetism",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -304,7 +693,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aso_95",
     "subject": "Science",
-    "topic": "Human Eye",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -362,69 +751,9 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "subSubject": "Physics"
   },
   {
-    "id": "bpsc_aso_111",
-    "subject": "Science",
-    "topic": "Photosynthesis",
-    "exams": [
-      "BPSC",
-      "BPSC ASO",
-      "RRB NTPC"
-    ],
-    "stage": "Prelims",
-    "difficulty": "Moderate",
-    "year": "2025",
-    "shift": "Set-A",
-    "q": {
-      "en": "The point at which the rate of photosynthesis equals the rate of respiration is called:",
-      "hi": "वह बिंदु जहाँ प्रकाश संश्लेषण की दर श्वसन की दर के बराबर होती है, कहलाता है:"
-    },
-    "options": {
-      "en": [
-        "Equivalence point",
-        "Photosynthetic quotient",
-        "Compensation point",
-        "Respiratory quotient"
-      ],
-      "hi": [
-        "तुल्यता बिंदु",
-        "प्रकाश संश्लेषण भागफल",
-        "क्षतिपूर्ति बिंदु (Compensation point)",
-        "श्वसन भागफल"
-      ]
-    },
-    "correct": 2,
-    "explanation": {
-      "en": "At the light compensation point, CO2 uptake in photosynthesis equals CO2 release in respiration.",
-      "hi": "जिस बिंदु पर प्रकाश संश्लेषण और श्वसन की दर बराबर होती है, उसे क्षतिपूर्ति बिंदु (Compensation point) कहते हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The <b>Compensation Point</b> is the specific physiological state (usually achieved under low light intensity at dawn and dusk) where the rate of photosynthesis (which consumes CO₂ and generates O₂) exactly matches the rate of cellular respiration (which consumes O₂ and releases CO₂).<br>• <b>Mechanism / Key Facts:</b> At this point, there is <b>zero net gaseous exchange</b> between the photosynthetic plant tissue and the surrounding atmosphere (Net CO₂ uptake = 0 and Net O₂ release = 0). The plant utilizes all the CO₂ liberated during respiration directly for carbon fixation in the Calvin cycle, and all the O₂ produced during photolysis of water in photosynthesis is completely consumed by mitochondrial respiration.<br>• <b>Exam Application:</b> There are two types tested in plant physiology: the <b>Light Compensation Point</b> (typically 2.5 to 100 µmol photons/m²/s, much lower in shade-adapted 'sciophytes' than in sun-adapted 'heliophytes') and the <b>CO₂ Compensation Point</b> (which is extremely low in C₄ plants at 0–10 ppm due to PEP carboxylase, compared to 40–100 ppm in C₃ plants due to RuBisCO oxygenation).",
-      "hi": "• <b>अवधारणा:</b> <b>क्षतिपूर्ति बिंदु (Compensation Point)</b> पौधे की वह विशिष्ट शारीरिक स्थिति है (जो सामान्यतः भोर या गोधूलि के मंद प्रकाश में होती है), जहाँ प्रकाश संश्लेषण की दर (जो CO₂ ग्रहण करती है और O₂ छोड़ती है) कोशिकीय श्वसन की दर (जो O₂ ग्रहण करती है और CO₂ छोड़ती है) के ठीक बराबर हो जाती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस बिंदु पर पौधे और बाह्य वायुमंडल के बीच <b>गैसों का शुद्ध विनिमय शून्य</b> होता है (Net CO₂ अवशोषण = 0 तथा Net O₂ उत्सर्जन = 0)। श्वसन में निकली पूरी CO₂ प्रकाश संश्लेषण द्वारा उपयोग कर ली जाती है, और प्रकाश संश्लेषण में जल के प्रकाश-अपघटन से बनी पूरी O₂ श्वसन में काम आ जाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> प्रतियोगी परीक्षाओं में दो प्रकार पूछे जाते हैं: <b>प्रकाश क्षतिपूर्ति बिंदु</b> (छायाप्रिय 'सायोफाइट्स' में सूर्यप्रिय 'हेलियोफाइट्स' की तुलना में बहुत कम होता है) तथा <b>CO₂ क्षतिपूर्ति बिंदु</b> (C₄ पौधों में केवल 0–10 ppm होता है क्योंकि PEP कार्बोक्सिलेज बहुत दक्ष है, जबकि C₃ पौधों में यह 40–100 ppm होता है)।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Equivalence point):</b> Incorrect because the equivalence point is a classical concept in analytical chemistry titrations representing the stoichiometric neutralization point where moles of acid equal moles of base, having no biological connection to gas exchange in leaves.<br>• <b>Option B (Photosynthetic quotient):</b> Incorrect because the photosynthetic quotient is the ratio of moles of oxygen liberated to moles of carbon dioxide absorbed during photosynthesis (PQ = O₂ released / CO₂ absorbed), normally close to 1.0 to 1.2, not a balance point of rates.<br>• <b>Option D (Respiratory quotient):</b> Incorrect because the Respiratory Quotient (RQ) is the ratio of the volume of CO₂ evolved to the volume of O₂ consumed in respiration (RQ = CO₂ evolved / O₂ consumed), which varies by substrate (1.0 for carbohydrates, ~0.7 for fats, ~0.9 for proteins, and >1 for organic acids).",
-      "hi": "• <b>विकल्प A (तुल्यता बिंदु):</b> गलत है क्योंकि तुल्यता बिंदु (Equivalence point) विश्लेषणात्मक रसायन विज्ञान में अनुमापन (Titration) का वह बिंदु है जहाँ अम्ल और क्षार के रासायनिक तुल्यांक बराबर होते हैं; इसका वनस्पति विज्ञान से कोई संबंध नहीं है।<br>• <b>विकल्प B (प्रकाश संश्लेषण भागफल):</b> गलत है क्योंकि प्रकाश संश्लेषण भागफल (PQ) प्रकाश संश्लेषण में मुक्त O₂ और अवशोषित CO₂ के आयतनों का अनुपात (O₂ / CO₂) है, यह दोनों प्रक्रियाओं की दरों के संतुलन का बिंदु नहीं है।<br>• <b>विकल्प D (श्वसन भागफल):</b> गलत है क्योंकि श्वसन भागफल (Respiratory Quotient - RQ) श्वसन में निष्कासित CO₂ और प्रयुक्त O₂ का आयतन अनुपात (CO₂ / O₂) होता है (कार्बोहाइड्रेट के लिए 1.0, वसा के लिए ~0.7, प्रोटीन के लिए ~0.9 और कार्बनिक अम्लों के लिए 1 से अधिक)।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Daily Dynamic:</b> Compensation points occur twice daily under natural field conditions—once during sunrise (dawn) and once during sunset (dusk). At these moments, net dry matter accumulation (biomass gain) is zero.<br>• <b>C₃ vs C₄ CO₂ Compensation Point:</b> C₄ plants (maize, sugarcane, sorghum) have a CO₂ compensation point of <b>0–10 ppm</b> because PEP carboxylase has high affinity for CO₂ and cannot bind oxygen, preventing photorespiration. C₃ plants (wheat, rice) have a higher CO₂ compensation point of <b>40–100 ppm</b> because RuBisCO wastes energy in photorespiration at low CO₂ levels.<br>• <b>Sciophytes vs Heliophytes:</b> Shade-loving plants (sciophytes) reach their light compensation point at far lower light intensities than sun-loving plants (heliophytes), allowing them to survive on dimly lit forest floors.<br><b>Confusion Killer:</b><br>• <b>Compensation Point</b> (Rate of Photosynthesis = Rate of Respiration; Net gas exchange = 0) vs <b>Respiratory Quotient (RQ)</b> (Volume of CO₂ released ÷ Volume of O₂ absorbed during cellular respiration) vs <b>Photosynthetic Quotient (PQ)</b> (Volume of O₂ released ÷ Volume of CO₂ absorbed).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Zero Photosynthesis vs Zero Net Exchange</b> [BPSC / CDS / NDA]<br><b>Myth:</b> At the compensation point, photosynthesis and respiration completely stop.<br><b>Reality:</b> Both biochemical processes operate actively at identical speeds; only the <i>net</i> accumulation of carbohydrates and <i>net</i> external gas exchange become zero.<br><b>Trap 2: C₃ vs C₄ Compensation Threshold Trap</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants often assume C₃ plants have a lower CO₂ compensation point because they are more ancient and common.<br><b>Reality:</b> C₄ plants have a dramatically <i>lower</i> CO₂ compensation point (near zero: 0–10 ppm) because PEP carboxylase operates efficiently even at trace carbon dioxide concentrations where C₃ plants starve.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>दैनिक चक्र:</b> प्राकृतिक परिस्थितियों में क्षतिपूर्ति बिंदु दिन में दो बार आता है—एक बार प्रातःकाल (सूर्योदय) और एक बार सायंकाल (सूर्यास्त)। इस समय पौधे का शुद्ध शुष्क भार (बायोमास वृद्धि) शून्य होता है।<br>• <b>C₃ बनाम C₄ पौधों का CO₂ क्षतिपूर्ति बिंदु:</b> C₄ पौधों (मक्का, गन्ना) का CO₂ क्षतिपूर्ति बिंदु बहुत कम (<b>0–10 ppm</b>) होता है क्योंकि PEP कार्बोक्सिलेज कम CO₂ पर भी बहुत सक्रिय रहता है और प्रकाशीय श्वसन नहीं होता। C₃ पौधों (गेहूँ, चावल) का CO₂ क्षतिपूर्ति बिंदु <b>40–100 ppm</b> होता है।<br>• <b>छायाप्रिय बनाम सूर्यप्रिय पौधे:</b> सायोफाइट्स (छायाप्रिय) पौधे बहुत कम प्रकाश तीव्रता पर ही अपना प्रकाश क्षतिपूर्ति बिंदु प्राप्त कर लेते हैं, जिससे वे घने जंगलों के नीचे भी जीवित रह पाते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>क्षतिपूर्ति बिंदु (Compensation Point):</b> प्रकाश संश्लेषण की दर = श्वसन की दर (शुद्ध गैस विनिमय = 0) बनाम <b>श्वसन भागफल (RQ):</b> श्वसन में निष्कासित CO₂ ÷ प्रयुक्त O₂ बनाम <b>प्रकाश संश्लेषण भागफल (PQ):</b> प्रकाश संश्लेषण में मुक्त O₂ ÷ अवशोषित CO₂।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'प्रक्रिया रुक जाने' का भ्रम</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र समझते हैं कि क्षतिपूर्ति बिंदु पर प्रकाश संश्लेषण और श्वसन पूरी तरह बंद हो जाते हैं।<br><b>सत्य:</b> दोनों प्रक्रियाएं पूरी गति से चलती रहती हैं, बस दोनों की दरें बराबर हो जाती हैं जिससे <i>शुद्ध</i> विनिमय और <i>शुद्ध</i> बायोमास संचय शून्य होता है।<br><b>ट्रैप 2: C₃ और C₄ क्षतिपूर्ति मान में भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र C₃ पौधों को सामान्य मानकर उनका CO₂ क्षतिपूर्ति बिंदु कम मान लेते हैं।<br><b>सत्य:</b> C₄ पौधों का CO₂ क्षतिपूर्ति बिंदु अत्यधिक <i>कम</i> (0–10 ppm) होता है क्योंकि PEP कार्बोक्सिलेज एंजाइम CO₂ के प्रति असाधारण आकर्षण रखता है।"
-    },
-    "didYouKnow": {
-      "en": "If a plant is kept continuously at its compensation point in a growth chamber, it will eventually exhaust its stored starch reserves and die of starvation, because growth and reproduction require net positive photosynthetic gain over 24-hour dark respiration.",
-      "hi": "यदि किसी जीवित पौधे को प्रयोगशाला में लगातार उसके क्षतिपूर्ति बिंदु पर रखा जाए, तो वह अपने संचित स्टार्च को खर्च करके अंततः भुखमरी से मर जाएगा, क्योंकि नई पत्तियों और तनों के निर्माण के लिए 24 घंटे के श्वसन से अधिक शुद्ध प्रकाश संश्लेषण आवश्यक होता है।"
-    },
-    "subSubject": "Physics"
-  },
-  {
     "id": "bpsc_aso_119",
     "subject": "Science",
-    "topic": "Human Eye",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "exams": [
       "BPSC",
       "BPSC ASO",
@@ -482,177 +811,9 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "subSubject": "Physics"
   },
   {
-    "id": "bpsc_aso_134",
-    "subject": "Science",
-    "topic": "Photosynthesis",
-    "exams": [
-      "BPSC",
-      "BPSC ASO",
-      "SSC CGL"
-    ],
-    "stage": "Prelims",
-    "difficulty": "Easy",
-    "year": "2025",
-    "shift": "Set-A",
-    "q": {
-      "en": "What is the role of RuBisCO enzyme in photosynthesis?",
-      "hi": "प्रकाश संश्लेषण में रुबिस्को (RuBisCO) एंजाइम की क्या भूमिका है?"
-    },
-    "options": {
-      "en": [
-        "Controls opening and closing of stomata",
-        "Catalyzes splitting of water molecules",
-        "Involved in electron transport chain for ATP",
-        "Fixes carbon dioxide to produce carbohydrates"
-      ],
-      "hi": [
-        "यह गैसीय विनिमय के लिए रंध्रों के खुलने और बंद होने को नियंत्रित करता है",
-        "यह ऑक्सीजन उत्पन्न करने के लिए जल अणुओं के विखंडन को उत्प्रेरित करता है",
-        "यह एटीपी उत्पन्न करने के लिए इलेक्ट्रॉन परिवहन श्रृंखला में शामिल होता है",
-        "यह कार्बोहाइड्रेट बनाने के लिए कार्बन डाइऑक्साइड को स्थिर करता है"
-      ]
-    },
-    "correct": 3,
-    "explanation": {
-      "en": "RuBisCO catalyzes the first major step of carbon fixation in the Calvin cycle.",
-      "hi": "रुबिस्को कैल्विन चक्र में कार्बन डाइऑक्साइड को स्थिर करके कार्बोहाइड्रेट बनाने में मदद करता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> <b>RuBisCO</b> (full form: <i>Ribulose-1,5-bisphosphate carboxylase-oxygenase</i>) is the key photosynthetic enzyme located in the <b>stroma</b> of chloroplasts. It drives the primary carbon-fixing reaction of the <b>Calvin Cycle (dark reaction)</b>, converting inorganic atmospheric CO₂ into organic molecules that build carbohydrates like glucose.<br>• <b>Mechanism / Key Facts:</b> RuBisCO requires <b>Mg²⁺ (Magnesium)</b> ions for activation and catalyzes <b>carboxylation</b>—binding 1 molecule of CO₂ (1C) to 1 molecule of the 5-carbon acceptor sugar <b>RuBP (Ribulose-1,5-bisphosphate)</b>. This forms an unstable 6-carbon intermediate that immediately splits into <b>two molecules of 3-PGA (3-phosphoglyceric acid, a 3-carbon compound)</b>, which are then reduced using ATP and NADPH from the light reaction to synthesize carbohydrates.<br>• <b>Exam Application:</b> Because its first stable product is a 3-carbon compound (3-PGA), the Calvin cycle is called the <b>C₃ cycle</b>. RuBisCO is famously known as the <b>most abundant enzyme/protein in the biosphere</b>, making it a staple fact in BPSC, SSC, RRB, and NDA biology questions.",
-      "hi": "• <b>अवधारणा:</b> <b>रुबिस्को (RuBisCO)</b> (पूरा नाम: <i>Ribulose-1,5-bisphosphate carboxylase-oxygenase</i>) हरितलवक के <b>स्ट्रोमा (Stroma)</b> में पाया जाने वाला प्रमुख एंजाइम है। यह <b>कैल्विन चक्र (अप्रकाशीय अभिक्रिया)</b> के पहले चरण में वायुमंडलीय CO₂ को स्थिर करके ग्लूकोज़ जैसे कार्बोहाइड्रेट बनाने की शुरुआत करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सक्रिय होने के लिए इसे <b>Mg²⁺ (मैग्नीशियम)</b> आयन की आवश्यकता होती है। यह <b>कार्बोक्सिलीकरण</b> क्रिया करता है—1 अणु CO₂ (1C) को 5-कार्बन शर्करा <b>RuBP</b> के साथ जोड़कर एक अस्थिर 6-कार्बन यौगिक बनाता है, जो तुरंत टूटकर <b>3-PGA (3-फॉस्फोग्लिसरिक अम्ल, 3-कार्बन यौगिक)</b> के दो अणु देता है; आगे प्रकाशीय अभिक्रिया से मिले ATP व NADPH की मदद से ये कार्बोहाइड्रेट में बदलते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> पहला स्थायी उत्पाद 3-कार्बन का (3-PGA) होने के कारण कैल्विन चक्र को <b>C₃ चक्र</b> कहते हैं। रुबिस्को <b>पृथ्वी/जैवमंडल में सबसे प्रचुर मात्रा में पाया जाने वाला प्रोटीन (एंजाइम)</b> है—यह BPSC, SSC और RRB का एक अत्यंत महत्वपूर्ण प्रश्न है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Controls opening and closing of stomata):</b> Incorrect because stomatal movement is regulated by specialized bean-shaped <b>guard cells</b> changing their turgor pressure through active K⁺ ion transport and osmotic water flow. <b>PYQ Fact:</b> The plant hormone <b>Abscisic Acid (ABA)</b> triggers stomatal closure during drought stress.<br>• <b>Option B (Catalyzes splitting of water molecules):</b> Incorrect because photolysis of water (2H₂O → 4H⁺ + O₂ + 4e⁻) takes place inside the thylakoid lumen during the light reaction, catalyzed by the <b>Oxygen-Evolving Complex (OEC)</b> containing <b>Manganese (Mn) and Calcium (Ca)</b> ions attached to <b>Photosystem II (PS II)</b>.<br>• <b>Option C (Involved in electron transport chain for ATP):</b> Incorrect because photosynthetic electron transport and photophosphorylation occur across the <b>thylakoid membrane</b> via carriers like Plastoquinone, Cytochrome b₆f complex, Plastocyanin, Ferredoxin, and the <b>ATP synthase (CF₀–CF₁)</b> enzyme—not RuBisCO, which works in the stroma.",
-      "hi": "• <b>विकल्प A (रंध्रों के खुलने और बंद होने को नियंत्रित करता है):</b> यह गलत है क्योंकि रंध्रों का खुलना-बंद होना <b>द्वार कोशिकाओं (Guard Cells)</b> के स्फीत दाब (Turgor Pressure) से नियंत्रित होता है, जो K⁺ आयनों के आवागमन और परासरण जल गति से बदलता है। <b>PYQ तथ्य:</b> सूखे के समय <b>एब्सिसिक अम्ल (ABA)</b> हार्मोन रंध्र बंद करवाता है।<br>• <b>विकल्प B (जल अणुओं के विखंडन को उत्प्रेरित करता है):</b> यह गलत है क्योंकि जल का प्रकाश-अपघटन (2H₂O → 4H⁺ + O₂ + 4e⁻) प्रकाशीय अभिक्रिया में थाइलाकोइड गुहा के भीतर <b>फोटोसिस्टम II (PS II)</b> से जुड़े <b>ऑक्सीजन-इवॉल्विंग कॉम्प्लेक्स (Mn व Ca आयन युक्त)</b> द्वारा होता है।<br>• <b>विकल्प C (एटीपी हेतु इलेक्ट्रॉन परिवहन श्रृंखला में शामिल होता है):</b> यह गलत है क्योंकि इलेक्ट्रॉन परिवहन और ATP निर्माण (फोटोफॉस्फोरिलेशन) <b>थाइलाकोइड झिल्ली</b> में प्लास्टोक्विनोन, साइटोक्रोम b₆f, प्लास्टोसायनिन, फेरेडॉक्सिन और <b>ATP सिंथेज़</b> द्वारा होता है, जबकि रुबिस्को स्ट्रोमा में कार्य करता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Light Reaction vs Calvin Cycle Sites:</b> Light reaction occurs in the <b>grana (thylakoid membranes)</b>, splits H₂O to release O₂, and generates <b>ATP + NADPH</b>. The Calvin Cycle (dark reaction) occurs in the <b>stroma</b>, using that ATP + NADPH plus RuBisCO to fix CO₂ into sugars (1 glucose needs <b>6 CO₂, 18 ATP, and 12 NADPH</b>).<br>• <b>Dual Nature & Photorespiration:</b> The '-O' in RuBisCO stands for <b>oxygenase</b>. When O₂ levels exceed CO₂ (such as in hot, dry weather when stomata close), RuBisCO binds O₂ instead of CO₂—triggering <b>photorespiration</b>, a wasteful pathway in C₃ plants that releases CO₂ and consumes ATP without making sugar.<br>• <b>C₄ Adaptation (Kranz Anatomy):</b> Tropical C₄ plants like <b>maize, sugarcane, and sorghum</b> avoid photorespiration by using <b>PEP carboxylase</b> (which has zero affinity for O₂) for initial CO₂ fixation in mesophyll cells, while confining RuBisCO inside CO₂-rich bundle-sheath cells.<br><b>Confusion Killer:</b><br>• <b>RuBisCO</b> (primary CO₂ fixer in <b>C₃ plants</b>; stroma; binds 5C RuBP to make 3C 3-PGA; suffers photorespiration; needs Mg²⁺) vs <b>PEP Carboxylase (PEPcase)</b> (initial CO₂ fixer in <b>C₄ plants</b>; mesophyll cytoplasm; binds 3C PEP to make 4C oxaloacetic acid; no photorespiration).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Does the 'Dark Reaction' Happen Only at Night?</b> [BPSC / NDA / RRB]<br><b>Myth:</b> Students take the label 'dark reaction' literally and assume the Calvin cycle stops in sunlight and runs only in darkness.<br><b>Reality:</b> It is called 'dark' (light-independent) only because it does not require photons <i>directly</i>; in practice, it operates mainly during the <b>daytime</b> because it continuously depends on ATP and NADPH supplied by the light reaction.<br><b>Trap 2: First Stable Product in C₃ vs C₄ Plants</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants assume RuBisCO is the very first CO₂-fixing enzyme in every flowering plant, including sugarcane and maize.<br><b>Reality:</b> Only C₃ plants (wheat, rice, pea) use RuBisCO for primary CO₂ fixation into <b>3-PGA (3C)</b>; C₄ plants (maize, sugarcane, sorghum) first fix CO₂ with <b>PEPcase</b> into <b>Oxaloacetic Acid / OAA (4C)</b> and hand it off to RuBisCO later inside bundle-sheath cells.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रकाशीय बनाम अप्रकाशीय अभिक्रिया के स्थल:</b> प्रकाशीय अभिक्रिया <b>ग्राना (थाइलाकोइड झिल्ली)</b> में होकर H₂O तोड़कर O₂, <b>ATP व NADPH</b> बनाती है। कैल्विन चक्र (अप्रकाशीय अभिक्रिया) <b>स्ट्रोमा</b> में इन ATP व NADPH तथा रुबिस्को की सहायता से CO₂ को शर्करा में बदलता है (1 ग्लूकोज़ हेतु <b>6 CO₂, 18 ATP और 12 NADPH</b> आवश्यक)।<br>• <b>द्वैध स्वभाव और प्रकाश-श्वसन (Photorespiration):</b> रुबिस्को के नाम में 'O' का अर्थ <b>ऑक्सीजिनेज़</b> है। तेज़ गर्मी व सूखे में रंध्र बंद होने पर जब CO₂ कम और O₂ अधिक होती है, तो यह O₂ से जुड़ जाता है—इससे C₃ पौधों में <b>प्रकाश-श्वसन</b> होता है, जो बिना शर्करा बनाए ATP खर्च करता है।<br>• <b>C₄ अनुकूलन (क्रांज शरीर-रचना):</b> <b>मक्का, गन्ना और ज्वार</b> जैसे C₄ पौधे पर्णमध्योतक कोशिकाओं में <b>PEP कार्बोक्सिलेज़</b> (जिसकी O₂ से कोई बंधुता नहीं होती) द्वारा प्रारंभिक CO₂ स्थिरीकरण कर प्रकाश-श्वसन से बचते हैं, जबकि रुबिस्को को बंडल-शीथ कोशिकाओं में सुरक्षित रखते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>रुबिस्को</b> (<b>C₃ पौधों</b> में प्राथमिक CO₂ स्थिरक; स्ट्रोमा; 5C RuBP से जुड़कर 3C 3-PGA बनाता है; प्रकाश-श्वसन करता है; Mg²⁺ आवश्यक) बनाम <b>PEP कार्बोक्सिलेज़</b> (<b>C₄ पौधों</b> में प्राथमिक स्थिरक; पर्णमध्योतक कोशिकाद्रव्य; 3C PEP से जुड़कर 4C ऑक्ज़ैलोएसिटिक अम्ल बनाता है; प्रकाश-श्वसन नहीं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्या 'अप्रकाशीय अभिक्रिया' केवल रात में होती है?</b> [BPSC / NDA / RRB]<br><b>भ्रम:</b> छात्र 'डार्क रिएक्शन' नाम पढ़कर मान लेते हैं कि कैल्विन चक्र केवल रात के अंधेरे में चलता है।<br><b>सत्य:</b> इसे प्रकाश-स्वतंत्र केवल इसलिए कहते हैं क्योंकि इसमें सीधे फोटॉन की आवश्यकता नहीं होती; वास्तव में यह मुख्यतः <b>दिन में</b> चलता है क्योंकि इसे प्रकाशीय अभिक्रिया से लगातार मिलने वाले ATP व NADPH चाहिए।<br><b>ट्रैप 2: C₃ बनाम C₄ पौधों का प्रथम स्थायी उत्पाद</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मान लेते हैं कि गन्ना और मक्का सहित सभी पौधों में प्रथम CO₂ स्थिरक एंजाइम रुबिस्को ही है।<br><b>सत्य:</b> केवल C₃ पौधे (गेहूँ, चावल, मटर) पहले रुबिस्को से <b>3-PGA (3C)</b> बनाते हैं; C₄ पौधे (मक्का, गन्ना, ज्वार) पहले <b>PEPcase</b> द्वारा <b>ऑक्ज़ैलोएसिटिक अम्ल (4C)</b> बनाते हैं और बाद में बंडल-शीथ कोशिकाओं में रुबिस्को का उपयोग करते हैं।"
-    },
-    "didYouKnow": {
-      "en": "RuBisCO is famously sluggish—a single active site fixes only about 3 molecules of CO₂ per second, compared to tens of thousands for typical metabolic enzymes. To overcome this bottleneck, plants pack leaves with enormous amounts of RuBisCO, making it up to 50% of all soluble leaf protein and the single most abundant protein on Earth.",
-      "hi": "रुबिस्को एक अत्यंत धीमा एंजाइम है—इसका एक सक्रिय स्थल प्रति सेकंड केवल लगभग 3 CO₂ अणु ही स्थिर कर पाता है, जबकि सामान्य एंजाइम हजारों अभिक्रियाएँ कर देते हैं। इस कमी की भरपाई के लिए पौधे अपनी पत्तियों में इसकी भारी मात्रा जमा कर लेते हैं; यही कारण है कि यह पत्तियों के कुल घुलनशील प्रोटीन का लगभग 50% और पृथ्वी पर सबसे प्रचुर प्रोटीन है।"
-    },
-    "subSubject": "Physics"
-  },
-  {
-    "id": "bpsc_aedo_p2_2026_4",
-    "subject": "Science",
-    "topic": "Optics & Light",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-II",
-      "date": "17 Apr 2026",
-      "shift": "Series P"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-II",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Series P",
-    "q": {
-      "en": "If we shine green light on a tree, the tree will:",
-      "hi": "यदि हम किसी वृक्ष पर हरा प्रकाश डालें, तो वृक्ष होगा:"
-    },
-    "options": {
-      "en": [
-        "will camouflage in the light",
-        "appear darker",
-        "appear the same as before",
-        "appear brighter"
-      ],
-      "hi": [
-        "प्रकाश में छिप जाएगा",
-        "अधिक गहरा दिखाई देगा",
-        "पहले जैसा ही दिखाई देगा",
-        "अधिक चमकीला दिखाई देगा"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The perceived colour of an opaque object depends on the wavelengths of light it <b>reflects</b> back to the observer's eye, not the ones it absorbs. Because green tree leaves reflect green light strongly, shining green light onto a green tree sends green light back to the eye—so the tree continues to <b>appear the same as before</b> (green) (Option C).<br>• <b>Mechanism / Key Facts:</b> Green leaves contain photosynthetic pigments—chiefly <b>chlorophyll <i>a</i> and chlorophyll <i>b</i></b>—embedded in chloroplasts. Under white sunlight (VIBGYOR), chlorophyll strongly absorbs <b>blue (~430–450 nm)</b> and <b>red (~640–680 nm)</b> wavelengths to drive photosynthesis, while reflecting <b>green (~500–570 nm)</b> wavelengths. When pure green light strikes the leaves, it is likewise reflected rather than absorbed.<br>• <b>Exam Application:</b> Use the quick two-step colour rule in BPSC/SSC/RRB optics questions: (1) same-colour light on an opaque object → reflects that colour (appears the same colour); (2) different/complementary-colour light that the object absorbs (e.g., red or blue light on green leaves) → absorbs light and reflects almost nothing (appears <b>black / dark</b>).",
-      "hi": "• <b>अवधारणा:</b> किसी अपारदर्शी वस्तु का दिखाई देने वाला रंग इस बात पर निर्भर करता है कि वह प्रकाश की किन तरंगदैर्ध्यों को आँख की ओर <b>परावर्तित</b> करती है, न कि उन्हें जो वह अवशोषित करती है। चूँकि हरे वृक्ष की पत्तियाँ हरे प्रकाश को प्रबल रूप से परावर्तित करती हैं, इसलिए उन पर हरा प्रकाश डालने पर हरा प्रकाश ही वापस आँख तक पहुँचता है—अर्थात् वृक्ष <b>पहले जैसा ही (हरा) दिखाई देगा</b> (विकल्प C)।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> हरी पत्तियों के क्लोरोप्लास्ट में मुख्य रूप से <b>क्लोरोफिल <i>a</i> और क्लोरोफिल <i>b</i></b> वर्णक होते हैं। सूर्य के श्वेत प्रकाश (VIBGYOR) में से क्लोरोफिल प्रकाश-संश्लेषण के लिए <b>नीली (~430–450 nm)</b> और <b>लाल (~640–680 nm)</b> तरंगदैर्ध्य को अवशोषित करता है, जबकि <b>हरी (~500–570 nm)</b> तरंगदैर्ध्य को परावर्तित करता है। शुद्ध हरा प्रकाश पड़ने पर भी वही परावर्तित होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC/SSC/RRB के प्रकाशिकी प्रश्नों में दो-चरणीय सूत्र याद रखें: (1) वस्तु के समान रंग का प्रकाश → वही रंग परावर्तित (रंग पूर्ववत्); (2) अवशोषित होने वाले भिन्न रंग का प्रकाश (जैसे हरी पत्तियों पर लाल या नीला प्रकाश) → कोई परावर्तन नहीं (वस्तु <b>काली / गहरी</b> दिखती है)।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (will camouflage in the light):</b> Incorrect because camouflage is a biological survival adaptation in which an organism's body colour or pattern blends against its background habitat (e.g., stick insects, chameleons, arctic foxes)—not a reflection effect of shining green light on stationary tree leaves.<br>• <b>Option B (appear darker):</b> Incorrect because green leaves appear darker or nearly black only when illuminated by wavelengths that chlorophyll <b>absorbs</b>—such as <b>red</b> or <b>blue</b> monochromatic light (classic PYQ: green grass or a red rose viewed in complementary-coloured light appears black). Green light is reflected, not absorbed.<br>• <b>Option D (appear brighter):</b> Incorrect because an ordinary opaque green leaf cannot emit extra light beyond the green light incident upon it (unlike fluorescent materials), nor does switching to green illumination turn the reflected colour brighter/white; it simply continues reflecting green and looks the same green colour.",
-      "hi": "• <b>विकल्प A (प्रकाश में छिप जाएगा):</b> गलत है क्योंकि छलावरण (camouflage) एक जैविक अनुकूलन है जिसमें किसी जीव का रंग या पैटर्न अपनी पृष्ठभूमि से घुलमिल जाता है (जैसे लीफ इंसेक्ट, गिरगिट, आर्कटिक लोमड़ी), न कि वृक्ष पर हरा प्रकाश डालने से उत्पन्न कोई प्रकाशिकी प्रभाव।<br>• <b>विकल्प B (अधिक गहरा दिखाई देगा):</b> गलत है क्योंकि हरी पत्तियाँ गहरी या लगभग काली केवल तब दिखती हैं जब उन पर क्लोरोफिल द्वारा <b>अवशोषित</b> होने वाला प्रकाश—जैसे <b>लाल</b> या <b>नीला</b> प्रकाश—डाला जाए (क्लासिक PYQ: पूरक रंग के प्रकाश में हरी घास या लाल गुलाब काला दिखता है)। हरा प्रकाश तो परावर्तित होता है।<br>• <b>विकल्प D (अधिक चमकीला दिखाई देगा):</b> गलत है क्योंकि सामान्य अपारदर्शी पत्ती अपने ऊपर पड़ने वाले प्रकाश से अधिक प्रकाश उत्सर्जित नहीं कर सकती (प्रतिदीप्तिशील पदार्थों के विपरीत), न ही हरे प्रकाश में उसकी चमक/सफेदी बढ़ती है; वह केवल हरा रंग परावर्तित करके पहले जैसा ही हरा दिखता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Classic Complementary-Colour Matrix:</b> A <b>red rose</b> in red light looks red, in white light looks red, and in <b>green or blue light looks black</b> (its green leaves look green in green light but black in red light). A <b>white object</b> reflects all colours, taking on whichever monochromatic light shines on it; a <b>black object</b> absorbs all colours and stays black.<br>• <b>Action Spectrum vs Absorption Spectrum:</b> Because chlorophyll absorbs mainly blue and red light and reflects green, the rate of photosynthesis is <b>highest in red and blue light</b> and <b>lowest in green light</b> (Engelmann's prism experiment with <i>Cladophora</i> algae first demonstrated this).<br>• <b>Additive vs Subtractive Colour Mixing:</b> Mixing lights (TV/computer screens) is <b>additive</b> with primary colours <b>Red, Green, Blue (RGB)</b> summing to white (Red + Green = Yellow; Red + Blue = Magenta; Green + Blue = Cyan). Mixing inks/paints is <b>subtractive</b> with primary colours Cyan, Magenta, Yellow (CMY).<br><b>Confusion Killer:</b><br>• <b>Object in White Light</b> (shows its own reflected colour) vs <b>Object in Same-Colour Light</b> (green tree in green light → reflects green → looks green / unchanged) vs <b>Object in Absorbed-Colour Light</b> (green tree in red light, or red rose in green light → absorbs incident light → looks <b>black</b>) vs <b>Transparent Filter Rule</b> (a red glass filter transmits red and blocks green/blue, so a green leaf viewed through red glass looks black).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: 'Red Rose in Green Light Looks Yellow or Brown'</b> [BPSC / RRB NTPC / SSC]<br><b>Myth:</b> Students mistakenly apply additive RGB mixing (Red + Green = Yellow) to reflected light off a solid object.<br><b>Reality:</b> Additive mixing applies only when two light beams combine on a white screen or directly in the eye. A red rose petal <b>absorbs</b> green light and reflects almost nothing back, so it appears <b>black</b>.<br><b>Trap 2: Photosynthesis Efficiency in Green Light</b> [CDS / NDA / BPSC]<br><b>Myth:</b> Aspirants assume leaves are green because chlorophyll absorbs green light strongly.<br><b>Reality:</b> Leaves look green precisely because chlorophyll <b>reflects green light</b> instead of using it; green light is the <b>least effective</b> wavelength for photosynthesis (red and blue drive peak oxygen output).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>क्लासिक पूरक-रंग तालिका:</b> एक <b>लाल गुलाब</b> लाल व श्वेत प्रकाश में लाल, किंतु <b>हरे या नीले प्रकाश में काला</b> दिखाई देता है (जबकि उसकी हरी पत्तियाँ हरे प्रकाश में हरी और लाल प्रकाश में काली दिखती हैं)। <b>श्वेत वस्तु</b> सभी रंग परावर्तित करती है इसलिए उसी रंग की दिखती है जो उस पर डाला जाए, जबकि <b>काली वस्तु</b> सभी रंग सोखकर काली ही रहती है।<br>• <b>प्रकाश-संश्लेषण की सक्रियता:</b> क्लोरोफिल द्वारा लाल व नीले प्रकाश के सर्वाधिक अवशोषण के कारण प्रकाश-संश्लेषण की दर <b>लाल और नीले प्रकाश में अधिकतम</b> तथा <b>हरे प्रकाश में न्यूनतम</b> होती है (एंगेलमैन ने <i>क्लैडोफोरा</i> शैवाल और प्रिज्म प्रयोग से इसे प्रमाणित किया था)।<br>• <b>योगात्मक बनाम व्यवकलात्मक रंग मिश्रण:</b> प्रकाश किरणों का मिश्रण (TV/मोबाइल स्क्रीन) <b>योगात्मक (Additive)</b> है जिसके प्राथमिक रंग <b>लाल, हरा, नीला (RGB)</b> मिलकर श्वेत प्रकाश बनाते हैं (लाल+हरा = पीला; लाल+नीला = मैजेंटा; हरा+नीला = सियान)। पेंट/स्याही का मिश्रण <b>व्यवकलात्मक (Subtractive)</b> है जिसके प्राथमिक रंग सियान, मैजेंटा, पीला (CMY) होते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>श्वेत प्रकाश में वस्तु</b> (अपना परावर्तित रंग दिखाती है) बनाम <b>समान रंग के प्रकाश में</b> (हरे प्रकाश में हरा पेड़ → हरा ही दिखता है) बनाम <b>अवशोषित रंग के प्रकाश में</b> (लाल प्रकाश में हरा पेड़ या हरे प्रकाश में लाल गुलाब → प्रकाश अवशोषित → <b>काला</b> दिखता है) बनाम <b>रंगीन काँच/फ़िल्टर</b> (लाल काँच से देखने पर हरी पत्ती काली दिखती है क्योंकि लाल काँच हरा प्रकाश रोक लेता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'हरे प्रकाश में लाल गुलाब पीला या भूरा दिखेगा'</b> [BPSC / RRB NTPC / SSC]<br><b>भ्रम:</b> छात्र ठोस वस्तु से परावर्तन में भी प्रकाश के योगात्मक RGB नियम (लाल + हरा = पीला) लगा देते हैं।<br><b>सत्य:</b> RGB योग केवल तब होता है जब लाल और हरी प्रकाश किरणें एक साथ श्वेत पर्दे या आँख पर पड़ें। लाल गुलाब हरे प्रकाश को <b>अवशोषित</b> कर लेता है, इसलिए वह <b>काला</b> दिखाई देता है।<br><b>ट्रैप 2: हरे प्रकाश में प्रकाश-संश्लेषण की दर</b> [CDS / NDA / BPSC]<br><b>भ्रम:</b> कई छात्र सोचते हैं कि पत्तियाँ हरी इसलिए हैं क्योंकि क्लोरोफिल हरे प्रकाश को सर्वाधिक सोखता है।<br><b>सत्य:</b> पत्तियाँ हरी इसलिए दिखती हैं क्योंकि वे <b>हरे प्रकाश को परावर्तित</b> करती हैं; प्रकाश-संश्लेषण हरे प्रकाश में <b>न्यूनतम</b> और लाल व नीले प्रकाश में अधिकतम होता है।"
-    },
-    "didYouKnow": {
-      "en": "Surgeons wear green or bluish-green scrubs in operating theatres partly because green is the exact complementary colour of red blood—staring continuously at bright red fatigues the eye's red cone receptors, causing distracting greenish afterimages on white cloth, which green scrubs neutralize. Meanwhile, some deep-sea plants and red algae (<i>Rhodophyta</i>) carry extra phycobilin pigments (phycoerythrin) so they can capture blue-green light that penetrates deepest underwater, far beyond where red light is absorbed.",
-      "hi": "ऑपरेशन थिएटर में सर्जन हरे या नीले-हरे रंग के कपड़े इसलिए पहनते हैं क्योंकि हरा रंग लाल रक्त का सटीक पूरक (complementary) रंग है—लगातार चमकदार लाल रंग देखने से आँख के लाल शंकु (cone) ग्राही थक जाते हैं और सफेद कपड़े पर हरे रंग के भ्रामक धब्बे (afterimages) दिखते हैं, जिन्हें हरा कपड़ा शांत कर देता है। वहीं गहरे समुद्र में पाई जाने वाली लाल शैवाल (रोडोफाइटा) में फाइकोएरिथ्रिन वर्णक होता है, जिसकी मदद से वे गहरे पानी तक पहुँचने वाले नीले-हरे प्रकाश को भी अवशोषित करके प्रकाश-संश्लेषण कर लेती हैं।"
-    },
-    "subSubject": "Physics"
-  },
-  {
-    "id": "bpsc_aedo_p2_2026_5",
-    "subject": "Science",
-    "topic": "Photosynthesis (Z-Scheme)",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-II",
-      "date": "17 Apr 2026",
-      "shift": "Series P"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-II",
-    "difficulty": "Hard",
-    "year": "2026",
-    "shift": "Series P",
-    "q": {
-      "en": "In the Z-scheme of photosynthesis, which of the following electron flow combinations are NOT correct?\n(i) P680 → PQA → PQB → Cyt b6f → Pheo → PC → P700\n(ii) P700 → A0 → A1 → FeSx → FeSA → FeSB → Fd\n(iii) P680 → Pheo → PQA → PQB → Cyt b6f → PC → P700\n(iv) P700 → A1 → A0 → FeSA → FeSB → FeSx → Fd",
-      "hi": "प्रकाश संश्लेषण की Z-योजना में, निम्नलिखित में से कौन-से इलेक्ट्रॉन प्रवाह संयोजन सही नहीं हैं?\n(i) P680 → PQA → PQB → Cyt b6f → Pheo → PC → P700\n(ii) P700 → A0 → A1 → FeSx → FeSA → FeSB → Fd\n(iii) P680 → Pheo → PQA → PQB → Cyt b6f → PC → P700\n(iv) P700 → A1 → A0 → FeSA → FeSB → FeSx → Fd"
-    },
-    "options": {
-      "en": [
-        "(iii) and (iv)",
-        "(i) and (iv)",
-        "(ii) and (iii)",
-        "(i) and (ii)"
-      ],
-      "hi": [
-        "(iii) और (iv)",
-        "(i) और (iv)",
-        "(ii) और (iii)",
-        "(i) और (ii)"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> The Z-scheme represents non-cyclic photophosphorylation where excited electrons flow unidirectionally from Photosystem II (PSII, P680) to Photosystem I (PSI, P700) and ultimately to NADP⁺. The question asks for the <b>INCORRECT</b> electron flow sequences, making combinations (i) and (iv) the required correct choice.<br>• <b>Mechanism / Key Facts:</b> In PSII, P680 transfers electrons to Pheophytin (Pheo) first, which then passes them to Plastoquinone (PQA → PQB), Cytochrome b6f, Plastocyanin (PC), and finally P700. Thus, sequence (i) is wrong because Pheo is placed after Cyt b6f. In PSI, P700 transfers electrons to primary acceptor A₀ (chlorophyll monomer), then A₁ (phylloquinone), then Iron-Sulphur centers (FeSₓ → FeS₳ → FeS₈), and finally Ferredoxin (Fd). Thus, sequence (iv) is wrong because it inverts A₀/A₁ and FeSₓ.<br>• <b>Exam Application:</b> BPSC frequently tests electron acceptor sequences in light reactions; recognizing that Pheophytin is the primary acceptor of PSII and A₀ is the primary acceptor of PSI directly solves complex Z-scheme questions.",
-      "hi": "• <b>अवधारणा:</b> प्रकाश संश्लेषण की Z-योजना अचक्रीय फोटोफॉस्फोरीलीकरण को दर्शाती है जहाँ इलेक्ट्रॉन फोटोसिस्टम II (P680) से फोटोसिस्टम I (P700) और अंततः NADP⁺ तक प्रवाहित होते हैं। प्रश्न में <b>गलत</b> संयोजनों को पूछा गया है, जिससे (i) और (iv) सही उत्तर विकल्प (B) बनाते हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> PSII में, उत्तेजित P680 सबसे पहले फियोफाइटिन (Pheo) को इलेक्ट्रॉन देता है, जो बाद में प्लास्टोक्विनोन (PQA → PQB), साइटोक्रोम b6f, प्लास्टोसायनिन (PC) और P700 में जाते हैं। इसलिए (i) गलत है क्योंकि Pheo को Cyt b6f के बाद दिखाया गया है। PSI में, P700 इलेक्ट्रॉन A₀ को देता है, फिर A₁ (फाइलोक्विनोन), फिर FeS केंद्र (FeSₓ → FeS₳ → FeS₈), और अंत में फेरेडॉक्सिन (Fd) को। इसलिए (iv) में क्रम उल्टा होने के कारण यह गलत है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाओं में Z-योजना के इलेक्ट्रॉन ग्राहक अनुक्रम से सवाल बार-बार आते हैं; यह याद रखना कि PSII का पहला इलेक्ट्रॉन ग्राही फियोफाइटिन और PSI का पहला ग्राही A₀ होता है, इस तरह के कठिन प्रश्नों को हल करने की कुंजी है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A ((iii) and (iv)):</b> Combination (iii) is a 100% correct electron flow sequence for PSII to PSI (P680 → Pheo → PQA → PQB → Cyt b6f → PC → P700), so selecting it as an incorrect flow is wrong.<br>• <b>Option C ((ii) and (iii)):</b> Both combination (ii) (P700 → A0 → A1 → FeSx → FeSA → FeSB → Fd) and combination (iii) are scientifically correct flows of PSI and PSII respectively, so they are not incorrect sequences.<br>• <b>Option D ((i) and (ii)):</b> Combination (ii) is entirely correct for PSI electron transport, so pairing it with (i) does not fulfill the requirement of choosing both incorrect statements.",
-      "hi": "• <b>विकल्प A ((iii) और (iv)):</b> संयोजन (iii) PSII से PSI तक का 100% सही इलेक्ट्रॉन प्रवाह क्रम है (P680 → Pheo → PQA → PQB → Cyt b6f → PC → P700), इसलिए इसे गलत मानना अनुचित है।<br>• <b>विकल्प C ((ii) और (iii)):</b> संयोजन (ii) और (iii) दोनों क्रमशः PSI तथा PSII के सही और मान्य इलेक्ट्रॉन प्रवाह क्रम हैं, इसलिए इन्हें गलत संयोजन के रूप में नहीं चुना जा सकता।<br>• <b>विकल्प D ((i) और (ii)):</b> संयोजन (ii) PSI का पूरी तरह सही इलेक्ट्रॉन स्थानांतरण क्रम दिखाता है, इसलिए इसे (i) के साथ जोड़ना प्रश्न की आवश्यकता को पूरा नहीं करता।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>PSII Primary Electron Acceptor:</b> Pheophytin (a chlorophyll-a molecule lacking central Mg²⁺ ion) directly accepts electrons from excited P680 reaction center.<br>• <b>PSI Primary Electron Acceptor:</b> A₀ (a specialized monomeric chlorophyll-a molecule) acts as the immediate electron acceptor for excited P700, followed by phylloquinone (A₁).<br>• <b>Mobile Electron Carriers:</b> Plastoquinone (lipid-soluble, inside thylakoid membrane) and Plastocyanin (water-soluble copper-containing protein, inside thylakoid lumen) mediate inter-complex transport.<br><b>Confusion Killer:</b><br>• <b>Plastocyanin (PC) vs Plastoquinone (PQ):</b> Plastoquinone (PQ) carries electrons from PSII to Cyt b6f (lipid-soluble hydroquinone carrier), whereas Plastocyanin (PC) is a copper-containing soluble protein that transfers electrons from Cyt b6f to P700 in PSI.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing PSII vs PSI Primary Acceptors</b> [BPSC / CDS]<br><b>Myth:</b> Students often believe Cyt b6f or Ferredoxin is the very first electron acceptor in PSII.<br><b>Reality:</b> Pheophytin is the immediate primary electron acceptor of PSII (P680), whereas A₀ is the primary acceptor of PSI (P700); Ferredoxin operates only at the very end of PSI.<br><b>Trap 2: Cyclic vs Non-cyclic Photophosphorylation Output</b> [BPSC / NEET]<br><b>Myth:</b> Cyclic photophosphorylation produces both ATP and NADPH.<br><b>Reality:</b> Cyclic flow involves only PSI (P700) and produces ONLY ATP (no NADPH and no O₂ evolution via water splitting).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>PSII प्राथमिक इलेक्ट्रॉन ग्राही:</b> फियोफाइटिन (Mg²⁺ रहित क्लोरोफिल-a) उत्तेजित P680 केंद्र से सीधे इलेक्ट्रॉन ग्रहण करता है।<br>• <b>PSI प्राथमिक इलेक्ट्रॉन ग्राही:</b> A₀ (क्लोरोफिल-a का विशेष एकलक) उत्तेजित P700 से इलेक्ट्रॉन प्राप्त करता है, जिसके बाद फाइलोक्विनोन (A₁) आता है।<br>• <b>गतिशील इलेक्ट्रॉन वाहक:</b> प्लास्टोक्विनोन (वसा-घुलनशील, थायलेकोइड झिल्ली में) और प्लास्टोसायनिन (तांबा-युक्त जल-घुलनशील प्रोटीन, थायलेकोइड ल्यूमेन में) परिसंचरण संभालते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्लास्टोसायनिन (PC) बनाम प्लास्टोक्विनोन (PQ):</b> प्लास्टोक्विनोन (PQ) PSII से Cyt b6f को इलेक्ट्रॉन पहुँचाता है (वसा-घुलनशील झिल्ली वाहक), जबकि प्लास्टोसायनिन (PC) तांबा-युक्त घुलनशील प्रोटीन है जो Cyt b6f से P700 को इलेक्ट्रॉन देता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: PSII और PSI के प्राथमिक ग्राहियों में भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि Cyt b6f या फेरेडॉक्सिन PSII का पहला इलेक्ट्रॉन ग्राही है।<br><b>सत्य:</b> फियोफाइटिन PSII (P680) का प्राथमिक ग्राही है, जबकि A₀ PSI (P700) का पहला ग्राही है; फेरेडॉक्सिन केवल PSI के अंत में NADPH निर्माण में कार्य करता है।<br><b>ट्रैप 2: चक्रीय बनाम अचक्रीय फोटोफॉस्फोरीलीकरण का उत्पाद</b> [BPSC / NEET]<br><b>भ्रम:</b> चक्रीय फोटोफॉस्फोरीलीकरण में ATP और NADPH दोनों बनते हैं।<br><b>सत्य:</b> चक्रीय प्रवाह में केवल PSI शामिल होता है और इसमें केवल ATP बनता है (कोई NADPH नहीं बनता और जल का प्रकाश-अपघटन/O₂ उत्सर्जन नहीं होता)।"
-    },
-    "didYouKnow": {
-      "en": "The 'Z' shape of the Z-scheme is named after its graphical representation when oxidation-reduction potentials are plotted vertically on an energy scale, first conceived by Robert Hill and Fay Bendall in 1960.",
-      "hi": "प्रकाश संश्लेषण की Z-योजना का नाम 'Z' इसलिए पड़ा क्योंकि जब रेडॉक्स विभव (oxidation-reduction potential) को ऊर्जा पैमाने पर लंबवत प्लॉट किया जाता है, तो इलेक्ट्रॉन प्रवाह का चित्र 'Z' जैसा दिखता है, जिसकी परिकल्पना 1960 में रॉबर्ट हिल और फे बेंडॉल ने की थी।"
-    },
-    "subSubject": "Physics"
-  },
-  {
     "id": "bpsc_aedo_p2_2026_83",
     "subject": "Science",
-    "topic": "Electromagnetic Spectrum",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -706,7 +867,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_84",
     "subject": "Science",
-    "topic": "Mechanics (Circular Motion)",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -760,7 +921,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_85",
     "subject": "Science",
-    "topic": "Semiconductors & Conductors",
+    "topic": "Electronics, Semiconductors & Communication",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -814,7 +975,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_86",
     "subject": "Science",
-    "topic": "Simple Pendulum & Gravitation",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -868,7 +1029,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_87",
     "subject": "Science",
-    "topic": "Magnetism & Electric Current",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -922,7 +1083,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_88",
     "subject": "Science",
-    "topic": "Newton's Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -976,7 +1137,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_89",
     "subject": "Science",
-    "topic": "Waves & Oscillations",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1030,7 +1191,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_aedo_p2_2026_91",
     "subject": "Science",
-    "topic": "Optics & Atmospheric Refraction",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-II",
@@ -1082,63 +1243,9 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "subSubject": "Physics"
   },
   {
-    "id": "bpsc_aedo_p2_2026_100",
-    "subject": "Science",
-    "topic": "Metallurgy & Refining of Metals",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-II",
-      "date": "17 Apr 2026",
-      "shift": "Series P"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-II",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Series P",
-    "q": {
-      "en": "Match List-I (Metal) with List-II (Refining Process):\na) Ni | 1) Van Arkel process\nb) Cu | 2) Electrolysis\nc) Zr | 3) Mond process\nd) Ge | 4) Zone refining",
-      "hi": "सूची-I (धातु) तथा सूची-II (शोधन विधि का नाम) का मिलान कीजिए:\na) Ni (निकल) | 1) वान आर्केल विधि\nb) Cu (तांबा) | 2) विद्युत अपघटन\nc) Zr (जिरकोनियम) | 3) मॉण्ड प्रक्रम\nd) Ge (जर्मेनियम) | 4) क्षेत्र शोधन (Zone refining)"
-    },
-    "options": {
-      "en": [
-        "a-1, b-4, c-3, d-2",
-        "a-2, b-3, c-4, d-1",
-        "a-4, b-1, c-2, d-3",
-        "a-3, b-2, c-1, d-4"
-      ],
-      "hi": [
-        "a-1, b-4, c-3, d-2",
-        "a-2, b-3, c-4, d-1",
-        "a-4, b-1, c-2, d-3",
-        "a-3, b-2, c-1, d-4"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Concept (Metal Refining Processes):</b> Metallurgy requires the removal of impurities from crude metals to achieve high purity. Different refining techniques are applied based on the chemical and physical properties of the specific metal.<br>• <b>Mechanism / Key Facts:</b> Nickel (Ni) is purified using the <b>Mond process</b> via a volatile carbonyl intermediate [Ni(CO)₄] (a-3). Copper (Cu) is universally refined via <b>Electrolytic refining</b> using an impure copper anode and pure copper cathode in copper sulfate solution (b-2). Zirconium (Zr) and Titanium (Ti) are refined by the <b>Van Arkel process</b> using volatile iodides decomposed on a heated tungsten filament (c-1). Germanium (Ge), Silicon (Si), and Gallium (Ga) are purified via <b>Zone refining</b> based on the differential solubility of impurities in molten versus solid zones (d-4).<br>• <b>Exam Application:</b> This exact pairing is a staple in BPSC, CDS, and GATE chemistry exams. Knowing the volatile intermediate technique (Mond for Ni, Van Arkel for Zr) versus phase-change techniques (Zone refining for semiconductors) guarantees full marks in matching questions.",
-      "hi": "• <b>अवधारणा (धातु शोधन प्रक्रियाएँ):</b> धातुकर्म (Metallurgy) में अशुद्ध धातुओं से उच्च शुद्धता प्राप्त करने के लिए अशुद्धियों को हटाया जाता है। विशिष्ट धातु के रासायनिक और भौतिक गुणों के आधार पर विभिन्न शोधन तकनीकों का उपयोग किया जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> निकल (Ni) को वाष्पशील कार्बोनिल यौगिक [Ni(CO)₄] के माध्यम से <b>मॉण्ड प्रक्रम (Mond process)</b> द्वारा शुद्ध किया जाता है (a-3)। तांबे (Cu) का शोधन कॉपर सल्फेट विलयन में अशुद्ध एनोड और शुद्ध कैथोड का उपयोग करके <b>विद्युत अपघटनी शोधन (Electrolytic refining)</b> द्वारा किया जाता है (b-2)। जिरकोनियम (Zr) और टाइटेनियम (Ti) को गर्म टंगस्टन फिलामेंट पर वाष्पशील आयोडाइड के तापीय अपघटन द्वारा <b>वान आर्केल विधि (Van Arkel process)</b> से शुद्ध किया जाता है (c-1)। जर्मेनियम (Ge), सिलिकॉन (Si), और गैलियम (Ga) जैसी अर्धचालक धातुओं को पिघली हुई और ठोस अवस्था में अशुद्धियों की विलेयता के अंतर पर आधारित <b>क्षेत्र शोधन (Zone refining)</b> द्वारा शुद्ध किया जाता है (d-4)।<br>• <b>परीक्षा अनुप्रयोग:</b> यह मिलान प्रश्न BPSC, CDS और अन्य परीक्षाओं में बार-बार पूछा जाता है। वाष्पशील मध्यवर्ती तकनीकों (निकल के लिए मॉण्ड, जिरकोनियम के लिए वान आर्केल) बनाम प्रावस्था-परिवर्तन तकनीकों (सेमीकंडक्टर के लिए ज़ोन रिफ़ाइनिंग) को स्पष्ट रूप से याद रखना परीक्षाओं के लिए अत्यंत महत्वपूर्ण है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (a-1, b-4, c-3, d-2):</b> Incorrectly pairs Nickel with the Van Arkel process and Copper with Zone refining. Van Arkel is exclusively reserved for ultra-pure refractory metals like Zirconium/Titanium, while Zone refining is meant for semiconductor-grade Germanium/Silicon.<br>• <b>Option B (a-2, b-3, c-4, d-1):</b> Mismatches all four elements. Copper is not refined by the Mond process (which is specific to Nickel carbonyl formation), and Germanium is not refined by the Van Arkel method.<br>• <b>Option C (a-4, b-1, c-2, d-3):</b> Incorrectly assigns Zone refining to Nickel and Van Arkel to Copper. Electrolysis is the standard industrial method for bulk refining of Copper (such as blister copper purification).",
-      "hi": "• <b>विकल्प A (a-1, b-4, c-3, d-2):</b> इसमें निकल को वान आर्केल विधि के साथ और तांबे को ज़ोन रिफ़ाइनिंग के साथ गलत तरीके से जोड़ा गया है। वान आर्केल विधि केवल जिरकोनियम और टाइटेनियम जैसी उच्च-गलनांक वाली धातुओं के लिए है, जबकि ज़ोन रिफ़ाइनिंग जर्मेनियम/सिलिकॉन के लिए है।<br>• <b>विकल्प B (a-2, b-3, c-4, d-1):</b> इसमें चारों तत्वों के मिलान गलत हैं। तांबे का शोधन मॉण्ड प्रक्रम द्वारा नहीं होता (जो केवल निकल कार्बोनिल निर्माण के लिए विशिष्ट है), और जर्मेनियम का शोधन वान आर्केल विधि से नहीं होता।<br>• <b>विकल्प C (a-4, b-1, c-2, d-3):</b> इसमें ज़ोन रिफ़ाइनिंग को निकल के साथ और वान आर्केल को तांबे के साथ गलत रूप से मिलाया गया है। तांबे (ब्लिस्टर कॉपर) के वृहद स्तर पर शोधन के लिए विद्युत अपघटन (Electrolysis) ही मानक औद्योगिक विधि है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Mond Process for Nickel:</b> Crude nickel is heated with carbon monoxide (CO) at 330-350 K to form a volatile nickel tetracarbonyl complex, [Ni(CO)₄], which is subsequently thermally decomposed at 450-470 K to yield 99.9% pure nickel and release CO for reuse.<br>• <b>Van Arkel Method (Barkel Method):</b> Used for obtaining ultra-pure Titanium (Ti) and Zirconium (Zr). The crude metal is heated with iodine in an evacuated vessel to form volatile tetra-iodides, which are then deposited onto a heated tungsten filament at ~1700 K.<br>• <b>Zone Refining Principle:</b> Based on the principle that impurities are more soluble in the molten state (melt) than in the solid state of a metal. A circular mobile heater moves slowly along a metal rod, sweeping impurities to one end, which is later cut off.<br><b>Confusion Killer:</b><br>• <b>Mond Process</b> (Uses carbon monoxide gas to form volatile Ni(CO)₄ for Nickel) vs <b>Van Arkel Process</b> (Uses iodine gas to form volatile tetraiodides for Zirconium/Titanium) vs <b>Liquation</b> (Uses melting point differences to separate low-melting metals like Tin/Bismuth from high-melting impurities).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Mond Process Impurity Confusion</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants believe that iron is also purified alongside nickel using the Mond process since both are transition metals.<br><b>Reality:</b> Iron forms iron pentacarbonyl [Fe(CO)₅], but the Mond process is specifically optimized, industrialised, and selective for extracting and refining <b>Nickel</b> by separating it from cobalt and iron impurities.<br><b>Trap 2: Zone Refining Application Trap</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students assume zone refining is used for bulk structural metals like iron or copper.<br><b>Reality:</b> Zone refining is strictly used for obtaining extremely high-purity <b>semiconductors</b> (such as Germanium and Silicon) required in electronic microchips where even parts-per-billion impurities ruin functionality.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>निकल के लिए मॉण्ड प्रक्रम (Mond Process):</b> अशुद्ध निकल को 330-350 K पर कार्बन मोनोऑक्साइड (CO) गैस के साथ गर्म करके वाष्पशील निकल टेट्राकार्बोनिल [Ni(CO)₄] बनाया जाता है, जिसे बाद में 450-470 K पर गर्म करने पर शुद्ध निकल प्राप्त होता है और CO गैस पुनः प्राप्त हो जाती है।<br>• <b>वान आर्केल विधि (Van Arkel Method):</b> इसका उपयोग अति-शुद्ध टाइटेनियम (Ti) और जिरकोनियम (Zr) प्राप्त करने के लिए किया जाता है। अशुद्ध धातु को निर्वात में आयोडीन के साथ गर्म करके वाष्पशील आयोडाइड बनाते हैं, जिसे लगभग 1700 K पर गर्म टंगस्टन फिलामेंट पर विघटित किया जाता है।<br>• <b>क्षेत्र शोधन (Zone Refining) का सिद्धांत:</b> यह इस सिद्धांत पर आधारित है कि अशुद्धियाँ धातु की ठोस अवस्था की तुलना में पिघली हुई अवस्था (Melt) में अधिक घुलनशील होती हैं। एक गोलाकार हीटर धातु की छड़ पर धीरे-धीरे चलता है, जिससे अशुद्धियाँ एक छोर पर जमा हो जाती हैं जिसे बाद में काट दिया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मॉण्ड प्रक्रम</b> (निकल के लिए कार्बन मोनोऑक्साइड द्वारा वाष्पशील Ni(CO)₄ बनाना) बनाम <b>वान आर्केल विधि</b> (जिरकोनियम/टाइटेनियम के लिए आयोडीन द्वारा वाष्पशील आयोडाइड बनाना) बनाम <b>द्रवण (Liquation)</b> (गलनांक के अंतर का उपयोग करके टिन या बिस्मथ जैसी कम गलनांक वाली धातुओं को अलग करना)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मॉण्ड प्रक्रम में अशुद्धि का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थियों को लगता है कि निकल के साथ-साथ लोहे (Iron) को भी मॉण्ड प्रक्रम से शुद्ध किया जा सकता है क्योंकि दोनों संक्रमण धातुएँ हैं।<br><b>सत्य:</b> यद्यपि लोहा आयरन पेंटाकार्बोनिल [Fe(CO)₅] बनाता है, लेकिन मॉण्ड प्रक्रम विशेष रूप से कोबाल्ट और लोहे की अशुद्धियों से <b>निकल</b> को अलग करने और शुद्ध करने के लिए अनुकूलित और व्यावसायिक रूप से प्रयुक्त होता है।<br><b>ट्रैप 2: ज़ोन रिफ़ाइनिंग का अनुप्रयोग भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र सोचते हैं कि ज़ोन रिफ़ाइनिंग का उपयोग लोहे या तांबे जैसी भारी संरचनात्मक धातुओं के लिए किया जाता है।<br><b>सत्य:</b> ज़ोन रिफ़ाइनिंग का उपयोग सख्ती से केवल अत्यधिक उच्च शुद्धता वाले <b>अर्धचालकों</b> (जैसे जर्मेनियम और सिलिकॉन) को प्राप्त करने के लिए किया जाता है, जिनका उपयोग इलेक्ट्रॉनिक माइक्रोकैप्सुल में होता है जहाँ अरबवें हिस्से की अशुद्धि भी कार्यप्रणाली खराब कर सकती है।"
-    },
-    "didYouKnow": {
-      "en": "The Mond process was discovered in 1899 by Ludwig Mond, Carl Langer, and Friedrich Quincke, and it played a pivotal role in establishing the industrial production of nickel, which soon became essential for manufacturing durable nickel-steel armor plating and coinage.",
-      "hi": "मॉण्ड प्रक्रम की खोज 1899 में लुडविग मॉण्ड, कार्ल लैंगर और फ्रेडरिक क्विन्के द्वारा की गई थी। इस प्रक्रिया ने निकल के औद्योगिक उत्पादन को स्थापित करने में महत्वपूर्ण भूमिका निभाई, जो शीघ्र ही टिकाऊ निकल-स्टील कवच प्लेटिंग और सिक्कों के निर्माण के लिए अनिवार्य बन गया।"
-    },
-    "subSubject": "Physics"
-  },
-  {
     "id": "q_1796741744223_6",
     "subject": "Science",
-    "topic": "Mirrors & Lenses",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1190,63 +1297,9 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "subSubject": "Physics"
   },
   {
-    "id": "q_1796741744223_9",
-    "subject": "Science",
-    "topic": "Photosynthesis",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-I",
-      "date": "14 Apr 2026",
-      "shift": "Shift-I"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-I",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Shift-I",
-    "q": {
-      "en": "Which of the following is the primary pigment involved in photosynthesis?",
-      "hi": "निम्नलिखित में से कौन-सा प्रकाश संश्लेषण में शामिल प्राथमिक वर्णक (Primary Pigment) है?"
-    },
-    "options": {
-      "en": [
-        "Chlorophyll a",
-        "Chlorophyll b",
-        "Carotene",
-        "Xanthophyll"
-      ],
-      "hi": [
-        "क्लोरोफिल-a",
-        "क्लोरोफिल-b",
-        "कैरोटीन",
-        "ज़ैंथोफिल"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Concept (Primary Pigment):</b> Chlorophyll a is designated as the primary photosynthetic pigment because it is the essential molecule directly responsible for converting light energy into chemical energy during the light-dependent reactions.<br>• <b>Mechanism & Reaction Centres:</b> It forms the core reaction centres (known as P680 in Photosystem II and P700 in Photosystem I), where electrons are excited by photon absorption and passed down the electron transport chain to produce ATP and NADPH.<br>• <b>Exam Application:</b> In competitive exams like BPSC and CDS, chlorophyll a is universally recognized as the chief pigment present in all oxygenic photosynthetic organisms (plants, algae, and cyanobacteria), whereas others act merely as accessory pigments.",
-      "hi": "• <b>अवधारणा (प्राथमिक वर्णक):</b> क्लोरोफिल-a को प्राथमिक प्रकाश संश्लेषक वर्णक माना जाता है क्योंकि यह प्रकाश-आश्रित प्रतिक्रियाओं के दौरान प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलने के लिए सीधे उत्तरदायी आवश्यक अणु है।<br>• <b>प्रक्रिया और प्रतिक्रिया केंद्र:</b> यह मुख्य प्रतिक्रिया केंद्रों (फोटोसिस्टम II में P680 और फोटोसिस्टम I में P700 के रूप में ज्ञात) का निर्माण करता है, जहाँ फोटॉन के अवशोषण से इलेक्ट्रॉन उत्तेजित होते हैं और ATP व NADPH बनाने के लिए इलेक्ट्रॉन परिवहन श्रृंखला में आगे बढ़ते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और CDS जैसी प्रतियोगी परीक्षाओं में, क्लोरोफिल-a को सार्वभौमिक रूप से सभी ऑक्सीजन-उत्पादक प्रकाश संश्लेषक जीवों (पौधों, शैवाल और सायनोबैक्टीरिया) में मौजूद मुख्य वर्णक के रूप में मान्यता प्राप्त है, जबकि अन्य केवल सहायक वर्णक के रूप में कार्य करते हैं।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Chlorophyll b):</b> It is an accessory pigment that absorbs light and transfers its energy to chlorophyll a, broadening the spectrum of light a plant can use, but it cannot initiate the primary photochemical act on its own.<br>• <b>Option C (Carotene):</b> A subclass of carotenoids (orange-red accessory pigments) that absorbs blue-green light and protects chlorophyll molecules from photo-oxidation and oxidative damage caused by excess light.<br>• <b>Option D (Xanthophyll):</b> An oxygenated carotenoid (yellow pigment) acting as an accessory light-harvesting pigment and playing a vital role in the xanthophyll cycle for thermal dissipation of excess solar energy.",
-      "hi": "• <b>विकल्प B (क्लोरोफिल-b):</b> यह एक सहायक वर्णक है जो प्रकाश को अवशोषित करता है और अपनी ऊर्जा को क्लोरोफिल-a को स्थानांतरित करता है, जिससे पौधे द्वारा उपयोग किए जा सकने वाले प्रकाश का स्पेक्ट्रम विस्तृत होता है, लेकिन यह अकेले प्राथमिक फोटोकैमिकल कार्य शुरू नहीं कर सकता है।<br>• <b>विकल्प C (कैरोटीन):</b> कैरोटीनॉयड (नारंगी-लाल सहायक वर्णक) का एक उपवर्ग जो नीले-हरे प्रकाश को अवशोषित करता है और क्लोरोफिल के अणुओं को अत्यधिक प्रकाश के कारण होने वाली फोटो-ऑक्सीकरण और ऑक्सीडेटिव क्षति से बचाता है।<br>• <b>विकल्प D (ज़ैंथोफिल):</b> एक ऑक्सीजन युक्त कैरोटीनॉयड (पीला वर्णक) जो एक सहायक प्रकाश-संचयन वर्णक के रूप में कार्य करता है और अतिरिक्त सौर ऊर्जा के थर्मल अपव्यय के लिए ज़ैंथोफिल चक्र में महत्वपूर्ण भूमिका निभाता है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Absorption Spectrum Peak:</b> Chlorophyll a shows maximum absorption in the blue and red regions of the visible light spectrum while reflecting green light, which explains why leaves appear green.<br>• <b>Molecular Structure:</b> Chlorophyll a contains a porphyrin ring (head) with a central magnesium (Mg) atom and a long hydrophobic phytol tail (hydrocarbon chain) that anchors it to the thylakoid membrane.<br>• <b>Accessory Pigments Role:</b> Chlorophyll b, carotenes, and xanthophylls form the antenna complex; they capture light energy and pass it efficiently via resonance transfer to chlorophyll a.<br><b>Confusion Killer:</b><br>• <b>Primary Pigment (Chlorophyll a)</b> (directly drives the photochemical conversion of light to chemical energy at reaction centres) vs <b>Accessory Pigments (Chlorophyll b, Carotenoids)</b> (only capture light and protect the primary pigment from excessive photo-destruction, without driving the core reaction themselves).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Action Spectrum vs Absorption Spectrum</b> [BPSC / NDA]<br><b>Myth:</b> Students assume the rate of photosynthesis is highest where chlorophyll absorption is lowest, or confuse the absorption graph with the action spectrum graph.<br><b>Reality:</b> The action spectrum of photosynthesis (measuring O₂ evolution at different wavelengths) closely matches the absorption spectrum of chlorophyll a and b, showing peaks in blue and red light.<br><b>Trap 2: Magnesium vs Iron in Pigment Structure</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants frequently confuse the metallic ion present at the centre of the chlorophyll ring with the metal present in hemoglobin.<br><b>Reality:</b> Chlorophyll contains a <b>Magnesium (Mg)</b> ion at the centre of its porphyrin ring, whereas Hemoglobin contains an <b>Iron (Fe)</b> ion at the centre of its heme group.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अवशोषण स्पेक्ट्रम शिखर:</b> क्लोरोफिल-a दृश्य प्रकाश स्पेक्ट्रम के नीले और लाल क्षेत्रों में अधिकतम अवशोषण दिखाता है जबकि हरे प्रकाश को परावर्तित करता है, यही कारण है कि पत्तियाँ हरी दिखाई देती हैं।<br>• <b>आणविक संरचना:</b> क्लोरोफिल-a में एक केंद्रीय मैग्नीशियम (Mg) परमाणु के साथ एक पोरफाइरीन रिंग (शीर्ष) और एक लंबी हाइड्रोफोबिक फाइटोल पूंछ (हाइड्रोकार्बन श्रृंखला) होती है जो इसे थायलाकोइड झिल्ली से जोड़ती है।<br>• <b>सहायक वर्णक भूमिका:</b> क्लोरोफिल-b, कैरोटीन और ज़ैंथोफिल एंटीना कॉम्प्लेक्स बनाते हैं; वे प्रकाश ऊर्जा को कैप्चर करते हैं और अनुनाद हस्तांतरण के माध्यम से इसे कुशलतापूर्वक क्लोरोफिल-a तक पहुंचाते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्राथमिक वर्णक (क्लोरोफिल-a)</b> (प्रतिक्रिया केंद्रों पर प्रकाश को रासायनिक ऊर्जा में फोटोकैमिकल रूपांतरण को सीधे संचालित करता है) बनाम <b>सहायक वर्णक (क्लोरोफिल-b, कैरोटीनॉयड)</b> (केवल प्रकाश को कैप्चर करते हैं और मुख्य प्रतिक्रिया को संचालित किए बिना प्राथमिक वर्णक को अत्यधिक फोटो-विनाश से बचाते हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: एक्शन स्पेक्ट्रम बनाम अवशोषण स्पेक्ट्रम</b> [BPSC / NDA]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि प्रकाश संश्लेषण की दर वहां सबसे अधिक होती है जहाँ क्लोरोफिल का अवशोषण सबसे कम होता है, या वे अवशोषण ग्राफ को एक्शन स्पेक्ट्रम ग्राफ के साथ भ्रमित कर लेते हैं।<br><b>सत्य:</b> प्रकाश संश्लेषण का एक्शन स्पेक्ट्रम (विभिन्न तरंग दैर्ध्य पर O₂ विकास को मापना) क्लोरोफिल-a और b के अवशोषण स्पेक्ट्रम से मेल खाता है, जो नीले और लाल प्रकाश में शिखर दिखाता है।<br><b>ट्रैप 2: वर्णक संरचना में मैग्नीशियम बनाम आयरन</b> [BPSC / SSC]<br><b>भ्रम:</b> आकांक्षी अक्सर क्लोरोफिल रिंग के केंद्र में मौजूद धातु आयन को हीमोग्लोबिन में मौजूद धातु के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> क्लोरोफिल की पोरफाइरीन रिंग के केंद्र में <b>मैग्नीशियम (Mg)</b> आयन होता है, जबकि हीमोग्लोबिन के हीम समूह के केंद्र में <b>आयरन (Fe)</b> आयन होता है।"
-    },
-    "didYouKnow": {
-      "en": "Chlorophyll molecules fluoresce a deep blood-red color when exposed to ultraviolet or blue light in an alcohol solution because the energy can no longer be driven into photosynthesis and is re-emitted as longer-wavelength light.",
-      "hi": "अल्कोहल के घोल में पराबैंगनी या नीले प्रकाश के संपर्क में आने पर क्लोरोफिल के अणु गहरे खून जैसे लाल रंग में चमकते हैं (Fluoresce करते हैं) क्योंकि ऊर्जा अब प्रकाश संश्लेषण में संचालित नहीं हो सकती है और लंबी तरंग दैर्ध्य वाले प्रकाश के रूप में पुनः उत्सर्जित होती है।"
-    },
-    "subSubject": "Physics"
-  },
-  {
     "id": "q_1796741744223_14",
     "subject": "Science",
-    "topic": "Thermodynamics",
+    "topic": "Heat & Thermodynamics",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1300,7 +1353,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "q_1796741744223_32",
     "subject": "Science",
-    "topic": "Physics (SI Units)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1352,63 +1405,9 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "subSubject": "Physics"
   },
   {
-    "id": "q_1796741744223_46",
-    "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
-    "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-I",
-      "date": "14 Apr 2026",
-      "shift": "Shift-I"
-    },
-    "exams": [
-      "BPSC AEDO"
-    ],
-    "stage": "Phase-I",
-    "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Shift-I",
-    "q": {
-      "en": "Which allotrope of carbon is a good conductor of electricity?",
-      "hi": "कार्बन का कौन-सा अपरूप विद्युत का सुचालक (good conductor) होता है?"
-    },
-    "options": {
-      "en": [
-        "Diamond",
-        "Graphite",
-        "Fullerene",
-        "Charcoal"
-      ],
-      "hi": [
-        "हीरा",
-        "ग्रेफाइट",
-        "फुलरीन",
-        "चारकोल"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept (Allotropy):</b> Allotropy is the property of an element to exist in two or more different physical forms in the same physical state. Graphite is the only non-metal allotrope of carbon that conducts electricity.<br>• <b>Mechanism / Key Facts:</b> In graphite, each carbon atom is sp² hybridized and covalently bonded to three other carbon atoms in a hexagonal planar layer. This leaves one valence electron per carbon atom <b>delocalized</b> (free), which moves through the layers, allowing the flow of electric current.<br>• <b>Exam Application:</b> Graphite is widely used as electrodes in dry cells, arc lamps, and electrolysis processes due to its high electrical conductivity and high melting point. It is a standard BPSC/SSC science question regarding carbon properties.",
-      "hi": "• <b>अवधारणा (अपरूपता):</b> अपरूपता किसी तत्व का एक ही भौतिक अवस्था में दो या दो से अधिक विभिन्न रूपों में रहने का गुण है। ग्रेफाइट कार्बन का एकमात्र अधात्विक अपरूप है जो विद्युत का सुचालक है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> ग्रेफाइट में प्रत्येक कार्बन परमाणु sp² संकरित होता है और तीन अन्य कार्बन परमाणुओं से षट्कोणीय परतों में जुड़ा होता है। इससे प्रत्येक कार्बन परमाणु का एक संयोजी इलेक्ट्रॉन <b>विस्थानीकृत (delocalized)</b> या मुक्त रहता है, जो परतों के बीच घूमकर विद्युत धारा प्रवाहित करने में सक्षम होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> अपनी उच्च विद्युत चालकता और उच्च गलनांक के कारण ग्रेफाइट का उपयोग शुष्क सेल (dry cells), आर्क लैंप और इलेक्ट्रोलेसिस प्रक्रियाओं में इलेक्ट्रोड के रूप में किया जाता है। यह BPSC/SSC विज्ञान का एक मानक प्रश्न है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Diamond):</b> Diamond is an electrical insulator because all four valence electrons of each carbon atom are involved in strong covalent bonds, leaving no free electrons for conduction.<br>• <b>Option C (Fullerene):</b> Fullerenes (like C₆₀) are generally poor conductors of electricity in their pure state because the electrons are trapped within the closed cage structure, though they can be doped to become superconductors.<br>• <b>Option D (Charcoal):</b> Charcoal is an amorphous form of carbon with a disordered structure and many impurities; it is a poor conductor compared to the crystalline structure of graphite.",
-      "hi": "• <b>विकल्प A (हीरा):</b> हीरा विद्युत का कुचालक है क्योंकि इसमें प्रत्येक कार्बन परमाणु के चारों संयोजी इलेक्ट्रॉन मजबूत सहसंयोजक बंधों में बंधे होते हैं, जिससे विद्युत चालन के लिए कोई मुक्त इलेक्ट्रॉन नहीं बचता।<br>• <b>विकल्प C (फुलरीन):</b> फुलरीन (जैसे C₆₀) अपनी शुद्ध अवस्था में विद्युत के खराब चालक होते हैं क्योंकि उनके इलेक्ट्रॉन बंद पिंजरे जैसी संरचना के भीतर फंसे होते हैं, हालांकि डोपिंग द्वारा इन्हें सुपरकंडक्टर बनाया जा सकता है।<br>• <b>विकल्प D (चारकोल):</b> चारकोल कार्बन का एक अक्रिस्टलीय (amorphous) रूप है जिसकी संरचना अव्यवस्थित होती है और इसमें कई अशुद्धियाँ होती हैं; यह ग्रेफाइट की क्रिस्टलीय संरचना की तुलना में बहुत खराब चालक है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Structure of Graphite:</b> It consists of stacked layers of hexagonal carbon sheets held together by weak Van der Waals forces, making it soft and slippery (used as a dry lubricant).<br>• <b>Hybridization Rule:</b> Diamond is sp³ hybridized (tetrahedral, insulator), while Graphite is sp² hybridized (hexagonal, conductor).<br>• <b>Amorphous Carbon:</b> Forms like coal, coke, and charcoal lack a defined crystalline lattice and do not exhibit the same electrical properties as crystalline allotropes.<br><b>Confusion Killer:</b><br>• <b>Diamond vs Graphite:</b> Diamond is the hardest natural substance (used in cutting tools) and an insulator, whereas Graphite is soft/greasy (used as lubricant) and a conductor. The difference arises solely from the arrangement of carbon atoms and the presence of free electrons.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Graphite as a Metal</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse graphite's conductivity with it being a metal.<br><b>Reality:</b> Graphite is a <b>non-metal</b>; its conductivity is an exception due to its unique sp² structure, not because it is metallic.<br><b>Trap 2: Fullerene Conductivity</b> [SSC / RRB]<br><b>Myth:</b> Assuming all carbon allotropes conduct electricity.<br><b>Reality:</b> Only graphite conducts electricity under normal conditions; diamond and fullerenes do not.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ग्रेफाइट की संरचना:</b> इसमें षट्कोणीय कार्बन परतों की स्टैक्ड लेयर्स होती हैं जो कमजोर वैन डेर वाल्स बलों द्वारा जुड़ी होती हैं, जिससे यह नरम और फिसलन भरा होता है (सूखे स्नेहक के रूप में प्रयुक्त)।<br>• <b>संकरण नियम:</b> हीरा sp³ संकरित (चतुष्फलकीय, कुचालक) होता है, जबकि ग्रेफाइट sp² संकरित (षट्कोणीय, सुचालक) होता है।<br>• <b>अक्रिस्टलीय कार्बन:</b> कोयला, कोक और चारकोल जैसे रूपों में कोई निश्चित क्रिस्टलीय जाली नहीं होती और ये क्रिस्टलीय अपरूपों के समान विद्युत गुण नहीं दिखाते।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>हीरा बनाम ग्रेफाइट:</b> हीरा सबसे कठोर प्राकृतिक पदार्थ (काटने वाले औजारों में प्रयुक्त) और कुचालक है, जबकि ग्रेफाइट नरम/चिकना (स्नेहक के रूप में प्रयुक्त) और सुचालक है। यह अंतर केवल कार्बन परमाणुओं की व्यवस्था और मुक्त इलेक्ट्रॉनों की उपस्थिति के कारण है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: ग्रेफाइट को धातु समझना</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर ग्रेफाइट की चालकता को धातु होने से जोड़ देते हैं।<br><b>सत्य:</b> ग्रेफाइट एक <b>अधातु</b> है; इसकी चालकता इसकी अनूठी sp² संरचना के कारण एक अपवाद है, न कि इसलिए कि यह धातु है।<br><b>ट्रैप 2: फुलरीन की चालकता</b> [SSC / RRB]<br><b>भ्रम:</b> यह मान लेना कि सभी कार्बन अपरूप विद्युत का चालन करते हैं।<br><b>सत्य:</b> सामान्य परिस्थितियों में केवल ग्रेफाइट विद्युत का चालन करता है; हीरा और फुलरीन नहीं।"
-    },
-    "didYouKnow": {
-      "en": "The name 'Graphite' is derived from the Greek word 'graphein', meaning 'to write', because it leaves a dark mark on paper. This property is why it is used in pencil leads, which are actually a mixture of graphite and clay.",
-      "hi": "'ग्रेफाइट' नाम ग्रीक शब्द 'graphein' से आया है, जिसका अर्थ है 'लिखना', क्योंकि यह कागज पर गहरा निशान छोड़ता है। इसी गुण के कारण इसका उपयोग पेंसिल की लीड में किया जाता है, जो वास्तव में ग्रेफाइट और मिट्टी का मिश्रण होती है।"
-    },
-    "subSubject": "Physics"
-  },
-  {
     "id": "q_1796741744223_56",
     "subject": "Science",
-    "topic": "Physics (Sound Waves)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1462,7 +1461,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "q_1796741744223_71",
     "subject": "Science",
-    "topic": "Physics (Electricity & Power)",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1516,7 +1515,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "q_1796741744223_89",
     "subject": "Science",
-    "topic": "Physics (Nuclear Energy)",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-I",
@@ -1570,7 +1569,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_39",
     "subject": "Science",
-    "topic": "Electricity & Resistance",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1627,7 +1626,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_40",
     "subject": "Science",
-    "topic": "Electricity & Power",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1684,7 +1683,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_tre3_11_12_gs_2024_41",
     "subject": "Science",
-    "topic": "Optics & Lenses",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC TRE 3.0 (11-12)",
       "stage": "Class 11-12 (PGT) • Part-II GS",
@@ -1739,67 +1738,10 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "subSubject": "Physics"
   },
   {
-    "id": "bpsc_tre3_11_12_gs_2024_51",
-    "subject": "Science",
-    "topic": "Clean Energy (Green Hydrogen)",
-    "source": {
-      "exam": "BPSC TRE 3.0 (11-12)",
-      "stage": "Class 11-12 (PGT) • Part-II GS",
-      "date": "2024",
-      "shift": "Series E"
-    },
-    "exams": [
-      "BPSC TRE 3.0",
-      "BPSC TRE 3.0 (11-12)"
-    ],
-    "stage": "Class 11-12 (PGT)",
-    "difficulty": "Easy",
-    "year": "2024",
-    "shift": "Series E",
-    "q": {
-      "en": "The process involved in achieving Green Hydrogen is:",
-      "hi": "हरित हाइड्रोजन (Green Hydrogen) प्राप्ति का कौन-सा तरीका है?"
-    },
-    "options": {
-      "en": [
-        "Electrolysis",
-        "Dehydrogenesis",
-        "Dehydration",
-        "More than one of the above",
-        "None of the above"
-      ],
-      "hi": [
-        "इलेक्ट्रोलाइसिस (विद्युत अपघटन)",
-        "डीहाइड्रोजेनेसिस",
-        "निर्जलीकरण",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
-      ]
-    },
-    "correct": 0,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> <b>Electrolysis</b> is a chemical decomposition process in which electric current breaks a compound into simpler substances. Green Hydrogen is specifically defined as hydrogen gas produced by splitting water (H₂O) through electrolysis powered exclusively by <b>renewable energy sources</b> such as solar, wind, hydro, or geothermal electricity—resulting in near-zero greenhouse gas emissions.<br>• <b>Mechanism / Key Facts:</b> The balanced overall reaction is <b>2H₂O (l) + Electrical Energy → 2H₂ (g) + O₂ (g)</b>. Because pure distilled water is a poor conductor of electricity, a small amount of electrolyte (like dilute H₂SO₄ or KOH) is added to carry ions. During electrolysis, <b>hydrogen gas (H₂) is liberated at the negative Cathode</b> via reduction (2H₂O + 2e⁻ → H₂ + 2OH⁻ in alkaline medium), while <b>oxygen gas (O₂) is liberated at the positive Anode</b> via oxidation, in an exact <b>2:1 volume ratio (H₂ : O₂)</b>.<br>• <b>Exam Application:</b> Green Hydrogen is central to decarbonizing hard-to-abate sectors like steel, ammonia/fertilizers, refineries, and heavy transport. Under India's <b>National Green Hydrogen Mission</b> (approved in January 2023), the government targets producing at least <b>5 Million Metric Tonnes (MMT)</b> of green hydrogen annually by 2030, backed by roughly 125 GW of associated renewable energy capacity.",
-      "hi": "• <b>अवधारणा:</b> <b>इलेक्ट्रोलाइसिस (विद्युत अपघटन)</b> वह रासायनिक वियोजन प्रक्रिया है जिसमें विद्युत धारा प्रवाहित करके किसी यौगिक को उसके सरल तत्वों में तोड़ा जाता है। हरित हाइड्रोजन (Green Hydrogen) उस हाइड्रोजन गैस को कहते हैं जिसे केवल <b>नवीकरणीय ऊर्जा स्रोतों</b> (जैसे सौर, पवन, जल या भू-तापीय ऊर्जा) से प्राप्त बिजली द्वारा पानी (H₂O) के विद्युत अपघटन से तैयार किया जाता है, जिससे कार्बन उत्सर्जन लगभग शून्य रहता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इसकी संतुलित अभिक्रिया <b>2H₂O (l) + विद्युत ऊर्जा → 2H₂ (g) + O₂ (g)</b> है। शुद्ध आसुत जल विद्युत का कुचालक होता है, इसलिए चालकता बढ़ाने के लिए उसमें थोड़ा-सा विद्युत अपघट्य (जैसे तनु H₂SO₄ या KOH) मिलाया जाता है। इसमें <b>ऋणात्मक कैथोड (Cathode) पर अपचयन द्वारा हाइड्रोजन (H₂)</b> तथा <b>धनात्मक एनोड (Anode) पर ऑक्सीकरण द्वारा ऑक्सीजन (O₂)</b> गैस निकलती है, और दोनों का आयतन अनुपात ठीक <b>2:1 (H₂ : O₂)</b> होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> हरित हाइड्रोजन का उपयोग इस्पात, उर्वरक (अमोनिया), तेल शोधन और भारी परिवहन जैसे अधिक प्रदूषण वाले क्षेत्रों को कार्बन-मुक्त बनाने में होता है। जनवरी 2023 में स्वीकृत भारत के <b>राष्ट्रीय हरित हाइड्रोजन मिशन</b> के तहत 2030 तक प्रतिवर्ष कम से कम <b>5 मिलियन मीट्रिक टन (MMT)</b> हरित हाइड्रोजन उत्पादन क्षमता और लगभग 125 GW नवीकरणीय ऊर्जा क्षमता का लक्ष्य रखा गया है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option B (Dehydrogenesis):</b> Refers closely to <b>dehydrogenation</b> (removal of hydrogen atoms from an organic molecule) or the action of dehydrogenase enzymes, not splitting water with renewable electricity. <b>PYQ Examples:</b> Converting ethanol into ethanal using a hot Cu catalyst at 573 K, or cellular respiration enzymes transferring H⁺/e⁻ to NAD⁺.<br>• <b>Option C (Dehydration):</b> Means the removal of a water (H₂O) molecule from a compound, which yields unsaturated compounds or anhydrous salts rather than green hydrogen gas. <b>PYQ Examples:</b> Heating ethanol with conc. H₂SO₄ at 443 K (170°C) produces ethene + H₂O, and heating blue vitriol (CuSO₄·5H₂O) turns it white.<br>• <b>Option D (More than one of the above):</b> Does not apply because neither dehydrogenesis/dehydrogenation nor dehydration produces green hydrogen from water using renewable electricity.<br>• <b>Option E (None of the above):</b> Does not apply because Option A (Electrolysis) is the exact standard method used to generate green hydrogen.",
-      "hi": "• <b>विकल्प B (डीहाइड्रोजेनेसिस):</b> यह शब्द मुख्यतः <b>विहाइड्रोजनीकरण (Dehydrogenation)</b>—अर्थात् किसी कार्बनिक अणु से हाइड्रोजन परमाणु हटाने—या डीहाइड्रोजिनेज़ एंज़ाइम की क्रिया से संबंधित है, न कि पानी से हरित हाइड्रोजन बनाने से। <b>PYQ उदाहरण:</b> 573 K पर गर्म तांबे (Cu) उत्प्रेरक से इथेनॉल को इथेनल में बदलना तथा कोशिकीय श्वसन में एंज़ाइम द्वारा H⁺/e⁻ का स्थानांतरण।<br>• <b>विकल्प C (निर्जलीकरण / Dehydration):</b> इसका अर्थ किसी यौगिक से पानी (H₂O) का अणु बाहर निकालना है, जिससे हाइड्रोजन गैस नहीं बल्कि असंतृप्त यौगिक या निर्जल लवण बनता है। <b>PYQ उदाहरण:</b> सांद्र H₂SO₄ के साथ 443 K (170°C) पर इथेनॉल गर्म करने से एथीन + H₂O बनना और नीला थोथा (CuSO₄·5H₂O) गर्म करने पर उसका सफ़ेद पड़ जाना।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> लागू नहीं होता क्योंकि डीहाइड्रोजेनेसिस और निर्जलीकरण दोनों ही नवीकरणीय बिजली से पानी तोड़कर हरित हाइड्रोजन बनाने की विधियाँ नहीं हैं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> लागू नहीं होता क्योंकि विकल्प A (इलेक्ट्रोलाइसिस) हरित हाइड्रोजन उत्पादन की सटीक एवं प्रमाणित प्रक्रिया है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Types of Electrolysers:</b> Commercial green hydrogen primarily uses <b>Alkaline Electrolysers</b> (mature, lower cost, KOH electrolyte), <b>PEM (Proton Exchange Membrane) Electrolysers</b> (compact, rapid response ideal for variable solar/wind power), and <b>SOEC (Solid Oxide Electrolyser Cells)</b> (operate at high temperature for higher efficiency).<br>• <b>Energy Density & Fuel Cell Link:</b> Hydrogen has a very high gravimetric energy density (~120–142 MJ/kg, nearly 3× petrol by mass), and in a <b>Hydrogen Fuel Cell</b>, H₂ reacts with O₂ back into <b>pure water (H₂O) + electricity + heat</b>—the exact reverse of electrolysis.<br>• <b>Global Standards:</b> Under India's official definition (MNRE, 2023), hydrogen qualifies as 'Green' only if its well-to-gate life-cycle emissions do not exceed <b>2 kg CO₂ equivalent per kg of H₂</b> produced.<br><b>Confusion Killer:</b><br>• <b>Green H₂</b> (water electrolysis using renewable solar/wind power — near-zero CO₂) vs <b>Pink H₂</b> (electrolysis using nuclear energy) vs <b>Grey H₂</b> (Steam Methane Reforming of natural gas without carbon capture — most common globally, emits high CO₂) vs <b>Blue H₂</b> (natural gas SMR coupled with Carbon Capture, Utilization & Storage — CCUS) vs <b>Brown/Black H₂</b> (coal gasification — highest emissions) vs <b>Turquoise H₂</b> (methane pyrolysis yielding solid carbon + H₂).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Electrode Polarity & Gas Volume Ratio</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Students swap which gas forms at which electrode or pick a 1:2 ratio for H₂ : O₂.<br><b>Reality:</b> <b>Hydrogen (H₂)</b> always forms at the <b>Cathode (negative electrode)</b> and <b>Oxygen (O₂)</b> at the <b>Anode (positive electrode)</b>, strictly in the <b>2:1 volume ratio</b> (twice as much H₂ as O₂ because every water molecule holds 2 H atoms per 1 O atom).<br><b>Trap 2: Assuming All Electrolysis Produces Green Hydrogen</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants believe any hydrogen made by splitting water is automatically 'Green Hydrogen'.<br><b>Reality:</b> If grid electricity from coal powers the electrolyser, it is still carbon-intensive; only <b>renewable electricity</b> gives <b>Green</b> hydrogen, while <b>nuclear-powered</b> electrolysis produces <b>Pink</b> hydrogen.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>इलेक्ट्रोलाइज़र के प्रकार:</b> व्यावसायिक हरित हाइड्रोजन निर्माण में मुख्यतः <b>एल्कलाइन इलेक्ट्रोलाइज़र</b> (परिपक्व तकनीक, KOH अपघट्य), <b>PEM (प्रोटॉन एक्सचेंज मेम्ब्रेन) इलेक्ट्रोलाइज़र</b> (सौर/पवन ऊर्जा के उतार-चढ़ाव के साथ तेज़ प्रतिक्रिया), और <b>SOEC (सॉलिड ऑक्साइड)</b> (उच्च तापमान पर अधिक दक्षता) का उपयोग होता है।<br>• <b>ऊर्जा घनत्व व फ़्यूल सेल संबंध:</b> द्रव्यमान के अनुसार हाइड्रोजन का ऊर्जा घनत्व बहुत अधिक (~120–142 MJ/kg, पेट्रोल से लगभग 3 गुना) होता है। <b>हाइड्रोजन फ़्यूल सेल</b> में इलेक्ट्रोलाइसिस की ठीक उल्टी क्रिया होती है—H₂ और O₂ मिलकर <b>शुद्ध जल (H₂O), बिजली और ऊष्मा</b> देते हैं।<br>• <b>भारत का मानक:</b> नवीन एवं नवीकरणीय ऊर्जा मंत्रालय (MNRE, 2023) की अधिसूचना के अनुसार, केवल वही हाइड्रोजन 'हरित' मानी जाती है जिसके उत्पादन में उत्सर्जन <b>प्रति 1 किग्रा H₂ पर 2 किग्रा CO₂ समतुल्य</b> से अधिक न हो।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>ग्रीन H₂</b> (नवीकरणीय ऊर्जा से जल का इलेक्ट्रोलाइसिस — लगभग शून्य CO₂) बनाम <b>पिंक H₂</b> (परमाणु ऊर्जा से इलेक्ट्रोलाइसिस) बनाम <b>ग्रे H₂</b> (बिना कार्बन कैप्चर के प्राकृतिक गैस की स्टीम मीथेन रीफॉर्मिंग — सबसे आम व उच्च उत्सर्जन) बनाम <b>ब्लू H₂</b> (प्राकृतिक गैस + कार्बन कैप्चर व स्टोरेज/CCUS) बनाम <b>ब्राउन/ब्लैक H₂</b> (कोयला गैसीकरण — सर्वाधिक उत्सर्जन) बनाम <b>टर्क्वॉइज़ H₂</b> (मीथेन पायरोलिसिस, जिससे ठोस कार्बन व H₂ बनता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: इलेक्ट्रोड पर गैस और आयतन अनुपात का भ्रम</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> छात्र कैथोड व एनोड पर बनने वाली गैसों को उलट देते हैं या H₂ : O₂ अनुपात 1:2 मान लेते हैं।<br><b>सत्य:</b> <b>हाइड्रोजन (H₂)</b> सदैव <b>कैथोड (ऋण इलेक्ट्रोड)</b> पर और <b>ऑक्सीजन (O₂)</b> सदैव <b>एनोड (धन इलेक्ट्रोड)</b> पर निकलती है, और इनका आयतन अनुपात ठीक <b>2:1</b> होता है (क्योंकि H₂O में H के 2 और O का 1 परमाणु होता है)।<br><b>ट्रैप 2: हर इलेक्ट्रोलाइसिस को 'ग्रीन हाइड्रोजन' मान लेना</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> अभ्यर्थी समझते हैं कि पानी तोड़कर बनी कोई भी हाइड्रोजन गैस हरित हाइड्रोजन होती है।<br><b>सत्य:</b> यदि बिजली कोयले से बनी हो तो वह हरित नहीं कहलाती। केवल <b>नवीकरणीय ऊर्जा</b> से बने इलेक्ट्रोलाइसिस से <b>ग्रीन</b>, जबकि <b>परमाणु ऊर्जा</b> के उपयोग से <b>पिंक</b> हाइड्रोजन बनती है।"
-    },
-    "didYouKnow": {
-      "en": "Hydrogen was first isolated in 1766 by Henry Cavendish (who called it 'inflammable air') and named 'hydrogen' ('water-former') by Antoine Lavoisier in 1783. Just 17 years later, in 1800, William Nicholson and Anthony Carlisle used Alessandro Volta's newly invented battery to perform the world's first electrolysis of water—laying the foundation for modern green hydrogen electrolysers.",
-      "hi": "हाइड्रोजन को सबसे पहले 1766 में हेनरी कैवेंडिश ने अलग किया था (और इसे 'ज्वलनशील वायु' कहा था), जबकि 1783 में एंटोनी लैवोज़ियर ने इसे 'हाइड्रोजन' (अर्थात् जल बनाने वाला) नाम दिया। ठीक 17 वर्ष बाद 1800 में विलियम निकोलसन और एंथोनी कार्लिस्ले ने अलेसांद्रो वोल्टा की नई बैटरी की मदद से पहली बार पानी का विद्युत अपघटन कर दिखाया—यही आज के हरित हाइड्रोजन इलेक्ट्रोलाइज़र की नींव बनी।"
-    },
-    "subSubject": "Physics"
-  },
-  {
     "id": "bpsc_aedo_p3_2026_71",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Mechanics & Free Fall (Gravitation)",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1853,7 +1795,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_72",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Thermal Radiation & Black Body",
+    "topic": "Heat & Thermodynamics",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1907,7 +1849,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_73",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Electrostatics & Gauss's Law",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -1961,7 +1903,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_74",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Modern Physics (Photoelectric Effect)",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2015,7 +1957,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_75",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Electromagnetic Waves",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2069,7 +2011,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_76",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Optics & History of Light Theories",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2123,7 +2065,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_77",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Modern & Quantum Physics",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2177,7 +2119,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_78",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Moving Coil Galvanometer, Ammeter & Voltmeter",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2231,7 +2173,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_79",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Nuclear Physics & Radioactivity",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2285,7 +2227,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_80",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Astrophysics & Cosmology (Big Bang Theory)",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2339,7 +2281,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "id": "bpsc_aedo_p3_2026_83",
     "subject": "Science",
     "subSubject": "Physics",
-    "topic": "Ray Optics (Convex Lens Image Formation)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
@@ -2392,7 +2334,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p1_1_1",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "64th BPSC",
       "stage": "Prelims",
@@ -2448,7 +2390,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p1_2_2",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "66th BPSC",
       "stage": "Prelims",
@@ -2504,7 +2446,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p1_3_3",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Re-Exam Prelims",
@@ -2560,7 +2502,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p1_4_4",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -2616,7 +2558,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p1_5_5",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Re-Exam Prelims",
@@ -2672,7 +2614,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p1_6_6",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "64th BPSC",
       "stage": "Prelims",
@@ -2728,7 +2670,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p1_7_7",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "65th BPSC",
       "stage": "Prelims",
@@ -2784,7 +2726,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p1_8_8",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Prelims",
@@ -2840,7 +2782,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p2_1_9",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Prelims",
@@ -2894,7 +2836,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p2_2_10",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "65th BPSC",
       "stage": "Prelims",
@@ -2950,7 +2892,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p2_3_11",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "64th BPSC",
       "stage": "Prelims",
@@ -3006,7 +2948,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p2_4_12",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Prelims",
@@ -3062,7 +3004,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p2_6_14",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "65th BPSC",
       "stage": "Prelims",
@@ -3118,7 +3060,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p2_7_15",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "70th BPSC",
       "stage": "Prelims",
@@ -3172,7 +3114,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p2_8_16",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "66th BPSC Re-Exam",
       "stage": "Prelims",
@@ -3228,7 +3170,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_1_17",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "45th BPSC",
       "stage": "Prelims",
@@ -3282,7 +3224,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_2_18",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "65th BPSC",
       "stage": "Prelims",
@@ -3338,7 +3280,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_3_19",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "45th BPSC",
       "stage": "Prelims",
@@ -3392,7 +3334,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_4_20",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "45th BPSC",
       "stage": "Prelims",
@@ -3446,7 +3388,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_5_21",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "65th BPSC",
       "stage": "Prelims",
@@ -3502,7 +3444,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_6_22",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "45th BPSC",
       "stage": "Prelims",
@@ -3556,7 +3498,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_7_23",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "69th BPSC",
       "stage": "Prelims",
@@ -3610,7 +3552,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_8_24",
     "subject": "Science",
-    "topic": "Units & Measurements",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Prelims",
@@ -3666,7 +3608,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p3_9_1",
     "subject": "Science",
-    "topic": "Measuring Instruments & Scales",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "70th BPSC",
       "stage": "Prelims",
@@ -3720,7 +3662,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p4_1_2",
     "subject": "Science",
-    "topic": "Measuring Instruments & Scales",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "64th BPSC",
       "stage": "Prelims",
@@ -3776,7 +3718,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p4_2_3",
     "subject": "Science",
-    "topic": "Measuring Instruments & Scales",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Prelims",
@@ -3830,7 +3772,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p4_3_4",
     "subject": "Science",
-    "topic": "Measuring Instruments & Scales",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "67th BPSC",
       "stage": "Prelims",
@@ -3886,7 +3828,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p4_4_5",
     "subject": "Science",
-    "topic": "Measuring Instruments & Scales",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "65th BPSC",
       "stage": "Prelims",
@@ -3942,7 +3884,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p4_5_6",
     "subject": "Science",
-    "topic": "Measuring Instruments & Scales",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Prelims",
@@ -3998,7 +3940,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p4_6_7",
     "subject": "Science",
-    "topic": "Measuring Instruments & Scales",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -4054,7 +3996,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p4_7_8",
     "subject": "Science",
-    "topic": "Measuring Instruments & Scales",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -4108,7 +4050,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p5_1_9",
     "subject": "Science",
-    "topic": "Units and Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -4164,7 +4106,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p5_2_10",
     "subject": "Science",
-    "topic": "Units and Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "46th BPSC",
       "stage": "Prelims",
@@ -4218,7 +4160,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p5_3_11",
     "subject": "Science",
-    "topic": "Units and Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "45th BPSC",
       "stage": "Prelims",
@@ -4272,7 +4214,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p5_4_12",
     "subject": "Science",
-    "topic": "Units and Measurements",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Prelims",
@@ -4326,7 +4268,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p5_5_13",
     "subject": "Science",
-    "topic": "Units and Measurements",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -4382,7 +4324,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p5_6_1",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "71st BPSC",
       "stage": "Prelims",
@@ -4436,7 +4378,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p01_05_p5_7_2",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Class 11-12",
@@ -4492,7 +4434,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p1_1_3",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Prelims",
@@ -4548,7 +4490,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p1_2_4",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "July 2024",
@@ -4604,7 +4546,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p1_3_5",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Prelims",
@@ -4660,7 +4602,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p1_4_6",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "July 2024",
@@ -4716,7 +4658,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p1_5_7",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "68th BPSC",
       "stage": "Prelims",
@@ -4772,7 +4714,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p1_6_8",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "68th BPSC",
       "stage": "Prelims",
@@ -4828,7 +4770,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p1_7_9",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "68th BPSC",
       "stage": "Prelims",
@@ -4884,7 +4826,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p2_1_10",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -4940,7 +4882,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p2_2_11",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -4996,7 +4938,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p2_3_12",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5052,7 +4994,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p2_4_13",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "67th BPSC Re-Exam",
       "stage": "Pre",
@@ -5108,7 +5050,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p2_5_14",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -5164,7 +5106,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p2_6_15",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -5218,7 +5160,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p3_1_16",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "71st BPSC",
       "stage": "Prelims",
@@ -5272,7 +5214,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p3_2_17",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Teacher Recruitment Exam",
@@ -5328,7 +5270,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p3_3_1",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "71st BPSC",
       "stage": "Prelims",
@@ -5382,7 +5324,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p3_4_2",
     "subject": "Science",
-    "topic": "Mechanics & Laws of Motion",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "67th BPSC",
       "stage": "Prelims",
@@ -5438,7 +5380,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p4_1_3",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Prelims",
@@ -5494,7 +5436,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p4_2_4",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "69th BPSC",
       "stage": "Prelims",
@@ -5548,7 +5490,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p4_3_5",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "46th BPSC",
       "stage": "Prelims",
@@ -5602,7 +5544,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p4_4_6",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Prelims",
@@ -5658,7 +5600,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p4_5_7",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "67th BPSC",
       "stage": "Prelims",
@@ -5714,7 +5656,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p4_6_8",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Prelims",
@@ -5768,7 +5710,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p4_7_9",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "46th BPSC",
       "stage": "Prelims",
@@ -5822,7 +5764,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p5_1_10",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Class 9th-10th",
@@ -5878,7 +5820,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p5_2_1",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Prelims",
@@ -5934,7 +5876,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p5_4_3",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Class 11th-12th",
@@ -5990,7 +5932,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p5_5_4",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "67th BPSC",
       "stage": "Prelims",
@@ -6046,7 +5988,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p5_6_5",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "39th BPSC",
       "stage": "Prelims",
@@ -6100,7 +6042,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p6_1_2",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -6156,7 +6098,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p6_2_3",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC TRE 1.0",
       "stage": "Teacher (11th-12th)",
@@ -6212,7 +6154,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p6_3_4",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -6268,7 +6210,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p6_4_5",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -6324,7 +6266,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p6_5_6",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -6380,7 +6322,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p6_6_7",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Heat & Thermodynamics",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -6436,7 +6378,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p6_7_1",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "63rd BPSC",
       "stage": "Pre",
@@ -6492,7 +6434,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p7_1_6",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "66th BPSC Re-Exam (Pre)",
@@ -6548,7 +6490,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p7_2_7",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 2.0",
@@ -6604,7 +6546,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p7_3_8",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 2.0",
@@ -6660,7 +6602,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p7_4_9",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "40th BPSC (Pre)",
@@ -6716,7 +6658,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p7_5_10",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "40th BPSC (Pre)",
@@ -6772,7 +6714,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p7_6_11",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC CDPO (Pre)",
@@ -6828,7 +6770,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p8_1_12",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "66th BPSC (Pre)",
@@ -6884,7 +6826,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p8_2_13",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "42nd BPSC (Pre)",
@@ -6938,7 +6880,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p8_3_14",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC BAO",
@@ -6992,7 +6934,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p8_4_15",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "39th BPSC (Pre)",
@@ -7046,7 +6988,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p8_5_16",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 3.0",
@@ -7102,7 +7044,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p8_6_17",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "67th BPSC (Pre)",
@@ -7158,7 +7100,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p8_7_18",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC Re-Exam (Pre)",
@@ -7212,7 +7154,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p8_8_19",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC",
       "stage": "68th BPSC (Pre)",
@@ -7268,7 +7210,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p9_1_20",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "9th-10th",
@@ -7324,7 +7266,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p9_2_21",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -7380,7 +7322,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p9_3_22",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "11th-12th",
@@ -7436,7 +7378,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p9_4_23",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -7492,7 +7434,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p9_5_24",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -7546,7 +7488,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p9_6_25",
     "subject": "Science",
-    "topic": "Chemistry (Metals & Alloys)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -7600,7 +7542,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p10_1_26",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "70th BPSC Re-Exam",
       "stage": "Prelims",
@@ -7654,7 +7596,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p10_2_27",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "41st BPSC",
       "stage": "Prelims",
@@ -7708,7 +7650,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p10_3_28",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "65th BPSC Re-Exam",
       "stage": "Prelims",
@@ -7764,7 +7706,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p10_4_29",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "71st BPSC",
       "stage": "Prelims",
@@ -7818,7 +7760,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p10_5_30",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -7874,7 +7816,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p10_6_31",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Prelims",
@@ -7930,7 +7872,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p10_7_32",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "44th BPSC",
       "stage": "Prelims",
@@ -7984,7 +7926,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p11_1_33",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Prelims",
@@ -8040,7 +7982,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p11_2_34",
     "subject": "Science",
-    "topic": "Optics",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam Prelims",
@@ -8756,7 +8698,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p13_1_1",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8810,7 +8752,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p13_2_2",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -8864,7 +8806,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p14_1_3",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -8920,7 +8862,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p14_2_4",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -8974,7 +8916,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p14_3_5",
     "subject": "Science",
-    "topic": "Chemistry (X-Rays)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "43rd BPSC",
       "stage": "Pre",
@@ -9028,7 +8970,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p14_4_6",
     "subject": "Science",
-    "topic": "Chemistry (X-Rays)",
+    "topic": "Optics (Light, Mirrors & Lenses)",
     "source": {
       "exam": "70th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9082,7 +9024,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p14_5_1",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "68th BPSC",
       "stage": "Pre",
@@ -9138,7 +9080,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p14_6_2",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "66th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9194,7 +9136,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p14_7_3",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -9250,7 +9192,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p15_1_4",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9306,7 +9248,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p15_2_5",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9362,7 +9304,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p15_3_6",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9418,7 +9360,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p15_4_7",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC",
       "stage": "Re-Exam (Pre)",
@@ -9474,7 +9416,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p15_5_8",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9530,7 +9472,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p15_6_9",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -9586,7 +9528,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p16_1_10",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -9640,7 +9582,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p16_2_11",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -9696,7 +9638,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p16_3_1",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9750,7 +9692,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p16_4_2",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -9804,7 +9746,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p16_5_3",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "65th BPSC",
       "stage": "Pre",
@@ -9860,7 +9802,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p16_6_4",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -9914,7 +9856,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p16_7_5",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "41st BPSC",
       "stage": "Pre",
@@ -9968,7 +9910,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p16_8_6",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "66th BPSC",
       "stage": "Pre",
@@ -10024,7 +9966,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p17_2_8",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10078,7 +10020,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p17_3_9",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10132,7 +10074,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p17_4_10",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10186,7 +10128,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p17_5_11",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Work, Energy, Power & Properties of Matter",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10240,7 +10182,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p17_6_12",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10294,7 +10236,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p17_7_13",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10348,7 +10290,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p17_8_14",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -10404,7 +10346,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p18_1_15",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "69th BPSC",
       "stage": "Pre",
@@ -10458,7 +10400,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p18_2_16",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -10512,7 +10454,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p18_3_17",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "47th BPSC",
       "stage": "Pre",
@@ -10566,7 +10508,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p18_4_18",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -10622,7 +10564,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p18_5_19",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -10678,7 +10620,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p18_6_20",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "71st BPSC",
       "stage": "Pre",
@@ -10732,7 +10674,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p18_7_21",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "46th BPSC",
       "stage": "Pre",
@@ -10786,7 +10728,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p19_1_22",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC TRE 3.0",
       "stage": "Pre",
@@ -10842,7 +10784,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p19_2_23",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "67th BPSC",
       "stage": "Re-Exam (Pre)",
@@ -10898,7 +10840,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p19_3_24",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -10952,7 +10894,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p19_4_25",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -11008,7 +10950,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p19_5_26",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11064,7 +11006,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p19_6_27",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11120,7 +11062,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p19_7_28",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "44th BPSC",
       "stage": "Pre",
@@ -11174,7 +11116,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p20_1_29",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "40th BPSC (Pre)",
@@ -11282,7 +11224,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p20_3_31",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 3.0",
@@ -11338,7 +11280,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p20_4_32",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 3.0",
@@ -11394,7 +11336,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p20_5_1",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "71st BPSC (Pre)",
@@ -11448,7 +11390,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p20_6_2",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC (Pre)",
@@ -11502,7 +11444,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p20_7_3",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 3.0",
@@ -11558,7 +11500,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p21_1_4",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11612,7 +11554,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p21_2_5",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Electronics, Semiconductors & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "BAO",
@@ -11666,7 +11608,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p21_3_6",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Electronics, Semiconductors & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11720,7 +11662,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p21_4_7",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Electronics, Semiconductors & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11774,7 +11716,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p21_5_8",
     "subject": "Science",
-    "topic": "Chemistry (Allotropes of Carbon)",
+    "topic": "Electronics, Semiconductors & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -11828,7 +11770,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p21_6_9",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "TRE 3.0",
@@ -11884,7 +11826,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p22_1_10",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -11940,7 +11882,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p22_4_1",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "39th BPSC",
       "stage": "Pre",
@@ -11994,7 +11936,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p22_5_2",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12050,7 +11992,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p22_6_3",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "67th BPSC",
       "stage": "Pre",
@@ -12106,7 +12048,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p22_8_5",
     "subject": "Science",
-    "topic": "Chemistry (X-Rays)",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -12162,7 +12104,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_1_6",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC",
       "stage": "68th BPSC (Pre)",
@@ -12218,7 +12160,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_2_7",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC",
       "stage": "40th BPSC (Pre)",
@@ -12272,7 +12214,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_3_8",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC",
       "stage": "45th BPSC (Pre)",
@@ -12326,7 +12268,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p23_4_9",
     "subject": "Science",
-    "topic": "Atomic Theory",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 1.0",
@@ -12382,7 +12324,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p24_7_1",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -12436,7 +12378,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p25_1_2",
     "subject": "Science",
-    "topic": "Nobel Prize & Science",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "42nd BPSC",
       "stage": "Pre",
@@ -12490,7 +12432,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p25_2_3",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "BPSC BAO",
       "stage": "Pre",
@@ -12544,7 +12486,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p25_3_4",
     "subject": "Science",
-    "topic": "Nobel Prize & Science",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "64th BPSC",
       "stage": "Pre",
@@ -12600,7 +12542,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p25_4_5",
     "subject": "Science",
-    "topic": "Atomic Theory",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12656,7 +12598,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p25_5_6",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -12710,7 +12652,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p25_6_7",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Physics in Everyday Life & Famous Scientists",
     "source": {
       "exam": "45th BPSC",
       "stage": "Pre",
@@ -12764,7 +12706,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p25_7_8",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Electronics, Semiconductors & Communication",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12818,7 +12760,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p26_1_2",
     "subject": "Science",
-    "topic": "Atmosphere & Winds",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Teacher/Headmaster",
@@ -12874,7 +12816,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p26_3_4",
     "subject": "Science",
-    "topic": "Atmosphere & Winds",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -12930,7 +12872,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p26_5_6",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Units, Measurement & Scientific Instruments",
     "source": {
       "exam": "70th BPSC",
       "stage": "Pre",
@@ -12986,7 +12928,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p26_6_7",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13042,7 +12984,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p27_1_8",
     "subject": "Science",
-    "topic": "Mechanics",
+    "topic": "Mechanics, Motion, Force & Gravitation",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC (Pre)",
@@ -13096,7 +13038,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p27_2_9",
     "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC BAO",
@@ -13150,7 +13092,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p27_5_12",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Electronics, Semiconductors & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC TRE 1.0",
@@ -13206,7 +13148,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p27_6_13",
     "subject": "Science",
-    "topic": "Science & Tech",
+    "topic": "Electronics, Semiconductors & Communication",
     "source": {
       "exam": "BPSC",
       "stage": "65th BPSC Re-Exam (Pre)",
@@ -13262,7 +13204,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p27_7_14",
     "subject": "Science",
-    "topic": "Chemistry",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "70th BPSC Re-Exam (Pre)",
@@ -13314,117 +13256,9 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "subSubject": "Physics"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p28_2_16",
-    "subject": "Science",
-    "topic": "Atomic Structure",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1992",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1992",
-    "shift": "",
-    "q": {
-      "en": "The father of the Indian program in atomic energy is-",
-      "hi": "परमाणु ऊर्जा में भारतीय कार्यक्रम के जनक हैं-"
-    },
-    "options": {
-      "en": [
-        "S. A. Bose",
-        "H. J. Bhabha",
-        "S. Chandrasekhar",
-        "S. S. Bhatnagar"
-      ],
-      "hi": [
-        "एस. ए. बोस",
-        "एच. जे. भाभा",
-        "एस. चंद्रशेखर",
-        "एस. एस. भटनागर"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Dr. Homi Jehangir Bhabha is universally recognized as the founding father of India's nuclear energy program, having conceptualized and architected the nation's ambitious three-stage nuclear power strategy.<br>• <b>Mechanism / Key Facts:</b> He served as the founding Chairman of the Atomic Energy Commission (AEC), established on August 10, 1948, and was the primary driving force behind the establishment of the Tata Institute of Fundamental Research (TIFR) in 1945 and the Atomic Energy Establishment, Trombay (AEET), which was later renamed the Bhabha Atomic Research Centre (BARC) in his honor.<br>• <b>Exam Application:</b> This is a foundational static GK question frequently repeated across BPSC and State PCS exams. BPSC aspirants must note that Bhabha's visionary three-stage nuclear program aimed to utilize India's vast domestic thorium reserves (stage three) by leveraging natural uranium and plutonium in the initial stages.",
-      "hi": "• <b>अवधारणा:</b> डॉ. होमी जहांगीर भाभा को भारत के परमाणु ऊर्जा कार्यक्रम का संस्थापक जनक माना जाता है, जिन्होंने देश की महत्वाकांक्षी त्रि-स्तरीय परमाणु ऊर्जा रणनीति की रूपरेखा तैयार की थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> उन्होंने 10 अगस्त 1948 को स्थापित परमाणु ऊर्जा आयोग (AEC) के संस्थापक अध्यक्ष के रूप में कार्य किया, और 1945 में टाटा इंस्टीट्यूट ऑफ फंडामेंटल रिसर्च (TIFR) तथा ट्रॉम्बे स्थित परमाणु ऊर्जा स्थापना (जिसे बाद में उनके सम्मान में भाभा परमाणु अनुसंधान केंद्र - BARC नाम दिया गया) की स्थापना में मुख्य भूमिका निभाई।<br>• <b>परीक्षा अनुप्रयोग:</b> यह एक बुनियादी स्टेटिक GK प्रश्न है जो BPSC और राज्य PCS परीक्षाओं में बार-बार पूछा जाता है। BPSC अभ्यर्थियों को यह ध्यान रखना चाहिए कि भाभा के त्रि-स्तरीय परमाणु कार्यक्रम का उद्देश्य प्रारंभिक चरणों में प्राकृतिक यूरेनियम और प्लूटो़नियम का उपयोग करके भारत के विशाल घरेलू थोरियम भंडार (तीसरे चरण) का दोहन करना था।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (S. A. Bose):</b> Satyendra Nath Bose was a legendary physicist renowned for his ground-breaking work in quantum mechanics, specifically collaborating with Albert Einstein to formulate Bose-Einstein Statistics and predicting Bosons. <b>PYQ Example:</b> Frequently asked in BPSC and SSC regarding the discovery of the God Particle (Higgs Boson) and Bose-Einstein condensate.<br>• <b>Option C (S. Chandrasekhar):</b> Subrahmanyan Chandrasekhar was an astrophysicist renowned for his mathematical theory on the evolution and structure of stars, calculating the maximum mass limit for a white dwarf star known as the Chandrasekhar Limit (approx. 1.44 times the solar mass), for which he won the 1983 Nobel Prize in Physics. <b>PYQ Example:</b> Regularly featured in CDS and NDA physics/astronomy sections.<br>• <b>Option D (S. S. Bhatnagar):</b> Dr. Shanti Swaroop Bhatnagar was an eminent chemist and the principal founder of India's Council of Scientific and Industrial Research (CSIR) laboratories, serving as its first Director-General. <b>PYQ Example:</b> Standard question in Indian scientific history and science-tech governance exams.",
-      "hi": "• <b>विकल्प A (एस. ए. बोस):</b> सत्येंद्र नाथ बोस क्वांटम मैकेनिक्स के महान भौतिक विज्ञानी थे, जिन्होंने अल्बर्ट आइंस्टीन के साथ मिलकर बोस-आइंस्टीन सांख्यिकी (Statistics) तैयार की और बोसॉन कणों की भविष्यवाणी की। <b>PYQ उदाहरण:</b> BPSC और SSC में 'हिग्स बोसॉन' (गॉड पार्टिकल) और बोस-आइंस्टीन संघनन के संदर्भ में अक्सर पूछा जाता है।<br>• <b>विकल्प C (एस. चंद्रशेखर):</b> सुब्रह्मण्यन चंद्रशेखर एक खगोलीय भौतिक विज्ञानी थे जो श्वेत वामन (White Dwarf) तारों की सीमा और उनके विकास पर गणितीय सिद्धांत के लिए जाने जाते हैं। उन्होंने 'चंद्रशेखर सीमा' (लगभग 1.44 सौर द्रव्यमान) की खोज की जिसके लिए उन्हें 1983 में भौतिकी का नोबेल पुरस्कार मिला। <b>PYQ उदाहरण:</b> CDS और NDA की भौतिकी/खगोल विज्ञान परीक्षा में नियमित रूप से आता है।<br>• <b>विकल्प D (एस. एस. भटनागर):</b> डॉ. शांति स्वरूप भटनागर एक प्रसिद्ध रसायनज्ञ थे और भारत की वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद (CSIR) प्रयोगशालाओं के प्रमुख संस्थापक और इसके पहले महानिदेशक थे। <b>PYQ उदाहरण:</b> भारतीय वैज्ञानिक इतिहास और विज्ञान-प्रौद्योगिकी प्रशासन की परीक्षाओं का एक मानक प्रश्न।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Stage Nuclear Power Program:</b> Formulated by H. J. Bhabha, it comprises: Stage 1 (Pressurized Heavy Water Reactors using natural uranium), Stage 2 (Fast Breeder Reactors using plutonium-239), and Stage 3 (Thorium-Uranium-233 reactors).<br>• <b>Establishment Milestones:</b> Atomic Energy Commission (AEC) was formed in August 1948 under the Department of Scientific Research; later, the Department of Atomic Energy (DAE) was established in August 1954 directly under the Prime Minister's Office.<br>• <b>BARC Re-naming:</b> AEET (Atomic Energy Establishment, Trombay) was renamed as Bhabha Atomic Research Centre (BARC) on January 12, 1967, following Dr. Bhabha's tragic death in a plane crash in 1966.<br><b>Confusion Killer:</b><br>• <b>H. J. Bhabha</b> (Father of Indian Nuclear Energy Program, AEC Chairman, BARC founder) vs <b>Dr. Vikram Sarabhai</b> (Father of Indian Space Program, ISRO founder, physical research pioneer) vs <b>Dr. A.P.J. Abdul Kalam</b> (Architect of India's Integrated Guided Missile Development Program - IGMDP).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Nuclear Energy vs Space Program Founder</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants confuse Homi J. Bhabha with Vikram Sarabhai, incorrectly attributing the atomic energy program to Sarabhai or vice-versa.<br><b>Reality:</b> Bhabha spearheaded nuclear energy (AEC/BARC), while Sarabhai pioneered the space program (ISRO/INCOSPAR).<br><b>Trap 2: First Nuclear Reactor vs First Atomic Program Founder</b> [BPSC / RRB]<br><b>Myth:</b> Students often mix up Dr. H. J. Bhabha with the scientists who built 'Apsara', India's first nuclear research reactor.<br><b>Reality:</b> While Bhabha was the institutional father of the program, 'Apsara' (commissioned in 1956 at Trombay) was designed and built with assistance from the UK, though entirely under Bhabha's vision.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>त्रि-स्तरीय परमाणु ऊर्जा कार्यक्रम:</b> एच. जे. भाभा द्वारा तैयार इस कार्यक्रम में शामिल हैं: चरण 1 (प्राकृतिक यूरेनियम का उपयोग करने वाले PHWR), चरण 2 (प्लूटोनियम-239 का उपयोग करने वाले फास्ट ब्रीडर रिएक्टर), और चरण 3 (थोरियम आधारित यूरेनियम-233 रिएक्टर)।<br>• <b>स्थापना के मील के पत्थर:</b> परमाणु ऊर्जा आयोग (AEC) की स्थापना अगस्त 1948 में वैज्ञानिक अनुसंधान विभाग के तहत हुई थी; बाद में अगस्त 1954 में सीधे प्रधानमंत्री कार्यालय के अधीन परमाणु ऊर्जा विभाग (DAE) बनाया गया।<br>• <b>BARC का नामकरण:</b> 1966 में एक विमान दुर्घटना में डॉ. भाभा की असामयिक मृत्यु के बाद 12 जनवरी 1967 को ट्रॉम्बे स्थित परमाणु ऊर्जा स्थापना (AEET) का नाम बदलकर भाभा परमाणु अनुसंधान केंद्र (BARC) कर दिया गया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>एच. जे. भाभा</b> (भारतीय परमाणु ऊर्जा कार्यक्रम के जनक, AEC अध्यक्ष, BARC संस्थापक) बनाम <b>डॉ. विक्रम साराभाई</b> (भारतीय अंतरिक्ष कार्यक्रम के जनक, ISRO संस्थापक) बनाम <b>डॉ. ए.पी.जे. अब्दुल कलाम</b> (भारत के एकीकृत निर्देशित मिसाइल विकास कार्यक्रम - IGMDP के वास्तुकार)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: परमाणु ऊर्जा बनाम अंतरिक्ष कार्यक्रम के जनक</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी होमी जे. भाभा को विक्रम साराभाई के साथ भ्रमित कर देते हैं और परमाणु कार्यक्रम का श्रेय गलती से साराभाई को दे देते हैं।<br><b>सत्य:</b> भाभा ने परमाणु ऊर्जा (AEC/BARC) का नेतृत्व किया, जबकि साराभाई ने अंतरिक्ष कार्यक्रम (ISRO/INCOSPAR) की शुरुआत की।<br><b>ट्रैप 2: प्रथम परमाणु रिएक्टर बनाम परमाणु कार्यक्रम के जनक</b> [BPSC / RRB]<br><b>भ्रम:</b> छात्र डॉ. एच. जे. भाभा को 'अप्सरा' (भारत के पहले परमाणु अनुसंधान रिएक्टर) को डिजाइन करने वाले वैज्ञानिकों से मिला देते हैं।<br><b>सत्य:</b> हालांकि भाभा इस कार्यक्रम के संस्थागत जनक थे, लेकिन 'अप्सरा' (जिसे 1956 में ट्रॉम्बे में चालू किया गया था) को ब्रिटेन के सहयोग से डिजाइन और निर्मित किया गया था, पर इसकी पूरी परिकल्पना भाभा की ही थी।"
-    },
-    "didYouKnow": {
-      "en": "Dr. Homi J. Bhabha was not only a brilliant nuclear physicist who studied at Cambridge but also an accomplished classical music connoisseur, a fine painter, and a key patron of the arts who personally curated the exquisite collection of contemporary Indian art at TIFR.",
-      "hi": "डॉ. होमी जे. भाभा कैंब्रिज से अध्ययन करने वाले एक मेधावी परमाणु भौतिक विज्ञानी तो थे ही, साथ ही वे एक कुशल शास्त्रीय संगीत प्रेमी, उत्कृष्ट चित्रकार और कला के बड़े संरक्षक भी थे, जिन्होंने TIFR में समकालीन भारतीय कला के बेहतरीन संग्रह को खुद संजोया था।"
-    },
-    "subSubject": "Physics"
-  },
-  {
-    "id": "bpsc_ghatnachakra_science_p06_98_p28_3_17",
-    "subject": "Science",
-    "topic": "Chemistry",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1994",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1994",
-    "shift": "",
-    "q": {
-      "en": "In using atomic power for peaceful purposes, India is far ahead of which country?",
-      "hi": "शांति उद्देश्यों हेतु परमाणु शक्ति का उपयोग करने में भारत किस देश से बहुत ही ज्यादा आगे है?"
-    },
-    "options": {
-      "en": [
-        "China",
-        "Pakistan",
-        "France",
-        "England"
-      ],
-      "hi": [
-        "चीन",
-        "पाकिस्तान",
-        "फ्रांस",
-        "इंग्लैंड"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> India's nuclear energy program was systematically initiated with the establishment of the Atomic Energy Commission (AEC) in August 1948 under the visionary leadership of Homi J. Bhabha, explicitly prioritizing peaceful nation-building over weaponization.<br>• <b>Mechanism / Key Facts:</b> India established operational nuclear reactors decades ahead of regional peers, commissioning Asia's first nuclear reactor, Apsara, in 1956 at Trombay, followed by advanced research facilities like CIRUS (1960) and Dhruva (1985), whereas Pakistan's nuclear program began much later with the Karachi Nuclear Power Plant (KANUPP) in 1972.<br>• <b>Exam Application:</b> In historical and geopolitical objective questions asked in state commissions like BPSC, India's technological, infrastructural, and medical isotope production capacity in atomic energy has consistently placed it far ahead of Pakistan in peaceful applications.",
-      "hi": "• <b>अवधारणा:</b> भारत के परमाणु ऊर्जा कार्यक्रम की शुरुआत होमी जे. भाबा के दूरदर्शी नेतृत्व में अगस्त 1948 में परमाणु ऊर्जा आयोग (AEC) की स्थापना के साथ हुई थी, जिसमें हथियारों के बजाय शांतिपूर्ण राष्ट्र-निर्माण को प्राथमिकता दी गई थी।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारत ने क्षेत्रीय पड़ोसियों से दशकों पहले परमाणु रिएक्टर चालू किए, जिसमें 1956 में ट्रॉम्बे में एशिया का पहला परमाणु रिएक्टर 'अप्सरा' शामिल था, जिसके बाद CIRUS (1960) और ध्रुवा (1985) जैसे उन्नत अनुसंधान केंद्र बने, जबकि पाकिस्तान का परमाणु कार्यक्रम 1972 में कराची परमाणु ऊर्जा संयंत्र (KANUPP) के साथ काफी बाद में शुरू हुआ।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC जैसे राज्य आयोगों में पूछे जाने वाले ऐतिहासिक और भू-राजनीतिक वस्तुनिष्ठ प्रश्नों में, शांतिपूर्ण अनुप्रयोगों में परमाणु ऊर्जा के क्षेत्र में भारत की तकनीकी, ढांचागत और चिकित्सा समस्थानिक उत्पादन क्षमता इसे पाकिस्तान से काफी आगे रखती है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (China):</b> China developed its nuclear program earlier than India, detonating its first nuclear device (Test 596) in October 1964, and possesses a vast, advanced nuclear infrastructure that places it ahead of India in overall scale, making it incorrect here.<br>• <b>Option C (France):</b> France is a global pioneer in nuclear energy, generating over 70% of its domestic electricity from nuclear power plants and exporting advanced civil reactor technology worldwide, meaning India is not ahead of France.<br>• <b>Option D (England):</b> The United Kingdom opened the world's first commercial nuclear power station (Calder Hall) in 1956 and has an advanced nuclear legacy, so India is not historically ahead of England in peaceful atomic power utilization.",
-      "hi": "• <b>विकल्प A (चीन):</b> चीन ने भारत से पहले अपना परमाणु कार्यक्रम विकसित किया, अक्टूबर 1964 में अपना पहला परमाणु उपकरण (टेस्ट 596) विस्फोटित किया, और उसके पास एक विशाल और उन्नत परमाणु बुनियादी ढांचा है जो कुल पैमाने पर उसे भारत से आगे रखता है, इसलिए यह गलत है।<br>• <b>विकल्प C (फ्रांस):</b> फ्रांस परमाणु ऊर्जा के क्षेत्र में एक वैश्विक अग्रणी देश है, जो अपने घरेलू बिजली का 70% से अधिक परमाणु ऊर्जा संयंत्रों से पैदा करता है और दुनिया भर में उन्नत नागरिक रिएक्टर तकनीक निर्यात करता है, यानी भारत फ्रांस से आगे नहीं है।<br>• <b>विकल्प D (इंग्लैंड):</b> यूनाइटेड किंगडम ने 1956 में दुनिया का पहला व्यावसायिक परमाणु ऊर्जा स्टेशन (काल्डर हॉल) खोला था और उसकी एक उन्नत परमाणु विरासत है, इसलिए भारत शांतिपूर्ण परमाणु ऊर्जा उपयोग में इंग्लैंड से ऐतिहासिक रूप से आगे नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Three-Stage Nuclear Power Programme:</b> Conceived by Homi Bhabha to secure India's energy independence, utilizing Thorium reserves through Pressurized Heavy Water Reactors (PHWRs), Fast Breeder Reactors (FBRs), and Advanced Heavy Water Reactors (AHWRs).<br>• <b>Key Nuclear Research Facilities:</b> Bhabha Atomic Research Centre (BARC) in Mumbai is the premier multidisciplinary research center, while Indira Gandhi Centre for Atomic Research (IGCAR) in Kalpakkam focuses on fast breeder technology.<br>• <b>Civilian Nuclear Agreement:</b> The landmark India-US Civil Nuclear Agreement (2008) and subsequent waivers from the Nuclear Suppliers Group (NSG) integrated India into international atomic commerce for peaceful energy.<br><b>Confusion Killer:</b><br>• <b>Peaceful Nuclear Technology vs Weaponization Capacity:</b> While questions from older exams highlight India's historical lead over Pakistan in peaceful uses (isotopes for cancer therapy, agricultural irradiation, and power), both nations achieved overt military nuclear weapon capabilities by May 1998 (Pokhran-II vs Chagai-I).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Regional Comparison with Global Leaders</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume India is lagging behind all neighboring nations in nuclear technology due to geopolitical headlines.<br><b>Reality:</b> While China is far ahead globally, India has historically maintained a robust lead over Pakistan in civil nuclear research, radioisotope production, and power generation capacity.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>त्रि-चरणीय परमाणु ऊर्जा कार्यक्रम:</b> होमी भाबा द्वारा भारत की ऊर्जा स्वतंत्रता सुनिश्चित करने के लिए परिकल्पित, जिसमें दबावयुक्त भारी पानी रिएक्टर (PHWR), फास्ट ब्रीडर रिएक्टर (FBR), और उन्नत भारी पानी रिएक्टर (AHWR) के माध्यम से थोरियम भंडार का उपयोग किया जाता है।<br>• <b>प्रमुख परमाणु अनुसंधान केंद्र:</b> मुंबई में भाभा परमाणु अनुसंधान केंद्र (BARC) प्रमुख बहु-विषयक अनुसंधान केंद्र है, जबकि कल्पक्कम में इंदिरा गांधी परमाणु अनुसंधान केंद्र (IGCAR) फास्ट ब्रीडर तकनीक पर केंद्रित है।<br>• <b>नागरिक परमाणु समझौता:</b> ऐतिहासिक भारत-अमेरिका नागरिक परमाणु समझौता (2008) और परमाणु आपूर्तिकर्ता समूह (NSG) से छूट ने शांतिपूर्ण ऊर्जा के लिए भारत को अंतरराष्ट्रीय परमाणु व्यापार में एकीकृत किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>शांतिपूर्ण परमाणु तकनीक बनाम हथियार क्षमता:</b> जबकि पुरानी परीक्षाओं के प्रश्न शांतिपूर्ण उपयोग (कैंसर के इलाज के लिए समस्थानिक, कृषि विकिरण और बिजली) में पाकिस्तान पर भारत की ऐतिहासिक बढ़त को उजागर करते हैं, दोनों देशों ने मई 1998 तक स्पष्ट सैन्य परमाणु हथियार क्षमता हासिल कर ली थी (पोखरण-II बनाम चगाई-I)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्षेत्रीय तुलना को वैश्विक नेताओं के साथ मिलाना</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र भू-राजनीतिक सुर्खियों के कारण यह मान लेते हैं कि भारत परमाणु तकनीक में अपने सभी पड़ोसी देशों से पीछे है।<br><b>सत्य:</b> जबकि चीन वैश्विक स्तर पर बहुत आगे है, भारत ने ऐतिहासिक रूप से नागरिक परमाणु अनुसंधान, रेडियो आइसोटोप उत्पादन और बिजली उत्पादन क्षमता में पाकिस्तान पर मजबूत बढ़त बनाए रखी है।"
-    },
-    "didYouKnow": {
-      "en": "India's first nuclear reactor, Apsara, achieved criticality on August 4, 1956, and was entirely designed and built with Indian expertise alongside British assistance, marking a major milestone that positioned India as a pioneer of nuclear science in the developing world.",
-      "hi": "भारत का पहला परमाणु रिएक्टर, अप्सरा, 4 अगस्त 1956 को क्रियाशील हुआ था और इसे ब्रिटिश सहायता के साथ पूरी तरह से भारतीय विशेषज्ञता द्वारा डिजाइन और निर्मित किया गया था, जो एक बड़ा मील का पत्थर था जिसने विकासशील दुनिया में भारत को परमाणु विज्ञान के अग्रदूत के रूप में स्थापित किया।"
-    },
-    "subSubject": "Physics"
-  },
-  {
     "id": "bpsc_ghatnachakra_science_p06_98_p32_3_24",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "School Teacher/Headmaster",
@@ -13480,7 +13314,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p47_2_1",
     "subject": "Science",
-    "topic": "Atomic Structure",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC TRE 2.0",
       "stage": "Pre",
@@ -13536,7 +13370,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p58_4_6",
     "subject": "Science",
-    "topic": "Chemistry (X-Rays)",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC CDPO",
       "stage": "Pre",
@@ -13592,7 +13426,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p88_7_3",
     "subject": "Science",
-    "topic": "Chemistry (X-Rays)",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "56th to 59th BPSC",
       "stage": "Pre",
@@ -13646,7 +13480,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p89_6_1",
     "subject": "Science",
-    "topic": "Chemistry (X-Rays)",
+    "topic": "Modern Physics, Radioactivity & Nuclear Energy",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13702,7 +13536,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p91_3_4",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Waves & Sound",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13758,7 +13592,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_7_23",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Heat & Thermodynamics",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13814,7 +13648,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p93_8_24",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Heat & Thermodynamics",
     "source": {
       "exam": "BPSC",
       "stage": "Pre",
@@ -13862,168 +13696,6 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
     "didYouKnow": {
       "en": "In 1800, astronomer William Herschel passed sunlight through a glass prism and placed thermometers inside each colour band to measure their heat. To his astonishment, the thermometer sitting just beyond the red band—in completely invisible light—recorded the highest temperature of all, revealing the hidden world of infrared ('below red') thermal radiation.",
       "hi": "1800 में खगोलशास्त्री विलियम हर्शेल ने सूर्य के प्रकाश को एक काँच के प्रिज्म से गुजारा और प्रत्येक रंग की गर्मी मापने के लिए वहाँ थर्मामीटर रखे। वे यह देखकर चकित रह गए कि सबसे अधिक तापमान लाल रंग की पट्टी के ठीक बाहर—पूरी तरह अदृश्य स्थान पर रखे थर्मामीटर में दर्ज हुआ, जिससे अदृश्य अवरक्त (Infrared / 'लाल के नीचे') ऊष्मा विकिरण की खोज हुई।"
-    },
-    "subSubject": "Physics"
-  },
-  {
-    "id": "gc_geography_p45_1_3",
-    "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1997-98",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "1997",
-    "shift": "",
-    "q": {
-      "en": "Energy on the Sun is generated by-",
-      "hi": "सूर्य पर ऊर्जा का निर्माण होता है-"
-    },
-    "options": {
-      "en": [
-        "Nuclear fission",
-        "Nuclear fusion",
-        "Oxidation reactions",
-        "Reduction reactions"
-      ],
-      "hi": [
-        "नाभिकीय विखंडन द्वारा",
-        "नाभिकीय संलयन द्वारा",
-        "ऑक्सीकरण अभिक्रियाओं द्वारा",
-        "अवकरण अभिक्रियाओं द्वारा"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept:</b> Nuclear fusion is a nuclear reaction in which two or more atomic nuclei come together to form one or more different atomic nuclei and subatomic particles, releasing enormous amounts of energy due to mass defect (Einstein's mass-energy equivalence E=mc^2).<br>• <b>Mechanism / Key Facts:</b> In the core of the Sun (at temperatures around 1.5 x 10⁷ °C and immense pressure), hydrogen nuclei (protons) undergo the Proton-Proton chain reaction, fusing four hydrogen nuclei (¹H) to form one helium nucleus (⁴He), converting nearly 0.7% of the mass into pure radiant energy.<br>• <b>Exam Application:</b> This process powers not only the Sun and all main-sequence stars but also hydrogen bombs (uncontrolled fusion), whereas controlled nuclear fusion is being researched for clean energy via reactors like ITER and tokamaks.",
-      "hi": "• <b>अवधारणा:</b> नाभिकीय संलयन (Nuclear Fusion) एक ऐसी नाभिकीय प्रतिक्रिया है जिसमें दो या दो से अधिक हल्के परमाणु नाभिक आपस में मिलकर एक भारी नाभिक का निर्माण करते हैं और आइंस्टीन के द्रव्यमान-ऊर्जा समीकरण (E=mc^2) के अनुसार भारी मात्रा में ऊर्जा मुक्त होती है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सूर्य के क्रोड (Core) में लगभग 1.5 x 10⁷ °C के अत्यधिक तापमान और दाब पर प्रोटॉन-प्रोटॉन श्रृंखला अभिक्रिया चलती है, जिसमें हाइड्रोजन के चार नाभिक (प्रोटॉन) मिलकर एक हीलियम नाभिक (⁴He) का निर्माण करते हैं, और द्रव्यमान का लगभग 0.7% हिस्सा ऊर्जा में बदल जाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्रक्रिया न केवल सूर्य और अन्य तारों की ऊर्जा का स्रोत है बल्कि हाइड्रोजन बम (अनियंत्रित संलयन) का भी आधार है, जबकि नियंत्रित संलयन पर आधारित ऊर्जा प्राप्ति के लिए ITER और टोकामक जैसे रिएक्टरों पर शोध किया जा रहा है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Nuclear fission):</b> The splitting of a heavy atomic nucleus (like Uranium-235 or Plutonium-239) into smaller nuclei accompanied by a release of energy; it is the principle behind nuclear power reactors (boiling water/pressurized heavy water reactors) and atomic bombs, not stars.<br>• <b>Option C (Oxidation reactions):</b> Chemical processes involving the addition of oxygen or loss of electrons (e.g., combustion of fossil fuels); oxidation powers everyday fires and metabolic cellular respiration, but it is far too weak to account for stellar energy.<br>• <b>Option D (Reduction reactions):</b> Chemical processes involving the gain of electrons or removal of oxygen, acting as the counterpart to oxidation; reduction reactions occur in chemical metallurgy and industrial smelting, not in stellar cores.",
-      "hi": "• <b>विकल्प A (नाभिकीय विखंडन द्वारा):</b> इसमें एक भारी परमाणु नाभिक (जैसे यूरेनियम-235 या प्लूटोनियम-239) न्यूट्रॉन की टक्कर से छोटे नाभिकों में टूटता है और भारी ऊर्जा छोड़ता है; यह परमाणु ऊर्जा संयंत्रों (जैसे भारत के PHWR) और परमाणु बम का सिद्धांत है, सूर्य का नहीं।<br>• <b>विकल्प C (ऑक्सीकरण अभिक्रियाओं द्वारा):</b> रासायनिक प्रक्रिया जिसमें ऑक्सीजन का जुड़ना या इलेक्ट्रॉनों का ह्रास होता है (जैसे कोयले या लकड़ी का जलना); ऑक्सीकरण से सामान्य आग या सेल्यूलर श्वसन चलता है, लेकिन यह सूर्य जितनी असीम ऊर्जा उत्पन्न करने में असमर्थ है।<br>• <b>विकल्प D (अवकरण अभिक्रियाओं द्वारा):</b> रासायनिक प्रक्रिया जिसमें इलेक्ट्रॉन ग्रहण किए जाते हैं या ऑक्सीजन हटती है (ऑक्सीकरण के विपरीत); अवकरण अभिक्रियाएँ धातु विज्ञान और औद्योगिक स्मेल्टिंग में होती हैं, तारों के केंद्र में नहीं।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Hydrostatic Equilibrium:</b> The Sun remains stable because the inward pull of gravitational force is perfectly balanced by the outward thermal pressure generated by nuclear fusion reactions in its core.<br>• <b>Solar Neutrinos:</b> The nuclear fusion process in the Sun's core produces subatomic particles called neutrinos, which escape the Sun instantly and reach Earth, confirming that core fusion is actively occurring.<br>• <b>Stellar Evolution Lifecycle:</b> Once the core hydrogen is exhausted, the Sun will expand into a Red Giant, fuse helium into carbon/oxygen, and eventually end its life as a dense White Dwarf surrounded by a planetary nebula.<br><b>Confusion Killer:</b><br>• <b>Nuclear Fusion</b> (Combining light nuclei like Hydrogen isotopes to form Helium, releasing colossal energy — powers Stars/Sun & Hydrogen Bomb) vs <b>Nuclear Fission</b> (Splitting heavy unstable nuclei like Uranium/Plutonium into smaller fragments — powers Nuclear Power Plants & Atom Bomb).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Chemical vs Nuclear Process Trap</b> [BPSC / SSC CGL]<br><b>Myth:</b> Students often mistake the Sun's burning as a massive chemical combustion or oxidation reaction due to the term 'burning of hydrogen'.<br><b>Reality:</b> The Sun does not 'burn' in the chemical sense (no oxygen is consumed); it undergoes quantum-mechanical <i>nuclear fusion</i> powered by high-energy particle physics.<br><b>Trap 2: Core Fuel vs Total Composition</b> [CDS / NDA]<br><b>Myth:</b> Aspirants assume the Sun fuses heavy elements like iron or carbon for its primary energy generation throughout its normal lifetime.<br><b>Reality:</b> For 90% of its lifetime (Main Sequence), the Sun fuses <i>only hydrogen</i> into helium; iron fusion cannot produce energy and instead absorbs it, causing stellar collapse.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>हाइड्रोस्टेटिक संतुलन (Hydrostatic Equilibrium):</b> सूर्य स्थिर रहता है क्योंकि इसके गुरुत्वाकर्षण बल का अंदर की ओर खिंचाव और केंद्र में नाभिकीय संलयन से पैदा होने वाला बाहर की ओर थर्मल दबाव एक-दूसरे को संतुलित रखते हैं।<br>• <b>सौर न्यूट्रिनो (Solar Neutrinos):</b> सूर्य के केंद्र में होने वाली संलयन प्रक्रिया से न्यूट्रिनो नामक उप-परमाणु कण निकलते हैं जो बिना रुके सीधे पृथ्वी पर पहुँचते हैं, जिससे यह प्रमाणित होता है कि कोर में संलयन जारी है।<br>• <b>तारकीय विकास चक्र:</b> जब सूर्य के क्रोड का हाइड्रोजन समाप्त हो जाएगा, तब यह 'लाल दानव' (Red Giant) में फैलेगा, हीलियम को कार्बन/ऑक्सीकरण में बदलेगा और अंततः एक सघन 'श्वेत वामन' (White Dwarf) के रूप में सिमट जाएगा।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नाभिकीय संलयन</b> (हल्के नाभिक जैसे हाइड्रोजन मिलकर हीलियम बनाते हैं, असीम ऊर्जा मुक्त होती है — सूर्य/तारे और हाइड्रोजन बम का आधार) बनाम <b>नाभिकीय विखंडन</b> (भारी अस्थिर नाभिक जैसे यूरेनियम का टूटना — परमाणु ऊर्जा संयंत्रों और परमाणु बम का आधार)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: रासायनिक बनाम नाभिकीय प्रक्रिया भ्रम</b> [BPSC / SSC CGL]<br><b>भ्रम:</b> छात्र 'हाइड्रोजन जलने' शब्द को देखकर यह मान लेते हैं कि सूर्य पर कोई बहुत बड़ी रासायनिक दहन (Combustion) या ऑक्सीकरण अभिक्रिया चल रही है।<br><b>सत्य:</b> सूर्य में रासायनिक अर्थों में कोई आग नहीं जलती (वहाँ ऑक्सीजन का उपयोग नहीं होता); यह शुद्ध रूप से क्वांटम-यांत्रिकी पर आधारित <i>नाभिकीय संलयन</i> है।<br><b>ट्रैप 2: कोर ईधन बनाम कुल संरचना</b> [CDS / NDA]<br><b>भ्रम:</b> अभ्यर्थी यह मान लेते हैं कि सूर्य अपने सामान्य जीवनकाल में लोहे या कार्बन जैसे भारी तत्वों का संलयन करता है।<br><b>सत्य:</b> अपने जीवन के 90% हिस्से (मुख्य अनुक्रम चरण) में सूर्य केवल <i>हाइड्रोजन</i> को ही हीलियम में संलित करता है; लोहे का संलयन ऊर्जा पैदा नहीं करता बल्कि ऊर्जा सोखता है।"
-    },
-    "didYouKnow": {
-      "en": "Every single second, the Sun converts about 600 million tons of hydrogen into 596 million tons of helium, meaning the missing 4 million tons of matter is transformed entirely into pure electromagnetic energy and light, showering the solar system with life-sustaining warmth.",
-      "hi": "हर एक सेकंड में सूर्य लगभग 60 million टन हाइड्रोजन को 596 million टन हीलियम में बदलता है, यानी गायब होने वाले 4 million टन द्रव्यमान का यह अंतर सीधे शुद्ध विद्युत चुम्बकीय ऊर्जा और प्रकाश में परिवर्तित हो जाता है, जो पूरे सौरमंडल को जीवनदायी ऊर्जा प्रदान करता है।"
-    },
-    "subSubject": "Physics"
-  },
-  {
-    "id": "gc_geography_p45_2_4",
-    "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "1992",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "1992",
-    "shift": "",
-    "q": {
-      "en": "Nicolaus Copernicus is famous for-",
-      "hi": "निकोलस कॉपरनिकस प्रसिद्ध हैं-"
-    },
-    "options": {
-      "en": [
-        "Invention of the telescope",
-        "Stating that planets revolve around the Sun and not the Earth",
-        "Discovery of Calculus",
-        "Studying human surgery"
-      ],
-      "hi": [
-        "दूरबीन के आविष्कार के लिए",
-        "यह बताने के लिए कि ग्रह सूर्य के चारों ओर चक्कर लगाते हैं न कि पृथ्वी के",
-        "कैलकुलस (Calculus) की खोज के लिए",
-        "मानव शरीर की शल्य क्रिया का अध्ययन करने के लिए"
-      ]
-    },
-    "correct": 1,
-    "whyCorrect": {
-      "en": "• <b>Concept (Heliocentric Model):</b> Nicolaus Copernicus is world-renowned for formulating the revolutionary <b>heliocentric theory</b>, which correctly positioned the Sun at the center of the solar system, replacing the long-held geocentric view.<br>• <b>Mechanism / Key Facts:</b> Published in his landmark 1543 treatise <i>De revolutionibus orbium coelestium</i> (On the Revolutions of the Heavenly Spheres), Copernicus mathematically demonstrated that Earth is merely a planet rotating on its axis once a day while revolving annually around the Sun.<br>• <b>Exam Application:</b> This paradigm shift directly challenged the ancient Ptolemaic and Aristotelian geocentric models endorsed by the Church, later receiving empirical validation through Galileo's telescope observations and Kepler's laws of planetary motion.",
-      "hi": "• <b>अवधारणा (सूर्यकेंद्रीय मॉडल):</b> निकोलस कॉपरनिकस क्रांतिकारी <b>सूर्यकेंद्रीय सिद्धांत (Heliocentric Theory)</b> के प्रतिपादन के लिए विश्व प्रसिद्ध हैं, जिसने पृथ्वी-केंद्रित धारणा को खारिज करते हुए सूर्य को सौरमंडल के केंद्र में स्थापित किया।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> वर्ष 1543 में प्रकाशित उनकी ऐतिहासिक पुस्तक <i>डी रिवोल्यूशनिबस ओरबियम कोएलेस्टियम</i> (De revolutionibus orbium coelestium) में उन्होंने गणितीय रूप से सिद्ध किया कि पृथ्वी केवल एक ग्रह है जो अपनी धुरी पर प्रतिदिन एक चक्कर लगाती है और वर्ष भर सूर्य की परिक्रमा करती है।<br>• <b>परीक्षा अनुप्रयोग:</b> इस वैचारिक क्रांति ने चर्च समर्थित प्राचीन टॉलेमी और अरस्तू के भू-केंद्रीय (Geocentric) मॉडल को सीधे चुनौती दी, जिसे बाद में गैलीलियो के दूरबीन परीक्षणों और केप्लर के ग्रहों की गति के नियमों द्वारा प्रायोगिक प्रमाण मिला।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Invention of the telescope):</b> The refracting telescope was famously invented by Hans Lippershey (a Dutch spectacle-maker) in 1608, and first turned toward the night sky for astronomical use by Galileo Galilei, not Copernicus.<br>• <b>Option C (Discovery of Calculus):</b> Calculus was independently developed in the late 17th century as a powerful mathematical tool by Sir Isaac Newton and Gottfried Wilhelm Leibniz.<br>• <b>Option D (Studying human surgery):</b> Human anatomy and modern surgical foundations are historically associated with pioneers like Andreas Vesalius, who published <i>De humani corporis fabrica</i> also in 1543, rather than the astronomer Copernicus.",
-      "hi": "• <b>विकल्प A (दूरबीन के आविष्कार के लिए):</b> अपवर्तक दूरबीन का आविष्कार वर्ष 1608 में हैंस लिपरशे (एक डच लेंस निर्माता) ने किया था और खगोलीय उपयोग के लिए इसका सबसे पहले गैलीलियो गैलीली ने प्रयोग किया था, कॉपरनिकस ने नहीं।<br>• <b>विकल्प C (कैलकुलस की खोज के लिए):</b> कैलकुलस का स्वतंत्र रूप से 17वीं शताब्दी के उत्तरार्ध में सर आइजैक न्यूटन और गॉटफ्रीड विल्हेम लाइबनिज द्वारा एक शक्तिशाली गणितीय उपकरण के रूप में विकास किया गया था।<br>• <b>विकल्प D (मानव शरीर की शल्य क्रिया का अध्ययन करने के लिए):</b> मानव शरीर रचना विज्ञान और आधुनिक शल्य चिकित्सा की नींव आंद्रेज वेसैलियस जैसे अग्रदूतों से जुड़ी है, जिन्होंने वर्ष 1543 में ही <i>डी हुमानी कॉर्पोलिस फैब्रिका</i> प्रकाशित की थी, न कि खगोलविद् कॉपरनिकस से।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Geocentric vs Heliocentric:</b> The Ptolemaic Geocentric model stated that stationary Earth is the absolute center of the universe with all celestial bodies orbiting it, whereas the Copernican Heliocentric model proved planetary orbital mechanics around the Sun.<br>• <b>Brad Bradley Aberration:</b> James Bradley discovered the aberration of starlight in 1729, providing the first direct observational proof of Earth's orbital motion around the Sun, vindicating Copernicus.<br>• <b>Scientific Revolution Milestone:</b> Copernicus's work initiated the Scientific Revolution, bridging medieval astronomy with modern physics.<br><b>Confusion Killer:</b><br>• <b>Nicolaus Copernicus</b> (Proposed Heliocentric theory in 1543) vs <b>Johannes Kepler</b> (Formulated the Three Laws of Planetary Motion showing elliptical orbits) vs <b>Galileo Galilei</b> (Provided telescope evidence like Jupiter's moons and Venus's phases supporting heliocentrism).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First Observer vs First Proposer of Heliocentrism</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse Copernicus with Aristarchus of Samos or Galileo regarding who first proposed that Earth orbits the Sun.<br><b>Reality:</b> Ancient Greek astronomer Aristarchus of Samos (3rd century BC) historically first proposed a heliocentric hypothesis, but it was <b>Nicolaus Copernicus</b> who mathematically formalized and published it in 1543, transforming it into a scientific model.<br><b>Trap 2: Publication Year and Book Title Trap</b> [State PCS / SSC]<br><b>Myth:</b> Aspirants mix up the exact publication year (1543) or the Latin title of Copernicus's monumental work.<br><b>Reality:</b> The book is titled <i>De revolutionibus orbium coelestium</i> and was published in the exact year of Copernicus's death (1543).",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भू-केंद्रीय बनाम सूर्यकेंद्रीय:</b> टॉलेमी के भू-केंद्रीय मॉडल के अनुसार स्थिर पृथ्वी ब्रह्मांड का केंद्र थी जिसके चारों ओर सभी खगोलीय पिंड घूमते थे, जबकि कॉपरनिकस के सूर्यकेंद्रीय मॉडल ने सूर्य के चारों ओर ग्रहों की परिक्रमा की गतिशीलता को सिद्ध किया।<br>• <b>ब्रैडली एबरेशन:</b> जेम्स ब्रैडली ने 1729 में तारों के प्रकाश के विपथन (Aberration) की खोज की, जिसने सूर्य के चारों ओर पृथ्वी की कक्षीय गति का पहला प्रत्यक्ष अवलोकन संबंधी प्रमाण प्रदान किया और कॉपरनिकस को सही साबित किया।<br>• <b>वैज्ञानिक क्रांति का मील का पत्थर:</b> कॉपरनिकस के कार्य ने मध्यकालीन खगोल विज्ञान को आधुनिक भौतिकी से जोड़ते हुए वैज्ञानिक क्रांति की शुरुआत की।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>निकोलस कॉपरनिकस</b> (1543 में सूर्यकेंद्रीय सिद्धांत प्रतिपादित किया) बनाम <b>जोहान्स केप्लर</b> (ग्रहों की गति के तीन नियम दिए जो बताते हैं कि कक्षाएँ दीर्घवृत्ताकार होती हैं) बनाम <b>गैलीलियो गैलीली</b> (दूरबीन से बृहस्पति के चंद्रमाओं और शुक्र की कलाओं के साक्ष्य देकर सूर्यकेंद्रीय बाद को बल दिया)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रथम प्रस्तावक बनाम गणितीय प्रतिपादक</b> [BPSC / CDS]<br><b>Myth (भ्रम):</b> छात्र अक्सर सामोस के अरिस्ताचस (Aristarchus) और कॉपरनिकस में भ्रमित हो जाते हैं कि सबसे पहले सूर्यकेंद्र की बात किसने कही थी।<br><b>Reality (सत्य):</b> प्राचीन यूनानी खगोलविद् अरिस्ताचस ने ईसा पूर्व तीसरी शताब्दी में सबसे पहले सूर्यकेंद्रीय विचार रखा था, लेकिन इसे गणितीय रूप से व्यवस्थित और प्रकाशित करके वैज्ञानिक मॉडल के रूप में स्थापित <b>निकोलस कॉपरनिकस</b> ने 1543 में किया था।<br><b>ट्रैप 2: प्रकाशन वर्ष और पुस्तक का नाम</b> [State PCS / SSC]<br><b>Myth (भ्रम):</b> अभ्यर्थी कॉपरनिकस की प्रसिद्ध पुस्तक के प्रकाशन वर्ष (1543) या उसके लैटिन नाम में उलझ जाते हैं।<br><b>Reality (सत्य):</b> उनकी महान कृति का नाम <i>डी रिवोल्यूशनिबस ओरबियम कोएलेस्टियम</i> है और यह कॉपरनिकस की मृत्यु के वर्ष (1543) में ही प्रकाशित हुई थी।"
-    },
-    "didYouKnow": {
-      "en": "Nicolaus Copernicus was a polymath who was not only an astronomer but also a canon lawyer, mathematician, physician, and economist who formulated the famous economic principle known today as Gresham's Law (that bad money drives out good).",
-      "hi": "निकोलस कॉपरनिकस एक बहुप्रतिभाशाली विद्वान थे जो न केवल खगोलविद् थे, बल्कि एक चर्च के वकील, गणितज्ञ, चिकित्सक और अर्थशास्त्री भी थे, जिन्होंने प्रसिद्ध आर्थिक सिद्धांत 'ग्रेशम का नियम' (कि खराब मुद्रा अच्छी मुद्रा को चलन से बाहर कर देती है) का भी प्रतिपादन किया था।"
-    },
-    "subSubject": "Physics"
-  },
-  {
-    "id": "gc_geography_p45_7_2",
-    "subject": "Science",
-    "topic": "Astrophysics & Cosmology",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2014",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Moderate",
-    "year": "2014",
-    "shift": "",
-    "q": {
-      "en": "The scientist who first discovered that the Earth revolves around the Sun was-",
-      "hi": "वैज्ञानिक, जिन्होंने सर्वप्रथम खोज की कि पृथ्वी सूर्य के चारों ओर घूमती है, थे-"
-    },
-    "options": {
-      "en": [
-        "Newton",
-        "Dalton",
-        "Copernicus",
-        "Einstein"
-      ],
-      "hi": [
-        "न्यूटन",
-        "डॉल्टन",
-        "कॉपरनिकस",
-        "आइन्स्टीन"
-      ]
-    },
-    "correct": 2,
-    "whyCorrect": {
-      "en": "• <b>Concept (Heliocentric Model):</b> Nicolaus Copernicus was the first modern astronomer to formulate a comprehensive heliocentric cosmology, displacing Earth from the center of the universe.<br>• <b>Mechanism / Key Facts:</b> In his landmark 1514 manuscript <i>Commentariolus</i> and later published in 1543 in <i>De revolutionibus orbium coelestium</i> (On the Revolutions of the Heavenly Spheres), Copernicus mathematically demonstrated that the Earth rotates daily on its axis and revolves annually around the Sun.<br>• <b>Exam Application:</b> This marked the beginning of the Scientific Revolution, challenging the long-held geocentric (Ptolemaic) view that placed stationary Earth at the center of the universe, a frequent factual query in BPSC and SSC exams.",
-      "hi": "• <b>अवधारणा (सूर्यकेंद्रीय मॉडल):</b> निकोलस कॉपरनिकस पहले आधुनिक खगोलविद थे जिन्होंने एक व्यापक सूर्यकेंद्रीय ब्रह्मांड विज्ञान को प्रतिपादित किया और पृथ्वी को ब्रह्मांड के केंद्र से विस्थापित किया।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अपने 1514 के ऐतिहासिक पांडुलिपि <i>Commentariolus</i> में और बाद में 1543 में प्रकाशित <i>De revolutionibus orbium coelestium</i> (खगोलीय पिंडों की परिक्रमा पर) में, कॉपरनिकस ने गणितीय रूप से प्रदर्शित किया कि पृथ्वी दैनिक रूप से अपनी धुरी पर घूमती है और वार्षिक रूप से सूर्य के चारों ओर परिक्रमा करती है।<br>• <b>परीक्षा अनुप्रयोग:</b> इसने वैज्ञानिक क्रांति की शुरुआत की, जिसने लंबे समय से चली आ रही भूकेंद्रीय (टॉलमी) धारणा को चुनौती दी, जिसके अनुसार स्थिर पृथ्वी ब्रह्मांड के केंद्र में थी—यह BPSC और SSC परीक्षाओं में एक बार-बार पूछा जाने वाला तथ्यात्मक प्रश्न है।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Newton):</b> Sir Isaac Newton formulated the laws of motion and universal gravitation in his 1687 work <i>Principia Mathematica</i>, but he did not discover the Earth's revolution around the Sun.<br>• <b>Option B (Dalton):</b> John Dalton proposed the modern Atomic Theory in 1808, establishing that matter is made of indivisible atoms, which is entirely unrelated to planetary motion or astronomy.<br>• <b>Option D (Einstein):</b> Albert Einstein developed the Theory of General Relativity in 1915, explaining gravity as the curvature of spacetime caused by mass and energy, centuries after the discovery of the heliocentric system.",
-      "hi": "• <b>विकल्प A (न्यूटन):</b> सर आइज़क न्यूटन ने अपने 1687 के ग्रंथ <i>प्रिंसिपिया मैथमैटिका</i> में गति के नियमों और सार्वत्रिक गुरुत्वाकर्षण को प्रतिपादित किया, लेकिन उन्होंने पृथ्वी के सूर्य के चारों ओर चक्कर लगाने की खोज नहीं की थी।<br>• <b>विकल्प B (डॉल्टन):</b> जॉन डॉल्टन ने 1808 में आधुनिक परमाणु सिद्धांत (Atomic Theory) प्रस्तुत किया, जिसके अनुसार पदार्थ अविभाज्य परमाणुओं से बना है, जिसका ग्रहीय गति या खगोल विज्ञान से कोई संबंध नहीं है।<br>• <b>विकल्प D (आइन्स्टीन):</b> अल्बर्ट आइन्स्टीन ने 1915 में सामान्य सापेक्षता का सिद्धांत (General Relativity) विकसित किया, जिसमें गुरुत्वाकर्षण को द्रव्यमान और ऊर्जा के कारण स्पेस-टाइम के वक्र के रूप में समझाया गया, जो सूर्यकेंद्रीय प्रणाली की खोज के सदियों बाद हुआ।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Heliocentrism vs Geocentrism:</b> The geocentric model was championed by Ptolemy and Aristotle, placing Earth at the center, whereas the heliocentric model placed the Sun at the center.<br>• <b>Galileo's Telescopic Proof:</b> Galileo Galilei provided observational proof for Copernicus using his telescope in 1610, discovering the phases of Venus and the four largest moons of Jupiter.<br>• <b>Kepler's Modification:</b> Johannes Kepler later corrected Copernicus by proving that planets orbit the Sun in <i>elliptical</i> paths, not perfect circles.<br><b>Confusion Killer:</b><br>• <b>Nicolaus Copernicus</b> (Discovered Earth revolves around the Sun / Heliocentric theory) vs <b>Johannes Kepler</b> (Discovered the <i>Laws of Planetary Motion</i>, proving orbits are elliptical) vs <b>Galileo Galilei</b> (Provided empirical telescope evidence supporting heliocentrism).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Ancient vs Modern Heliocentrism</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants believe Copernicus was the absolute first human in history to suggest the Earth orbits the Sun.<br><b>Reality:</b> Ancient Greek astronomer Aristarchus of Samos proposed a heliocentric system around 3rd century BCE, but it was rejected; Copernicus was the first in the <i>modern era</i> to mathematically revive and fully substantiate it.<br><b>Trap 2: Circle vs Ellipse Orbit Trap</b> [SSC / RRB / NDA]<br><b>Myth:</b> Students assume Copernicus argued that planets move in exact circles around the Sun.<br><b>Reality:</b> Copernicus still used epicycles and circular orbits; it was <b>Johannes Kepler</b> who discarded circles and established elliptical orbits.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>सूर्यकेंद्रिता बनाम भूकेंद्रिता:</b> भूकेंद्रीय मॉडल का समर्थन टॉलमी और अरस्तू ने किया था जिसमें पृथ्वी केंद्र में थी, जबकि सूर्यकेंद्रीय मॉडल ने सूर्य को केंद्र में रखा।<br>• <b>गैलीलियो का दूरदर्शी प्रमाण:</b> गैलीलियो Galilei ने 1610 में अपनी दूरबीन का उपयोग करके कॉपरनिकस के पक्ष में प्रत्यक्ष प्रमाण प्रदान किया, जिसमें शुक्र की कलाओं और बृहस्पति के चार सबसे बड़े चंद्रमाओं की खोज शामिल थी।<br>• <b>केपलर का सुधार:</b> जोहान्स केपलर ने बाद में कॉपरनिकस के मॉडल को यह साबित करके सुधारा कि ग्रह सूर्य के चारों ओर पूर्ण वृत्तों में नहीं बल्कि <i>दीर्घवृत्ताकार (elliptical)</i> पथों पर परिक्रमा करते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>निकोलस कॉपरनिकस</b> (खोज की कि पृथ्वी सूर्य के चारों ओर घूमती है / सूर्यकेंद्रीय सिद्धांत) बनाम <b>जोहान्स केपलर</b> (ग्रहीय गति के नियम खोजे, साबित किया कि कक्षाएं दीर्घवृत्ताकार हैं) बनाम <b>गैलीलियो गैलीली</b> (दूरबीन द्वारा सूर्यकेंद्रीय सिद्धांत के पक्ष में प्रायोगिक प्रमाण दिए)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्राचीन बनाम आधुनिक सूर्यकेंद्रीय विचार</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि कॉपरनिकस इतिहास में पृथ्वी के सूर्य की परिक्रमा करने का सुझाव देने वाले पहले व्यक्ति थे।<br><b>सत्य:</b> प्राचीन यूनानी खगोलविद सामोस के एरिस्टार्कस ने तीसरी शताब्दी ईसा पूर्व में सूर्यकेंद्रीय प्रणाली का प्रस्ताव रखा था, जिसे अस्वीकार कर दिया गया था; कॉपरनिकस आधुनिक युग में इसे गणितीय रूप से पुनर्जीवित करने और पूरी तरह सिद्ध करने वाले पहले व्यक्ति थे।<br><b>ट्रैप 2: वृत्ताकार बनाम दीर्घवृत्ताकार कक्षा ट्रैप</b> [SSC / RRB / NDA]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि कॉपरनिकस ने तर्क दिया था कि ग्रह सूर्य के चारों ओर बिल्कुल सटीक वृत्तों में चलते हैं।<br><b>सत्य:</b> कॉपरनिकस ने अभी भी वृत्ताकार कक्षाओं का उपयोग किया था; यह <b>जोहान्स केपलर</b> थे जिन्होंने वृत्तों को खारिज किया और दीर्घवृत्ताकार कक्षाओं को स्थापित किया।"
-    },
-    "didYouKnow": {
-      "en": "Copernicus delayed publishing his groundbreaking book until 1543 because he feared the fierce backlash and ridicule from the academic and religious establishments of Europe, and he reportedly received the first printed copy of his book on the very day he died.",
-      "hi": "कॉपरनिकस ने अपनी क्रांतिकारी पुस्तक के प्रकाशन को 1543 तक टाल दिया क्योंकि उन्हें यूरोप के शैक्षणिक और धार्मिक संस्थानों के भारी विरोध और उपहास का डर था, और कहा जाता है कि उन्हें उनकी मृत्यु के ठीक उसी दिन उनकी पुस्तक की पहली मुद्रित प्रति प्राप्त हुई थी।"
     },
     "subSubject": "Physics"
   }
