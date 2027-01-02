@@ -4,46 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>StudyHub Pro — Smart Exam & Subject Portal</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <style>
-    .filter-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
-    .f-select { width: 100%; padding: 8px 6px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 11.5px; font-weight: 600; outline: none; }
-    .f-select:focus { border-color: var(--primary); }
-    .match-badge { display: inline-block; background: rgba(16, 185, 129, 0.15); color: var(--green); border: 1px solid rgba(16, 185, 129, 0.3); font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 6px; margin-top: 6px; }
-    .merge-status { margin-top: 10px; padding: 10px 12px; border-radius: 9px; font-size: 12px; display: none; line-height: 1.45; }
-    .merge-status.ok { display: block; background: rgba(16, 185, 129, 0.15); border: 1px solid var(--green); color: var(--green); }
-    .merge-status.err { display: block; background: rgba(239, 68, 68, 0.15); border: 1px solid var(--red); color: var(--red); }
-
-    .mode-banner-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 16px; }
-    .mode-hub-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 13px; cursor: pointer; transition: transform 0.15s ease, border-color 0.15s ease; }
-    .mode-hub-card:active { transform: scale(0.98); }
-    .mode-hub-card:hover { border-color: var(--primary); }
-    .mode-hub-top { display: flex; align-items: center; gap: 9px; margin-bottom: 6px; }
-    .mode-hub-ico { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
-    .mode-hub-card h4 { font-size: 13.5px; margin: 0; color: var(--text); }
-    .mode-hub-card p { font-size: 11px; margin: 0; color: var(--muted); line-height: 1.35; }
-
-    .sol-sec { margin-top: 8px; padding: 9px 10px; border-radius: 9px; font-size: 12px; line-height: 1.5; background: var(--surface-2); border-left: 3px solid var(--primary); }
-    .sol-sec-title { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 3px; display: block; }
-    .sol-ans-box { background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.3); color: var(--text); padding: 8px 10px; border-radius: 8px; font-size: 12px; margin-bottom: 8px; }
-    .sol-why-ok { border-left-color: var(--green); }
-    .sol-why-ok .sol-sec-title { color: var(--green); }
-    .sol-takeaway { border-left-color: var(--primary); }
-    .sol-takeaway .sol-sec-title { color: var(--primary); }
-    .sol-dyk { border-left-color: var(--amber); }
-    .sol-dyk .sol-sec-title { color: var(--amber); }
-  </style>
+  <link rel="stylesheet" href="css/style.css?v=7.0" />
 </head>
 <body>
 
 <div class="app-wrap">
   <!-- TOP HEADER -->
   <header class="topbar">
-    <div class="brand" onclick="switchTab('home')">
+    <div class="brand" onclick="navigateTo('home', { resetStack: true })">
       <div class="logo-box">S</div>
       <div>
         <div class="brand-title">StudyHub Pro</div>
-        <span class="brand-ver" id="app-version">v6.1 • Modular Fast Bank</span>
+        <span class="brand-ver" id="app-version">v7.0 • Premium CBT Pro</span>
       </div>
     </div>
     <div class="top-actions">
@@ -66,22 +38,23 @@
   <aside class="drawer" id="drawer">
     <h3 class="drawer-head">Control Menu</h3>
     <div class="drawer-item" onclick="editUserName(); toggleDrawer(false)"><span>👤 Edit Aspirant Name</span><span>✏️</span></div>
-    <div class="drawer-item" onclick="toggleLang(); toggleDrawer(false)"><span>🌐 Language (EN / हिंदी)</span><strong id="drawer-lang">EN</strong></div>
+    <div class="drawer-item" onclick="toggleLang(); toggleDrawer(false)"><span>🌐 Language (EN / हिंदी)</span><strong id="drawer-lang">BOTH</strong></div>
     <div class="drawer-item" onclick="openExamExplorer(); toggleDrawer(false)"><span>🎯 Target Exam Explorer</span><span>→</span></div>
-    <div class="drawer-item" onclick="openTopicHub(); toggleDrawer(false)"><span>📖 Topic-Wise Practice</span><span>→</span></div>
-    <div class="drawer-item" onclick="openCustomizeHub(); toggleDrawer(false)"><span>🎛️ Customize Quiz</span><span>→</span></div>
-    <div class="drawer-item" onclick="switchTab('calc'); toggleDrawer(false)"><span>🧮 Answer Key Calculator</span><span>→</span></div>
-    <div class="drawer-item" onclick="switchTab('saved'); toggleDrawer(false)"><span>🔖 Saved Questions</span><strong id="drawer-saved">0</strong></div>
-    <div class="drawer-item" onclick="switchTab('analytics'); toggleDrawer(false)"><span>📊 Performance Stats</span><span>→</span></div>
-    <div class="drawer-sep">Admin & Bulk Tools</div>
-    <div class="drawer-item" onclick="switchTab('merger'); toggleDrawer(false)" style="border-color:var(--primary);"><span>🛠️ Admin Data Merger</span><span class="badge badge-new">PRO</span></div>
+    <div class="drawer-item" onclick="openTopicHub(); toggleDrawer(false)"><span>📖 Chapter-Wise & Parts</span><span>→</span></div>
+    <div class="drawer-item" onclick="openCustomizeHub(); toggleDrawer(false)"><span>🎛️ Power Filter Custom Quiz</span><span>→</span></div>
+    <div class="drawer-item" onclick="openSavedHub('mistakes'); toggleDrawer(false)"><span>❌ Mistake Notebook</span><strong id="drawer-mistakes">0</strong></div>
+    <div class="drawer-item" onclick="openSavedHub('saved'); toggleDrawer(false)"><span>🔖 Saved Questions</span><strong id="drawer-saved">0</strong></div>
+    <div class="drawer-item" onclick="navigateTo('analytics'); toggleDrawer(false)"><span>📊 Performance Stats</span><span>→</span></div>
+    <div class="drawer-item" onclick="navigateTo('calc'); toggleDrawer(false)"><span>🧮 Answer Key Calculator</span><span>→</span></div>
+    <div class="drawer-sep">Admin & Backup Tools</div>
+    <div class="drawer-item" onclick="navigateTo('merger'); toggleDrawer(false)" style="border-color:var(--primary);"><span>🛠️ Admin Data Merger</span><span class="badge badge-new">PRO</span></div>
     <div class="drawer-item" onclick="exportProgress()"><span>💾 Export Progress (.json)</span><span>↓</span></div>
     <div class="drawer-item" onclick="document.getElementById('import-file').click()"><span>📥 Restore Backup (.json)</span><span>↑</span></div>
     <input type="file" id="import-file" accept=".json" style="display:none;" onchange="importProgress(event)" />
     <div class="drawer-item danger-text" onclick="resetStats()" style="margin-top:auto;"><span>🗑️ Reset App Data</span><span>!</span></div>
   </aside>
 
-  <!-- VIEW 1: MINDFLOW-INSPIRED DASHBOARD -->
+  <!-- VIEW 1: PREMIUM DASHBOARD -->
   <main class="view active" id="view-home">
     <div class="greet-row">
       <div class="greet">
@@ -98,38 +71,38 @@
         <strong>Daily Mix</strong>
         <span>All subjects</span>
       </div>
-      <div class="q-mini-card" onclick="switchTab('saved')">
+      <div class="q-mini-card" onclick="openSavedHub('saved')">
         <div class="q-mini-ico" style="background:rgba(245,158,11,0.15); color:#f59e0b;">🔖</div>
-        <strong>Bookmarks</strong>
+        <strong>Saved</strong>
         <span id="quick-saved-cnt">0 saved</span>
       </div>
       <div class="q-mini-card" onclick="resumeLastActivity()">
         <div class="q-mini-ico" style="background:rgba(139,92,246,0.15); color:#8b5cf6;">▶️</div>
         <strong>Resume</strong>
-        <span id="quick-resume-sub">Last quiz</span>
+        <span id="quick-resume-sub">No recent quiz</span>
       </div>
-      <div class="q-mini-card" onclick="switchTab('analytics')">
-        <div class="q-mini-ico" style="background:rgba(16,185,129,0.15); color:#10b981;">📊</div>
-        <strong>History</strong>
-        <span>Stats & logs</span>
+      <div class="q-mini-card" onclick="openSavedHub('mistakes')">
+        <div class="q-mini-ico" style="background:rgba(239,68,68,0.15); color:#ef4444;">❌</div>
+        <strong>Mistakes</strong>
+        <span id="quick-mistakes-cnt">0 wrong</span>
       </div>
     </div>
 
-    <!-- TOPIC-WISE PRACTICE & CUSTOMIZE QUIZ CARDS -->
+    <!-- CHAPTER-WISE PARTS & CUSTOMIZE QUIZ CARDS -->
     <div class="mode-banner-grid">
       <div class="mode-hub-card" onclick="openTopicHub()">
         <div class="mode-hub-top">
           <div class="mode-hub-ico" style="background:rgba(59,130,246,0.15); color:#3b82f6;">📖</div>
-          <h4>Topic-Wise Practice</h4>
+          <h4>Chapter-Wise & Parts</h4>
         </div>
-        <p>Pick a subject & drill chapter by chapter</p>
+        <p>Ordered syllabus • 25-Q Part sets & chips</p>
       </div>
       <div class="mode-hub-card" onclick="openCustomizeHub()">
         <div class="mode-hub-top">
           <div class="mode-hub-ico" style="background:rgba(139,92,246,0.15); color:#8b5cf6;">🎛️</div>
-          <h4>Customize Quiz</h4>
+          <h4>Power Filter Quiz</h4>
         </div>
-        <p>Choose subject, filters, count & mode</p>
+        <p>Mix exam, year, difficulty & status</p>
       </div>
     </div>
 
@@ -143,8 +116,8 @@
         <div class="target-left">
           <div class="target-ico" id="target-ico">🏛️</div>
           <div>
-            <div class="target-title"><span id="target-name">SSC CGL</span> <span class="active-tag">● Active</span></div>
-            <div class="target-sub" id="target-sub">Tier-1 & Tier-2 • Subject-wise</div>
+            <div class="target-title"><span id="target-name">BPSC</span> <span class="active-tag">● Active</span></div>
+            <div class="target-sub" id="target-sub">Combined, ASO, AEDO & Commission Exams</div>
           </div>
         </div>
         <span class="q-count-pill" id="target-q-cnt">0 Qs</span>
@@ -157,49 +130,55 @@
 
     <!-- GLOBAL SUBJECT-WISE GRID -->
     <div class="sec-head">
-      <span class="sec-title">📚 Subject-Wise Practice</span>
-      <span class="sec-link" onclick="switchTab('calc')">Answer Key Calc →</span>
+      <span class="sec-title">📚 Subject-Wise Chapters</span>
+      <span class="sec-link" onclick="navigateTo('calc')">Answer Key Calc →</span>
     </div>
     <div class="subject-grid" id="home-subject-grid"></div>
   </main>
 
   <!-- VIEW 2: DYNAMIC MULTI-LEVEL EXAM EXPLORER -->
   <section class="view" id="view-exams">
-    <div class="crumb-bar" id="tax-crumbs" style="display:none;">
-      <button class="back-pill" onclick="taxGoBack()">← Back</button>
-      <span class="crumb-text" id="crumb-label">Boards</span>
+    <div class="crumb-bar" id="tax-crumbs">
+      <button class="back-pill" onclick="goBackOneStep()">← Back</button>
+      <span class="crumb-text" id="crumb-label">Exam Boards</span>
     </div>
     <div class="greet" style="margin-bottom:12px;">
       <h2 id="tax-heading">Choose Exam Board</h2>
-      <p id="tax-subheading">Step 1 • Select board or search exam</p>
+      <p id="tax-subheading">Step 1 • Select commission or search exam</p>
     </div>
-    <input type="text" class="search-box" id="exam-search" placeholder="Search SSC, CGL, Tier-1, BPSC, History..." onkeyup="renderTaxonomy()" />
+    <input type="text" class="search-box" id="exam-search" placeholder="Search BPSC, TRE, BSSC, RRB, SSC, History..." onkeyup="renderTaxonomy()" />
     <div id="tax-list"></div>
   </section>
 
-  <!-- VIEW 9: TOPIC-WISE PRACTICE HUB -->
+  <!-- VIEW 9: MOCKMATRIX-STYLE CHAPTER-WISE & 25-Q PART SETS HUB -->
   <section class="view" id="view-topics">
-    <div class="crumb-bar" id="topic-crumbs" style="display:none;">
-      <button class="back-pill" onclick="topicGoBack()">← Back</button>
+    <div class="crumb-bar" id="topic-crumbs">
+      <button class="back-pill" onclick="goBackOneStep()">← Back</button>
       <span class="crumb-text" id="topic-crumb-label">Subjects</span>
     </div>
-    <div class="greet" style="margin-bottom:12px;">
-      <h2 id="topic-heading">Topic-Wise Practice</h2>
-      <p id="topic-subheading">Select a subject to explore its topics</p>
+    <div class="greet" style="margin-bottom:10px;">
+      <h2 id="topic-heading">Chapter-Wise Practice</h2>
+      <p id="topic-subheading">Select a subject to explore chronological chapters & 25-Q Part sets</p>
     </div>
-    <input type="text" class="search-box" id="topic-search" placeholder="Search subject or topic..." onkeyup="renderTopicHub()" />
+    <input type="text" class="search-box" id="topic-search" placeholder="Search subject, sub-subject or chapter..." onkeyup="renderTopicHub()" />
+    <!-- Horizontal Sub-Subject Chips (MockMatrix-Style) -->
+    <div class="chip-scroll" id="topic-sub-chips" style="display:none;"></div>
+    <!-- Horizontal Exam Filter Chips -->
+    <div class="chip-scroll chip-scroll-sm" id="topic-exam-chips" style="display:none;"></div>
+    <!-- Chapter Action Banner (shown in Part Sets view) -->
+    <div id="topic-parts-header" style="display:none;"></div>
     <div id="topic-list"></div>
   </section>
 
   <!-- VIEW 10: CUSTOMIZE QUIZ SUBJECT PICKER -->
   <section class="view" id="view-customize">
     <div class="crumb-bar">
-      <button class="back-pill" onclick="switchTab('home')">← Home</button>
-      <span class="crumb-text">Customize Quiz</span>
+      <button class="back-pill" onclick="goBackOneStep()">← Back</button>
+      <span class="crumb-text">Power Filter Custom Quiz</span>
     </div>
     <div class="greet" style="margin-bottom:12px;">
       <h2>Customize Your Quiz</h2>
-      <p>Choose a subject to customize filters, count, marking & mode</p>
+      <p>Combine Exam, Year, Difficulty, Unattempted/Mistakes & Marking Scheme</p>
     </div>
     <div class="board-card" style="margin-bottom:12px;" onclick="openConfigModal({ modeType: 'all', title: 'Custom All-Subjects Quiz' })">
       <div class="board-left">
@@ -214,23 +193,36 @@
     <div id="customize-subject-list"></div>
   </section>
 
-  <!-- VIEW 3: SAVED / BOOKMARKED QUESTIONS -->
+  <!-- VIEW 3: SAVED & MISTAKES REVISION NOTEBOOK -->
   <section class="view" id="view-saved">
-    <div class="sec-head" style="margin-bottom:14px;">
-      <div class="greet" style="margin-bottom:0;">
-        <h2>Saved Questions</h2>
-        <p>Your bookmarked revision notebook</p>
-      </div>
-      <button class="lang-pill" id="saved-lang-btn" onclick="toggleLang()">🌐 EN → हिंदी</button>
+    <div class="crumb-bar">
+      <button class="back-pill" onclick="goBackOneStep()">← Back</button>
+      <span class="crumb-text" id="saved-crumb-label">Revision Notebook</span>
     </div>
+    <div class="sec-head" style="margin-bottom:10px;">
+      <div class="greet" style="margin-bottom:0;">
+        <h2 id="saved-heading">Saved & Mistakes</h2>
+        <p id="saved-subheading">Revise bookmarked & wrong questions</p>
+      </div>
+      <button class="lang-pill" id="saved-lang-btn" onclick="toggleLang()">🌐 EN + हिंदी</button>
+    </div>
+    <div class="seg-tabs" id="saved-seg-tabs">
+      <button class="seg-tab active" id="seg-saved" onclick="switchSavedSubTab('saved')">🔖 Saved (<span id="seg-saved-cnt">0</span>)</button>
+      <button class="seg-tab" id="seg-mistakes" onclick="switchSavedSubTab('mistakes')">❌ Mistakes (<span id="seg-mistakes-cnt">0</span>)</button>
+    </div>
+    <div id="saved-action-bar" style="margin-bottom:12px;"></div>
     <div id="saved-list"></div>
   </section>
 
   <!-- VIEW 4: ANALYTICS & WEAK-AREA DETECTOR -->
   <section class="view" id="view-analytics">
+    <div class="crumb-bar">
+      <button class="back-pill" onclick="goBackOneStep()">← Back</button>
+      <span class="crumb-text">Performance Analytics</span>
+    </div>
     <div class="greet" style="margin-bottom:14px;">
       <h2>Performance Analytics</h2>
-      <p>Subject-wise accuracy & weak-area focus detector</p>
+      <p>Subject-wise mastery, accuracy & weak-area focus detector</p>
     </div>
     <div class="focus-card" id="focus-card">
       <div>
@@ -252,6 +244,10 @@
 
   <!-- VIEW 5: ANSWER KEY CALCULATOR -->
   <section class="view" id="view-calc">
+    <div class="crumb-bar">
+      <button class="back-pill" onclick="goBackOneStep()">← Back</button>
+      <span class="crumb-text">Answer Key Calculator</span>
+    </div>
     <div class="greet" style="margin-bottom:12px;">
       <h2>Answer Key Marks Calculator</h2>
       <p>SSC / RRB / TCS iON HTML Response Sheet Parser</p>
@@ -296,6 +292,10 @@
 
   <!-- VIEW 6: ADMIN DATA MERGER (BULK QUESTION APPENDER) -->
   <section class="view" id="view-merger">
+    <div class="crumb-bar">
+      <button class="back-pill" onclick="goBackOneStep()">← Back</button>
+      <span class="crumb-text">Admin Data Merger</span>
+    </div>
     <div class="greet" style="margin-bottom:12px;">
       <h2>🛠️ Admin Data Merger</h2>
       <p>Safely merge new AI-generated questions into your existing bank without losing old data</p>
@@ -326,13 +326,16 @@
     </div>
   </section>
 
-  <!-- VIEW 7: CBT QUIZ ENGINE -->
+  <!-- VIEW 7: CBT QUIZ ENGINE (WITH 1-STEP BACK + LIVE SESSION PERSISTENCE) -->
   <section class="view" id="view-quiz">
     <div class="q-topbar">
-      <button class="btn btn-sec" style="padding:6px 10px;" onclick="exitQuiz()">← Exit</button>
-      <strong id="quiz-title" style="font-size:12.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Mock Test</strong>
-      <div style="display:flex; align-items:center; gap:6px;">
-        <button class="lang-pill" id="quiz-lang-btn" onclick="toggleLang()">🌐 EN → हिंदी</button>
+      <div style="display:flex; align-items:center; gap:6px; flex-shrink:0;">
+        <button class="btn btn-sec" style="padding:6px 10px;" onclick="exitQuiz()" title="Go back 1 step">← Back</button>
+        <button class="btn btn-sec" style="padding:6px 8px;" onclick="goHomeFromQuiz()" title="Dashboard">🏠</button>
+      </div>
+      <strong id="quiz-title" style="font-size:12.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; text-align:center;">Mock Test</strong>
+      <div style="display:flex; align-items:center; gap:6px; flex-shrink:0;">
+        <button class="lang-pill" id="quiz-lang-btn" onclick="toggleLang()">🌐 EN + हिंदी</button>
         <div class="q-timer" id="q-timer">Practice</div>
       </div>
     </div>
@@ -373,6 +376,10 @@
 
   <!-- VIEW 8: SCORECARD & SOLUTIONS -->
   <section class="view" id="view-result">
+    <div class="crumb-bar">
+      <button class="back-pill" onclick="goBackOneStep()">← Back</button>
+      <span class="crumb-text">Scorecard & 360° Solutions</span>
+    </div>
     <div class="res-hero">
       <div style="font-size:11px; opacity:0.8; text-transform:uppercase;" id="res-test-name">SCORECARD</div>
       <div class="res-score" id="res-score">0.00</div>
@@ -387,7 +394,7 @@
     </div>
     <div class="sec-head">
       <span class="sec-title">Detailed Solutions</span>
-      <button class="lang-pill" id="res-lang-btn" onclick="toggleLang()">🌐 EN → हिंदी</button>
+      <button class="lang-pill" id="res-lang-btn" onclick="toggleLang()">🌐 EN + हिंदी</button>
     </div>
     <div class="filter-bar">
       <button class="f-chip active" onclick="filterSolutions('all', this)">All</button>
@@ -396,27 +403,41 @@
       <button class="f-chip" onclick="filterSolutions('correct', this)">Correct</button>
     </div>
     <div id="solutions-list"></div>
-    <button class="btn btn-pri" style="width:100%; padding:13px; margin-top:10px;" onclick="switchTab('home')">Back to Dashboard</button>
+    <div style="display:flex; gap:8px; margin-top:12px;">
+      <button class="btn btn-sec" style="flex:1; padding:12px;" onclick="goBackOneStep()">← Previous Screen</button>
+      <button class="btn btn-pri" style="flex:1; padding:12px;" onclick="navigateTo('home', { resetStack: true })">🏠 Dashboard</button>
+    </div>
   </section>
 </div>
 
-<!-- TEST CONFIG MODAL WITH MULTI-LAYER FILTERS -->
-<div class="modal" id="config-modal">
+<!-- TEST CONFIG MODAL WITH 5-LAYER POWER FILTERS -->
+<div class="modal" id="config-modal" onclick="if(event.target===this) closeModal()">
   <div class="modal-box">
     <h3 id="modal-title" style="font-size:17px;">Configure Test</h3>
     <div class="match-badge" id="modal-avail">Matching Questions: 0 Qs</div>
 
-    <span class="cfg-label">1. Smart Filters (Difficulty • Year • Shift)</span>
-    <div class="filter-grid-3">
+    <span class="cfg-label">1. Power Filters (Exam • Year • Level • Status)</span>
+    <div class="filter-grid-2">
+      <select class="f-select" id="flt-exam" onchange="refreshModalMatchCount()">
+        <option value="ALL">All Exams</option>
+      </select>
+      <select class="f-select" id="flt-year" onchange="refreshModalMatchCount()">
+        <option value="ALL">All Years</option>
+      </select>
       <select class="f-select" id="flt-diff" onchange="refreshModalMatchCount()">
         <option value="ALL">All Levels</option>
         <option value="Easy">Easy</option>
         <option value="Moderate">Moderate</option>
         <option value="Hard">Hard</option>
       </select>
-      <select class="f-select" id="flt-year" onchange="refreshModalMatchCount()">
-        <option value="ALL">All Years</option>
+      <select class="f-select" id="flt-status" onchange="refreshModalMatchCount()">
+        <option value="ALL">All Status</option>
+        <option value="unattempted">Unattempted Only</option>
+        <option value="mistakes">Mistakes Only</option>
+        <option value="saved">Saved Only</option>
       </select>
+    </div>
+    <div id="flt-shift-wrap" style="margin-top:8px;">
       <select class="f-select" id="flt-shift" onchange="refreshModalMatchCount()">
         <option value="ALL">All Shifts</option>
       </select>
@@ -425,10 +446,10 @@
     <span class="cfg-label">2. Question Count (Shuffled)</span>
     <div class="pill-group" id="cfg-count-group">
       <button class="cfg-pill active" onclick="selectCfgCount('all', this)">All</button>
-      <button class="cfg-pill" onclick="selectCfgCount(5, this)">5 Qs</button>
       <button class="cfg-pill" onclick="selectCfgCount(10, this)">10 Qs</button>
       <button class="cfg-pill" onclick="selectCfgCount(25, this)">25 Qs</button>
       <button class="cfg-pill" onclick="selectCfgCount(50, this)">50 Qs</button>
+      <button class="cfg-pill" onclick="selectCfgCount(100, this)">100 Qs</button>
     </div>
 
     <span class="cfg-label">3. Marking Scheme (Exam Mode)</span>
@@ -446,7 +467,7 @@
     <span class="cfg-label">4. Choose Mode</span>
     <div class="mode-opt" onclick="startQuiz('practice')">
       <h4>📖 Practice Mode</h4>
-      <p>Instant answer check & explanation on click.</p>
+      <p>Instant answer check & 360° Deep Mentor explanation on click.</p>
     </div>
     <div class="mode-opt" onclick="startQuiz('exam')">
       <h4>⏱️ Real CBT Exam Mode</h4>
@@ -457,7 +478,7 @@
 </div>
 
 <!-- REPORT ERROR MODAL -->
-<div class="modal" id="report-modal">
+<div class="modal" id="report-modal" onclick="if(event.target===this) closeReportModal()">
   <div class="modal-box">
     <h3 style="font-size:16px; color:var(--red);">🚩 Report Question Error</h3>
     <div class="rep-preview" id="rep-q-preview">ID: #</div>
@@ -478,14 +499,14 @@
 <!-- FLOATING BOTTOM NAVIGATION -->
 <nav class="bottom-nav">
   <button class="nav-item" id="nav-exams" onclick="openExamExplorer()"><span>🎯</span>Exams</button>
-  <button class="nav-item" id="nav-saved" onclick="switchTab('saved')"><span>🔖</span>Saved</button>
-  <button class="nav-center" onclick="switchTab('home')" title="Dashboard">⊞</button>
-  <button class="nav-item" id="nav-analytics" onclick="switchTab('analytics')"><span>📈</span>Stats</button>
-  <button class="nav-item" id="nav-calc" onclick="switchTab('calc')"><span>🧮</span>Calc</button>
+  <button class="nav-item" id="nav-topics" onclick="openTopicHub()"><span>📖</span>Chapters</button>
+  <button class="nav-center" onclick="navigateTo('home', { resetStack: true })" title="Dashboard">⊞</button>
+  <button class="nav-item" id="nav-saved" onclick="openSavedHub('saved')"><span>🔖</span>Saved</button>
+  <button class="nav-item" id="nav-analytics" onclick="navigateTo('analytics')"><span>📈</span>Stats</button>
 </nav>
 
 <!-- MODULAR SCRIPTS (manifest.js + subject packs load dynamically in app.js) -->
 <script src="js/config.js"></script>
-<script src="js/app.js?v=6.2"></script>
+<script src="js/app.js?v=7.0"></script>
 </body>
 </html>
