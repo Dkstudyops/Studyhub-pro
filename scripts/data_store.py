@@ -5,6 +5,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
+SCRIPTS_DIR = Path(__file__).resolve().parent
+SYLLABUS_FILE = SCRIPTS_DIR / "syllabus.json"
 LEGACY_QUESTIONS_FILE = DATA_DIR / "questions.js"
 MANIFEST_FILE = DATA_DIR / "manifest.js"
 
@@ -21,9 +23,131 @@ SUBJECT_SLUGS = {
     "hindi language": "hindi_language",
 }
 
+_SYLLABUS_CACHE = None
+
 
 def _clean_slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", str(s or "").strip().lower()).strip("_") or "general"
+
+
+def load_syllabus() -> dict:
+    """Loads master chronological syllabus from scripts/syllabus.json (cached in memory)."""
+    global _SYLLABUS_CACHE
+    if _SYLLABUS_CACHE is not None:
+        return _SYLLABUS_CACHE
+    if not SYLLABUS_FILE.exists():
+        _SYLLABUS_CACHE = {}
+        return _SYLLABUS_CACHE
+    try:
+        data = json.loads(SYLLABUS_FILE.read_text(encoding="utf-8"))
+        _SYLLABUS_CACHE = data if isinstance(data, dict) else {}
+    except Exception:
+        _SYLLABUS_CACHE = {}
+    return _SYLLABUS_CACHE
+
+
+def get_allowed_topics(subject: str, sub_subject: str = "") -> list[str]:
+    """Returns exact ordered list of master syllabus topics for a given (subject, subSubject)."""
+    syl = load_syllabus()
+    subj_clean = str(subject or "").strip()
+    sub_clean = str(sub_subject or "").strip()
+
+    entry = None
+    for k, v in syl.items():
+        if k.lower() == subj_clean.lower():
+            entry = v
+            break
+    if entry is None:
+        return []
+    if isinstance(entry, list):
+        return list(entry)
+    if isinstance(entry, dict):
+        if sub_clean:
+            for sk, sv in entry.items():
+                if sk.lower() == sub_clean.lower():
+                    return list(sv) if isinstance(sv, list) else []
+        out = []
+        for sv in entry.values():
+            if isinstance(sv, list):
+                out.extend(sv)
+        return out
+    return []
+
+
+def find_sub_subject_by_topic(subject: str, topic: str) -> str:
+    """If `topic` matches an exact master syllabus chapter under a subSubject, returns that subSubject."""
+    syl = load_syllabus()
+    subj_clean = str(subject or "").strip().lower()
+    top_clean = str(topic or "").strip().lower()
+    if not subj_clean or not top_clean:
+        return ""
+    for k, v in syl.items():
+        if k.lower() == subj_clean and isinstance(v, dict):
+            for sub_name, topics in v.items():
+                if isinstance(topics, list) and any(t.lower() == top_clean for t in topics):
+                    return sub_name
+    return ""
+
+
+def is_valid_syllabus_entry(subject: str, sub_subject: str, topic: str) -> bool:
+    """Returns True ONLY if (subject, subSubject, topic) exactly matches scripts/syllabus.json."""
+    syl = load_syllabus()
+    if not syl:
+        return True
+    subj_clean = str(subject or "").strip()
+    sub_clean = str(sub_subject or "").strip()
+    top_clean = str(topic or "").strip()
+
+    for k, v in syl.items():
+        if k.lower() != subj_clean.lower():
+            continue
+        if isinstance(v, list):
+            return (not sub_clean) and any(t.lower() == top_clean.lower() for t in v)
+        if isinstance(v, dict):
+            for sk, sv in v.items():
+                if sk.lower() == sub_clean.lower() and isinstance(sv, list):
+                    return any(t.lower() == top_clean.lower() for t in sv)
+            return False
+    return False
+
+
+def match_syllabus_topic(subject: str, sub_subject: str, raw_topic: str) -> tuple[str, str]:
+    """
+    Normalizes `raw_topic` against scripts/syllabus.json (case/punctuation-insensitive exact match).
+    Returns (canonical_sub_subject, canonical_topic) if matched, else (sub_subject, "").
+    """
+    syl = load_syllabus()
+    if not syl:
+        return sub_subject, str(raw_topic or "").strip()
+
+    norm = lambda s: re.sub(r"[^a-z0-9\u0900-\u097f]+", " ", str(s or "").lower()).strip()
+    raw_norm = norm(raw_topic)
+    if not raw_norm:
+        return sub_subject, ""
+
+    subj_clean = str(subject or "").strip().lower()
+    sub_clean = str(sub_subject or "").strip().lower()
+
+    for k, v in syl.items():
+        if k.lower() != subj_clean:
+            continue
+        if isinstance(v, list):
+            for t in v:
+                if norm(t) == raw_norm:
+                    return "", t
+            return "", ""
+        if isinstance(v, dict):
+            for sk, sv in v.items():
+                if sk.lower() == sub_clean and isinstance(sv, list):
+                    for t in sv:
+                        if norm(t) == raw_norm:
+                            return sk, t
+            for sk, sv in v.items():
+                if isinstance(sv, list):
+                    for t in sv:
+                        if norm(t) == raw_norm:
+                            return sk, t
+    return sub_subject, ""
 
 
 def infer_sub_subject(q: dict) -> str:
@@ -31,11 +155,17 @@ def infer_sub_subject(q: dict) -> str:
     subj = str(q.get("subject") or "").strip().lower()
     raw_sub = str(q.get("subSubject") or "").strip()
     raw_low = raw_sub.lower()
+    topic_raw = str(q.get("topic") or "").strip()
+
+    if subj in ("science", "history", "geography") and topic_raw:
+        by_topic = find_sub_subject_by_topic(subj, topic_raw)
+        if by_topic:
+            return by_topic
 
     q_obj = q.get("q")
     q_en = (q_obj.get("en", "") if isinstance(q_obj, dict) else str(q_obj or "")).lower()
     q_hi = (q_obj.get("hi", "") if isinstance(q_obj, dict) else "").lower()
-    topic = str(q.get("topic") or "").lower()
+    topic = topic_raw.lower()
     ctx = f"{raw_low} {topic} {q_en} {q_hi}"
 
     if subj == "science":
@@ -105,6 +235,8 @@ def get_base_shard_key(q: dict) -> str:
             sub_slug = "physical"
         return f"{base}_{sub_slug}"
 
+    if "subSubject" in q and q["subSubject"]:
+        q["subSubject"] = ""
     return base
 
 
@@ -182,8 +314,8 @@ def load_all_questions() -> list:
 def save_all_questions(questions: list, remove_legacy_monolith: bool = True) -> dict:
     """
     Splits all questions into clean Subject / Sub-Subject shard files under data/,
-    generates compact data/manifest.js for instant on-demand loading, and cleans up
-    stale shard files + legacy data/questions.js.
+    generates compact data/manifest.js (including chronological master syllabus order)
+    for instant on-demand loading, and cleans up stale shard files + legacy data/questions.js.
     """
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -264,6 +396,7 @@ def save_all_questions(questions: list, remove_legacy_monolith: bool = True) -> 
     manifest = {
         "version": int(time.time()),
         "totalCount": len(questions),
+        "syllabus": load_syllabus(),
         "shards": shard_summaries,
         "tables": tables,
         "rows": rows,
