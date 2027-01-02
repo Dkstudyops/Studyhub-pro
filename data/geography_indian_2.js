@@ -325,5 +325,510 @@ window.STUDYHUB_SHARDS["geography_indian_2.js"] = [
       "hi": "वर्ष 2015 में कुल्लू के ढालपुर मैदान में बालिका शिक्षा को बढ़ावा देने के लिए पारंपरिक कुल्लवी पोशाक में 9,892 महिलाओं ने एक साथ 'कुल्लू नटी' नृत्य कर गिनीज वर्ल्ड रिकॉर्ड बनाया था।"
     },
     "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p43_8_17",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which state has the maximum population density?",
+      "hi": "किस राज्य में अधिकतम जनसंख्या घनत्व है?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Uttar Pradesh",
+        "West Bengal",
+        "Maharashtra",
+        "None of the above"
+      ],
+      "hi": [
+        "केरल",
+        "उत्तर प्रदेश",
+        "प. बंगाल",
+        "महाराष्ट्र",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the exam, West Bengal had the highest density. However, according to the 2011 Census, Bihar (1106) has the highest population density among all states in India.",
+      "hi": "प्रश्नकाल में विकल्प (c) सही उत्तर था। वर्ष 2011 की जनगणना के अनुसार, बिहार (1106) का जनघनत्व भारत के सभी राज्यों में सर्वाधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p43_9_18",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "In which state of India is the maximum population density found?",
+      "hi": "भारत के किस राज्य में सर्वाधिक जनसंख्या घनत्व पाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Delhi",
+        "West Bengal",
+        "Kerala",
+        "Uttar Pradesh",
+        "None of the above"
+      ],
+      "hi": [
+        "दिल्‍ली",
+        "पश्चिम बंगाल",
+        "केरल",
+        "उत्तर प्रदेश",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the exam, West Bengal was the correct answer. According to the 2011 Census, Bihar has the highest population density in India.",
+      "hi": "प्रश्नकाल हेतु विकल्प (b) सही उत्तर था। जनगणना 2011 के अनुसार, भारत के बिहार राज्य में सर्वाधिक जनसंख्या घनत्व है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p44_1_19",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "According to the 2023 Census, which Indian state has the highest literacy rate?",
+      "hi": "2023 की जनगणना के अनुसार किस भारतीय राज्य में साक्षरता दर सबसे अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Himachal Pradesh",
+        "Goa",
+        "Mizoram",
+        "Kerala",
+        "None of the above"
+      ],
+      "hi": [
+        "हिमाचल प्रदेश",
+        "गोवा",
+        "मिजोरम",
+        "केरल",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the 2011 Census, Kerala has the highest literacy rate in India. Since no official census was conducted in 2023, the BPSC cancelled this question.",
+      "hi": "जनगणना 2011 के अनुसार, भारतीय राज्यों में सर्वाधिक साक्षरता दर केरल की है। चूंकि 2023 में कोई आधिकारिक जनगणना नहीं हुई थी, इसलिए बीपीएससी ने इस प्रश्न को विलोपित कर दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p44_3_21",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census, which of the following religious groups recorded the highest literacy rate percentage?",
+      "hi": "2011 की जनगणना के अनुसार, निम्नलिखित में से किस धार्मिक समूह में सर्वाधिक साक्षरता दर प्रतिशत दर्ज की गई है?"
+    },
+    "options": {
+      "en": [
+        "Christian",
+        "Hindu",
+        "Sikh",
+        "Jain",
+        "More than one of the above"
+      ],
+      "hi": [
+        "ईसाई",
+        "हिंदू",
+        "सिख",
+        "जैन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the 2011 Census, the Jain community has the highest literacy rate (94.88%) in India, while the Muslim community has the lowest (68.54%).",
+      "hi": "जनगणना 2011 के अनुसार, भारत में सर्वाधिक साक्षरता दर जैन समुदाय (94.88%) की है, जबकि सबसे कम साक्षरता दर मुस्लिम समुदाय (68.54%) की है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p44_4_22",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census of India, which is the largest Scheduled Tribe?",
+      "hi": "भारत की जनगणना, 2011 के अनुसार, सबसे अधिक अनुसूचित जनजाति कौन है?"
+    },
+    "options": {
+      "en": [
+        "Santhal",
+        "Kol",
+        "Bhil",
+        "Gond",
+        "More than one of the above"
+      ],
+      "hi": [
+        "संथाल",
+        "कोल",
+        "भील",
+        "गोंड",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the 2011 Census, the Bhil tribe has the largest population in India, followed by the Gond tribe.",
+      "hi": "वर्ष 2011 की जनगणना के अनुसार, भारत में सबसे अधिक भील जनजाति समूह की जनसंख्या है। उसके बाद गोंड जनजातीय समूह की जनसंख्या है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p44_5_23",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census, in which Indian state is the percentage of tribal population highest compared to its total population?",
+      "hi": "2011 की जनगणना के अनुसार, भारत के किस राज्य के आदिवासियों की आबादी का प्रतिशत उसकी कुल आबादी की तुलना में सबसे अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Arunachal Pradesh",
+        "Nagaland",
+        "Mizoram",
+        "Meghalaya",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अरुणाचल प्रदेश",
+        "नगालैंड",
+        "मिजोरम",
+        "मेघालय",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Among the given options, Mizoram has the highest percentage of tribal population (94.4%) relative to its total population.",
+      "hi": "प्रश्नगत विकल्पों में मिजोरम राज्य के आदिवासियों की आबादी का प्रतिशत (94.4%) उसकी कुल आबादी की तुलना में सबसे अधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p44_6_24",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO (Pre)",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO (Pre)",
+    "difficulty": "Hard",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census, which Indian state/union territory has the highest percentage of Scheduled Caste and Scheduled Tribe population respectively in their total population?",
+      "hi": "भारत के वे राज्य/केंद्र शासित प्रदेश, जहां 2011 की जनगणना के अनुसार, अनुसूचित जाति और अनुसूचित जनजाति जनसंख्या का प्रतिशत उनकी कुल जनसंख्या में सबसे अधिक है/हैं-"
+    },
+    "options": {
+      "en": [
+        "Uttar Pradesh and Mizoram",
+        "West Bengal and Nagaland",
+        "Punjab and Lakshadweep",
+        "Bihar and Meghalaya",
+        "More than one of the above"
+      ],
+      "hi": [
+        "उत्तर प्रदेश और मिजोरम",
+        "पश्चिम बंगाल और नगालैण्ड",
+        "पंजाब और लक्षद्वीप",
+        "बिहार और मेघालय",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In terms of percentage, Punjab has the highest Scheduled Caste population (31.9%), while Lakshadweep has the highest Scheduled Tribe population (94.8%).",
+      "hi": "प्रतिशत के रूप में सर्वाधिक अनुसूचित जाति पंजाब में (31.9%) है, जबकि प्रतिशत के रूप में सर्वाधिक अनुसूचित जनजाति लक्षद्वीप में (94.8%) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p45_2_2",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Pre",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states is urbanization the highest?",
+      "hi": "निम्नलिखित में से किस राज्य में नगरीकरण सर्वाधिक है?"
+    },
+    "options": {
+      "en": [
+        "Goa",
+        "Maharashtra",
+        "Karnataka",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गोवा",
+        "महाराष्ट्र",
+        "कर्नाटक",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the 2011 Census, Goa is the most urbanized state in India.",
+      "hi": "2011 की जनगणना के अनुसार, भारत का सर्वाधिक नगरीकृत राज्य गोवा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_economics_p45_3_3",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which is the most populous city in India?",
+      "hi": "भारत का सबसे अधिक जनसंख्या वाला शहर है-"
+    },
+    "options": {
+      "en": [
+        "Bangalore",
+        "Calcutta",
+        "Hyderabad",
+        "Madras"
+      ],
+      "hi": [
+        "बंगलौर",
+        "कलकत्ता",
+        "हैदराबाद",
+        "मद्रास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the 2011 Census, among the given options, Kolkata (Calcutta) had the highest population.",
+      "hi": "जनगणना, 2011 के अनुसार, दिए गए विकल्पों में सबसे अधिक जनसंख्या वाला शहर कलकत्ता (कोलकाता) था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
   }
 ];

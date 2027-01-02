@@ -3323,5 +3323,61 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
       "en": "During Thadingyut, the traditional custom of <i>Gadaw</i> requires younger generations to kneel and bow three times to their elders, parents, and teachers to seek forgiveness for any wrongdoing committed during the year, in return receiving blessings and pocket money.",
       "hi": "थार्डिग्युट के दौरान <i>गदाव</i> (Gadaw) की पारंपरिक रस्म निभाई जाती है, जिसमें युवा अपने माता-पिता, बुजुर्गों और शिक्षकों के सामने तीन बार झुककर पूरे वर्ष में हुई गलतियों की क्षमा मांगते हैं और बदले में उन्हें आशीर्वाद तथा उपहार मिलता है।"
     }
+  },
+  {
+    "id": "gc_economics_p45_7_3",
+    "subject": "Current Affairs",
+    "topic": "International Relations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "As of December 2018, which of the following countries has the largest Indian population?",
+      "hi": "दिसंबर, 2018 तक के अनुसार, विश्व के निम्न देशों में से किस देश में सबसे अधिक भारतीय आबादी है?"
+    },
+    "options": {
+      "en": [
+        "United Arab Emirates",
+        "Malaysia",
+        "United Kingdom",
+        "United States of America",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "संयुक्त अरब अमीरात",
+        "मलेशिया",
+        "यूनाइटेड किंगडम",
+        "संयुक्त राज्य अमेरिका",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Ministry of External Affairs, in terms of Non-Resident Indians (NRIs), the UAE, Saudi Arabia, and the USA are the top three countries. The BPSC accepted option (d) in its official answer key, but UAE remains the top destination for NRIs.",
+      "hi": "विदेश मंत्रालय, भारत सरकार के अनुसार, अनिवासी भारतीय (NRI) की संख्या की दृष्टि से संयुक्त अरब अमीरात शीर्ष पर है। बिहार लोक सेवा आयोग ने अपनी उत्तर कुंजी में इस प्रश्न का उत्तर विकल्प (d) को सत्य माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
   }
 ];

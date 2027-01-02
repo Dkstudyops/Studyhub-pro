@@ -7741,5 +7741,116 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
     },
     "isStarred": true,
     "subSubject": "World"
+  },
+  {
+    "id": "gc_economics_p45_5_1",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What was the world population in 10000 BC?",
+      "hi": "10000 ईसा पूर्व में विश्व की जनसंख्या कितनी थी?"
+    },
+    "options": {
+      "en": [
+        "2 million",
+        "3 million",
+        "4 million",
+        "5 million",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2 मिलियन",
+        "3 मिलियन",
+        "4 मिलियन",
+        "5 मिलियन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Estimates for the world population in 10000 BC vary among scholars. Keen Goldwick estimated 2 million, McEvedy and Jones estimated 4 million, and others have estimated between 1 to 10 million. Therefore, no single answer is considered correct.",
+      "hi": "10000 ईसा पूर्व में विश्व की आबादी का अनुमान विभिन्न विद्वानों ने अलग-अलग बताया है। कीन गोल्डविक ने 2 मिलियन, मैक एवेडी एवं जोंस ने 4 मिलियन तथा अन्य ने 1 से 10 मिलियन का अनुमान लगाया है। अतः कोई उत्तर सही नहीं माना जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_economics_p45_6_2",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "Which is the most populous country in the world?",
+      "hi": "विश्व में सर्वाधिक जनसंख्या वाला देश है-"
+    },
+    "options": {
+      "en": [
+        "India",
+        "America",
+        "China",
+        "Russia"
+      ],
+      "hi": [
+        "भारत",
+        "अमेरिका",
+        "चीन",
+        "रूस"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the UNFPA State of World Population 2025 report, India's population is 1463.9 million, while China's is 1416.1 million. Thus, India is currently the most populous country.",
+      "hi": "UNFPA द्वारा जारी State of World Population, 2025 के अनुसार, वर्ष 2025 में भारत की जनसंख्या 1463.9 मिलियन है, जबकि चीन की 1416.1 मिलियन है। अतः वर्तमान में भारत सर्वाधिक जनसंख्या वाला देश है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
   }
 ];

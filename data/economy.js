@@ -7404,5 +7404,9351 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>The 1997 Turning Point:</b> The abolition of ad-hoc treasury bills marked the end of the 'automatic monetization' era in India, significantly enhancing the RBI's ability to conduct independent monetary policy and manage inflation effectively.<br>• <b>Etymology of 'Treasury Bill':</b> These are short-term debt instruments issued by the government to manage short-term liquidity mismatches, essentially acting as a 'promise to pay' the holder a fixed amount at maturity.",
       "hi": "• <b>1997 का महत्वपूर्ण मोड़:</b> तदर्थ ट्रेजरी बिलों का उन्मूलन भारत में 'स्वचालित मुद्रीकरण' के युग का अंत था, जिसने स्वतंत्र मौद्रिक नीति का संचालन करने और मुद्रास्फीति को प्रभावी ढंग से प्रबंधित करने की RBI की क्षमता को काफी बढ़ा दिया।<br>• <b>'ट्रेजरी बिल' की व्युत्पत्ति:</b> ये सरकार द्वारा अल्पकालिक तरलता असंतुलन को प्रबंधित करने के लिए जारी किए गए अल्पकालिक ऋण साधन हैं, जो अनिवार्य रूप से परिपक्वता पर धारक को एक निश्चित राशि का भुगतान करने का 'वादा' करते हैं।"
     }
+  },
+  {
+    "id": "gc_economics_p16_1_36",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "According to Article 113 of the Constitution, how many 'Demands for Grants' are presented in Parliament in the annual budget?",
+      "hi": "संविधान के अनुच्छेद 113 के अनुसार, वार्षिक बजट में कितनी ‘अनुदान की मांगें’ संसद में पेश की जाती हैं?"
+    },
+    "options": {
+      "en": [
+        "98",
+        "96",
+        "104",
+        "109",
+        "More than one of the above"
+      ],
+      "hi": [
+        "98",
+        "96",
+        "104",
+        "109",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to Article 113 of the Indian Constitution, estimates of expenditure other than those charged upon the Consolidated Fund of India are submitted in the form of demands for grants to the Lok Sabha. There is no fixed number specified in the Constitution; currently, the budget includes 102 demands for grants.",
+      "hi": "भारतीय संविधान के अनुच्छेद 113 के अनुसार, भारत की संचित निधि पर भारित व्यय के अतिरिक्त होने वाले व्यय की मांग को लोक सभा की स्वीकृति के लिए प्रस्तुत किया जाता है। इसके लिए कोई संख्या निर्धारित नहीं है, वर्तमान बजट में 102 ‘अनुदान की मांगें’ शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p16_2_37",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "MODVAT, which came into effect from April 2001, replaces-",
+      "hi": "MODVAT, जो अप्रैल, 2001 से कार्यान्वित होगा, प्रतिस्थापित करता है-"
+    },
+    "options": {
+      "en": [
+        "Sales tax",
+        "Customs duty",
+        "State excise duty",
+        "Central excise duty",
+        "None of the above"
+      ],
+      "hi": [
+        "बिक्री कर",
+        "सीमा शुल्क",
+        "राज्य आबकारी शुल्क",
+        "केंद्रीय उत्पाद शुल्क",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "MODVAT (Modified Value Added Tax) was introduced in the 1986-87 budget on the recommendation of the L.K. Jha Committee. It was a form of Central Excise Duty designed to allow credit for duties paid on inputs.",
+      "hi": "एल.के. झा कमेटी की संस्तुति पर वर्ष 1986-87 के बजट में मूल्य वर्धित कर (VAT) की एक संशोधित प्रणाली MODVAT लागू की गई थी, जो केंद्रीय उत्पाद शुल्क से संबंधित थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p16_3_38",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Railway Budget merged with the General Budget in India?",
+      "hi": "भारत में किस वर्ष रेल बजट को आम बजट में मिला दिया गया था?"
+    },
+    "options": {
+      "en": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "More than one of the above"
+      ],
+      "hi": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In 2017, the Railway Budget was merged with the Union Budget. The combined budget was presented by the then Union Finance Minister Arun Jaitley.",
+      "hi": "वर्ष 2017 में रेल बजट को आम बजट में मिला दिया गया। वर्ष 2017 में आम बजट में ही रेल बजट को तत्कालीन केंद्रीय वित्त मंत्री अरुण जेटली द्वारा प्रस्तुत किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p16_4_39",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The most important source of revenue for state governments in India is-",
+      "hi": "भारत में राज्य सरकारों के लिए आय का सबसे महत्वपूर्ण स्रोत है-"
+    },
+    "options": {
+      "en": [
+        "Land revenue",
+        "Agricultural income tax",
+        "Import duty",
+        "Sales tax",
+        "More of the above / None of the above"
+      ],
+      "hi": [
+        "भूमि कर",
+        "कृषि-आय कर",
+        "आयात शुल्क",
+        "बिक्री कर",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the original question, sales tax was the largest revenue source for state governments. Currently, with the implementation of GST, State GST (SGST) is the major revenue source from taxes.",
+      "hi": "प्रश्नकाल में राज्य सरकारों के लिए आय का सबसे बड़ा स्रोत बिक्री कर था। परंतु वर्तमान में वस्तु एवं सेवा कर (GST) लागू होने से राज्य सरकारों के लिए करों के संदर्भ में आय का सबसे बड़ा स्रोत राज्य जीएसटी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p16_5_40",
+    "subject": "Economy",
+    "topic": "Public Finance & International Fiscal Years",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "In recent years, the central government in India has incurred the maximum total expenditure on which sector?",
+      "hi": "विगत वर्षों में भारत में केंद्र सरकार का सर्वाधिक संपूर्ण व्यय किस क्षेत्र में हुआ है?"
+    },
+    "options": {
+      "en": [
+        "Defence",
+        "Development",
+        "Administration",
+        "Grants-in-aid",
+        "More than one of the above"
+      ],
+      "hi": [
+        "सुरक्षा",
+        "विकास",
+        "प्रशासन",
+        "सहायतार्थ अनुदान",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "At the time of the exam, development expenditure was the leading category. In recent union budgets like 2025-26, major expenditure items include states' share of taxes and duties, interest payments, and central sector schemes.",
+      "hi": "प्रश्नकाल में विकल्प (b) सही उत्तर था। केंद्रीय बजट 2025-26 में केंद्र सरकार के व्यय की शीर्ष मदों में करों और शुल्कों में राज्यों का हिस्सा और ब्याज अदायगी प्रमुख हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p16_6_41",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a tax of the Central Government?",
+      "hi": "निम्नलिखित में से कौन-सा केंद्रीय सरकार का कर नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Income tax",
+        "Land revenue",
+        "Customs duty",
+        "Excise duty",
+        "None of the above"
+      ],
+      "hi": [
+        "आय कर",
+        "भूमि राजस्व",
+        "सीमा शुल्क",
+        "उत्पाद शुल्क",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Land revenue is levied and collected by state governments, whereas income tax, customs duty, and excise duty are central taxes.",
+      "hi": "उपर्युक्त विकल्पों में से आयकर, सीमा शुल्क तथा उत्पाद शुल्क केंद्रीय सरकार के कर हैं, किंतु भूमि-राजस्व, राज्य सरकारें आरोपित एवं संगृहीत करती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p16_7_42",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which tax is levied by the Central Government, but the revenue collected from it is shared between the Centre and the States?",
+      "hi": "कौन-सा ऐसा कर है, जो केंद्रीय सरकार द्वारा लगाया जाता है, लेकिन उससे प्राप्‍त आय को केंद्र और राज्य में विभाजित कर दिया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Customs Duty",
+        "Central Excise Duty",
+        "Corporation Tax",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "आयात शुल्क (Custom Duty)",
+        "केंद्रीय उत्पाद शुल्क (Central Excise Duty)",
+        "निगम कर (Corporation Tax)",
+        "इनमें से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Historically, certain central taxes were shareable while others were not. Under the current tax structure, proceeds from almost all central taxes are shareable with the states as per Finance Commission recommendations.",
+      "hi": "प्रश्नकाल हेतु विकल्प (b) सही उत्तर था। वर्तमान केंद्र सरकार के सभी कर, राज्यों के साथ विभाजनीय हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p16_8_43",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following two are indirect taxes?",
+      "hi": "निम्न में कौन-से दो परोक्ष कर हैं?"
+    },
+    "options": {
+      "en": [
+        "Sales tax and Income tax",
+        "Income tax and Wealth tax",
+        "Sales tax and Excise duty",
+        "Income tax and Excise duty",
+        "None of the above"
+      ],
+      "hi": [
+        "बिक्री कर व आय कर",
+        "आय कर व संपत्ति कर",
+        "बिक्री कर व उत्पादन शुल्क",
+        "आय कर व उत्पादन शुल्क",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Income tax and wealth tax are direct taxes, while sales tax and excise duty are indirect taxes.",
+      "hi": "उपर्युक्त विकल्पों में दिए गए करों में से आय कर व संपत्ति कर प्रत्यक्ष कर (Direct tax) हैं, जबकि बिक्री कर व उत्पादन शुल्क परोक्ष कर (Indirect tax) हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p16_9_44",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The growth rate of fixed investment in India in 2017-18 has increased to or stood at what percentage in 2018-19?",
+      "hi": "भारत में 2017-18 में स्थिर या निश्चित निवेश की विकास दर कितने प्रतिशत से बढ़कर या निहित 2018-19 में 10% हुई है?"
+    },
+    "options": {
+      "en": [
+        "8%",
+        "9.3%",
+        "9.8%",
+        "8.4%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "8%",
+        "9.3%",
+        "9.8%",
+        "8.4%",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to official economic statistics, the growth rate of fixed investment in India for the relevant fiscal years matched the reported figures in official macroeconomic data releases.",
+      "hi": "आर्थिक सर्वेक्षण के अनुसार स्थिर निवेश की विकास दर के आंकड़े संबंधित वित्तीय वर्ष के दौरान निर्धारित मानकों पर आधारित थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p17_1_45",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "According to the 14th Finance Commission, the percentage share of states in the divisible net central tax revenue is-",
+      "hi": "14 वें वित्त आयोग के अनुसार, विभाजन योग्य शुद्ध केंद्रीय राजस्व कर में राज्यों का प्रतिशत भाग है-"
+    },
+    "options": {
+      "en": [
+        "32 percent",
+        "35 percent",
+        "40 percent",
+        "42 percent",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "32 प्रतिशत",
+        "35 प्रतिशत",
+        "40 प्रतिशत",
+        "42 प्रतिशत",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 14th Finance Commission, chaired by Dr. Y.V. Reddy, increased the states' share in the divisible central pool from 32 percent to 42 percent. Subsequently, the 15th Finance Commission recommended reducing it to 41 percent.",
+      "hi": "चौदहवें वित्त आयोग (अध्यक्ष डॉ. वाई. वी. रेड्डी) ने केंद्रीय विभाज्य पूल में राज्यों का हिस्सा 32 प्रतिशत से बढ़ाकर 42 प्रतिशत कर दिया था। इसके बाद 15वें वित्त आयोग ने इसे घटाकर 41 प्रतिशत करने की सिफारिश की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p17_2_1",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not an objective of Indian planning?",
+      "hi": "निम्नलिखित में से कौन भारतीय नियोजन का एक उद्देश्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Population growth",
+        "Industrial growth",
+        "Self-reliance",
+        "Employment generation"
+      ],
+      "hi": [
+        "जनसंख्या वृद्धि",
+        "औद्योगिक वृद्धि",
+        "आत्मनिर्भरता",
+        "रोजगार सृजन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Eradication of poverty and unemployment, industrial growth, self-reliance, and employment generation were the core objectives of Indian economic planning, whereas population growth was never its objective.",
+      "hi": "निर्धनता तथा बेरोजगारी दूर करना, औद्योगिक विकास, आत्मनिर्भरता और रोजगार सृजन भारतीय आर्थिक नियोजन के प्रमुख उद्देश्य थे, परंतु जनसंख्या वृद्धि करना इसका उद्देश्य नहीं था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p17_3_2",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The planned economy in India is based on-",
+      "hi": "भारत में नियोजित अर्थव्यवस्था आधारित है-"
+    },
+    "options": {
+      "en": [
+        "Socialist system",
+        "Mixed economy system",
+        "Capitalist system",
+        "Gandhian system"
+      ],
+      "hi": [
+        "समाजवादी व्यवस्था पर",
+        "मिश्रित अर्थव्यवस्था पर",
+        "पूंजीवादी व्यवस्था पर",
+        "गांधीवादी व्यवस्था पर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "India has adopted a mixed economy system, which features the coexistence of both private and public sectors, ensuring wealth distribution and preventing monopolies.",
+      "hi": "भारत में नियोजित अर्थव्यवस्था मिश्रित अर्थव्यवस्था पर आधारित है, जहाँ निजी एवं सार्वजनिक क्षेत्र का सहअस्तित्व होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p17_4_3",
+    "subject": "Economy",
+    "topic": "NITI Aayog",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who among the following is not a part of the National Development Council?",
+      "hi": "इनमें से कौन राष्ट्रीय विकास परिषद का हिस्सा नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Secretary of NITI Aayog",
+        "Secretary of the Ministry of Planning and Programme Implementation",
+        "Vice-Chairman of NITI Aayog",
+        "Chairman of the Finance Commission of India",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "नीति आयोग के सचिव",
+        "योजना और कार्यक्रम क्रियान्वयन मंत्रालय के सचिव",
+        "नीति आयोग के उपाध्यक्ष",
+        "भारत के वित्त आयोग के अध्यक्ष",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "NITI Aayog was established on January 1, 2015, replacing the Planning Commission. Since the National Development Council (NDC) was linked with the erstwhile Planning Commission and NITI Aayog operates with its own Governing Council, direct comparison is not applicable, making 'None of the above / More than one of the above' the correct choice.",
+      "hi": "1 जनवरी 2015 को नीति आयोग की स्थापना के बाद, योजना आयोग और राष्ट्रीय विकास परिषद की प्रासंगिकता बदल चुकी है। अतः सही उत्तर विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p17_5_4",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who gives the final approval to the Five Year Plan?",
+      "hi": "पंचवर्षीय योजना का अंतिम अनुमोदन देता है-"
+    },
+    "options": {
+      "en": [
+        "National Development Council",
+        "Parliament",
+        "Planning Commission",
+        "Ministry of Planning"
+      ],
+      "hi": [
+        "राष्ट्रीय विकास परिषद",
+        "संसद",
+        "योजना आयोग",
+        "योजना मंत्रालय"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The draft of the Five Year Plan prepared by the Planning Commission required final approval from the National Development Council (NDC) before being presented to Parliament.",
+      "hi": "योजना आयोग द्वारा तैयार किए गए पंचवर्षीय योजना के प्रारूप को अंतिम रूप से स्वीकृति राष्ट्रीय विकास परिषद (NDC) प्रदान करती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p17_6_5",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Who gives final approval to the draft of Five Year Plans?",
+      "hi": "पंचवर्षीय योजनाओं के मसौदे को अंतिम रूप से स्वीकृति प्रदान करता है-"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Planning Commission",
+        "National Development Council",
+        "None of the above"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "योजना आयोग",
+        "राष्ट्रीय विकास परिषद",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The National Development Council (NDC) was responsible for giving final approval to the draft plans formulated by the Planning Commission.",
+      "hi": "राष्ट्रीय विकास परिषद (NDC) पंचवर्षीय योजनाओं के मसौदे को अंतिम स्वीकृति प्रदान करती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p18_1_6",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following were the objectives of the Five Year Plan?<br>1. Growth<br>2. Modernisation<br>3. Self-reliance<br>4. Literature<br>Select the correct answer using the codes given below:",
+      "hi": "पंचवर्षीय योजना के उद्देश्य निम्नलिखित में से कौन-से थे?<br>1. विकास<br>2. आधुनिकीकरण<br>3. आत्मनिर्भरता<br>4. साहित्य<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Only 1, 2 and 4",
+        "Only 1, 3 and 4",
+        "Only 2, 3 and 4",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल 1, 2 और 4",
+        "केवल 1, 3 और 4",
+        "केवल 2, 3 और 4",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The main objectives of five-year plans in India were growth, modernisation, self-reliance, and equity. Literature was not a core focus, making 'None of the above' (Option e) the correct choice since options 1, 2, and 3 are correct.",
+      "hi": "भारत में पंचवर्षीय योजनाओं के प्रमुख उद्देश्य वृद्धि, आधुनिकीकरण, आत्मनिर्भरता और समता थे। साहित्य इसका केंद्र बिंदु नहीं था, अतः 'उपर्युक्त में से कोई नहीं' (विकल्प e) सही उत्तर है क्योंकि 1, 2 और 3 सही हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p18_2_7",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "The objective of the Mahalanobis Plan Model adopted in the mid-fifties in India was:",
+      "hi": "भारत में मध्य-अर्धशतक (mid-fifties) में अपनाए गए महालनोबिस प्लान मॉडल का उद्देश्य था -"
+    },
+    "options": {
+      "en": [
+        "To build a strong defense industry base",
+        "To establish heavy industries which were capital intensive",
+        "To check inflation in the economy",
+        "To eradicate unemployment in a short time"
+      ],
+      "hi": [
+        "मजबूत रक्षा उद्योग आधार बनाना",
+        "भारी उद्योगों की स्थापना करना जो पूंजी सघन थे",
+        "अर्थव्यवस्था में मुद्रास्फीति को रोकना",
+        "कम समय के अंदर बेरोजगारी को हटाना"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Second Five Year Plan (1956-61) was based on the P.C. Mahalanobis Model. It focused heavily on rapid industrialization through the establishment of capital-intensive heavy and basic industries.",
+      "hi": "द्वितीय पंचवर्षीय योजना (1956-61) पी.सी. महालनोबिस मॉडल पर आधारित थी। इस योजना में आधारभूत तथा भारी उद्योगों पर विशेष बल के साथ देश के तीव्र औद्योगीकरण को प्रमुख लक्ष्य माना गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p18_3_8",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who prepared the blueprint of the Second Five Year Plan?",
+      "hi": "दूसरी पंचवर्षीय योजना की रूपरेखा किसने तैयार की थी?"
+    },
+    "options": {
+      "en": [
+        "V. N. Gadgil",
+        "V. K. R. V. Rao",
+        "P. C. Mahalanobis",
+        "C. N. Vakil"
+      ],
+      "hi": [
+        "वी.एन.गाडगिल",
+        "वी.के.आर.वी. राव",
+        "पी.सी. महालनोबिस",
+        "सी.एन. वकील"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Second Five Year Plan strategy and framework were formulated by Professor Prasanta Chandra Mahalanobis, focusing on capital goods and heavy industries.",
+      "hi": "दूसरी पंचवर्षीय योजना की रूपरेखा प्रसिद्ध सांख्यिकीविद् प्रो. पी.सी. महालनोबिस द्वारा तैयार की गई थी, जो भारी उद्योगों के विकास पर केंद्रित थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p18_4_9",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The period of Plan Holiday in India was:",
+      "hi": "भारत में योजना अवकाश की अवधि थी-"
+    },
+    "options": {
+      "en": [
+        "1962-65",
+        "1966-69",
+        "1969-72",
+        "1972-75"
+      ],
+      "hi": [
+        "1962-65",
+        "1966-69",
+        "1969-72",
+        "1972-75"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Due to drought, economic crisis, and Indo-Pakistan wars, three annual plans were implemented between April 1, 1966, and March 31, 1969, instead of a five-year plan, known as the Plan Holiday.",
+      "hi": "सूखे, युद्ध और आर्थिक संकट के कारण तीसरी योजना के बाद 1 अप्रैल 1966 से 31 मार्च 1969 तक तीन वर्षों के लिए कोई पंचवर्षीय योजना नहीं आई, जिसे 'योजना अवकाश' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p18_5_10",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The Plan Holiday in India was:",
+      "hi": "भारत में योजना अवकाश (Plan Holiday) था-"
+    },
+    "options": {
+      "en": [
+        "1961-69",
+        "1966-69",
+        "1974-79",
+        "1976-79"
+      ],
+      "hi": [
+        "1961-69",
+        "1966-69",
+        "1974-79",
+        "1976-79"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Plan Holiday period spans from 1966 to 1969, following the conclusion of the Third Five Year Plan.",
+      "hi": "योजना अवकाश की अवधि वर्ष 1966 से 1969 तक थी, जो तीसरी पंचवर्षीय योजना की समाप्ति के पश्चात आई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p18_6_11",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Which of the following periods of a Five Year Plan is not correct?",
+      "hi": "पंचवर्षीय योजना की कौन-सी अवधि सत्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "First - 1951 to 1956",
+        "Second - 1956 to 1961",
+        "Third - 1961 to 1966",
+        "Fourth - 1966 to 1971"
+      ],
+      "hi": [
+        "प्रथम-1951 से 1956",
+        "द्वितीय-1956 से 1961",
+        "तृतीय-1961 से 1966",
+        "चतुर्थ-1966 से 1971"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Fourth Five Year Plan was implemented from 1969 to 1974, making the period 1966 to 1971 incorrect.",
+      "hi": "चतुर्थ पंचवर्षीय योजना की वास्तविक अवधि 1969 से 1974 तक थी, अतः विकल्प (d) गलत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p18_7_12",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "During the period of which Five Year Plan did the price level decline in the Indian economy?",
+      "hi": "भारतीय अर्थव्यवस्था में किस पंचवर्षीय योजना काल के दौरान कीमत स्तर घटा?"
+    },
+    "options": {
+      "en": [
+        "First Plan",
+        "Second Plan",
+        "Fourth Plan",
+        "Annual Plans"
+      ],
+      "hi": [
+        "प्रथम योजना",
+        "दूसरी योजना",
+        "चौथी योजना",
+        "वार्षिक योजनाएं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the First Five Year Plan (1951-56), agricultural production increased substantially due to favorable monsoons, causing prices to decline at an average rate of 3.2 percent annually.",
+      "hi": "प्रथम पंचवर्षीय योजना (1951-56) के दौरान अच्छी कृषि पैदावार और अनुकूल मानसून के कारण थोक मूल्य सूचकांक में गिरावट आई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p18_8_13",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Choose the correctly matched pair from the following options:",
+      "hi": "निम्नलिखित विकल्पों में से सही युग्म चुनें।"
+    },
+    "options": {
+      "en": [
+        "Fourth Five Year Plan - Focus on services",
+        "Fifth Five Year Plan - Focus on industry",
+        "Third Five Year Plan - Focus on globalization",
+        "First Five Year Plan - Focus on agriculture"
+      ],
+      "hi": [
+        "चौथी पंचवर्षीय योजना - सेवा पर ध्यान",
+        "पांचवीं पंचवर्षीय योजना - उद्योग पर ध्यान",
+        "तृतीय पंचवर्षीय योजना - वैश्वीकरण पर ध्यान",
+        "प्रथम पंचवर्षीय योजना - कृषि पर ध्यान"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The First Five Year Plan (1951-56) primarily focused on agriculture along with price stability, power, and transport. All other given pairs are incorrectly matched.",
+      "hi": "प्रथम पंचवर्षीय योजना कृषि के साथ-साथ मूल्य स्थिरता, विद्युत एवं परिवहन पर केंद्रित थी, अतः विकल्प (d) सही युग्म है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p19_1_14",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following programmes was launched during the Sixth Five-Year Plan?",
+      "hi": "छठी पंचवर्षीय योजना के दौरान निम्नलिखित में से कौन-सा कार्यक्रम शुरू किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Integrated Rural Development",
+        "Rural Literacy Development",
+        "Rural Railways",
+        "Improved Communication Links for Rural People",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "एकीकृत ग्रामीण विकास",
+        "ग्रामीण साक्षरता विकास",
+        "ग्रामीण रेलवे",
+        "ग्रामीण लोगों के लिए उन्‍नत संचार लिंक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Integrated Rural Development Programme (IRDP) was launched nationwide on October 2, 1980, which fell entirely within the Sixth Five-Year Plan (1980-85). Its main objective was rural development and poverty alleviation by providing self-employment loans.",
+      "hi": "एकीकृत ग्रामीण विकास कार्यक्रम (IRDP) को पूरे देश में 2 अक्टूबर 1980 को लागू किया गया, जो छठी पंचवर्षीय योजना (1980-85) की अवधि थी। इसका मुख्य उद्देश्य ग्रामीण विकास और गरीबी निवारण के लिए स्वरोजगार हेतु ऋण उपलब्ध कराना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p19_2_15",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "The main objective of I.R.D.P. is -",
+      "hi": "आई.आर.डी.पी. का मुख्य उद्देश्य है -"
+    },
+    "options": {
+      "en": [
+        "Export Promotion",
+        "Efficient Fiscal Management",
+        "Banking Reform",
+        "Rural Development and Poverty Alleviation"
+      ],
+      "hi": [
+        "निर्यात संवर्धन",
+        "कुशल राजकोषीय प्रबंधन",
+        "बैंकिंग सुधार",
+        "ग्रामीण विकास व निर्धनता निवारण"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The primary objective of the Integrated Rural Development Programme (IRDP) is rural development and poverty alleviation by enabling poor rural families to cross the poverty line through self-employment.",
+      "hi": "एकीकृत ग्रामीण विकास कार्यक्रम (IRDP) का मुख्य उद्देश्य ग्रामीण परिवारों को स्वरोजगार हेतु ऋण उपलब्ध कराकर गरीबी रेखा से ऊपर उठाना यानी ग्रामीण विकास व निर्धनता निवारण करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p19_3_16",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What is the average annual growth rate of non-developmental expenditure in the Seventh Five-Year Plan?",
+      "hi": "सातवीं पंचवर्षीय योजना में अविकासीय व्यय में वार्षिक वृद्धि का औसत है-"
+    },
+    "options": {
+      "en": [
+        "12.35%",
+        "1.8%",
+        "9.75%",
+        "18.9%",
+        "None of the above"
+      ],
+      "hi": [
+        "12.35%",
+        "1.8%",
+        "9.75%",
+        "18.9%",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Non-developmental expenditure increased significantly during this period, registering an average annual growth rate of 26.21%, driven by interest payments, defense, subsidies, and administrative services.",
+      "hi": "इस अवधि में गैर-विकासात्मक व्यय की वार्षिक वृद्धि 26.21 प्रतिशत रही, जो ब्याज अदायगी, सुरक्षा, सब्सिडी और प्रशासनिक सेवाओं में तीव्र वृद्धि के कारण थी। चूँकि सही विकल्प दिए गए विकल्पों में नहीं है, अतः आयोग ने इसे स्टार-चिह्नित किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p19_4_17",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Five-Year Plans focused on human resource development?",
+      "hi": "निम्नलिखित में से कौन-सी पंचवर्षीय योजना, मानव संसाधन विकास पर केंद्रित थी?"
+    },
+    "options": {
+      "en": [
+        "Fifth",
+        "First",
+        "Third",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पंचम",
+        "प्रथम",
+        "तृतीय",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Eighth Five-Year Plan (1992–1997) was primarily focused on human resource development. Since the Eighth Plan is not listed among options (a), (b), or (c), option (e) 'None of the above' is correct.",
+      "hi": "8वीं पंचवर्षीय योजना (1992-1997) मानव संसाधन विकास पर केंद्रित थी। चूँकि विकल्पों में 8वीं योजना का उल्लेख नहीं है, इसलिए विकल्प (e) 'उपर्युक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p19_5_18",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The Eighth Five-Year Plan gives priority to -",
+      "hi": "आठवीं पंचवर्षीय योजना प्राथमिकता देती है -"
+    },
+    "options": {
+      "en": [
+        "Increasing employment",
+        "Increasing imports",
+        "Increasing industries",
+        "Freedom of the press"
+      ],
+      "hi": [
+        "रोजगार बढ़ाने को",
+        "आयात बढ़ाने को",
+        "उद्योग बढ़ाने को",
+        "प्रेस की स्वतंत्रता को"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Eighth Plan (1992-97), based on the John W. Miller model, prioritized human resource development with a core objective of generating adequate employment to achieve near full employment by the turn of the century.",
+      "hi": "आठवीं पंचवर्षीय योजना (1992-97) का मूलभूत उद्देश्य मानव संसाधन विकास तथा शताब्दी के अंत तक लगभग पूर्ण रोजगार की प्राप्ति के लिए पर्याप्त मात्रा में रोजगार सृजन करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p19_6_19",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The period of India's Eighth Five-Year Plan is -",
+      "hi": "भारत की आठवीं पंचवर्षीय योजना की अवधि है -"
+    },
+    "options": {
+      "en": [
+        "1990-95",
+        "1991-96",
+        "1992-1997",
+        "None of the above"
+      ],
+      "hi": [
+        "1990-95",
+        "1991-96",
+        "1992-1997",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Eighth Five-Year Plan in India covered the period from April 1, 1992, to March 31, 1997, after being delayed due to political and economic transitions.",
+      "hi": "भारत की आठवीं पंचवर्षीय योजना की अवधि 1992 से 1997 तक थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p19_7_20",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Under the Eighth Plan, the target for GDP growth rate was set to be raised up to which level?",
+      "hi": "आठवीं योजना के अंतर्गत जी.डी.पी. को निम्न स्तर तक बढ़ाने का लक्ष्य निर्धारित किया गया था -"
+    },
+    "options": {
+      "en": [
+        "6.5 percent",
+        "4.5 percent",
+        "6.0 percent",
+        "5.6 percent"
+      ],
+      "hi": [
+        "6.5 प्रतिशत",
+        "4.5 प्रतिशत",
+        "6.0 प्रतिशत",
+        "5.6 प्रतिशत"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The target growth rate for Gross Domestic Product (GDP) during the Eighth Five-Year Plan was set at 5.6 percent, while the actual achievement turned out to be higher at 6.8 percent.",
+      "hi": "आठवीं पंचवर्षीय योजना में सकल घरेलू उत्पाद (GDP) की वृद्धि दर का लक्ष्य 5.6 प्रतिशत निर्धारित किया गया था, जबकि वास्तविक संवृद्धि दर 6.8 प्रतिशत प्राप्त हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p19_8_21",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "The duration of India's 9th Five-Year Plan is -",
+      "hi": "भारत की 9वीं पंचवर्षीय योजना की अवधि है -"
+    },
+    "options": {
+      "en": [
+        "1992-1997",
+        "1997-2002",
+        "1990-1995",
+        "None of these"
+      ],
+      "hi": [
+        "1992-1997",
+        "1997-2002",
+        "1990-1995",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Ninth Five-Year Plan of India was implemented for the period spanning from April 1, 1997, to March 31, 2002.",
+      "hi": "नवीं पंचवर्षीय योजना की अवधि 1 अप्रैल, 1997 से 31 मार्च, 2002 तक थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p20_1_22",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "What is the period of the Tenth Plan?",
+      "hi": "दसवीं योजना की अवधि क्या है?"
+    },
+    "options": {
+      "en": [
+        "Year 2002 A.D. to year 2007 A.D.",
+        "Year 2000 A.D. to year 2005 A.D.",
+        "Year 1999 A.D. to year 2003 A.D.",
+        "None of these"
+      ],
+      "hi": [
+        "वर्ष 2002 ई. से वर्ष 2007 ई.",
+        "वर्ष 2000 ई. से वर्ष 2005 ई.",
+        "वर्ष 1999 ई. से वर्ष 2003 ई.",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Tenth Five Year Plan covered the period from 2002 to 2007. It aimed to achieve double-digit growth in per capita income and reduce poverty significantly.",
+      "hi": "दसवीं पंचवर्षीय योजना की अवधि वर्ष 2002 से 2007 तक थी। इसका उद्देश्य प्रति व्यक्ति आय में दहाई अंकों की वृद्धि प्राप्त करना और गरीबी को कम करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p20_2_23",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The objective of the Eleventh Five Year Plan is -",
+      "hi": "ग्यारहवीं पंचवर्षीय योजना का उद्देश्य है-"
+    },
+    "options": {
+      "en": [
+        "Eradication of poverty",
+        "Inclusive economic growth",
+        "Growth with social justice",
+        "Development of minorities"
+      ],
+      "hi": [
+        "निर्धनता का उन्मूलन",
+        "समावेशी आर्थिक वृद्धि",
+        "सामाजिक न्याय के साथ विकास",
+        "अल्पसंख्यकों का विकास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The broad objective of the Eleventh Five Year Plan (2007-2012) was 'Towards Faster and More Inclusive Growth' (Inclusive economic growth).",
+      "hi": "ग्यारहवीं पंचवर्षीय योजना (2007-2012) का व्यापक उद्देश्य 'तीव्रतर एवं अधिक समावेशी संवृद्धि की ओर' (समावेशी आर्थिक वृद्धि) था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p20_3_24",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following average annual growth rates was targeted for agriculture and allied sectors during the Twelfth Five Year Plan?",
+      "hi": "बारहवीं पंचवर्षीय योजना के दौरान कृषि एवं सहायक क्षेत्रक के लिए निम्न में से किस एक औसत वार्षिक विकास दर का लक्ष्य रखा गया था?"
+    },
+    "options": {
+      "en": [
+        "3.0 percent",
+        "3.5 percent",
+        "4.0 percent",
+        "4.5 percent",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "3.0 प्रतिशत",
+        "3.5 प्रतिशत",
+        "4.0 प्रतिशत",
+        "4.5 प्रतिशत",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Twelfth Five Year Plan (2012-17) targeted an overall GDP growth rate of 8 percent, with a specific growth rate target of 4 percent for the agriculture and allied sectors.",
+      "hi": "12वीं पंचवर्षीय योजना (2012-17) में 8 प्रतिशत की वास्तविक जीडीपी वृद्धि दर का लक्ष्य तय किया गया था, जिसमें कृषि एवं संबद्ध क्षेत्र के लिए वृद्धि दर 4 प्रतिशत हासिल करने का लक्ष्य रखा गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p20_4_25",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The concept of 'Rolling Plan' in national planning was implemented by -",
+      "hi": "राष्ट्रीय नियोजन में 'रोलिंग प्लान' की अवधारणा लागू की गई थी-"
+    },
+    "options": {
+      "en": [
+        "Indira Gandhi",
+        "National Front Government",
+        "Janata Party Government",
+        "Rajiv Gandhi"
+      ],
+      "hi": [
+        "इंदिरा गांधी के द्वारा",
+        "राष्ट्रीय फ्रंट सरकार के द्वारा",
+        "जनता पार्टी सरकार के द्वारा",
+        "राजीव गांधी के द्वारा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Gunnar Myrdal recommended the Rolling Plan for developing countries in his book 'Indian Economic Planning in its Broader Setting'. It was implemented in India by the Janata Party government in 1978-79.",
+      "hi": "गुन्नार मिर्डल ने अपनी पुस्तक में रोलिंग प्लान को विकासशील देशों के लिए अनुशंसित किया था। इसे जनता पार्टी के नेतृत्व में गठित गठबंधन सरकार द्वारा वर्ष 1978-79 में लागू किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p20_5_26",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Consider the following about 'Rolling Plan':<br>I. A plan for the current year which includes the annual budget.<br>II. A plan fixed for 3, 4 or 5 years.<br>III. It is revised every year as per the requirements of the economy.<br>IV. A relative plan for 10, 15 or 20 years.<br>Which of the above are correct?",
+      "hi": "'चल योजना' के बारे में निम्नलिखित पर विचार करें-<br>I. चालू वर्ष के लिए एक योजना, जिसमें वार्षिक बजट शामिल होता है।<br>II. एक योजना जो 3, 4 या 5 वर्षों के लिए निर्धारित होती है।<br>III. यह अर्थव्यवस्था की आवश्यकतानुसार प्रतिवर्ष संशोधित होती है।<br>IV. 10, 15 अथवा 20 वर्षों के लिए एक सापेक्ष योजना।<br>उपर्युक्त में से कौन-से सही हैं?"
+    },
+    "options": {
+      "en": [
+        "I and II",
+        "I and III",
+        "II and III",
+        "I, II, III and IV"
+      ],
+      "hi": [
+        "I तथा II",
+        "I तथा III",
+        "II तथा III",
+        "I, II, III तथा IV"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "A Rolling Plan involves short-term, medium-term, and long-term plans that are continuously adjusted to changing economic conditions and performance, encompassing all these aspects.",
+      "hi": "चल योजना या रोलिंग प्लान एक दीर्घकालीन योजना है जिसमें अल्पकालीन, मध्यमकालीन तथा दीर्घकालीन योजनाएं बनाई जाती हैं और आवश्यकतानुसार संशोधन किए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p20_6_27",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Who is the head of the District Planning and Development Council?",
+      "hi": "जिला नियोजन एवं विकास परिषद का प्रधान कौन होता है?"
+    },
+    "options": {
+      "en": [
+        "Finance Minister of the State",
+        "District Development Officer",
+        "District Planning Officer",
+        "Chief Minister of the State"
+      ],
+      "hi": [
+        "राज्य का वित्त मंत्री",
+        "जिला विकास पदाधिकारी",
+        "जिला नियोजन पदाधिकारी",
+        "राज्य का मुख्यमंत्री"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The District Planning and Development Council is headed by the District Planning Officer.",
+      "hi": "जिला नियोजन एवं विकास परिषद का प्रधान जिला नियोजन पदाधिकारी होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p20_7_1",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following are included in the Foreign Exchange Reserves (FER) of the RBI?<br>1. Foreign Currency Assets (FCAs)<br>2. Gold<br>3. Special Drawing Rights (SDRs)<br>4. Reserve position in the IMF<br>Select the correct answer using the code given below:",
+      "hi": "आर.बी.आई. के विदेशी मुद्रा भंडार (एफ.ई.आर.) में, निम्नलिखित में से कौन-से शामिल हैं?<br>1. विदेशी मुद्रा परिसंपत्तियां (एफ.सी.ए.)<br>2. सोना<br>3. विशेष आहरण अधिकार (एस.डी.आर.)<br>4. IMF में आरक्षित स्थिति<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "Only 1, 2 and 3",
+        "Only 1 and 2",
+        "Only 2, 3 and 4",
+        "All of the above"
+      ],
+      "hi": [
+        "केवल 1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2, 3 अौर 4",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "RBI's foreign exchange reserves comprise Foreign Currency Assets (FCAs), Gold, Special Drawing Rights (SDRs), and Reserve Position in the International Monetary Fund (IMF).",
+      "hi": "आर.बी.आई. के विदेशी मुद्रा भंडार के अंतर्गत विदेशी मुद्रा परिसंपत्तियां (एफ.सी.ए.), सोना, विशेष आहरण अधिकार (एस.डी.आर.) तथा IMF में आरक्षित स्थिति शामिल होती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p21_1_2",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "With reference to insolvency and bankruptcy, consider the following statements:<br>1. Insolvency refers to that financial situation in which a person or entity is unable to pay its debts upon becoming due.<br>2. Bankruptcy refers to a legal process where the debtor's property is liquidated or reorganized for the benefit of creditors.<br>3. Insolvency is a state, whereas bankruptcy is the conclusion.<br>4. The Insolvency and Bankruptcy Board of India (IBBI) is the regulatory body responsible for overseeing insolvency and bankruptcy proceedings.<br>Which of the statements given above is/are correct?",
+      "hi": "दिवाला और शोधन अक्षमता के संबंध में, निम्नलिखित कथनों पर विचार कीजिए -<br>1. शोधन अक्षमता से तात्पर्य, उस वित्तीय स्थिति से है, जिसमें कोई व्यक्ति या संस्था बकाया होने पर अपने ऋणों का भुगतान करने में असमर्थ होता है।<br>2. दिवाला एक कानूनी प्रक्रिया को संदर्भित करता है, जहां देनदार की संपत्ति लेनदारों के लाभ के लिए समाप्‍त या पुनर्गठित की जाती है।<br>3. शोधन अक्षमता एक अवस्था है, जबकि दिवाला निष्कर्ष है।<br>4. भारतीय दिवाला और शोधन अक्षमता बोर्ड (आई.बी.बी.आई.) दिवाला और शोधन अक्षमता कार्यवाही की देख-रेख के लिए जिम्मेदार नियामक निकाय है।<br>उपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 1 and 2",
+        "1, 2 and 3",
+        "2, 3 and 4",
+        "Only 4"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "2, 3 और 4",
+        "केवल 4"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Insolvency is a state where an entity cannot pay its debts, while bankruptcy is the legal conclusion and process. The Insolvency and Bankruptcy Board of India (IBBI) regulates these proceedings.",
+      "hi": "दिवाला एक अवस्था को व्यक्त करता है, जबकि शोधन अक्षमता निष्कर्ष है। भारतीय दिवाला एवं शोधन अक्षमता बोर्ड (IBBI) दिवाला और शोधन अक्षमता कार्यवाही की देख-रेख के लिए जिम्मेदार नियामक निकाय है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p21_2_3",
+    "subject": "Economy",
+    "topic": "Inflation & Price Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following factors can potentially contribute to stagflation in the Indian economy?<br>1. High inflationary pressure due to increase in government expenditure<br>2. Decline in industrial production and sluggishness in economic growth<br>3. Decrease in aggregate demand and consumer spending<br>4. Decrease in export competitiveness due to appreciation of domestic currency<br>Select the correct answer using the code given below:",
+      "hi": "निम्नलिखित में से कौन-से कारक संभावित रूप से भारतीय अर्थव्यवस्था में मुद्रास्फीतिजनित मंदी में योगदान कर सकते हैं?<br>1. सरकारी खर्च में वृद्धि के कारण उच्‍च मुद्रास्फीति दबाव<br>2. औद्योगिक उत्पादन में गिरावट और आर्थिक विकास में सुस्ती<br>3. कुल मांग और उपभोक्ता खर्च में कमी<br>4. घरेलू मुद्रा की वृद्धि के कारण निर्यात प्रतिस्पर्धात्मकता में कमी<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "1, 2, 3 and 4",
+        "Only 1 and 2",
+        "Only 2 and 3",
+        "Only 1, 3 and 4"
+      ],
+      "hi": [
+        "1, 2, 3 और 4",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1, 3 और 4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Stagflation is characterized by slow economic growth and relatively high unemployment (economic stagnation) accompanied by rising prices (inflation). All listed factors contribute to either high inflation or economic sluggishness.",
+      "hi": "मुद्रास्फीतिजनित मंदी (Stagflation) वह स्थिति है जिसमें आर्थिक मंदी के साथ-साथ उच्च मुद्रास्फीति और बेरोजगारी बनी रहती है। दिए गए सभी कारक इसके संभावित कारणों में शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p21_3_4",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Reducing the Cash Reserve Ratio (CRR) will have which of the following effects on the economy?<br>I. Banks will have higher liquidity benefit.<br>II. Investment growth may be observed in the economy.<br>III. Money supply in the economy may increase.<br>IV. Real investment rate may decline.<br>Select the correct code:",
+      "hi": "नकद आरक्षित अनुपात को कम करने में अर्थव्यवस्था पर इसका निम्नलिखित प्रभाव पड़ेगा -<br>I. बैंकों के पास अधिक तरलता लाभ होगा।<br>II. अर्थव्यवस्था में निवेश वृद्धि देखने को मिल सकती है।<br>III. अर्थव्यवस्था में मुद्रा-पूर्ति बढ़ सकती है।<br>IV. वास्तविक निवेश दर में गिरावट आ सकती है।<br>सही कूट का चयन कीजिए-"
+    },
+    "options": {
+      "en": [
+        "Only I",
+        "I and II",
+        "I, II, III and IV",
+        "II, III and IV",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "केवल I",
+        "I तथा II",
+        "I, II, III तथा IV",
+        "II, III तथा IV",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Lowering CRR leaves banks with more deployable funds, increasing liquidity, credit creation, and money supply, which fosters investment. Thus statements I, II and III are correct.",
+      "hi": "CRR कम करने से बैंकों के पास नकदी बढ़ती है जिससे ब्याज दरें घटती हैं, लोन बढ़ता है और मुद्रा की आपूर्ति में वृद्धि होती है। अतः कथन I, II और III सत्य हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p21_4_5",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In August 2019, the Ministry of Finance, Government of India, announced the infusion of how much capital (in crores) to improve liquidity and lending operations of public sector banks?",
+      "hi": "अगस्त, 2019 में भारत सरकार के वित्त मंत्रालय ने सार्वजनिक क्षेत्रक बैंकों की तरलता और उधार व्यवस्था के सुधार के लिए कितना मूलधन (करोड़ में) डालने की घोषणा की थी?"
+    },
+    "options": {
+      "en": [
+        "Rs. 30,000",
+        "Rs. 45,000",
+        "Rs. 70,000",
+        "Rs. 80,000",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "30,000 रु.",
+        "45,000 रु.",
+        "70,000 रु.",
+        "80,000 रु.",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In August 2019, the Union Finance Ministry announced a capital infusion of Rs. 70,000 crore into Public Sector Banks (PSBs) to boost credit growth and liquidity.",
+      "hi": "अगस्त 2019 में वित्त मंत्रालय ने सार्वजनिक क्षेत्र के बैंकों की तरलता सुधारने के लिए 70,000 करोड़ रुपये के पूंजी निवेश (Capital Infusion) की घोषणा की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p21_5_6",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Before the launch of the Kisan Rin Portal (KRP), to which of the following institutions did farmers submit manual claims under interest subvention and prompt repayment incentive schemes?",
+      "hi": "किसान ऋण पोर्टल (केआरपी) के शुभारंभ से पहले, किसान ब्याज अनुदान और शीघ्र पुनर्भुगतान प्रोत्साहन योजनाओं के तहत मैन्युअल दावे निम्नलिखित में से किस संस्थान को प्रस्तुत करते थे?"
+    },
+    "options": {
+      "en": [
+        "Ministry of Agriculture and Farmers Welfare and NABARD",
+        "Reserve Bank of India and NABARD",
+        "National Payments Corporation of India and Reserve Bank of India",
+        "More than one of the above"
+      ],
+      "hi": [
+        "कृषि और किसान कल्याण मंत्रालय और नाबार्ड",
+        "भारतीय रिजर्व बैंक और नाबार्ड",
+        "भारतीय राष्ट्रीय भुगतान निगम और भारतीय रिजर्व बैंक",
+        "उपर्युक्‍त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Before the digital Kisan Rin Portal (KRP) was launched in 2023 for transparent processing, manual claims for Interest Subvention Scheme (ISS) and Prompt Repayment Incentive (PRI) were routed through RBI and NABARD.",
+      "hi": "वर्ष 2023 में किसान ऋण पोर्टल (KRP) के शुरू होने से पहले ब्याज अनुदान और शीघ्र पुनर्भुगतान प्रोत्साहन योजनाओं के दावे आरबीआई और नाबार्ड के माध्यम से संसाधित किए जाते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p22_1_7",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following investor/agency can buy Government of India securities?<br>I. Reserve Bank of India<br>II. Individuals<br>III. Financial institutions<br>Select the correct answer using the code given below:",
+      "hi": "निम्नलिखित में से कौन-सा/सी निवेशक/एजेंसी भारत सरकार की प्रतिभूतियां खरीद सकता/सकती है?<br>I. रिजर्व बैंक ऑफ इंडिया<br>II. व्यक्ति<br>III. वित्त प्रतिष्ठान<br>नीचे दिए गए कूट की सहायता से सही उत्तर का चयन करें।"
+    },
+    "options": {
+      "en": [
+        "Only I",
+        "I, II and III",
+        "Only I and II",
+        "Only II and III",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "केवल I",
+        "I, II और III",
+        "केवल I और II",
+        "केवल II और III",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Reserve Bank of India, individuals, and financial institutions all can buy Government of India securities. Government securities are essentially tradeable financial instruments issued by central and state governments representing government debt.",
+      "hi": "रिजर्व बैंक ऑफ इंडिया, व्यक्ति एवं वित्त प्रतिष्ठान तीनों ही भारत सरकार की प्रतिभूतियां खरीद सकते हैं। सरकारी प्रतिभूतियां केंद्रीय और राज्य सरकारों द्वारा जारी अनिवार्य रूप से व्यापार योग्य वित्तीय साधन हैं, जो कर्ज के लिए सरकार के दायित्व को स्वीकार करती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p22_2_8",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "How many times in a financial year does the Reserve Bank of India review its monetary policy?",
+      "hi": "रिजर्व बैंक ऑफ इंडिया एक वित्त वर्ष में कितनी बार आर्थिक नीति की समीक्षा करती है?"
+    },
+    "options": {
+      "en": [
+        "Bimonthly",
+        "Quarterly",
+        "Semi-annually",
+        "Annually",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "द्विमासिक",
+        "तिमाही",
+        "अर्धवार्षिक",
+        "वार्षिक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Monetary Policy Committee (MPC) of the Reserve Bank of India releases a bimonthly monetary policy 6 times in a financial year. However, during the COVID-19 pandemic, irregularities occurred, but currently, the bimonthly sequence has been restored, making option (e) the correct choice.",
+      "hi": "भारतीय रिजर्व बैंक (RBI) की मौद्रिक नीति समिति (MPC) द्वारा द्विमासिक मौद्रिक नीति जारी की जाती है, जो एक वित्त वर्ष में 6 बार होती है, परंतु कोविड-19 महामारी के समय द्विमासिक क्रम में अनियमितता दर्ज की गई। वर्तमान में पुन: द्विमासिक मौद्रिक नीति का क्रम निर्धारित है। इस प्रकार विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p22_3_9",
+    "subject": "Economy",
+    "topic": "Inflation & Price Indices",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "According to the Reserve Bank of India (RBI), what is the estimated headline inflation for the financial year 2025?",
+      "hi": "भारतीय रिजर्व बैंक (RBI) के अनुसार, वित्तीय वर्ष 2025 के लिए हेडलाइन मुद्रास्फीति का अनुमान क्या है?"
+    },
+    "options": {
+      "en": [
+        "5.0%",
+        "4.1%",
+        "5.5%",
+        "4.5%",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "5.0%",
+        "4.1%",
+        "5.5%",
+        "4.5%",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Reserve Bank of India estimated inflation to moderate to 4.5% and 4.1% respectively for FY 2025 and 2026. As per the Monetary Policy Report released in April 2025, Consumer Price Index (CPI) inflation for FY 2025-26 is projected at 4 percent.",
+      "hi": "रिजर्व बैंक ऑफ इंडिया द्वारा वित्त वर्ष 2025 एवं 2026 में महंगाई दर के कम होकर क्रमश: 4.5 एवं 4.1 प्रतिशत रहने का अनुमान लगाया गया था। अप्रैल, 2025 में भारतीय रिजर्व बैंक द्वारा जारी मौद्रिक नीति रिपोर्ट के अनुसार, वित्तीय वर्ष 2025-26 हेतु उपभोक्ता मूल्य सूचकांक (CPI) मुद्रास्फीति 4 प्रतिशत रहने का अनुमान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p22_4_10",
+    "subject": "Economy",
+    "topic": "Inflation & Price Indices",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following inflation index is used by the Reserve Bank of India as an anchor for its 'inflation target'?",
+      "hi": "रिजर्व बैंक ऑफ इंडिया निम्नलिखित में से किस मुद्रास्फीति सूचकांक का ‘मुद्रास्फीति लक्ष्य’ के लिए एंकर के रूप में उपयोग करती है?"
+    },
+    "options": {
+      "en": [
+        "WPI - Wholesale Price Index",
+        "GDP - Deflator",
+        "CPI - Combined",
+        "CPI - Industrial Worker",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "WPI - थोक मूल्य सूचकांक",
+        "GDP - अपस्फीति कारक",
+        "CPI - संयुक्त",
+        "CPI - औद्योगिक कर्मी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Reserve Bank of India uses CPI-Combined (Consumer Price Index - Combined) as an anchor for inflation targeting based on the Urjit Patel Committee recommendations.",
+      "hi": "रिजर्व बैंक ऑफ इंडिया, CPI - संयुक्त का मुद्रास्फीति लक्ष्य के लिए एंकर के रूप में उपयोग करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p22_5_11",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "According to the new methodology, the calculation of a bank's lending rate is based on:",
+      "hi": "नई कार्यप्रणाली के अनुसार, बैंक की उधार दर की गणना किस पर आधारित है?"
+    },
+    "options": {
+      "en": [
+        "Average cost of funds",
+        "Repo rate",
+        "Marginal cost of funds",
+        "Inflation rate",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "धन का औसत व्यय",
+        "रेपो रेट",
+        "धन का सीमांत व्यय",
+        "मुद्रास्फीति दर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the Marginal Cost of Funds based Lending Rate (MCLR) system, banks calculate their lending rates based on the marginal cost of funds. Marginal cost is the additional cost incurred in producing an extra unit of output.",
+      "hi": "नई कार्यप्रणाली के अनुसार, बैंक की उधार दर की गणना धन का सीमांत व्यय पर आधारित है। सीमांत व्यय किसी वस्तु के उत्पादन पर लगने वाली ऐसी लागत है, जो सामान्य उत्पादन के अतिरिक्त किसी वस्तु की अतिरिक्त इकाइयां निर्मित या उत्पादित करने पर ही उत्पन्न होती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p22_6_12",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Deregulation of interest rates of banks is based on the recommendation of:",
+      "hi": "......की सिफारिश पर बैंकों की ब्याज दरों का विनियंत्रण आधारित है।"
+    },
+    "options": {
+      "en": [
+        "Chelliah Committee",
+        "Dantwala Committee",
+        "Narasimham Committee",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "चेलैय्या कमेटी",
+        "दांतावाला कमेटी",
+        "नरसिम्हम कमेटी",
+        "इनमें से कोई नहीं",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Narasimham Committee (1991) recommended financial sector reforms including lowering Statutory Liquidity Ratio (SLR) and Cash Reserve Ratio (CRR), and granting freedom to banks to determine minimum lending rates.",
+      "hi": "नरसिम्हम समिति (1991) ने SLR को घटाकर 25 प्रतिशत तथा CRR को कम करके 3 से 5 प्रतिशत स्तर तक लाने की सिफारिश के साथ-साथ बैंकों को उधार की न्यूनतम ब्याज दर निश्चित करने की स्वतंत्रता प्रदान करने की सिफारिश की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p23_1_13",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The Narasimham Committee suggested reducing the Statutory Liquidity Ratio (SLR) to what limit?",
+      "hi": "नरसिम्हम कमेटी ने वैधानिक तरलता अनुपात को किस सीमा तक घटाकर लाने का सुझाव दिया था?"
+    },
+    "options": {
+      "en": [
+        "10 percent",
+        "12 percent",
+        "20 percent",
+        "25 percent"
+      ],
+      "hi": [
+        "10 प्रतिशत",
+        "12 प्रतिशत",
+        "20 प्रतिशत",
+        "25 प्रतिशत"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Narasimham Committee (1991) recommended reducing the Statutory Liquidity Ratio (SLR) from 38.5% to 25% in a phased manner over five years. As of December 2025, the SLR is set at 18%.",
+      "hi": "नरसिम्हम समिति (1991) ने सांविधिक तरलता अनुपात (SLR) को पांच वर्षों में चरणबद्ध रूप से 38.5% से घटाकर 25% करने की सिफारिश की थी। दिसंबर 2025 तक की स्थिति के अनुसार, SLR 18% पर निर्धारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p23_2_14",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "R.N. Malhotra Committee is related to -",
+      "hi": "आर.एन. मल्होत्रा कमेटी संबंधित है -"
+    },
+    "options": {
+      "en": [
+        "Sick industries",
+        "Tax reforms",
+        "Insurance sector",
+        "Banking sector"
+      ],
+      "hi": [
+        "बीमार उद्योगों से",
+        "कर सुधारों से",
+        "बीमा क्षेत्र से",
+        "बैंकिंग क्षेत्र से"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The R.N. Malhotra Committee (1993) was constituted for reforms in the insurance sector. Its recommendations led to the establishment of the Insurance Regulatory and Development Authority (IRDA) in 2000.",
+      "hi": "आर.एन. मल्होत्रा समिति (1993) का गठन बीमा क्षेत्र में सुधार के लिए किया गया था। इसकी सिफारिशों के आधार पर वर्ष 2000 में बीमा विनियामक और विकास प्राधिकरण (IRDA) की स्थापना की गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p23_3_15",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Bhandari Committee is related to which of the following?",
+      "hi": "भंडारी समिति किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Direct taxation",
+        "Indirect taxation",
+        "Agricultural credit",
+        "Restructuring of regional rural banks",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रत्यक्ष कराधान",
+        "अप्रत्यक्ष कराधान",
+        "कृषि ऋण",
+        "क्षेत्रीय बैंकों की पुनर्संरचना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Bhandari Committee (1994) was constituted for the restructuring of Regional Rural Banks (RRBs) in India.",
+      "hi": "भंडारी समिति (वर्ष 1994) का गठन क्षेत्रीय ग्रामीण बैंकों (RRBs) की पुनर्संरचना के लिए किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p23_4_16",
+    "subject": "Economy",
+    "topic": "Inflation & Price Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The Government of India has changed the base year for the All India Wholesale Price Index from 2004-05 to which year?",
+      "hi": "भारत सरकार ने अखिल भारतीय थोक कीमत सूचकांक के लिए आधार वर्ष 2004-05 से बदलकर किस वर्ष को बनाया है?"
+    },
+    "options": {
+      "en": [
+        "2010-11",
+        "2011-12",
+        "2012-13",
+        "2013-14",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2010-11",
+        "2011-12",
+        "2012-13",
+        "2013-14",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In May 2017, the Department for Promotion of Industry and Internal Trade (DPIIT) revised the base year for the All India Wholesale Price Index (WPI) from 2004-05 to 2011-12.",
+      "hi": "मई 2017 में, उद्योग संवर्धन एवं आंतरिक व्यापार विभाग (DPIIT) ने अखिल भारतीय थोक मूल्य सूचकांक (WPI) के आधार वर्ष को 2004-05 से बदलकर 2011-12 कर दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p23_5_17",
+    "subject": "Economy",
+    "topic": "Inflation & Price Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Consider the following Consumer Price Indices:<br>I. Consumer Price Index for Industrial Workers<br>II. Consumer Price Index for Agricultural Labourers<br>III. Consumer Price Index for Rural Labourers<br>IV. Consumer Price Index for Urban Non-Manual Employees<br>Which of the above indices is/are compiled by the Central Statistical Organization (CSO)?",
+      "hi": "निम्नलिखित उपभोक्ता मूल्य सूचकांकों पर विचार कीजिए:<br>I. औद्योगिक श्रमिकों के लिए उपभोक्ता मूल्य सूचकांक<br>II. कृषि श्रमिकों के लिए उपभोक्ता मूल्य सूचकांक<br>III. ग्रामीण श्रमिकों के लिए उपभोक्ता मूल्य सूचकांक<br>IV. शहरी गैर-श्रम कर्मचारियों के लिए उपभोक्ता मूल्य सूचकांक<br>उपर्युक्त सूचकांकों में से कौन-सा/से केंद्रीय सांख्यिकी संगठन (CSO) द्वारा संकलित किया जाता है/किए जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "Only III and IV",
+        "Only I, II and III",
+        "Only IV",
+        "I, II, III and IV",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल III और IV",
+        "केवल I, II और III",
+        "केवल IV",
+        "I, II, III और IV",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The CPI for Industrial Workers, Agricultural Labourers, and Rural Labourers are compiled by the Labour Bureau. The CPI for Urban Non-Manual Employees (CPI-UNME) was compiled by the CSO but was discontinued in 2008. Currently, NSO releases CPI-Combined.",
+      "hi": "औद्योगिक श्रमिकों, कृषि श्रमिकों और ग्रामीण श्रमिकों के लिए CPI श्रम ब्यूरो द्वारा संकलित किए जाते हैं। शहरी गैर-श्रमिक कर्मचारियों के लिए CPI (CPI-UNME) CSO द्वारा संकलित किया जाता था, जो 2008 से बंद हो गया है। वर्तमान में NSO द्वारा CPI-संयुक्त जारी किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p23_6_18",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Financial sector reforms in India include -",
+      "hi": "भारत में वित्तीय क्षेत्र के सुधारों में शामिल है-"
+    },
+    "options": {
+      "en": [
+        "Reducing CRR and SLR",
+        "Entry of private companies in the insurance sector",
+        "Deregulation of interest rates",
+        "All of the above"
+      ],
+      "hi": [
+        "सी.आर.आर. और एस.एल.आर. को कम करना",
+        "बीमा क्षेत्र में निजी कंपनियों का प्रवेश",
+        "ब्याज दर का अविनियमन",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Financial sector reforms in India include reducing CRR and SLR, allowing private sector entry in insurance, and deregulating interest rates to improve market efficiency.",
+      "hi": "भारत में वित्तीय क्षेत्र के सुधारों में CRR और SLR को कम करना, बीमा क्षेत्र में निजी कंपनियों का प्रवेश और ब्याज दरों का अविनियमन शामिल है, ताकि बाजार की दक्षता में सुधार हो सके।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p24_1_19",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "If the Cash Reserve Ratio (CRR) is reduced by the Reserve Bank of India, its impact on credit creation will be-",
+      "hi": "यदि भारतीय रिजर्व बैंक के द्वारा नकद आरक्षित अनुपात में कमी की जाती है, तो इसका साख सृजन पर प्रभाव होगा-"
+    },
+    "options": {
+      "en": [
+        "Increase",
+        "Decrease",
+        "No effect",
+        "None of the above"
+      ],
+      "hi": [
+        "वृद्धि",
+        "कमी",
+        "कोई प्रभाव नहीं",
+        "कोई अन्य नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "When the Reserve Bank of India reduces the Cash Reserve Ratio (CRR), commercial banks are required to keep less cash with the RBI. This increases the amount of funds available with banks for lending, thereby increasing credit creation.",
+      "hi": "भारतीय रिजर्व बैंक द्वारा नकद आरक्षित अनुपात (CRR) में कमी करने पर वाणिज्यिक बैंकों को आरबीआई के पास कम नकद रखना पड़ता है। इससे बैंकों के पास ऋण देने के लिए उपलब्ध धनराशि बढ़ जाती है, जिससे साख सृजन में वृद्धि होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p24_2_20",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a function of the Central Bank?",
+      "hi": "निम्नलिखित में से कौन-सा केंद्रीय बैंक का कार्य है?"
+    },
+    "options": {
+      "en": [
+        "Managing Repo Rate",
+        "Lending to commercial banks",
+        "Providing banking facilities to the government",
+        "All of the above"
+      ],
+      "hi": [
+        "रेपो-रेट का प्रबंधन करना",
+        "वाणिज्यिक बैंक को ऋण देना",
+        "सरकार को बैंक सुविधाएं",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Reserve Bank of India (RBI), as the central bank of India, performs functions such as managing monetary policy (Repo rate, CRR, SLR, Bank rate), issuing currency, acting as a banker to the government, and regulating the banking system.",
+      "hi": "भारतीय रिजर्व बैंक (भारत का केंद्रीय बैंक) मौद्रिक नीति (रेपो दर, सीआरआर, एसएलआर, बैंक दर आदि) का प्रबंधन, मुद्रा जारी करना, सरकार का बैंकर और ऋण प्रबंधक, बैंकों का बैंकर तथा बैंकिंग प्रणाली का विनियामक जैसे कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p24_3_21",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>1. Bank rate is the interest rate that the Reserve Bank of India charges its customers on their short-term borrowings.<br>2. Repo rate is the interest rate that the Reserve Bank of India charges its customers on their long-term borrowings.<br>Which of the above statements is/are incorrect?",
+      "hi": "निम्न कथनों पर विचार कीजिए -<br>1. बैंक दर वह ब्याज दर है, जो भारतीय रिजर्व बैंक अपने ग्राहकों से उनके अल्पकालिक उधार पर लेता है।<br>2. रेपो दर वह ब्याज दर है, जो भारतीय रिजर्व बैंक अपने ग्राहकों से उनके दीर्घकालिक उधार पर लेता है।<br>उपर्युक्त कथनों में से कौन-सा/से गलत है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "hi": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1 और न ही 2"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bank rate is the rate at which the RBI rediscounts bills of commercial banks, often associated with long-term lending. Repo rate is the rate at which the RBI provides short-term loans to commercial banks. Both statements are incorrect.",
+      "hi": "बैंक दर वह दर है जिस पर आरबीआई वाणिज्यिक बैंकों के बिलों की पुनर्कटौती करता है, जो दीर्घकालिक ऋण से संबंधित है। रेपो दर वह दर है जिस पर आरबीआई वाणिज्यिक बैंकों को अल्पकालीन ऋण प्रदान करता है। अतः दोनों कथन गलत हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p24_4_22",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who signs the one-rupee note?",
+      "hi": "एक रुपये के नोट पर हस्ताक्षर होता है-"
+    },
+    "options": {
+      "en": [
+        "Secretary of the Ministry of Finance",
+        "Governor, Reserve Bank of India",
+        "Finance Minister",
+        "None of these"
+      ],
+      "hi": [
+        "वित्त मंत्रालय के सचिव का",
+        "गवर्नर, भारतीय रिजर्व बैंक का",
+        "वित्त मंत्री का",
+        "इनमें से किसी का नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The one-rupee note is issued by the Government of India, and it bears the signature of the Secretary of the Ministry of Finance. All other currency notes are issued by the Reserve Bank of India.",
+      "hi": "एक रुपये के नोट का निर्गमन भारत सरकार द्वारा किया जाता है, जिस पर वित्त मंत्रालय के सचिव का हस्ताक्षर होता है। अन्य सभी करेंसी नोट भारतीय रिजर्व बैंक द्वारा जारी किए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p24_5_23",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following payment methods introduced by banks is known as plastic money?",
+      "hi": "बैंकों द्वारा लाए गए निम्नलिखित में से किस भुगतान उपाय को प्लास्टिक मुद्रा के नाम से जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Bearer cheque",
+        "Credit card",
+        "Demand draft",
+        "Gift cheque"
+      ],
+      "hi": [
+        "वाहक चेक",
+        "क्रेडिट कार्ड",
+        "डिमांड ड्राफ्ट",
+        "उपहार चेक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Credit cards, debit cards, and cash cards are collectively known as 'plastic money'. They facilitate transactions by allowing customers to make payments for purchases directly from their bank accounts.",
+      "hi": "क्रेडिट कार्ड, डेबिट कार्ड एवं कैश कार्ड को ही 'प्लास्टिक मनी' के नाम से जाना जाता है। ये कार्ड ग्राहकों को उनके बैंक खाते से सीधे भुगतान करने की सुविधा प्रदान करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p24_6_24",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "On October 8, 1991, the Reserve Bank of India increased the bank rate from 11% to-",
+      "hi": "8 अक्टूबर, 1991 को रिजर्व बैंक ऑफ इंडिया ने बैंक दर 11% से बढ़ाकर-"
+    },
+    "options": {
+      "en": [
+        "11.5% per annum",
+        "12.0% per annum",
+        "12.5% per annum",
+        "13.0% per annum"
+      ],
+      "hi": [
+        "11.5% प्रतिवर्ष कर दिया",
+        "12.0% प्रतिवर्ष कर दिया",
+        "12.5% प्रतिवर्ष कर दिया",
+        "13.0% प्रतिवर्ष कर दिया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "At the time of the question, 12.0% per annum was the correct answer. The bank rate is a key tool of the RBI's monetary policy, which is adjusted periodically based on economic conditions.",
+      "hi": "प्रश्नकाल में 12.0% प्रतिवर्ष सही उत्तर था। बैंक दर आरबीआई की मौद्रिक नीति का एक महत्वपूर्ण उपकरण है, जिसे आर्थिक स्थितियों के आधार पर समय-समय पर समायोजित किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p24_7_25",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "What is the current rate of Cash Reserve Ratio (CRR) announced by the Reserve Bank of India?",
+      "hi": "रिजर्व बैंक ऑफ इंडिया द्वारा घोषित रोकड़ संचय अनुपात (CRR) की वर्तमान दर है-"
+    },
+    "options": {
+      "en": [
+        "11%",
+        "10%",
+        "9%",
+        "8%",
+        "None of the above"
+      ],
+      "hi": [
+        "11%",
+        "10%",
+        "9%",
+        "8%",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The question refers to a historical rate. As of December 2025, the Cash Reserve Ratio (CRR) is 3.0 percent. The original options provided in the 1999 exam are no longer relevant.",
+      "hi": "यह प्रश्न ऐतिहासिक दर से संबंधित है। दिसंबर 2025 की स्थिति के अनुसार, नकद आरक्षित अनुपात (CRR) 3.0 प्रतिशत है। 1999 की परीक्षा में दिए गए विकल्प वर्तमान में प्रासंगिक नहीं हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p25_1_26",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not directly important for economic development?",
+      "hi": "निम्नलिखित में कौन आर्थिक विकास के लिए प्रत्यक्ष रूप से महत्वपूर्ण नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Quantity of money",
+        "Price stability",
+        "Savings rate",
+        "Utilization of resources"
+      ],
+      "hi": [
+        "मुद्रा की मात्रा",
+        "मूल्य स्थिरता",
+        "बचत दर",
+        "संसाधनों का उपयोग"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Money acts as a medium of exchange and facilitates economic activities. It contributes to economic development indirectly rather than directly, unlike price stability, savings rate, and resource utilization.",
+      "hi": "मुद्रा विनिमय के माध्यम के रूप में कार्य करती है और आर्थिक गतिविधियों को सुगम बनाती है। यह मूल्य स्थिरता, बचत दर और संसाधनों के उपयोग की तरह आर्थिक विकास में प्रत्यक्ष रूप से नहीं, बल्कि अप्रत्यक्ष रूप से योगदान देती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p25_2_27",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Life Insurance Corporation (LIC) is an example of:",
+      "hi": "जीवन बीमा निगम एक उदाहरण है-"
+    },
+    "options": {
+      "en": [
+        "Commercial bank",
+        "Development bank",
+        "Investment bank",
+        "Cooperative bank"
+      ],
+      "hi": [
+        "व्यावसायिक बैंक का",
+        "विकास बैंक का",
+        "निवेश बैंक का",
+        "सहकारी बैंक का"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "LIC mobilizes public savings and invests them in industrial and government securities. Therefore, it is considered an example of an investment bank.",
+      "hi": "भारतीय जीवन बीमा निगम (LIC) जनसामान्य की बचत को गतिमान कर औद्योगिक और सरकारी प्रतिभूतियों में निवेश करता है। इस प्रकार, यह निवेश बैंक का एक उदाहरण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p25_3_28",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "When was the Life Insurance Corporation of India established?",
+      "hi": "भारतीय जीवन बीमा निगम की स्थापना कब हुई?"
+    },
+    "options": {
+      "en": [
+        "1956",
+        "1944",
+        "1950",
+        "1947"
+      ],
+      "hi": [
+        "1956",
+        "1944",
+        "1950",
+        "1947"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Life Insurance Corporation (LIC) was established on September 1, 1956, through the LIC Act passed by the Indian Parliament.",
+      "hi": "भारतीय जीवन बीमा निगम (एल.आई.सी.) की स्थापना भारतीय संसद द्वारा पारित LIC Act, 1956 के माध्यम से 1 सितंबर, 1956 को हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p25_4_29",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Indian currency is printed in:",
+      "hi": "भारतीय मुद्रा छापी जाती है-"
+    },
+    "options": {
+      "en": [
+        "Reserve Bank of India",
+        "Ministry of Finance",
+        "Parliament",
+        "Nasik Printing Press"
+      ],
+      "hi": [
+        "रिजर्व बैंक ऑफ इंडिया में",
+        "वित्त मंत्रालय में",
+        "संसद में",
+        "नासिक प्रिंटिंग प्रेस में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Currency notes in India are printed at various presses, including the Currency Note Press in Nasik, Bank Note Press in Dewas, and Security Printing Press in Hyderabad.",
+      "hi": "भारत में करेंसी नोट प्रेस, नासिक (महाराष्ट्र) सहित अन्य इकाइयों जैसे बैंक नोट प्रेस, देवास और सिक्योरिटी प्रिंटिंग प्रेस, हैदराबाद में भारतीय मुद्रा छापी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p25_5_30",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The primary objective of monetary policy is generally:",
+      "hi": "सामान्य रूप से मुद्रा नीति का प्रधान लक्ष्य है-"
+    },
+    "options": {
+      "en": [
+        "To control money supply",
+        "To control private banks",
+        "To control the stock market",
+        "To control the precious metal market"
+      ],
+      "hi": [
+        "मुद्रा आपूर्ति का नियंत्रण करना",
+        "निजी बैंकों को नियंत्रण में करना",
+        "शेयर बाजार का नियंत्रण करना",
+        "बहुमूल्य धातु बाजार का नियंत्रण करना"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Monetary policy refers to the control policy through which the central bank regulates the money supply to achieve general economic goals.",
+      "hi": "मौद्रिक नीति उस नियंत्रण नीति को संदर्भित करती है जिसके माध्यम से केंद्रीय बैंक सामान्य आर्थिक लक्ष्यों को प्राप्त करने के लिए मुद्रा की आपूर्ति को नियंत्रित करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p25_6_31",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The capital adequacy standard for banks organized by the Government of India is:",
+      "hi": "भारत सरकार द्वारा व्यवस्थित बैंकों के लिए पूंजी की पर्याप्तता मानक है-"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "6%",
+        "7%",
+        "8%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "5%",
+        "6%",
+        "7%",
+        "8%",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The capital adequacy ratio was 8% before March 31, 2000. Under Basel III norms, it has been decided to increase the capital adequacy ratio to 9% from 2019. Since the question refers to a historical context, it is starred.",
+      "hi": "31 मार्च, 2000 से पूर्व पूंजी पर्याप्तता मानक 8 प्रतिशत था। बेसल III मानकों के तहत, 2019 से इसे 9 प्रतिशत करने का निर्णय लिया गया है। प्रश्न के ऐतिहासिक संदर्भ के कारण इसे स्टार-चिह्नित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p25_7_32",
+    "subject": "Economy",
+    "topic": "World Currencies & ISO Codes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Hard Currency refers to currency that:",
+      "hi": "दुर्लभ मुद्रा (Hard Currency) का आशय उस मुद्रा से है, जो-"
+    },
+    "options": {
+      "en": [
+        "Is very difficult to carry",
+        "Is very difficult to earn",
+        "Belongs to developed countries",
+        "Belongs to developing countries"
+      ],
+      "hi": [
+        "वहन करने में बहुत कठिन है।",
+        "कमाने में बहुत कठिन है।",
+        "विकसित देशों का है।",
+        "विकासशील देशों का है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Hard currency refers to the currencies of developed countries. They are called 'hard' because their demand is higher than their supply, making them difficult to obtain.",
+      "hi": "दुर्लभ मुद्रा (Hard Currency) का तात्पर्य विकसित देशों की मुद्राओं से है। इन्हें 'दुर्लभ' इसलिए कहा जाता है क्योंकि इनकी मांग इनकी आपूर्ति से अधिक होती है, जिससे इन्हें प्राप्त करना कठिन होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p26_1_33",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which is the highest bank in the banking system of India?",
+      "hi": "भारत की बैंकिंग प्रणाली में उच्चतम बैंक कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "State Bank of India",
+        "Reserve Bank of India",
+        "Central Bank of India",
+        "Industrial Development Bank of India"
+      ],
+      "hi": [
+        "स्टेट बैंक ऑफ इंडिया",
+        "रिजर्व बैंक ऑफ इंडिया",
+        "सेंट्रल बैंक ऑफ इंडिया",
+        "इंडस्ट्रियल डेवलपमेंट बैंक ऑफ इंडिया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Reserve Bank of India (RBI) is the apex bank in India's banking system, acting as the banker to the government and the banks. It was established on April 1, 1935, and nationalized in 1949.",
+      "hi": "रिजर्व बैंक ऑफ इंडिया (RBI) भारत की बैंकिंग प्रणाली में शीर्षस्थ बैंक है, जो सरकार के बैंकर तथा बैंकों के बैंक के रूप में कार्य करता है। इसकी स्थापना 1 अप्रैल, 1935 को की गई थी और 1949 में इसका राष्ट्रीयकरण किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p26_2_34",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who is the current Governor of the Reserve Bank of India?",
+      "hi": "भारतीय रिजर्व बैंक का वर्तमान गवर्नर कौन है?"
+    },
+    "options": {
+      "en": [
+        "Bimal Jalan",
+        "Arvind Subramanian",
+        "Raghuram Rajan",
+        "Urjit Patel",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विमल जालान",
+        "अरविंद सुब्रमण्यम",
+        "रघुराम राजन",
+        "उर्जित पटेल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the question, Urjit Patel was the Governor. Currently, Shaktikanta Das serves as the Governor of the Reserve Bank of India.",
+      "hi": "प्रश्नकाल के समय उर्जित पटेल गवर्नर थे। वर्तमान में शक्तिकांत दास भारतीय रिजर्व बैंक के गवर्नर हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p26_3_35",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a source of direct finance?",
+      "hi": "निम्नलिखित में से कौन-सा प्रत्यक्ष वित्त का स्रोत नहीं है?"
+    },
+    "options": {
+      "en": [
+        "NABARD",
+        "Regional Rural Bank",
+        "State Bank of India",
+        "Allahabad Bank",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नाबार्ड",
+        "क्षेत्रीय ग्रामीण बैंक",
+        "भारतीय स्टेट बैंक",
+        "इलाहाबाद बैंक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "All the institutions listed provide direct finance in various capacities. While NABARD does not provide direct finance to individuals, it provides direct finance to food parks and cooperative banks.",
+      "hi": "विकल्प में दी गई सभी संस्थाएं प्रत्यक्ष वित्त की स्रोत हैं। हालांकि नाबार्ड नागरिकों को प्रत्यक्ष वित्त उपलब्ध नहीं कराता, लेकिन यह फूड पार्क और सहकारी बैंकों को प्रत्यक्ष वित्त प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p26_4_36",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Indian commercial banks is included in the world's top 100 banks?",
+      "hi": "निम्न में से भारत का कौन-सा व्यापारिक बैंक विश्व के शीर्ष 100 बैंकों में शामिल है?"
+    },
+    "options": {
+      "en": [
+        "ICICI Bank",
+        "State Bank of India",
+        "HDFC Bank",
+        "Kotak Mahindra Bank",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आई.सी.आई.सी.आई. बैंक",
+        "भारतीय स्टेट बैंक",
+        "एच.डी.एफ.सी. बैंक",
+        "कोटक महिंद्रा बैंक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the S&P Global report, the State Bank of India (SBI) is consistently ranked among the top 100 banks globally based on total assets.",
+      "hi": "S&P ग्लोबल की रिपोर्ट के अनुसार, भारतीय स्टेट बैंक (SBI) कुल परिसंपत्तियों के आधार पर विश्व के शीर्ष 100 बैंकों में शामिल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p26_5_37",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Land Development Bank is a part of which of the following?",
+      "hi": "भूमि विकास बैंक निम्नलिखित का एक अंश है-"
+    },
+    "options": {
+      "en": [
+        "Commercial Bank",
+        "IDBI",
+        "NABARD",
+        "Cooperative Credit Structure"
+      ],
+      "hi": [
+        "वाणिज्यिक बैंक",
+        "आई.डी.बी.आई.",
+        "नाबार्ड (NABARD)",
+        "सहकारी उधार ढांचा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Land Development Bank is a major institution for long-term cooperative credit in the agricultural sector.",
+      "hi": "भूमि विकास बैंक कृषि क्षेत्र में दीर्घकालिक सहकारी साख की प्रमुख संस्था है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p26_6_38",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Regional Rural Banks, also known as rural banks, are classified as-",
+      "hi": "क्षेत्रीय ग्रामीण बैंक, जिसे ग्रामीण बैंकों के नाम से पुकारा जाता है, वर्गीकृत हैं-"
+    },
+    "options": {
+      "en": [
+        "As Land Development Banks",
+        "As branches of commercial banks",
+        "As non-scheduled banks",
+        "As scheduled commercial banks"
+      ],
+      "hi": [
+        "भूमि विकास बैंकों के रूप में",
+        "वाणिज्यिक बैंकों की शाखाओं के रूप में",
+        "अनिर्धारित बैंकों से",
+        "अनुसूचित वाणिज्यिक बैंकों से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Regional Rural Banks (RRBs) were established in 1975 to provide credit and other facilities to rural areas. They are classified under scheduled commercial banks.",
+      "hi": "क्षेत्रीय ग्रामीण बैंकों (RRBs) की स्थापना 1975 में ग्रामीण क्षेत्रों में ऋण और अन्य सुविधाएं प्रदान करने के लिए की गई थी। इन्हें अनुसूचित वाणिज्यिक बैंकों के तहत वर्गीकृत किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p26_7_39",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The note issue system in India is based on-",
+      "hi": "भारत में नोट निर्गमन प्रणाली (Note Issue) आधारित है-"
+    },
+    "options": {
+      "en": [
+        "Proportional Reserve System",
+        "Minimum Reserve System",
+        "Fixed Exchange System",
+        "Full Convertibility System"
+      ],
+      "hi": [
+        "आनुपातिक कोष प्रणाली पर",
+        "न्यूनतम कोष प्रणाली पर",
+        "स्थिर विनिमय प्रणाली पर",
+        "पूर्ण परिवर्तनशीलता प्रणाली पर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "India follows the Minimum Reserve System for note issuance, where the RBI is required to maintain a minimum reserve of gold and foreign securities worth 200 crore rupees.",
+      "hi": "भारत में नोट निर्गमन के लिए न्यूनतम कोष प्रणाली अपनाई जाती है, जिसके तहत रिजर्व बैंक को 200 करोड़ रुपये मूल्य का स्वर्ण और विदेशी प्रतिभूतियों का कोष रखना अनिवार्य है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p26_8_40",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The Reserve Bank of India helped in financing India's foreign trade through-",
+      "hi": "भारतीय रिजर्व बैंक ने भारत के विदेशी व्यापार में धन लगाने में मदद की-"
+    },
+    "options": {
+      "en": [
+        "Through NABARD",
+        "Through EXIM Bank",
+        "Through IDBI",
+        "Through State Bank of India"
+      ],
+      "hi": [
+        "नाबार्ड (NABARD) के द्वारा",
+        "एक्जिम बैंक के द्वारा",
+        "आई.डी.बी.आई. के द्वारा",
+        "स्टेट बैंक ऑफ इंडिया के द्वारा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Export-Import Bank of India (EXIM Bank) was established to provide financial assistance to exporters and importers, thereby facilitating India's foreign trade.",
+      "hi": "भारतीय निर्यात-आयात बैंक (एक्जिम बैंक) की स्थापना निर्यातकों और आयातकों को वित्तीय सहायता प्रदान करने के लिए की गई थी, जिससे भारत के विदेशी व्यापार को बढ़ावा मिलता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p27_1_41",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "According to the Reserve Bank of India, what is one of the eligibility criteria for a Small Finance Bank (SFB) to convert into a Universal Bank?",
+      "hi": "भारतीय रिजर्व बैंक के अनुसार, एक स्मॉल फाइनेंस बैंक (SFB) के यूनिवर्सल बैंक में परिवर्तन के लिए पात्रता मानदंडों में से एक क्या है?"
+    },
+    "options": {
+      "en": [
+        "Minimum net worth of Rs 1,500 crore",
+        "Minimum net worth of Rs 500 crore",
+        "Minimum net worth of Rs 2,000 crore",
+        "Minimum net worth of Rs 1,000 crore"
+      ],
+      "hi": [
+        "न्यूनतम शुद्ध संपत्ति 1,500 करोड़ रु.",
+        "न्यूनतम शुद्ध संपत्ति 500 करोड़ रु.",
+        "न्यूनतम शुद्ध संपत्ति 2,000 करोड़ रु.",
+        "न्यूनतम शुद्ध संपत्ति 1,000 करोड़ रु."
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to RBI guidelines for SFB conversion to Universal Bank, the bank must have a minimum net worth of Rs 1,000 crore at the end of the previous quarter (audited). Other criteria include a satisfactory track record of at least five years and listing on a recognized stock exchange.",
+      "hi": "एसएफबी (SFB) के यूनिवर्सल बैंक में परिवर्तन के लिए आरबीआई के दिशा-निर्देशों के अनुसार, बैंक की पिछली तिमाही (लेखा परीक्षित) के अंत में न्यूनतम निवल मालियत 1000 करोड़ रुपये होनी चाहिए। अन्य मानदंडों में कम से कम पांच वर्षों का संतोषजनक कार्यनिष्पादन और मान्यता प्राप्त स्टॉक एक्सचेंज में सूचीबद्ध होना शामिल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p27_2_1",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "According to the UNDP Human Development Index (HDI) Report 2025, life expectancy in India was 58.6 years in 1990. What did it become in 2023?",
+      "hi": "यूएनडीपी के मानव विकास सूचकांक (HDI) रिपोर्ट 2025 के अनुसार, भारत में जीवन प्रत्याशा 1990 में 58.6 वर्ष थी। यह 2023 में कितनी हो गई?"
+    },
+    "options": {
+      "en": [
+        "72 years",
+        "73 years",
+        "74 years",
+        "More than one of the above"
+      ],
+      "hi": [
+        "72 वर्ष",
+        "73 वर्ष",
+        "74 वर्ष",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Human Development Report 2025 released by the UNDP, life expectancy at birth in India was 58.6 years in 1990, which increased to 72 years in 2023.",
+      "hi": "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) द्वारा जारी मानव विकास रिपोर्ट 2025 के अनुसार, भारत में जन्म के समय जीवन प्रत्याशा वर्ष 1990 में 58.6 वर्ष थी, जो वर्ष 2023 में बढ़कर 72 वर्ष हो गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p27_3_2",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is not correct?",
+      "hi": "निम्नलिखित कथनों में से कौन-सा कथन सही नहीं है?"
+    },
+    "options": {
+      "en": [
+        "The Human Development Report is an officially released annual publication by the World Bank.",
+        "Life expectancy at birth measures the age span.",
+        "Knowledge is measured by the adult literacy rate.",
+        "Standard of living is measured by GDP per capita adjusted as purchasing power parity in US dollars."
+      ],
+      "hi": [
+        "मानव विकास रिपोर्ट विश्व बैंक के द्वारा एक आधिकारिक रूप से जारी किया जाने वाला वार्षिक प्रकाशन है।",
+        "जन्म से जीवन प्रत्याशा आयु के द्वारा आयु काल को मापता है।",
+        "प्रौढ़ साक्षरता दर के द्वारा ज्ञान को मापा जाता है।",
+        "जीवन स्तर की माप क्रय शक्ति समता के द्वारा समायोजित अमेरिकी डॉलर के रूप में प्रति व्यक्ति सकल घरेलू उत्पाद (GDP Per Capita US $ PPP) के द्वारा करता है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Human Development Report is released annually by the United Nations Development Programme (UNDP), not the World Bank. It measures development based on three dimensions: per capita national income (PPP), literacy rate, and life expectancy at birth.",
+      "hi": "मानव विकास रिपोर्ट संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) द्वारा जारी की जाती है, न कि विश्व बैंक द्वारा। यह प्रति व्यक्ति सकल राष्ट्रीय आय (PPP), साक्षरता दर और जन्म पर जीवन प्रत्याशा के आधार पर विकास को मापती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p27_4_3",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which of the following has not been taken as a component for creating the 'Human Development Index' in India under the United Nations Development Programme (UNDP)?",
+      "hi": "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) के अंतर्गत भारत में ‘मानव विकास सूचकांक’ बनाने के लिए किसे एक घटक (अवयव) के रूप में नहीं लिया गया है?"
+    },
+    "options": {
+      "en": [
+        "Real GDP per capita in US dollars",
+        "Literacy rate",
+        "Life expectancy at birth",
+        "Infant mortality rate"
+      ],
+      "hi": [
+        "अमेरिकी डॉलर में प्रति व्यक्ति वास्तविक सकल घरेलू उत्पाद (GDP) को",
+        "साक्षरता दर को",
+        "जन्म पर जीवन प्रत्याशा को",
+        "शिशु-मृत्यु दर को"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The components of the UNDP Human Development Index are per capita gross national income (in dollars based on purchasing power parity), literacy rate, and life expectancy at birth. Infant mortality rate is not a component of the HDI.",
+      "hi": "UNDP के मानव विकास सूचकांक के घटक प्रति व्यक्ति सकल राष्ट्रीय आय (क्रय शक्ति समता के आधार पर डॉलर में), साक्षरता दर और जन्म पर जीवन प्रत्याशा हैं। शिशु मृत्यु दर HDI का घटक नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p27_5_4",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Human capital formation as a concept is better explained in the context of a process that enables:<br>1. Individuals in a country to accumulate more capital<br>2. Increasing knowledge<br>3. Increasing skill levels<br>4. Increasing the knowledge, skill levels, and capabilities of the people of the country<br>Select the correct answer using the code given below:",
+      "hi": "एक अवधारणा के रूप में मानव पूंजी निर्माण की बेहतर व्याख्या एक प्रक्रिया के संदर्भ में की जाती है, जो सक्षम बनाती है:<br>1. किसी देश के व्यक्तियों द्वारा अधिक पूंजी संचय करने को<br>2. ज्ञान में वृद्धि करने को<br>3. कौशल स्तरों में वृद्धि करने को<br>4. देश के लोगों के ज्ञान, कौशल स्तरों और क्षमताओं में वृद्धि करने को<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Only 4",
+        "Only 1",
+        "1 and 2",
+        "3 and 4"
+      ],
+      "hi": [
+        "केवल 4",
+        "केवल 1",
+        "1 और 2",
+        "3 और 4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Human capital formation refers to the process of increasing the knowledge, skills, and capabilities of the people of a country. Investment in education, training, health, and migration are key sources of human capital formation.",
+      "hi": "मानव पूंजी निर्माण का तात्पर्य देश के लोगों के ज्ञान, कौशल और क्षमताओं को बढ़ाने की प्रक्रिया से है। शिक्षा, प्रशिक्षण, स्वास्थ्य और प्रवासन में निवेश मानव पूंजी निर्माण के प्रमुख स्रोत हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p28_1_1",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The 'Aatmanirbhar Bharat' scheme announced by the government supports:<br>1. Increasing India's manufacturing capacity and exports from industries.<br>2. Encouraging foreign investment in domestic production.<br>Which of the following is correct?",
+      "hi": "सरकार द्वारा घोषित आत्मनिर्भर भारत योजना सहयोग करती है:<br>1. भारत की निर्माण क्षमता वृद्धि तथा उद्योगों से निर्यात में<br>2. घरेलू उत्पादन में विदेशी निवेश को प्रोत्साहित करने में<br>इनमें से कौन सा सही है?"
+    },
+    "options": {
+      "en": [
+        "1 is correct",
+        "2 is correct",
+        "Both 1 and 2 are correct",
+        "Neither 1 nor 2 is correct"
+      ],
+      "hi": [
+        "1 सही है",
+        "2 सही है",
+        "1 और 2 दोनों सही हैं",
+        "न तो 1 सही है और न ही 2 सही है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Aatmanirbhar Bharat Abhiyan aims to increase domestic manufacturing capacity to make India a global supply chain and export hub. It encourages foreign investment by liberalizing FDI policies in specific sectors.",
+      "hi": "आत्मनिर्भर भारत अभियान का घोषित उद्देश्य घरेलू विनिर्माण क्षमता बढ़ाकर भारत को वैश्विक सप्लाई-चेन एवं निर्यात-केन्द्र के रूप में विकसित करना है। यह अभियान विदेशी निवेश के विरुद्ध नहीं, बल्कि FDI नीति को क्षेत्र विशेष में उदार बनाकर भारत में ही उत्पादन सुविधाएं स्थापित करने को प्रोत्साहित करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p28_2_2",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the 'SVAMITVA' scheme:<br>1. It is a central sector scheme working under the Ministry of Mines.<br>2. This scheme is trying to make standards capable of providing accuracy up to five centimeters for geopositioning infrastructure like the CORS network.<br>3. CORS stands for Cross-Origin Resource Sharing.<br>4. This scheme provides a corrective initiative to establish clear ownership of property in rural inhabited (Abadi) areas by preparing maps of small land parcels using drone technology.<br>Which of the above statements are incorrect?",
+      "hi": "‘स्वामित्व’ योजना के संबंध में, निम्नलिखित कथनों पर विचार कीजिए:<br>1. यह खान मंत्रालय के दायरे में कार्यरत एक केंद्रीय क्षेत्रक योजना है।<br>2. यह योजना सी.ओ.आर.एस. नेटवर्क की तरह जियोपोजिशनिंग इंफ्रास्ट्रक्चर को पांच सेंटीमीटर तक की सटीकता प्रदान करने योग्य मानक बनाने का प्रयास कर रही है।<br>3. सी.ओ.आर.एस. का मतलब क्रॉस-ओरिजिन रिसोर्स शेयरिंग है।<br>4. यह योजना ड्रोन तकनीक का उपयोग कर भूमि के छोटे-छोटे खंडों का नक्शा तैयार करके ग्रामीण बस्तियों (आबादी) के क्षेत्रों में संपत्ति का स्पष्ट स्वामित्व स्थापित करने के लिए एक सुधारात्मक पहल प्रदान करती है।<br>उपर्युक्त में से कौन-से कथन गलत हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 4",
+        "2 and 4",
+        "1 and 3",
+        "2 and 3"
+      ],
+      "hi": [
+        "1 और 4",
+        "2 और 4",
+        "1 और 3",
+        "2 और 3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "SVAMITVA stands for Survey of Villages Abadi and Mapping with Improvised technology in village areas. It is a central sector scheme, but CORS stands for Continuously Operating Reference Stations, not Cross-Origin Resource Sharing, and it is not under the Ministry of Mines.",
+      "hi": "स्वामित्व योजना का पूरा नाम 'ग्रामीण क्षेत्रों में उन्नत प्रौद्योगिकी के माध्यम से गांवों का सर्वेक्षण एवं मानचित्रण' है। सी.ओ.आर.एस. (CORS) का अर्थ 'कंटीन्यूअसली ऑपरेटिंग रेफरेंस स्टेशन्स' है, न कि 'क्रॉस-ओरिजिन रिसोर्स शेयरिंग'। यह योजना पंचायती राज मंत्रालय के अंतर्गत आती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p28_3_3",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements about the 'Ayushman Sahakar Yojana' is not true?",
+      "hi": "‘आयुष्मान सहकार योजना’ के बारे में कौन-सा कथन सत्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "The Ministry of Finance of India launched this scheme.",
+        "It is a scheme to provide cooperative assistance in building health infrastructure.",
+        "It mainly covers the establishment, modernization, expansion, repair, and renovation of hospital and healthcare and education infrastructure.",
+        "It has been prepared by the National Cooperative Development Corporation (NCDC).",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "भारत के वित्त मंत्रालय ने यह योजना शुरू की।",
+        "यह स्वास्थ्य के बुनियादी ढांचे के निर्माण में सहकारी सहायता करने की योजना है।",
+        "यह मुख्य रूप से अस्पताल और स्वास्थ्य देखभाल तथा शिक्षा के बुनियादी ढांचे की स्थापना, आधुनिकीकरण, विस्तार, मरम्मत एवं नवीकरण को शामिल करती है।",
+        "यह राष्ट्रीय सहकारी विकास निगम (एन.सी.डी.सी.) द्वारा तैयार की गई है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Ayushman Sahakar Yojana was launched by the Ministry of Agriculture and Farmers Welfare, not the Ministry of Finance. It is prepared by the National Cooperative Development Corporation (NCDC).",
+      "hi": "आयुष्मान सहकार योजना कृषि एवं किसान कल्याण मंत्रालय के अधीन 'राष्ट्रीय सहकारी विकास निगम' (NCDC) द्वारा तैयार की गई है, न कि वित्त मंत्रालय द्वारा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p28_4_4",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Choose the correct statement regarding the National Pension System (NPS):",
+      "hi": "राष्ट्रीय पेंशन योजना (एन.पी.एस.) से संबंधित सही कथन चुनिए-"
+    },
+    "options": {
+      "en": [
+        "NPS is regulated by the Pension Fund Regulatory and Development Authority.",
+        "NPS is a retirement benefit scheme launched by the Government of India, which is to provide regular income facility to all citizens of India.",
+        "NPS is regulated by IRDA.",
+        "NPS is regulated by SEBI.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एन.पी.एस. को पेंशन फंड नियामक और विकास प्राधिकरण द्वारा विनियमित किया जाता है।",
+        "एन.पी.एस. भारत सरकार द्वारा शुरू की गई सेवानिवृत्ति लाभ योजना है, जो भारत के सभी नागरिकों को नियमित आय की सुविधा प्रदान करने के लिए है।",
+        "एन.पी.एस. को इरडा (IRDA) द्वारा विनियमित किया जाता है।",
+        "एन.पी.एस. को सेबी (SEBI) द्वारा विनियमित किया जाता है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The National Pension System (NPS) is regulated by the Pension Fund Regulatory and Development Authority (PFRDA). It is a voluntary retirement savings scheme for all citizens.",
+      "hi": "राष्ट्रीय पेंशन प्रणाली (NPS) का विनियमन पेंशन फंड नियामक और विकास प्राधिकरण (PFRDA) द्वारा किया जाता है। यह सभी नागरिकों के लिए एक स्वैच्छिक सेवानिवृत्ति बचत योजना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p29_1_5",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Mission Indradhanush, which was started in the year 2014, and the 'Intensified Mission Indradhanush 3.0' scheme is related to which of the following?",
+      "hi": "‘मिशन इंद्रधनुष’ जिसे वर्ष 2014 में शुरू किया गया था तथा ‘इंटेंसिफाइड मिशन इंद्रधनुष 3.0’ स्कीम निम्नलिखित में से किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Space mission",
+        "Rainwater harvesting",
+        "Vaccination of every child and every pregnant woman",
+        "Missile technology",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अंतरिक्ष मिशन",
+        "वर्षा-जल संग्रहण",
+        "प्रत्येक बच्चे तथा प्रत्येक गर्भवती महिला का टीकाकरण",
+        "प्रक्षेपास्त्र तकनीकी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mission Indradhanush was launched by the Ministry of Health and Family Welfare in 2014 to vaccinate partially vaccinated or unvaccinated children and pregnant women. Intensified Mission Indradhanush 3.0 was launched in February 2021 to focus on vaccination coverage missed due to the COVID-19 pandemic.",
+      "hi": "मिशन इंद्रधनुष का शुभारंभ केंद्रीय स्वास्थ्य एवं परिवार कल्याण मंत्रालय द्वारा वर्ष 2014 में आंशिक रूप से टीकाकृत या टीकाकरण से छूटे बच्चों तथा गर्भवती महिलाओं का टीकाकरण करने के लिए किया गया था। इंटेंसिफाइड मिशन इंद्रधनुष 3.0 को फरवरी 2021 में लॉन्च किया गया था, जिसका उद्देश्य कोविड-19 महामारी के कारण छूटे टीकाकरण पर ध्यान केंद्रित करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p29_2_6",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What is the objective of the 'Pradhan Mantri Shram Yogi Maan-dhan Yojana' announced in the 2019-20 budget?",
+      "hi": "बजट 2019-20 में घोषित ‘प्रधानमंत्री श्रमयोगी मान-धन योजना’ का लक्ष्य क्या है?"
+    },
+    "options": {
+      "en": [
+        "To provide education allowance for a single girl child",
+        "To provide allowance for unemployed youth",
+        "To provide pension benefits to retail traders and small shopkeepers",
+        "To provide disability allowance",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एकल बच्ची के लिए शिक्षा भत्ता देना",
+        "बेरोजगार युवा के लिए भत्ता देना",
+        "खुदरा व्यापारियों और छोटे दुकानदारों को पेंशन लाभ देना",
+        "विकलांगता भत्ता देना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) is a voluntary and contributory pension scheme for workers in the unorganized sector. It ensures a minimum monthly pension of Rs 3,000 after the age of 60 for those with a monthly income of up to Rs 15,000.",
+      "hi": "प्रधानमंत्री श्रम योगी मान-धन (PM-SYM) असंगठित क्षेत्र के श्रमिकों के लिए एक स्वैच्छिक और अंशदायी पेंशन योजना है। यह योजना 60 वर्ष की आयु के बाद 3,000 रुपये की न्यूनतम मासिक पेंशन सुनिश्चित करती है, जिनकी मासिक आय 15,000 रुपये तक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p29_3_7",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "In the Pradhan Mantri Shram Yogi Maan-dhan Yojana, every subscriber will get a minimum assured pension of ........ per month after attaining the age of 60 years.",
+      "hi": "प्रधानमंत्री श्रम योगी मान-धन योजना में प्रत्येक ग्राहक को 60 वर्ष की आयु प्राप्त करने के बाद न्यूनतम अनुमानित पेंशन ........ प्रति माह प्राप्त होगी।"
+    },
+    "options": {
+      "en": [
+        "Rs 3,500",
+        "Rs 2,000",
+        "Rs 3,000",
+        "Rs 1,500",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "रु. 3,500",
+        "रु. 2,000",
+        "रु. 3,000",
+        "रु. 1,500",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) scheme, subscribers are entitled to a minimum assured monthly pension of Rs 3,000 upon reaching the age of 60.",
+      "hi": "प्रधानमंत्री श्रम योगी मान-धन (PM-SYM) योजना के तहत, 60 वर्ष की आयु प्राप्त करने पर ग्राहकों को 3,000 रुपये की न्यूनतम सुनिश्चित मासिक पेंशन मिलती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p29_4_8",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "What is the objective of the Community Development Programme?",
+      "hi": "समुदाय विकास कार्यक्रम का क्या उद्देश्य है?"
+    },
+    "options": {
+      "en": [
+        "To provide educational facilities",
+        "To improve the standard of living",
+        "Political training",
+        "To assist villages in planning",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "शैक्षणिक सुविधाएं सुलभ करना",
+        "जीवन-स्तर को बेहतर बनाना",
+        "राजनीतिक प्रशिक्षण",
+        "योजना बनाने में गांवों की सहायता करना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Community Development Programme was launched on October 2, 1952, during the First Five Year Plan. Its objective was to improve rural health, sanitation, education, and agricultural communication systems.",
+      "hi": "सामुदायिक विकास कार्यक्रम 2 अक्टूबर, 1952 को प्रथम पंचवर्षीय योजना के दौरान शुरू किया गया था। इसका उद्देश्य ग्रामीण स्वास्थ्य, स्वच्छता, शिक्षा और कृषि संचार प्रणालियों में सुधार करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p29_5_9",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Community development schemes were started by the Government of India on October 2-",
+      "hi": "भारत सरकार द्वारा सामुदायिक विकास योजनाओं की शुरुआत किया गया, 2 अक्टूबर-"
+    },
+    "options": {
+      "en": [
+        "1950",
+        "1951",
+        "1952",
+        "1953"
+      ],
+      "hi": [
+        "1950 को",
+        "1951 को",
+        "1952 को",
+        "1953 को"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Community Development Programme was officially launched in India on October 2, 1952.",
+      "hi": "भारत में सामुदायिक विकास कार्यक्रम आधिकारिक तौर पर 2 अक्टूबर, 1952 को शुरू किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p30_1_10",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "30 September 2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the objective of Community Development?",
+      "hi": "सामुदायिक विकास का उद्देश्य क्या है?"
+    },
+    "options": {
+      "en": [
+        "Economic development",
+        "Creation of human capital",
+        "Environmental protection",
+        "Harmonious living",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आर्थिक विकास",
+        "मानव पूंजी का निर्माण",
+        "पर्यावरण संरक्षण",
+        "समरस जीवन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Community development encompasses all-round development including physical, social, moral, and cultural aspects. It includes agriculture, animal husbandry, irrigation, cooperation, education, health, social production, communication, village industries, and panchayats.",
+      "hi": "सामुदायिक विकास में भौतिक, सामाजिक, नैतिक तथा सांस्कृतिक विकास सहित सर्वांगीण विकास शामिल है। इसमें कृषि, पशुपालन, सिंचाई, सहकारिता, शिक्षा, स्वास्थ्य, सामाजिक उत्पादन, संदेशवाहन, ग्रामोद्योग तथा पंचायत जैसे सभी महत्वपूर्ण तत्व सम्मिलित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p30_2_11",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "15 October 2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "In which state was the Antyodaya programme first started?",
+      "hi": "अंत्योदय कार्यक्रम सर्वप्रथम किस राज्य में शुरू किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Rajasthan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बिहार",
+        "तमिलनाडु",
+        "आंध्र प्रदेश",
+        "राजस्थान",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Antyodaya programme was started in the state of Rajasthan on October 2, 1977.",
+      "hi": "अंत्योदय कार्यक्रम 2 अक्टूबर, 1977 को राजस्थान राज्य से प्रारंभ किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p30_3_12",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Consider the following schemes:<br>I. EAS<br>II. TRYSEM<br>III. JRY<br>IV. RLEGP<br>What is the correct chronological order of implementing these schemes?",
+      "hi": "निम्नलिखित योजनाओं पर विचार कीजिए -<br>I. ई.ए.एस. (EAS)<br>II. ट्राईसेम (TRYSEM)<br>III. जे.आर.वाई. (JRY)<br>IV. आर.एल.ई.जी.पी. (RLEGP)<br>इन योजनाओं को लागू करने का सही कालानुक्रमिक क्रम है-"
+    },
+    "options": {
+      "en": [
+        "II-IV-I-III",
+        "IV-II-III-I",
+        "IV-III-I-II",
+        "II-IV-III-I",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "II-IV-I-III",
+        "IV-II-III-I",
+        "IV-III-I-II",
+        "II-IV-III-I",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "TRYSEM started in August 1979, RLEGP in August 1983, JRY in April 1989, and EAS on October 2, 1993.",
+      "hi": "ट्राइसेम अगस्त 1979 में, आर.एल.ई.जी.पी. अगस्त 1983 में, जे.आर.वाई. अप्रैल 1989 में और ई.ए.एस. 2 अक्टूबर 1993 को शुरू की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p30_4_13",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "30 September 2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Select the correct statement regarding the 'Vibrant Village Programme':",
+      "hi": "‘जीवंत ग्राम कार्यक्रम’ के संबंध में सही कथन का चयन कीजिए-"
+    },
+    "options": {
+      "en": [
+        "It is for the development of road connectivity in Bihar.",
+        "It is for the state of Maharashtra in India.",
+        "It was started in the year 2017.",
+        "It is for the development of border villages on the northern border.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "यह बिहार में सड़क संपर्क के विकास के लिए है।",
+        "यह भारत के महाराष्ट्र राज्य के लिए है।",
+        "इसकी शुरुआत साल 2017 में हुई थी।",
+        "यह उत्तरी सीमा पर सीमावर्ती गांवों के विकास के लिए है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Vibrant Villages Programme was announced in the Union Budget 2022-23 for the development of sparsely populated border villages on the northern border.",
+      "hi": "जीवंत ग्राम कार्यक्रम (Vibrant Villages Programme) की घोषणा केंद्रीय बजट 2022-23 में उत्तरी सीमा पर स्थित विरल जनसंख्या वाले सीमावर्ती गांवों के विकास के लिए की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p30_5_14",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "27 December 2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What is the objective of the PM Kusum scheme?",
+      "hi": "पी.एम. कुसुम योजना का उद्देश्य है-"
+    },
+    "options": {
+      "en": [
+        "To reduce farmers' dependence on monsoons for irrigation",
+        "To reduce farmers' dependence on moneylenders for loans",
+        "Promotion of floriculture in India",
+        "To eliminate farmers' dependence on diesel and kerosene and connect pump sets to solar energy",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सिंचाई के लिए किसानों की मानसून पर निर्भरता कम करना",
+        "ऋण के लिए किसानों की साहूकारों पर निर्भरता में कमी करना",
+        "भारत में फूलों की खेती का संवर्धन",
+        "किसानों की डीजल और केरोसिन पर निर्भरता समाप्त करना तथा पंप सेटों को सौर ऊर्जा से जोड़ना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Launched in 2019, the PM-KUSUM scheme aims to provide energy and water security to farmers by solarizing pump sets, thereby reducing dependence on diesel.",
+      "hi": "वर्ष 2019 में आरंभ PM-KUSUM योजना का उद्देश्य पंप सेटों को सौर ऊर्जा से जोड़कर किसानों को ऊर्जा और जल सुरक्षा प्रदान करना तथा डीजल पर निर्भरता को समाप्त करना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p31_1_15",
+    "subject": "Economy",
+    "topic": "Government Schemes (Make in India)",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the objective of the government's 'Make in India' policy?",
+      "hi": "सरकार की नीति ‘मेक इन इंडिया’ का उद्देश्य है-"
+    },
+    "options": {
+      "en": [
+        "To remove bureaucratic slack",
+        "To remove red-tapism",
+        "To reduce the cost of manufacturing",
+        "To make products competitive",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नौकरशाही के ढीलापन को दूर करना",
+        "लाल फीताशाही को हटाना",
+        "विनिर्माण की लागत को कम करना",
+        "उत्पाद को प्रतियोगी बनाना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The objectives of the 'Make in India' program include removing bureaucratic slack, eliminating red-tapism, reducing manufacturing costs through developed infrastructure, making products competitive, and improving the Ease of Doing Business index.",
+      "hi": "‘मेक इन इंडिया’ कार्यक्रम के उद्देश्यों में नौकरशाही के ढीलापन को दूर करना, लाल फीताशाही को हटाना, विकसित आधारभूत संरचना द्वारा विनिर्माण की लागत कम करना, उत्पादों को प्रतियोगी बनाना तथा ईज ऑफ डूइंग बिजनेस इंडेक्स में सुधार करना शामिल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p31_2_16",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not an incentive for industrial development?",
+      "hi": "निम्न में से कौन-सा एक औद्योगिक विकास के लिए प्रोत्साहिकी नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Make in India",
+        "Ease of Doing Business",
+        "Start-up India",
+        "Digital India",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मेक इन इंडिया",
+        "ईज ऑफ डूइंग बिजनेस",
+        "स्टार्ट-अप इंडिया",
+        "डिजिटल इंडिया",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Programs like Make in India, Start-up India, Digital India, and improvements in various standards of Ease of Doing Business are all initiatives by the government to develop infrastructure and create an environment for industrial growth.",
+      "hi": "मेक-इन इंडिया, स्टार्ट-अप इंडिया, डिजिटल इंडिया कार्यक्रम तथा ईज ऑफ डूइंग बिजनेस के विभिन्न मानकों में सुधार द्वारा सरकार उद्योगों के विकास के लिए आधारभूत संरचना का विकास तथा अनुकूल वातावरण बना रही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p31_3_17",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a component of Bharat Nirman?",
+      "hi": "निम्नलिखित में से भारत निर्माण का कौन अंग नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Agro-based industry",
+        "Rural electrification",
+        "Rural housing",
+        "Rural telephony",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कृषि आधारित उद्योग",
+        "ग्रामीण विद्युतीकरण",
+        "ग्रामीण आवास",
+        "ग्रामीण टेलीफोनी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 'Bharat Nirman' program was launched by the central government in 2005 to develop rural infrastructure. Its action plan included the construction of electricity, roads, telecommunications, irrigation, and housing in rural areas; agro-based industry is not a part of it.",
+      "hi": "'भारत निर्माण' कार्यक्रम केंद्र सरकार द्वारा वर्ष 2005 में प्रारंभ किया गया था, जिसका मूल उद्देश्य ग्रामीण अवसंरचना का विकास करना है। इसकी कार्ययोजना में ग्रामीण क्षेत्रों में विद्युत, सड़क, दूरसंचार, सिंचाई एवं आवासों का निर्माण शामिल थे, जबकि कृषि आधारित उद्योग इसका अंग नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p31_4_18",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is incorrect about the Pradhan Mantri Krishi Sinchai Yojana?",
+      "hi": "प्रधानमंत्री कृषि सिंचाई योजना के बारे में निम्न में से कौन-सा गलत है?"
+    },
+    "options": {
+      "en": [
+        "Repair and renovation of water bodies",
+        "Construction of wells",
+        "Increase in recharge of aquifers",
+        "Construction of rainwater harvesting structures",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जल-निकायों की मरम्मत और नवीनीकरण",
+        "कुंओं का निर्माण",
+        "जलभृतों के पुनर्भरण में वृद्धि",
+        "वर्षा संचयन संरचनाओं का निर्माण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The construction of wells is not included in the Pradhan Mantri Krishi Sinchai Yojana.",
+      "hi": "प्रधानमंत्री कृषि सिंचाई योजना में कुंओं का निर्माण शामिल नहीं किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p31_5_19",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "For what purpose has the social security scheme been started for workers in the unorganized sector?",
+      "hi": "असंगठित क्षेत्र के श्रमिकों के लिए किस उद्देश्य से सामाजिक सुरक्षा योजना शुरू की गई है?"
+    },
+    "options": {
+      "en": [
+        "Old age pension",
+        "Health insurance",
+        "Personal accident insurance",
+        "All of the above",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वृद्धावस्था पेंशन",
+        "स्वास्थ्य बीमा",
+        "व्यक्तिगत दुर्घटना बीमा",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The central government launched the 'Social Security Scheme' to provide facilities like family pension, insurance, and medical care to workers in the unorganized sector.",
+      "hi": "असंगठित क्षेत्र के श्रमिकों के लिए पारिवारिक पेंशन, बीमा व चिकित्सा जैसी सुविधाएं उपलब्ध कराने हेतु केंद्र सरकार द्वारा ‘सामाजिक सुरक्षा योजना’ प्रारंभ की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p31_6_20",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a component of Pradhan Mantri Gramodaya Yojana?",
+      "hi": "प्रधानमंत्री ग्रामोदय योजना का कौन अवयव नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Primary education",
+        "Primary health",
+        "Nutrition",
+        "Rural roads",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्राथमिक शिक्षा",
+        "प्राथमिक स्वास्थ्य",
+        "पोषण",
+        "ग्रामीण सड़क",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The components of the Pradhan Mantri Gramodaya Yojana (PMGY), started in the financial year 2000-01, are: (i) Primary Health, (ii) Primary Education, (iii) Rural Drinking Water, (iv) Rural Housing, (v) Nutrition, and (vi) Rural Electrification.",
+      "hi": "वित्त वर्ष 2000-01 से प्रारंभ प्रधानमंत्री ग्रामोदय योजना (PMGY) के घटक हैं: (i) प्राथमिक स्वास्थ्य, (ii) प्राथमिक शिक्षा, (iii) ग्रामीण पेयजल, (iv) ग्रामीण आवास, (v) पोषण तथा (vi) ग्रामीण विद्युतीकरण।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p31_7_21",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In which year was the 'National Extension Service' started?",
+      "hi": "किस वर्ष में ‘राष्ट्रीय विस्तार सेवा’ को प्रारंभ किया गया था?"
+    },
+    "options": {
+      "en": [
+        "1953",
+        "1957",
+        "1960",
+        "1972",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1953",
+        "1957",
+        "1960",
+        "1972",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 'National Extension Service' was launched on October 2, 1953.",
+      "hi": "2 अक्टूबर, 1953 को ‘राष्ट्रीय विस्तार सेवा’ (National Extension Service) का प्रारंभ किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p31_8_22",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not included in the 'National Food Security Mission'?",
+      "hi": "निम्नलिखित में से कौन-सा एक ‘राष्ट्रीय खाद्य सुरक्षा मिशन’ में शामिल नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Oilseeds",
+        "Wheat",
+        "Rice",
+        "Pulses",
+        "None of the above"
+      ],
+      "hi": [
+        "तिलहन",
+        "गेहूं",
+        "चावल",
+        "दाल",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The National Food Security Mission (NFSM) was launched in 2007-08 to increase the production of rice, wheat, and pulses. Oilseeds were not part of the original mission components at the time of its launch, leading to the starred status.",
+      "hi": "राष्ट्रीय खाद्य सुरक्षा मिशन (NFSM) की शुरुआत 2007-08 में चावल, गेहूं और दलहन के उत्पादन को बढ़ाने के लिए की गई थी। तिलहन इस मिशन के मूल घटकों में शामिल नहीं था, जिसके कारण इसे स्टार-चिह्नित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p32_1_1",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Regarding the Capability Poverty Measure (CPM) developed by UNDP, which of the following statement(s) is/are correct?<br>1. Child malnutrition is included as a proxy for lack of health and nutrition in CPM.<br>2. Female illiteracy is included to indicate deprivation in education and knowledge.<br>3. It considers male illiteracy as a key indicator of capability poverty.<br>4. It includes lack of access to clean drinking water as a key indicator of capability poverty.<br>Select the correct answer using the code given below:",
+      "hi": "UNDP द्वारा विकसित क्षमता गरीबी माप (CPM) के बारे में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?<br>1. सी. पी. एम. में स्वास्थ्य और पोषण की कमी के प्रतिनिधि के रूप में बाल कुपोषण को शामिल किया गया है।<br>2. शिक्षा और ज्ञान में अभाव को दर्शाने के लिए महिला निरक्षरता को शामिल किया गया है।<br>3. यह पुरुष निरक्षरता को क्षमता गरीबी का एक प्रमुख संकेतक मानता है।<br>4. इसमें क्षमता गरीबी के एक महत्वपूर्ण संकेतक के रूप में स्वच्छ पेयजल तक पहुंच की कमी शामिल है।<br>नीचे दिए गए कोड का उपयोग करके सही उत्तर चुनें:"
+    },
+    "options": {
+      "en": [
+        "1 and 2",
+        "1, 2 and 3",
+        "Only 1",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1 और 2",
+        "1, 2 और 3",
+        "केवल 1",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "UNDP introduced the Capability Poverty Measure (CPM) in the 1996 Human Development Report, focusing on three basic human capabilities: healthy and nourished living, safe reproduction, and education/knowledge. Child malnutrition and female illiteracy are used as indicators, while male illiteracy and access to clean drinking water are not part of the CPM index.",
+      "hi": "UNDP ने 1996 की मानव विकास रिपोर्ट में 'क्षमता गरीबी माप (CPM)' प्रस्तुत किया, जो तीन बुनियादी मानवीय क्षमताओं: स्वस्थ और पोषित रहने, सुरक्षित प्रजनन, तथा शिक्षित और ज्ञानवान होने पर केंद्रित है। बाल कुपोषण और महिला निरक्षरता को इसमें संकेतक के रूप में उपयोग किया गया है, जबकि पुरुष निरक्षरता और स्वच्छ पेयजल तक पहुंच CPM सूचकांक का हिस्सा नहीं हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p32_2_2",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "According to NFHS-5 data, which of the following states recorded less than 6% of its population as multidimensionally poor in 2019-20?",
+      "hi": "NFHS-5 के आंकड़ों के अनुसार, निम्नलिखित में से किस राज्य ने 2019-20 में 6% से कम आबादी को बहुआयामी रूप से गरीब के रूप में दर्ज किया?"
+    },
+    "options": {
+      "en": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Uttar Pradesh",
+        "More than one of the above"
+      ],
+      "hi": [
+        "जम्मू और कश्मीर",
+        "हिमाचल प्रदेश",
+        "उत्तर प्रदेश",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to NFHS-5 data, the multidimensional poverty rate for Jammu and Kashmir is 4.80% and for Himachal Pradesh is 4.93%. Since Jammu and Kashmir is a Union Territory, Himachal Pradesh is the correct answer in the context of states.",
+      "hi": "NFHS-5 के आंकड़ों के अनुसार, जम्मू और कश्मीर की बहुआयामी गरीबी दर 4.80% और हिमाचल प्रदेश की 4.93% है। चूंकि जम्मू और कश्मीर एक केंद्रशासित प्रदेश है, इसलिए राज्यों के संदर्भ में हिमाचल प्रदेश सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p33_1_3",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which organization conducts the survey to determine the poverty line?",
+      "hi": "गरीबी रेखा को निर्धारित करने के लिए कौन-सा संगठन सर्वेक्षण करता है?"
+    },
+    "options": {
+      "en": [
+        "RBI",
+        "NSSO",
+        "NITI Aayog",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आर.बी.आई.",
+        "एन.एस.एस.ओ.",
+        "नीति आयोग",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The National Sample Survey Office (NSSO) is an organization under the Ministry of Statistics and Programme Implementation, Government of India. Previously, the Planning Commission determined the poverty line, for which the survey work was carried out by the NSSO.",
+      "hi": "राष्ट्रीय प्रतिदर्श सर्वेक्षण कार्यालय (NSSO) भारत सरकार के सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय के अंतर्गत एक संगठन है। भारत में गरीबी रेखा को निर्धारित करने का कार्य पूर्व में योजना आयोग द्वारा किया जाता था, जिसके लिए सर्वे का कार्य NSSO द्वारा किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p33_2_4",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which statement is not true regarding poverty estimates based on the 68th round of NSSO?",
+      "hi": "एन.एस.एस.ओ. के 68वें दौर के आधार पर गरीबी अनुमानों के बारे में कौन-सा कथन सत्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "The poverty line for rural areas was defined as Rs 27.20 per capita per day.",
+        "The poverty line for urban areas was defined as Rs 33.33 per capita per day.",
+        "21.9 percent of India's population was living below the poverty line.",
+        "33.35 percent of India's population was living below the poverty line.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ग्रामीण क्षेत्रों के लिए गरीबी रेखा को रु. 27.20 प्रति व्यक्ति प्रतिदिन परिभाषित किया गया।",
+        "शहरी क्षेत्रों के लिए गरीबी रेखा को रु. 33.33 प्रति व्यक्ति प्रतिदिन परिभाषित किया गया।",
+        "भारत की 21.9 प्रतिशत जनसंख्या गरीबी रेखा से नीचे जीवन-यापन कर रही थी।",
+        "भारत की 33.35 प्रतिशत जनसंख्या गरीबी रेखा से नीचे जीवन-यापन कर रही थी।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Based on the Tendulkar Committee report for 2011-12, the poverty line was estimated at Rs 816 per capita per month (Rs 27.20 per day) for rural areas and Rs 1000 per capita per month (Rs 33.33 per day) for urban areas. The percentage of people living below the poverty line was 25.7% in rural areas, 13.7% in urban areas, and 21.9% at the all-India level.",
+      "hi": "तेंदुलकर समिति की रिपोर्ट के आधार पर वर्ष 2011-12 में गरीबी रेखा ग्रामीण क्षेत्रों के लिए 816 रुपये प्रति व्यक्ति प्रति माह (27.20 रुपये प्रतिदिन) तथा शहरी क्षेत्रों के लिए 1000 रुपये प्रति व्यक्ति प्रति माह (33.33 रुपये प्रतिदिन) थी। गरीबी रेखा से नीचे रहने वाले व्यक्तियों का प्रतिशत ग्रामीण क्षेत्रों में 25.7%, शहरी क्षेत्रों में 13.7% तथा अखिल भारतीय स्तर पर 21.9% दर्ज है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p33_3_5",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "According to the Indian Planning Commission, which of the following is correct for the poverty line?<br>I. Rs 42 per capita per day in urban areas<br>II. Rs 26 per capita per day in rural areas<br>III. Rs 32 per capita per day in urban areas<br>IV. Rs 32 per capita per day in rural areas<br>Select the correct option:",
+      "hi": "भारतीय योजना आयोग के अनुसार, निम्नलिखित में से कौन-सा गरीबी रेखा के लिए सही है?<br>I. नगरीय क्षेत्रों में प्रति व्यक्ति रु. 42 प्रतिदिन<br>II. ग्रामीण क्षेत्रों में प्रति व्यक्ति रु. 26 प्रतिदिन<br>III. नगरीय क्षेत्रों में प्रति व्यक्ति रु. 32 प्रतिदिन<br>IV. ग्रामीण क्षेत्रों में प्रति व्यक्ति रु. 32 प्रतिदिन<br>निम्नलिखित में से सही विकल्प का चयन कीजिए:"
+    },
+    "options": {
+      "en": [
+        "I and II",
+        "I and III",
+        "II and III",
+        "III and IV"
+      ],
+      "hi": [
+        "I और II",
+        "I और III",
+        "II और III",
+        "III और IV"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the Planning Commission's 2011-12 estimates based on the Tendulkar Committee, the poverty line was Rs 816 per capita per month (approx Rs 26.32 per day) for rural areas and Rs 1000 per capita per month (approx Rs 32.25 per day) for urban areas. Option (c) is the closest match.",
+      "hi": "योजना आयोग के 2011-12 के अनुमानों के अनुसार, गरीबी रेखा ग्रामीण क्षेत्रों के लिए 816 रुपये प्रति व्यक्ति प्रतिमाह (लगभग 26.32 रुपये प्रतिदिन) और शहरी क्षेत्रों के लिए 1000 रुपये प्रति व्यक्ति प्रतिमाह (लगभग 32.25 रुपये प्रतिदिन) थी। विकल्प (c) निकटतम उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p33_4_6",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Relative Poverty means:",
+      "hi": "सापेक्ष निर्धनता (Relative Poverty) का अर्थ है-"
+    },
+    "options": {
+      "en": [
+        "Bankruptcy",
+        "Trade cycles",
+        "Minimum requirements of life",
+        "Economic inequalities"
+      ],
+      "hi": [
+        "दिवालियापन",
+        "व्यापार चक्र",
+        "जीवन की न्यूनतम आवश्यकताएं",
+        "आर्थिक असमानताएं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Relative poverty refers to the inequality in income distribution among different income groups. It is measured using methods like the Lorenz curve and the Gini coefficient.",
+      "hi": "सापेक्ष गरीबी विभिन्न आय वर्गों के मध्य आर्थिक विषमता को दर्शाती है। इसके मापन हेतु लॉरेन्ज वक्र विधि तथा गिनी गुणांक का प्रयोग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p33_5_7",
+    "subject": "Economy",
+    "topic": "Financial Inclusion Schemes",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who among the following gave the idea of Self-Help Groups as an effective weapon for poverty alleviation?",
+      "hi": "इनमें से किसने गरीबी निवारण के प्रभावपूर्ण अस्त्र के रूप में स्वयं-सेवा समूह के विचार को दिया था?"
+    },
+    "options": {
+      "en": [
+        "Amartya Sen",
+        "Md. Yunus",
+        "S. Chakravarty",
+        "Venkaiah Naidu",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अमर्त्य सेन",
+        "मो. यूनुस",
+        "एस. चक्रवर्ती",
+        "वेंकैया नायडू",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The concept of Self-Help Groups (SHGs) was pioneered by Nobel Peace Prize winner Dr. Muhammad Yunus of Bangladesh. SHGs and microfinance play a major role in poverty alleviation, financial inclusion, and women's empowerment.",
+      "hi": "स्वयं-सहायता समूह (SHGs) का विचार बांग्लादेश के नोबेल शांति पुरस्कार विजेता डॉ. मोहम्मद यूनुस की देन है। स्वयं-सहायता समूह और माइक्रोफाइनेंस गरीबी उन्मूलन, वित्तीय समावेशन और महिला सशक्तीकरण में महत्वपूर्ण भूमिका निभाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p33_6_8",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "According to the World Bank report, more than 50 percent of the poor in India reside in these four states:",
+      "hi": "विश्व बैंक की रिपोर्ट के अनुसार, भारत में 50 प्रतिशत से अधिक निर्धन इन चार राज्यों में निवास करते हैं-"
+    },
+    "options": {
+      "en": [
+        "Bihar, Uttar Pradesh, Madhya Pradesh, Odisha",
+        "Rajasthan, Uttar Pradesh, Madhya Pradesh, Odisha",
+        "Bihar, Uttar Pradesh, Jammu-Kashmir, Odisha",
+        "Bihar, Odisha, Madhya Pradesh, Jammu-Kashmir"
+      ],
+      "hi": [
+        "बिहार, उत्तर प्रदेश, मध्य प्रदेश, उड़ीसा",
+        "राजस्थान, उत्तर प्रदेश, मध्य प्रदेश, उड़ीसा",
+        "बिहार, उत्तर प्रदेश, जम्मू-कश्मीर, उड़ीसा",
+        "बिहार, उड़ीसा, मध्य प्रदेश, जम्मू-कश्मीर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Historically, Bihar, Uttar Pradesh, Madhya Pradesh, and Odisha have been identified as states with high poverty concentrations in India, accounting for a significant portion of the poor population.",
+      "hi": "ऐतिहासिक रूप से बिहार, उत्तर प्रदेश, मध्य प्रदेश और उड़ीसा को भारत में उच्च गरीबी सांद्रता वाले राज्यों के रूप में पहचाना गया है, जहाँ निर्धन जनसंख्या का एक बड़ा हिस्सा निवास करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p34_1_1",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Regarding globalization and its impact on India, which of the following statements is not true?",
+      "hi": "वैश्वीकरण और भारत पर इसके प्रभाव के बारे में, निम्नलिखित में से कौन-सा कथन सत्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "The increase in exports is greater than the increase in imports.",
+        "It has expanded trade in goods and services.",
+        "It has increased the flow of foreign direct investment.",
+        "None of the above"
+      ],
+      "hi": [
+        "निर्यात में वृद्धि, आयात में वृद्धि से अधिक है।",
+        "इसने वस्तुओं और सेवाओं में व्यापार का विस्तार किया है।",
+        "इससे प्रत्यक्ष विदेशी निवेश का प्रवाह बढ़ा है।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Globalization was an essential step to bring India's economy back on track after the 1991 reforms. As a result, India witnessed an expansion in trade of goods and services and an increase in FDI, but exports did not grow more than imports.",
+      "hi": "1991 के आर्थिक सुधारों के बाद भारतीय अर्थव्यवस्था को पटरी पर लाने के लिए वैश्वीकरण एक अनिवार्य कदम था। इसके परिणामस्वरूप वस्तुओं और सेवाओं के व्यापार में विस्तार हुआ और एफडीआई में वृद्धि हुई, लेकिन निर्यात में वृद्धि आयात की तुलना में अधिक नहीं रही।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p34_2_2",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The Government of India announced a new scheme 'NIRVIK' in the 2020-21 budget. Which of the following sectors of the economy will benefit from this scheme?",
+      "hi": "भारत सरकार ने 2020-21 के बजट में एक नई योजना 'निर्वीक' (NIRVIK) घोषित की है। अर्थव्यवस्था का निम्न में से कौन-सा क्षेत्र इस योजना से लाभान्वित होगा?"
+    },
+    "options": {
+      "en": [
+        "Agricultural sector",
+        "Industrial sector",
+        "Health sector",
+        "Export sector",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कृषि क्षेत्र",
+        "औद्योगिक क्षेत्र",
+        "स्वास्थ्य क्षेत्र",
+        "निर्यात क्षेत्र",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The NIRVIK (Niryat Rin Vikas Yojana) scheme was announced in the 2020-21 Union Budget to support the export sector. It provides higher insurance cover and simplified procedures for small exporters.",
+      "hi": "निर्वीक (निर्यात ऋण विकास योजना) की घोषणा 2020-21 के केंद्रीय बजट में निर्यात क्षेत्र को समर्थन देने के लिए की गई थी। यह छोटे निर्यातकों के लिए उच्च बीमा कवर और सरल प्रक्रियाओं का प्रावधान करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p34_3_3",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "In 2023, which of the following countries had a higher share in global services exports than India?",
+      "hi": "2023 में वैश्विक सेवाओं के निर्यात में निम्नलिखित में से किस देश की भारत से अधिक हिस्सेदारी थी?"
+    },
+    "options": {
+      "en": [
+        "Russia",
+        "Ireland",
+        "Indonesia",
+        "More than one of the above"
+      ],
+      "hi": [
+        "रूस",
+        "आयरलैंड",
+        "इंडोनेशिया",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the WTO's 'Global Trade Outlook and Statistics, 2024', Ireland had a 5.1% share in global commercial services exports, while India had a 4.4% share.",
+      "hi": "विश्व व्यापार संगठन की 'ग्लोबल ट्रेड आउटलुक एंड स्टैटिस्टिक्स, 2024' रिपोर्ट के अनुसार, वैश्विक वाणिज्यिक सेवाओं के निर्यात में आयरलैंड की हिस्सेदारी 5.1% थी, जबकि भारत की हिस्सेदारी 4.4% थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p34_4_4",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "According to the Gem and Jewellery Export Promotion Council in India, by how much did the export growth rate decline in April-July 2019 compared to the same period in 2018?",
+      "hi": "भारत में रत्न और आभूषण निर्यात संवर्धन परिषद के अनुसार, निर्यात विकास दर अप्रैल-जुलाई, 2019 में 2018 के उसी समय की तुलना में कितनी घटी है?"
+    },
+    "options": {
+      "en": [
+        "7%",
+        "5%",
+        "8.5%",
+        "6%",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "7%",
+        "5%",
+        "8.5%",
+        "6%",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Based on the data provided by the Gem and Jewellery Export Promotion Council (GJEPC) for the reference period, the export growth rate decline was 8.5%.",
+      "hi": "रत्न एवं आभूषण निर्यात संवर्धन परिषद (GJEPC) द्वारा जारी आंकड़ों के अनुसार, प्रश्नकाल के संदर्भ में निर्यात विकास दर में 8.5% की गिरावट दर्ज की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p34_5_5",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The travel of foreigners in India to see various places or events is considered equivalent to which of the following from an economic perspective?",
+      "hi": "देश के विभिन्न स्थलों या घटनाओं को देखने के लिए भारत में विदेशियों की यात्रा अर्थनैतिक दृष्टि से निम्नलिखित में से किसके समान मानी जाती है?"
+    },
+    "options": {
+      "en": [
+        "Production",
+        "Consumption",
+        "Import",
+        "Export",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "उत्पादन",
+        "उपभोग",
+        "आयात",
+        "निर्यात",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Foreigners visiting India for tourism or events bring foreign currency into the country, which is treated as an 'invisible export' in the balance of payments.",
+      "hi": "पर्यटन या कार्यक्रमों के लिए भारत आने वाले विदेशी देश में विदेशी मुद्रा लाते हैं, जिसे भुगतान संतुलन में 'अदृश्य निर्यात' (invisible export) के रूप में माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p35_1_6",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "India recorded a positive balance in the current account of the balance of payments in the year 2002-03. Which of the following can be considered a possible explanation for this?",
+      "hi": "भारत ने वर्ष 2002-03 में भुगतान संतुलन के चालू खाता में धनात्मक रिकॉर्ड प्राप्त किया था। इसके लिए निम्नलिखित में से किसे संभव व्याख्या माना जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Robust export of software",
+        "Robust Remittance",
+        "Cancellation of imports",
+        "All of these"
+      ],
+      "hi": [
+        "सुदृढ़ सॉफ्टवेयर का निर्यात",
+        "रेमिटेंस (Remittance) का सुदृढ़",
+        "आयात का निरस्तीकरण (Cancellation)",
+        "इनमें से सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In 2002-03, India's current account surplus was supported by strong software exports, significant inward remittances, and a reduction in import growth. These factors collectively contributed to the positive balance in the current account.",
+      "hi": "वर्ष 2002-03 में भारत के चालू खाता अधिशेष में सुदृढ़ सॉफ्टवेयर निर्यात, विदेशों से प्राप्त धन (रेमिटेंस) और आयात में कमी ने महत्वपूर्ण भूमिका निभाई थी। इन सभी कारकों ने सामूहिक रूप से चालू खाते में धनात्मक संतुलन में योगदान दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p35_2_7",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following item(s) is/are not among the top ten major items of India's exports during April-September 2024-25?",
+      "hi": "निम्नलिखित में से कौन-सी वस्तु/वस्तुएं अप्रैल-सितंबर, 2024-25 के दौरान भारत के निर्यात की शीर्ष दस प्रमुख वस्तुओं में से नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Petroleum products",
+        "Iron and steel",
+        "Basmati rice",
+        "More than one of the above"
+      ],
+      "hi": [
+        "पेट्रोलियम उत्पाद",
+        "लोहा और इस्पात",
+        "बासमती चावल",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the DGFT's Monthly Bulletin (October 2024), petroleum products and iron and steel are among the top ten export items. Basmati rice is not included in the top ten major export categories.",
+      "hi": "वाणिज्य एवं उद्योग मंत्रालय के अंतर्गत DGFT द्वारा अक्टूबर 2024 में प्रकाशित बुलेटिन के अनुसार, पेट्रोलियम उत्पाद और लोहा-इस्पात शीर्ष दस निर्यात वस्तुओं में शामिल हैं। बासमती चावल शीर्ष दस प्रमुख निर्यात वस्तुओं में शामिल नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p35_3_8",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What was India's share in global exports by commodity classification and groups in the year 2018?",
+      "hi": "वस्तु वर्गीकरण और समूहों के अनुसार, विश्वव्यापी निर्यातों में भारत का हिस्सा वर्ष 2018 में कितना था?"
+    },
+    "options": {
+      "en": [
+        "1.7%",
+        "0.7%",
+        "2.1%",
+        "1.3%",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1.7%",
+        "0.7%",
+        "2.1%",
+        "1.3%",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the data relevant to the time of the question, India's share in global merchandise exports was approximately 1.7% in 2018.",
+      "hi": "प्रश्नकाल के समय उपलब्ध आंकड़ों के अनुसार, वर्ष 2018 में वैश्विक पण्य निर्यात में भारत की हिस्सेदारी लगभग 1.7% थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p35_4_9",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "India earns maximum foreign exchange from the export of which of the following?",
+      "hi": "भारत अधिकतम विदेशी मुद्रा किसके निर्यात से कमाता है?"
+    },
+    "options": {
+      "en": [
+        "Iron",
+        "Tea",
+        "Cloth (Textiles)",
+        "Rubber"
+      ],
+      "hi": [
+        "लोहा",
+        "चाय",
+        "कपड़ा",
+        "रबर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Historically and according to recent economic surveys, textiles and apparel (cloth) have been one of the major contributors to India's export earnings among the given options.",
+      "hi": "ऐतिहासिक रूप से और हालिया आर्थिक सर्वेक्षणों के अनुसार, दिए गए विकल्पों में से कपड़ा (टेक्सटाइल) उद्योग भारत की निर्यात आय में प्रमुख योगदानकर्ताओं में से एक रहा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p36_1_10",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which is the most important item exported from India?",
+      "hi": "भारत से निर्यात होने वाली सबसे महत्वपूर्ण वस्तु है-"
+    },
+    "options": {
+      "en": [
+        "Leather goods",
+        "Clothes",
+        "Tea",
+        "Rice"
+      ],
+      "hi": [
+        "चमड़े का सामान",
+        "कपड़े",
+        "चाय",
+        "चावल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the latest data from the Ministry of Commerce and Industry, rice is currently one of the most important export items from India.",
+      "hi": "वाणिज्य एवं उद्योग मंत्रालय, भारत सरकार द्वारा जारी अद्यतन आंकड़ों के अनुसार, वर्तमान में भारत से निर्यात होने वाली महत्वपूर्ण वस्तु चावल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p36_2_11",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "In which of the following years was the balance of trade favorable for India?",
+      "hi": "निम्नलिखित में से किन वर्षों में व्यापार संतुलन भारत के लिए अनुकूल था?"
+    },
+    "options": {
+      "en": [
+        "1970-71 and 1974-75",
+        "1972-73 and 1976-77",
+        "1972-73 and 1975-76",
+        "1971-72 and 1976-77"
+      ],
+      "hi": [
+        "1970-71 और 1974-75",
+        "1972-73 और 1976-77",
+        "1972-73 और 1975-76",
+        "1971-72 और 1976-77"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the Economic Survey 2024-25, the years 1972-73 and 1976-77 were the only years in the specified period where the balance of trade was favorable for India.",
+      "hi": "आर्थिक समीक्षा 2024-25 के अनुसार, वर्ष 1972-73 और वर्ष 1976-77 ही ऐसे वर्ष रहे, जिसमें व्यापार संतुलन भारत के लिए अनुकूल था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p36_3_12",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "TRE 3.0",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "How did the First World War affect India's balance of trade?",
+      "hi": "प्रथम विश्व युद्ध ने भारत के व्यापार संतुलन को कैसे प्रभावित किया?"
+    },
+    "options": {
+      "en": [
+        "Trade deficit occurred due to a decrease in exports",
+        "It had no significant impact on India's balance of trade",
+        "Trade surplus occurred due to an increase in exports",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "निर्यात में कमी के कारण व्यापार में घाटा हुआ",
+        "इसका भारत के व्यापार संतुलन पर कोई महत्वपूर्ण प्रभाव नहीं पड़ा",
+        "इससे निर्यात में वृद्धि के कारण व्यापार में अधिशेष हुआ",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The First World War (1914-1918) impacted India's trade balance, resulting in a trade deficit due to a decline in exports.",
+      "hi": "प्रथम विश्व युद्ध (1914-1918) ने भारत के व्यापार संतुलन को प्रभावित किया, जिसके परिणामस्वरूप निर्यात में कमी के कारण भारत को व्यापार में घाटा हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p36_4_13",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding India's agricultural trade during 2001-02 and 2002-03:<br>1. The contribution of agricultural imports to India's total imports was about 12%.<br>2. The contribution of edible oils to India's total agricultural import value was about 62%.<br>3. The contribution of agricultural exports to India's total exports was about 4%.<br>4. The contribution of marine products to the total agricultural export value in India was about 23%.<br>Which of the above statements are correct?",
+      "hi": "वर्ष 2001-02 तथा वर्ष 2002-03 के दौरान भारत के कृषि-व्यापार के संबंध में निम्नलिखित कथनों पर मनन कीजिए:<br>1. भारत के कुल आयात में कृषि-आयात का योगदान लगभग 12% रहा।<br>2. भारत के कुल कृषि-आयात मूल्य में खाद्य तेलों का योगदान लगभग 62% रहा।<br>3. भारत के कुल निर्यात में कृषि निर्यात का योगदान लगभग 4% रहा।<br>4. भारत में कुल कृषि-निर्यात मूल्य में समुद्री-उत्पादों का योगदान लगभग 23% रहा।<br>इनमें से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "2 and 4",
+        "1 and 2",
+        "2 and 3",
+        "1, 3 and 4",
+        "None of the above"
+      ],
+      "hi": [
+        "2 और 4",
+        "1 और 2",
+        "2 और 3",
+        "1, 3 और 4",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The commission marked this question as starred because the provided options did not match the actual data for the period. For instance, the share of agricultural exports was significantly higher than 4%.",
+      "hi": "आयोग ने इस प्रश्न को स्टार-चिह्नित किया है क्योंकि दिए गए विकल्प उस अवधि के वास्तविक आंकड़ों से मेल नहीं खाते थे। उदाहरण के लिए, कृषि निर्यात का हिस्सा 4% से काफी अधिक था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p36_5_14",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which country was India's largest trading partner in 2019-20?",
+      "hi": "वर्ष 2019-20 में निम्न में से कौन-सा देश भारत का सर्वाधिक व्यापारिक भागीदारी वाला देश है-"
+    },
+    "options": {
+      "en": [
+        "United States of America",
+        "China",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "More than one of the above"
+      ],
+      "hi": [
+        "संयुक्त राज्य अमेरिका",
+        "चीन",
+        "संयुक्त अरब अमीरात",
+        "सऊदी अरब",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Ministry of Commerce and Industry, the USA has been India's largest trading partner, followed by China and the UAE.",
+      "hi": "वाणिज्य एवं उद्योग मंत्रालय, भारत सरकार के आंकड़ों के अनुसार, यूएसए भारत का सबसे बड़ा व्यापारिक भागीदार रहा है, जिसके बाद चीन और यूएई का स्थान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p36_6_15",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "What was India's share in the export of meat and meat products in 2017?",
+      "hi": "वर्ष 2017 में मांस और मांस से निर्मित वस्तुओं के निर्यात में भारत की हिस्सेदारी थी?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "6%",
+        "2%",
+        "3%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "5%",
+        "6%",
+        "2%",
+        "3%",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Based on official records for the year 2017, India's share in the global export of meat and meat products was approximately 3%.",
+      "hi": "वर्ष 2017 के आधिकारिक आंकड़ों के अनुसार, मांस और मांस से निर्मित वस्तुओं के वैश्विक निर्यात में भारत की हिस्सेदारी लगभग 3% थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p37_1_16",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which country provides the maximum bilateral foreign aid to India?",
+      "hi": "भारत के लिए किस देश से सर्वाधिक द्विपक्षीय सहायता (Bilateral Foreign aid) आती है?"
+    },
+    "options": {
+      "en": [
+        "USA",
+        "Japan",
+        "Organization of Petroleum Exporting Countries",
+        "England"
+      ],
+      "hi": [
+        "यू.एस.ए.",
+        "जापान",
+        "पेट्रोलियम निर्यातक देशों का संगठन",
+        "इंग्लैंड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During the period from 2002-03 to the present, Japan has provided the largest share of total foreign aid to India. From the beginning of the first plan to the end of the fourth plan, the USA had the largest share in total foreign aid.",
+      "hi": "वर्ष 2002-03 से वर्तमान की अवधि में जापान द्वारा उपलब्ध विदेशी सहायता कुल विदेशी सहायता का सर्वाधिक हिस्सा था। पहली योजना के प्रारंभ से चौथी योजना के अंत तक कुल विदेशी सहायता में संयुक्त राज्य अमेरिका (USA) का हिस्सा सर्वाधिक था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p37_2_1",
+    "subject": "Economy",
+    "topic": "Economic Survey 2024-25",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following states in India received the highest Foreign Direct Investment (FDI) in the form of equity during April to September 2022?",
+      "hi": "भारत के निम्नलिखित में से किस राज्य ने अप्रैल से सितंबर, 2022 के दौरान उच्चतम प्रत्यक्ष विदेशी निवेश (एफ.डी.आई.), इक्विटी के रूप में प्राप्त किया?"
+    },
+    "options": {
+      "en": [
+        "Gujarat",
+        "Karnataka",
+        "Tripura",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गुजरात",
+        "कर्नाटक",
+        "त्रिपुरा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the data for April to September 2022, Karnataka received the highest FDI equity inflow. However, Maharashtra is the state that receives the highest total FDI equity inflow overall.",
+      "hi": "अप्रैल से सितंबर, 2022 के मध्य उच्चतम प्रत्यक्ष विदेशी निवेश इक्विटी इनफ्लो प्राप्त करने वाला राज्य कर्नाटक है; परंतु समग्र राज्यों में सर्वाधिक प्रत्यक्ष विदेशी निवेश इक्विटी इनफ्लो प्राप्त करने वाला राज्य महाराष्ट्र है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p37_3_2",
+    "subject": "Economy",
+    "topic": "Economic Survey 2024-25",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "According to the Economic Survey 2023, which of the following statement(s) describe the trend of Foreign Direct Investment (FDI) in India?<br>1. It has decreased due to low participation of the private sector.<br>2. It has increased compared to the pre-pandemic level.<br>3. It increased rapidly in any financial year after the complete recovery of the telecom sector.<br>4. It has decreased due to the weak global economic situation.<br>Select the correct answer using the code given below:",
+      "hi": "आर्थिक सर्वेक्षण, 2023 के अनुसार, निम्नलिखित में से कौन-सा/से कथन भारत में प्रत्यक्ष विदेशी निवेश की प्रवृत्ति का वर्णन करता/करते है/हैं?<br>1. निजी क्षेत्र की कम भागीदारी के कारण इसमें कमी आई है।<br>2. महामारी से पहले के स्तर की तुलना में इसमें वृद्धि हुई।<br>3. टेलीकॉम सेक्टर में पूरी तरह से सुधार होने के बाद किसी भी वित्तीय वर्ष में बिना घटे इसमें तेजी से बढ़ोतरी हुई।<br>4. कमजोर वैश्विक आर्थिक स्थिति के कारण इसमें कमी आई है।<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "Only 4",
+        "Only 1 and 3",
+        "2 and 4",
+        "1, 2 and 3"
+      ],
+      "hi": [
+        "केवल 4",
+        "केवल 1 और 3",
+        "2 और 4",
+        "1, 2 और 3"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Statement 4 is correct because FDI in India declined due to the weak global economic situation. The other statements are incorrect.",
+      "hi": "आर्थिक सर्वेक्षण, 2022-23 के संदर्भ में कथन 4 सत्य है, क्योंकि कमजोर वैश्विक आर्थिक स्थिति के कारण भारत में प्रत्यक्ष विदेशी निवेश में कमी आई है। शेष सभी कथन असत्य हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p37_4_3",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "India's balance of trade (goods and services) for December 2022 (provisional) is-",
+      "hi": "भारत का व्यापार संतुलन (माल और सेवाएं) दिसंबर, 2022 (अनंतिम) के लिए है-"
+    },
+    "options": {
+      "en": [
+        "(-) 11.98 billion US dollars",
+        "(-) 10.50 billion US dollars",
+        "(+) 11.98 billion US dollars",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "(-) 11.98 अरब अमेरिकी डॉलर",
+        "(-) 10.50 अरब अमेरिकी डॉलर",
+        "(+) 11.98 अरब अमेरिकी डॉलर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to data released by the Ministry of Commerce and Industry, India's trade balance (in goods and services) in December 2022 was estimated at (-) 11.98 billion US dollars.",
+      "hi": "वाणिज्य एवं उद्योग मंत्रालय द्वारा जारी आंकड़ों के अनुसार, दिसंबर, 2022 में भारत का व्यापार संतुलन (माल और सेवाओं में) (-) 11.98 अरब अमेरिकी डॉलर अनुमानित रहा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p38_1_4",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "India's foreign exchange reserves:",
+      "hi": "भारत का विदेशी मुद्रा भंडार :"
+    },
+    "options": {
+      "en": [
+        "Increased to approximately 640 billion US dollars by the end of December 2024",
+        "Are the seventh largest in the world",
+        "Decreased due to a BoP deficit of approximately 24 billion US dollars in 2024",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दिसंबर 2024 के अंत तक बढ़कर लगभग 640 बिलियन अमेरिकी डॉलर हो गया",
+        "दुनिया में सातवें सबसे बड़े हैं",
+        "2024 में लगभग 24 बिलियन अमेरिकी डॉलर के BoP घाटे के कारण कमी आई",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "As of December 2024, India's foreign exchange reserves were approximately 640.3 billion USD, making it the fourth largest holder globally. The BoP for FY 2024 recorded a surplus of 63.7 billion USD, not a deficit.",
+      "hi": "दिसंबर 2024 के अंत तक भारत का विदेशी मुद्रा भंडार लगभग 640.3 अरब अमेरिकी डॉलर था, जिससे भारत दुनिया का चौथा सबसे बड़ा विदेशी मुद्रा भंडार-धारी देश बन गया। वित्त वर्ष 2024 के लिए भुगतान संतुलन (BoP) में 63.7 अरब डॉलर का अधिशेष दर्ज किया गया था, न कि घाटा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p38_2_5",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "According to the Reserve Bank of India, what was the total value of India's foreign exchange reserves in 2018-19?",
+      "hi": "भारतीय रिजर्व बैंक के अनुसार, 2018-19 में भारत के विदेशी मुद्रा भंडार का कुल मूल्य क्या था?"
+    },
+    "options": {
+      "en": [
+        "493560 million US dollars",
+        "481078 million US dollars",
+        "477807 million US dollars",
+        "412871 million US dollars",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "493560 मिलियन अमेरिकी डॉलर",
+        "481078 मिलियन अमेरिकी डॉलर",
+        "477807 मिलियन अमेरिकी डॉलर",
+        "412871 मिलियन अमेरिकी डॉलर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The question is starred as the provided options do not match the official data for the specified period. As of December 26, 2025, India's foreign exchange reserves are approximately 696.61 billion USD.",
+      "hi": "यह प्रश्न तारांकित है क्योंकि दिए गए विकल्प निर्दिष्ट अवधि के आधिकारिक आंकड़ों से मेल नहीं खाते हैं। 26 दिसंबर, 2025 की स्थिति के अनुसार, भारत का विदेशी मुद्रा भंडार लगभग 696.61 बिलियन अमेरिकी डॉलर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p38_3_6",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "What was the total foreign exchange reserve in the financial year 2018-19?",
+      "hi": "वित्तीय वर्ष 2018-19 में कुल विदेशी मुद्रा प्रारक्षित भंडार में है-"
+    },
+    "options": {
+      "en": [
+        "Rs. 34,55,882 crore",
+        "Rs. 30,55,882 crore",
+        "Rs. 32,55,882 crore",
+        "Rs. 28,55,882 crore",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "रु. 34,55,882 करोड़",
+        "रु. 30,55,882 करोड़",
+        "रु. 32,55,882 करोड़",
+        "रु. 28,55,882 करोड़",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The question is starred as the provided options do not reflect the correct data for the financial year 2018-19. As of December 26, 2025, India's foreign exchange reserves are approximately 696.61 billion USD.",
+      "hi": "यह प्रश्न तारांकित है क्योंकि दिए गए विकल्प वित्तीय वर्ष 2018-19 के लिए सही आंकड़ों को नहीं दर्शाते हैं। 26 दिसंबर, 2025 की स्थिति के अनुसार, भारत का विदेशी मुद्रा भंडार लगभग 696.61 बिलियन अमेरिकी डॉलर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p38_4_7",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which exchange rate system is applicable in India?",
+      "hi": "भारतवर्ष में निम्नलिखित में से कौन-सी विनिमय दर व्यवस्था लागू है?"
+    },
+    "options": {
+      "en": [
+        "Fixed exchange rate including gold standard",
+        "Fixed but adjustable exchange rate",
+        "Managed/Dirty float",
+        "Free float",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सोने के मानक सहित नियत विनिमय दर",
+        "नियत परंतु समायोज्य विनिमय दर",
+        "मैनेज्ड/डर्टी फ्‍लोट",
+        "फ्री फ्‍लोट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Since 1992-93, India has adopted a managed floating exchange rate system, which is a blend of both free floating and fully managed systems.",
+      "hi": "वर्ष 1992-93 के बाद से भारत में प्रबंधित फ्लोटिंग विनिमय दर प्रणाली अपनाई जा रही है, जो कि स्वतंत्र फ्लोटिंग और पूर्णतः प्रबंधित प्रणाली दोनों का ही सम्मिश्रण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p38_5_8",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Foreign currency that has a tendency of quick migration is called:",
+      "hi": "विदेशी मुद्रा जिसमें त्वरित प्रवास की प्रवृत्ति होती है, कहलाती है-"
+    },
+    "options": {
+      "en": [
+        "Hot money",
+        "Gold currency",
+        "Soft currency",
+        "Hard currency"
+      ],
+      "hi": [
+        "गर्म मुद्रा",
+        "स्वर्ण मुद्रा",
+        "सुलभ मुद्रा",
+        "दुर्लभ मुद्रा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Foreign currency with a tendency for quick migration is known as 'Hot Money'. Investors move this capital easily between countries to take advantage of higher interest rates.",
+      "hi": "वह विदेशी मुद्रा जिसमें त्वरित प्रवास की प्रवृत्ति होती है, गर्म मुद्रा (Hot Money) कहलाती है। निवेशक उच्च ब्याज दर से लाभ प्राप्ति हेतु इस प्रकार की मुद्रा का प्रवाह एक देश से दूसरे देश में आसानी से करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p38_6_9",
+    "subject": "Economy",
+    "topic": "Sectors of Indian Economy (Services)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "In which sector is the Foreign Direct Investment (FDI) equity inflow highest in India?",
+      "hi": "भारत में किस क्षेत्र में प्रत्यक्ष विदेशी निवेश इक्विटी प्रवाह उच्चतम है?"
+    },
+    "options": {
+      "en": [
+        "Construction sector",
+        "Energy sector",
+        "Automobile sector",
+        "Service sector",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "निर्माण क्षेत्र",
+        "ऊर्जा क्षेत्र",
+        "ऑटोमोबाइल क्षेत्र",
+        "सेवा क्षेत्र",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to data released in December 2024, the service sector has received the highest cumulative FDI equity inflow from April 2000 to December 2024.",
+      "hi": "दिसंबर 2024 में जारी आंकड़ों के अनुसार, अप्रैल 2000 से दिसंबर 2024 की अवधि में सर्वाधिक प्रत्यक्ष विदेशी निवेश सेवा क्षेत्र में रहा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p39_1_10",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding India's latest export-import trade:<br>1. The textile sector contributes 21% and gems & jewellery contributes 17% to India's exports.<br>2. Western Europe and North America together account for 53% of India's exports and 40% of its imports.<br>3. Latin American, sub-Saharan African, and Middle Eastern countries present the most potential markets for Indian export trade.<br>4. India's share in world exports is slightly more than 2%.<br>Which of the above statements are correct?",
+      "hi": "भारत के अद्यतन निर्यात-आयात व्यापार के संबंध में निम्नलिखित कथनों पर मनन कीजिए:<br>1. भारत के निर्यात में कपड़ा क्षेत्र का 21% तथा रत्न एवं आभूषण का 17% योगदान है।<br>2. पश्चिमी यूरोप और उत्तरी अमेरिका संयुक्त रूप से भारत के निर्यात में 53% तथा उसके आयात में 40% हिस्सा रखते हैं।<br>3. लैटिन अमेरिकी, उप-सहारीय अफ्रीकी तथा मध्य-पूर्व के देश भारतीय निर्यात व्यापार के लिए सर्वाधिक सम्भाव्य बाजार प्रस्तुत करते हैं।<br>4. विश्व निर्यात में भारत की भागीदारी 2% से कुछ अधिक है।<br>इनमें से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2",
+        "2, 3 and 4",
+        "3 and 4",
+        "1, 2 and 3",
+        "None of the above"
+      ],
+      "hi": [
+        "1 तथा 2",
+        "2, 3 तथा 4",
+        "3 तथा 4",
+        "1, 2 तथा 3",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Based on the 2004-05 data, only statement 3 is correct. The textile sector's contribution was 12% and gems & jewellery was 16.5%. India's share in world exports was 0.8%.",
+      "hi": "वर्ष 2004-05 के आंकड़ों के अनुसार, केवल कथन 3 सही है। कपड़ा क्षेत्र का योगदान 12% तथा रत्न एवं आभूषण का 16.5% था। विश्व निर्यात में भारत की भागीदारी 0.8% थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p39_2_1",
+    "subject": "Economy",
+    "topic": "International Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Assistant",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Assistant",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "When was the World Bank established?",
+      "hi": "विश्व बैंक की स्थापना कब की गई थी?"
+    },
+    "options": {
+      "en": [
+        "1946",
+        "1944",
+        "1948",
+        "1942"
+      ],
+      "hi": [
+        "1946",
+        "1944",
+        "1948",
+        "1942"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The World Bank is an international financial institution established in 1944. Its headquarters is in Washington D.C.",
+      "hi": "विश्व बैंक एक अंतरराष्ट्रीय वित्तीय संस्थान है जिसकी स्थापना वर्ष 1944 में की गई थी। इसका मुख्यालय वाशिंगटन डी.सी. में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p39_3_2",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "What is G-15?",
+      "hi": "जी-15 है-"
+    },
+    "options": {
+      "en": [
+        "Organization of developed countries of the world",
+        "Organization of developed countries of Europe",
+        "Organization of developing countries of Asia",
+        "Organization of developing countries of the world"
+      ],
+      "hi": [
+        "विश्व के विकसित देशों का संगठन",
+        "यूरोप के विकसित देशों का संगठन",
+        "एशिया के विकासशील देशों का संगठन",
+        "विश्व के विकासशील देशों का संगठन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "G-15 is an informal organization of developing countries established in September 1989. Its headquarters is in Geneva, Switzerland.",
+      "hi": "जी-15 विकासशील देशों में परस्पर सहयोग को बढ़ाने हेतु स्थापित एक अनौपचारिक संगठन है। इसकी स्थापना सितंबर 1989 में हुई थी और इसका मुख्यालय जेनेवा, स्विट्जरलैंड में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p39_4_3",
+    "subject": "Economy",
+    "topic": "International Groupings (G7)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which one of these countries is not a member of the G-8 group?",
+      "hi": "इन देशों में से कौन-सा एक देश जी-8 समूह का सदस्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "France",
+        "Italy",
+        "Spain",
+        "Germany"
+      ],
+      "hi": [
+        "फ्रांस",
+        "इटली",
+        "स्पेन",
+        "जर्मनी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The G-8 group originally consisted of USA, Canada, Germany, Britain, France, Italy, and Japan. Russia joined in 1998 but was later suspended, reverting the group to G-7.",
+      "hi": "जी-8 समूह में अमेरिका, कनाडा, जर्मनी, ब्रिटेन, फ्रांस, इटली एवं जापान शामिल थे। रूस 1998 में शामिल हुआ था लेकिन सदस्यता निलंबित होने के बाद यह पुनः जी-7 हो गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p39_5_4",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "'ASEAN' stands for-",
+      "hi": "‘आसियान’ इसके लिए है-"
+    },
+    "options": {
+      "en": [
+        "Academy of South-East Asian Nations",
+        "Association of South-East African Nations",
+        "Association of South-East Asian Nations",
+        "None of the above"
+      ],
+      "hi": [
+        "एकेडमी ऑफ साउथ-ईस्ट एशियन नेशंस",
+        "एसोसिएशन ऑफ साउथ-ईस्ट अफ्रीकन नेशंस",
+        "एसोसिएशन ऑफ साउथ-ईस्ट एशियन नेशंस",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "ASEAN stands for Association of South-East Asian Nations, which is an association of Southeast Asian countries.",
+      "hi": "आसियान (ASEAN) का पूर्ण रूप 'एसोसिएशन ऑफ साउथ-ईस्ट एशियन नेशंस' है, जो दक्षिण-पूर्व एशियाई राष्ट्रों का संघ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p39_6_5",
+    "subject": "Economy",
+    "topic": "International Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "India Development Forum (IDF) was earlier known as-",
+      "hi": "भारतीय विकास फोरम (IDF) पहले जाना जाता था-"
+    },
+    "options": {
+      "en": [
+        "India Aid Club",
+        "India Aid Bank",
+        "World Bank",
+        "None of the above"
+      ],
+      "hi": [
+        "भारत सहायता क्लब",
+        "भारत सहायता बैंक",
+        "विश्व बैंक",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The India Development Forum (IDF) was earlier known as the Aid-India Consortium.",
+      "hi": "भारतीय विकास फोरम (IDF) को पहले एड-इंडिया कंसोर्टियम के रूप में जाना जाता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p39_7_6",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of SAPTA?",
+      "hi": "साप्टा का पूर्ण रूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "South Asia Preferential Trade Agreement",
+        "SAARC Preferential Trading Arrangement",
+        "South Asia Preferential Trade Agency",
+        "None of the above"
+      ],
+      "hi": [
+        "साउथ एशिया प्रेफरेंशिअल ट्रेड एग्रीमेंट",
+        "सार्क प्रिफरेंशिअल ट्रेड एग्रीमेंट",
+        "साउथ एशिया प्रेफरेंशिअल ट्रेड एजेंसी",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "SAPTA stands for SAARC Preferential Trading Arrangement, which came into existence following an agreement signed on April 11, 1993.",
+      "hi": "साप्टा (SAPTA) का पूर्ण रूप 'सार्क प्रिफरेंशिअल ट्रेडिंग अरेंजमेंट' है, जो 11 अप्रैल, 1993 को हस्ताक्षरित समझौते के बाद अस्तित्व में आया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p40_1_7",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "When was the SAARC Preferential Trading Arrangement (SAPTA) formally inaugurated?",
+      "hi": "सार्क प्राथमिकता व्यापार समझौता साप्टा (SAPTA) का औपचारिक उद्घाटन कब हुआ?"
+    },
+    "options": {
+      "en": [
+        "7 December, 1994",
+        "7 November, 1993",
+        "7 December, 1995",
+        "None of the above"
+      ],
+      "hi": [
+        "7 दिसंबर, 1994 को",
+        "7 नवंबर, 1993 को",
+        "7 दिसंबर, 1995 को",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "SAPTA (SAARC Preferential Trading Arrangement) was signed on 11 April 1993 and became effective from 7 December 1995. Later, SAFTA (South Asian Free Trade Area) was implemented from 1 January 2006.",
+      "hi": "साप्टा (SAPTA) समझौते पर 11 अप्रैल 1993 को हस्ताक्षर किए गए थे और यह 7 दिसंबर 1995 से प्रभावी हुआ। बाद में, 1 जनवरी 2006 से साफ्टा (SAFTA) लागू हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p40_2_8",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What are the objectives of the SEZ Act, 2005?<br>1. Generation of additional economic activities<br>2. Promotion of exports of goods and services<br>3. Employment generation",
+      "hi": "एस.ई.जेड. अधिनियम, 2005 के उद्देश्य क्या हैं?<br>1. अतिरिक्त आर्थिक गतिविधियों का उत्पादन<br>2. वस्तुओं और सेवाओं के निर्यात को बढ़ावा<br>3. रोजगार निर्माण"
+    },
+    "options": {
+      "en": [
+        "Only 1 and 3",
+        "1, 2 and 3",
+        "Only 2 and 3",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Special Economic Zones Act, 2005 was approved in June 2005. Its key objectives include generation of additional economic activities, promotion of exports of goods and services, promotion of investment from domestic and foreign sources, employment generation, and development of infrastructure.",
+      "hi": "विशेष आर्थिक क्षेत्र अधिनियम, 2005 को जून 2005 में स्वीकृति मिली। इसके मुख्य उद्देश्यों में अतिरिक्त आर्थिक गतिविधियों का सृजन, वस्तुओं और सेवाओं के निर्यात को बढ़ावा, घरेलू एवं विदेशी निवेश को बढ़ावा, रोजगार सृजन और बुनियादी सुविधाओं का विकास शामिल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p40_3_9",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of APEC?",
+      "hi": "एपेक (APEC) का पूर्ण रूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "Asia for Peace and Economic Co-operation",
+        "Asian Pact for Environment Control",
+        "Asia Pacific Economic Control",
+        "Asia-Pacific Economic Co-operation"
+      ],
+      "hi": [
+        "एशिया फॉर पीस एंड इकोनॉमिक को-ऑपरेशन",
+        "एशियन पैक्ट फॉर इनवायरनमेंट कंट्रोल",
+        "एशिया पैसिफिक इकोनॉमिक कंट्रोल",
+        "एशिया पैसिफिक इकोनॉमिक को-ऑपरेशन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "APEC stands for Asia-Pacific Economic Cooperation. It was established in 1989 on the initiative of the then Australian Prime Minister Bob Hawke and consists of 21 member nations.",
+      "hi": "एपेक (APEC) का पूर्ण रूप 'एशिया-प्रशांत आर्थिक सहयोग' (Asia-Pacific Economic Cooperation) है। इसकी स्थापना 1989 में तत्कालीन ऑस्ट्रेलियाई प्रधानमंत्री बॉब हॉक की पहल पर हुई थी और इसमें 21 सदस्य राष्ट्र शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p40_4_10",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which of the following countries is not a member of 'SAARC'?",
+      "hi": "निम्नलिखित देशों में कौन-सा देश ‘सार्क’ का सदस्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "China",
+        "Myanmar",
+        "Maldives",
+        "Bhutan",
+        "More than one of the above"
+      ],
+      "hi": [
+        "चीन",
+        "म्यांमार",
+        "मालदीव",
+        "भूटान",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "SAARC was formed in December 1985 with 7 members: India, Pakistan, Sri Lanka, Nepal, Bangladesh, Maldives, and Bhutan. Afghanistan joined in 2007, making the total 8. Both China and Myanmar are not members of SAARC.",
+      "hi": "सार्क की स्थापना दिसंबर 1985 में 7 सदस्यों के साथ हुई थी: भारत, पाकिस्तान, श्रीलंका, नेपाल, बांग्लादेश, मालदीव और भूटान। 2007 में अफगानिस्तान के शामिल होने से कुल सदस्य 8 हो गए। चीन और म्यांमार दोनों ही सार्क के सदस्य नहीं हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p40_5_11",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which country is not a member of the South Asian Association for Regional Cooperation (SAARC)?",
+      "hi": "कौन-सा देश दक्षिण एशियाई क्षेत्रीय सहयोग संगठन (सार्क) का सदस्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Afghanistan",
+        "Bangladesh",
+        "Nepal",
+        "Pakistan",
+        "None of the above"
+      ],
+      "hi": [
+        "अफगानिस्तान",
+        "बांग्लादेश",
+        "नेपाल",
+        "पाकिस्तान",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the question, Afghanistan was not a member. Currently, SAARC has 8 members including Afghanistan. Since all listed options are members, the correct answer is 'None of the above'.",
+      "hi": "प्रश्नकाल के समय अफगानिस्तान सदस्य नहीं था। वर्तमान में सार्क के 8 सदस्य हैं जिनमें अफगानिस्तान शामिल है। चूंकि दिए गए सभी विकल्प सदस्य हैं, इसलिए सही उत्तर 'उपर्युक्त में से कोई नहीं' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p40_6_12",
+    "subject": "Economy",
+    "topic": "International Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which of the following financial institutions is not related to the World Bank Group?",
+      "hi": "निम्न में से कौन वित्तीय संस्था विश्व बैंक समूह से संबंधित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "IFC",
+        "IBRD",
+        "ADB",
+        "IDA"
+      ],
+      "hi": [
+        "IFC",
+        "IBRD",
+        "ADB",
+        "IDA"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The World Bank Group consists of 5 institutions: IBRD, IDA, IFC, ICSID, and MIGA. The Asian Development Bank (ADB) was established in 1966 and is a separate regional development bank.",
+      "hi": "विश्व बैंक समूह में 5 संस्थाएं शामिल हैं: IBRD, IDA, IFC, ICSID और MIGA। एशियाई विकास बैंक (ADB) की स्थापना 1966 में हुई थी और यह एक अलग क्षेत्रीय विकास बैंक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p40_7_13",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "W.T.O. came into existence in-",
+      "hi": "W.T.O. अस्तित्व (Existence) में आया-"
+    },
+    "options": {
+      "en": [
+        "January, 1994",
+        "January, 1995",
+        "January, 1996",
+        "January, 1997"
+      ],
+      "hi": [
+        "जनवरी, 1994",
+        "जनवरी, 1995",
+        "जनवरी, 1996",
+        "जनवरी, 1997"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The World Trade Organization (WTO) was established on 1 January 1995 as a successor to GATT (General Agreement on Tariffs and Trade) following the Uruguay Round of negotiations.",
+      "hi": "विश्व व्यापार संगठन (WTO) की स्थापना 1 जनवरी 1995 को उरुग्वे दौर की लंबी वार्ता के परिणामस्वरूप गैट (GATT) के उत्तराधिकारी के रूप में हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p40_8_14",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Who is known as the third pillar in international economic cooperation?",
+      "hi": "अंतरराष्ट्रीय आर्थिक सहयोग में किसे तीसरे स्तंभ के रूप में जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "International Monetary Fund",
+        "World Bank",
+        "World Trade Organization",
+        "GATT"
+      ],
+      "hi": [
+        "अंतरराष्ट्रीय मुद्रा कोष",
+        "विश्व बैंक",
+        "विश्व व्यापार संगठन",
+        "गैट"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In international economic cooperation, the World Bank and the IMF are recognized as the first and second pillars, while the WTO is recognized as the third pillar.",
+      "hi": "अंतरराष्ट्रीय आर्थिक सहयोग में विश्व बैंक और अंतरराष्ट्रीय मुद्रा कोष (IMF) को प्रथम एवं दूसरे स्तंभ के रूप में मान्यता प्राप्त है, जबकि विश्व व्यापार संगठन (WTO) को तीसरे स्तंभ के रूप में स्वीकार किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p41_1_15",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Director-General (Chairman) of the World Trade Organization?",
+      "hi": "विश्व व्यापार संगठन (World Trade Organisation) के प्रथम अध्यक्ष थे-"
+    },
+    "options": {
+      "en": [
+        "Arthur Dunkel",
+        "Peter Sutherland",
+        "Renato Ruggiero",
+        "Boutros Boutros-Ghali"
+      ],
+      "hi": [
+        "आर्थर डंकेल",
+        "पीटर सदरलैंड",
+        "रेनाटो रुगिएरो",
+        "बुतरस बुतरस घाली"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The WTO was established on January 1, 1995, replacing GATT. Peter Sutherland, the then Director-General of GATT, was appointed as the first Director-General of the WTO, although Renato Ruggiero (1995-1999) was the first formally elected Director-General.",
+      "hi": "WTO की स्थापना GATT के स्थान पर 1 जनवरी, 1995 को हुई थी। तत्कालीन GATT महानिदेशक पीटर सदरलैंड को WTO का प्रथम महानिदेशक नियुक्त किया गया था, जबकि रेनाटो रुगिएरो (1995-1999) WTO के विधिवत निर्वाचित प्रथम महानिदेशक थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p41_2_16",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Where is the headquarters of IAAF located?",
+      "hi": "आई.ए.ए.एफ. का मुख्यालय कहां स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Switzerland",
+        "South Africa",
+        "Germany",
+        "Monaco"
+      ],
+      "hi": [
+        "स्विट्जरलैंड",
+        "दक्षिण अफ्रीका",
+        "जर्मनी",
+        "मोनाको"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The International Amateur Athletic Federation (IAAF), now known as World Athletics, was established in 1912. Its headquarters is located in Monaco.",
+      "hi": "IAAF (अब वर्ल्ड एथलेटिक्स) की स्थापना 1912 में हुई थी। इसका मुख्यालय मोनाको में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p41_3_17",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of PCRA?",
+      "hi": "निम्नलिखित में से PCRA की फुलफॉर्म होगी -"
+    },
+    "options": {
+      "en": [
+        "Shesh Sanshodhan ki Aanshik Ganana",
+        "Sarvajanik Sanrakshan Anusandhan Sangh",
+        "Petroleum Conservation Research Association",
+        "Public Council of Research Association"
+      ],
+      "hi": [
+        "शेष संशोधन की आंशिक गणना",
+        "सार्वजनिक संरक्षण अनुसंधान संघ",
+        "पेट्रोलियम संरक्षण अनुसंधान संघ",
+        "पब्लिक काउंसिल ऑफ रिसर्च एसोसिएशन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "PCRA stands for Petroleum Conservation Research Association. It was established in 1978 as a registered society under the Ministry of Petroleum and Natural Gas to promote energy conservation.",
+      "hi": "PCRA का पूर्ण रूप पेट्रोलियम संरक्षण अनुसंधान संघ (Petroleum Conservation Research Association) है। इसकी स्थापना 1978 में पेट्रोलियम और प्राकृतिक गैस मंत्रालय के तहत ऊर्जा संरक्षण को बढ़ावा देने के लिए की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p41_4_1",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which year is considered the 'Great Divide Year' in relation to India's population growth?",
+      "hi": "भारत की जनसंख्या वृद्धि के संबंध में किस वर्ष को महान विभाजक वर्ष माना जाता है?"
+    },
+    "options": {
+      "en": [
+        "1921",
+        "1947",
+        "1951",
+        "None of the above"
+      ],
+      "hi": [
+        "1921",
+        "1947",
+        "1951",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The year 1921 is known as the 'Great Divide Year' because it was the last census year in which India's population recorded a decline.",
+      "hi": "वर्ष 1921 को महान विभाजक वर्ष (द ग्रेट डिवाइड ईयर) कहा जाता है क्योंकि यह अंतिम जनगणना वर्ष था जिसमें भारत की जनसंख्या में गिरावट दर्ज की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p41_5_2",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "What is the total population of India?",
+      "hi": "भारत की कुल जनसंख्या कितनी है?"
+    },
+    "options": {
+      "en": [
+        "1,027,015,247",
+        "1,027,101,012",
+        "10,12,52,751",
+        "None of the above"
+      ],
+      "hi": [
+        "1,027,015,247",
+        "1,027,101,012",
+        "10,12,52,751",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the 2001 Census, India's population was 1,028,737,436. The 2011 Census recorded the population as 1,210,854,977. Since the options provided do not match the official census data, 'None of the above' is the correct choice.",
+      "hi": "जनगणना 2001 के अनुसार भारत की कुल जनसंख्या 1,028,737,436 थी, जबकि 2011 की जनगणना के अनुसार यह 1,210,854,977 है। दिए गए विकल्प आधिकारिक आंकड़ों से मेल नहीं खाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p41_6_3",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "According to the 2001 Census, what is the population density (per sq km) in India?",
+      "hi": "जनगणना 2001 के अनुसार, भारत में जनसंख्या का घनत्व (प्रति वर्ग किमी.) है-"
+    },
+    "options": {
+      "en": [
+        "304",
+        "324",
+        "344",
+        "364",
+        "None of the above"
+      ],
+      "hi": [
+        "304",
+        "324",
+        "344",
+        "364",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the 2001 Census, the population density of India was 325 persons per sq km. Since 325 is not among the options, the question is starred.",
+      "hi": "जनगणना 2001 के अनुसार भारत का जनसंख्या घनत्व 325 व्यक्ति प्रति वर्ग किमी. था। चूंकि 325 विकल्पों में नहीं है, इसलिए इसे स्टार-चिह्नित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p41_7_4",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census, which of the following states has the highest population density?",
+      "hi": "भारतीय जनगणना 2011 के अनुसार, निम्न राज्यों में से किस एक में जनसंख्या का घनत्व सर्वाधिक है?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Haryana",
+        "Bihar",
+        "Uttar Pradesh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केरल",
+        "हरियाणा",
+        "बिहार",
+        "उत्तर प्रदेश",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the 2011 Census, Bihar has the highest population density among the major Indian states, with 1,106 persons per sq km.",
+      "hi": "जनगणना 2011 के अनुसार, बिहार का जनसंख्या घनत्व 1,106 व्यक्ति प्रति वर्ग किमी. है, जो भारत के प्रमुख राज्यों में सर्वाधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p42_1_5",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states is the population of Scheduled Castes the highest?",
+      "hi": "निम्न में से किस राज्य में अनुसूचित जाति के लोगों की संख्या सबसे अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "West Bengal",
+        "Uttar Pradesh",
+        "Punjab"
+      ],
+      "hi": [
+        "बिहार",
+        "पश्चिम बंगाल",
+        "उत्तर प्रदेश",
+        "पंजाब"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the 2011 Census, Uttar Pradesh has the highest number of Scheduled Caste population (4,13,57,608) among the given states.",
+      "hi": "जनगणना 2011 के अंतिम आंकड़ों के अनुसार, दिए गए राज्यों में उत्तर प्रदेश में अनुसूचित जाति की जनसंख्या (4,13,57,608) सर्वाधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p42_2_6",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "What is the Infant Mortality Rate (IMR)?",
+      "hi": "शिशु मृत्यु दर क्या है?"
+    },
+    "options": {
+      "en": [
+        "Ratio of children dying before their fifth birthday out of every 1000 live births",
+        "Ratio of children dying before their first birthday out of every 1000 live births",
+        "Ratio of children dying before their fifth birthday out of every 100 live births",
+        "Ratio of children dying before their first birthday out of every 100 live births"
+      ],
+      "hi": [
+        "हर 1000 जीवित जन्मों में से अपने पांचवें जन्मदिन से पहले मरने वाले बच्चों की संख्या का अनुपात",
+        "हर 1000 जीवित जन्मों में से अपने पहले जन्मदिन से पहले मरने वाले बच्चों की संख्या का अनुपात",
+        "हर 100 जीवित जन्मों में से अपने पांचवें जन्मदिन से पहले मरने वाले बच्चों की संख्या का अनुपात",
+        "हर 100 जीवित जन्मों में से अपने पहले जन्मदिन से पहले मरने वाले बच्चों की संख्या का अनुपात"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Infant Mortality Rate is defined as the number of deaths of children under one year of age per 1000 live births.",
+      "hi": "शिशु मृत्यु दर हर 1000 जीवित जन्मों में से अपने पहले जन्मदिन से पहले अर्थात एक वर्ष से पूर्व मरने वाले बच्चों की संख्या का अनुपात है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p42_4_8",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding Infant Mortality Rate (IMR):<br>1. It is the probability of death between birth and exactly 1 year of age, expressed per 10,000 live births.<br>2. In 1950, the IMR was 189.6.<br>3. In 2019, the IMR was 30.<br>4. According to the Registrar General of India's SRS bulletin, Uttar Pradesh had the highest IMR in 2019.<br>Which of the above statements are correct?",
+      "hi": "शिशु मृत्यु दर के बारे में, निम्नलिखित कथनों पर विचार कीजिए:<br>1. यह शिशु के जन्म से लेकर ठीक 1 वर्ष की आयु के बीच मृत्यु की संभावना है, जो प्रति 10000 जीवित जन्मों पर व्यक्त की जाती है।<br>2. वर्ष 1950 में शिशु मृत्यु दर 189.6 थी।<br>3. वर्ष 2019 में शिशु मृत्यु दर 30 थी।<br>4. रजिस्ट्रार जनरल ऑफ इंडिया (आर.जी.आई.) के सैंपल रजिस्ट्रेशन सिस्टम (एस.आर.एस.) के बुलेटिन के अनुसार, उत्तर प्रदेश, वर्ष 2019 में सबसे अधिक शिशु मृत्यु दर वाला राज्य था।<br>उपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 4",
+        "1, 2 and 3",
+        "2, 3 and 4",
+        "Only 2 and 3"
+      ],
+      "hi": [
+        "1 और 4",
+        "1, 2 और 3",
+        "2, 3 और 4",
+        "केवल 2 और 3"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "IMR is expressed per 1000 live births, not 10,000. In 2019, Madhya Pradesh had the highest IMR, not Uttar Pradesh. Statements 2 and 3 are correct.",
+      "hi": "शिशु मृत्यु दर प्रति 1000 जीवित जन्मों पर व्यक्त की जाती है, न कि 10,000 पर। वर्ष 2019 में सर्वाधिक शिशु मृत्यु दर वाला राज्य मध्य प्रदेश था, न कि उत्तर प्रदेश। कथन 2 और 3 सही हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p42_5_9",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "What is the growth in literacy rate in India during 1991-2001?",
+      "hi": "भारत में 1991-2001 में साक्षरता दर की वृद्धि है-"
+    },
+    "options": {
+      "en": [
+        "10.8 percent",
+        "12.6 percent",
+        "14.3 percent",
+        "15.35 percent"
+      ],
+      "hi": [
+        "10.8 प्रतिशत",
+        "12.6 प्रतिशत",
+        "14.3 प्रतिशत",
+        "15.35 प्रतिशत"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The literacy rate in India increased by 12.62 percentage points (from 52.21% to 64.83%) during 1991-2001.",
+      "hi": "भारत में 1991-2001 में साक्षरता दर में वृद्धि 12.62 प्रतिशतांक (52.21% से 64.83%) थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p43_1_10",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "According to the 2011 Census, what was the female literacy rate in India?",
+      "hi": "जनगणना 2011 के अनुसार, भारत में महिला साक्षरता दर थी-"
+    },
+    "options": {
+      "en": [
+        "60.0 percent",
+        "63.0 percent",
+        "65.5 percent",
+        "68.5 percent",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "60.0 प्रतिशत",
+        "63.0 प्रतिशत",
+        "65.5 प्रतिशत",
+        "68.5 प्रतिशत",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the final data of the 2011 Census, the female literacy rate in India was approximately 64.6 percent. Since this value is not among the given options, the correct choice is (e).",
+      "hi": "वर्ष 2011 की जनगणना के अंतिम आंकड़ों के अनुसार, भारत में महिला साक्षरता दर लगभग 64.6 प्रतिशत थी। चूंकि यह मान दिए गए विकल्पों में नहीं है, इसलिए सही विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p43_2_11",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "What is the minimum age of a person for the mapping of photo, fingerprint, and iris in the 2011 Census?",
+      "hi": "2011 की जनगणना में फोटो, उंगली के निशान और आंख की पुतली के प्रतिचित्रण के लिए किसी व्यक्ति की न्यूनतम आयु क्या है?"
+    },
+    "options": {
+      "en": [
+        "12 years",
+        "15 years",
+        "18 years",
+        "21 years",
+        "None of the above"
+      ],
+      "hi": [
+        "12 वर्ष",
+        "15 वर्ष",
+        "18 वर्ष",
+        "21 वर्ष",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The minimum age for the mapping of photo, fingerprint, and iris in the 2011 Census was set at 05 years. This was part of the work to be completed under the National Population Register.",
+      "hi": "2011 की जनगणना में फोटो, उंगली के निशान और आंख की पुतली के प्रतिचित्रण के लिए किसी व्यक्ति की न्यूनतम आयु 05 वर्ष निर्धारित है। यह राष्ट्रीय जनसंख्या रजिस्टर के तहत संपन्न किए जाने वाले कार्यों का हिस्सा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p43_3_12",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "According to the 1991 Census, what is the population of India?",
+      "hi": "1991 की जनगणना के अनुसार, भारत की जनसंख्या है-"
+    },
+    "options": {
+      "en": [
+        "80.2 crore",
+        "82.2 crore",
+        "84.4 crore",
+        "88.5 crore",
+        "None of the above"
+      ],
+      "hi": [
+        "80.2 करोड़",
+        "82.2 करोड़",
+        "84.4 करोड़",
+        "88.5 करोड़",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the 1991 Census, the population of India was 84.64 crore. As this value is not among the options, the correct choice is (e).",
+      "hi": "1991 की जनगणना के अनुसार, भारत की जनसंख्या 84.64 करोड़ थी। चूंकि यह मान विकल्पों में नहीं है, इसलिए सही विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p43_4_13",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "According to the final census report, what was India's population growth rate?",
+      "hi": "अंतिम जनगणना प्रतिवेदन के अनुसार, भारत की जनसंख्या वृद्धि दर थी-"
+    },
+    "options": {
+      "en": [
+        "129.9%",
+        "84.25%",
+        "254%",
+        "None of the above"
+      ],
+      "hi": [
+        "129.9%",
+        "84.25%",
+        "254%",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the final census report of 1991, India's decadal population growth was 23.87 percent. As this is not listed in the options, the correct answer is (d).",
+      "hi": "1991 में अंतिम जनगणना प्रतिवेदन के अनुसार, भारत की जनसंख्या वृद्धि 23.87 प्रतिशत (दशकीय) रही। चूंकि यह विकल्पों में नहीं है, इसलिए सही उत्तर (d) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p43_5_14",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "According to the latest census, the average annual growth rate of population in India-",
+      "hi": "नवीनतम जनगणना के अनुसार, भारत में जनसंख्या की औसत वार्षिक वृद्धि दर-"
+    },
+    "options": {
+      "en": [
+        "showed a trend of increase",
+        "showed a trend of decrease",
+        "increased explosively",
+        "remained stable"
+      ],
+      "hi": [
+        "बढ़ोतरी का रुख दिखाती थी",
+        "कमी का रुख दिखाती थी",
+        "विस्फोटक ढंग से बढ़ी",
+        "एक जैसी स्थिर रही"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Between 1971-1981, the average annual growth rate was 2.20 percent, which decreased to 2.14 percent in 1981-1991, showing a declining trend.",
+      "hi": "वर्ष 1971 से 1981 के मध्य जनसंख्या की औसत वार्षिक वृद्धि दर 2.20 प्रतिशत थी, जबकि वर्ष 1981-91 की अवधि में यह 2.14 प्रतिशत थी, जो कमी का रुख दिखाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p43_6_15",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Compared to 1971 and 1981, the decadal growth rate of population in India between 1981 and 1991 has marginally-",
+      "hi": "1971 एवं 1981 की तुलना में 1981 एवं 1991 के बीच भारत में जनसंख्या का दशक आधार वृद्धि दर सीमांत रूप से-"
+    },
+    "options": {
+      "en": [
+        "increased",
+        "remained the same",
+        "decreased",
+        "increased at a decreasing rate"
+      ],
+      "hi": [
+        "बढ़ गया है",
+        "एक ही रह गया है",
+        "घट गया है",
+        "घटती दर से बढ़ गया है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The decadal growth rate of India's population between 1971-1981 was 24.80 percent and between 1981-1991 it was 23.87 percent, indicating a marginal decrease.",
+      "hi": "वर्ष 1971-1981 एवं 1981-1991 के मध्य भारत में जनसंख्या का दशक आधार वृद्धि दर सीमांत रूप से घट गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p43_7_16",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "In Demography, what does sex ratio refer to?",
+      "hi": "जनांकिकी (Demography) में लिंग अनुपात का संदर्भ है-"
+    },
+    "options": {
+      "en": [
+        "Number of females in a country",
+        "Number of males in a country",
+        "Ratio of females per thousand males",
+        "Ratio of males per thousand females"
+      ],
+      "hi": [
+        "एक देश में महिलाओं की संख्या से",
+        "एक देश में पुरुषों की संख्या से",
+        "प्रति हजार पुरुषों के साथ महिलाओं के अनुपात से",
+        "प्रति हजार महिलाओं के साथ पुरुषों के अनुपात से"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sex ratio is expressed as the number of females per 1000 males in a population.",
+      "hi": "प्रति 1000 पुरुषों की तुलना में स्त्रियों की संख्या को लिंगानुपात के रूप में व्यक्त किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p44_2_20",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "According to the 1991 Census, the birth rate in the Indian economy is-",
+      "hi": "1991 की जनगणना के अनुसार, भारतीय अर्थव्यवस्था में जन्म-दर है-"
+    },
+    "options": {
+      "en": [
+        "30.0 per thousand",
+        "24 per thousand",
+        "18 per thousand",
+        "10.0 per thousand"
+      ],
+      "hi": [
+        "30.0 प्रति हजार",
+        "24 प्रति हजार",
+        "18 प्रति हजार",
+        "10.0 प्रति हजार"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the SRS Bulletin 2023, India's birth rate in 2023 was 18.4, while Bihar's birth rate was 25.8.",
+      "hi": "सितंबर 2025 में जारी SRS बुलेटिन 2023 के अनुसार, वर्ष 2023 में भारत की जन्म दर 18.4 है, जबकि बिहार की जन्म दर 25.8 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p45_1_1",
+    "subject": "Economy",
+    "topic": "Bihar Economic Survey 2024–25 (Urban Development)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "According to the 2001 Census, which state has the highest total urban population?",
+      "hi": "वर्ष 2001 की जनगणना के अनुसार, सर्वाधिक कुल शहरी जनसंख्या वाला राज्य कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "hi": [
+        "उत्तर प्रदेश",
+        "महाराष्ट्र",
+        "तमिलनाडु",
+        "केरल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the final data of the 2001 Census, Maharashtra had the highest urban population. As per the 2011 Census, Maharashtra continues to have the highest urban population.",
+      "hi": "राष्ट्रीय जनगणना, 2001 के अंतिम आंकड़ों के अनुसार, सर्वाधिक शहरी आबादी वाला राज्य महाराष्ट्र था। वर्ष 2011 की जनगणना के अनुसार भी महाराष्ट्र सर्वाधिक शहरी आबादी वाला राज्य है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p45_4_4",
+    "subject": "Economy",
+    "topic": "Bihar Economic Survey 2024–25 (Urban Development)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Urban population in India is equal to what percentage of the total population?",
+      "hi": "भारत में शहरी (Urban) जनसंख्या, कुल जनसंख्या के .........प्रतिशत के बराबर हैं।"
+    },
+    "options": {
+      "en": [
+        "25.72",
+        "31.86",
+        "20.28",
+        "22.52"
+      ],
+      "hi": [
+        "25.72",
+        "31.86",
+        "20.28",
+        "22.52"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the 1991 Census, the urban population in India was 25.72% of the total population. According to the 2011 Census, India's urban population is 31.1% of the total population.",
+      "hi": "जनगणना 1991 के अनुसार, भारत में शहरी जनसंख्या, कुल जनसंख्या के 25.72 प्रतिशत थी। जनगणना 2011 के अंतिम आंकड़ों के अनुसार, भारत की नगरीय जनसंख्या कुल जनसंख्या की 31.1 प्रतिशत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
