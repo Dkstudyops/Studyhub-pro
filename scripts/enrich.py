@@ -113,6 +113,64 @@ VERIFIED_INDIA_BENCHMARKS = (
 )
 
 
+# ================= DYNAMIC CURRENT FINANCIAL YEAR WINDOW =================
+def get_latest_fy_window() -> dict:
+    """Computes current calendar year & latest Indian Union Budget / Financial Year window dynamically."""
+    now = datetime.utcnow()
+    yr = now.year
+    mo = now.month
+    if mo >= 2:
+        prev_fy = f"{yr - 1}-{str(yr)[-2:]}"
+        curr_fy = f"{yr}-{str(yr + 1)[-2:]}"
+    else:
+        prev_fy = f"{yr - 2}-{str(yr - 1)[-2:]}"
+        curr_fy = f"{yr - 1}-{str(yr)[-2:]}"
+    fresh_years = sorted({str(yr - 1), str(yr), str(yr + 1), "2025", "2026", "2027"})
+    return {
+        "year": yr,
+        "prev_fy": prev_fy,
+        "curr_fy": curr_fy,
+        "fy_label": f"FY {prev_fy} / {curr_fy}",
+        "fresh_years": fresh_years,
+    }
+
+
+def strip_old_years_for_search(text: str, cur_year: int) -> str:
+    """
+    Removes historical/past PYQ years (e.g., '2017-18', 'in the financial year 2021-22', '1994')
+    so Tavily searches for the CURRENT financial year / latest official data instead of old articles!
+    """
+    s = str(text or "")
+    cutoff = cur_year - 1  # Keep only cur_year-1, cur_year, cur_year+1
+
+    def _replace_year_span(m):
+        y = int(m.group("y"))
+        return m.group(0) if y >= cutoff else " "
+
+    # Strip phrases like "in the financial year 2021-22" or "during 2017-18"
+    s = re.sub(
+        r"\b(?:in|for|during|of|as\s+per)?\s*(?:the\s+)?(?:financial\s+year|fiscal\s+year|FY|F\.Y\.|year)?\s*(?P<y>(?:19\d{2}|20\d{2}))(?:\s*[-–/]\s*\d{2,4})?\b",
+        _replace_year_span,
+        s,
+        flags=re.IGNORECASE,
+    )
+    # Also strip Hindi past year markers like "वित्तीय वर्ष 2021-22 में"
+    s = re.sub(
+        r"(?:वित्तीय\s+वर्ष|वित्त\s+वर्ष|वर्ष)\s*(?P<y>(?:19\d{2}|20\d{2}))(?:\s*[-–/]\s*\d{2,4})?\s*(?:में|के|का|की)?",
+        _replace_year_span,
+        s,
+    )
+    # Strip MCQ boilerplate phrases that pollute search results
+    s = re.sub(
+        r"\b(?:which\s+of\s+the\s+following\s+(?:was|were|is|are)\s+(?:not\s+)?(?:included\s+in|true|correct)?|what\s+was|what\s+were|consider\s+the\s+following\s+statements?)\b",
+        " ",
+        s,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(r"[?؟]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip(" ,;:-")
+
+
 # ================= STRICT OUTPUT SCHEMA =================
 class BilingualText(BaseModel):
     en: str
@@ -153,8 +211,8 @@ class TavilySearchHelper:
     """
     Runs ONLY for questions flagged as time-sensitive dynamic data (coastline, census, ISFR forest
     report, mineral/crop production, constitutional amendments, current RBI/budget/survey stats).
-    Uses Tavily Free Tier (1,000 searches/month, renews monthly) via Python stdlib — 0 Gemini calls!
-    Disables itself cleanly on invalid key or quota limit so runs never stall or spam logs.
+    Automatically strips old PYQ years ('2017-18', '2021-22') before searching so Tavily returns
+    CURRENT FY / latest official data instead of old articles! (0 Gemini API calls!)
     """
     def __init__(self, api_key: str):
         self.api_key = (api_key or "").strip()
@@ -166,20 +224,31 @@ class TavilySearchHelper:
         else:
             print("🌐 [TAVILY] Live Web Search enabled for dynamic data questions (0 Gemini calls used for search).", flush=True)
 
-    def _build_query(self, q: dict, year_hint: str) -> str:
+    def _build_query(self, q: dict, fy_win: dict) -> str:
         q_pair = extract_text_pair(q.get("q"))
         q_text = _plain_text(q_pair["en"]) or _plain_text(q_pair["hi"])
         q_text = re.sub(r"\s*\([aA]\)\s+.*$", "", q_text).strip()
-        q_text = re.sub(r"\s+", " ", q_text)[:220]
+        cleaned_core = strip_old_years_for_search(q_text, fy_win["year"])
+        cleaned_core = cleaned_core[:190] or q_text[:190]
+
         subj = str(q.get("subject") or "").strip().lower()
-        suffix = f"India latest official data {year_hint}"
-        if "bihar" in q_text.lower() or "बिहार" in q_text:
-            suffix = f"Bihar India latest official data {year_hint}"
-        elif subj == "polity":
-            suffix = f"India Constitution latest official update {year_hint}"
+        yr = fy_win["year"]
+        fy_pair = f"FY {fy_win['prev_fy']} {fy_win['curr_fy']}"
+        q_low = q_text.lower()
+
+        if "bihar" in q_low or "बिहार" in q_low:
+            if subj == "economy":
+                suffix = f"Bihar India latest official data {fy_pair} Bihar Budget Economic Survey"
+            else:
+                suffix = f"Bihar India latest official data {yr - 1} {yr}"
         elif subj == "economy":
-            suffix = f"India Economy RBI PIB Economic Survey latest official data {year_hint}"
-        return f"{q_text} {suffix}".strip()[:360]
+            suffix = f"India latest official data {fy_pair} Union Budget Economic Survey RBI PIB"
+        elif subj == "polity":
+            suffix = f"India Constitution latest official update {yr - 1} {yr}"
+        else:
+            suffix = f"India latest official data {yr - 1} {yr}"
+
+        return f"{cleaned_core} {suffix}".strip()[:360]
 
     def _search_one(self, query: str) -> dict | None:
         payload = json.dumps({
@@ -206,8 +275,7 @@ class TavilySearchHelper:
         if deadline_ts - time.time() <= 45:
             return ""
 
-        cur_year = datetime.utcnow().year
-        year_hint = f"{cur_year - 1} {cur_year}"
+        fy_win = get_latest_fy_window()
         brief_blocks = []
 
         for q in dynamic_qs:
@@ -215,17 +283,17 @@ class TavilySearchHelper:
                 break
 
             qid = str(q.get("id") or "")
-            query = self._build_query(q, year_hint)
+            query = self._build_query(q, fy_win)
             try:
                 data = self._search_one(query)
                 if not isinstance(data, dict):
                     continue
                 self.search_calls_made += 1
 
-                lines = [f"ID: {qid}"]
+                lines = [f"ID: {qid} (Live Query: {query[:110]})"]
                 ans = str(data.get("answer") or "").strip()
                 if ans:
-                    lines.append(f"  Summary: {ans[:500]}")
+                    lines.append(f"  Summary: {ans[:520]}")
 
                 for res in (data.get("results") or [])[:2]:
                     title = str(res.get("title") or "").strip()
@@ -259,7 +327,7 @@ class TavilySearchHelper:
                 f"(Total Tavily calls this run: {self.search_calls_made})",
                 flush=True,
             )
-            return "\n\n".join(brief_blocks)[:4200]
+            return "\n\n".join(brief_blocks)[:4400]
         return ""
 
 
@@ -465,7 +533,7 @@ def load_enrich_progress() -> tuple[set, set]:
 def save_enrich_progress(done_ids: set, dynamic_refreshed_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v6.0_all_subjects_editorial",
+        "schema_version": "360_deep_mentor_v6.1_fresh_dynamic_all_subjects",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
         "dynamic_refreshed_count": len(dynamic_refreshed_ids),
@@ -503,9 +571,16 @@ def format_rich_html(text: str) -> str:
     s = s.replace("\r\n", "\n").replace("\r", "\n")
     s = re.sub(r"<br\s*/?>", "\n", s, flags=re.IGNORECASE)
     s = re.sub(r"\s+•\s+", "\n• ", s)
-    s = re.sub(r"([.।;])\s+(\([a-eA-E]\)\s+|Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङअ-इ])", r"\1\n• \2", s)
+
+    # Split ONLY true Option headers (ending with ':'), NEVER mid-sentence references like "Incorrect. Option B (11.7%) is exact..."
     s = re.sub(
-        r"([^\n•>])\s+(<b>\s*(?:Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङअ-इ]))",
+        r"([.।;])\s+((?:<b>\s*)?(?:Options?\s+\(?[A-E]\)?(?:\s*\([^)\n]{1,70}\))?\s*(?:</b>)?\s*:|विकल्प\s*\(?[a-eA-Eक-ङअ-इ]\)?(?:\s*\([^)\n]{1,70}\))?\s*(?:</b>)?\s*:))",
+        r"\1\n• \2",
+        s,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(
+        r"([^\n•>])\s+(<b>\s*(?:Options?\s+\(?[A-E]\)?|विकल्प\s*\(?[a-eA-Eक-ङअ-इ]\)?)(?:\s*\([^)\n]{1,70}\))?\s*:)",
         r"\1\n• \2",
         s,
         flags=re.IGNORECASE,
@@ -607,6 +682,7 @@ def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
     # Contextual Economy metrics: trigger Tavily ONLY when asking for actual numbers/rates/years/targets/rankings
     eco_metric_topics = (
         "gdp", "gnp", "gsdp", "per capita income", "प्रति व्यक्ति आय", "growth rate", "विकास दर",
+        "tax-gdp", "tax-to-gdp", "tax to gdp", "कर-जीडीपी",
         "fiscal deficit", "राजकोषीय घाटा", "revenue deficit", "राजस्व घाटा",
         "inflation", "मुद्रास्फीति", "repo rate", "रेपो दर", "reverse repo", "crr", "slr",
         "budget", "बजट", "poverty", "गरीबी", "unemployment", "बेरोजगारी",
@@ -660,6 +736,42 @@ def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
         return True, "Dynamic-Space/Tech"
 
     return False, ""
+
+
+# ================= FRESHNESS DETECTOR FOR DYNAMIC QUESTIONS =================
+def has_fresh_dynamic_update(wc_obj, orig_q: dict | None = None) -> bool:
+    """
+    Checks whether a dynamic question's `whyCorrect` box actually includes a current/latest
+    official update (e.g., 2025 / 2026 / 2027 / FY 2025-26 / FY 2026-27 — or explicitly notes
+    Census 2011 as the latest completed decennial census for census-only questions).
+    Used BOTH in validate_360_quality AND as an auto stale-detector in refresh_dynamic_data!
+    """
+    wc_pair = extract_text_pair(wc_obj)
+    en_txt = _plain_text(wc_pair["en"])
+    hi_txt = _plain_text(wc_pair["hi"])
+    if not en_txt or not hi_txt:
+        return False
+
+    fy_win = get_latest_fy_window()
+    fresh_pat = re.compile(
+        r"(?:\b(?:" + "|".join(re.escape(y) for y in fy_win["fresh_years"]) + r")\b|2024\s*[-–/]\s*25|2025\s*[-–/]\s*26|2026\s*[-–/]\s*27)"
+    )
+    if fresh_pat.search(en_txt) and fresh_pat.search(hi_txt):
+        return True
+
+    # Census-only exception: Census 2011 is still India's latest completed decennial census
+    if orig_q:
+        q_pair = extract_text_pair(orig_q.get("q"))
+        q_low = f"{_plain_text(q_pair['en'])} {_plain_text(q_pair['hi'])}".lower()
+        is_census_q = any(k in q_low for k in ("census", "जनगणना", "sex ratio", "लिंगानुपात", "literacy", "साक्षरता", "second largest language", "density of population", "जनसंख्या घनत्व"))
+        if is_census_q:
+            en_low, hi_low = en_txt.lower(), hi_txt.lower()
+            en_ok = any(p in en_low for p in ("latest published", "latest completed", "latest decennial", "remains the latest", "still the latest"))
+            hi_ok = any(p in hi_low for p in ("अंतिम प्रकाशित", "नवीनतम प्रकाशित", "अंतिम जनगणना", "अब तक की अंतिम", "नवीनतम जनगणना"))
+            if en_ok and hi_ok:
+                return True
+
+    return False
 
 
 # ================= LOCAL ZERO-CALL SMART ROUTING CLASSIFIER =================
@@ -913,6 +1025,15 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     if len(_plain_text(wc_hi)) < 200 or wc_hi.count("<br>") < 1:
         return False, "whyCorrect.hi बहुत छोटा है — मुख्य शब्दों की परिभाषा और पूरा कारण साफ़ बुलेट्स में लिखें"
 
+    # 1b. Freshness gate for dynamic data questions (must include latest official FY/year update inside whyCorrect!)
+    if orig_q and is_dynamic_data_question(orig_q)[0]:
+        if not has_fresh_dynamic_update({"en": wc_en, "hi": wc_hi}, orig_q):
+            fy_lbl = get_latest_fy_window()["fy_label"]
+            return False, (
+                f"Dynamic data question is missing a latest official update ({fy_lbl}) inside whyCorrect (both EN & HI) — "
+                f"even for past-year PYQs, add a dedicated 'Latest Official Update ({fy_lbl}):' bullet with current verified data!"
+            )
+
     # 2. Strict whyWrong: EVERY wrong option on its OWN bullet FIRST, then proportional depth
     wrong_indices = []
     sub_wrong_count = 3
@@ -1026,7 +1147,7 @@ SUBJECT_EDITORIAL_RULES = {
 
     "economy": """SUBJECT PLAYBOOK — ECONOMY (`subject == "Economy"`):
 - SIMPLIFY TERMINOLOGY, FORMULAS & CAUSE-EFFECT CHAINS (ZERO FILLER, ZERO FORCED STORIES):
-  * In `whyCorrect`, Bullet 1 must define the core economic term(s) in 1 crisp, student-friendly sentence (plus clean Unicode formula where applicable, e.g. `Primary Deficit = Fiscal Deficit − Interest Payments`). Bullet 2 must show the exact **Cause → Effect Transmission Chain** using clean arrows (e.g., `Repo Rate ↑ → Bank Borrowing Costlier → Liquidity ↓ → Inflation Controlled`). Bullet 3 gives the official Indian institutional/policy context (and latest verified official figure first if dynamic, briefly noting the older exam-year figure).
+  * In `whyCorrect`, Bullet 1 must define the core economic term(s) in 1 crisp, student-friendly sentence (plus clean Unicode formula where applicable, e.g. `Primary Deficit = Fiscal Deficit − Interest Payments`). Bullet 2 explains the asked exam fact or **Cause → Effect Transmission Chain** using clean arrows (e.g., `Repo Rate ↑ → Bank Borrowing Costlier → Liquidity ↓ → Inflation Controlled`). Bullet 3 gives the **Latest Official Update (Current FY / Union Budget / Economic Survey / RBI)** for any dynamic/past-year budget/ratio/rank question, OR the Indian institutional context for static theory questions.
   * In `whyWrong`, clearly define each distractor economic term with 1 concrete Indian PYQ example so the aspirant masters all 4 concepts from one question.
   * In `keyTakeaway`:
     - `360° Revision Capsule:` Cover linked **Committees** (e.g., Tendulkar, Rangarajan, Narasimham, Urjit Patel, Kelkar), **Constitutional/Statutory Bodies** (RBI, SEBI, Art. 280 Finance Commission, Art. 279A GST Council), **Base Year & Publishing Agency** (NSO/MoSPI vs DPIIT), and Bihar economy linkages where relevant.
@@ -1045,7 +1166,7 @@ SUBJECT_EDITORIAL_RULES = {
 
     "geography": """SUBJECT PLAYBOOK — GEOGRAPHY (`subject == "Geography"`):
 - SPATIAL / MAP PRECISION + PHYSICAL MECHANISM:
-  * In `whyCorrect`, anchor every Indian/World place with exact **spatial/map context** (state/country, river basin, mountain range, pass, latitude/climatic belt) and explain the underlying **physical/geological/climatic process** clearly. For dynamic survey questions (coastline, census, ISFR forest cover, minerals, crops), lead cleanly with the latest verified official data.
+  * In `whyCorrect`, anchor every Indian/World place with exact **spatial/map context** (state/country, river basin, mountain range, pass, latitude/climatic belt) and explain the underlying **physical/geological/climatic process** clearly. For dynamic survey questions (coastline, census, ISFR forest cover, minerals, crops), include the latest verified official data cleanly.
   * In `keyTakeaway`:
     - `360° Revision Capsule:` Include geographic ordering (North-to-South or West-to-East sequence), key tributaries/borders, and Bihar geographic linkages (rivers, districts, soils, wildlife sanctuaries) where relevant.
     - `Confusion Killer:` Separate commonly swapped rivers, mountain passes, peaks, ocean currents, soils, or vegetation belts.
@@ -1063,7 +1184,7 @@ SUBJECT_EDITORIAL_RULES = {
 
     "current affairs": """SUBJECT PLAYBOOK — CURRENT AFFAIRS (`subject == "Current Affairs"`):
 - CRISP FACTUAL ANCHOR + STATIC GK BACKBONE:
-  * In `whyCorrect`, lead with exact verified facts (Who, What, Where, When, Organizing Body, Key Objective) and highlight direct relevance to India or Bihar.
+  * In `whyCorrect`, lead with exact verified facts (Who, What, Where, When, Organizing Body, Key Objective) and highlight direct relevance to India or Bihar — plus latest current-year status if the event is from an earlier year.
   * In `keyTakeaway`:
     - `360° Revision Capsule:` Connect the event to its **Static GK backbone** (headquarters, founding year, parent organization, India's membership/previous or next host edition).
     - `Confusion Killer:` Distinguish similarly named indices, summits, military exercises, or schemes.
@@ -1082,8 +1203,8 @@ EXAMPLE 1 (Science / Conceptual):
 - keyTakeaway.hi: "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>SO₂ वायु प्रदूषण जैव-सूचक:</b> लाइकेन पर पानी रोकने वाली मोमी बाहरी परत (Cuticle) नहीं होती, इसलिए यह वर्षा व हवा से घुली सल्फ़र डाइऑक्साइड (SO₂) को सीधे सोखकर मर जाता है—औद्योगिक शहरों में इसका न होना प्रदूषण का संकेत है।<br>• <b>लिटमस पेपर का स्रोत:</b> प्रयोगशाला में अम्ल-क्षार जाँचने वाला प्राकृतिक लिटमस पेपर <i>Roccella</i> नामक लाइकेन से बनता है (अम्ल नीले लिटमस को लाल और क्षार लाल को नीला करता है)।<br>• <b>अग्रणी प्रजाति (Pioneer Species):</b> नग्न चट्टानों पर लाइकेन हल्के अम्ल छोड़कर चट्टान को मिट्टी में बदलता है और प्राथमिक पारिस्थितिक अनुक्रमण की शुरुआत करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लाइकेन</b> (कवक + शैवाल, दोनों को लाभ +/+) बनाम <b>माइकोराइज़ा</b> (कवक + उच्च पौधे की जड़ जैसे चीड़ — कवक पानी व फॉस्फोरस देता है और पौधा भोजन, +/+) बनाम <b>सहभोजिता</b> (जैसे आम पर ऑर्किड — ऑर्किड को सहारा/धूप मिलती है, आम अप्रभावित, +/0)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'मॉस' नाम वाले सभी जीव मॉस (ब्रायोफाइटा) नहीं होते</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र 'रेनडियर मॉस' (<i>Cladonia</i>) और 'आइसलैंड मॉस' (<i>Cetraria</i>) के नाम में मॉस देखकर उन्हें ब्रायोफाइटा मान लेते हैं।<br><b>सत्य:</b> नाम के बावजूद ये दोनों वास्तव में <b>लाइकेन</b> (कवक-शैवाल संबंध) हैं, जबकि असली मॉस (ब्रायोफाइटा) <i>Funaria</i> और <i>Sphagnum</i> हैं।<br><b>ट्रैप 2: SO₂ संकेतक बनाम नाइट्रोजन स्थिरीकरण</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि लाइकेन CO₂ प्रदूषण बताता है और हर लाइकेन नाइट्रोजन स्थिरीकरण करता है।<br><b>सत्य:</b> लाइकेन मुख्यतः <b>SO₂ प्रदूषण</b> का सूचक है (CO₂ का नहीं), और केवल वे लाइकेन जिनमें <b>सायनोबैक्टीरिया</b> (नील-हरित शैवाल) शामिल होता है, नाइट्रोजन स्थिरीकरण करते हैं।"
 - didYouKnow.en: "During the 19th-century Industrial Revolution in Britain, SO₂ soot killed pale lichens on tree bark, turning trunks dark and favoring dark peppered moths (<i>Biston betularia</i>) over pale ones—linking lichen ecology directly to Darwinian natural selection (industrial melanism)."
 
-EXAMPLE 2 (Economy — Crisp Definition + Transmission Chain + Policy Anchor):
-- whyCorrect.en: "• <b>Repo Rate:</b> The short-term interest rate at which commercial banks borrow funds from the <b>Reserve Bank of India (RBI)</b> by pledging government securities (G-Secs).<br>• <b>Transmission Chain:</b> Repo Rate ↑ → Borrowing from RBI becomes costlier → Banks raise retail/business lending rates → Credit demand and market liquidity fall → Demand-pull inflation cools down.<br>• <b>Policy Stance:</b> Raising the repo rate represents a <b>contractionary (hawkish) monetary policy</b> tool used by the Monetary Policy Committee (MPC) to keep CPI-Combined inflation within the 4% (±2%) target band."
+EXAMPLE 2 (Economy Past-Year Dynamic PYQ — Old Asked Year + Mandatory Latest Official FY Update):
+- whyCorrect.en: "• <b>Tax-to-GDP Ratio Defined:</b> Measures a nation's total tax revenue as a percentage of its Nominal GDP (<i>Tax-to-GDP Ratio = Total Tax Revenue ÷ Nominal GDP × 100</i>), indicating how effectively economic growth translates into public revenue.<br>• <b>FY 2021–22 Official Figure (Asked PYQ):</b> Per Ministry of Finance data, India's Central Gross Tax-to-GDP ratio rose to <b>11.7%</b> in FY 2021–22 (Direct Tax 6.1% + Indirect Tax 5.6%), rebounding sharply after the pandemic slowdown.<br>• <b>Latest Official Update (FY 2025–26 / 2026–27):</b> Per the latest Union Budget estimates (Budget 2025–26 / 2026–27), India's Central Gross Tax-to-GDP ratio has climbed further into the <b>~11.8%–12.0%</b> band, driven by higher direct tax compliance and buoyant GST collections (use the exact latest verified figure from the Tavily Live Web Brief above)."
 - didYouKnow.en: "• <b>Shift from WPI to CPI (2014):</b> Before the Dr. Urjit Patel Committee recommendations (2014), India's monetary policy tracked Wholesale Price Index (WPI), which excluded services like education, healthcare, and housing. Adopting CPI-Combined directly linked RBI rate decisions to household living costs.<br>• <b>Origin of 'Repo':</b> 'Repo' stands for <b>Repurchase Option</b>, as banks sell government securities to the RBI with an explicit agreement to repurchase them on a fixed future date at a predetermined price."
 
 EXAMPLE 3 (History — Minimum 2 Authentic Anecdotes/Discoveries in `didYouKnow`, Pure Third-Person Voice):
@@ -1124,24 +1245,29 @@ def build_enrich_prompt(
     if retry_feedback:
         feedback_block = (
             f"\n⚠️ PREVIOUS DRAFT WAS REJECTED FOR THIS REASON: {retry_feedback}\n"
-            f"Fix this completely now — never rush, skip any wrong option, use robotic labels, or use conversational AI meta-talk!\n"
+            f"Fix this completely now — never rush, skip any wrong option, omit the latest official FY/year update on dynamic questions, or use robotic/chatbot talk!\n"
         )
 
+    fy_win = get_latest_fy_window()
     has_dynamic = any(isinstance(p, dict) and p.get("isDynamicDataQuestion") for p in payload)
     dynamic_rule_block = ""
     if has_dynamic:
         web_section = ""
         if live_web_brief:
             web_section = (
-                "\nLIVE VERIFIED WEB BRIEF (Fetched via Tavily Search — TRUST THIS OVER OLD TRAINING DATA):\n"
+                "\nLIVE VERIFIED WEB BRIEF (Fetched via Tavily Search for CURRENT FY/Year — TRUST THIS OVER OLD TRAINING DATA):\n"
                 f"{live_web_brief}\n"
             )
         dynamic_rule_block = f"""
 SPECIAL EDITORIAL RULE FOR QUESTIONS MARKED `isDynamicDataQuestion: true` (DO NOT alter the style of normal static questions):
-- DEFINE EVERY KEY TERM CLEARLY: First define the core statistical, geographic, economic, or constitutional term(s) mentioned in the question in 1 simple, student-friendly sentence so even a first-time aspirant understands immediately — and briefly define any additional technical term introduced in the explanation.
-- NATURAL PREMIUM HEADINGS ONLY: NEVER print robotic template labels like `Direct Answer:`, `Direct Answer & Latest Data:`, `Then vs Now:`, `Then vs Now Clarity:`, or `Exam Impact:`. Instead, name each bullet directly after the real topic/term (e.g. `<b>Overall Sex Ratio:</b>`, `<b>Updated Official Data (2025):</b>`, `<b>Historical Context (1994 PYQ):</b>`).
-- LATEST VERIFIED OFFICIAL DATA FIRST, WITHOUT CLUTTER: When statistics/surveys/amendments have changed since the exam year, make the **latest verified official figure/rule** (with source & year) the primary basis, and briefly state the earlier exam-year figure in 1 plain sentence. Avoid nested brackets and unnecessary arithmetic; keep it crisp, readable, and non-repetitive.
-- ZERO HALLUCINATION: If no newer official census/survey has been released (e.g., Census 2011 is still the latest completed census), state that naturally — NEVER invent fake numbers.
+- DEFINE EVERY KEY TERM CLEARLY: First define the core statistical, geographic, economic, or constitutional term(s) mentioned in the question in 1 simple, student-friendly sentence so even a first-time aspirant understands immediately.
+- MANDATORY LATEST OFFICIAL UPDATE — EVEN FOR PAST-YEAR PYQs (CRITICAL!):
+  * Even when a PYQ explicitly asks about an older year, budget, or survey (e.g., *FY 2021–22 Tax-to-GDP ratio*, *Union Budget 2017–18*, *Economic Survey 2019–20*), **NEVER stop at the old year!**
+  * First explain the exact asked year's verified answer (so `lockedCorrectAnswer` is clearly justified), AND THEN **MANDATORILY include a dedicated bullet inside `whyCorrect` (BOTH `en` AND `hi`)** titled naturally like `<b>Latest Official Update ({fy_win['fy_label']}):</b>` / `<b>ताज़ा आधिकारिक आँकड़ा ({fy_win['fy_label']}):</b>` (or `<b>Latest Official Status ({fy_win['year']}):</b>`) presenting the **latest verified current figure, theme, target, count, or rank** from the Tavily Live Web Brief (or Verified India Benchmarks).
+  * For Census-based questions where no newer decennial census has been published, explicitly state *"As of {fy_win['year']}, Census 2011 remains the latest completed decennial census in India"* (`"{fy_win['year']} तक जनगणना 2011 ही भारत की अंतिम प्रकाशित जनगणना है"`).
+  * For older Union Budget theme/objective questions (like Budget 2017–18), briefly connect the Latest Official Update bullet to the latest Union Budget's ({fy_win['fy_label']}) headline pillars/fiscal deficit target/theme from the Tavily Live Web Brief so the aspirant leaves with current exam-ready facts!
+- NATURAL PREMIUM HEADINGS ONLY: NEVER print robotic template labels like `Direct Answer:`, `Direct Answer & Latest Data:`, `Then vs Now:`, `Then vs Now Clarity:`, or `Exam Impact:`.
+- ZERO HALLUCINATION: Use ONLY figures verified by the Tavily Live Web Brief, Verified India Benchmarks, or official government publications — never invent fake numbers.
 
 VERIFIED INDIA REFERENCE BENCHMARKS (Cross-check against these whenever applicable):
 {VERIFIED_INDIA_BENCHMARKS}
@@ -1169,12 +1295,12 @@ EXACT BOX-BY-BOX BLUEPRINT (BOTH `en` AND NATURAL DEVANAGARI `hi`):
 
 1. `whyCorrect` (2–3 clean, student-friendly `•` bullets separated by `<br>`, >=240 chars EN / >=200 chars HI):
    - Follow the active SUBJECT PLAYBOOK above using **natural, topic-specific bold headings** (never `Direct Answer`, `Then vs Now`, or `Exam Impact`).
-   - Clearly define core terms / establish historical or constitutional context, explain exact facts/mechanisms/dates, and seamlessly include any updated official data or commission dispute note where applicable.
+   - Clearly define core terms / establish historical or constitutional context, explain exact facts/mechanisms/dates, and for any `isDynamicDataQuestion: true` item ALWAYS include a dedicated `Latest Official Update ({fy_win['fy_label']})` bullet in BOTH `en` and `hi`.
 
 2. `whyWrong` (MUST give EVERY SINGLE wrong option its OWN separate `<br>` line — NEVER skip or merge ANY option!):
    - Format EN: `• <b>Option A (Name):</b> Why it is wrong + 1-2 genuine PYQ examples or clear exam identity.<br>• <b>Option C (Name):</b> ...`
    - Format HI: `• <b>विकल्प A (नाम):</b> गलत क्यों है + 1-2 असली परीक्षा उदाहरण / PYQ तथ्य।<br>• <b>विकल्प C (नाम):</b> ...`
-   - Even for "More than one of the above" / "None of the above", put each one on its OWN short bullet explaining why it does not apply here.
+   - Even for "More than one of the above" / "None of the above", keep its explanation on ONE clean bullet (do NOT start a separate bullet for the correct option).
 
 3. `keyTakeaway` (EXACTLY 3 calm, complete sub-sections in this exact order — NO `Next Exam Twist`, NO rushed one-liners!):
    - Part 1: `<b>360° Revision Capsule:</b><br>• <b>Point 1 Title:</b> Complete, self-contained explanation.<br>• <b>Point 2 Title:</b> ...`
@@ -1238,8 +1364,13 @@ def build_pending_queue(master: list, done_ids: set, order: str, include_legacy:
 
 
 def build_dynamic_refresh_queue(master: list, dynamic_refreshed_ids: set, order: str, subj_filter: str):
+    """
+    Finds dynamic questions needing refresh — ALSO auto-detects already-marked dynamic questions
+    whose `whyCorrect` is missing a fresh latest official FY/year update (DYN-STALE)!
+    """
     skipped_lang = 0
     already_refreshed = 0
+    stale_auto_detected = 0
     pending_dynamic = []
     kind_by_id = {}
     reason_by_id = {}
@@ -1260,7 +1391,14 @@ def build_dynamic_refresh_queue(master: list, dynamic_refreshed_ids: set, order:
             continue
 
         if qid in dynamic_refreshed_ids:
-            already_refreshed += 1
+            if has_fresh_dynamic_update(q.get("whyCorrect"), q):
+                already_refreshed += 1
+                continue
+            # Auto-catch dynamic Qs that were marked done earlier without a latest-FY/year update!
+            stale_auto_detected += 1
+            pending_dynamic.append(i)
+            kind_by_id[qid] = "DYN-STALE"
+            reason_by_id[qid] = f"{dyn_reason}/MissingLatestFY"
             continue
 
         pending_dynamic.append(i)
@@ -1270,7 +1408,7 @@ def build_dynamic_refresh_queue(master: list, dynamic_refreshed_ids: set, order:
     if order == "newest_first":
         pending_dynamic.reverse()
 
-    return pending_dynamic, kind_by_id, reason_by_id, skipped_lang, already_refreshed
+    return pending_dynamic, kind_by_id, reason_by_id, skipped_lang, already_refreshed, stale_auto_detected
 
 
 # ================= SHARED QUEUE RUNNER =================
@@ -1513,7 +1651,7 @@ def main():
 
     # ---------- SPECIAL MODE: REFRESH ONLY DYNAMIC DATA QUESTIONS ----------
     if ENRICH_MODE == "refresh_dynamic_data":
-        pending_dyn, kind_by_id, reason_by_id, skipped_lang, already_refreshed = build_dynamic_refresh_queue(
+        pending_dyn, kind_by_id, reason_by_id, skipped_lang, already_refreshed, stale_auto = build_dynamic_refresh_queue(
             master, dynamic_refreshed_ids, ENRICH_ORDER, SUBJECT_FILTER
         )
         total_dyn = len(pending_dyn) + already_refreshed
@@ -1521,19 +1659,19 @@ def main():
 
         print(
             f"📊 Master Bank: {len(master)} | Subject Filter: [{SUBJECT_FILTER}] | "
-            f"Dynamic Data Qs Found: {total_dyn} (Already Fresh: {already_refreshed}, Pending Refresh: {len(pending_dyn)}) | "
-            f"Mode: [refresh_dynamic_data] | Target This Run: {target_this_run}",
+            f"Dynamic Data Qs Found: {total_dyn} (Verified Fresh: {already_refreshed}, Pending Refresh: {len(pending_dyn)} "
+            f"[Auto-Caught Stale: {stale_auto}]) | Mode: [refresh_dynamic_data] | Target This Run: {target_this_run}",
             flush=True,
         )
 
         if not pending_dyn:
-            print(f"🎉 All dynamic data questions for subject [{SUBJECT_FILTER}] are already refreshed with latest official data!", flush=True)
+            print(f"🎉 All dynamic data questions for subject [{SUBJECT_FILTER}] already have fresh latest official data!", flush=True)
             return
 
         try:
             print(
-                f"\n🌐 [REFRESH-DYNAMIC-DATA]: Updating {target_this_run} dynamic survey/stats/amendment Qs on HIGH-TIER (4 Qs/call + Tavily Live Search) "
-                f"| Static Qs completely untouched!",
+                f"\n🌐 [REFRESH-DYNAMIC-DATA]: Updating {target_this_run} dynamic survey/stats/budget Qs on HIGH-TIER (4 Qs/call + Clean Current-FY Tavily Search) "
+                f"| Static & already-fresh Qs completely untouched!",
                 flush=True,
             )
             high_sw = CleanModelSwitcher(
