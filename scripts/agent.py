@@ -15,7 +15,14 @@ from google.genai import types
 
 # Ensure scripts/ is importable whether invoked from repo root or scripts/
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from data_store import infer_sub_subject, load_all_questions, migrate_if_needed, save_all_questions
+from data_store import (
+    infer_sub_subject,
+    load_all_questions,
+    load_syllabus,
+    match_syllabus_topic,
+    migrate_if_needed,
+    save_all_questions,
+)
 
 # ================= CONFIGURATION =================
 ROOT = Path(__file__).resolve().parent.parent
@@ -256,11 +263,15 @@ class CleanModelSwitcher:
 
 # ================= HELPERS =================
 def detect_exam_meta(filename: str):
+    """
+    Detects default exam, year, clean slug, and whether this PDF is a SINGLE-SUBJECT book
+    (strict subject lock) OR a MIXED / SHUFFLED QUESTION PAPER (autonomous per-question detection).
+    """
     up = filename.upper()
     year_match = re.search(r"(19\d{2}|20\d{2})", filename)
     year = year_match.group(1) if year_match else ""
 
-    if "TRE" in up:
+    if any(k in up for k in ("TRE", "TEACHER", "HEADMASTER")):
         exam = "BPSC TRE"
     elif "AEDO" in up:
         exam = "BPSC AEDO"
@@ -272,6 +283,10 @@ def detect_exam_meta(filename: str):
         exam = "BPSC"
     elif "CHSL" in up:
         exam = "SSC CHSL"
+    elif "MTS" in up:
+        exam = "SSC MTS"
+    elif "CPO" in up:
+        exam = "SSC CPO"
     elif "CGL" in up or "SSC" in up:
         exam = "SSC CGL"
     elif "GROUP" in up:
@@ -283,23 +298,31 @@ def detect_exam_meta(filename: str):
     else:
         exam = "BPSC"
 
-    hint_subject = ""
     low = filename.lower()
-    if "hist" in low:
-        hint_subject = "History"
-    elif "pol" in low:
-        hint_subject = "Polity"
-    elif "geo" in low:
-        hint_subject = "Geography"
-    elif "eco" in low:
-        hint_subject = "Economy"
-    elif "sci" in low or "phys" in low or "chem" in low or "bio" in low:
-        hint_subject = "Science"
-    elif "curr" in low:
-        hint_subject = "Current Affairs"
+    mixed_markers = ("mix", "shuffled", "full_paper", "question_paper", "paper", "mock", "practice_set", "all_subject", "gs_all", "combined_pre", "shift")
+    is_explicit_mixed = any(m in low for m in mixed_markers)
+
+    locked_subject = ""
+    if not is_explicit_mixed:
+        if "hist" in low:
+            locked_subject = "History"
+        elif "pol" in low or "constit" in low:
+            locked_subject = "Polity"
+        elif "geo" in low:
+            locked_subject = "Geography"
+        elif "eco" in low:
+            locked_subject = "Economy"
+        elif any(k in low for k in ("sci", "phys", "chem", "bio")):
+            locked_subject = "Science"
+        elif "curr" in low:
+            locked_subject = "Current Affairs"
+        elif "english" in low:
+            locked_subject = "English Language"
+        elif "hindi" in low:
+            locked_subject = "Hindi Language"
 
     slug = re.sub(r"[^a-z0-9]+", "_", Path(filename).stem.lower()).strip("_")
-    return exam, year, slug, hint_subject
+    return exam, year, slug, locked_subject
 
 
 def normalize_exam_name(raw_exam: str, fallback_exam: str, raw_date: str = "", raw_year: str = "") -> str:
@@ -307,18 +330,34 @@ def normalize_exam_name(raw_exam: str, fallback_exam: str, raw_date: str = "", r
     if not txt:
         txt = fallback_exam
 
-    txt = re.sub(r"\bB\.?\s*P\.?\s*S\.?\s*C\.?\b", "BPSC", txt, flags=re.IGNORECASE)
-    txt = re.sub(r"\bB\.?\s*S\.?\s*S\.?\s*C\.?\b", "BSSC", txt, flags=re.IGNORECASE)
-    txt = re.sub(r"\bB\.?\s*A\.?\s*O\.?\b", "BAO", txt, flags=re.IGNORECASE)
-    txt = re.sub(r"\bC\.?\s*D\.?\s*P\.?\s*O\.?\b", "CDPO", txt, flags=re.IGNORECASE)
-    txt = re.sub(r"\bS\.?\s*S\.?\s*C\.?\b", "SSC", txt, flags=re.IGNORECASE)
-    txt = re.sub(r"\bR\.?\s*R\.?\s*B\.?\b", "RRB", txt, flags=re.IGNORECASE)
+    txt = re.sub(r"\bB\.?\s*P\.?\s*S\.?\s*C\.?(?=\s|$|[(),\-:])", "BPSC", txt, flags=re.IGNORECASE)
+    txt = re.sub(r"\bB\.?\s*S\.?\s*S\.?\s*C\.?(?=\s|$|[(),\-:])", "BSSC", txt, flags=re.IGNORECASE)
+    txt = re.sub(r"\bB\.?\s*A\.?\s*O\.?(?=\s|$|[(),\-:])", "BAO", txt, flags=re.IGNORECASE)
+    txt = re.sub(r"\bC\.?\s*D\.?\s*P\.?\s*O\.?(?=\s|$|[(),\-:])", "CDPO", txt, flags=re.IGNORECASE)
+    txt = re.sub(r"\bS\.?\s*S\.?\s*C\.?(?=\s|$|[(),\-:])", "SSC", txt, flags=re.IGNORECASE)
+    txt = re.sub(r"\bR\.?\s*R\.?\s*B\.?(?=\s|$|[(),\-:])", "RRB", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\s+", " ", txt).strip()
 
     low = txt.lower()
     date_ctx = f"{low} {(raw_date or '').lower()} {(raw_year or '').lower()}"
 
-    if any(k in low for k in ("tre", "teacher", "headmaster")):
+    teacher_keywords = (
+        "tre",
+        "teacher",
+        "headmaster",
+        "head master",
+        "head teacher",
+        "school teacher",
+        "shikshak",
+        "adhyapak",
+        "pradhan shikshak",
+        "pradhanadhyapak",
+        "शिक्षक",
+        "अध्यापक",
+        "प्रधानाध्यापक",
+        "प्रधान शिक्षक",
+    )
+    if any(k in low for k in teacher_keywords):
         if any(k in low for k in ("tre-4", "tre 4", "4.0")):
             return "BPSC TRE 4.0"
         if any(k in low for k in ("tre-3", "tre 3", "3.0")) or "2024" in date_ctx:
@@ -329,20 +368,24 @@ def normalize_exam_name(raw_exam: str, fallback_exam: str, raw_date: str = "", r
             return "BPSC TRE 1.0"
         return "BPSC TRE"
 
-    if "group" in low and "d" in low and "rrb" in low:
+    if "group" in low and "d" in low and ("rrb" in low or "rrc" in low or "rail" in low):
         return "RRB Group D"
+    if "alp" in low and ("rrb" in low or "rail" in low):
+        return "RRB ALP"
     if "ntpc" in low:
         return "RRB NTPC"
     if "chsl" in low:
         return "SSC CHSL"
     if "cgl" in low:
         return "SSC CGL"
+    if "mts" in low and "ssc" in low:
+        return "SSC MTS"
 
     txt = re.sub(r"\(\s*Pre\s*\)", "", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\bPre\b", "", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\b(19\d{2}|20\d{2})(-\d{2})?\b", "", txt)
     txt = re.sub(r"[()]+", " ", txt)
-    txt = re.sub(r"\s+", " ", txt).strip(" -,:;")
+    txt = re.sub(r"\s+", " ", txt).strip(" -,:;.")
     return txt or fallback_exam
 
 
@@ -543,16 +586,6 @@ def get_pdf_state(progress: dict, fname: str) -> dict:
     return {"page": int(val or 0), "last_subject": "", "last_sub_subject": "", "last_topic": ""}
 
 
-def get_existing_topics_by_subject(master: list) -> dict:
-    by_sub = {}
-    for q in master:
-        sub = str(q.get("subject") or "").strip()
-        top = str(q.get("topic") or "").strip()
-        if sub and top and top.lower() != "general":
-            by_sub.setdefault(sub, set()).add(top)
-    return {k: sorted(v)[:45] for k, v in by_sub.items()}
-
-
 def _is_already_enriched(q: dict) -> bool:
     kt = q.get("keyTakeaway")
     if isinstance(kt, dict):
@@ -598,7 +631,7 @@ def sanitize_and_merge(
     fallback_year: str,
     slug: str,
     page_tag: int,
-    hint_subject: str = "",
+    locked_subject: str = "",
 ) -> tuple[int, int, int]:
     id_to_idx = {q.get("id"): i for i, q in enumerate(master) if q.get("id")}
     text_to_idx = {}
@@ -623,7 +656,6 @@ def sanitize_and_merge(
         if len(raw_hi_opts) != len(raw_en_opts):
             raw_hi_opts = raw_en_opts
 
-        # Clean any spoiler tags out of options so quiz UI never leaks the answer!
         en_opts, hi_opts = [], []
         had_spoiler = bool(item.get("isStarred", False))
         for eo, ho in zip(raw_en_opts, raw_hi_opts):
@@ -638,25 +670,38 @@ def sanitize_and_merge(
         if not isinstance(correct, int) or correct < 0 or correct >= len(en_opts):
             continue
 
-        subj = str(item.get("subject") or hint_subject or "Science").strip()
-        if subj not in ALLOWED_SUBJECTS:
-            low = subj.lower()
-            if "hist" in low:
-                subj = "History"
-            elif "pol" in low or "const" in low:
-                subj = "Polity"
-            elif "geo" in low or "env" in low:
-                subj = "Geography"
-            elif "eco" in low:
-                subj = "Economy"
-            elif "curr" in low or "gk" in low:
-                subj = "Current Affairs"
-            elif "eng" in low:
-                subj = "English Language"
-            elif "hin" in low:
-                subj = "Hindi Language"
-            else:
-                subj = hint_subject or "Science"
+        # Single-subject PDFs STAY STRICTLY LOCKED inside their subject;
+        # Shuffled / full question papers (locked_subject == "") use autonomous per-question detection.
+        if locked_subject:
+            subj = locked_subject
+        else:
+            subj = str(item.get("subject") or "Science").strip()
+            if subj not in ALLOWED_SUBJECTS:
+                low = subj.lower()
+                if "hist" in low:
+                    subj = "History"
+                elif "pol" in low or "const" in low:
+                    subj = "Polity"
+                elif "geo" in low or "env" in low:
+                    subj = "Geography"
+                elif "eco" in low:
+                    subj = "Economy"
+                elif "curr" in low or "gk" in low:
+                    subj = "Current Affairs"
+                elif "eng" in low:
+                    subj = "English Language"
+                elif "hin" in low:
+                    subj = "Hindi Language"
+                else:
+                    subj = "Science"
+
+        raw_sub = str(item.get("subSubject") or "").strip() if subj in ("Science", "History", "Geography") else ""
+        raw_topic = str(item.get("topic") or "General").strip() or "General"
+
+        # Canonicalize topic & subSubject strictly against scripts/syllabus.json
+        canon_sub, canon_topic = match_syllabus_topic(subj, raw_sub, raw_topic)
+        final_topic = canon_topic or raw_topic
+        final_sub = canon_sub if subj in ("Science", "History", "Geography") else ""
 
         raw_exam = str(item.get("examName") or fallback_exam).strip()
         raw_date = str(item.get("date") or "").strip()
@@ -674,7 +719,7 @@ def sanitize_and_merge(
         clean_q = {
             "id": q_id,
             "subject": subj,
-            "topic": str(item.get("topic") or "General").strip() or "General",
+            "topic": final_topic,
             "source": {
                 "exam": clean_exam,
                 "stage": clean_stage,
@@ -702,14 +747,13 @@ def sanitize_and_merge(
             clean_q["isStarred"] = True
 
         if subj in ("Science", "History", "Geography"):
-            clean_q["subSubject"] = str(item.get("subSubject") or "").strip()
+            clean_q["subSubject"] = final_sub
             clean_q["subSubject"] = infer_sub_subject(clean_q)
 
         dedupe_key = _plain_dedupe_key(clean_q["q"])
         existing_by_id = id_to_idx.get(q_id)
         existing_by_text = text_to_idx.get(dedupe_key) if dedupe_key else None
 
-        # Sliding-window safety: if this exact question already exists from an earlier page, skip cleanly to preserve its ID!
         if existing_by_id is None and existing_by_text is not None:
             skipped_dup += 1
             continue
@@ -731,6 +775,27 @@ def sanitize_and_merge(
 
 
 # ================= AGENT 1: SLIDING-WINDOW PRECISION PDF EXTRACTOR =================
+def _build_syllabus_prompt_block(locked_subject: str) -> str:
+    syl = load_syllabus()
+    if not syl:
+        return ""
+    if locked_subject and locked_subject in syl:
+        scoped = {locked_subject: syl[locked_subject]}
+        return (
+            f"\nSTRICT LOCKED MASTER SYLLABUS FOR '{locked_subject}' "
+            f"(MANDATORY: `subject` MUST be '{locked_subject}' for EVERY question on this page, "
+            f"and `topic` MUST be copied VERBATIM from the exact list below — NEVER invent new topic names or switch subjects!):\n"
+            f"{json.dumps(scoped, ensure_ascii=False)}\n"
+        )
+    return (
+        "\nSTRICT LOCKED MASTER SYLLABUS (SHUFFLED / FULL QUESTION PAPER MODE):\n"
+        "This PDF may contain MIXED subjects (History, Polity, Geography, Economy, Science, Current Affairs, Languages) in ANY order.\n"
+        "Classify EVERY SINGLE QUESTION independently from its own content (do NOT blindly copy the previous question's subject!).\n"
+        "You MUST pick `subject`, `subSubject`, and `topic` VERBATIM from this exact Master Syllabus (NEVER invent synonyms, NEVER write 'Chemistry (Sound)' or 'General'):\n"
+        f"{json.dumps(syl, ensure_ascii=False)}\n"
+    )
+
+
 def run_precision_extract(
     switcher: CleanModelSwitcher,
     pdf_bytes: bytes,
@@ -738,30 +803,22 @@ def run_precision_extract(
     deadline_ts: float,
     fallback_exam: str,
     fallback_year: str,
-    hint_subject: str = "",
+    locked_subject: str = "",
     last_subject: str = "",
     last_sub_subject: str = "",
     last_topic: str = "",
-    existing_topics: dict | None = None,
     prefer_alternate: bool = False,
 ) -> tuple[list, str]:
     carry_note = ""
-    if last_subject or last_sub_subject or last_topic:
+    # Only pass chapter continuation hint for single-subject books (NEVER bleed subject across questions on shuffled/full papers!)
+    if locked_subject and (last_sub_subject or last_topic):
         carry_note = (
-            f"\nCONTINUATION CONTEXT FROM PREVIOUS PAGE: "
-            f"Previous subject = '{last_subject}', subSubject = '{last_sub_subject}', topic = '{last_topic}'. "
-            f"Use this ONLY as a hint if this page continues the exact same chapter without a new heading. "
-            f"Switch immediately whenever a new subject, subSubject, or chapter starts!\n"
+            f"\nCONTINUATION CONTEXT FROM PREVIOUS PAGE (Single-Subject Book: {locked_subject}): "
+            f"Previous subSubject = '{last_sub_subject}', topic = '{last_topic}'. "
+            f"Switch immediately whenever a new chapter/section starts, staying strictly inside the locked syllabus list.\n"
         )
 
-    subj_hint_note = f"\nFILENAME SUBJECT HINT: '{hint_subject}' (still verify independently from each question's content).\n" if hint_subject else ""
-
-    topics_note = ""
-    if existing_topics:
-        topics_note = (
-            f"\nEXISTING MASTER TOPIC NAMES (REUSE EXACTLY WHEN A QUESTION FITS — avoid duplicate synonyms):\n"
-            f"{json.dumps(existing_topics, ensure_ascii=False)}\n"
-        )
+    syllabus_note = _build_syllabus_prompt_block(locked_subject)
 
     if has_prev_context:
         window_rule = """SLIDING-WINDOW 2-PAGE EXTRACTION RULE (CRITICAL — ZERO SPLIT-QUESTION LOSS):
@@ -777,11 +834,11 @@ Read left column top-to-bottom, then right column top-to-bottom, and extract EVE
 If the very last question at the bottom of the page is cut off onto page 2 (missing options or answer key), DO NOT guess or fabricate — leave it for page 2 where it will be stitched automatically."""
 
     prompt = f"""You are Agent 1 (Precision PYQ PDF Extractor & Classifier) for StudyHub Pro (Default commission: {fallback_exam}).
-Your ONLY job is 100% accurate extraction, clean bilingual formatting (`en` + natural Devanagari `hi`), answer-key verification, and subject/subSubject/topic tagging.
+Your ONLY job is 100% accurate extraction, clean bilingual formatting (`en` + natural Devanagari `hi`), answer-key verification, and EXACT Master Syllabus classification.
 (Deep 360° explanations & Examiner's Trap Zone will be added separately by Agent 2 — do NOT write long essays here!)
 
 {window_rule}
-{subj_hint_note}{carry_note}{topics_note}
+{carry_note}{syllabus_note}
 STRICT EXTRACTION RULES:
 1. STRICT 100% ZERO-SKIP RULE (EXTRACT EVERY COMPLETE MCQ):
    - Extract EVERY SINGLE complete MCQ (including stitched carry-over questions) — keep ALL History, Polity, Geography, Economy, Science, and Current Affairs PYQs regardless of year (even older 1990s/2000s/pre-2020 questions, awards, budgets, surveys, or dated facts MUST be extracted completely — NEVER skip any question based on year!).
@@ -802,24 +859,25 @@ STRICT EXTRACTION RULES:
    - If marked with dual answers like `(b) & (d)`, set `correct` to the commission's official accepted option, set `isStarred = true`, and note both valid options inside `bookExplanation`.
    - For all normal non-starred questions, set `isStarred = false`.
 4. EXACT EXAM & YEAR TAGGING (NO DOTS):
-   - Always write `BPSC` (never `B.P.S.C.`), `64th BPSC`, `71st BPSC`, `BPSC CDPO`, `BPSC BAO`, `BSSC`, `RRB NTPC`, `RRB Group D`, `SSC CGL`, `SSC CHSL`.
-   - Normalize Teacher exams cleanly:
-     * `TRE-3` / July 2024 -> `BPSC TRE 3.0`, year `2024`
+   - Always write `BPSC` (never `B.P.S.C.`), `64th BPSC`, `71st BPSC`, `BPSC CDPO`, `BPSC BAO`, `BSSC`, `RRB NTPC`, `RRB Group D`, `RRB ALP`, `SSC CGL`, `SSC CHSL`.
+   - Normalize ALL Bihar Teacher / Headmaster / Shikshak exams cleanly into the TRE series:
+     * `TRE-3` / July 2024 / Headmaster 2024 -> `BPSC TRE 3.0`, year `2024`
      * `TRE-4` -> `BPSC TRE 4.0`
-     * `Teacher`/`Headmaster` in Aug 2023 -> `BPSC TRE 1.0`, year `2023`
-     * `Teacher`/`Headmaster` in Dec 2023 -> `BPSC TRE 2.0`, year `2023`
+     * `Teacher` / `School Teacher` / `Headmaster` / `प्रधानाध्यापक` / `प्रधान शिक्षक` in Aug 2023 -> `BPSC TRE 1.0`, year `2023`
+     * `Teacher` / `School Teacher` / `Headmaster` in Dec 2023 -> `BPSC TRE 2.0`, year `2023`
+     * Any other BPSC Teacher / Headmaster / Head Teacher exam -> `BPSC TRE`
    - Put exact stage/shift if printed in `stage` / `shift`, exact date in `date`, and 4-digit year in `year` (fallback: "{fallback_year}").
 5. CONCISE `bookExplanation` (2-3 crisp sentences in BOTH `en` and `hi`):
    - Summarize the book's exact answer justification and key facts cleanly (NEVER copy "उपर्युक्त प्रश्न की व्याख्या देखें" — write the standalone fact directly).
    - Use ONLY clean Unicode math/chemistry (`×`, `÷`, `→`, `²`, `₂`, `H₂SO₄`, `SO₂`, `°C`), NEVER LaTeX (`$`, `\\frac`).
-6. AUTONOMOUS SUBJECT, SUB-SUBJECT & TOPIC CLASSIFICATION:
+6. STRICT MASTER SYLLABUS CLASSIFICATION:
    - `subject`: strictly one of {json.dumps(ALLOWED_SUBJECTS)}.
    - `subSubject` (REQUIRED for large subjects):
      * If `subject == "Science"` -> strictly one of `"Physics"`, `"Chemistry"`, `"Biology"`, `"Space & Tech"`.
      * If `subject == "History"` -> strictly one of `"Ancient"`, `"Medieval"`, `"Modern"`.
      * If `subject == "Geography"` -> strictly one of `"Indian"`, `"World"`, `"Physical & Env"`.
      * For all other subjects (`Polity`, `Economy`, `Current Affairs`, `English Language`, `Hindi Language`) -> `""`.
-   - `topic`: clean standard English chapter/topic name (reuse exact name from EXISTING MASTER TOPIC NAMES whenever applicable).
+   - `topic`: MUST be copied **EXACTLY VERBATIM** from the STRICT LOCKED MASTER SYLLABUS list above! Never combine two subjects (like `Chemistry (Sound)`) and never invent custom chapter names.
    - `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"`.
    - `correct`: 0-based index (0=A, 1=B, 2=C, 3=D, 4=E). Preserve original `qNum`. Double-check that `options.en` and `options.hi` have the exact same number of items and exact same option order!"""
 
@@ -863,7 +921,7 @@ def main():
 
     print(
         f"📊 Master Bank: {len(master)} Qs | Queued PDFs: {len(pdfs)} | "
-        f"Mode: [{AGENT_MODE}] (Sliding-Window Extractor on {switcher.tier_label}) | Max Pages This Run: {MAX_PAGES_PER_RUN}",
+        f"Mode: [{AGENT_MODE}] (Syllabus-Locked Sliding-Window Extractor on {switcher.tier_label}) | Max Pages This Run: {MAX_PAGES_PER_RUN}",
         flush=True,
     )
 
@@ -878,17 +936,18 @@ def main():
                 break
 
             fname = pdf_path.name
-            fallback_exam, fallback_year, slug, hint_subject = detect_exam_meta(fname)
+            fallback_exam, fallback_year, slug, locked_subject = detect_exam_meta(fname)
             total_pages = len(PdfReader(str(pdf_path)).pages)
             state = get_pdf_state(progress, fname)
             page = state["page"]
-            last_subject = state["last_subject"] or hint_subject
+            last_subject = locked_subject or state["last_subject"]
             last_sub_subject = state["last_sub_subject"]
             last_topic = state["last_topic"]
 
+            mode_lbl = f"STRICT LOCK -> {locked_subject}" if locked_subject else "AUTONOMOUS MIXED / PAPER MODE"
             print(
                 f"\n📘 Processing: {fname} | Default Exam: {fallback_exam} | "
-                f"Subject Hint: {hint_subject or 'Auto'} | Pages: {page + 1}..{total_pages}",
+                f"Subject Mode: [{mode_lbl}] | Pages: {page + 1}..{total_pages}",
                 flush=True,
             )
 
@@ -904,7 +963,6 @@ def main():
                     break
 
                 end_page = min(page + PAGES_PER_CHUNK, total_pages)
-                existing_topics = get_existing_topics_by_subject(master)
                 chunk_bytes, has_prev_context = extract_sliding_window_bytes(pdf_path, page)
                 win_lbl = f"Ref p.{page} + Target p.{page + 1}" if has_prev_context else f"Target p.{page + 1}"
                 print(
@@ -920,11 +978,10 @@ def main():
                         deadline_ts,
                         fallback_exam,
                         fallback_year,
-                        hint_subject,
+                        locked_subject,
                         last_subject,
                         last_sub_subject,
                         last_topic,
-                        existing_topics,
                     )
 
                     if not extracted and current_tier == "lite" and (deadline_ts - time.time()) > 30:
@@ -937,11 +994,10 @@ def main():
                             deadline_ts,
                             fallback_exam,
                             fallback_year,
-                            hint_subject,
+                            locked_subject,
                             last_subject,
                             last_sub_subject,
                             last_topic,
-                            existing_topics,
                             prefer_alternate=True,
                         )
 
@@ -956,7 +1012,7 @@ def main():
                             fallback_year,
                             slug,
                             page + 1,
-                            hint_subject,
+                            locked_subject,
                         )
                         total_added += added
                         total_updated += updated
@@ -968,8 +1024,7 @@ def main():
 
                         last_item = extracted[-1]
                         if isinstance(last_item, dict):
-                            if last_item.get("subject"):
-                                last_subject = str(last_item["subject"]).strip()
+                            last_subject = locked_subject or str(last_item.get("subject") or last_subject).strip()
                             if last_subject in ("Science", "History", "Geography"):
                                 last_sub_subject = infer_sub_subject({
                                     "subject": last_subject,
@@ -980,7 +1035,8 @@ def main():
                             else:
                                 last_sub_subject = ""
                             if last_item.get("topic"):
-                                last_topic = str(last_item["topic"]).strip()
+                                _, canon_t = match_syllabus_topic(last_subject, last_sub_subject, str(last_item["topic"]))
+                                last_topic = canon_t or str(last_item["topic"]).strip()
 
                     page_logs.append(f"{fname} p.{page + 1} [{used_model}] -> +{added} new ({last_subject}{f' › {last_sub_subject}' if last_sub_subject else ''})")
                     page = end_page
