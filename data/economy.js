@@ -16750,5 +16750,1778 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "India is experiencing 'top-heavy urbanisation'—per Census 2011, Class-I cities (populations exceeding 100,000) account for more than 70% of the country's total urban population, with 53 million-plus urban agglomerations housing over 42% of all city dwellers.",
       "hi": "भारत 'शीर्ष-भारी शहरीकरण' का सामना कर रहा है—2011 की जनगणना के अनुसार, श्रेणी-I शहर (1 लाख से अधिक आबादी) देश की कुल शहरी आबादी के 70% से अधिक हिस्से का वहन करते हैं, और 53 मिलियन-प्लस शहरों में 42% से अधिक शहरी आबादी केंद्रित है।"
     }
+  },
+  {
+    "id": "gc_economics_p46_1_1",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which organization has jointly developed the National Urban Innovation Stack (NUIS) digital blueprint with the Ministry of Housing and Urban Affairs (MoHUA)?",
+      "hi": "किस संगठन ने संयुक्त रूप से आवास और शहरी मामलों के मंत्रालय (MoHUA) के साथ राष्ट्रीय शहरी नवाचार स्टैक (NUIS) डिजिटल ब्लूप्रिंट विकसित किया है?"
+    },
+    "options": {
+      "en": [
+        "Ministry of Electronics and IT",
+        "National Institute of Urban Affairs (NIUA)",
+        "NITI Aayog",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इलेक्ट्रॉनिक्स और आईटी मंत्रालय",
+        "राष्ट्रीय शहरी मामले संस्थान (एनआईयूए)",
+        "नीति आयोग",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The National Urban Innovation Stack (NUIS) digital blueprint is a strategic initiative by the Ministry of Housing and Urban Affairs (MoHUA) and the National Institute of Urban Affairs (NIUA) to create shared digital infrastructure for urban governance and innovation.",
+      "hi": "राष्ट्रीय शहरी नवाचार स्टैक (NUIS) डिजिटल ब्लूप्रिंट आवासन और शहरी कार्य मंत्रालय (MoHUA) तथा राष्ट्रीय शहरी मामले संस्थान (NIUA) द्वारा संयुक्त रूप से शहरी शासन और नवाचार के लिए साझा डिजिटल बुनियादी ढांचा तैयार करने हेतु विकसित एक रणनीतिक पहल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p46_2_2",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which group was permitted under the SEZ policy in the Nandigram region?",
+      "hi": "नंदीग्राम क्षेत्र में सेज (SEZ) नीति के अंतर्गत किस समूह को अनुमति दी गई थी?"
+    },
+    "options": {
+      "en": [
+        "Tata Group",
+        "Birla Group",
+        "Salim Group",
+        "Wipro Group"
+      ],
+      "hi": [
+        "टाटा समूह",
+        "बिड़ला समूह",
+        "सलीम समूह",
+        "विप्रो समूह"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the SEZ policy in the Nandigram region of West Bengal, the Salim Group was specially permitted for 'Gems and Jewellery'.",
+      "hi": "पश्चिम बंगाल के नंदीग्राम क्षेत्र में सेज (SEZ) नीति के अंतर्गत सलीम समूह को विशेष तौर से 'जेम्स एंड ज्वैलरी के लिए' अनुमति दी गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p46_3_3",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not included in globalization?",
+      "hi": "वैश्वीकरण में सम्मिलित नहीं है-"
+    },
+    "options": {
+      "en": [
+        "Reduction in import duties",
+        "Abolition of import licensing",
+        "Unrestricted flow of foreign direct investment",
+        "Disinvestment of public sector equity",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "आयात शुल्क में कमी",
+        "आयात लाइसेंसिंग का उन्मूलन",
+        "प्रत्यक्ष विदेशी निवेश का उन्मुक्त प्रवाह",
+        "सार्वजनिक क्षेत्र की इक्विटी का विनिवेश",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Disinvestment of public sector equity is not a core component of globalization, whereas reduction in import duties, abolition of import licensing, and free flow of foreign direct investment are key aspects of globalization.",
+      "hi": "वैश्वीकरण में सार्वजनिक क्षेत्र की इक्विटी का विनिवेश सम्मिलित नहीं है, जबकि प्रश्नगत आयात शुल्क में कमी, आयात लाइसेंसिंग का उन्मूलन तथा प्रत्यक्ष विदेशी निवेश का उन्मुक्त प्रवाह शामिल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p46_4_4",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of EPCG?",
+      "hi": "EPCG का पूर्ण रूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "Export Promotion Consumer Goods",
+        "Exchange Program for Consumer Goods",
+        "Export Promotion Capital Goods",
+        "Expert Program for Credit Generation",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "एक्सपोर्ट प्रोमोशन कॉन्स्यूमर गुड्स",
+        "एक्सचेंज प्रोग्राम फॉर कॉन्स्यूमर गुड्स",
+        "एक्सपोर्ट प्रोमोशन कैपिटल गुड्स",
+        "एक्सपर्ट प्रोग्राम फॉर क्रेडिट जेनरेशन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "EPCG stands for Export Promotion Capital Goods. Its objective is to facilitate the import of capital goods to enhance export production and competitiveness.",
+      "hi": "EPCG पूर्ण रूप है- Export Promotion Capital Goods। इसका उद्देश्य वस्तुओं तथा सेवाओं की निर्यात क्षमता बढ़ाने तथा निर्यात की स्पर्धात्मकता बढ़ाने हेतु पूंजीगत वस्तुओं के आयात को सरल बनाना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p46_5_5",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Convertibility of rupee implies:",
+      "hi": "रुपये की परिवर्तनीयता का तात्पर्य है-"
+    },
+    "options": {
+      "en": [
+        "Ability to get gold in exchange for rupee notes.",
+        "Allowing the value of the rupee to be determined by market forces.",
+        "Permitting the rupee to be freely converted into other major currencies and vice versa.",
+        "Developing an international market for currencies in India."
+      ],
+      "hi": [
+        "रुपये के नोटों के बदले सोना प्राप्‍त कर सकना।",
+        "रुपये के मूल्य को बाजार की शक्तियों द्वारा निर्धारित होने देना।",
+        "रुपये को अन्य प्रमुख मुद्राओं और अन्य प्रमुख मुद्राओं को रुपये में मुक्त रूप में परिवर्तित करके देने की अनुमति।",
+        "मुद्राओं के लिए भारत में अंतरराष्ट्रीय बाजार का विकास करना।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Convertibility of the rupee means freedom to convert rupees into foreign currencies and vice-versa without any restriction or interference.",
+      "hi": "रुपये की परिवर्तनीयता से तात्पर्य, रुपये का विदेशी मुद्राओं में तथा विदेशी मुद्राओं को रुपये में बिना किसी हस्तक्षेप के स्वतंत्र रूप से परिवर्तन संभव होने से है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p46_6_6",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Indian rupee devalued twice in a month?",
+      "hi": "किस वर्ष में भारतीय रुपये का महीने में दो बार अवमूल्यन किया गया था?"
+    },
+    "options": {
+      "en": [
+        "1990",
+        "1991",
+        "1994",
+        "1999"
+      ],
+      "hi": [
+        "1990",
+        "1991",
+        "1994",
+        "1999"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the year 1991, the Indian rupee was devalued twice in a single month (on July 1 and July 3, 1991).",
+      "hi": "वर्ष 1991 में भारतीय रुपये का महीने में दो बार (जुलाई माह की 1 तारीख एवं 3 तारीख को) अवमूल्यन किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p47_1_7",
+    "subject": "Economy",
+    "topic": "World Currencies & ISO Codes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The exchange rate of the Indian Rupee is determined by-",
+      "hi": "भारतीय रुपये की विनिमय दर निर्धारित होती है-"
+    },
+    "options": {
+      "en": [
+        "In relation to the US Dollar",
+        "In relation to the British Pound",
+        "In relation to some selected currencies",
+        "None of the above"
+      ],
+      "hi": [
+        "संयुक्त राज्य (अमेरिकी) डॉलर के संबंध में",
+        "ब्रिटिश पाउंड के संबंध में",
+        "कुछ चयनित मुद्राओं के संबंध में",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "From 1975 to 1992, the Indian Rupee exchange rate was determined based on a basket of currencies of developed countries. Since March 1993, the exchange rate is determined by market demand and supply.",
+      "hi": "वर्ष 1975 से 1992 तक भारतीय रुपये की विनिमय दर का निर्धारण विकसित देशों की मुद्राओं के एक बास्केट के आधार पर होता था। मार्च 1993 से रुपये की विनिमय दर बाजार में मांग और पूर्ति के आधार पर निर्धारित हो रही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p47_2_8",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Currently, the country has adopted-",
+      "hi": "वर्तमान में देश ने ग्रहण किया है-"
+    },
+    "options": {
+      "en": [
+        "Partial convertibility of Indian currency",
+        "Full convertibility of Indian currency",
+        "Full convertibility on current account",
+        "Full convertibility on capital account"
+      ],
+      "hi": [
+        "भारतीय मुद्रा की आंशिक विनिमेयता",
+        "भारतीय मुद्रा की पूर्ण विनिमेयता",
+        "चालू खाता की पूर्ण विनिमेयता",
+        "पूंजी खाता की पूर्ण विनिमेयता"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In 1994-95, the Rupee was made fully convertible on the current account of the balance of payments. Currently, the Rupee is fully convertible on the current account and partially convertible on the capital account.",
+      "hi": "वर्ष 1994-95 में भुगतान संतुलन खाते के चालू खाते पर रुपये को पूर्ण परिवर्तनीय बना दिया गया। वर्तमान में रुपया चालू खाते पर पूर्ण परिवर्तनीय तथा पूंजी खाते पर आंशिक रूप से परिवर्तनीय है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p47_3_9",
+    "subject": "Economy",
+    "topic": "IMF & Global Finance",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The value of which unit is known as 'Paper Gold'?",
+      "hi": "किस इकाई का मूल्य ‘कागजी स्वर्ण’ (Paper Gold) के रूप में जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Euro Dollar",
+        "Petro Dollar",
+        "SDR",
+        "GDR"
+      ],
+      "hi": [
+        "यूरो डॉलर",
+        "पेट्रो डॉलर",
+        "एस.डी.आर.",
+        "जी.डी.आर."
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The 'Special Drawing Rights' (SDR) of the International Monetary Fund (IMF) is known as 'Paper Gold'. It was introduced by the IMF in 1969.",
+      "hi": "अंतरराष्ट्रीय मुद्रा कोष (IMF) के ‘विशेष आहरण अधिकार’ (SDR) को ‘कागजी स्वर्ण’ के रूप में जाना जाता है। इसे IMF द्वारा वर्ष 1969 में चलन में लाया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p47_4_10",
+    "subject": "Economy",
+    "topic": "International Organizations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What does the abbreviation TRIMs stand for?",
+      "hi": "शब्द संक्षेप TRIMs से क्या बनता है?"
+    },
+    "options": {
+      "en": [
+        "Trade-Related Income Measures",
+        "Trade-Related Incentive Measures",
+        "Trade-Related Investment Measures",
+        "Trade-Related Innovative Measures",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "व्यापार-संबंधित आय उपाय",
+        "व्यापार-संबंधित प्रोत्साहन उपाय",
+        "व्यापार-संबंधित निवेश उपाय",
+        "व्यापार-संबंधित अभिनव उपाय",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "TRIMs stands for Trade-Related Investment Measures. It is related to the World Trade Organization (WTO).",
+      "hi": "TRIMs का पूर्ण रूप 'Trade-Related Investment Measures' (व्यापार-संबंधित निवेश उपाय) है। यह विश्व व्यापार संगठन (WTO) से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p47_5_11",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "HUDCO means-",
+      "hi": "हुडको का अर्थ है-"
+    },
+    "options": {
+      "en": [
+        "Housing and Urban Development Corporation",
+        "Himachal United Development Company",
+        "Human Urban Distribution Company",
+        "Hisar Urban Distribution Community"
+      ],
+      "hi": [
+        "हाउसिंग एंड अर्बन डेवलपमेंट कॉर्पोरेशन",
+        "हिमाचल यूनाइटेड डेवलपमेंट कंपनी",
+        "ह्यूमन अर्बन डिस्ट्रीब्यूशन कंपनी",
+        "हिसार अर्बन डिस्ट्रीब्यूशन कम्युनिटी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "HUDCO (Housing and Urban Development Corporation) was established on April 25, 1970, under the Companies Act, 1956. It provides finance and loan facilities for housing and utility infrastructure.",
+      "hi": "हाउसिंग एंड अर्बन डेवलपमेंट कॉर्पोरेशन (HUDCO) की स्थापना 25 अप्रैल, 1970 को कंपनी अधिनियम, 1956 के अंतर्गत हुई थी। यह आवास और उपयोगिता इंफ्रास्ट्रक्चर के लिए वित्त/ऋण सुविधा प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p47_6_12",
+    "subject": "Economy",
+    "topic": "NITI Aayog",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which Indian state topped the NITI Aayog's SDG India Index 2023?",
+      "hi": "नीति आयोग के एसडीजी इंडिया इंडेक्स 2023 में किस भारतीय राज्य ने शीर्ष स्थान प्राप्त किया?"
+    },
+    "options": {
+      "en": [
+        "Gujarat",
+        "Maharashtra",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "hi": [
+        "गुजरात",
+        "महाराष्ट्र",
+        "तमिलनाडु",
+        "केरल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In the SDG India Index 2023-24 released by NITI Aayog in July 2024, Uttarakhand and Kerala emerged as the top-performing states, each scoring 79 points.",
+      "hi": "जुलाई 2024 में नीति आयोग द्वारा जारी एसडीजी इंडिया सूचकांक 2023-24 में उत्तराखंड और केरल शीर्ष प्रदर्शन करने वाले राज्य बनकर उभरे, जिनमें से प्रत्येक ने 79 अंक प्राप्त किए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p47_7_13",
+    "subject": "Economy",
+    "topic": "Global Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following ranked first in the Human Capital Index, 2020?",
+      "hi": "निम्न में से कौन-सा ह्यूमन कैपिटल इंडेक्स, 2020 में प्रथम स्थान पर रहा?"
+    },
+    "options": {
+      "en": [
+        "Japan",
+        "South Korea",
+        "Singapore",
+        "Hong Kong",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जापान",
+        "दक्षिण कोरिया",
+        "सिंगापुर",
+        "हांगकांग",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In the Human Capital Index 2020 released by the World Bank in September 2020, Singapore ranked first with a score of 0.88.",
+      "hi": "सितंबर 2020 में विश्व बैंक द्वारा जारी ह्यूमन कैपिटल इंडेक्स, 2020 में 0.88 स्कोर के साथ सिंगापुर प्रथम स्थान पर रहा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p48_1_14",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the Bare Necessities Index (BNI):<br>1. The Economic Survey has come up with the Bare Necessities Index at rural and urban levels.<br>2. BNI is made only for the year 2018 for all states.<br>3. BNI is based on 26 indicators.<br>4. BNI has six dimensions.<br>Which of the above statements is/are correct?",
+      "hi": "बेयर नेसेसिटीज इंडेक्स (बी.एन.आई.) के संदर्भ में निम्नलिखित कथनों पर विचार करें-<br>1. आर्थिक सर्वेक्षण ग्रामीण और शहरी स्तरों पर बेयर नेसेसिटीज इंडेक्स के साथ आया है।<br>2. बी.एन.आई. सभी राज्यों के लिए 2018 के लिए ही बनाया गया है।<br>3. बी.एन.आई. 26 संकेतकों पर आधारित है।<br>4. बी.एन.आई. में छह आयाम होते हैं।<br>उपर्युक्त कथनों में से कौन-से सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 1 and 3",
+        "Only 2 and 3",
+        "Only 1 and 4",
+        "Only 2 and 4",
+        "More than one of the above"
+      ],
+      "hi": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 4",
+        "केवल 2 और 4",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Bare Necessities Index (BNI) was introduced in the Economic Survey 2020-21. It evaluates 26 indicators across five dimensions (not six) such as water, sanitation, housing, micro-environment, and other facilities.",
+      "hi": "बेयर नेसेसिटीज इंडेक्स (बी.एन.आई.) को आर्थिक समीक्षा 2020-21 में पेश किया गया था। यह पांच आयामों (छह नहीं) जैसे जल, स्वच्छता, आवास, सूक्ष्म पर्यावरण एवं अन्य सुविधाओं पर 26 संकेतकों का मूल्यांकन करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p48_2_15",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the reason for migration from village to city in India?",
+      "hi": "भारत में गांव से नगर की ओर प्रवास का निम्नलिखित में से क्या कारण है?"
+    },
+    "options": {
+      "en": [
+        "High demand for labor in cities",
+        "Unbalanced development between village and city",
+        "Low employment in rural areas",
+        "All of the above"
+      ],
+      "hi": [
+        "शहरों में अधिक श्रम की मांग",
+        "गांव-शहर के बीच असंतुलित विकास",
+        "ग्रामीण क्षेत्रों में कम रोजगार",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Major reasons for rural-to-urban migration include low employment opportunities in rural areas, high demand for labor in cities, unbalanced development, and better infrastructure, education, and health facilities in urban areas.",
+      "hi": "गांव से नगर की ओर प्रवास के प्रमुख कारणों में ग्रामीण क्षेत्रों में रोजगार की कम उपलब्धता, शहरों में अधिक श्रम की मांग, असंतुलित विकास, तथा शहरों में बेहतर शिक्षा, स्वास्थ्य और अवसंरचना सुविधाएं शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p48_3_16",
+    "subject": "Economy",
+    "topic": "Employment & PLFS Data (2025)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "According to the National Sample Survey Office (NSSO), what has been the increase in the female labor force participation rate from 2017-18 to 2022-23?",
+      "hi": "राष्ट्रीय प्रतिदर्श सर्वेक्षण कार्यालय (NSSO) के अनुसार, 2017-18 से 2022-23 तक महिला श्रम बल भागीदारी दर में कितनी वृद्धि हुई?"
+    },
+    "options": {
+      "en": [
+        "From 25.3% to 35%",
+        "From 23.3% to 37%",
+        "From 25.3% to 33%",
+        "From 20.3% to 30%"
+      ],
+      "hi": [
+        "25.3% से 35% तक",
+        "23.3% से 37% तक",
+        "25.3% से 33% तक",
+        "20.3% से 30% तक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to data released by the Ministry of Statistics and Programme Implementation in October 2023, the female labor force participation rate in India increased from 23.3% in 2017-18 to 37.0% in 2023.",
+      "hi": "सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय द्वारा अक्टूबर 2023 में जारी आंकड़ों के अनुसार, भारत में महिला श्रम बल भागीदारी दर वर्ष 2017-18 के 23.3 प्रतिशत से बढ़कर वर्ष 2023 में 37.0 प्रतिशत हो गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p48_4_17",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What percentage of rural households in India were found to have access to toilets and were using them in the financial year 2018-19?",
+      "hi": "वित्तीय वर्ष 2018-19 में भारत का कितना प्रतिशत ग्रामीण परिवार शौचालय तक पहुंच वाला तथा उसका व्यवहार करता हुआ पाया गया है?"
+    },
+    "options": {
+      "en": [
+        "80.5%",
+        "96.5%",
+        "100%",
+        "99%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "80.5%",
+        "96.5%",
+        "100%",
+        "99%",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the National Annual Rural Sanitation Survey (NARSS) 2018-19, 96.1% of rural households had access to toilets, and 93.1% were using them. Since neither 96.1% nor 93.1% is in the options, the correct choice is 'More than one of the above'.",
+      "hi": "राष्ट्रीय वार्षिक ग्रामीण स्वच्छता सर्वेक्षण (NARSS) 2018-19 के अनुसार, 96.1% ग्रामीण परिवारों की शौचालय तक पहुंच थी और 93.1% उनका उपयोग कर रहे थे। चूंकि ये आंकड़े विकल्पों में नहीं हैं, इसलिए सही उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p48_5_18",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which macroeconomic variable is affected by the amount of economic supply in the economy?",
+      "hi": "अर्थव्यवस्था में आर्थिक आपूर्ति की रकम निम्नलिखित में से किस समष्टि-अर्थशास्त्रीय चर को प्रभावित करता है?"
+    },
+    "options": {
+      "en": [
+        "Interest rate",
+        "Price level",
+        "Employment",
+        "Production",
+        "More than one of the above"
+      ],
+      "hi": [
+        "ब्याज दर",
+        "मूल्य स्तर",
+        "रोजगार",
+        "उत्पादन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The amount of economic supply in an economy affects multiple macroeconomic variables including interest rates, price levels, employment, and production. Therefore, 'More than one of the above' is the correct answer.",
+      "hi": "अर्थव्यवस्था में आर्थिक आपूर्ति की मात्रा ब्याज दर, मूल्य स्तर, रोजगार और उत्पादन जैसे कई समष्टिगत अर्थशास्त्रीय चरों को प्रभावित करती है। इसलिए, 'उपर्युक्त में से एक से अधिक' सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p48_6_19",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "When did the Prevention of Money Laundering Act come into force in India?",
+      "hi": "भारत में अर्थशोधन निवारण अधिनियम कब से लागू हुआ?"
+    },
+    "options": {
+      "en": [
+        "1998",
+        "1999",
+        "2001",
+        "2005",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1998",
+        "1999",
+        "2001",
+        "2005",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Prevention of Money Laundering Act, 2002, came into force in India on July 1, 2005.",
+      "hi": "भारत में 'अर्थशोधन (धन-शोधन) निवारण अधिनियम, 2002' 1 जुलाई, 2005 से लागू हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p49_1_20",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>I. 'Rain Insurance' is provided by the Agriculture Insurance Company of India Limited (AICIL).<br>II. This scheme was launched during the South-West monsoon period in the year 2007.<br>Which of the above statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए -<br>I. 'वर्षा बीमा'‚ भारतीय कृषि बीमा कंपनी लिमिटेड (AICIL) द्वारा किया जाता है।<br>II. यह योजना वर्ष 2007 के दौरान दक्षिण-पश्चिम मानसून अवधि में शुरू की गई थी।<br>उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "hi": [
+        "केवल I",
+        "केवल II",
+        "दोनों I और II",
+        "न तो I और न ही II"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Rain Insurance was launched by the Agriculture Insurance Company of India Limited (AICIL) in the Kharif season of 2004 during the South-West monsoon period. AICIL was established on December 20, 2002, to provide insurance cover to the agricultural sector.",
+      "hi": "भारतीय कृषि बीमा कंपनी द्वारा वर्षा बीमा को खरीफ वर्ष 2004 में दक्षिण-पश्चिम मानसून अवधि में शुरू किया गया था। भारत में कृषि क्षेत्र को बीमा कवर उपलब्ध कराने हेतु भारतीय कृषि बीमा कंपनी की स्थापना 20 दिसंबर, 2002 को की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p49_2_21",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which of the following approaches is associated with Prof. Amartya Sen?",
+      "hi": "निम्नलिखित में से कौन-सा उपागम प्रो. अमर्त्य सेन से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Basic Needs Approach",
+        "Capability Approach",
+        "Income Approach",
+        "Welfare Approach",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मूलभूत आवश्यकता उपागम",
+        "सक्षमता उपागम",
+        "आय उपागम",
+        "कल्याण उपागम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Capability Approach was developed in the 1980s as an alternative perspective to welfare economics. Prof. Amartya Sen is a leading economist of this approach and was awarded the Nobel Prize in Economics in 1998 for his work on welfare economics (Capability Approach).",
+      "hi": "सक्षमता उपागम का विकास 1980 के दशक में कल्याणकारी अर्थशास्त्र के वैकल्पिक दृष्टिकोण के रूप में हुआ। प्रो. अमर्त्य सेन इस दृष्टिकोण के प्रमुख अर्थशास्त्री हैं, जिन्हें कल्याणकारी अर्थशास्त्र (सक्षमता उपागम) हेतु वर्ष 1998 में अर्थशास्त्र का नोबेल पुरस्कार प्रदान किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p49_3_22",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Match Column-A with Column-B and select the correct answer using the code given below:<br>Column-A | Column-B<br>A. Open General License | 1. Employment<br>B. TRYSEM |<br>2. Foreign Trade<br>C. Wholesale Price Index |<br>3. Credit Control<br>D. Cash Reserve Ratio |<br>4. Inflation",
+      "hi": "स्तंभ-क के साथ स्तंभ-ख को मिलाइए और नीचे दिए गए कूट की सहायता से सही उत्तर का चयन कीजिए -<br>स्तंभ-क | स्तंभ-ख<br>A. ओपन-जनरल लाइसेंस | 1. रोजगार<br>B. TRYSEM |<br>2. विदेशी व्यापार<br>C. थोक मूल्य सूचकांक |<br>3. ऋण नियंत्रण<br>D. नकदी - रिजर्व अनुपात |<br>4. मुद्रास्फीति"
+    },
+    "options": {
+      "en": [
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-2, C-1, D-4"
+      ],
+      "hi": [
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-2, C-1, D-4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The correct matches are: Open General License relates to Foreign Trade, TRYSEM relates to Employment, Wholesale Price Index relates to Inflation, and Cash Reserve Ratio relates to Credit Control.",
+      "hi": "सही सुमेलन इस प्रकार है: ओपन-जनरल लाइसेंस का संबंध विदेशी व्यापार से है, TRYSEM का संबंध रोजगार से है, थोक मूल्य सूचकांक का संबंध मुद्रास्फीति से है और नकदी-रिजर्व अनुपात का संबंध ऋण नियंत्रण से है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p49_4_23",
+    "subject": "Economy",
+    "topic": "Inflation & Price Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Recently, diesel prices were increased due to:",
+      "hi": "हाल ही में डीजल की कीमतें बढ़ाई गईं-"
+    },
+    "options": {
+      "en": [
+        "To increase government revenue",
+        "Arbitrary decision of the government",
+        "To adjust prices according to international price levels, which is a follow-up to the steps taken by the previous government",
+        "None of these"
+      ],
+      "hi": [
+        "सरकार की आय में वृद्धि हेतु",
+        "सरकार का मनमानीपूर्ण निर्णय",
+        "अंतरराष्ट्रीय मूल्य के स्तर पर तद्‌नुसार मूल्य निर्धारण हेतु‚ जो कि पिछली सरकार के उठाए गए कदम का परिपालन है",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In 1999, a cess of Rs 1 per liter was imposed on diesel for road development. Later, to adjust domestic prices with international prices, the government increased diesel prices. Since 2014, diesel prices are determined by international market rates.",
+      "hi": "सरकार द्वारा वर्ष 1999 में सड़क विकास के लिए प्रति लीटर डीजल पर 1 रु. उपकर (Cess) आरोपित किया गया था। पुनः डीजल की घरेलू कीमतों को अंतरराष्ट्रीय कीमत से समायोजित करने के लिए सरकार ने डीजल की कीमत में वृद्धि की। वर्ष 2014 से डीजल मूल्य अंतरराष्ट्रीय बाजार मूल्यों से निर्धारित होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p49_5_24",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Match Column-A with Column-B and select the correct answer using the code given below:<br>Column-A | Column-B<br>A. 1955 | 1. Export-Import Bank of India<br>B. 1964 |<br>2. Industrial Development Bank of India<br>C. 1982 |<br>3. Industrial Credit and Investment Corporation of India<br>D. 1987 |<br>4. Board for Industrial and Financial Reconstruction",
+      "hi": "स्तंभ - क के साथ स्तंभ - ख को मिलाइए और नीचे दिए गए कूट की सहायता से सही उत्तर का चयन कीजिए।<br>स्तंभ - क | स्तंभ - ख<br>A. 1955 | 1. भारतीय निर्यात-आयात बैंक<br>B. 1964 |<br>2. भारतीय औद्योगिक विकास बैंक<br>C. 1982 |<br>3. भारतीय औद्योगिक ऋण और निवेश निगम<br>D. 1987 |<br>4. औद्योगिक और वित्तीय पुनर्निर्माण बोर्ड"
+    },
+    "options": {
+      "en": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-3, C-1, D-4",
+        "A-3, B-2, C-1, D-4",
+        "A-4, B-1, C-2, D-3"
+      ],
+      "hi": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-3, C-1, D-4",
+        "A-3, B-2, C-1, D-4",
+        "A-4, B-1, C-2, D-3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The correct matches are: 1955 - ICICI (Industrial Credit and Investment Corporation of India), 1964 - IDBI (Industrial Development Bank of India), 1982 - EXIM Bank (Export-Import Bank of India), and 1987 - BIFR (Board for Industrial and Financial Reconstruction).",
+      "hi": "सही सुमेलन इस प्रकार है: 1955 - भारतीय औद्योगिक ऋण और निवेश निगम (ICICI), 1964 - भारतीय औद्योगिक विकास बैंक (IDBI), 1982 - भारतीय निर्यात-आयात बैंक (EXIM Bank), और 1987 - औद्योगिक और वित्तीय पुनर्निर्माण बोर्ड (BIFR)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p50_1_25",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Policy/Commission) -<br>List-II (Year)<br>A. National Agriculture Policy - 1. 2004<br>B. Marine Fisheries Policy - 2. 1978<br>C. New Foreign Trade Policy - 3. 2000<br>D. Seventh Finance Commission - 4. 2014",
+      "hi": "स्तंभ-क के साथ स्तंभ-ख को मिलाइए और नीचे दिए गए कूट की सहायता से सही उत्तर का चयन कीजिए -<br>स्तंभ - क - स्तंभ - ख<br>A. राष्ट्रीय कृषि नीति - 1. 2004<br>B. समुद्री मत्स्य नीति - 2. 1978<br>C. नवीन विदेशी व्यापार नीति - 3. 2000<br>D. सातवां वित्त आयोग - 4. 2014"
+    },
+    "options": {
+      "en": [
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-4, C-2, D-3",
+        "A-3, B-1, C-4, D-2"
+      ],
+      "hi": [
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-4, C-2, D-3",
+        "A-3, B-1, C-4, D-2"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The correct matches are: National Agriculture Policy (2000), Marine Fisheries Policy (2004), New Foreign Trade Policy (2014), and Seventh Finance Commission (1978).",
+      "hi": "सही सुमेलन इस प्रकार है: राष्ट्रीय कृषि नीति (2000), समुद्री मत्स्य नीति (2004), नवीन विदेशी व्यापार नीति (2014) तथा सातवां वित्त आयोग (1978)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p50_2_26",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II:<br>List-I -<br>List-II<br>A. Sarkaria Commission - 1. For reviewing the methodology of poverty measurement<br>B. C. Rangarajan Committee -<br>2. Infrastructure Financing<br>C. Parekh Committee -<br>3. Centre-State Relations<br>D. Narasimham Committee -<br>4. Banking Sector Reforms",
+      "hi": "सूची-I के साथ<br>सूची-II का मिलान करें-<br>सूची-I -<br>सूची-II<br>A. सरकारिया आयोग - 1. गरीबी की माप की कार्यप्रणाली की समीक्षा करने के लिए<br>B. सी.रंगराजन समिति -<br>2. इंफ्रास्ट्रक्चर फाइनेंसिंग<br>C. पारेख समिति -<br>3. केंद्र-राज्य संबंध<br>D. नरसिंहम समिति -<br>4. बैंकिंग क्षेत्र सुधार"
+    },
+    "options": {
+      "en": [
+        "A-3, B-1, C-2, D-4",
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-3, C-2, D-1",
+        "A-1, B-2, C-4, D-3",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "A-3, B-1, C-2, D-4",
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-3, C-2, D-1",
+        "A-1, B-2, C-4, D-3",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sarkaria Commission (Centre-State Relations), C. Rangarajan Committee (Poverty measurement methodology), Parekh Committee (Infrastructure Financing), and Narasimham Committee (Banking sector reforms).",
+      "hi": "सरकारिया आयोग (केंद्र-राज्य संबंध), सी.रंगराजन समिति (गरीबी माप की कार्यप्रणाली की समीक्षा), पारेख समिति (इंफ्रास्ट्रक्चर फाइनेंसिंग) तथा नरसिंहम समिति (बैंकिंग क्षेत्र सुधार) से संबंधित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p50_3_27",
+    "subject": "Economy",
+    "topic": "World Currencies & ISO Codes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "In which year was the new currency Euro introduced?",
+      "hi": "नई मुद्रा यूरो किस वर्ष में प्रारंभ की गई?"
+    },
+    "options": {
+      "en": [
+        "1996",
+        "1997",
+        "1998",
+        "1999"
+      ],
+      "hi": [
+        "1996",
+        "1997",
+        "1998",
+        "1999"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Euro was introduced as an accounting unit in January 1999 and came into physical circulation on January 1, 2002.",
+      "hi": "यूरो मुद्रा जनवरी 1999 से लेखा की इकाई के रूप में प्रचलन में आई और 1 जनवरी 2002 से यह वास्तव में चलन में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p50_4_28",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "By whom was the PURA (Providing Urban Amenities in Rural Areas) model proposed?",
+      "hi": "पुरा (ग्रामीण क्षेत्रों में नगरीय सुविधाएं प्रदान करना) प्रारूप किसके द्वारा प्रस्तावित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "A.P.J. Abdul Kalam",
+        "Manmohan Singh",
+        "Lal Krishna Advani",
+        "Rajiv Gandhi",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ए.पी.जे. अब्दुल कलाम",
+        "मनमोहन सिंह",
+        "लालकृष्ण आडवाणी",
+        "राजीव गांधी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "PURA stands for Providing Urban Amenities in Rural Areas. The concept was proposed by former President A.P.J. Abdul Kalam in his 'Vision 2020' document.",
+      "hi": "पुरा (PURA) का पूर्ण रूप 'Providing Urban Amenities in Rural Areas' है। इस मॉडल की अवधारणा पूर्व राष्ट्रपति ए.पी.जे. अब्दुल कलाम द्वारा 'विजन-2020' में प्रस्तावित की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p50_5_29",
+    "subject": "Economy",
+    "topic": "Nobel Prize & Science",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who received the Nobel Prize in Economics in 1998?",
+      "hi": "अर्थशास्त्र में सन् 1998 का नोबेल पुरस्कार किसे मिला?"
+    },
+    "options": {
+      "en": [
+        "Solow",
+        "Marshall",
+        "Amartya Sen",
+        "Paul Samuelson"
+      ],
+      "hi": [
+        "सोलो",
+        "मार्शल",
+        "अमर्त्य सेन",
+        "पाल सेम्युअल्शन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Amartya Sen was awarded the Nobel Prize in Economics in 1998 for his significant contributions to welfare economics.",
+      "hi": "अमर्त्य सेन को कल्याणकारी अर्थशास्त्र में उनके महत्वपूर्ण योगदान के लिए वर्ष 1998 का अर्थशास्त्र का नोबेल पुरस्कार प्रदान किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p51_1_30",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which of the following does the P.I.O. card scheme correspond to?<br>(i) It refers to people of Indian origin who reside abroad.<br>(ii) A visa is required for P.I.O. card holders.<br>(iii) It includes residents of Bangladesh and Pakistan.<br>(iv) They can obtain facilities for acquisition, rights, exchange, and sale of permanent property anywhere in India, including property related to agriculture and plants.",
+      "hi": "निम्नलिखित में पी.आई.ओ. कार्ड स्कीम किससे मेल खाती है?<br>(i) इसका अभिप्राय भारतीय मूल के उन लोगों से है, जो विदेश में आवास रखते हैं।<br>(ii) पी.आई.ओ. कार्ड रखने वालों के लिए वीजा जरूरी है।<br>(iii) इसमें बांग्लादेश और पाकिस्तान के निवासी शामिल हैं।<br>(iv) वे भारत में कहीं भी स्थायी संपत्ति की प्राप्ति, अधिकार, विनिमय और विक्रय की सुविधाएं प्राप्त कर सकते हैं, जिनमें कृषि और पौधे से संबद्ध संपत्ति भी शामिल है।"
+    },
+    "options": {
+      "en": [
+        "Only (i) and (ii)",
+        "Only (i), (ii) and (iii)",
+        "Only (i)",
+        "All four"
+      ],
+      "hi": [
+        "केवल (i) और (ii)",
+        "केवल (i), (ii) और (iii)",
+        "केवल (i)",
+        "सभी चारों"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The P.I.O. (Person of Indian Origin) card scheme corresponds only to the first statement. P.I.O. card holders do not require a visa to visit India, and citizens of Bangladesh and Pakistan are not eligible for the P.I.O. card. Furthermore, P.I.O. card holders cannot acquire agricultural or plantation properties in India.",
+      "hi": "पी.आई.ओ. (Person of Indian Origin) कार्ड स्कीम दिए गए विकल्पों में मात्र पहले विकल्प से मेल खाती है। पी.आई.ओ. कार्ड रखने वालों के लिए भारत आने के लिए वीजा की आवश्यकता नहीं होती है और बांग्लादेश तथा पाकिस्तान के नागरिकों को यह कार्ड आवंटित नहीं किया जाता है। साथ ही, पी.आई.ओ. कार्डधारी कृषि और पौधे से संबद्ध संपत्तियों को नहीं खरीद सकते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p51_2_31",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Operation Blackboard is a government scheme for:",
+      "hi": "ऑपरेशन ब्लैक बोर्ड (Operation Blackboard) सरकारी योजना है-"
+    },
+    "options": {
+      "en": [
+        "To stop the terror of extremism in Punjab",
+        "To improve the national programme of school education",
+        "To improve girls' school education",
+        "To encourage making adults literate"
+      ],
+      "hi": [
+        "पंजाब में उग्रवाद के आतंक को रोकने के लिए",
+        "विद्यालयी शिक्षा के राष्ट्रीय कार्यक्रम को सुधारने के लिए",
+        "लड़कियों की विद्यालयी शिक्षा को सुधारने के लिए",
+        "वयस्कों को साक्षर बनाने के लिए प्रोत्साहित करने के लिए"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Operation Blackboard was launched in 1987-88 to improve human and physical resources in primary schools across the country. A key component of this scheme was to ensure at least two large rooms and two teachers in every functioning school.",
+      "hi": "ऑपरेशन ब्लैक बोर्ड योजना देश के प्राथमिक विद्यालयों में उपलब्ध मानव संसाधनों एवं भौतिक संसाधनों में सुधार लाने हेतु वर्ष 1987-88 से प्रारंभ हुई थी। इस योजना का प्रमुख अंग प्रत्येक विद्यालय में कम-से-कम दो बड़े कमरों और दो शिक्षकों की व्यवस्था करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p51_3_32",
+    "subject": "Economy",
+    "topic": "Digital Payments & UPI Global",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of UPI?",
+      "hi": "UPI का विस्तृत रूप है -"
+    },
+    "options": {
+      "en": [
+        "Uninterrupted Payment Initiation",
+        "Uniform Payment Inception",
+        "Unified Payment Interface",
+        "United Payment Initiation"
+      ],
+      "hi": [
+        "अनइंटरप्टेड पेमेंट इनिशिएशन",
+        "यूनिफॉर्म पेमेंट इन्सेप्शन",
+        "यूनिफाइड पेमेंट इंटरफेस",
+        "यूनाइटेड पेमेंट इनिशिएशन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The full form of UPI is Unified Payment Interface. It is used for financial transactions.",
+      "hi": "UPI का विस्तृत रूप यूनिफाइड पेमेंट इंटरफेस (Unified Payment Interface) होता है। इसका उपयोग वित्तीय लेन-देन में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p51_4_33",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of CGTMSE?",
+      "hi": "सी.जी.टी.एम.एस.ई. का पूरा रूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "Credit Guarantee Fund Trust for Macro and Small Enterprises",
+        "Credit Guarantee Fund Trust for Medium and Small Enterprises",
+        "Credit Guarantee Fund Trust for Micro and Medium Enterprises",
+        "Credit Guarantee Fund Trust for Micro and Small Enterprises"
+      ],
+      "hi": [
+        "क्रेडिट गारंटी फंड ट्रस्ट फॉर मैक्रो एंड स्मॉल एंटरप्राइजेज",
+        "क्रेडिट गारंटी फंड ट्रस्ट फॉर मीडियम एंड स्मॉल एंटरप्राइजेज",
+        "क्रेडिट गारंटी फंड ट्रस्ट फॉर माइक्रो एंड मीडियम एंटरप्राइजेज",
+        "क्रेडिट गारंटी फंड ट्रस्ट फॉर माइक्रो एंड स्मॉल एंटरप्राइजेज"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The full form of CGTMSE is Credit Guarantee Fund Trust for Micro and Small Enterprises. It was established by the Government of India and SIDBI to facilitate credit flow to the micro and small enterprise sector.",
+      "hi": "सी.जी.टी.एम.एस.ई. का पूरा रूप क्रेडिट गारंटी फंड ट्रस्ट फॉर माइक्रो एंड स्मॉल एंटरप्राइजेज है। इसे भारत सरकार और सिडबी (SIDBI) द्वारा सूक्ष्म एवं लघु उद्यम क्षेत्र को ऋण प्रवाह सुगम बनाने के लिए स्थापित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
