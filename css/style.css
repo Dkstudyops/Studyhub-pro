@@ -280,50 +280,72 @@ body.in-test .bottom-nav { display: none; }
   line-height: 1.35;
 }
 
-/* --- Rich 360° Editorial Solution Cards --- */
+/* --- Eye-Friendly Calm Slate Editorial Solution Cards (Original v6.2 Look Restored) --- */
 .exp-box {
   display: none;
   background: transparent !important;
   border: none !important;
   padding: 0 !important;
   margin-top: 12px;
+  color: var(--muted);
 }
 .sol-ans-box {
-  background: rgba(59, 130, 246, 0.1);
-  border: 1px solid rgba(59, 130, 246, 0.3);
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
   color: var(--text);
-  padding: 10px 12px;
-  border-radius: 10px;
-  font-size: 12.5px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 12px;
   margin-bottom: 8px;
   line-height: 1.5;
 }
 .sol-sec {
   margin-top: 8px;
-  padding: 10px 12px;
-  border-radius: 10px;
-  font-size: 12.5px;
-  line-height: 1.55;
+  padding: 9px 10px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+  background: var(--surface-2);
+  color: var(--muted);
   border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
   white-space: pre-line;
 }
 .sol-sec-title {
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.4px;
-  margin-bottom: 5px;
+  margin-bottom: 4px;
   display: block;
 }
-.sol-why-ok { background: rgba(16, 185, 129, 0.08); border-color: rgba(16, 185, 129, 0.3); }
+.sol-why-ok {
+  border-color: rgba(16, 185, 129, 0.28);
+  border-left-color: var(--green);
+}
 .sol-why-ok .sol-sec-title { color: var(--green); }
-.sol-why-bad { background: rgba(239, 68, 68, 0.08); border-color: rgba(239, 68, 68, 0.3); }
+.sol-why-bad {
+  border-color: rgba(239, 68, 68, 0.28);
+  border-left-color: var(--red);
+}
 .sol-why-bad .sol-sec-title { color: var(--red); }
-.sol-takeaway { background: rgba(59, 130, 246, 0.08); border-color: rgba(59, 130, 246, 0.3); }
+.sol-takeaway {
+  border-color: rgba(59, 130, 246, 0.28);
+  border-left-color: var(--primary);
+}
 .sol-takeaway .sol-sec-title { color: var(--primary); }
-.sol-dyk { background: rgba(245, 158, 11, 0.08); border-color: rgba(245, 158, 11, 0.3); }
+.sol-dyk {
+  border-color: rgba(245, 158, 11, 0.28);
+  border-left-color: var(--amber);
+}
 .sol-dyk .sol-sec-title { color: var(--amber); }
-.sol-hi-sub { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--border); color: var(--muted); font-size: 12px; }
+.sol-hi-sub {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
 
 /* --- Clean Primary Source Pill & Popup --- */
 .src-pill {
