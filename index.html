@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>StudyHub Pro — Smart Exam & Subject Portal</title>
-  <link rel="stylesheet" href="css/style.css?v=7.0" />
+  <link rel="stylesheet" href="css/style.css?v=7.1" />
+  <link rel="stylesheet" href="css/solution-theme.css?v=1.0" />
 </head>
 <body>
 
@@ -161,11 +162,8 @@
       <p id="topic-subheading">Select a subject to explore chronological chapters & 25-Q Part sets</p>
     </div>
     <input type="text" class="search-box" id="topic-search" placeholder="Search subject, sub-subject or chapter..." onkeyup="renderTopicHub()" />
-    <!-- Horizontal Sub-Subject Chips (MockMatrix-Style) -->
     <div class="chip-scroll" id="topic-sub-chips" style="display:none;"></div>
-    <!-- Horizontal Exam Filter Chips -->
     <div class="chip-scroll chip-scroll-sm" id="topic-exam-chips" style="display:none;"></div>
-    <!-- Chapter Action Banner (shown in Part Sets view) -->
     <div id="topic-parts-header" style="display:none;"></div>
     <div id="topic-list"></div>
   </section>
@@ -290,7 +288,7 @@
     <div id="calc-breakdown"></div>
   </section>
 
-  <!-- VIEW 6: ADMIN DATA MERGER (BULK QUESTION APPENDER) -->
+  <!-- VIEW 6: ADMIN DATA MERGER -->
   <section class="view" id="view-merger">
     <div class="crumb-bar">
       <button class="back-pill" onclick="goBackOneStep()">← Back</button>
@@ -300,24 +298,19 @@
       <h2>🛠️ Admin Data Merger</h2>
       <p>Safely merge new AI-generated questions into your existing bank without losing old data</p>
     </div>
-
     <div class="card-box">
       <div style="display:flex; justify-content:space-between; align-items:center;">
         <span class="cfg-label" style="margin:0;">Current Live Bank Size</span>
         <strong style="color:var(--primary); font-size:13px;" id="merger-cur-cnt">0 Questions</strong>
       </div>
-
       <span class="cfg-label">Paste New Question Array / Code From AI</span>
       <textarea class="calc-area" id="merger-input" style="min-height:150px;" placeholder="Paste the new [{ id: '...', subject: '...', ... }] or window.MASTER_QUESTIONS = [...] code generated from your PDF here..."></textarea>
-
       <div class="merge-status" id="merger-status"></div>
-
       <div style="display:flex; gap:8px; margin-top:12px;">
         <button class="btn btn-pri" style="flex:1;" onclick="processAndDownloadMerge()">Merge & Download questions.js</button>
         <button class="btn btn-sec" onclick="document.getElementById('merger-input').value=''; document.getElementById('merger-status').style.display='none';">Clear</button>
       </div>
     </div>
-
     <div class="card-box" style="font-size:12px; color:var(--muted); line-height:1.55;">
       <strong style="color:var(--text); display:block; margin-bottom:4px;">📌 How to update GitHub in 30 seconds:</strong>
       1. Upload your PYQ PDF in Gemini chat and copy the generated code.<br>
@@ -326,7 +319,7 @@
     </div>
   </section>
 
-  <!-- VIEW 7: CBT QUIZ ENGINE (WITH 1-STEP BACK + LIVE SESSION PERSISTENCE) -->
+  <!-- VIEW 7: CBT QUIZ ENGINE -->
   <section class="view" id="view-quiz">
     <div class="q-topbar">
       <div style="display:flex; align-items:center; gap:6px; flex-shrink:0;">
@@ -505,7 +498,7 @@
   <button class="nav-item" id="nav-analytics" onclick="navigateTo('analytics')"><span>📈</span>Stats</button>
 </nav>
 
-<!-- MODULAR SCRIPTS (manifest.js + subject packs load dynamically in app.js) -->
+<!-- MODULAR SCRIPTS -->
 <script src="js/config.js"></script>
 <script src="js/app.js?v=7.0"></script>
 </body>
