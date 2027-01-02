@@ -1,0 +1,30 @@
+/* === SOLUTION THEME 1: OBSIDIAN EDITORIAL (CALM BOOK-GRADE READING) === */
+.exp-box { display: none; background: transparent !important; border: none !important; padding: 0 !important; margin-top: 14px; }
+.sol-ans-box { background: rgba(16, 185, 129, 0.10); border: 1px solid rgba(16, 185, 129, 0.28); color: #dbeafe; padding: 10px 12px; border-radius: 10px; font-size: 12.5px; margin-bottom: 10px; line-height: 1.55; }
+body.light .sol-ans-box { background: rgba(16, 185, 129, 0.08); color: #0f172a; }
+.sol-sec { margin-top: 10px; padding: 12px 13px; border-radius: 11px; font-size: 12.8px; line-height: 1.68; letter-spacing: 0.01em; background: #141c2c; color: #9fb0c6; border: 1px solid rgba(148, 163, 184, 0.13); border-left: 3px solid #60a5fa; white-space: pre-line; }
+body.light .sol-sec { background: #f8fafc; color: #475569; border-color: #e2e8f0; }
+.sol-sec b, .sol-sec strong { color: #d5e0ee; font-weight: 600; }
+body.light .sol-sec b, body.light .sol-sec strong { color: #0f172a; }
+.sol-sec-title { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(148, 163, 184, 0.12); display: block; }
+.sol-why-ok { border-left-color: #34d399; }
+.sol-why-ok .sol-sec-title { color: #34d399; }
+.sol-why-bad { border-left-color: #f87171; }
+.sol-why-bad .sol-sec-title { color: #f87171; }
+.sol-takeaway { border-left-color: #60a5fa; }
+.sol-takeaway .sol-sec-title { color: #60a5fa; }
+.sol-dyk { border-left-color: #fbbf24; }
+.sol-dyk .sol-sec-title { color: #fbbf24; }
+body.light .sol-why-ok .sol-sec-title { color: #059669; }
+body.light .sol-why-bad .sol-sec-title { color: #dc2626; }
+body.light .sol-takeaway .sol-sec-title { color: #2563eb; }
+body.light .sol-dyk .sol-sec-title { color: #d97706; }
+.sol-sec .sol-bullet-row { margin-bottom: 8px; line-height: 1.68; }
+.sol-sec .sol-sub { background: rgba(15, 23, 42, 0.48); border-radius: 8px; padding: 10px 12px; margin-top: 10px; }
+body.light .sol-sec .sol-sub { background: #ffffff; border: 1px solid #e2e8f0; }
+.sol-sec .sol-trap-head { color: #d5e0ee; }
+.sol-sec .sol-trap-item { color: #9fb0c6; opacity: 1; }
+body.light .sol-sec .sol-trap-head { color: #0f172a; }
+body.light .sol-sec .sol-trap-item { color: #475569; }
+.sol-hi-sub { margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgba(148, 163, 184, 0.22); color: #97a8bf; font-size: 12.6px; }
+body.light .sol-hi-sub { color: #475569; border-top-color: #cbd5e1; }
