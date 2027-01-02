@@ -1,0 +1,176 @@
+{
+  "History": {
+    "Ancient": [
+      "Pre-History & Stone Age",
+      "Indus Valley Civilization",
+      "Vedic & Later Vedic Period",
+      "Buddhism & Jainism",
+      "Mahajanapadas & Rise of Magadha",
+      "Mauryan Empire",
+      "Post-Mauryan Period",
+      "Gupta & Post-Gupta Period",
+      "South Indian & Regional Dynasties",
+      "Ancient Literature, Philosophy & Foreign Travellers",
+      "Ancient Art, Architecture & Inscriptions"
+    ],
+    "Medieval": [
+      "Early Medieval India & Arab-Turk Invasions",
+      "Delhi Sultanate",
+      "Sultanate Administration, Economy & Culture",
+      "Vijayanagara & Bahmani Kingdoms",
+      "Bhakti & Sufi Movements",
+      "Mughal Empire (Babur to Aurangzeb)",
+      "Sher Shah Suri & Sur Dynasty",
+      "Mughal Administration, Art & Literature",
+      "Maratha Empire & Sikh Gurus",
+      "Later Mughals & Regional States"
+    ],
+    "Modern": [
+      "Advent of Europeans & British Expansion",
+      "British Economic & Land Revenue Policies",
+      "Peasant, Tribal & Civil Uprisings",
+      "Revolt of 1857",
+      "Socio-Religious Reform Movements",
+      "Education, Press & Literature in British India",
+      "Governor-Generals, Viceroys & Constitutional Acts",
+      "INC Formation, Moderates & Extremists (1885-1915)",
+      "Revolutionary Movements (India & Abroad)",
+      "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
+      "Civil Disobedience & Round Table Conferences (1930-1939)",
+      "Quit India, INA & Independence (1940-1947)",
+      "Bihar in Freedom Struggle & State Formation"
+    ]
+  },
+  "Polity": [
+    "Historical Background & Making of Constitution",
+    "Salient Features, Preamble & Union Territory",
+    "Citizenship",
+    "Fundamental Rights",
+    "Directive Principles (DPSP) & Fundamental Duties",
+    "Union Executive (President, PM & Council of Ministers)",
+    "Parliament & Legislative Procedures",
+    "State Government (Governor, CM & Legislature)",
+    "Judiciary (Supreme Court & High Courts)",
+    "Centre-State Relations & Emergency Provisions",
+    "Panchayati Raj & Urban Local Bodies",
+    "Constitutional & Non-Constitutional Bodies",
+    "Constitutional Amendments, Schedules & Official Language",
+    "Elections, Political Parties & Anti-Defection"
+  ],
+  "Geography": {
+    "Indian": [
+      "India: Size, Location, Borders & Coastline",
+      "Physiographic Divisions (Himalayas, Plains, Plateau & Islands)",
+      "Indian Drainage System (Rivers, Lakes & Waterfalls)",
+      "Indian Climate & Monsoon",
+      "Soils & Natural Vegetation (Forests)",
+      "Indian Agriculture, Crops & Irrigation",
+      "Minerals, Energy & Industrial Regions",
+      "Transport, Ports & Communication",
+      "Census, Population & Tribes of India",
+      "National Parks, Biosphere & Wildlife Sanctuaries",
+      "Bihar Geography (Rivers, Soils, Districts & Parks)"
+    ],
+    "World": [
+      "Continents, Countries, Capitals & Borders",
+      "World Mountains, Plateaus, Plains & Deserts",
+      "World Rivers, Lakes, Straits & Canals",
+      "Oceans, Seas & Ocean Currents",
+      "World Climate Regions & Biomes",
+      "World Minerals, Industries & Agriculture",
+      "World Population, Tribes & Transport"
+    ],
+    "Physical & Env": [
+      "Universe & Solar System",
+      "Earth: Latitudes, Longitudes & Motions",
+      "Geomorphology (Rocks, Earthquakes, Volcanoes & Plate Tectonics)",
+      "Atmosphere, Winds, Cyclones & Clouds",
+      "Ecology, Ecosystems & Food Chains",
+      "Biodiversity, Conservation & Wetlands (Ramsar)",
+      "Environmental Pollution, Climate Change & Conventions"
+    ]
+  },
+  "Economy": [
+    "Basic Economic Concepts & Sectors of Economy",
+    "National Income (GDP, GNP, NNP & Per Capita Income)",
+    "Economic Planning, Five-Year Plans & NITI Aayog",
+    "Money, Banking & RBI Monetary Policy",
+    "Inflation, Price Indices (CPI/WPI) & Business Cycles",
+    "Union Budget, Fiscal Policy & Taxation (GST)",
+    "Financial Markets, SEBI & Capital Market",
+    "Poverty, Unemployment & Human Development (HDI)",
+    "Agriculture, MSP & Rural Development",
+    "Industry, MSMEs, PSUs & Infrastructure",
+    "Foreign Trade, Balance of Payments & International Organizations",
+    "Government Schemes, Economic Survey & Bihar Economy"
+  ],
+  "Science": {
+    "Physics": [
+      "Units, Measurement & Scientific Instruments",
+      "Mechanics, Motion, Force & Gravitation",
+      "Work, Energy, Power & Properties of Matter",
+      "Heat & Thermodynamics",
+      "Waves & Sound",
+      "Optics (Light, Mirrors & Lenses)",
+      "Electricity & Magnetism",
+      "Modern Physics, Radioactivity & Nuclear Energy",
+      "Electronics, Semiconductors & Communication",
+      "Physics in Everyday Life & Famous Scientists"
+    ],
+    "Chemistry": [
+      "Matter, States & Atomic Structure",
+      "Periodic Table & Chemical Bonding",
+      "Chemical Reactions, Solutions & Catalysts",
+      "Acids, Bases, Salts & pH Scale",
+      "Metals, Non-Metals, Alloys & Metallurgy",
+      "Carbon, Fuels & Organic Chemistry",
+      "Polymers, Plastics, Fibres & Explosives",
+      "Chemistry in Everyday Life (Soaps, Drugs, Fertilizers & Food)",
+      "Environmental & Atmospheric Chemistry",
+      "Nuclear Chemistry & Isotopes"
+    ],
+    "Biology": [
+      "Cell Biology, Tissues & Biomolecules",
+      "Classification & Diversity of Living Organisms",
+      "Plant Morphology, Physiology & Photosynthesis",
+      "Human Digestive System & Nutrition (Vitamins & Minerals)",
+      "Human Circulatory & Respiratory Systems",
+      "Human Nervous, Endocrine & Excretory Systems",
+      "Human Skeletal, Muscular & Reproductive Systems",
+      "Human Diseases, Immunity & Vaccines",
+      "Genetics, Heredity & Evolution",
+      "Biotechnology & Microorganisms",
+      "Ecology, Agriculture & Applied Biology"
+    ],
+    "Space & Tech": [
+      "Indian Space Programme (ISRO Missions & Launch Vehicles)",
+      "Defence Technology & DRDO Missiles",
+      "Nuclear & Energy Technology",
+      "Information Technology, Computers & AI",
+      "Emerging Tech & Scientific Institutions"
+    ]
+  },
+  "Current Affairs": [
+    "National Affairs & Government Schemes",
+    "Bihar Current Affairs & State Schemes",
+    "International Affairs, Summits & Organizations",
+    "Awards, Honours & Appointments",
+    "Sports & Tournaments",
+    "Reports, Indices & Rankings",
+    "Science, Defence, Books & Important Days"
+  ],
+  "English Language": [
+    "Grammar & Error Spotting",
+    "Vocabulary (Synonyms, Antonyms & One-Word)",
+    "Idioms, Phrases & Fill in the Blanks",
+    "Sentence Improvement & Voice/Narration",
+    "Reading Comprehension & Cloze Test"
+  ],
+  "Hindi Language": [
+    "हिन्दी व्याकरण (संधि, समास, कारक व वाच्य)",
+    "शब्द भंडार (पर्यायवाची, विलोम व अनेकार्थी)",
+    "मुहावरे, लोकोक्तियाँ व वाक्यांश के लिए एक शब्द",
+    "वर्तनी व वाक्य शुद्धि",
+    "अपठित गद्यांश व हिन्दी साहित्य"
+  ]
+}
