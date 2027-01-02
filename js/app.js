@@ -1,11 +1,17 @@
 const CFG = window.APP_CONFIG || {};
 
-// --- MODULAR SHARD & MANIFEST ENGINE (v6.2) ---
+// --- MODULAR SHARD & MANIFEST ENGINE (v7.0 Premium UX) ---
 let MANIFEST = window.DATA_MANIFEST || null;
 const LOADED_SHARDS = new Set();
 const FULL_Q_MAP = new Map();
 let META_ITEMS = [];
 let isStartingQuiz = false;
+
+const PART_SIZE = 25;
+const LIVE_UI_KEY = 'sh7_ui_state';
+const LIVE_QUIZ_KEY = 'sh7_active_quiz';
+const Q_STATUS_KEY = 'sh7_q_status';
+const PART_PROG_KEY = 'sh7_part_progress';
 
 let appLang = localStorage.getItem('sh5_lang') || 'both';
 let userName = localStorage.getItem('sh5_user') || 'Aspirant';
@@ -13,27 +19,45 @@ let savedIds = JSON.parse(localStorage.getItem('sh5_saved') || '[]');
 let stats = JSON.parse(localStorage.getItem('sh5_stats') || '{"attempted":0,"correct":0}');
 let subStats = JSON.parse(localStorage.getItem('sh5_sub_stats') || '{}');
 let testHistory = JSON.parse(localStorage.getItem('sh5_history') || '[]');
+let qStatusMap = JSON.parse(localStorage.getItem(Q_STATUS_KEY) || '{}');
+let partProgress = JSON.parse(localStorage.getItem(PART_PROG_KEY) || '{}');
 let activeTarget = JSON.parse(localStorage.getItem('sh5_target') || '{"exam":"BPSC","sub":"Combined, ASO, AEDO & Commission Exams","icon":"🏛️"}');
 
+// --- NAVIGATION STACK & SCREEN STATE (1-STEP BACK + REFRESH PERSISTENCE) ---
+let currentTab = 'home';
+let navStack = [];
+let isRestoringNav = false;
+
 let taxLevel = 1, selBoard = null, selExam = null, selStage = null;
-let selectedTopicSubject = null;
+let topicState = {
+  view: 'subjects',   // 'subjects' | 'chapters' | 'parts'
+  subjectId: null,
+  subjectName: '',
+  subChip: 'ALL',
+  examChip: 'ALL',
+  chapter: null
+};
+let savedSubTab = 'saved'; // 'saved' | 'mistakes'
+
 let currentFilter = { modeType: 'all', title: 'Daily Mixed Booster' };
 let quizMode = 'practice', cfgCount = 'all', cfgPos = 1, cfgNeg = 0.33;
 let activePos = 1, activeNeg = 0.33, lastShareText = '';
 let calcPos = 2, calcNeg = 0.5;
 let activeQs = [], curIdx = 0, answers = [], visited = [], markedReview = [];
+let activePartKey = null;
 let totalTimeSec = 0, timerSec = 0, timerId = null, lastResultData = [], currentSolFilter = 'all';
 let selectedReportIssue = 'Wrong Answer Key';
 
 const OPT_TAGS = ['A', 'B', 'C', 'D', 'E'];
 const getOptTag = (i) => OPT_TAGS[i] || String.fromCharCode(65 + i);
 const escJs = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+const escHtml = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const getTxt = (v) => !v ? '' : (typeof v === 'string' ? v : (v[appLang] || v.en || v.hi || ''));
 const getPlainTxt = (v) => cleanOptionDisplayText(getTxt(v).replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').trim());
 const getOpts = (v) => !v ? [] : (Array.isArray(v) ? v : (v[appLang] || v.en || v.hi || []));
 
-// --- HIDE SPOILER TAGS ([BPSC Starred (*) — Flawed Options]) FROM QUESTIONS & OPTIONS ---
+// --- SPOILER STRIPPER ---
 function cleanOptionDisplayText(raw) {
   if (!raw) return '';
   let s = String(raw);
@@ -151,7 +175,249 @@ async function loadAllShardsForAdmin() {
   await ensureShardsLoaded(MANIFEST.shards.map(s => s.file));
 }
 
-// --- CLEAN QUESTION FORMATTER (FIXES STATEMENT / A-R / MATCH QUESTIONS + DUPLICATE OPTIONS) ---
+// --- LIVE SESSION & NAVIGATION STATE SNAPSHOTS ---
+function getCurrentSnapshot() {
+  return {
+    tab: currentTab,
+    tax: {
+      level: taxLevel,
+      boardId: selBoard ? selBoard.id : null,
+      examId: selExam ? selExam.id : null,
+      stage: selStage || null
+    },
+    topic: { ...topicState },
+    savedSubTab
+  };
+}
+
+function snapshotsEqual(a, b) {
+  if (!a || !b) return false;
+  return JSON.stringify(a) === JSON.stringify(b);
+}
+
+function saveUiState() {
+  try {
+    const payload = {
+      current: getCurrentSnapshot(),
+      navStack: navStack.slice(-25),
+      ts: Date.now()
+    };
+    localStorage.setItem(LIVE_UI_KEY, JSON.stringify(payload));
+  } catch (_) {}
+}
+
+function saveActiveQuizState(inQuizFlag = null) {
+  try {
+    if (!activeQs.length) return;
+    const inQuiz = inQuizFlag !== null ? inQuizFlag : (currentTab === 'quiz');
+    const payload = {
+      activeIds: activeQs.map(q => q.id),
+      shards: Array.from(new Set(activeQs.map(q => {
+        const meta = META_ITEMS.find(m => m.id === q.id);
+        return (meta && meta.shard) || '';
+      }).filter(Boolean))),
+      curIdx,
+      answers,
+      visited,
+      markedReview,
+      quizMode,
+      currentFilter,
+      cfgPos,
+      cfgNeg,
+      totalTimeSec,
+      timerSec,
+      partKey: activePartKey,
+      inQuiz,
+      ts: Date.now()
+    };
+    localStorage.setItem(LIVE_QUIZ_KEY, JSON.stringify(payload));
+
+    if (activePartKey) {
+      const attemptedCnt = answers.filter(a => a !== null).length;
+      if (attemptedCnt > 0) {
+        const existing = partProgress[activePartKey];
+        if (!existing || existing.status !== 'done') {
+          partProgress[activePartKey] = {
+            status: 'in_progress',
+            attempted: attemptedCnt,
+            total: activeQs.length,
+            updatedAt: Date.now()
+          };
+          localStorage.setItem(PART_PROG_KEY, JSON.stringify(partProgress));
+        }
+      }
+    }
+  } catch (_) {}
+}
+
+function clearActiveQuizFlag() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(LIVE_QUIZ_KEY) || 'null');
+    if (saved) {
+      saved.inQuiz = false;
+      localStorage.setItem(LIVE_QUIZ_KEY, JSON.stringify(saved));
+    }
+  } catch (_) {}
+}
+
+function applySnapshot(snap) {
+  if (!snap) return;
+  clearInterval(timerId);
+
+  const tx = snap.tax || {};
+  taxLevel = tx.level || 1;
+  selBoard = tx.boardId ? ((CFG.boards || []).find(b => b.id === tx.boardId) || null) : null;
+  selExam = (selBoard && tx.examId) ? ((selBoard.exams || []).find(e => e.id === tx.examId) || null) : null;
+  selStage = tx.stage || null;
+
+  topicState = {
+    view: (snap.topic && snap.topic.view) || 'subjects',
+    subjectId: (snap.topic && snap.topic.subjectId) || null,
+    subjectName: (snap.topic && snap.topic.subjectName) || '',
+    subChip: (snap.topic && snap.topic.subChip) || 'ALL',
+    examChip: (snap.topic && snap.topic.examChip) || 'ALL',
+    chapter: (snap.topic && snap.topic.chapter) || null
+  };
+
+  savedSubTab = snap.savedSubTab || 'saved';
+  const tab = snap.tab || 'home';
+  currentTab = tab;
+
+  document.body.classList.toggle('in-test', tab === 'quiz' || tab === 'result');
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+
+  const viewEl = document.getElementById(`view-${tab}`);
+  if (viewEl) viewEl.classList.add('active');
+  const navEl = document.getElementById(`nav-${tab}`);
+  if (navEl) navEl.classList.add('active');
+
+  if (tab === 'home') renderHomeDashboard();
+  else if (tab === 'exams') renderTaxonomy();
+  else if (tab === 'topics') renderTopicHub();
+  else if (tab === 'customize') renderCustomizeList();
+  else if (tab === 'saved') renderSaved();
+  else if (tab === 'analytics') updateStatsUI();
+
+  window.scrollTo(0, 0);
+  saveUiState();
+}
+
+function pushCurrentToStack() {
+  if (isRestoringNav) return;
+  const snap = getCurrentSnapshot();
+  if (snap.tab === 'quiz' || snap.tab === 'result') return;
+  if (!navStack.length || !snapshotsEqual(navStack[navStack.length - 1], snap)) {
+    navStack.push(snap);
+    if (navStack.length > 30) navStack.shift();
+  }
+  try {
+    window.history.pushState({ shNav: true, depth: navStack.length }, '');
+  } catch (_) {}
+}
+
+function navigateTo(tab, opts = {}) {
+  if (opts.resetStack) {
+    navStack = [];
+    if (currentTab === 'quiz') clearActiveQuizFlag();
+  } else if (!opts.skipPush && currentTab !== tab) {
+    pushCurrentToStack();
+  }
+  clearInterval(timerId);
+  currentTab = tab;
+
+  document.body.classList.toggle('in-test', tab === 'quiz' || tab === 'result');
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  const viewEl = document.getElementById(`view-${tab}`);
+  if (viewEl) viewEl.classList.add('active');
+  const nb = document.getElementById(`nav-${tab}`);
+  if (nb) nb.classList.add('active');
+
+  if (tab === 'saved') renderSaved();
+  if (tab === 'analytics') updateStatsUI();
+  if (tab === 'home') renderHomeDashboard();
+  if (tab === 'topics') renderTopicHub();
+  if (tab === 'exams') renderTaxonomy();
+  if (tab === 'customize') renderCustomizeList();
+
+  window.scrollTo(0, 0);
+  saveUiState();
+}
+
+function switchTab(tab) {
+  navigateTo(tab);
+}
+
+function goBackOneStep(fromPopState = false) {
+  if (currentTab === 'quiz') {
+    exitQuiz(fromPopState);
+    return;
+  }
+
+  if (currentTab === 'topics' && !navStack.length) {
+    if (topicState.view === 'parts') {
+      topicState.view = 'chapters';
+      topicState.chapter = null;
+      renderTopicHub();
+      saveUiState();
+      return;
+    }
+    if (topicState.view === 'chapters') {
+      topicState.view = 'subjects';
+      topicState.subjectId = null;
+      topicState.subjectName = '';
+      renderTopicHub();
+      saveUiState();
+      return;
+    }
+  }
+
+  if (navStack.length > 0) {
+    const prev = navStack.pop();
+    isRestoringNav = true;
+    applySnapshot(prev);
+    isRestoringNav = false;
+    return;
+  }
+
+  if (currentTab !== 'home') {
+    navigateTo('home', { resetStack: true });
+  }
+}
+
+window.addEventListener('popstate', () => {
+  if (document.getElementById('config-modal')?.classList.contains('open')) {
+    closeModal();
+    return;
+  }
+  if (document.getElementById('report-modal')?.classList.contains('open')) {
+    closeReportModal();
+    return;
+  }
+  const srcMod = document.getElementById('source-modal');
+  if (srcMod && srcMod.classList.contains('open')) {
+    closeSourceModal();
+    return;
+  }
+  if (currentTab !== 'home') {
+    goBackOneStep(true);
+  }
+});
+
+// Auto-save live state right before refresh / Desktop Mode switch!
+window.addEventListener('pagehide', () => {
+  saveUiState();
+  if (currentTab === 'quiz' && activeQs.length) saveActiveQuizState(true);
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') {
+    saveUiState();
+    if (currentTab === 'quiz' && activeQs.length) saveActiveQuizState(true);
+  }
+});
+
+// --- CLEAN QUESTION FORMATTER ---
 function formatQuestionText(raw, optList = null) {
   if (!raw) return '';
   let s = String(optList ? stripDuplicateOptionsFromStem(raw, optList) : raw)
@@ -218,16 +484,6 @@ function getDualQuestionHtml(v, optsObj = null) {
   return formatQuestionText(v[appLang] || v.en || v.hi || '', activeOpts);
 }
 
-function getDualHtml(v) {
-  if (!v) return '';
-  if (typeof v === 'string') return v;
-  if (appLang === 'both') {
-    if (v.en && v.hi) return `<div class="lang-en">${v.en}</div><div class="lang-hi">${v.hi}</div>`;
-    return v.en || v.hi || '';
-  }
-  return v[appLang] || v.en || v.hi || '';
-}
-
 function ensureSolutionStyles() {
   if (document.getElementById('sh-sol-editorial-styles')) return;
   const style = document.createElement('style');
@@ -285,7 +541,7 @@ function beautifySolutionText(raw) {
 
   if (!hasRichStructure) {
     s = s.replace(
-      /\s*(?:;\s*|\|\s*|\s+)(?=(?:Options?\s+\(?[A-E]|विकल्प\s*\(?[A-Eक-ङa-e]|Statement\s+\d|कथन\s+\d|Note:|नोट:|Exception:|अपवाद:|Formula:|सूत्र:|⚡|⚠️|🎯))/gi,
+      /\s*(?:;\s*|\|\s*|\s+)(?=(?:Options?\s+\(?[A-E]\)?(?:\s*\([^)]+\))?\s*:|विकल्प\s*\(?[A-Eक-ङa-e]\)?(?:\s*\([^)]+\))?\s*:|Statement\s+\d|कथन\s+\d|Note:|नोट:|Exception:|अपवाद:|Formula:|सूत्र:|⚡|⚠️|🎯))/gi,
       '\n• '
     );
     if (!s.includes('\n') && s.length > 150) {
@@ -320,7 +576,7 @@ function beautifySolutionText(raw) {
     let body = txt;
     if (!/^<(?:b|strong)>/i.test(body)) {
       body = body.replace(
-        /^((?:Options?\s+\(?[A-E](?:\s*(?:&|and)\s*\(?[A-E]\)?)?\)?(?:\s*\([^)]+\))?|विकल्प\s*\(?[A-Eक-ङa-e](?:\s*(?:एवं|व|&)\s*\(?[A-Eक-ङa-e]\)?)?\)?(?:\s*\([^)]+\))?|Statement\s+\d+|कथन\s+\d+|Concept|अवधारणा|Mechanism\s*\/\s*Key\s*Facts|प्रक्रिया\s*\/\s*मुख्य\s*तथ्य|Definition|परिभाषा|Revision|रिवीज़न|Formula|सूत्र|Note|नोट|Exception|अपवाद|Memory\s*Hook|मेमोरी\s*हुक|Bonus\s*PYQ|बोनस\s*PYQ|Latest\s*Update|ताज़ा\s*अपडेट)\s*:)/i,
+        /^((?:Options?\s+\(?[A-E](?:\s*(?:&|and)\s*\(?[A-E]\)?)?\)?(?:\s*\([^)]+\))?|विकल्प\s*\(?[A-Eक-ङa-e](?:\s*(?:एवं|व|&)\s*\(?[A-Eक-ङa-e]\)?)?\)?(?:\s*\([^)]+\))?|Statement\s+\d+|कथन\s+\d+|Concept|अवधारणा|Mechanism\s*\/\s*Key\s*Facts|प्रक्रिया\s*\/\s*मुख्य\s*तथ्य|Definition|परिभाषा|Revision|रिवीज़न|Formula|सूत्र|Note|नोट|Exception|अपवाद|Memory\s*Hook|मेमोरी\s*हुक|Bonus\s*PYQ|बोनस\s*PYQ|Latest\s*Official\s*Update(?:\s*\([^)]+\))?|ताज़ा\s*आधिकारिक\s*आँकड़ा(?:\s*\([^)]+\))?)\s*:)/i,
         '<b>$1</b>'
       );
     }
@@ -472,7 +728,7 @@ function getDualOptHtml(optsObj, idx) {
   return `<span>${cleanOptionDisplayText(arr[idx] || '')}</span>`;
 }
 
-// --- CLEAN PRIMARY SOURCE LOGIC ---
+// --- PRIMARY SOURCE & STRICT EXAM MATCHING ---
 function getPrimarySource(q) {
   if (q.source && typeof q.source === 'object') {
     return {
@@ -498,7 +754,6 @@ function getPrimarySource(q) {
   };
 }
 
-// --- STRICT EXAM CONFIG MATCHING (NO CROSS-EXAM LEAKAGE) ---
 function findExamConfig(examKey) {
   const key = String(examKey || '').toLowerCase().trim();
   if (!key) return null;
@@ -519,7 +774,7 @@ function findExamConfig(examKey) {
 
 function matchesExamConfig(q, examKey) {
   const key = String(examKey || '').toLowerCase().trim();
-  if (!key) return false;
+  if (!key || key === 'all') return true;
 
   const primaryExam = String(getPrimarySource(q).exam || '').toLowerCase().trim();
   const examObj = findExamConfig(examKey);
@@ -538,11 +793,23 @@ function matchesExamConfig(q, examKey) {
   return primaryExam.includes(key);
 }
 
+function getAllConfiguredExams() {
+  const list = [];
+  (CFG.boards || []).forEach(b => {
+    (b.exams || []).forEach(e => list.push(e));
+  });
+  return list;
+}
+
+function getMistakeIds() {
+  return Object.keys(qStatusMap).filter(id => qStatusMap[id] === 'wrong');
+}
+
 function getSourceBadgeHtml(q) {
   const s = getPrimarySource(q);
   const shortLabel = [s.exam, q.year || s.date].filter(Boolean).join(' ');
   const safeId = escJs(q.id || '');
-  return `<button type="button" class="src-pill" onclick="openSourceModal('${safeId}')"><span>${shortLabel || 'PYQ'}</span><span class="src-pill-ico">ⓘ</span></button>`;
+  return `<button type="button" class="src-pill" onclick="openSourceModal('${safeId}')"><span>${escHtml(shortLabel || 'PYQ')}</span><span class="src-pill-ico">ⓘ</span></button>`;
 }
 
 function openSourceModal(qId) {
@@ -562,14 +829,14 @@ function openSourceModal(qId) {
   modal.innerHTML = `
     <div class="modal-box">
       <h3 style="font-size:16px; margin-bottom:10px; color:var(--primary);">📄 Question Source Details</h3>
-      <div class="src-row"><span>Primary Exam</span><strong>${s.exam}</strong></div>
-      ${s.stage ? `<div class="src-row"><span>Stage / Phase</span><strong>${s.stage}</strong></div>` : ''}
-      ${s.date ? `<div class="src-row"><span>Exam Date / Year</span><strong>${s.date}</strong></div>` : ''}
-      ${s.shift ? `<div class="src-row"><span>Shift / Set</span><strong>${s.shift}</strong></div>` : ''}
-      <div class="src-row"><span>Subject</span><strong>${q.subject || 'General'}${q.subSubject ? ` (${q.subSubject})` : ''}</strong></div>
-      ${q.topic ? `<div class="src-row"><span>Topic</span><strong>${q.topic}</strong></div>` : ''}
-      ${q.difficulty ? `<div class="src-row"><span>Difficulty</span><strong>${q.difficulty}</strong></div>` : ''}
-      <div class="src-row"><span>Question ID</span><strong style="font-size:11px; color:var(--muted);">${q.id}</strong></div>
+      <div class="src-row"><span>Primary Exam</span><strong>${escHtml(s.exam)}</strong></div>
+      ${s.stage ? `<div class="src-row"><span>Stage / Phase</span><strong>${escHtml(s.stage)}</strong></div>` : ''}
+      ${s.date ? `<div class="src-row"><span>Exam Date / Year</span><strong>${escHtml(s.date)}</strong></div>` : ''}
+      ${s.shift ? `<div class="src-row"><span>Shift / Set</span><strong>${escHtml(s.shift)}</strong></div>` : ''}
+      <div class="src-row"><span>Subject</span><strong>${escHtml(q.subject || 'General')}${q.subSubject ? ` (${escHtml(q.subSubject)})` : ''}</strong></div>
+      ${q.topic ? `<div class="src-row"><span>Chapter / Topic</span><strong>${escHtml(q.topic)}</strong></div>` : ''}
+      ${q.difficulty ? `<div class="src-row"><span>Difficulty</span><strong>${escHtml(q.difficulty)}</strong></div>` : ''}
+      <div class="src-row"><span>Question ID</span><strong style="font-size:11px; color:var(--muted);">${escHtml(q.id)}</strong></div>
       <button class="btn btn-sec" style="width:100%; margin-top:14px;" onclick="closeSourceModal()">Close</button>
     </div>
   `;
@@ -581,9 +848,45 @@ function closeSourceModal() {
   if (modal) modal.classList.remove('open');
 }
 
+// --- CHRONOLOGICAL SYLLABUS ORDER HELPER ---
+function getSyllabusOrderForSubject(subjectId) {
+  const syl = (MANIFEST && MANIFEST.syllabus) || null;
+  if (!syl) return { subOrder: [], topicOrder: new Map() };
+
+  const matchKey = Object.keys(syl).find(k => k.toLowerCase() === String(subjectId || '').toLowerCase());
+  if (!matchKey) return { subOrder: [], topicOrder: new Map() };
+
+  const entry = syl[matchKey];
+  const subOrder = [];
+  const topicOrder = new Map();
+  let rank = 1;
+
+  if (Array.isArray(entry)) {
+    entry.forEach(t => topicOrder.set(t.toLowerCase(), rank++));
+  } else if (entry && typeof entry === 'object') {
+    Object.entries(entry).forEach(([subName, topics]) => {
+      subOrder.push(subName);
+      if (Array.isArray(topics)) {
+        topics.forEach(t => topicOrder.set(t.toLowerCase(), rank++));
+      }
+    });
+  }
+  return { subOrder, topicOrder };
+}
+
+// --- APP BOOTSTRAP & SESSION AUTO-RESTORE ---
 async function initApp() {
   ensureSolutionStyles();
-  document.getElementById('app-version').textContent = CFG.version || 'v6.2 • Clean CBT & Modular Bank';
+
+  // Restore saved Dark / Light theme immediately
+  const savedTheme = localStorage.getItem('sh5_theme') || 'dark';
+  if (savedTheme === 'light') {
+    document.body.classList.add('light');
+    const tb = document.getElementById('theme-btn');
+    if (tb) tb.textContent = '🌙';
+  }
+
+  document.getElementById('app-version').textContent = 'v7.0 • Premium CBT Pro';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
   document.getElementById('total-bank-stat').textContent = 'Loading question index...';
   document.getElementById('ticker-content').innerHTML = (CFG.announcements || []).map(a =>
@@ -603,26 +906,138 @@ async function initApp() {
   renderHomeDashboard();
   renderTaxonomy();
   updateStatsUI();
+
+  // Auto-restore exact screen or active quiz after Refresh / Desktop Mode toggle!
+  await tryRestoreLiveSession();
+}
+
+async function tryRestoreLiveSession() {
+  let savedUi = null;
+  let savedQuiz = null;
+  try {
+    savedUi = JSON.parse(localStorage.getItem(LIVE_UI_KEY) || 'null');
+    savedQuiz = JSON.parse(localStorage.getItem(LIVE_QUIZ_KEY) || 'null');
+  } catch (_) {}
+
+  if (savedUi && Array.isArray(savedUi.navStack)) {
+    navStack = savedUi.navStack;
+  }
+
+  // Case 1: User refreshed or toggled Desktop Mode right in the middle of a Quiz/Practice!
+  if (savedUi?.current?.tab === 'quiz' && savedQuiz && savedQuiz.inQuiz && Array.isArray(savedQuiz.activeIds) && savedQuiz.activeIds.length) {
+    const restored = await restoreQuizFromSavedObject(savedQuiz, savedUi.current);
+    if (restored) return;
+  }
+
+  // Case 2: User was browsing Chapters, Parts, Exams, Saved, Analytics, Calc, etc.
+  if (savedUi && savedUi.current && savedUi.current.tab && savedUi.current.tab !== 'home' && savedUi.current.tab !== 'quiz' && savedUi.current.tab !== 'result') {
+    isRestoringNav = true;
+    applySnapshot(savedUi.current);
+    isRestoringNav = false;
+  }
+}
+
+async function restoreQuizFromSavedObject(savedQuiz, uiSnap = null) {
+  try {
+    const neededShards = new Set(savedQuiz.shards || []);
+    const metaById = new Map(META_ITEMS.map(m => [m.id, m]));
+    savedQuiz.activeIds.forEach(id => {
+      const m = metaById.get(id);
+      if (m && m.shard) neededShards.add(m.shard);
+    });
+    if (neededShards.size) {
+      await ensureShardsLoaded(Array.from(neededShards));
+    }
+
+    const rebuilt = savedQuiz.activeIds.map(id => FULL_Q_MAP.get(id)).filter(q => q && q.q && q.options);
+    if (!rebuilt.length) return false;
+
+    if (uiSnap) {
+      const tx = uiSnap.tax || {};
+      taxLevel = tx.level || 1;
+      selBoard = tx.boardId ? ((CFG.boards || []).find(b => b.id === tx.boardId) || null) : null;
+      selExam = (selBoard && tx.examId) ? ((selBoard.exams || []).find(e => e.id === tx.examId) || null) : null;
+      selStage = tx.stage || null;
+      if (uiSnap.topic) topicState = { ...topicState, ...uiSnap.topic };
+      savedSubTab = uiSnap.savedSubTab || 'saved';
+    }
+
+    activeQs = rebuilt;
+    curIdx = Math.min(Math.max(0, savedQuiz.curIdx || 0), activeQs.length - 1);
+    answers = Array.isArray(savedQuiz.answers) && savedQuiz.answers.length === activeQs.length
+      ? savedQuiz.answers : new Array(activeQs.length).fill(null);
+    visited = Array.isArray(savedQuiz.visited) && savedQuiz.visited.length === activeQs.length
+      ? savedQuiz.visited : new Array(activeQs.length).fill(false);
+    markedReview = Array.isArray(savedQuiz.markedReview) && savedQuiz.markedReview.length === activeQs.length
+      ? savedQuiz.markedReview : new Array(activeQs.length).fill(false);
+
+    quizMode = savedQuiz.quizMode || 'practice';
+    currentFilter = savedQuiz.currentFilter || { modeType: 'all', title: 'Resumed Session' };
+    cfgPos = savedQuiz.cfgPos || 1;
+    cfgNeg = savedQuiz.cfgNeg ?? 0.33;
+    totalTimeSec = savedQuiz.totalTimeSec || 0;
+    timerSec = savedQuiz.timerSec || 0;
+    activePartKey = savedQuiz.partKey || null;
+
+    document.getElementById('quiz-title').textContent = currentFilter.title || 'Resumed Quiz';
+    navigateTo('quiz', { skipPush: true });
+    startQuizTimer(true);
+    renderQ();
+    saveActiveQuizState(true);
+    return true;
+  } catch (_) {
+    return false;
+  }
 }
 
 function populateDynamicFilterDropdowns() {
   const years = Array.from(new Set(META_ITEMS.map(q => q.year).filter(Boolean))).sort().reverse();
   const shifts = Array.from(new Set(META_ITEMS.map(q => q.shift).filter(Boolean))).sort();
 
-  const yearSel = document.getElementById('flt-year');
-  const shiftSel = document.getElementById('flt-shift');
-  if (yearSel) {
-    yearSel.innerHTML = `<option value="ALL">All Years</option>` + years.map(y => `<option value="${y}">${y}</option>`).join('');
+  const examSel = document.getElementById('flt-exam');
+  if (examSel) {
+    const activeExams = getAllConfiguredExams().filter(e =>
+      META_ITEMS.some(q => matchesExamConfig(q, e.id))
+    );
+    examSel.innerHTML = `<option value="ALL">All Exams</option>` + activeExams.map(e => {
+      const cnt = META_ITEMS.filter(q => matchesExamConfig(q, e.id)).length;
+      return `<option value="${escHtml(e.id)}">${escHtml(e.name)} (${cnt})</option>`;
+    }).join('');
   }
+
+  const yearSel = document.getElementById('flt-year');
+  if (yearSel) {
+    yearSel.innerHTML = `<option value="ALL">All Years</option>` + years.map(y => `<option value="${escHtml(y)}">${escHtml(y)}</option>`).join('');
+  }
+
+  const shiftSel = document.getElementById('flt-shift');
+  const shiftWrap = document.getElementById('flt-shift-wrap');
   if (shiftSel) {
-    shiftSel.innerHTML = `<option value="ALL">All Shifts</option>` + shifts.map(s => `<option value="${s}">${s}</option>`).join('');
+    shiftSel.innerHTML = `<option value="ALL">All Shifts</option>` + shifts.map(s => `<option value="${escHtml(s)}">${escHtml(s)}</option>`).join('');
+    if (shiftWrap) shiftWrap.style.display = shifts.length > 0 ? 'block' : 'none';
   }
 }
 
 function renderHomeDashboard() {
+  const mistakeCount = getMistakeIds().length;
   document.getElementById('quick-saved-cnt').textContent = `${savedIds.length} saved`;
-  const last = JSON.parse(localStorage.getItem('sh5_last') || 'null');
-  document.getElementById('quick-resume-sub').textContent = last ? last.title : 'No recent quiz';
+  document.getElementById('quick-mistakes-cnt').textContent = `${mistakeCount} wrong`;
+  const dm = document.getElementById('drawer-mistakes');
+  if (dm) dm.textContent = mistakeCount;
+  const ds = document.getElementById('drawer-saved');
+  if (ds) ds.textContent = savedIds.length;
+
+  let resumeLabel = 'No recent quiz';
+  try {
+    const liveQ = JSON.parse(localStorage.getItem(LIVE_QUIZ_KEY) || 'null');
+    if (liveQ && Array.isArray(liveQ.activeIds) && liveQ.activeIds.length) {
+      resumeLabel = `Q${(liveQ.curIdx || 0) + 1}/${liveQ.activeIds.length} • ${liveQ.currentFilter?.title || 'Quiz'}`;
+    } else {
+      const last = JSON.parse(localStorage.getItem('sh5_last') || 'null');
+      if (last && last.title) resumeLabel = last.title;
+    }
+  } catch (_) {}
+  document.getElementById('quick-resume-sub').textContent = resumeLabel;
 
   document.getElementById('target-ico').textContent = activeTarget.icon || '🏛️';
   document.getElementById('target-name').textContent = activeTarget.exam;
@@ -632,61 +1047,126 @@ function renderHomeDashboard() {
 
   const grid = document.getElementById('home-subject-grid');
   grid.innerHTML = (CFG.subjects || []).map(s => {
-    const cnt = META_ITEMS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
+    const subItems = META_ITEMS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase());
+    const cnt = subItems.length;
+    const solvedCnt = subItems.filter(q => qStatusMap[q.id]).length;
+    const pct = cnt ? Math.round((solvedCnt / cnt) * 100) : 0;
     return `
-      <div class="sub-card" style="${cnt === 0 ? 'opacity:0.55;' : ''}" onclick="${cnt === 0 ? `alert('No questions uploaded in ${escJs(s.name)} yet (0 Questions).')` : `openConfigModal({ modeType: 'subject', subject: '${escJs(s.id)}', title: '${escJs(s.name)} — All Exams' })`}">
+      <div class="sub-card" style="${cnt === 0 ? 'opacity:0.55;' : ''}" onclick="${cnt === 0 ? `alert('No questions uploaded in ${escJs(s.name)} yet (0 Questions).')` : `openSubjectChapters('${escJs(s.id)}', '${escJs(s.name)}')`}">
         <div class="sub-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
-        <div>
-          <h4>${s.name}</h4>
-          <span>${cnt} Questions</span>
+        <div style="flex:1; min-width:0;">
+          <h4>${escHtml(s.name)}</h4>
+          <span>${cnt} Qs${solvedCnt ? ` • ${pct}% done` : ''}</span>
+          ${cnt > 0 ? `<div class="mini-prog-track"><div class="mini-prog-fill" style="width:${pct}%;"></div></div>` : ''}
         </div>
       </div>
     `;
   }).join('');
 }
 
-// --- TOPIC-WISE PRACTICE HUB ---
+// --- MOCKMATRIX-STYLE CHAPTER-WISE & 25-QUESTION PART SETS HUB ---
 function openTopicHub() {
-  selectedTopicSubject = null;
+  pushCurrentToStack();
+  topicState = {
+    view: 'subjects',
+    subjectId: null,
+    subjectName: '',
+    subChip: 'ALL',
+    examChip: 'ALL',
+    chapter: null
+  };
   const inp = document.getElementById('topic-search');
   if (inp) inp.value = '';
-  switchTab('topics');
-  renderTopicHub();
+  navigateTo('topics', { skipPush: true });
 }
 
-function topicGoBack() {
+function openSubjectChapters(subjectId, subjectName) {
+  pushCurrentToStack();
+  topicState = {
+    view: 'chapters',
+    subjectId,
+    subjectName,
+    subChip: 'ALL',
+    examChip: 'ALL',
+    chapter: null
+  };
   const inp = document.getElementById('topic-search');
   if (inp) inp.value = '';
-  selectedTopicSubject = null;
+  navigateTo('topics', { skipPush: true });
+}
+
+function selectTopicSubject(id, name) {
+  pushCurrentToStack();
+  topicState.view = 'chapters';
+  topicState.subjectId = id;
+  topicState.subjectName = name;
+  topicState.subChip = 'ALL';
+  topicState.examChip = 'ALL';
+  topicState.chapter = null;
+  const inp = document.getElementById('topic-search');
+  if (inp) inp.value = '';
   renderTopicHub();
+  saveUiState();
+}
+
+function setTopicSubChip(subVal) {
+  topicState.subChip = subVal;
+  renderTopicHub();
+  saveUiState();
+}
+
+function setTopicExamChip(examVal) {
+  topicState.examChip = examVal;
+  renderTopicHub();
+  saveUiState();
+}
+
+function openChapterParts(chapterName) {
+  pushCurrentToStack();
+  topicState.view = 'parts';
+  topicState.chapter = chapterName;
+  const inp = document.getElementById('topic-search');
+  if (inp) inp.value = '';
+  renderTopicHub();
+  saveUiState();
 }
 
 function renderTopicHub() {
-  const q = (document.getElementById('topic-search')?.value || '').toLowerCase().trim();
-  const crumbs = document.getElementById('topic-crumbs');
+  const qSearch = (document.getElementById('topic-search')?.value || '').toLowerCase().trim();
+  const crumbLbl = document.getElementById('topic-crumb-label');
   const h = document.getElementById('topic-heading');
   const sub = document.getElementById('topic-subheading');
+  const subChipsBox = document.getElementById('topic-sub-chips');
+  const examChipsBox = document.getElementById('topic-exam-chips');
+  const partsHeader = document.getElementById('topic-parts-header');
   const box = document.getElementById('topic-list');
 
-  if (!selectedTopicSubject) {
-    crumbs.style.display = 'none';
-    h.textContent = 'Topic-Wise Practice';
-    sub.textContent = 'Select a subject to view its topics';
+  // LEVEL 1: SUBJECTS
+  if (topicState.view === 'subjects' || !topicState.subjectId) {
+    crumbLbl.textContent = 'Chapter-Wise Practice';
+    h.textContent = 'Chapter-Wise Practice';
+    sub.textContent = 'Select a subject to drill chapters & 25-Q Part sets';
+    subChipsBox.style.display = 'none';
+    examChipsBox.style.display = 'none';
+    partsHeader.style.display = 'none';
 
     const subs = (CFG.subjects || []).filter(s =>
-      s.name.toLowerCase().includes(q) || s.id.toLowerCase().includes(q)
+      s.name.toLowerCase().includes(qSearch) || s.id.toLowerCase().includes(qSearch)
     );
 
     box.innerHTML = subs.map(s => {
       const sQs = META_ITEMS.filter(item => (item.subject || '').toLowerCase() === s.id.toLowerCase());
       const topicCount = new Set(sQs.map(item => (item.topic || 'General').trim()).filter(Boolean)).size;
+      const solved = sQs.filter(item => qStatusMap[item.id]).length;
+      const pct = sQs.length ? Math.round((solved / sQs.length) * 100) : 0;
       return `
-        <div class="board-card" style="${sQs.length === 0 ? 'opacity:0.55;' : ''}" onclick="selectTopicSubject('${escJs(s.id)}', '${escJs(s.name)}')">
+        <div class="board-card" style="${sQs.length === 0 ? 'opacity:0.55;' : ''}" onclick="${sQs.length === 0 ? `alert('No questions in ${escJs(s.name)} yet.')` : `selectTopicSubject('${escJs(s.id)}', '${escJs(s.name)}')`}">
           <div class="board-left">
             <div class="board-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
-            <div>
-              <div class="board-name">${s.name}</div>
-              <div class="board-sub">${sQs.length} Questions • ${topicCount} Topics</div>
+            <div style="flex:1; min-width:0;">
+              <div class="board-name">${escHtml(s.name)}</div>
+              <div class="board-sub">${sQs.length} Qs • ${topicCount} Chapters${solved ? ` • ${pct}% Done` : ''}</div>
+              ${sQs.length ? `<div class="mini-prog-track"><div class="mini-prog-fill" style="width:${pct}%;"></div></div>` : ''}
             </div>
           </div>
           <span style="color:var(--muted); font-size:18px;">›</span>
@@ -696,62 +1176,233 @@ function renderTopicHub() {
     return;
   }
 
-  crumbs.style.display = 'flex';
-  document.getElementById('topic-crumb-label').textContent = `Topics › ${selectedTopicSubject.name}`;
-  h.textContent = `${selectedTopicSubject.name} — Topics`;
-  sub.textContent = 'Choose a topic to start practice';
+  const allSubQs = META_ITEMS.filter(item => (item.subject || '').toLowerCase() === topicState.subjectId.toLowerCase());
+  const { subOrder, topicOrder } = getSyllabusOrderForSubject(topicState.subjectId);
 
-  const subQs = META_ITEMS.filter(item => (item.subject || '').toLowerCase() === selectedTopicSubject.id.toLowerCase());
-  const topicMap = new Map();
-  subQs.forEach(item => {
-    const tName = (item.topic || 'General').trim() || 'General';
-    const cur = topicMap.get(tName) || { cnt: 0, subs: new Set() };
-    cur.cnt++;
-    if (item.subSubject) cur.subs.add(item.subSubject);
-    topicMap.set(tName, cur);
-  });
+  const activeExams = getAllConfiguredExams().filter(e =>
+    allSubQs.some(item => matchesExamConfig(item, e.id))
+  );
+  if (topicState.examChip !== 'ALL' && !activeExams.some(e => e.id === topicState.examChip)) {
+    topicState.examChip = 'ALL';
+  }
+  const examFilteredQs = topicState.examChip === 'ALL'
+    ? allSubQs
+    : allSubQs.filter(item => matchesExamConfig(item, topicState.examChip));
 
-  const topics = Array.from(topicMap.entries())
-    .filter(([tName, info]) =>
-      tName.toLowerCase().includes(q) ||
-      Array.from(info.subs).some(ss => ss.toLowerCase().includes(q))
-    )
-    .sort((a, b) => b[1].cnt - a[1].cnt);
+  // LEVEL 2: CHAPTERS (CHRONOLOGICAL + HORIZONTAL CHIPS)
+  if (topicState.view === 'chapters' || !topicState.chapter) {
+    crumbLbl.textContent = `Subjects › ${topicState.subjectName}`;
+    h.textContent = `${topicState.subjectName} — Chapters`;
+    sub.textContent = `${examFilteredQs.length} Questions • Tap any chapter for 25-Q Part sets`;
+    partsHeader.style.display = 'none';
 
-  if (!topics.length) {
-    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No topics found for this filter.</p>';
+    const presentSubs = Array.from(new Set(examFilteredQs.map(x => (x.subSubject || '').trim()).filter(Boolean)));
+    if (presentSubs.length > 1) {
+      presentSubs.sort((a, b) => {
+        const ia = subOrder.findIndex(s => s.toLowerCase() === a.toLowerCase());
+        const ib = subOrder.findIndex(s => s.toLowerCase() === b.toLowerCase());
+        return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      });
+      if (topicState.subChip !== 'ALL' && !presentSubs.includes(topicState.subChip)) {
+        topicState.subChip = 'ALL';
+      }
+      subChipsBox.style.display = 'flex';
+      subChipsBox.innerHTML = [
+        `<button class="h-chip ${topicState.subChip === 'ALL' ? 'active' : ''}" onclick="setTopicSubChip('ALL')">All (${examFilteredQs.length})</button>`,
+        ...presentSubs.map(ss => {
+          const c = examFilteredQs.filter(x => (x.subSubject || '').trim() === ss).length;
+          return `<button class="h-chip ${topicState.subChip === ss ? 'active' : ''}" onclick="setTopicSubChip('${escJs(ss)}')">${escHtml(ss)} (${c})</button>`;
+        })
+      ].join('');
+    } else {
+      topicState.subChip = 'ALL';
+      subChipsBox.style.display = 'none';
+    }
+
+    if (activeExams.length > 1) {
+      examChipsBox.style.display = 'flex';
+      examChipsBox.innerHTML = [
+        `<button class="h-chip ${topicState.examChip === 'ALL' ? 'active' : ''}" onclick="setTopicExamChip('ALL')">All Exams (${allSubQs.length})</button>`,
+        ...activeExams.map(e => {
+          const c = allSubQs.filter(item => matchesExamConfig(item, e.id)).length;
+          return `<button class="h-chip ${topicState.examChip === e.id ? 'active' : ''}" onclick="setTopicExamChip('${escJs(e.id)}')">${escHtml(e.name)} (${c})</button>`;
+        })
+      ].join('');
+    } else {
+      examChipsBox.style.display = 'none';
+    }
+
+    const scopedQs = topicState.subChip === 'ALL'
+      ? examFilteredQs
+      : examFilteredQs.filter(x => (x.subSubject || '').trim() === topicState.subChip);
+
+    const topicMap = new Map();
+    scopedQs.forEach(item => {
+      const tName = (item.topic || 'General').trim() || 'General';
+      const cur = topicMap.get(tName) || { cnt: 0, solved: 0, correct: 0, subs: new Set() };
+      cur.cnt++;
+      if (qStatusMap[item.id]) {
+        cur.solved++;
+        if (qStatusMap[item.id] === 'correct') cur.correct++;
+      }
+      if (item.subSubject) cur.subs.add(item.subSubject);
+      topicMap.set(tName, cur);
+    });
+
+    const chapters = Array.from(topicMap.entries())
+      .filter(([tName, info]) =>
+        tName.toLowerCase().includes(qSearch) ||
+        Array.from(info.subs).some(ss => ss.toLowerCase().includes(qSearch))
+      )
+      .sort((a, b) => {
+        const ra = topicOrder.get(a[0].toLowerCase()) || 9999;
+        const rb = topicOrder.get(b[0].toLowerCase()) || 9999;
+        if (ra !== rb) return ra - rb;
+        return b[1].cnt - a[1].cnt;
+      });
+
+    if (!chapters.length) {
+      box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No chapters match this filter.</p>';
+      return;
+    }
+
+    box.innerHTML = chapters.map(([tName, info], idx) => {
+      const numStr = String(idx + 1).padStart(2, '0');
+      const partsCnt = Math.ceil(info.cnt / PART_SIZE);
+      const pct = info.cnt ? Math.round((info.solved / info.cnt) * 100) : 0;
+      const accTxt = info.solved ? ` • ${Math.round((info.correct / info.solved) * 100)}% Acc` : '';
+      const subTag = info.subs.size ? `${Array.from(info.subs).join(', ')} • ` : '';
+      return `
+        <div class="board-card" onclick="openChapterParts('${escJs(tName)}')">
+          <div class="board-left">
+            <div class="chap-num-ico">${numStr}</div>
+            <div style="flex:1; min-width:0;">
+              <div class="board-name">${escHtml(tName)}</div>
+              <div class="board-sub">${escHtml(subTag)}${info.cnt} Qs • ${partsCnt} Part${partsCnt > 1 ? 's' : ''}${info.solved ? ` • ${info.solved}/${info.cnt} Done${accTxt}` : ''}</div>
+              <div class="mini-prog-track"><div class="mini-prog-fill" style="width:${pct}%;"></div></div>
+            </div>
+          </div>
+          <span style="color:var(--primary); font-weight:700; font-size:12.5px; flex-shrink:0;">Parts ›</span>
+        </div>
+      `;
+    }).join('');
     return;
   }
 
-  box.innerHTML = topics.map(([tName, info]) => {
-    const safeTitle = escJs(`${selectedTopicSubject.name}: ${tName}`);
-    const safeTopic = escJs(tName);
-    const subTag = info.subs.size ? `${selectedTopicSubject.name} › ${Array.from(info.subs).join(', ')}` : selectedTopicSubject.name;
+  // LEVEL 3: 25-QUESTION PART SETS FOR SELECTED CHAPTER (MOCKMATRIX SIGNATURE UX!)
+  subChipsBox.style.display = 'none';
+  if (activeExams.length > 1) {
+    examChipsBox.style.display = 'flex';
+    examChipsBox.innerHTML = [
+      `<button class="h-chip ${topicState.examChip === 'ALL' ? 'active' : ''}" onclick="setTopicExamChip('ALL')">All Exams</button>`,
+      ...activeExams.map(e => `<button class="h-chip ${topicState.examChip === e.id ? 'active' : ''}" onclick="setTopicExamChip('${escJs(e.id)}')">${escHtml(e.name)}</button>`)
+    ].join('');
+  } else {
+    examChipsBox.style.display = 'none';
+  }
+
+  const chapterQs = examFilteredQs
+    .filter(item => ((item.topic || 'General').trim().toLowerCase() === topicState.chapter.toLowerCase()))
+    .sort((a, b) => (parseInt(b.year || '0', 10) || 0) - (parseInt(a.year || '0', 10) || 0));
+
+  crumbLbl.textContent = `${topicState.subjectName} › ${topicState.chapter}`;
+  h.textContent = topicState.chapter;
+  sub.textContent = `${chapterQs.length} Questions split into ${Math.max(1, Math.ceil(chapterQs.length / PART_SIZE))} bite-sized set(s)`;
+
+  const safeChapter = escJs(topicState.chapter);
+  const safeSubj = escJs(topicState.subjectId);
+  const safeTitle = escJs(`${topicState.subjectName}: ${topicState.chapter}`);
+
+  partsHeader.style.display = 'block';
+  partsHeader.innerHTML = `
+    <div class="part-banner">
+      <div>
+        <strong style="font-size:13px; display:block;">🎛️ Want Year / Level / Unattempted Filter?</strong>
+        <span style="font-size:11px; color:var(--muted);">Customize this entire chapter (${chapterQs.length} Qs)</span>
+      </div>
+      <button class="btn btn-pri" style="padding:8px 12px; font-size:11.5px;" onclick="openConfigModal({ modeType: 'topic', subject: '${safeSubj}', topic: '${safeChapter}', exam: '${escJs(topicState.examChip)}', title: '${safeTitle}' })">Power Filter ›</button>
+    </div>
+  `;
+
+  if (!chapterQs.length) {
+    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No questions for this exam filter in this chapter.</p>';
+    return;
+  }
+
+  const parts = [];
+  for (let start = 0; start < chapterQs.length; start += PART_SIZE) {
+    parts.push(chapterQs.slice(start, start + PART_SIZE));
+  }
+
+  box.innerHTML = parts.map((chunk, pIdx) => {
+    const pNum = pIdx + 1;
+    const qStart = pIdx * PART_SIZE + 1;
+    const qEnd = qStart + chunk.length - 1;
+    const mins = Math.max(5, Math.ceil((chunk.length * 45) / 60));
+    const pKey = `${topicState.subjectId}|${topicState.chapter}|${topicState.examChip}|P${pNum}`;
+    const prog = partProgress[pKey];
+
+    let badgeHtml = `<span class="part-status new">Not Attempted</span>`;
+    if (prog && prog.status === 'done') {
+      badgeHtml = `<span class="part-status done">✓ ${prog.correct}/${prog.total} (${prog.acc}%)</span>`;
+    } else if (prog && prog.status === 'in_progress') {
+      badgeHtml = `<span class="part-status prog">In Progress (${prog.attempted}/${chunk.length})</span>`;
+    }
+
     return `
-      <div class="board-card" onclick="openConfigModal({ modeType: 'topic', subject: '${escJs(selectedTopicSubject.id)}', topic: '${safeTopic}', title: '${safeTitle}' })">
-        <div class="board-left">
-          <div class="board-ico">📌</div>
+      <div class="part-card">
+        <div class="part-card-top">
           <div>
-            <div class="board-name">${tName}</div>
-            <div class="board-sub">${subTag} • ${info.cnt} Questions</div>
+            <div class="part-title">Part ${pNum} <span style="font-size:11.5px; color:var(--muted); font-weight:600;">(Q${qStart}–Q${qEnd})</span></div>
+            <div class="part-meta">${chunk.length} Questions • ${mins} Min (Mock) • ${topicState.examChip === 'ALL' ? 'All Exams' : escHtml(topicState.examChip)}</div>
           </div>
+          ${badgeHtml}
         </div>
-        <span style="color:var(--primary); font-weight:700; font-size:13px;">Practice ›</span>
+        <div class="part-actions">
+          <button class="btn btn-sec" onclick="launchChapterPart(${pIdx}, 'practice')">📖 Practice</button>
+          <button class="btn btn-pri" onclick="launchChapterPart(${pIdx}, 'exam')">⏱️ Mock Test</button>
+        </div>
       </div>
     `;
   }).join('');
 }
 
-function selectTopicSubject(id, name) {
-  selectedTopicSubject = { id, name };
-  const inp = document.getElementById('topic-search');
-  if (inp) inp.value = '';
-  renderTopicHub();
+async function launchChapterPart(partIndex, mode) {
+  if (isStartingQuiz) return;
+  const allSubQs = META_ITEMS.filter(item => (item.subject || '').toLowerCase() === topicState.subjectId.toLowerCase());
+  const examFiltered = topicState.examChip === 'ALL'
+    ? allSubQs
+    : allSubQs.filter(item => matchesExamConfig(item, topicState.examChip));
+  const chapterQs = examFiltered
+    .filter(item => ((item.topic || 'General').trim().toLowerCase() === topicState.chapter.toLowerCase()))
+    .sort((a, b) => (parseInt(b.year || '0', 10) || 0) - (parseInt(a.year || '0', 10) || 0));
+
+  const start = partIndex * PART_SIZE;
+  const chunkMeta = chapterQs.slice(start, start + PART_SIZE);
+  if (!chunkMeta.length) return;
+
+  const pNum = partIndex + 1;
+  const pKey = `${topicState.subjectId}|${topicState.chapter}|${topicState.examChip}|P${pNum}`;
+  const title = `${topicState.chapter} — Part ${pNum}`;
+
+  cfgPos = 1;
+  cfgNeg = 0.33;
+  currentFilter = {
+    modeType: 'part',
+    subject: topicState.subjectId,
+    topic: topicState.chapter,
+    exam: topicState.examChip,
+    partIndex,
+    title
+  };
+
+  await launchQuizWithMetaList(chunkMeta, mode, pKey);
 }
 
 // --- CUSTOMIZE QUIZ HUB ---
-function openCustomizeHub() {
+function renderCustomizeList() {
   const box = document.getElementById('customize-subject-list');
+  if (!box) return;
   box.innerHTML = (CFG.subjects || []).map(s => {
     const cnt = META_ITEMS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
     return `
@@ -759,18 +1410,22 @@ function openCustomizeHub() {
         <div class="board-left">
           <div class="board-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
           <div>
-            <div class="board-name">${s.name}</div>
-            <div class="board-sub">${cnt} Questions available • Filter by level, year & shift</div>
+            <div class="board-name">${escHtml(s.name)}</div>
+            <div class="board-sub">${cnt} Questions • Filter by Exam, Year, Level & Status</div>
           </div>
         </div>
-        <span style="color:${cnt ? 'var(--primary)' : 'var(--muted)'}; font-weight:700; font-size:13px;">${cnt ? 'Customize ›' : '0 Qs'}</span>
+        <span style="color:${cnt ? 'var(--primary)' : 'var(--muted)'}; font-weight:700; font-size:13px;">${cnt ? 'Filter ›' : '0 Qs'}</span>
       </div>
     `;
   }).join('');
-  switchTab('customize');
 }
 
-// --- STRICT QUESTION RESOLVER ---
+function openCustomizeHub() {
+  renderCustomizeList();
+  navigateTo('customize');
+}
+
+// --- STRICT MULTI-LAYER QUESTION RESOLVER (5 POWER FILTERS!) ---
 function resolveQuestions(filter, applyModalFilters = true) {
   let pool = [...META_ITEMS];
 
@@ -781,6 +1436,9 @@ function resolveQuestions(filter, applyModalFilters = true) {
       (q.subject || '').toLowerCase() === (filter.subject || '').toLowerCase() &&
       ((q.topic || 'General').trim().toLowerCase() === (filter.topic || '').trim().toLowerCase())
     );
+    if (filter.exam && filter.exam !== 'ALL') {
+      pool = pool.filter(q => matchesExamConfig(q, filter.exam));
+    }
   } else if (filter && filter.modeType === 'exam') {
     let examPool = pool.filter(q => matchesExamConfig(q, filter.exam));
     if (filter.stage && filter.stage !== 'ALL') {
@@ -790,18 +1448,37 @@ function resolveQuestions(filter, applyModalFilters = true) {
       examPool = examPool.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
     }
     pool = examPool;
+  } else if (filter && filter.modeType === 'mistakes') {
+    const mSet = new Set(getMistakeIds());
+    pool = pool.filter(q => mSet.has(q.id));
+  } else if (filter && filter.modeType === 'saved') {
+    const sSet = new Set(savedIds);
+    pool = pool.filter(q => sSet.has(q.id));
   }
 
   if (applyModalFilters) {
+    const examFlt = (document.getElementById('flt-exam')?.value || 'ALL');
     const diff = (document.getElementById('flt-diff')?.value || 'ALL');
     const year = (document.getElementById('flt-year')?.value || 'ALL');
+    const status = (document.getElementById('flt-status')?.value || 'ALL');
     const shift = (document.getElementById('flt-shift')?.value || 'ALL');
 
+    if (examFlt !== 'ALL') {
+      pool = pool.filter(q => matchesExamConfig(q, examFlt));
+    }
     if (diff !== 'ALL') {
       pool = pool.filter(q => (q.difficulty || '').toLowerCase() === diff.toLowerCase());
     }
     if (year !== 'ALL') {
       pool = pool.filter(q => String(q.year || '') === String(year));
+    }
+    if (status === 'unattempted') {
+      pool = pool.filter(q => !qStatusMap[q.id]);
+    } else if (status === 'mistakes') {
+      pool = pool.filter(q => qStatusMap[q.id] === 'wrong');
+    } else if (status === 'saved') {
+      const sSet = new Set(savedIds);
+      pool = pool.filter(q => sSet.has(q.id));
     }
     if (shift !== 'ALL') {
       pool = pool.filter(q => (q.shift || '').toLowerCase() === shift.toLowerCase());
@@ -811,46 +1488,25 @@ function resolveQuestions(filter, applyModalFilters = true) {
   return pool;
 }
 
-// Dynamic Multi-Level Taxonomy
+// --- DYNAMIC MULTI-LEVEL EXAM EXPLORER ---
 function openExamExplorer() {
+  pushCurrentToStack();
   taxLevel = 1; selBoard = null; selExam = null; selStage = null;
-  document.getElementById('exam-search').value = '';
-  switchTab('exams');
-  renderTaxonomy();
-}
-
-function taxGoBack() {
-  document.getElementById('exam-search').value = '';
-  if (taxLevel === 4) {
-    const hasStages = selExam && Array.isArray(selExam.stages) && selExam.stages.length > 0;
-    if (hasStages) {
-      taxLevel = 3;
-      selStage = null;
-    } else {
-      taxLevel = 2;
-      selExam = null;
-      selStage = null;
-    }
-  } else if (taxLevel === 3) {
-    taxLevel = 2;
-    selExam = null;
-    selStage = null;
-  } else if (taxLevel === 2) {
-    taxLevel = 1;
-    selBoard = null;
-  }
-  renderTaxonomy();
+  const inp = document.getElementById('exam-search');
+  if (inp) inp.value = '';
+  navigateTo('exams', { skipPush: true });
 }
 
 function renderTaxonomy() {
-  const q = document.getElementById('exam-search').value.toLowerCase().trim();
-  const crumbs = document.getElementById('tax-crumbs');
+  const q = (document.getElementById('exam-search')?.value || '').toLowerCase().trim();
+  const crumbLbl = document.getElementById('crumb-label');
   const h = document.getElementById('tax-heading');
   const sub = document.getElementById('tax-subheading');
   const box = document.getElementById('tax-list');
+  if (!box) return;
 
   if (taxLevel === 1) {
-    crumbs.style.display = 'none';
+    crumbLbl.textContent = 'Exam Boards';
     h.textContent = 'Choose Exam Board';
     sub.textContent = 'Select commission / exam board';
     box.innerHTML = (CFG.boards || []).filter(b => b.name.toLowerCase().includes(q) || b.sub.toLowerCase().includes(q)).map(b => {
@@ -861,8 +1517,8 @@ function renderTaxonomy() {
           <div class="board-left">
             <div class="board-ico">${b.icon}</div>
             <div>
-              <div class="board-name">${b.name} ${b.badge ? `<span class="badge badge-${b.badgeType}">${b.badge}</span>` : ''}</div>
-              <div class="board-sub">${b.sub}${countTxt}</div>
+              <div class="board-name">${escHtml(b.name)} ${b.badge ? `<span class="badge badge-${b.badgeType}">${escHtml(b.badge)}</span>` : ''}</div>
+              <div class="board-sub">${escHtml(b.sub)}${countTxt}</div>
             </div>
           </div>
           <span style="color:var(--muted); font-size:18px;">›</span>
@@ -870,8 +1526,7 @@ function renderTaxonomy() {
       `;
     }).join('');
   } else if (taxLevel === 2 && selBoard) {
-    crumbs.style.display = 'flex';
-    document.getElementById('crumb-label').textContent = `Boards › ${selBoard.name}`;
+    crumbLbl.textContent = `Boards › ${selBoard.name}`;
     h.textContent = selBoard.name;
     sub.textContent = 'Select target exam / commission';
     box.innerHTML = selBoard.exams.filter(e => e.name.toLowerCase().includes(q) || e.sub.toLowerCase().includes(q)).map(e => {
@@ -882,8 +1537,8 @@ function renderTaxonomy() {
           <div class="board-left">
             <div class="board-ico">${e.icon}</div>
             <div>
-              <div class="board-name">${e.name}</div>
-              <div class="board-sub">${e.sub}${stageInfo} • <strong>${exCnt} Questions</strong></div>
+              <div class="board-name">${escHtml(e.name)}</div>
+              <div class="board-sub">${escHtml(e.sub)}${escHtml(stageInfo)} • <strong>${exCnt} Questions</strong></div>
             </div>
           </div>
           <span style="color:var(--muted); font-size:18px;">›</span>
@@ -891,8 +1546,7 @@ function renderTaxonomy() {
       `;
     }).join('');
   } else if (taxLevel === 3 && selExam) {
-    crumbs.style.display = 'flex';
-    document.getElementById('crumb-label').textContent = `${selBoard.name} › ${selExam.name}`;
+    crumbLbl.textContent = `${selBoard.name} › ${selExam.name}`;
     h.textContent = `${selExam.name} — Select Stage`;
     sub.textContent = 'Choose Tier / Stage';
     const stages = (selExam.stages && selExam.stages.length) ? selExam.stages : [];
@@ -903,7 +1557,7 @@ function renderTaxonomy() {
           <div class="board-left">
             <div class="board-ico">🎯</div>
             <div>
-              <div class="board-name">${selExam.name} — ${st}</div>
+              <div class="board-name">${escHtml(selExam.name)} — ${escHtml(st)}</div>
               <div class="board-sub">${stCnt} Questions available</div>
             </div>
           </div>
@@ -912,15 +1566,14 @@ function renderTaxonomy() {
       `;
     }).join('');
   } else if (taxLevel === 4 && selExam) {
-    crumbs.style.display = 'flex';
-    document.getElementById('crumb-label').textContent = selStage ? `${selExam.name} › ${selStage}` : `${selBoard.name} › ${selExam.name}`;
+    crumbLbl.textContent = selStage ? `${selExam.name} › ${selStage}` : `${selBoard.name} › ${selExam.name}`;
     h.textContent = selStage ? `${selExam.name} (${selStage})` : selExam.name;
     sub.textContent = 'Choose Subject or Full Mix';
 
     const examTotal = resolveQuestions({ modeType: 'exam', exam: selExam.id, stage: selStage || '' }, false).length;
     const emptyNotice = examTotal === 0
       ? `<div style="padding:12px 14px; margin-bottom:12px; border-radius:10px; background:rgba(245,158,11,0.12); border:1px solid rgba(245,158,11,0.3); font-size:13px; color:var(--text);">
-           📭 <strong>${selExam.name}</strong> में अभी कोई प्रश्न अपलोड नहीं है (<strong>0 Questions</strong>)। जब आप इस सेक्शन के प्रश्न अपलोड करेंगे, तो वे अपने-आप यहाँ दिखने लगेंगे।
+           📭 <strong>${escHtml(selExam.name)}</strong> में अभी कोई प्रश्न अपलोड नहीं है (<strong>0 Questions</strong>)।
          </div>`
       : '';
 
@@ -936,8 +1589,8 @@ function renderTaxonomy() {
           <div class="board-left">
             <div class="board-ico">${s.icon}</div>
             <div>
-              <div class="board-name">${s.name}</div>
-              <div class="board-sub">${cnt} Questions • ${selStage ? `${selExam.name} (${selStage})` : selExam.name}</div>
+              <div class="board-name">${escHtml(s.name)}</div>
+              <div class="board-sub">${cnt} Questions • ${escHtml(selStage ? `${selExam.name} (${selStage})` : selExam.name)}</div>
             </div>
           </div>
           <span style="color:${cnt ? 'var(--primary)' : 'var(--muted)'}; font-weight:700; font-size:13px;">${cnt ? 'Start ›' : '0 Qs'}</span>
@@ -950,12 +1603,15 @@ function renderTaxonomy() {
 }
 
 function pickBoard(id) {
+  pushCurrentToStack();
   selBoard = (CFG.boards || []).find(b => b.id === id);
   taxLevel = 2;
   renderTaxonomy();
+  saveUiState();
 }
 
 function pickExam(id) {
+  pushCurrentToStack();
   selExam = selBoard.exams.find(e => e.id === id);
   const hasStages = Array.isArray(selExam.stages) && selExam.stages.length > 0;
   activeTarget = {
@@ -972,12 +1628,15 @@ function pickExam(id) {
     taxLevel = 4;
   }
   renderTaxonomy();
+  saveUiState();
 }
 
 function pickStage(st) {
+  pushCurrentToStack();
   selStage = st;
   taxLevel = 4;
   renderTaxonomy();
+  saveUiState();
 }
 
 async function quickStartTarget() {
@@ -987,25 +1646,53 @@ async function quickStartTarget() {
   }
   cfgCount = 10;
   currentFilter = { modeType: 'exam', exam: activeTarget.exam, title: `${activeTarget.exam} Quick 10` };
-  document.getElementById('flt-diff').value = 'ALL';
-  document.getElementById('flt-year').value = 'ALL';
-  document.getElementById('flt-shift').value = 'ALL';
+  resetModalFilters();
   await startQuiz('practice');
 }
 
-function resumeLastActivity() {
+async function resumeLastActivity() {
+  try {
+    const savedQuiz = JSON.parse(localStorage.getItem(LIVE_QUIZ_KEY) || 'null');
+    if (savedQuiz && Array.isArray(savedQuiz.activeIds) && savedQuiz.activeIds.length) {
+      pushCurrentToStack();
+      const ok = await restoreQuizFromSavedObject(savedQuiz);
+      if (ok) return;
+    }
+  } catch (_) {}
+
   const last = JSON.parse(localStorage.getItem('sh5_last') || 'null');
-  if (!last) return alert('No previous quiz found. Start any subject or exam first!');
+  if (!last) return alert('No previous quiz found. Start any subject or chapter first!');
   openConfigModal(last.filter);
 }
 
-// Config & Multi-Filter Logic
+// --- POWER FILTER CONFIG MODAL ---
+function resetModalFilters() {
+  const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v; };
+  setVal('flt-exam', 'ALL');
+  setVal('flt-diff', 'ALL');
+  setVal('flt-year', 'ALL');
+  setVal('flt-status', 'ALL');
+  setVal('flt-shift', 'ALL');
+}
+
 function openConfigModal(filterObj) {
   currentFilter = filterObj;
-  document.getElementById('flt-diff').value = 'ALL';
-  document.getElementById('flt-year').value = 'ALL';
-  document.getElementById('flt-shift').value = 'ALL';
-  document.getElementById('modal-title').textContent = filterObj.title;
+  resetModalFilters();
+
+  const examSel = document.getElementById('flt-exam');
+  if (examSel) {
+    if (filterObj.modeType === 'exam' && filterObj.exam) {
+      examSel.value = 'ALL';
+      examSel.disabled = true;
+    } else {
+      examSel.disabled = false;
+      if (filterObj.exam && filterObj.exam !== 'ALL') {
+        examSel.value = filterObj.exam;
+      }
+    }
+  }
+
+  document.getElementById('modal-title').textContent = filterObj.title || 'Configure Test';
   refreshModalMatchCount();
   document.getElementById('config-modal').classList.add('open');
 }
@@ -1046,18 +1733,23 @@ async function startQuiz(mode) {
   if (!metaPool.length) {
     return alert('इस सेक्शन या फ़िल्टर के लिए कोई प्रश्न उपलब्ध नहीं है (0 Questions)।');
   }
+  if (document.getElementById('manual-scheme-box').classList.contains('show')) updateManualScheme();
+  const chosenMeta = cfgCount === 'all' ? metaPool : metaPool.slice(0, Math.min(cfgCount, metaPool.length));
+  await launchQuizWithMetaList(chosenMeta, mode, null);
+}
 
+async function launchQuizWithMetaList(chosenMeta, mode, partKey = null) {
+  if (isStartingQuiz) return;
   isStartingQuiz = true;
   const availBadge = document.getElementById('modal-avail');
   const prevBadgeTxt = availBadge ? availBadge.textContent : '';
 
   try {
-    if (document.getElementById('manual-scheme-box').classList.contains('show')) updateManualScheme();
-    const chosenMeta = cfgCount === 'all' ? metaPool : metaPool.slice(0, Math.min(cfgCount, metaPool.length));
-
     const neededShards = chosenMeta.map(m => m.shard).filter(Boolean);
     if (neededShards.length) {
-      if (availBadge) availBadge.textContent = '⏳ Loading selected subject pack...';
+      if (availBadge && document.getElementById('config-modal').classList.contains('open')) {
+        availBadge.textContent = '⏳ Loading selected subject pack...';
+      }
       await ensureShardsLoaded(neededShards);
     }
 
@@ -1067,7 +1759,10 @@ async function startQuiz(mode) {
     }
 
     closeModal();
+    pushCurrentToStack();
+
     quizMode = mode;
+    activePartKey = partKey;
     localStorage.setItem('sh5_last', JSON.stringify({ title: currentFilter.title, filter: currentFilter }));
 
     activeQs = resolvedFull;
@@ -1078,26 +1773,11 @@ async function startQuiz(mode) {
     visited[0] = true;
 
     document.getElementById('quiz-title').textContent = currentFilter.title;
-    switchTab('quiz');
+    navigateTo('quiz', { skipPush: true });
 
-    const timerEl = document.getElementById('q-timer');
-    timerEl.classList.remove('danger');
-    if (mode === 'exam') {
-      totalTimeSec = activeQs.length * 45;
-      timerSec = totalTimeSec;
-      updateTimerText();
-      timerId = setInterval(() => {
-        timerSec--;
-        updateTimerText();
-        if (timerSec <= 30) timerEl.classList.add('danger');
-        if (timerSec <= 0) finishQuiz();
-      }, 1000);
-    } else {
-      totalTimeSec = 0; timerSec = 0;
-      timerEl.textContent = 'Practice';
-      timerId = setInterval(() => { timerSec++; }, 1000);
-    }
+    startQuizTimer(false);
     renderQ();
+    saveActiveQuizState(true);
   } catch (err) {
     if (availBadge) availBadge.textContent = prevBadgeTxt;
     alert(err.message || 'Could not load questions.');
@@ -1106,13 +1786,47 @@ async function startQuiz(mode) {
   }
 }
 
+function startQuizTimer(isResume = false) {
+  clearInterval(timerId);
+  const timerEl = document.getElementById('q-timer');
+  timerEl.classList.remove('danger');
+
+  if (quizMode === 'exam') {
+    if (!isResume) {
+      totalTimeSec = activeQs.length * 45;
+      timerSec = totalTimeSec;
+    }
+    updateTimerText();
+    if (timerSec <= 30) timerEl.classList.add('danger');
+    timerId = setInterval(() => {
+      timerSec--;
+      updateTimerText();
+      if (timerSec <= 30) timerEl.classList.add('danger');
+      if (timerSec % 2 === 0) saveActiveQuizState(true);
+      if (timerSec <= 0) finishQuiz();
+    }, 1000);
+  } else {
+    if (!isResume) {
+      totalTimeSec = 0;
+      timerSec = 0;
+    }
+    timerEl.textContent = 'Practice';
+    timerId = setInterval(() => {
+      timerSec++;
+      if (timerSec % 5 === 0) saveActiveQuizState(true);
+    }, 1000);
+  }
+}
+
 function updateTimerText() {
-  const m = String(Math.floor(timerSec / 60)).padStart(2, '0');
-  const s = String(timerSec % 60).padStart(2, '0');
+  const safeSec = Math.max(0, timerSec);
+  const m = String(Math.floor(safeSec / 60)).padStart(2, '0');
+  const s = String(safeSec % 60).padStart(2, '0');
   document.getElementById('q-timer').textContent = `⏱ ${m}:${s}`;
 }
 
 function renderQ() {
+  if (!activeQs.length) return;
   visited[curIdx] = true;
   const q = activeQs[curIdx];
   document.getElementById('q-progress').textContent = `Q ${curIdx + 1} / ${activeQs.length}`;
@@ -1128,7 +1842,7 @@ function renderQ() {
     else if (answers[i] !== null) cls += ' ans';
     else if (visited[i]) cls += ' visited';
     if (i === curIdx) cls += ' cur';
-    return `<button class="${cls}" onclick="curIdx=${i};renderQ()">${i + 1}</button>`;
+    return `<button class="${cls}" onclick="jumpToQ(${i})">${i + 1}</button>`;
   }).join('');
 
   const picked = answers[curIdx];
@@ -1153,12 +1867,19 @@ function renderQ() {
   }
 }
 
+function jumpToQ(idx) {
+  curIdx = idx;
+  renderQ();
+  saveActiveQuizState(true);
+}
+
 function pickOpt(i) {
   if (quizMode === 'practice' && answers[curIdx] !== null) return;
   const q = activeQs[curIdx];
+  const isRight = (i === q.correct);
+
   if (answers[curIdx] === null) {
     stats.attempted++;
-    const isRight = (i === q.correct);
     if (isRight) stats.correct++;
     localStorage.setItem('sh5_stats', JSON.stringify(stats));
 
@@ -1168,26 +1889,92 @@ function pickOpt(i) {
     if (isRight) subStats[sk].correct++;
     localStorage.setItem('sh5_sub_stats', JSON.stringify(subStats));
   }
+
+  if (quizMode === 'practice') {
+    qStatusMap[q.id] = isRight ? 'correct' : 'wrong';
+    localStorage.setItem(Q_STATUS_KEY, JSON.stringify(qStatusMap));
+  }
+
   answers[curIdx] = i;
   markedReview[curIdx] = false;
   renderQ();
+  saveActiveQuizState(true);
 }
 
-function clearResponse() { answers[curIdx] = null; markedReview[curIdx] = false; renderQ(); }
-function markReviewNext() { markedReview[curIdx] = true; if (curIdx < activeQs.length - 1) curIdx++; renderQ(); }
-function navQ(dir) { const n = curIdx + dir; if (n >= 0 && n < activeQs.length) { curIdx = n; renderQ(); } }
+function clearResponse() {
+  if (quizMode === 'practice') return;
+  answers[curIdx] = null;
+  markedReview[curIdx] = false;
+  renderQ();
+  saveActiveQuizState(true);
+}
+
+function markReviewNext() {
+  markedReview[curIdx] = true;
+  if (curIdx < activeQs.length - 1) curIdx++;
+  renderQ();
+  saveActiveQuizState(true);
+}
+
+function navQ(dir) {
+  const n = curIdx + dir;
+  if (n >= 0 && n < activeQs.length) {
+    curIdx = n;
+    renderQ();
+    saveActiveQuizState(true);
+  }
+}
+
+function exitQuiz(fromPopState = false) {
+  if (quizMode === 'exam' && !fromPopState) {
+    if (!confirm('Pause timed test and go back 1 step?\nYour answers & timer are safely saved — tap Resume anytime!')) {
+      return;
+    }
+  }
+  clearInterval(timerId);
+  saveActiveQuizState(false);
+
+  if (navStack.length > 0) {
+    const prev = navStack.pop();
+    isRestoringNav = true;
+    applySnapshot(prev);
+    isRestoringNav = false;
+  } else {
+    navigateTo('home', { resetStack: true });
+  }
+}
+
+function goHomeFromQuiz() {
+  if (quizMode === 'exam') {
+    if (!confirm('Go to Dashboard? Your current exam progress is saved for Resume.')) return;
+  }
+  clearInterval(timerId);
+  saveActiveQuizState(false);
+  navigateTo('home', { resetStack: true });
+}
 
 function finishQuiz() {
   clearInterval(timerId);
+  clearActiveQuizFlag();
+  try { localStorage.removeItem(LIVE_QUIZ_KEY); } catch (_) {}
+
   let ok = 0, bad = 0, skip = 0;
   lastResultData = activeQs.map((q, i) => {
     const picked = answers[i];
     let status = 'skip';
     if (picked === null) skip++;
-    else if (picked === q.correct) { ok++; status = 'correct'; }
-    else { bad++; status = 'wrong'; }
+    else if (picked === q.correct) {
+      ok++;
+      status = 'correct';
+      qStatusMap[q.id] = 'correct';
+    } else {
+      bad++;
+      status = 'wrong';
+      qStatusMap[q.id] = 'wrong';
+    }
     return { q, picked, status };
   });
+  localStorage.setItem(Q_STATUS_KEY, JSON.stringify(qStatusMap));
 
   activePos = quizMode === 'exam' ? cfgPos : 1;
   activeNeg = quizMode === 'exam' ? cfgNeg : 0;
@@ -1196,13 +1983,28 @@ function finishQuiz() {
   const attempted = ok + bad;
   const acc = attempted ? Math.round((ok / attempted) * 100) : 0;
 
+  if (activePartKey) {
+    partProgress[activePartKey] = {
+      status: 'done',
+      attempted,
+      correct: ok,
+      total: activeQs.length,
+      acc,
+      score,
+      maxScore,
+      updatedAt: Date.now()
+    };
+    localStorage.setItem(PART_PROG_KEY, JSON.stringify(partProgress));
+    activePartKey = null;
+  }
+
   testHistory.unshift({
     title: currentFilter.title,
     score: `${score}/${maxScore}`,
     acc: `${acc}%`,
     date: new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short' })
   });
-  localStorage.setItem('sh5_history', JSON.stringify(testHistory.slice(0, 15)));
+  localStorage.setItem('sh5_history', JSON.stringify(testHistory.slice(0, 20)));
 
   lastShareText = `🏆 *StudyHub Pro Scorecard*\n👤 ${userName}\n📘 ${currentFilter.title}\n🎯 Score: *${score}/${maxScore}* (${acc}% Accuracy)\n🔗 ${window.location.href}`;
 
@@ -1215,7 +2017,7 @@ function finishQuiz() {
   document.getElementById('r-acc').textContent = `${acc}%`;
 
   renderSolutions('all');
-  switchTab('result');
+  navigateTo('result', { skipPush: true });
 }
 
 function buildRichSolutionBlocks(q, picked, showYourAns = true) {
@@ -1317,7 +2119,90 @@ function shareScorecard() {
   else navigator.clipboard.writeText(lastShareText).then(() => alert('Scorecard copied to clipboard!'));
 }
 
-// --- SMART ADMIN DATA MERGER (COMPATIBLE WITH SHARDED BANK) ---
+// --- SAVED & MISTAKES HUB ---
+function openSavedHub(subTab = 'saved') {
+  savedSubTab = subTab;
+  navigateTo('saved');
+}
+
+function switchSavedSubTab(subTab) {
+  savedSubTab = subTab;
+  renderSaved();
+  saveUiState();
+}
+
+async function renderSaved() {
+  const box = document.getElementById('saved-list');
+  const actionBar = document.getElementById('saved-action-bar');
+  const mistakeIds = getMistakeIds();
+
+  document.getElementById('seg-saved-cnt').textContent = savedIds.length;
+  document.getElementById('seg-mistakes-cnt').textContent = mistakeIds.length;
+  document.getElementById('seg-saved').classList.toggle('active', savedSubTab === 'saved');
+  document.getElementById('seg-mistakes').classList.toggle('active', savedSubTab === 'mistakes');
+
+  const isMistakes = savedSubTab === 'mistakes';
+  document.getElementById('saved-heading').textContent = isMistakes ? 'Mistake Notebook' : 'Saved Questions';
+  document.getElementById('saved-subheading').textContent = isMistakes
+    ? 'Questions you got wrong — clear them by answering right in re-test!'
+    : 'Your bookmarked revision notebook';
+
+  const targetIds = new Set(isMistakes ? mistakeIds : savedIds);
+  const targetMeta = META_ITEMS.filter(q => targetIds.has(q.id));
+
+  if (!targetMeta.length) {
+    actionBar.innerHTML = '';
+    box.innerHTML = `<p style="color:var(--muted); font-size:13px;">${isMistakes ? '🎉 No mistakes yet! Any wrong answers will automatically appear here for quick revision.' : 'No saved questions yet. Tap ☆ Save during any test to bookmark.'}</p>`;
+    return;
+  }
+
+  const modeKey = isMistakes ? 'mistakes' : 'saved';
+  const titleTxt = isMistakes ? 'Mistake Notebook Re-Test' : 'Saved Questions Revision';
+  actionBar.innerHTML = `
+    <div style="display:flex; gap:8px;">
+      <button class="btn btn-pri" style="flex:1;" onclick="launchNotebookQuiz('${modeKey}', 'practice', '${escJs(titleTxt)}')">📖 Practice All (${targetMeta.length})</button>
+      <button class="btn btn-sec" style="flex:1;" onclick="launchNotebookQuiz('${modeKey}', 'exam', '${escJs(titleTxt)}')">⏱️ Mock Re-Test</button>
+    </div>
+  `;
+
+  const neededShards = targetMeta.map(m => m.shard).filter(Boolean);
+  if (neededShards.some(s => !LOADED_SHARDS.has(s))) {
+    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">⏳ Loading questions...</p>';
+    try {
+      await ensureShardsLoaded(neededShards);
+    } catch (_) {
+      box.innerHTML = '<p style="color:var(--red); font-size:13px;">Could not load questions. Please retry.</p>';
+      return;
+    }
+  }
+
+  const items = targetMeta.map(m => FULL_Q_MAP.get(m.id)).filter(Boolean);
+  if (!items.length) {
+    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No questions found.</p>';
+    return;
+  }
+  box.innerHTML = items.map(q => `
+    <div class="sol-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+        <span style="font-size:11px; color:var(--muted); font-weight:700;">${escHtml(q.subject || '')}${q.topic ? ` › ${escHtml(q.topic)}` : ''}</span>
+        ${getSourceBadgeHtml(q)}
+      </div>
+      <div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getDualQuestionHtml(q.q, q.options)}</div>
+      <div style="font-size:12px; color:var(--green); font-weight:600;">✓ ${cleanOptionDisplayText(getOpts(q.options)[q.correct] || '')}</div>
+    </div>
+  `).join('');
+}
+
+async function launchNotebookQuiz(modeKey, quizRunMode, title) {
+  const pool = resolveQuestions({ modeType: modeKey, title }, false);
+  if (!pool.length) return;
+  cfgPos = 1;
+  cfgNeg = 0.33;
+  currentFilter = { modeType: modeKey, title };
+  await launchQuizWithMetaList(pool, quizRunMode, null);
+}
+
+// --- SMART ADMIN DATA MERGER ---
 async function processAndDownloadMerge() {
   const raw = document.getElementById('merger-input').value.trim();
   const statusBox = document.getElementById('merger-status');
@@ -1420,7 +2305,7 @@ async function processAndDownloadMerge() {
   }
 }
 
-// Language, Bookmarks, Report, Analytics, Backup & Calculator
+// --- LANGUAGE, BOOKMARKS, REPORT, ANALYTICS, BACKUP & CALCULATOR ---
 function updateLangButtons() {
   const lbl = appLang === 'both' ? '🌐 EN + हिंदी' : (appLang === 'en' ? '🌐 Only EN' : '🌐 केवल हिंदी');
   ['quiz-lang-btn', 'res-lang-btn', 'saved-lang-btn'].forEach(id => {
@@ -1435,9 +2320,9 @@ function toggleLang() {
   appLang = appLang === 'both' ? 'en' : (appLang === 'en' ? 'hi' : 'both');
   localStorage.setItem('sh5_lang', appLang);
   updateLangButtons();
-  if (document.getElementById('view-quiz').classList.contains('active')) renderQ();
-  if (document.getElementById('view-result').classList.contains('active')) renderSolutions(currentSolFilter);
-  if (document.getElementById('view-saved').classList.contains('active')) renderSaved();
+  if (currentTab === 'quiz') renderQ();
+  if (currentTab === 'result') renderSolutions(currentSolFilter);
+  if (currentTab === 'saved') renderSaved();
 }
 
 function toggleBookmark() {
@@ -1448,36 +2333,9 @@ function toggleBookmark() {
   renderHomeDashboard();
 }
 
-async function renderSaved() {
-  const box = document.getElementById('saved-list');
-  const savedMeta = META_ITEMS.filter(q => savedIds.includes(q.id));
-  if (!savedMeta.length) {
-    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No saved questions yet.</p>';
-    return;
-  }
-
-  const neededShards = savedMeta.map(m => m.shard).filter(Boolean);
-  if (neededShards.some(s => !LOADED_SHARDS.has(s))) {
-    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">⏳ Loading saved questions...</p>';
-    try {
-      await ensureShardsLoaded(neededShards);
-    } catch (_) {
-      box.innerHTML = '<p style="color:var(--red); font-size:13px;">Could not load saved questions. Please retry.</p>';
-      return;
-    }
-  }
-
-  const items = savedMeta.map(m => FULL_Q_MAP.get(m.id)).filter(Boolean);
-  if (!items.length) {
-    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No saved questions found.</p>';
-    return;
-  }
-  box.innerHTML = items.map(q => `<div class="sol-card"><div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getDualQuestionHtml(q.q, q.options)}</div><div style="font-size:12px; color:var(--green);">Answer: ${cleanOptionDisplayText(getOpts(q.options)[q.correct] || '')}</div></div>`).join('');
-}
-
 function openReportModal() {
   const q = activeQs[curIdx];
-  document.getElementById('rep-q-preview').innerHTML = `<strong>ID: ${q.id}</strong><br>${formatQuestionText(getTxt(q.q), getOpts(q.options))}`;
+  document.getElementById('rep-q-preview').innerHTML = `<strong>ID: ${escHtml(q.id)}</strong><br>${formatQuestionText(getTxt(q.q), getOpts(q.options))}`;
   document.getElementById('report-modal').classList.add('open');
 }
 function closeReportModal() { document.getElementById('report-modal').classList.remove('open'); }
@@ -1495,16 +2353,19 @@ function updateStatsUI() {
   document.getElementById('stat-att').textContent = stats.attempted;
   const acc = stats.attempted ? Math.round((stats.correct / stats.attempted) * 100) : 0;
   document.getElementById('stat-acc').textContent = `${acc}%`;
-  document.getElementById('drawer-saved').textContent = savedIds.length;
+  const ds = document.getElementById('drawer-saved');
+  if (ds) ds.textContent = savedIds.length;
+  const dm = document.getElementById('drawer-mistakes');
+  if (dm) dm.textContent = getMistakeIds().length;
 
   let weakSub = null, lowAcc = 101;
-  const keys = Array.from(new Set(['history', 'polity', 'science', ...Object.keys(subStats)]));
+  const keys = Array.from(new Set(['history', 'polity', 'science', 'geography', 'economy', ...Object.keys(subStats)]));
   document.getElementById('subject-bars').innerHTML = keys.map(k => {
     const d = subStats[k] || { attempted: 0, correct: 0 };
     const sa = d.attempted ? Math.round((d.correct / d.attempted) * 100) : 0;
     const col = !d.attempted ? 'var(--muted)' : (sa >= 70 ? 'var(--green)' : (sa >= 45 ? 'var(--amber)' : 'var(--red)'));
     if (d.attempted > 0 && sa < lowAcc) { lowAcc = sa; weakSub = k; }
-    return `<div class="sub-bar-card"><div class="sub-bar-top"><span>${k}</span><span style="color:${col};">${d.correct}/${d.attempted} (${sa}%)</span></div><div class="prog-track"><div class="prog-fill" style="width:${sa}%; background:${col};"></div></div></div>`;
+    return `<div class="sub-bar-card"><div class="sub-bar-top"><span>${escHtml(k)}</span><span style="color:${col};">${d.correct}/${d.attempted} (${sa}%)</span></div><div class="prog-track"><div class="prog-fill" style="width:${sa}%; background:${col};"></div></div></div>`;
   }).join('');
 
   const fc = document.getElementById('focus-card');
@@ -1515,7 +2376,7 @@ function updateStatsUI() {
   } else fc.classList.remove('show');
 
   document.getElementById('history-list').innerHTML = testHistory.length ? testHistory.map(h =>
-    `<div class="hist-item"><div><strong style="font-size:13.5px; display:block;">${h.title}</strong><span style="font-size:11px; color:var(--muted);">${h.date} • Acc: ${h.acc}</span></div><strong style="color:var(--primary);">${h.score}</strong></div>`
+    `<div class="hist-item"><div><strong style="font-size:13.5px; display:block;">${escHtml(h.title)}</strong><span style="font-size:11px; color:var(--muted);">${escHtml(h.date)} • Acc: ${escHtml(h.acc)}</span></div><strong style="color:var(--primary);">${escHtml(h.score)}</strong></div>`
   ).join('') : '<p style="color:var(--muted); font-size:13px;">No tests completed yet.</p>';
 }
 
@@ -1567,23 +2428,20 @@ function calculateAnswerKey() {
   document.getElementById('c-neg-marks').textContent = `-${(wrong * calcNeg).toFixed(2)}`;
 }
 
-function switchTab(tab) {
-  clearInterval(timerId);
-  document.body.classList.toggle('in-test', tab === 'quiz' || tab === 'result');
-  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
-  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-  document.getElementById(`view-${tab}`).classList.add('active');
-  const nb = document.getElementById(`nav-${tab}`);
-  if (nb) nb.classList.add('active');
-  if (tab === 'saved') renderSaved();
-  if (tab === 'analytics') updateStatsUI();
-  if (tab === 'home') renderHomeDashboard();
-  window.scrollTo(0, 0);
+function toggleTheme() {
+  const isLight = document.body.classList.toggle('light');
+  localStorage.setItem('sh5_theme', isLight ? 'light' : 'dark');
+  document.getElementById('theme-btn').textContent = isLight ? '🌙' : '☀️';
 }
-function toggleTheme() { const l = document.body.classList.toggle('light'); document.getElementById('theme-btn').textContent = l ? '🌙' : '☀️'; }
 function toggleDrawer(o) { document.getElementById('drawer').classList.toggle('open', o); document.getElementById('overlay').style.display = o ? 'block' : 'none'; }
-function editUserName() { const n = prompt('Enter your name:', userName); if (n && n.trim()) { userName = n.trim(); localStorage.setItem('sh5_user', userName); initApp(); } }
-function exitQuiz() { if (confirm('Exit current test?')) switchTab('home'); }
+function editUserName() {
+  const n = prompt('Enter your name:', userName);
+  if (n && n.trim()) {
+    userName = n.trim();
+    localStorage.setItem('sh5_user', userName);
+    document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
+  }
+}
 function updateStreak() {
   const t = new Date().toDateString(), l = localStorage.getItem('sh5_visit');
   let s = parseInt(localStorage.getItem('sh5_streak') || '1', 10);
@@ -1592,7 +2450,16 @@ function updateStreak() {
   document.getElementById('top-streak').textContent = `🔥 ${s}d`;
 }
 function exportProgress() {
-  const blob = new Blob([JSON.stringify({ app: 'StudyHub5', userName, savedIds, stats, subStats, testHistory }, null, 2)], { type: 'application/json' });
+  const blob = new Blob([JSON.stringify({
+    app: 'StudyHub5',
+    userName,
+    savedIds,
+    stats,
+    subStats,
+    testHistory,
+    qStatusMap,
+    partProgress
+  }, null, 2)], { type: 'application/json' });
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'StudyHub_Backup.json'; a.click();
 }
 function importProgress(e) {
@@ -1602,10 +2469,20 @@ function importProgress(e) {
     try {
       const d = JSON.parse(ev.target.result);
       if (d.app !== 'StudyHub5') throw new Error();
-      userName = d.userName || userName; savedIds = d.savedIds || []; stats = d.stats || stats; subStats = d.subStats || {}; testHistory = d.testHistory || [];
-      localStorage.setItem('sh5_user', userName); localStorage.setItem('sh5_saved', JSON.stringify(savedIds));
-      localStorage.setItem('sh5_stats', JSON.stringify(stats)); localStorage.setItem('sh5_sub_stats', JSON.stringify(subStats));
+      userName = d.userName || userName;
+      savedIds = d.savedIds || [];
+      stats = d.stats || stats;
+      subStats = d.subStats || {};
+      testHistory = d.testHistory || [];
+      qStatusMap = d.qStatusMap || qStatusMap;
+      partProgress = d.partProgress || partProgress;
+      localStorage.setItem('sh5_user', userName);
+      localStorage.setItem('sh5_saved', JSON.stringify(savedIds));
+      localStorage.setItem('sh5_stats', JSON.stringify(stats));
+      localStorage.setItem('sh5_sub_stats', JSON.stringify(subStats));
       localStorage.setItem('sh5_history', JSON.stringify(testHistory));
+      localStorage.setItem(Q_STATUS_KEY, JSON.stringify(qStatusMap));
+      localStorage.setItem(PART_PROG_KEY, JSON.stringify(partProgress));
       initApp(); alert('Backup restored!');
     } catch { alert('Invalid backup file.'); }
   };
