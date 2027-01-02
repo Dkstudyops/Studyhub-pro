@@ -2512,7 +2512,7 @@ window.STUDYHUB_SHARDS["science_biology.js"] = [
     "id": "bpsc_aedo_p3_2026_91",
     "subject": "Science",
     "subSubject": "Biology",
-    "topic": "Economic Botany & Indian Freedom Struggle",
+    "topic": "Plant Morphology, Physiology & Photosynthesis",
     "source": {
       "exam": "BPSC AEDO",
       "stage": "Phase-III",
