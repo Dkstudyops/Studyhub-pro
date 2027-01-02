@@ -40,7 +40,7 @@ LITE_MODELS = [
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
 ]
-BATCH_SIZE = max(10, min(45, int(os.environ.get("BATCH_SIZE", "35"))))
+BATCH_SIZE = max(10, min(40, int(os.environ.get("BATCH_SIZE", "30"))))
 SLEEP_SEC = 3.2
 CALL_TIMEOUT_SEC = 100
 MAX_RUN_SECONDS = 1150  # Clean stop before 35-min GitHub limit
@@ -169,10 +169,13 @@ class LiteModelSwitcher:
 
 
 # ================= DRIFT & EXAM-TAG DETECTORS (0 API CALLS) =================
+MIXED_ID_RX = re.compile(r"(?:^|_)(?:mix|mixed|shuffled|paper|full|mock|set|combined|shift)(?:_|$)")
+
+
 def detect_expected_subject_from_id(qid: str) -> str:
     """Detects single-subject PDF origin from question ID (e.g., gc_economics_p43_... -> Economy)."""
     low = str(qid or "").lower()
-    if any(m in low for m in ("mix", "paper", "full", "mock", "set", "combined")):
+    if MIXED_ID_RX.search(low):
         return ""
     if "eco" in low:
         return "Economy"
@@ -219,24 +222,37 @@ def _plain_q(q: dict) -> str:
     qv = q.get("q")
     raw = (qv.get("en") or qv.get("hi") or "") if isinstance(qv, dict) else str(qv or "")
     txt = re.sub(r"<[^>]+>", " ", str(raw))
-    return re.sub(r"\s+", " ", txt).strip()[:200]
+    return re.sub(r"\s+", " ", txt).strip()[:260]
+
+
+def _plain_ans(q: dict) -> str:
+    opts = q.get("options")
+    c_idx = q.get("correct", -1)
+    if not isinstance(c_idx, int) or c_idx < 0:
+        return ""
+    arr = opts if isinstance(opts, list) else ((opts.get("en") or opts.get("hi") or []) if isinstance(opts, dict) else [])
+    if c_idx >= len(arr):
+        return ""
+    txt = re.sub(r"<[^>]+>", " ", str(arr[c_idx] or ""))
+    return re.sub(r"\s+", " ", txt).strip()[:100]
 
 
 def build_prompt(batch_payload: list, syllabus: dict, scoped_subject: str = "") -> str:
     syl_block = {scoped_subject: syllabus[scoped_subject]} if (scoped_subject and scoped_subject in syllabus) else syllabus
     return f"""You are the Master Syllabus Classifier for StudyHub Pro (Indian competitive exams: BPSC, BSSC, SSC, RRB, CDS/NDA).
-Map EVERY question below to its EXACT canonical `(subject, subSubject, topic)` from the Master Syllabus JSON.
+Classify EVERY question below PURELY from its actual question text (`q`) and correct answer (`ans`) into its EXACT canonical `(subject, subSubject, topic)` from the Master Syllabus JSON.
 
 STRICT RULES:
 1. Return one object per question with the exact matching `id`.
-2. If an item includes `lockedSubject`, its `subject` MUST stay strictly equal to `lockedSubject`!
-3. Otherwise choose `subject` strictly from {json.dumps(ALLOWED_SUBJECTS)} based on the question text.
-4. `subSubject` MUST be:
+2. Classify strictly by the actual concept tested in `q` + `ans` (e.g., electromagnet core / soft iron -> Physics -> Electricity & Magnetism).
+3. If an item includes `lockedSubject`, its `subject` MUST stay strictly equal to `lockedSubject`!
+4. Otherwise choose `subject` strictly from {json.dumps(ALLOWED_SUBJECTS)} based on the question text.
+5. `subSubject` MUST be:
    - For `History`: `"Ancient"`, `"Medieval"`, or `"Modern"`
    - For `Geography`: `"Indian"`, `"World"`, or `"Physical & Env"`
    - For `Science`: `"Physics"`, `"Chemistry"`, `"Biology"`, or `"Space & Tech"`
    - For `Polity`, `Economy`, `Current Affairs`, `English Language`, `Hindi Language`: `""`
-5. `topic` MUST be copied **EXACTLY VERBATIM** from the Master Syllabus list for that `(subject, subSubject)` — NEVER invent new topic names, NEVER write `General`, and NEVER mix sub-subjects (like `Chemistry (Sound)`).
+6. `topic` MUST be copied **EXACTLY VERBATIM** from the Master Syllabus list for that `(subject, subSubject)` — NEVER invent new topic names, NEVER write `General`, and NEVER mix sub-subjects.
 
 MASTER SYLLABUS:
 {json.dumps(syl_block, ensure_ascii=False)}
@@ -334,13 +350,15 @@ def main():
                 payload = []
                 for idx, expected_subj in sl:
                     q = master[idx]
+                    # Intentionally DO NOT pass oldTopic/oldSubSubject so garbage legacy tags
+                    # (like "Chemistry (Sound)" on an Electromagnet Q) NEVER bias classification!
                     row = {
                         "id": q.get("id"),
-                        "oldSubject": q.get("subject", ""),
-                        "oldSubSubject": q.get("subSubject", ""),
-                        "oldTopic": q.get("topic", ""),
                         "q": _plain_q(q),
                     }
+                    ans_txt = _plain_ans(q)
+                    if ans_txt:
+                        row["ans"] = ans_txt
                     if expected_subj:
                         row["lockedSubject"] = expected_subj
                     payload.append(row)
