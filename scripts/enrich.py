@@ -106,8 +106,10 @@ VERIFIED_INDIA_BENCHMARKS = (
     "Bihar Sex Ratio = 918 (down from 919 in 2001), Bihar Child Sex Ratio = 935 (down from 942 in 2001); "
     "Bihar Highest Sex Ratio = Gopalganj (1,021), Lowest = Munger (876). Second largest spoken language in India after Hindi = Bengali.\n"
     "• States & UTs: 28 States and 8 Union Territories (since Jan 2020 merger of Dadra & Nagar Haveli and Daman & Diu).\n"
-    "• Polity Benchmarks: 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam — 33% women's reservation in Lok Sabha & State Assemblies); "
-    "Supreme Court sanctioned strength = 34 judges (1 CJI + 33 judges); 16th Finance Commission chaired by Dr. Arvind Panagariya (period 2026–31)."
+    "• Polity & Economy Benchmarks: 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam — 33% women's reservation in Lok Sabha & State Assemblies); "
+    "Supreme Court sanctioned strength = 34 judges (1 CJI + 33 judges); 16th Finance Commission chaired by Dr. Arvind Panagariya (award period 2026–31); "
+    "RBI Monetary Policy inflation target = 4% (±2% tolerance band, 2%–6%) measured on CPI-Combined (published by NSO, MoSPI; WPI is published by DPIIT, Ministry of Commerce & Industry); "
+    "GST Council established under Article 279A (101st Amendment Act, 2016) chaired by the Union Finance Minister."
 )
 
 
@@ -150,7 +152,7 @@ def call_with_timeout(fn, timeout_sec: float):
 class TavilySearchHelper:
     """
     Runs ONLY for questions flagged as time-sensitive dynamic data (coastline, census, ISFR forest
-    report, mineral/crop production, constitutional amendments, RBI/economy stats).
+    report, mineral/crop production, constitutional amendments, current RBI/budget/survey stats).
     Uses Tavily Free Tier (1,000 searches/month, renews monthly) via Python stdlib — 0 Gemini calls!
     Disables itself cleanly on invalid key or quota limit so runs never stall or spam logs.
     """
@@ -169,12 +171,14 @@ class TavilySearchHelper:
         q_text = _plain_text(q_pair["en"]) or _plain_text(q_pair["hi"])
         q_text = re.sub(r"\s*\([aA]\)\s+.*$", "", q_text).strip()
         q_text = re.sub(r"\s+", " ", q_text)[:220]
-        subj = str(q.get("subject") or "").strip()
+        subj = str(q.get("subject") or "").strip().lower()
         suffix = f"India latest official data {year_hint}"
         if "bihar" in q_text.lower() or "बिहार" in q_text:
             suffix = f"Bihar India latest official data {year_hint}"
-        elif subj.lower() == "polity":
+        elif subj == "polity":
             suffix = f"India Constitution latest official update {year_hint}"
+        elif subj == "economy":
+            suffix = f"India Economy RBI PIB Economic Survey latest official data {year_hint}"
         return f"{q_text} {suffix}".strip()[:360]
 
     def _search_one(self, query: str) -> dict | None:
@@ -461,7 +465,7 @@ def load_enrich_progress() -> tuple[set, set]:
 def save_enrich_progress(done_ids: set, dynamic_refreshed_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v5.6_history_aware_editorial",
+        "schema_version": "360_deep_mentor_v6.0_all_subjects_editorial",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
         "dynamic_refreshed_count": len(dynamic_refreshed_ids),
@@ -549,12 +553,12 @@ def _find_first(low: str, keys: tuple[str, ...]) -> int:
     return min(hits) if hits else -1
 
 
-# ================= LOCAL ZERO-CALL DYNAMIC DATA DETECTOR =================
+# ================= LOCAL ZERO-CALL DYNAMIC DATA DETECTOR (SMART QUOTA SAVER) =================
 def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
     """
     Detects ONLY questions whose figures, rankings, surveys, counts, or rules change over time.
-    Static History / Physics / Chemistry / Biology / static physical geography return (False, "").
-    0 API calls!
+    Static History, Physics/Chemistry/Biology concepts, and pure conceptual/definitional Economy
+    questions return (False, "") so Tavily quota is NEVER wasted! (0 API calls!)
     """
     subj = str(q.get("subject") or "").strip().lower()
     if subj == "history":
@@ -581,25 +585,58 @@ def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
         "second largest language", "largest language", "spoken by", "सर्वाधिक बोली जाने वाली",
         "railways zone", "railway zone", "रेलवे जोन", "major ports", "प्रमुख बंदरगाह",
     )
-    if any(k in full_ctx for k in geo_dynamic):
+    if subj != "economy" and any(k in full_ctx for k in geo_dynamic):
         return True, "Dynamic-Geo/Survey"
 
-    eco_dynamic = (
-        "gdp", "gnp", "per capita income", "प्रति व्यक्ति आय", "growth rate", "विकास दर",
-        "fiscal deficit", "राजकोषीय घाटा", "inflation", "मुद्रास्फीति", "repo rate", "रेपो दर",
-        "reverse repo", "crr", "slr", "monetary policy", "मौद्रिक नीति",
-        "finance commission", "वित्त आयोग", "niti aayog", "नीति आयोग",
-        "budget", "बजट", "economic survey", "आर्थिक सर्वेक्षण",
-        "poverty", "गरीबी", "unemployment", "बेरोजगारी", "human development index", "hdi",
-        "global hunger", "happiness index", "ease of doing", "rank of india", "भारत की रैंक", "सूचकांक",
-        "export", "import", "निर्यात", "आयात", "fdi", "foreign exchange", "विदेशी मुद्रा",
-        "gst council", "minimum support price", "msp", "न्यूनतम समर्थन मूल्य",
-        "maharatna", "navratna", "महारत्न", "नवरत्न", "public sector bank",
+    # Economy: Smart split so pure definitions / committees / static theory NEVER burn Tavily calls!
+    eco_always_dynamic = (
+        "economic survey", "आर्थिक सर्वेक्षण",
+        "union budget", "केंद्रीय बजट", "bihar budget", "बिहार बजट",
+        "human development index", "hdi", "global hunger", "happiness index",
+        "ease of doing", "rank of india", "india's rank", "भारत की रैंक", "भारत का स्थान", "सूचकांक",
+        "maharatna", "navratna", "महारत्न", "नवरत्न",
+        "public sector bank", "सार्वजनिक क्षेत्र के बैंक", "nationalized bank",
+        "largest trading partner", "सबसे बड़ा व्यापारिक भागीदार", "top export", "top import",
+        "highest fdi", "largest source of fdi", "foreign exchange reserve", "विदेशी मुद्रा भंडार",
+        "present chairman", "present governor", "वर्तमान अध्यक्ष", "वर्तमान गवर्नर",
+        "16th finance commission", "15th finance commission", "latest finance commission", "नवीनतम वित्त आयोग",
     )
-    if subj in ("economy", "current affairs") and any(k in full_ctx for k in eco_dynamic):
+    if any(k in q_comb for k in eco_always_dynamic):
         return True, "Dynamic-Economy"
-    if any(k in q_comb for k in ("finance commission", "वित्त आयोग", "human development index", "rank of india", "भारत की रैंक", "maharatna", "महारत्न", "economic survey", "आर्थिक सर्वेक्षण")):
-        return True, "Dynamic-Economy"
+
+    # Contextual Economy metrics: trigger Tavily ONLY when asking for actual numbers/rates/years/targets/rankings
+    eco_metric_topics = (
+        "gdp", "gnp", "gsdp", "per capita income", "प्रति व्यक्ति आय", "growth rate", "विकास दर",
+        "fiscal deficit", "राजकोषीय घाटा", "revenue deficit", "राजस्व घाटा",
+        "inflation", "मुद्रास्फीति", "repo rate", "रेपो दर", "reverse repo", "crr", "slr",
+        "budget", "बजट", "poverty", "गरीबी", "unemployment", "बेरोजगारी",
+        "export", "import", "निर्यात", "आयात", "fdi", "msp", "न्यूनतम समर्थन मूल्य",
+        "finance commission", "वित्त आयोग", "gst", "tax collection", "कर संग्रह",
+        "agriculture share", "service sector share", "कृषि का योगदान", "सेवा क्षेत्र का योगदान",
+    )
+    eco_data_triggers = (
+        "how much", "how many", "what is the percentage", "percentage of", "percent", "%",
+        "कितना प्रतिशत", "कितने प्रतिशत", "कितनी है", "कितना है", "कितने हैं",
+        "current", "present", "latest", "at present", "वर्तमान", "नवीनतम", "ताज़ा",
+        "highest", "lowest", "largest", "top", "leading", "maximum", "minimum",
+        "सर्वाधिक", "सबसे अधिक", "सबसे कम", "अग्रणी", "शीर्ष", "न्यूनतम", "अधिकतम",
+        "target", "लक्ष्य", "rank", "रैंक", "share of", "हिस्सा", "योगदान",
+        "billion", "trillion", "lakh crore", "करोड़", "अरब",
+    )
+    has_recent_year = bool(re.search(r"\b20(?:1\d|2\d)\b", q_comb))
+    eco_static_concept_markers = (
+        "committee", "समिति", "commission was set up", "who coined", "who gave", "किसने दिया",
+        "what is meant by", "refers to", "is defined as", "का अर्थ है", "किसे कहते हैं", "से तात्पर्य",
+        "five year plan", "पंचवर्षीय योजना", "curve", "वक्र", "law of", "नियम",
+        "if rbi increases", "if rbi decreases", "when rbi", "यदि आरबीआई", "जब आरबीआई",
+    )
+    if subj == "economy":
+        if any(k in q_comb for k in ("census", "जनगणना", "sex ratio", "लिंगानुपात", "literacy", "साक्षरता", "population", "जनसंख्या")):
+            return True, "Dynamic-Economy/Census"
+        if any(k in q_comb for k in eco_metric_topics):
+            is_static_concept = any(m in q_comb for m in eco_static_concept_markers) and not has_recent_year
+            if not is_static_concept and (has_recent_year or any(t in q_comb for t in eco_data_triggers)):
+                return True, "Dynamic-Economy"
 
     pol_dynamic = (
         "how many amendments", "total amendments", "latest amendment", "constitutional amendment",
@@ -694,14 +731,15 @@ def is_deep_analytical(q: dict) -> tuple[bool, str]:
         return True, "Long-Analytical"
 
     deep_concepts = (
-        "fiscal deficit", "monetary policy", "repo rate", "reverse repo", "stagflation",
-        "inflation", "money supply", "balance of payment", "gdp", "gnp",
+        "fiscal deficit", "primary deficit", "monetary policy", "repo rate", "reverse repo", "stagflation",
+        "inflation", "deflation", "money supply", "balance of payment", "gdp", "gnp", "nnp",
+        "phillips curve", "lorenz curve", "gini coefficient", "laffer curve", "kuznets",
         "judicial review", "basic structure", "constitutional amendment", "money bill",
         "ordinance", "fundamental right", "directive principle", "federal", "parliamentary",
         "writ", "impeachment", "no-confidence", "collegium", "anti-defection",
-        "राजकोषीय", "मौद्रिक नीति", "रेपो", "मुद्रास्फीति", "न्यायिक पुनरावलोकन",
-        "मूल संरचना", "संविधान संशोधन", "धन विधेयक", "अध्यादेश", "मौलिक अधिकार",
-        "नीति निदेशक", "महाभियोग", "अविश्वास प्रस्ताव", "दल-बदल",
+        "राजकोषीय", "प्राथमिक घाटा", "मौद्रिक नीति", "रेपो", "मुद्रास्फीति", "स्टैगफ्लेशन",
+        "लॉरेंज वक्र", "गिनी गुणांक", "न्यायिक पुनरावलोकन", "मूल संरचना", "संविधान संशोधन",
+        "धन विधेयक", "अध्यादेश", "मौलिक अधिकार", "नीति निदेशक", "महाभियोग", "अविश्वास प्रस्ताव", "दल-बदल",
     )
     if any(k in q_comb for k in deep_concepts):
         return True, "Conceptual-Nuance"
@@ -915,7 +953,7 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
             return False, "History didYouKnow.hi में कम से कम 2 अलग-अलग प्रामाणिक बुलेट बिंदु (<br> से अलग) होने चाहिए"
     else:
         if len(_plain_text(dyk_en)) < 90 or len(_plain_text(dyk_hi)) < 75:
-            return False, "didYouKnow is too short (include an authentic anecdote/mechanism + bonus PYQ fact)"
+            return False, "didYouKnow is too short (include an authentic mechanism, policy shift, or bonus PYQ fact)"
 
     kt_en_plain = _plain_text(kt_en)
     kt_en_low = kt_en_plain.lower()
@@ -973,6 +1011,67 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     return True, "OK"
 
 
+# ================= ALL-IN-ONE SUBJECT-AWARE EDITORIAL PLAYBOOK =================
+# Only the rule(s) matching the subject(s) in the active batch are injected into the prompt!
+SUBJECT_EDITORIAL_RULES = {
+    "history": """SUBJECT PLAYBOOK — HISTORY (`subject == "History"`):
+- TEACH AS CONNECTED CAUSE → EVENT → IMPACT (NOT DRY SCIENCE LABELS):
+  * In `whyCorrect`, structure the 2–3 bullets with natural historical headings showing **Background / Cause → Main Event (Date, Ruler/Leader, Place) → Historical Outcome / Turning Point**.
+  * In `keyTakeaway` (`360° Revision Capsule`), include a crisp **Chronology Chain** (`Event A (Year) → Event B (Year) → Event C (Year)`) whenever relevant, plus high-yield Bihar / BPSC linkages where applicable.
+- RICH `didYouKnow` FOR HISTORY — MINIMUM 2 (IDEALLY 2–3) AUTHENTIC BULLETS SEPARATED BY `<br>`:
+  * Format as 2–3 crisp bullets (`• <b>Short Title:</b> ...<br>• <b>Second Title:</b> ...`) in BOTH `en` and `hi`.
+  * **STRICT 3-LEVEL ERA LOCK (NEVER CROSS PERIODS):** (1) Exact event/ruler/artifact → (2) Same chapter/dynasty/movement → (3) Strictly the **same historical period** (`Ancient` stays Ancient, `Medieval` stays Medieval, `Modern` stays Modern). NEVER mix eras.
+  * **PRE-HISTORY, INDUS VALLEY & EARLY ANCIENT RULE:** Never invent folklore! Use (a) **Archaeological Discovery Stories** (e.g., 1856 Lahore–Multan railway bricks at Harappa), (b) **Ancient Engineering / Material Science Insights** (e.g., gypsum + bitumen waterproofing in Great Bath, lost-wax bronze casting), or (c) **Decipherment / Myth-Busting Archaeological Facts** (e.g., James Prinsep deciphering Brahmi in 1837).
+  * **CLASSICAL ANCIENT, MEDIEVAL & MODERN:** Use 2–3 documented historical inside stories, diplomatic twists, numismatic/architectural curiosities, or misconception-busters that naturally anchor dates, rulers, and chronology.""",
+
+    "economy": """SUBJECT PLAYBOOK — ECONOMY (`subject == "Economy"`):
+- SIMPLIFY TERMINOLOGY, FORMULAS & CAUSE-EFFECT CHAINS (ZERO FILLER, ZERO FORCED STORIES):
+  * In `whyCorrect`, Bullet 1 must define the core economic term(s) in 1 crisp, student-friendly sentence (plus clean Unicode formula where applicable, e.g. `Primary Deficit = Fiscal Deficit − Interest Payments`). Bullet 2 must show the exact **Cause → Effect Transmission Chain** using clean arrows (e.g., `Repo Rate ↑ → Bank Borrowing Costlier → Liquidity ↓ → Inflation Controlled`). Bullet 3 gives the official Indian institutional/policy context (and latest verified official figure first if dynamic, briefly noting the older exam-year figure).
+  * In `whyWrong`, clearly define each distractor economic term with 1 concrete Indian PYQ example so the aspirant masters all 4 concepts from one question.
+  * In `keyTakeaway`:
+    - `360° Revision Capsule:` Cover linked **Committees** (e.g., Tendulkar, Rangarajan, Narasimham, Urjit Patel, Kelkar), **Constitutional/Statutory Bodies** (RBI, SEBI, Art. 280 Finance Commission, Art. 279A GST Council), **Base Year & Publishing Agency** (NSO/MoSPI vs DPIIT), and Bihar economy linkages where relevant.
+    - `Confusion Killer:` Contrast high-confusion economic pairs (`Fiscal vs Primary Deficit`, `CPI vs WPI`, `Nominal vs Real GDP`, `Repo vs Reverse Repo vs Bank Rate`, `FDI vs FPI`, `Disguised vs Structural Unemployment`).
+    - `Examiner's Trap Zone:` Target real BPSC/PCS/SSC traps (e.g., RBI Monetary Policy vs Finance Ministry Fiscal Policy, publishing agency mix-ups, base-year changes).
+  * In `didYouKnow`: Do NOT force fictional stories; present 1–2 crisp bullets on a genuine **Indian economic turning point, policy shift, or term etymology** (e.g., 1991 BoP crisis → LPG reforms, 2014 Urjit Patel shift from WPI to CPI, 'Repo' = Repurchase Option).""",
+
+    "polity": """SUBJECT PLAYBOOK — INDIAN POLITY (`subject == "Polity"`):
+- EXACT CONSTITUTIONAL ANCHORS, PROCEDURES & LANDMARK JUDGMENTS:
+  * In `whyCorrect`, cite the exact **Article / Part / Schedule / Constitutional Amendment / Act**, explain the constitutional mechanism/procedure and key **exceptions**, and cite any decisive **Supreme Court judgment** (e.g., *Kesavananda Bharati 1973*, *Minerva Mills 1980*, *S.R. Bommai 1994*, *Puttaswamy 2017*) where directly relevant.
+  * In `keyTakeaway`:
+    - `360° Revision Capsule:` Include closely linked Articles, borrowed constitutional source (if relevant), and quorum/majority/tenure rules.
+    - `Confusion Killer:` Sharply distinguish paired provisions (`Money Bill Art. 110 vs Financial Bill Art. 117`, `President vs Governor pardoning/veto powers`, `Fundamental Rights vs DPSP`, `Ordinary vs Special Majority`, `Lok Sabha vs Rajya Sabha exclusive powers`).
+    - `Examiner's Trap Zone:` Highlight classic BPSC/UPSC wording traps (constitutional vs statutory vs extra-constitutional body, 'explicitly mentioned in Constitution' traps, exception clauses).
+  * In `didYouKnow`: Share an authentic Constituent Assembly insight, original-vs-amended evolution, or historic first constitutional use in India.""",
+
+    "geography": """SUBJECT PLAYBOOK — GEOGRAPHY (`subject == "Geography"`):
+- SPATIAL / MAP PRECISION + PHYSICAL MECHANISM:
+  * In `whyCorrect`, anchor every Indian/World place with exact **spatial/map context** (state/country, river basin, mountain range, pass, latitude/climatic belt) and explain the underlying **physical/geological/climatic process** clearly. For dynamic survey questions (coastline, census, ISFR forest cover, minerals, crops), lead cleanly with the latest verified official data.
+  * In `keyTakeaway`:
+    - `360° Revision Capsule:` Include geographic ordering (North-to-South or West-to-East sequence), key tributaries/borders, and Bihar geographic linkages (rivers, districts, soils, wildlife sanctuaries) where relevant.
+    - `Confusion Killer:` Separate commonly swapped rivers, mountain passes, peaks, ocean currents, soils, or vegetation belts.
+    - `Examiner's Trap Zone:` Focus on classic map/location & statistical traps (e.g., Bihar vs India metrics, largest producer vs largest reserve, West-flowing vs East-flowing rivers).
+  * In `didYouKnow`: Include a striking geographic phenomenon, etymology, or verified mapping/environmental fact.""",
+
+    "science": """SUBJECT PLAYBOOK — SCIENCE (`subject == "Science"`):
+- CORE PRINCIPLE / FORMULA → MECHANISM → DAILY-LIFE APPLICATION:
+  * In `whyCorrect`, clearly define the core scientific law, biological process, or chemical principle (using clean Unicode formulas/equations — zero LaTeX), explain the exact **step-by-step mechanism**, and connect to a real-world/exam application or notable exception.
+  * In `keyTakeaway`:
+    - `360° Revision Capsule:` Cover SI units, chemical names/formulas, biological classification/organelles/vitamins, or key numeric constants frequently tested in BPSC, RRB, SSC, and CDS/NDA.
+    - `Confusion Killer:` Contrast closely confused scientific pairs (`Isotopes vs Isobars vs Isotones`, `Xylem vs Phloem`, `Mitosis vs Meiosis`, `Convex vs Concave mirror/lens`, `Reflection vs Refraction vs TIR`).
+    - `Examiner's Trap Zone:` Highlight classic nomenclature & exception traps (e.g., false fishes/mosses, mercury/gallium metal exceptions, vitamin deficiency swaps).
+  * In `didYouKnow`: Provide an authentic scientific discovery origin, laboratory mechanism, or real-world medical/engineering link + bonus PYQ fact.""",
+
+    "current affairs": """SUBJECT PLAYBOOK — CURRENT AFFAIRS (`subject == "Current Affairs"`):
+- CRISP FACTUAL ANCHOR + STATIC GK BACKBONE:
+  * In `whyCorrect`, lead with exact verified facts (Who, What, Where, When, Organizing Body, Key Objective) and highlight direct relevance to India or Bihar.
+  * In `keyTakeaway`:
+    - `360° Revision Capsule:` Connect the event to its **Static GK backbone** (headquarters, founding year, parent organization, India's membership/previous or next host edition).
+    - `Confusion Killer:` Distinguish similarly named indices, summits, military exercises, or schemes.
+    - `Examiner's Trap Zone:` Flag edition/host-country/publishing-agency traps frequently asked in BPSC & RRB exams.
+  * In `didYouKnow`: Add a verified origin fact about the institution/award/scheme or a landmark Indian/Bihar first.""",
+}
+
+
 # ================= 360° + EXAMINER'S TRAP ZONE GOLD ANCHOR =================
 GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD EDITORIAL EXAMPLES (Publish-ready third-person mock-test solution — ZERO robotic meta-labels, ZERO chatbot talk like 'helps you remember'):
 
@@ -983,13 +1082,28 @@ EXAMPLE 1 (Science / Conceptual):
 - keyTakeaway.hi: "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>SO₂ वायु प्रदूषण जैव-सूचक:</b> लाइकेन पर पानी रोकने वाली मोमी बाहरी परत (Cuticle) नहीं होती, इसलिए यह वर्षा व हवा से घुली सल्फ़र डाइऑक्साइड (SO₂) को सीधे सोखकर मर जाता है—औद्योगिक शहरों में इसका न होना प्रदूषण का संकेत है।<br>• <b>लिटमस पेपर का स्रोत:</b> प्रयोगशाला में अम्ल-क्षार जाँचने वाला प्राकृतिक लिटमस पेपर <i>Roccella</i> नामक लाइकेन से बनता है (अम्ल नीले लिटमस को लाल और क्षार लाल को नीला करता है)।<br>• <b>अग्रणी प्रजाति (Pioneer Species):</b> नग्न चट्टानों पर लाइकेन हल्के अम्ल छोड़कर चट्टान को मिट्टी में बदलता है और प्राथमिक पारिस्थितिक अनुक्रमण की शुरुआत करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लाइकेन</b> (कवक + शैवाल, दोनों को लाभ +/+) बनाम <b>माइकोराइज़ा</b> (कवक + उच्च पौधे की जड़ जैसे चीड़ — कवक पानी व फॉस्फोरस देता है और पौधा भोजन, +/+) बनाम <b>सहभोजिता</b> (जैसे आम पर ऑर्किड — ऑर्किड को सहारा/धूप मिलती है, आम अप्रभावित, +/0)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'मॉस' नाम वाले सभी जीव मॉस (ब्रायोफाइटा) नहीं होते</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र 'रेनडियर मॉस' (<i>Cladonia</i>) और 'आइसलैंड मॉस' (<i>Cetraria</i>) के नाम में मॉस देखकर उन्हें ब्रायोफाइटा मान लेते हैं।<br><b>सत्य:</b> नाम के बावजूद ये दोनों वास्तव में <b>लाइकेन</b> (कवक-शैवाल संबंध) हैं, जबकि असली मॉस (ब्रायोफाइटा) <i>Funaria</i> और <i>Sphagnum</i> हैं।<br><b>ट्रैप 2: SO₂ संकेतक बनाम नाइट्रोजन स्थिरीकरण</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि लाइकेन CO₂ प्रदूषण बताता है और हर लाइकेन नाइट्रोजन स्थिरीकरण करता है।<br><b>सत्य:</b> लाइकेन मुख्यतः <b>SO₂ प्रदूषण</b> का सूचक है (CO₂ का नहीं), और केवल वे लाइकेन जिनमें <b>सायनोबैक्टीरिया</b> (नील-हरित शैवाल) शामिल होता है, नाइट्रोजन स्थिरीकरण करते हैं।"
 - didYouKnow.en: "During the 19th-century Industrial Revolution in Britain, SO₂ soot killed pale lichens on tree bark, turning trunks dark and favoring dark peppered moths (<i>Biston betularia</i>) over pale ones—linking lichen ecology directly to Darwinian natural selection (industrial melanism)."
 
-EXAMPLE 2 (Dynamic Data / Survey — Clean Term Definitions + Natural Headings):
-- whyCorrect.en: "• <b>Overall Sex Ratio:</b> Measures the number of females per 1,000 males in the total population. In Bihar, it edged down slightly from <b>919</b> in Census 2001 to <b>918</b> in Census 2011.<br>• <b>Child Sex Ratio (0–6 Years):</b> Measures the number of girls per 1,000 boys in the 0–6 age group, reflecting early-age gender balance. In Bihar, it dropped more sharply from <b>942</b> in 2001 to <b>935</b> in 2011.<br>• <b>Key Factors & Current Status:</b> Son preference and unequal child healthcare contributed to this dual decline. Census 2011 remains the latest published decennial census in India, so both metrics officially show a decline across the 2001–2011 period."
+EXAMPLE 2 (Economy — Crisp Definition + Transmission Chain + Policy Anchor):
+- whyCorrect.en: "• <b>Repo Rate:</b> The short-term interest rate at which commercial banks borrow funds from the <b>Reserve Bank of India (RBI)</b> by pledging government securities (G-Secs).<br>• <b>Transmission Chain:</b> Repo Rate ↑ → Borrowing from RBI becomes costlier → Banks raise retail/business lending rates → Credit demand and market liquidity fall → Demand-pull inflation cools down.<br>• <b>Policy Stance:</b> Raising the repo rate represents a <b>contractionary (hawkish) monetary policy</b> tool used by the Monetary Policy Committee (MPC) to keep CPI-Combined inflation within the 4% (±2%) target band."
+- didYouKnow.en: "• <b>Shift from WPI to CPI (2014):</b> Before the Dr. Urjit Patel Committee recommendations (2014), India's monetary policy tracked Wholesale Price Index (WPI), which excluded services like education, healthcare, and housing. Adopting CPI-Combined directly linked RBI rate decisions to household living costs.<br>• <b>Origin of 'Repo':</b> 'Repo' stands for <b>Repurchase Option</b>, as banks sell government securities to the RBI with an explicit agreement to repurchase them on a fixed future date at a predetermined price."
 
-EXAMPLE 3 (History — Cause-Event-Impact Flow + Minimum 2 Authentic Anecdotes/Discoveries in `didYouKnow`, Pure Third-Person Voice):
-- didYouKnow.en (Medieval/Modern style): "• <b>The Turban Exchange & 3-Year Tax Holiday (1739):</b> Nadir Shah's Delhi haul (Peacock Throne, Koh-i-Noor, and wealth estimated near ₹70 crore) was so vast that he exempted all of Persia from taxes for three years. According to historical accounts, Muhammad Shah hid the Koh-i-Noor inside his royal turban; tipped off by a palace insider, Nadir Shah proposed the traditional gesture of exchanging turbans as a sign of brotherhood at the farewell feast and walked away with the diamond, naming it <i>Koh-i-Noor</i> (Mountain of Light).<br>• <b>Costlier Than the Taj Mahal & Fate of Both Treasures:</b> Contemporary chroniclers record that the Peacock Throne cost roughly double the Taj Mahal. After Nadir Shah's assassination in <b>1747</b>, the throne was dismantled during Persian turmoil and vanished, whereas the Koh-i-Noor moved along the chain <b>Nadir Shah (1739) → Ahmad Shah Abdali (1747) → Maharaja Ranjit Singh (1813) → British Crown (1849)</b>."
-- didYouKnow.en (Pre-History / Ancient Archaeology style — NO invented stories): "• <b>Accidental Railway Discovery (1856):</b> Engineers building the Lahore–Multan railway line pulled thousands of ancient baked bricks from the Harappan mounds for track ballast—unknowingly using 4,500-year-old Indus Valley bricks decades before Daya Ram Sahni's formal excavation in 1921.<br>• <b>Ancient Waterproofing Engineering:</b> The Great Bath of Mohenjo-daro prevented water seepage through tightly fitted burnt bricks set in <b>gypsum mortar</b> and sealed underneath with a thick layer of natural <b>bitumen (tar)</b>—one of the earliest known hydraulic waterproofing designs in the ancient world."
+EXAMPLE 3 (History — Minimum 2 Authentic Anecdotes/Discoveries in `didYouKnow`, Pure Third-Person Voice):
+- didYouKnow.en (Medieval/Modern): "• <b>The Turban Exchange & 3-Year Tax Holiday (1739):</b> Nadir Shah's Delhi haul (Peacock Throne, Koh-i-Noor, and wealth estimated near ₹70 crore) was so vast that he exempted all of Persia from taxes for three years. Historical accounts record that Muhammad Shah hid the Koh-i-Noor inside his royal turban; tipped off by a palace insider, Nadir Shah proposed exchanging turbans as a mark of brotherhood at the farewell feast and walked away with the diamond, naming it <i>Koh-i-Noor</i> (Mountain of Light).<br>• <b>Costlier Than the Taj Mahal & Fate of Both Treasures:</b> Contemporary chroniclers record that the Peacock Throne cost roughly double the Taj Mahal. After Nadir Shah's assassination in <b>1747</b>, the throne was dismantled during Persian turmoil and vanished, whereas the Koh-i-Noor passed along the chain <b>Nadir Shah (1739) → Ahmad Shah Abdali (1747) → Maharaja Ranjit Singh (1813) → British Crown (1849)</b>."
+- didYouKnow.en (Pre-History / IVC): "• <b>Accidental Railway Discovery (1856):</b> Engineers building the Lahore–Multan railway line pulled thousands of ancient baked bricks from the Harappan mounds for track ballast—unknowingly using 4,500-year-old Indus Valley bricks decades before Daya Ram Sahni's formal excavation in 1921.<br>• <b>Ancient Waterproofing Engineering:</b> The Great Bath of Mohenjo-daro prevented water seepage through tightly fitted burnt bricks set in <b>gypsum mortar</b> and sealed underneath with a thick layer of natural <b>bitumen (tar)</b>—one of the earliest known hydraulic waterproofing designs in the ancient world."
 """
+
+
+def build_subject_rules_block(payload: list) -> str:
+    seen = []
+    for p in payload:
+        if not isinstance(p, dict):
+            continue
+        subj = str(p.get("subject") or "").strip().lower()
+        if subj in SUBJECT_EDITORIAL_RULES and subj not in seen:
+            seen.append(subj)
+    if not seen:
+        return ""
+    blocks = [SUBJECT_EDITORIAL_RULES[s] for s in seen]
+    return "\n" + "\n\n".join(blocks) + "\n"
 
 
 def build_enrich_prompt(
@@ -1024,60 +1138,38 @@ def build_enrich_prompt(
             )
         dynamic_rule_block = f"""
 SPECIAL EDITORIAL RULE FOR QUESTIONS MARKED `isDynamicDataQuestion: true` (DO NOT alter the style of normal static questions):
-- DEFINE EVERY KEY TERM CLEARLY: First define the core statistical, geographic, economic, or constitutional term(s) mentioned in the question (e.g. Overall Sex Ratio, Child Sex Ratio, Literacy Rate, Population Density, Fiscal Deficit, Repo Rate, Coastline, Ramsar Site) in 1 simple, student-friendly sentence so even a first-time aspirant understands immediately — and briefly define any additional technical term introduced in the explanation.
-- NATURAL PREMIUM HEADINGS ONLY: NEVER print robotic template labels like `Direct Answer:`, `Direct Answer & Latest Data:`, `Then vs Now:`, `Then vs Now Clarity:`, or `Exam Impact:`. Instead, name each bullet directly after the real topic/term (e.g. `<b>Overall Sex Ratio:</b>`, `<b>Child Sex Ratio (0–6 Years):</b>`, `<b>Updated Official Data (2025):</b>`, `<b>Historical Context (1994 PYQ):</b>`, `<b>Commission Note:</b>`).
+- DEFINE EVERY KEY TERM CLEARLY: First define the core statistical, geographic, economic, or constitutional term(s) mentioned in the question in 1 simple, student-friendly sentence so even a first-time aspirant understands immediately — and briefly define any additional technical term introduced in the explanation.
+- NATURAL PREMIUM HEADINGS ONLY: NEVER print robotic template labels like `Direct Answer:`, `Direct Answer & Latest Data:`, `Then vs Now:`, `Then vs Now Clarity:`, or `Exam Impact:`. Instead, name each bullet directly after the real topic/term (e.g. `<b>Overall Sex Ratio:</b>`, `<b>Updated Official Data (2025):</b>`, `<b>Historical Context (1994 PYQ):</b>`).
 - LATEST VERIFIED OFFICIAL DATA FIRST, WITHOUT CLUTTER: When statistics/surveys/amendments have changed since the exam year, make the **latest verified official figure/rule** (with source & year) the primary basis, and briefly state the earlier exam-year figure in 1 plain sentence. Avoid nested brackets and unnecessary arithmetic; keep it crisp, readable, and non-repetitive.
-- ZERO HALLUCINATION: If no newer official census/survey has been released (e.g., Census 2011 is still the latest completed census), state that naturally — NEVER invent fake 2025/2026 numbers.
+- ZERO HALLUCINATION: If no newer official census/survey has been released (e.g., Census 2011 is still the latest completed census), state that naturally — NEVER invent fake numbers.
 
 VERIFIED INDIA REFERENCE BENCHMARKS (Cross-check against these whenever applicable):
 {VERIFIED_INDIA_BENCHMARKS}
 {web_section}
 """
 
-    has_history = any(isinstance(p, dict) and str(p.get("subject") or "").strip().lower() == "history" for p in payload)
-    history_rule_block = ""
-    if has_history:
-        history_rule_block = """
-SPECIAL EDITORIAL RULE FOR HISTORY QUESTIONS (`subject == "History"` — DO NOT apply to Science/Polity/Geography/Economy):
-- TEACH HISTORY AS CONNECTED CAUSE → EVENT → IMPACT (NOT DRY SCIENCE LABELS):
-  * In `whyCorrect`, structure the 2–3 bullets with natural historical headings showing **Background / Cause → Main Event (Date, Ruler/Leader, Place) → Historical Outcome / Turning Point** so dates and names connect logically.
-  * In `keyTakeaway` (`360° Revision Capsule`), include a crisp **Chronology Chain** (`Event A (Year) → Event B (Year) → Event C (Year)`) whenever relevant, plus high-yield Bihar / BPSC linkages where applicable.
-- RICH `didYouKnow` FOR HISTORY — MINIMUM 2 (IDEALLY 2–3) AUTHENTIC BULLETS SEPARATED BY `<br>`:
-  * Format as 2–3 crisp bullet points (`• <b>Short Engaging Title:</b> ...<br>• <b>Second Title:</b> ...`) in BOTH `en` and `hi`.
-  * **STRICT 3-LEVEL ERA LOCK (NEVER CROSS PERIODS):**
-    1. First look for documented inside stories/anecdotes directly about the **exact event/ruler/artifact** in the question.
-    2. If limited, pull from the **same chapter / dynasty / movement**.
-    3. At widest, stay strictly inside the **exact same historical period** (`Ancient` stays in Ancient, `Medieval` stays in Medieval, `Modern` stays in Modern) — NEVER mix Ancient with Modern or Medieval!
-  * **PRE-HISTORY, INDUS VALLEY & EARLY ANCIENT RULE (WHERE WRITTEN ANECDOTES DO NOT EXIST):**
-    - NEVER invent fictional tales or folklore!
-    - When covering Palaeolithic/Mesolithic/Neolithic/Chalcolithic, Indus Valley Civilization, or early Vedic/archaeological topics without documented court stories, fill the 2–3 bullets in `didYouKnow` with:
-      (a) **Archaeological Discovery Stories** (e.g., how a site, cave painting, seal, or inscription was accidentally uncovered and by whom),
-      (b) **Material Science / Ancient Engineering / Daily-Life Insights** (e.g., waterproofing, lost-wax bronze casting, bead-drilling, microliths, burial practices, maritime trade links), or
-      (c) **Etymology, Decipherment, or Myth-Busting Archaeological Facts** (e.g., James Prinsep deciphering Brahmi in 1837, why horses/iron matter as exam markers, or living cultural continuity).
-  * **CLASSICAL ANCIENT, MEDIEVAL & MODERN HISTORY:**
-    - Use 2–3 documented, well-known historical inside stories, diplomatic twists, architectural/numismatic curiosities, or popular misconception-busters that anchor key dates, rulers, treaties, and chronology.
-"""
+    subject_rule_block = build_subject_rules_block(payload)
 
     return f"""You are the Lead Subject Editor writing published, authoritative mock-test solutions for a premium Indian competitive exam platform (BPSC, State PCS, SSC, RRB, CDS & NDA).
 Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for {target_desc} into clear, student-friendly, publish-ready **360° Deep Mentor** notes.
-{feedback_block}{dynamic_rule_block}{history_rule_block}
+{feedback_block}{dynamic_rule_block}{subject_rule_block}
 CRITICAL LOCK RULES:
 1. NEVER change `id` and NEVER contradict `lockedCorrectAnswer`. If `isStarredCommissionDispute` is true or `existingNoteReference` mentions a BPSC Starred (*) flawed option or commission dispute, explain that cleanly inside `whyCorrect` — NEVER print ugly `[BPSC Starred (*) — Flawed Options]` tags inside option labels!
 2. PUBLISHED EDITORIAL VOICE — ZERO CHATBOT TALK:
    - Write strictly in crisp, authoritative **third-person editorial prose** (like a top published mock-test solution book — NEVER like a chatbot replying to a user!).
-   - NEVER write meta-commentary addressing the reader such as *"giving you a clean chronology chain"*, *"this helps you easily remember"*, *"as you can see"*, *"in a single story"*, *"इस तरह आपको आसानी से याद हो जाता है"*, or *"इससे याद रखने में सहूलियत होती है"*. Simply present the historical story, fact, or clean chronology chain directly (`1739 → 1747 → 1813 → 1849`) and let the clarity speak for itself!
+   - NEVER write meta-commentary addressing the reader such as *"giving you a clean chronology chain"*, *"this helps you easily remember"*, *"as you can see"*, *"in a single story"*, *"इस तरह आपको आसानी से याद हो जाता है"*, or *"इससे याद रखने में सहूलियत होती है"*. Simply present the fact, story, mechanism, or chronology chain directly!
    - Never write robotic template labels (`Direct Answer & Latest Data:`, `Then vs Now Clarity:`, `Exam Impact:`) and never waste a bullet on empty filler like *"making Option B the exact factual answer"*.
 3. DEFINE TERMS & ZERO HALF-BAKED FACTS: Whenever a question or explanation uses a key concept, indicator, law, survey, or technical term, explain it simply and completely so the student NEVER has to leave the app to search Google.
 4. DO NOT INCLUDE `Next Exam Twist` OR `अगला संभावित सवाल` anywhere. Replace it strictly with `Examiner's Trap Zone` (`एग्ज़ामिनर ट्रैप ज़ोन`).
 5. NO FLASHY EMOJIS inside `keyTakeaway` headings — use clean plain HTML bold headings (`<b>360° Revision Capsule:</b>`, `<b>Confusion Killer:</b>`, `<b>Examiner's Trap Zone:</b>`).
 6. REAL PYQ TRAPS ONLY (ZERO IMAGINATION): In `Examiner's Trap Zone`, pull 1 to 2 genuinely recurring PYQ pitfalls from the **same question OR its broader chapter/topic** — prioritizing **BPSC-style deep factual nuances, exception cases, and close/confusing option traps** (along with CDS / NDA / SSC / RRB where genuinely relevant). Put exam names in square brackets `[BPSC / CDS]` only when confident; NEVER fabricate fake exam years or shift dates.
-7. CLEAN HTML & UNICODE ONLY: Use ONLY `<b>...</b>`, `<i>...</i>`, and `<br>`. NEVER use Markdown `**` and NEVER use LaTeX (`$`, `\\frac`, `\\times`). Use Unicode symbols (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `²`, `⁸`, `₂`, `H₂SO₄`, `SO₂`, `10⁻¹⁰ m`).
+7. CLEAN HTML & UNICODE ONLY: Use ONLY `<b>...</b>`, `<i>...</i>`, and `<br>`. NEVER use Markdown `**` and NEVER use LaTeX (`$`, `\\frac`, `\\times`). Use Unicode symbols (`×`, `÷`, `→`, `↑`, `↓`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `²`, `⁸`, `₂`, `H₂SO₄`, `SO₂`, `10⁻¹⁰ m`).
 
 EXACT BOX-BY-BOX BLUEPRINT (BOTH `en` AND NATURAL DEVANAGARI `hi`):
 
 1. `whyCorrect` (2–3 clean, student-friendly `•` bullets separated by `<br>`, >=240 chars EN / >=200 chars HI):
-   - Use **natural, topic-specific bold headings** directly matching the subject/terms (never `Direct Answer`, `Then vs Now`, or `Exam Impact`).
-   - Clearly define core terms / establish historical background, explain exact facts/mechanisms/dates, and seamlessly include any updated official data or commission dispute note where applicable.
+   - Follow the active SUBJECT PLAYBOOK above using **natural, topic-specific bold headings** (never `Direct Answer`, `Then vs Now`, or `Exam Impact`).
+   - Clearly define core terms / establish historical or constitutional context, explain exact facts/mechanisms/dates, and seamlessly include any updated official data or commission dispute note where applicable.
 
 2. `whyWrong` (MUST give EVERY SINGLE wrong option its OWN separate `<br>` line — NEVER skip or merge ANY option!):
    - Format EN: `• <b>Option A (Name):</b> Why it is wrong + 1-2 genuine PYQ examples or clear exam identity.<br>• <b>Option C (Name):</b> ...`
@@ -1093,8 +1185,7 @@ EXACT BOX-BY-BOX BLUEPRINT (BOTH `en` AND NATURAL DEVANAGARI `hi`):
      (Hindi: `<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: साफ़ शीर्षक</b> [BPSC / संबंधित परीक्षाएँ]<br><b>भ्रम:</b> ...<br><b>सत्य:</b> ...`)
 
 4. `didYouKnow` (Engaging + 100% Exam-Relevant, Strictly Third-Person Editorial Voice):
-   - For **History** questions: **Minimum 2 (ideally 2–3) distinct `•` bullets separated by `<br>`** — authentic inside stories/anecdotes (for Classical Ancient/Medieval/Modern) or archaeological discovery/engineering/myth-busting facts (for Pre-History/IVC/early Ancient), strictly within the same era.
-   - For **all other subjects**: 2–3 crisp sentences with an authentic scientific, geographic, economic, or constitutional origin story/mechanism + bonus PYQ fact (no kiddie trivia).
+   - Follow the active SUBJECT PLAYBOOK above (History: minimum 2–3 distinct `•` bullets separated by `<br>` strictly within the same era; Economy: 1–2 crisp policy/institutional/etymology bullets; Polity/Geography/Science/Current Affairs: authentic high-yield origin/mechanism/context fact).
 
 {GOLD_ANCHOR_EXAMPLE}
 
@@ -1436,7 +1527,7 @@ def main():
         )
 
         if not pending_dyn:
-            print(f"🎉 All dynamic data questions for subject [{SUBJECT_FILTER}] are already refreshed with latest 2025-26 data!", flush=True)
+            print(f"🎉 All dynamic data questions for subject [{SUBJECT_FILTER}] are already refreshed with latest official data!", flush=True)
             return
 
         try:
