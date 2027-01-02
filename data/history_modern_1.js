@@ -1,6 +1,66 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
+    "id": "bpsc_aso_4",
+    "subject": "History",
+    "topic": "British Economic & Land Revenue Policies",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "The first Indian commercial bank wholly owned and managed by Indians was:",
+      "hi": "पहला भारतीय वाणिज्यिक बैंक जो पूरी तरह से भारतीयों के स्वामित्व और प्रबंधन में था, वह था:"
+    },
+    "options": {
+      "en": [
+        "Central Bank of India",
+        "Punjab National Bank",
+        "Oudh Commercial Bank",
+        "State Bank of India"
+      ],
+      "hi": [
+        "सेंट्रल बैंक ऑफ इंडिया",
+        "पंजाब नेशनल बैंक",
+        "औध कमर्शियल बैंक",
+        "भारतीय स्टेट बैंक"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "Established in 1911, Central Bank of India was the first Indian commercial bank wholly owned and managed by Indians.",
+      "hi": "1911 में स्थापित सेंट्रल बैंक ऑफ इंडिया पूरी तरह से भारतीयों के स्वामित्व और प्रबंधन वाला पहला भारतीय वाणिज्यिक बैंक था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The <b>Central Bank of India</b> (established on <b>21 December 1911</b> in Bombay) holds the historic distinction of being the <b>first Indian commercial bank wholly owned and wholly managed by Indians</b> right from its inception.<br>• <b>Mechanism / Key Facts:</b> It was founded by <b>Sir Sorabji Pochkhanawala</b> (who served as its visionary founder-architect) with leading nationalist leader <b>Sir Pherozeshah Mehta</b> as its first Chairman, embodying the Swadeshi spirit by relying exclusively on Indian share capital, Indian directors, and Indian staff.<br>• <b>Exam Application:</b> In BPSC and banking history PYQs, examiners carefully separate 'first Indian-managed bank' (Oudh Commercial Bank, 1881), 'first bank with Indian capital' (Punjab National Bank, 1894), and 'first bank <b>wholly owned and managed</b> by Indians' (<b>Central Bank of India, 1911</b>)—so read every word of the stem closely.",
+      "hi": "• <b>अवधारणा:</b> <b>सेंट्रल बैंक ऑफ इंडिया</b> (स्थापना: <b>21 दिसंबर 1911</b>, बंबई) को अपनी स्थापना के समय से ही <b>पूरी तरह से भारतीयों के स्वामित्व और पूरी तरह से भारतीयों के प्रबंधन</b> वाला पहला भारतीय वाणिज्यिक बैंक होने का ऐतिहासिक गौरव प्राप्त है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इसकी स्थापना <b>सर सोराबजी पोचखानावाला</b> ने की थी और इसके पहले अध्यक्ष प्रमुख राष्ट्रवादी नेता <b>सर फिरोजशाह मेहता</b> थे; इसकी पूरी पूँजी, निदेशक मंडल और प्रबंधन पूर्णतः भारतीयों के हाथ में था।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC व बैंकिंग इतिहास के PYQs में 'भारतीयों द्वारा प्रबंधित पहला बैंक' (औध कमर्शियल बैंक, 1881), 'भारतीय पूँजी वाला पहला स्वदेशी बैंक' (PNB, 1894) और '<b>पूर्णतः भारतीय स्वामित्व व प्रबंधन</b> वाला पहला बैंक' (<b>सेंट्रल बैंक ऑफ इंडिया, 1911</b>) के बीच सूक्ष्म अंतर पूछा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Punjab National Bank):</b> Established in <b>1894</b> in Lahore (started operations in 1895) by <b>Lala Lajpat Rai</b> and <b>Dyal Singh Majithia</b>; it is recognized as the oldest surviving bank established solely with Indian capital, whereas Central Bank of India (1911) is specifically credited in BPSC/banking keys as the first bank wholly owned and managed by Indians throughout.<br>• <b>Option C (Oudh Commercial Bank):</b> Established in <b>1881</b> in Faizabad (closed in 1958); it was the first commercial bank of limited liability <b>managed by Indians</b>, though it did not achieve the wholly Indian-owned and Indian-managed Swadeshi distinction of Central Bank of India.<br>• <b>Option D (State Bank of India):</b> Formed on <b>1 July 1955</b> via the SBI Act by nationalizing the Imperial Bank of India (which itself was formed in 1921 by merging the British-founded Presidency Banks of Bengal, Bombay, and Madras).",
+      "hi": "• <b>विकल्प B (पंजाब नेशनल बैंक):</b> इसकी स्थापना <b>1894</b> में लाहौर में <b>लाला लाजपत राय</b> व <b>दयाल सिंह मजीठिया</b> द्वारा हुई (कार्य 1895 में शुरू); यह भारतीय पूँजी से स्थापित सबसे पुराना जीवित स्वदेशी बैंक है, जबकि BPSC/बैंकिंग मानक उत्तरकुंजी में पूर्णतः भारतीय स्वामित्व व प्रबंधन वाला पहला बैंक सेंट्रल बैंक ऑफ इंडिया (1911) माना जाता है।<br>• <b>विकल्प C (औध कमर्शियल बैंक):</b> इसकी स्थापना <b>1881</b> में फैजाबाद में हुई (1958 में बंद); यह सीमित देयता वाला पहला बैंक था जिसका <b>प्रबंधन भारतीयों द्वारा</b> किया गया, लेकिन यह पूर्णतः भारतीय स्वामित्व वाले मानक पर खरा नहीं उतरा।<br>• <b>विकल्प D (भारतीय स्टेट बैंक):</b> इसका गठन <b>1 जुलाई 1955</b> को इंपीरियल बैंक ऑफ इंडिया (1921 में ब्रिटिश प्रेसीडेंसी बैंकों—बंगाल, बंबई, मद्रास—के विलय से निर्मित) के राष्ट्रीयकरण द्वारा हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology of Early Banks in India:</b> <b>Bank of Hindustan (1770)</b> (first bank in India, European-managed, Calcutta) → <b>Bank of Calcutta/Bengal (1806/1809)</b>, <b>Bank of Bombay (1840)</b>, <b>Bank of Madras (1843)</b> (merged in <b>1921</b> as Imperial Bank of India → SBI in 1955).<br>• <b>Three Indian Milestones:</b> <b>Allahabad Bank (1865)</b> is the oldest surviving joint-stock bank in India (British-founded, later merged with Indian Bank in 2020); <b>Oudh Commercial Bank (1881)</b> was first Indian-managed; <b>PNB (1894)</b> was first with purely Indian capital; <b>Central Bank of India (1911)</b> was first <b>wholly owned and wholly managed</b> by Indians.<br><b>Confusion Killer:</b><br>• <b>Oudh Commercial Bank (1881)</b> (first bank with limited liability managed by Indians) vs <b>Punjab National Bank (1894)</b> (first Swadeshi bank founded purely with Indian capital, Lahore) vs <b>Central Bank of India (1911)</b> (first bank <b>wholly owned AND wholly managed</b> by Indians from inception).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Central Bank of India vs Punjab National Bank vs Oudh Commercial Bank</b> [BPSC / RRB / SSC]<br><b>Myth:</b> Many students blindly pick Oudh Commercial Bank (1881) or PNB (1894) for every 'first Indian bank' question.<br><b>Reality:</b> Check the exact wording: 'first commercial bank of limited liability managed by Indians' = <b>Oudh Commercial Bank (1881)</b>; 'first bank established solely with Indian capital / oldest surviving Swadeshi bank' = <b>PNB (1894)</b>; 'first Indian commercial bank <b>wholly owned and managed by Indians</b>' = <b>Central Bank of India (1911)</b>.<br><b>Trap 2: First Bank in India vs First Bank by Indians</b> [SSC / BPSC]<br><b>Myth:</b> Students confuse 'Bank of Hindustan (1770)' or 'SBI' with the first Indian-owned bank.<br><b>Reality:</b> Bank of Hindustan (1770, Alexander & Co.) was the first bank <b>in</b> India, but it was European-owned and European-run.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भारत में प्रारंभिक बैंकों का क्रम:</b> <b>बैंक ऑफ हिंदुस्तान (1770)</b> (भारत का पहला बैंक, यूरोपीय प्रबंधन, कलकत्ता) → <b>बैंक ऑफ कलकत्ता/बंगाल (1806/1809)</b>, <b>बैंक ऑफ बॉम्बे (1840)</b>, <b>बैंक ऑफ मद्रास (1843)</b> (1921 में विलय होकर इंपीरियल बैंक ऑफ इंडिया बना → 1955 में SBI)।<br>• <b>तीन भारतीय मील के पत्थर:</b> <b>इलाहाबाद बैंक (1865)</b> भारत का सबसे पुराना जीवित जॉइंट-स्टॉक बैंक रहा (ब्रिटिश स्थापित, 2020 में इंडियन बैंक में विलय); <b>औध कमर्शियल बैंक (1881)</b> प्रथम भारतीय प्रबंधित; <b>PNB (1894)</b> शुद्ध भारतीय पूँजी वाला; <b>सेंट्रल बैंक ऑफ इंडिया (1911)</b> प्रथम <b>पूर्णतः भारतीय स्वामित्व व प्रबंधन</b> वाला बैंक।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>औध कमर्शियल बैंक (1881)</b> (भारतीयों द्वारा प्रबंधित प्रथम सीमित देयता बैंक) बनाम <b>पंजाब नेशनल बैंक (1894)</b> (शुद्ध भारतीय पूँजी से स्थापित प्रथम स्वदेशी बैंक, लाहौर) बनाम <b>सेंट्रल बैंक ऑफ इंडिया (1911)</b> (प्रारंभ से ही <b>पूर्णतः भारतीय स्वामित्व एवं भारतीय प्रबंधन</b> वाला प्रथम बैंक)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सेंट्रल बैंक ऑफ इंडिया बनाम PNB बनाम औध कमर्शियल बैंक</b> [BPSC / RRB / SSC]<br><b>भ्रम:</b> छात्र 'पहले भारतीय बैंक' से जुड़े हर प्रश्न में आँख बंद करके औध कमर्शियल बैंक (1881) या PNB (1894) चुन लेते हैं।<br><b>सत्य:</b> प्रश्न के सटीक शब्द देखें: 'भारतीयों द्वारा प्रबंधित प्रथम सीमित देयता बैंक' = <b>औध कमर्शियल बैंक (1881)</b>; 'शुद्ध भारतीय पूँजी वाला पहला/सबसे पुराना जीवित स्वदेशी बैंक' = <b>PNB (1894)</b>; '<b>पूरी तरह से भारतीयों के स्वामित्व और प्रबंधन</b> वाला पहला वाणिज्यिक बैंक' = <b>सेंट्रल बैंक ऑफ इंडिया (1911)</b>।<br><b>ट्रैप 2: भारत में पहला बैंक बनाम भारतीयों द्वारा पहला बैंक</b> [SSC / BPSC]<br><b>भ्रम:</b> छात्र 'बैंक ऑफ हिंदुस्तान (1770)' या 'SBI' को पहला भारतीय स्वामित्व वाला बैंक समझ लेते हैं।<br><b>सत्य:</b> बैंक ऑफ हिंदुस्तान (1770, अलेक्जेंडर एंड कंपनी) भारत <b>में</b> पहला बैंक था, किंतु वह यूरोपीय स्वामित्व व प्रबंधन वाला था।"
+    },
+    "didYouKnow": {
+      "en": "Central Bank of India was so genuinely Swadeshi that Sir Pherozeshah Mehta called it 'the property of the nation and the country's asset' when it opened in 1911. Just two years later, during the Swadeshi banking crisis of 1913–1917 when dozens of Indian banks collapsed, Central Bank of India not only survived but became one of the 14 major banks nationalized in July 1969.",
+      "hi": "सेंट्रल बैंक ऑफ इंडिया इतना विशुद्ध स्वदेशी था कि 1911 में इसके शुभारंभ पर सर फिरोजशाह मेहता ने इसे 'राष्ट्र की संपत्ति और देश की धरोहर' कहा था। मात्र दो वर्ष बाद 1913–1917 के बैंकिंग संकट में जब दर्जनों भारतीय बैंक डूब गए, तब भी यह बैंक न केवल सुरक्षित रहा, बल्कि जुलाई 1969 में राष्ट्रीयकृत हुए 14 प्रमुख बैंकों में भी शामिल था।"
+    },
+    "subSubject": "Modern"
+  },
+  {
     "id": "gc_history_p59_1_1",
     "subject": "History",
     "topic": "British Economic & Land Revenue Policies",
@@ -19206,62 +19266,6 @@ window.STUDYHUB_SHARDS["history_modern_1.js"] = [
     "didYouKnow": {
       "en": "• <b>The Persistent Peasant of Satwariya:</b> Rajkumar Shukla, a grassroots Indigo farmer from Champaran, relentlessly pursued Gandhi across multiple Congress sessions (including Lucknow 1916) until Gandhi finally agreed to visit Bihar, demonstrating how determined local leadership catalyzed national history.<br>• <b>The Rabindranath Tagore Connection:</b> Following the moral victory and success of the Champaran peasant struggle, Nobel laureate Rabindranath Tagore is widely credited with bestowing the title <b>'Mahatma'</b> (Great Soul) upon Mohandas Karamchand Gandhi.",
       "hi": "• <b>सतवरिया के दृढ़निश्चयी किसान:</b> चंपारण के एक साधारण नील किसान राजकुमार शुक्ल ने लखनऊ कांग्रेस (1916) सहित कई सत्रों में लगातार गांधीजी का पीछा किया और उन्हें बिहार आने के लिए विवश किया, जो यह दर्शाता है कि कैसे स्थानीय नेतृत्व ने राष्ट्रीय इतिहास को बदल दिया.<br>• <b>रवींद्रनाथ टैगोर से जुड़ाव:</b> चंपारण के किसान संघर्ष की नैतिक जीत और सफलता के बाद, नोबेल पुरस्कार विजेता रवींद्रनाथ टैगोर ने मोहनदास करमचंद गांधी को <b>'महात्मा'</b> (महान आत्मा) की मानद उपाधि से सम्मानित किया था।"
-    },
-    "subSubject": "Modern"
-  },
-  {
-    "id": "gc_history_p98_9_14",
-    "subject": "History",
-    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
-    "source": {
-      "exam": "BPSC",
-      "stage": "Pre",
-      "date": "2008",
-      "shift": ""
-    },
-    "exams": [
-      "BPSC"
-    ],
-    "stage": "Pre",
-    "difficulty": "Easy",
-    "year": "2008",
-    "shift": "",
-    "q": {
-      "en": "Where was the Satyagraha movement started for the first time in India by Gandhiji in Bihar?",
-      "hi": "गांधीजी द्वारा भारत में पहली बार सत्याग्रह आंदोलन बिहार में कहां प्रारंभ किया गया था?"
-    },
-    "options": {
-      "en": [
-        "Patna",
-        "Gaya",
-        "Madhubani",
-        "Champaran",
-        "None of the above / More than one of the above"
-      ],
-      "hi": [
-        "पटना",
-        "गया",
-        "मधुबनी",
-        "चंपारण",
-        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
-      ]
-    },
-    "correct": 3,
-    "whyCorrect": {
-      "en": "• <b>Historical Background & Grievance:</b> Under the exploitative <i>Tin Kathia</i> system enforced by European indigo planters in Champaran, Bihar, local peasants were legally bound to cultivate indigo on 3/20th of their landholdings and surrender it at uneconomic prices.<br>• <b>Main Event (April 1917):</b> Invited by local agriculturist Raj Kumar Shukla at the 31st Congress session in Lucknow (1916), Mahatma Gandhi arrived in Champaran in April 1917 to investigate peasant hardships, marking his maiden civil disobedience (Satyagraha) experiment on Indian soil.<br>• <b>Historical Outcome & Turning Point:</b> Facing intense public inquiry, the British government retreated, abolished the oppressive system through the Champaran Agrarian Act (1917), and refunded illegal exactions—launching Gandhi into the vanguard of the Indian National Movement.",
-      "hi": "• <b>ऐतिहासिक पृष्ठभूमि और उत्पीड़न:</b> बिहार के चंपारण में यूरोपीय नील बागान मालिकों द्वारा थोपी गई दमघोंटू 'तीन कठिया' पद्धति के तहत किसानों को अपनी कुल भूमि के 3/20 हिस्से पर नील की खेती करना और उसे औने-पौने दाम पर बेचना अनिवार्य था।<br>• <b>मुख्य घटना (अप्रैल 1917):</b> लखनऊ कांग्रेस अधिवेशन (1916) में स्थानीय किसान राजकुमार शुक्ल के आग्रह पर महात्मा गांधी अप्रैल 1917 में चंपारण पहुँचे और किसानों की दशा की जाँच शुरू की, जो भारतीय धरती पर उनका पहला सत्याग्रह प्रयोग बना।<br>• <b>ऐतिहासिक परिणाम और मोड़:</b> जन-दबाव के आगे झुककर ब्रिटिश सरकार ने चंपारण कृषि अधिनियम (1917) पारित कर तीन कठिया प्रथा को समाप्त किया और अवैध वसूली का एक हिस्सा वापस दिलाया—इसने गांधी जी को भारतीय राष्ट्रीय आंदोलन के शीर्ष पर स्थापित कर दिया।"
-    },
-    "whyWrong": {
-      "en": "• <b>Option A (Patna):</b> Patna served merely as a transit and administrative halt where Gandhiji arrived en route to Champaran (staying at Mazharul Haque's residence and meeting Raj Kumar Shukla), but no Satyagraha movement was launched here.<br>• <b>Option B (Gaya):</b> Gaya hosted the historic 37th Indian National Congress session in 1922 presided over by Deshbandhu Chittaranjan Das, but it was never the site of Gandhi's first Satyagraha.<br>• <b>Option C (Madhubani):</b> Madhubani is renowned globally for its rich Mithila folk art traditions and played a role in later freedom struggles, but it was not the location of the 1917 indigo Satyagraha.<br>• <b>Option E (None of the above / More than one of the above):</b> Since Champaran (Option D) is unequivocally the correct historical site where the maiden Satyagraha began in India, this composite option does not apply.",
-      "hi": "• <b>विकल्प A (पटना):</b> पटना केवल एक प्रशासनिक और ट्रांजिट पड़ाव था जहाँ चंपारण जाते समय गांधीजी रुके थे (मझहरुल हक के आवास पर और राजकुमार शुक्ल से मुलाकात), किंतु यहाँ कोई सत्याग्रह आंदोलन प्रारंभ नहीं हुआ था।<br>• <b>विकल्प B (गया):</b> गया में 1922 का ऐतिहासिक 37वां भारतीय राष्ट्रीय कांग्रेस अधिवेशन हुआ था जिसकी अध्यक्षता देशबंधु चित्तरंजन दास ने की थी, किंतु यह गांधी के पहले सत्याग्रह का स्थल नहीं था।<br>• <b>विकल्प C (मधुबनी):</b> मधुबनी अपनी समृद्ध मिथिला लोक कला परंपराओं के लिए विश्वप्रसिद्ध है और बाद के स्वतंत्रता आंदोलनों में सक्रिय रहा, किंतु यह 1917 के नील सत्याग्रह का स्थान नहीं था।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> चंपारण (विकल्प D) निर्विवाद रूप से वह सही ऐतिहासिक स्थल है जहाँ भारत में पहला सत्याग्रह शुरू हुआ था, अतः यह संयुक्त विकल्प लागू नहीं होता।"
-    },
-    "keyTakeaway": {
-      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology of Early Mass Interventions:</b> Lucknow Session (Dec 1916) → Champaran Satyagraha (Apr 1917) → Kheda Satyagraha & Ahmedabad Mill Strike (Feb–Mar 1918) → Rowlatt Satyagraha (1919).<br>• <b>Key Supporting Leadership:</b> Prominent nationalist lawyers such as Brajkishore Prasad, Rajendra Prasad, J.B. Kripalani, and Anugrah Narayan Sinha joined Gandhi in documenting peasant testimonies.<br>• <b>Title of Mahatma:</b> It was during or immediately after the successful Champaran agitation that Nobel laureate Rabindranath Tagore bestowed the title 'Mahatma' upon Mohandas Karamchand Gandhi.<br><b>Confusion Killer:</b><br>• <b>Champaran Satyagraha (1917)</b> (First Satyagraha movement in India, Bihar — focused on indigo planters) vs <b>Ahmedabad Mill Strike (1918)</b> (Gandhi's first hunger strike in India — focused on plague bonus for cotton mill workers) vs <b>Kheda Satyagraha (1918)</b> (Gandhi's first non-cooperation movement — focused on land revenue remission during crop failure).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Regional Satyagraha</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse the regional Champaran Satyagraha (1917) with the nationwide Rowlatt Satyagraha (1919) or Non-Cooperation Movement (1920) as India's maiden mass struggle.<br><b>Reality:</b> Champaran was strictly a localized regional campaign in Bihar, though it marked Gandhi's <i>first local Satyagraha on Indian soil</i> (following his earlier passive resistance in South Africa).<br><b>Trap 2: Origin of Raj Kumar Shukla's Mission</b> [BPSC / Bihar SSC]<br><b>Myth:</b> Students often forget where Shukla met Gandhi or assume Gandhi came to Bihar on his own accord.<br><b>Reality:</b> Raj Kumar Shukla relentlessly tracked Gandhi from Patna to Kanpur and finally persuaded him at the <b>Lucknow Congress session of 1916</b> to visit Bihar.",
-      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>शुरुआती जन-आंदोलनों की कालक्रम श्रृंखला:</b> लखनऊ अधिवेशन (दिसंबर 1916) → चंपारण सत्याग्रह (अप्रैल 1917) → खेड़ा सत्याग्रह एवं अहमदाबाद मिल हड़ताल (फरवरी-मार्च 1918) → रौलट सत्याग्रह (1919)।<br>• <b>प्रमुख सहयोगी नेतृत्व:</b> ब्रजकिशोर प्रसाद, राजेंद्र प्रसाद, जे.बी. कृपलानी और अनुग्रह नारायण सिंह जैसे दिग्गज राष्ट्रवादी वकीलों ने किसानों के बयान दर्ज करने में गांधी का साथ दिया।<br>• <b>महात्मा की उपाधि:</b> चंपारण आंदोलन की सफलता के दौरान या तुरंत बाद नोबेल पुरस्कार विजेता रवींद्रनाथ टैगोर ने मोहनदास करमचंद गांधी को 'महात्मा' की उपाधि से सम्मानित किया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण सत्याग्रह (1917)</b> (भारत में पहला सत्याग्रह आंदोलन, बिहार — नील बगान मालिकों के विरुद्ध) बनाम <b>अहमदाबाद मिल हड़ताल (1918)</b> (भारत में गांधी का पहला उपवास — सूती मिल मजदूरों के प्लेग बोनस हेतु) बनाम <b>खेड़ा सत्याग्रह (1918)</b> (गांधी का पहला असहयोग आंदोलन — फसल खराब होने पर लगान माफी हेतु)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रथम अखिल भारतीय आंदोलन बनाम प्रथम क्षेत्रीय सत्याग्रह</b> [BPSC / UPSC]<br><b>Myth:</b> छात्र क्षेत्रीय चंपारण सत्याग्रह (1917) को राष्ट्रव्यापी रौलट सत्याग्रह (1919) या असहयोग आंदोलन (1920) से भ्रमित कर देते हैं।<br><b>Reality:</b> चंपारण पूरी तरह से बिहार का एक स्थानीय क्षेत्रीय अभियान था, हालांकि यह भारतीय धरती पर गांधी का <i>पहला स्थानीय सत्याग्रह</i> था (दक्षिण अफ्रीका में उनके पिछले प्रतिरोध के बाद)।<br><b>Trap 2: राजकुमार शुक्ल का संपर्क स्थल</b> [BPSC / Bihar SSC]<br><b>Myth:</b> छात्र अक्सर भूल जाते हैं कि शुक्ल ने गांधी से कहाँ मुलाकात की थी या मान लेते हैं कि गांधी खुद बिहार आए थे।<br><b>Reality:</b> राजकुमार शुक्ल ने पटना से कानपुर तक गांधी का पीछा किया और अंततः <b>1916 के लखनऊ कांग्रेस अधिवेशन</b> में उन्हें बिहार आने के लिए राजी किया।"
-    },
-    "didYouKnow": {
-      "en": "• <b>The Reluctant Follower Turned Historian:</b> Raj Kumar Shukla was initially illiterate regarding political maneuvers and was dismissed by several leaders until he persistently shadowed Gandhi across North India, prompting Gandhi to famously remark, 'Shukla ji, you have to stay with me, and you must show me Bihar.'<br>• <b>The Hidden Secret Report:</b> Following public outrage in Champaran, the British government was forced to form the <b>Champaran Agrarian Committee</b> with Gandhiji as a member, whose exhaustive findings permanently exposed the illegal exactions of planters and ended the century-old indigo monopoly.",
-      "hi": "• <b>जिद्दी अनुयायी और ऐतिहासिक आमंत्रण:</b> राजकुमार शुक्ल शुरुआत में राजनीतिक चाल-चलन से अनजान एक साधारण किसान थे और कई नेताओं ने उन्हें टाल दिया था, किंतु उत्तर भारत में लगातार गांधी का पीछा करने पर मजबूर होकर गांधी ने कहा था, 'शुक्ल जी, आपको मेरे साथ रहना होगा और मुझे बिहार दिखाना होगा।'<br>• <b>गुप्त और निर्णायक जाँच रिपोर्ट:</b> चंपारण में बढ़ते जन-आक्रोश के बाद ब्रिटिश सरकार को गांधीजी को सदस्य बनाते हुए <b>चंपारण कृषि समिति</b> का गठन करना पड़ा, जिसके निष्कर्षों ने बागान मालिकों की अवैध वसूलियों को उजागर किया और सदी पुरानी नील मोनोपॉली का अंत कर दिया।"
     },
     "subSubject": "Modern"
   }

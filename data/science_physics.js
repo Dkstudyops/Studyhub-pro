@@ -11170,7 +11170,7 @@ window.STUDYHUB_SHARDS["science_physics.js"] = [
   {
     "id": "bpsc_ghatnachakra_science_p06_98_p20_2_30",
     "subject": "Science",
-    "topic": "Chemistry (Sound)",
+    "topic": "Electricity & Magnetism",
     "source": {
       "exam": "BPSC",
       "stage": "BPSC BAO",

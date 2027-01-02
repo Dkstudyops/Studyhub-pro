@@ -1,6 +1,62 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
 window.STUDYHUB_SHARDS["history_modern_2.js"] = [
   {
+    "id": "gc_history_p98_9_14",
+    "subject": "History",
+    "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Where was the Satyagraha movement started for the first time in India by Gandhiji in Bihar?",
+      "hi": "गांधीजी द्वारा भारत में पहली बार सत्याग्रह आंदोलन बिहार में कहां प्रारंभ किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Patna",
+        "Gaya",
+        "Madhubani",
+        "Champaran",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पटना",
+        "गया",
+        "मधुबनी",
+        "चंपारण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Historical Background & Grievance:</b> Under the exploitative <i>Tin Kathia</i> system enforced by European indigo planters in Champaran, Bihar, local peasants were legally bound to cultivate indigo on 3/20th of their landholdings and surrender it at uneconomic prices.<br>• <b>Main Event (April 1917):</b> Invited by local agriculturist Raj Kumar Shukla at the 31st Congress session in Lucknow (1916), Mahatma Gandhi arrived in Champaran in April 1917 to investigate peasant hardships, marking his maiden civil disobedience (Satyagraha) experiment on Indian soil.<br>• <b>Historical Outcome & Turning Point:</b> Facing intense public inquiry, the British government retreated, abolished the oppressive system through the Champaran Agrarian Act (1917), and refunded illegal exactions—launching Gandhi into the vanguard of the Indian National Movement.",
+      "hi": "• <b>ऐतिहासिक पृष्ठभूमि और उत्पीड़न:</b> बिहार के चंपारण में यूरोपीय नील बागान मालिकों द्वारा थोपी गई दमघोंटू 'तीन कठिया' पद्धति के तहत किसानों को अपनी कुल भूमि के 3/20 हिस्से पर नील की खेती करना और उसे औने-पौने दाम पर बेचना अनिवार्य था।<br>• <b>मुख्य घटना (अप्रैल 1917):</b> लखनऊ कांग्रेस अधिवेशन (1916) में स्थानीय किसान राजकुमार शुक्ल के आग्रह पर महात्मा गांधी अप्रैल 1917 में चंपारण पहुँचे और किसानों की दशा की जाँच शुरू की, जो भारतीय धरती पर उनका पहला सत्याग्रह प्रयोग बना।<br>• <b>ऐतिहासिक परिणाम और मोड़:</b> जन-दबाव के आगे झुककर ब्रिटिश सरकार ने चंपारण कृषि अधिनियम (1917) पारित कर तीन कठिया प्रथा को समाप्त किया और अवैध वसूली का एक हिस्सा वापस दिलाया—इसने गांधी जी को भारतीय राष्ट्रीय आंदोलन के शीर्ष पर स्थापित कर दिया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Patna):</b> Patna served merely as a transit and administrative halt where Gandhiji arrived en route to Champaran (staying at Mazharul Haque's residence and meeting Raj Kumar Shukla), but no Satyagraha movement was launched here.<br>• <b>Option B (Gaya):</b> Gaya hosted the historic 37th Indian National Congress session in 1922 presided over by Deshbandhu Chittaranjan Das, but it was never the site of Gandhi's first Satyagraha.<br>• <b>Option C (Madhubani):</b> Madhubani is renowned globally for its rich Mithila folk art traditions and played a role in later freedom struggles, but it was not the location of the 1917 indigo Satyagraha.<br>• <b>Option E (None of the above / More than one of the above):</b> Since Champaran (Option D) is unequivocally the correct historical site where the maiden Satyagraha began in India, this composite option does not apply.",
+      "hi": "• <b>विकल्प A (पटना):</b> पटना केवल एक प्रशासनिक और ट्रांजिट पड़ाव था जहाँ चंपारण जाते समय गांधीजी रुके थे (मझहरुल हक के आवास पर और राजकुमार शुक्ल से मुलाकात), किंतु यहाँ कोई सत्याग्रह आंदोलन प्रारंभ नहीं हुआ था।<br>• <b>विकल्प B (गया):</b> गया में 1922 का ऐतिहासिक 37वां भारतीय राष्ट्रीय कांग्रेस अधिवेशन हुआ था जिसकी अध्यक्षता देशबंधु चित्तरंजन दास ने की थी, किंतु यह गांधी के पहले सत्याग्रह का स्थल नहीं था।<br>• <b>विकल्प C (मधुबनी):</b> मधुबनी अपनी समृद्ध मिथिला लोक कला परंपराओं के लिए विश्वप्रसिद्ध है और बाद के स्वतंत्रता आंदोलनों में सक्रिय रहा, किंतु यह 1917 के नील सत्याग्रह का स्थान नहीं था।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक):</b> चंपारण (विकल्प D) निर्विवाद रूप से वह सही ऐतिहासिक स्थल है जहाँ भारत में पहला सत्याग्रह शुरू हुआ था, अतः यह संयुक्त विकल्प लागू नहीं होता।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Chronology of Early Mass Interventions:</b> Lucknow Session (Dec 1916) → Champaran Satyagraha (Apr 1917) → Kheda Satyagraha & Ahmedabad Mill Strike (Feb–Mar 1918) → Rowlatt Satyagraha (1919).<br>• <b>Key Supporting Leadership:</b> Prominent nationalist lawyers such as Brajkishore Prasad, Rajendra Prasad, J.B. Kripalani, and Anugrah Narayan Sinha joined Gandhi in documenting peasant testimonies.<br>• <b>Title of Mahatma:</b> It was during or immediately after the successful Champaran agitation that Nobel laureate Rabindranath Tagore bestowed the title 'Mahatma' upon Mohandas Karamchand Gandhi.<br><b>Confusion Killer:</b><br>• <b>Champaran Satyagraha (1917)</b> (First Satyagraha movement in India, Bihar — focused on indigo planters) vs <b>Ahmedabad Mill Strike (1918)</b> (Gandhi's first hunger strike in India — focused on plague bonus for cotton mill workers) vs <b>Kheda Satyagraha (1918)</b> (Gandhi's first non-cooperation movement — focused on land revenue remission during crop failure).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: First All-India Movement vs First Regional Satyagraha</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants confuse the regional Champaran Satyagraha (1917) with the nationwide Rowlatt Satyagraha (1919) or Non-Cooperation Movement (1920) as India's maiden mass struggle.<br><b>Reality:</b> Champaran was strictly a localized regional campaign in Bihar, though it marked Gandhi's <i>first local Satyagraha on Indian soil</i> (following his earlier passive resistance in South Africa).<br><b>Trap 2: Origin of Raj Kumar Shukla's Mission</b> [BPSC / Bihar SSC]<br><b>Myth:</b> Students often forget where Shukla met Gandhi or assume Gandhi came to Bihar on his own accord.<br><b>Reality:</b> Raj Kumar Shukla relentlessly tracked Gandhi from Patna to Kanpur and finally persuaded him at the <b>Lucknow Congress session of 1916</b> to visit Bihar.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>शुरुआती जन-आंदोलनों की कालक्रम श्रृंखला:</b> लखनऊ अधिवेशन (दिसंबर 1916) → चंपारण सत्याग्रह (अप्रैल 1917) → खेड़ा सत्याग्रह एवं अहमदाबाद मिल हड़ताल (फरवरी-मार्च 1918) → रौलट सत्याग्रह (1919)।<br>• <b>प्रमुख सहयोगी नेतृत्व:</b> ब्रजकिशोर प्रसाद, राजेंद्र प्रसाद, जे.बी. कृपलानी और अनुग्रह नारायण सिंह जैसे दिग्गज राष्ट्रवादी वकीलों ने किसानों के बयान दर्ज करने में गांधी का साथ दिया।<br>• <b>महात्मा की उपाधि:</b> चंपारण आंदोलन की सफलता के दौरान या तुरंत बाद नोबेल पुरस्कार विजेता रवींद्रनाथ टैगोर ने मोहनदास करमचंद गांधी को 'महात्मा' की उपाधि से सम्मानित किया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>चंपारण सत्याग्रह (1917)</b> (भारत में पहला सत्याग्रह आंदोलन, बिहार — नील बगान मालिकों के विरुद्ध) बनाम <b>अहमदाबाद मिल हड़ताल (1918)</b> (भारत में गांधी का पहला उपवास — सूती मिल मजदूरों के प्लेग बोनस हेतु) बनाम <b>खेड़ा सत्याग्रह (1918)</b> (गांधी का पहला असहयोग आंदोलन — फसल खराब होने पर लगान माफी हेतु)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रथम अखिल भारतीय आंदोलन बनाम प्रथम क्षेत्रीय सत्याग्रह</b> [BPSC / UPSC]<br><b>Myth:</b> छात्र क्षेत्रीय चंपारण सत्याग्रह (1917) को राष्ट्रव्यापी रौलट सत्याग्रह (1919) या असहयोग आंदोलन (1920) से भ्रमित कर देते हैं।<br><b>Reality:</b> चंपारण पूरी तरह से बिहार का एक स्थानीय क्षेत्रीय अभियान था, हालांकि यह भारतीय धरती पर गांधी का <i>पहला स्थानीय सत्याग्रह</i> था (दक्षिण अफ्रीका में उनके पिछले प्रतिरोध के बाद)।<br><b>Trap 2: राजकुमार शुक्ल का संपर्क स्थल</b> [BPSC / Bihar SSC]<br><b>Myth:</b> छात्र अक्सर भूल जाते हैं कि शुक्ल ने गांधी से कहाँ मुलाकात की थी या मान लेते हैं कि गांधी खुद बिहार आए थे।<br><b>Reality:</b> राजकुमार शुक्ल ने पटना से कानपुर तक गांधी का पीछा किया और अंततः <b>1916 के लखनऊ कांग्रेस अधिवेशन</b> में उन्हें बिहार आने के लिए राजी किया।"
+    },
+    "didYouKnow": {
+      "en": "• <b>The Reluctant Follower Turned Historian:</b> Raj Kumar Shukla was initially illiterate regarding political maneuvers and was dismissed by several leaders until he persistently shadowed Gandhi across North India, prompting Gandhi to famously remark, 'Shukla ji, you have to stay with me, and you must show me Bihar.'<br>• <b>The Hidden Secret Report:</b> Following public outrage in Champaran, the British government was forced to form the <b>Champaran Agrarian Committee</b> with Gandhiji as a member, whose exhaustive findings permanently exposed the illegal exactions of planters and ended the century-old indigo monopoly.",
+      "hi": "• <b>जिद्दी अनुयायी और ऐतिहासिक आमंत्रण:</b> राजकुमार शुक्ल शुरुआत में राजनीतिक चाल-चलन से अनजान एक साधारण किसान थे और कई नेताओं ने उन्हें टाल दिया था, किंतु उत्तर भारत में लगातार गांधी का पीछा करने पर मजबूर होकर गांधी ने कहा था, 'शुक्ल जी, आपको मेरे साथ रहना होगा और मुझे बिहार दिखाना होगा।'<br>• <b>गुप्त और निर्णायक जाँच रिपोर्ट:</b> चंपारण में बढ़ते जन-आक्रोश के बाद ब्रिटिश सरकार को गांधीजी को सदस्य बनाते हुए <b>चंपारण कृषि समिति</b> का गठन करना पड़ा, जिसके निष्कर्षों ने बागान मालिकों की अवैध वसूलियों को उजागर किया और सदी पुरानी नील मोनोपॉली का अंत कर दिया।"
+    },
+    "subSubject": "Modern"
+  },
+  {
     "id": "gc_history_p99_1_15",
     "subject": "History",
     "topic": "Gandhian Era: Early Satyagrahas & Non-Cooperation (1915-1929)",
@@ -8371,7 +8427,7 @@ window.STUDYHUB_SHARDS["history_modern_2.js"] = [
   {
     "id": "gc_history_p121_2_14",
     "subject": "History",
-    "topic": "Indian National Movement",
+    "topic": "Quit India, INA & Independence (1940-1947)",
     "source": {
       "exam": "40th BPSC",
       "stage": "Pre",
